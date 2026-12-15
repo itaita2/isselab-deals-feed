@@ -61,6 +61,7 @@ def build_feed(source: dict, updated_at: str) -> tuple[dict, list[str]]:
                 'id': slug,
                 'order': item.get('order', index),
                 'category': item['category'],
+                'isGoldbox': bool(item.get('isGoldbox')),
                 'tag': item['tag'],
                 'title': item['title'],
                 'blurb': item.get('blurb', ''),
@@ -72,6 +73,7 @@ def build_feed(source: dict, updated_at: str) -> tuple[dict, list[str]]:
                 'unit': item.get('unit'),
                 'heat': item['heat'],
                 'popular': item.get('popular', 0),
+                'priceHistory': item.get('priceHistory', []),
                 'url': item['link'],
                 'imagePath': f'{IMAGE_PUBLIC_PATH}/{slug}.webp',
             }
