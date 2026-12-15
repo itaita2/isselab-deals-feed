@@ -69,6 +69,7 @@ def build_feed(source: dict, updated_at: str) -> tuple[dict, list[str]]:
                 'price': item['price'],
                 'discountPct': item['discount'],
                 'valueLine': item['valueLine'],
+                'unit': item.get('unit'),
                 'heat': item['heat'],
                 'popular': item.get('popular', 0),
                 'url': item['link'],
