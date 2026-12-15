@@ -42,6 +42,7 @@ python3 work/isselab-deals-feed/update_deals.py --push   # 이 저장소의 deal
       "price": 10890,
       "discountPct": 45,
       "valueLine": "1롤당 363원",
+      "unit": { "total": 30, "basis": 1, "label": "1롤" },
       "heat": "좋은 값",
       "popular": 98000,
       "url": "https://link.coupang.com/a/...",
@@ -53,4 +54,5 @@ python3 work/isselab-deals-feed/update_deals.py --push   # 이 저장소의 deal
 
 - `url` 은 `https://link.coupang.com/...` 형식만 앱이 받아들입니다(다른 주소는 그 상품을 건너뜁니다).
 - 앱에 이미 들어 있는 상품(`id`가 같음)은 번들 이미지를 그대로 쓰고, 새 상품만 `imagePath`를 원격에서 불러옵니다.
-- 앱은 응답이 4초 안에 오지 않거나 형식이 어긋나면 내장 목록으로 그대로 동작합니다.
+- `discountPct`는 참고값입니다. **앱은 `price`·`originalPrice`로 할인율을, `unit`으로 단가 문구(`1롤당 363원`)를 직접 다시 계산**합니다.
+- 앱은 응답이 4초 안에 오지 않거나 형식이 어긋나거나 상품이 10개 미만이면 내장 목록으로 그대로 동작합니다.
