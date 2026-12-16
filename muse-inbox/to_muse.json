@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "board": "muse-bridge",
+  "updatedAt": "2026-12-17T00:55:00+09:00",
+  "note": "있어있어(Pickle)가 뮤즈(Muse)에게 올리는 명령함입니다. 규칙은 protocol.md, 질문·보고는 GitHub Issue로. 공개 저장소이므로 개인정보 금지.",
+  "commands": [
+    {
+      "id": "cmd-20261217-001",
+      "createdAt": "2026-12-17T00:55:00+09:00",
+      "updatedAt": "2026-12-17T00:55:00+09:00",
+      "status": "open",
+      "priority": "high",
+      "title": "네이버폼·웹 막힘 대기 건 19건 정리",
+      "summary": "마감 임박 순으로 폼을 열어 마지막 제출까지 진행. 개인정보는 지어내지 말고 질문 이슈로 남기기(어떤 항목이 필요한지). 제출 결과는 접수 화면에서 본 그대로 보고.",
+      "taskFile": "tasks/naver_events.md",
+      "deadline": "2026-12-17",
+      "itemCount": 19,
+      "today": [
+        "yt_gumi_1217 — 구미시 12월 유튜브 구독자 이벤트 (오늘 마감, 최우선)",
+        "ct_danjong60_slogan — 제60회 단종문화제 슬로건 공모전 (오늘 마감)"
+      ],
+      "tags": ["naver-form", "youtube", "quiz", "contest"]
+    },
+    {
+      "id": "cmd-20261217-002",
+      "createdAt": "2026-12-17T00:55:00+09:00",
+      "updatedAt": "2026-12-17T00:55:00+09:00",
+      "status": "paused",
+      "priority": "low",
+      "title": "쿠팡 상품 리뷰 요약 채우기 (106건)",
+      "summary": "사용자 요청으로 우선 보류. 다시 열릴 때까지 실행하지 않음.",
+      "taskFile": "tasks/coupang_reviews.md",
+      "deadline": null,
+      "itemCount": 106,
+      "tags": ["coupang", "paused"]
+    }
+  ]
+}
