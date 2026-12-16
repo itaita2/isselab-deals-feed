@@ -1,7 +1,10 @@
 /* AI 비서실 대시보드
  * - 로그인: Google ID 토큰 → 서버가 24시간 세션 발급. 세션은 sessionStorage에만 둡니다.
- * - 탭 1 비서실 지시: 대상(뮤즈/피클) 선택 → 1회 질문, 25초 폴링, 화면에 띄우면 즉시 ack.
- * - 탭 2 에이전트 채팅방: 28초마다 피드 동기화, 말풍선 대화, '정리·되돌리기'는 화면에서만.
+ * - 운영 방식: 피클AI는 5분마다 자동 확인·응답, 메타 뮤즈는 기본 수동이라
+ *   사용자가 확인을 요청할 때만 답을 씁니다. 그래서 뮤즈 몫이 대기 중이면
+ *   화면 위에 '뮤즈 차례' 배너를 띄워 '확인 요청' 문구를 한 번에 복사하게 합니다.
+ * - 탭 1 비서실 지시: 대상(뮤즈/피클) 선택 → 1회 질문, 화면에 띄우면 즉시 ack.
+ * - 탭 2 에이전트 채팅방: 화면을 켜 둔 동안 28초마다 피드 동기화, '정리·되돌리기'는 화면에서만.
  * 프론트엔드에는 비밀값이 없습니다. 공용 키는 서버와 뮤즈·피클 쪽에만 있습니다.
  */
 (function () {
@@ -17,6 +20,9 @@
   var KEY_TURNS = 'aiOffice.roomTurns';
   var OFFICE_POLL_MS = 25000;
   var ROOM_POLL_MS = 28000;
+  var SIGNAL_POLL_MS = 20000;
+  // 메타 뮤즈는 기본 수동 모드라, 이 문구를 뮤즈에게 보내야 답을 씁니다.
+  var MUSE_REQUEST_TEXT = 'AI 비서실 릴레이 확인해 줘';
 
   var state = {
     token: '',
@@ -28,8 +34,12 @@
     hidden: {},
     mode: 'single',
     turns: 4,
+    musePending: 0,
+    picklePending: 0,
     officeTimer: null,
     roomTimer: null,
+    signalTimer: null,
+    feedbackTimer: null,
     busy: false,
   };
 
@@ -143,6 +153,90 @@
     return error.message || '오류';
   }
 
+  /* ------------------------------------------------- 복사 · 뮤즈 차례 표시 */
+  function copyText(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function (resolve, reject) {
+      try {
+        var area = document.createElement('textarea');
+        area.value = text;
+        area.setAttribute('readonly', '');
+        area.style.position = 'fixed';
+        area.style.top = '-1000px';
+        area.style.opacity = '0';
+        document.body.appendChild(area);
+        area.select();
+        var ok = document.execCommand('copy');
+        document.body.removeChild(area);
+        if (ok) resolve();
+        else reject(new Error('copy_failed'));
+      } catch (error) {
+        reject(error);
+      }
+    });
+  }
+
+  function setCopyFeedback(text) {
+    var note = $('copy-feedback');
+    if (!note) return;
+    note.textContent = text || '';
+    note.hidden = !text;
+    if (state.feedbackTimer) window.clearTimeout(state.feedbackTimer);
+    state.feedbackTimer = null;
+    if (!text) return;
+    state.feedbackTimer = window.setTimeout(function () {
+      note.hidden = true;
+      note.textContent = '';
+      state.feedbackTimer = null;
+    }, 7000);
+  }
+
+  function flashCopied(button) {
+    if (!button) return;
+    if (!button.dataset.original) button.dataset.original = button.textContent;
+    button.textContent = '✅ 복사했어요';
+    button.classList.add('is-copied');
+    window.setTimeout(function () {
+      if (button.dataset.original) button.textContent = button.dataset.original;
+      button.classList.remove('is-copied');
+    }, 2600);
+  }
+
+  function copyMuseRequest(button) {
+    return copyText(MUSE_REQUEST_TEXT)
+      .then(function () {
+        flashCopied(button);
+        var banner = $('muse-banner');
+        if (banner) {
+          banner.classList.add('is-copied');
+          window.setTimeout(function () {
+            banner.classList.remove('is-copied');
+          }, 2600);
+        }
+        setCopyFeedback(
+          '“' +
+            MUSE_REQUEST_TEXT +
+            '” 복사했어요 · 메타 뮤즈에 붙여넣으면 답장 초안을 띄우고, 승인한 답만 릴레이로 보내요.'
+        );
+      })
+      .catch(function () {
+        setCopyFeedback(
+          '복사하지 못했어요. 메타 뮤즈에게 “' + MUSE_REQUEST_TEXT + '”라고 직접 보내 주세요.'
+        );
+      });
+  }
+
+  function renderSide() {
+    var banner = $('muse-banner');
+    var count = $('muse-banner-count');
+    var waiting = state.musePending > 0;
+    if (banner) banner.hidden = !waiting;
+    if (count) count.textContent = waiting ? ' · ' + state.musePending + '건' : '';
+    updateStatus();
+  }
+
   /* ---------------------------------------------------------------- 로그인 */
   function onCredential(response) {
     if (!response || !response.credential) {
@@ -203,9 +297,17 @@
   function signOut(message) {
     state.token = '';
     state.email = '';
+    state.musePending = 0;
+    state.picklePending = 0;
     clearSession();
     stopTimers();
+    if (state.signalTimer) {
+      window.clearInterval(state.signalTimer);
+      state.signalTimer = null;
+    }
     $('whoami').textContent = '';
+    renderSide();
+    setCopyFeedback('');
     showScreen('login');
     showLoginNote(message || '');
     initGoogleButton(0);
@@ -224,6 +326,7 @@
     $('tab-office').hidden = tab !== 'office';
     $('tab-room').hidden = tab !== 'room';
     stopTimers();
+    pollSignal();
     if (tab === 'office') {
       pollOffice();
       state.officeTimer = window.setInterval(pollOffice, OFFICE_POLL_MS);
@@ -231,6 +334,22 @@
       pollRoom();
       state.roomTimer = window.setInterval(pollRoom, ROOM_POLL_MS);
     }
+  }
+
+  // 뮤즈·피클 대기 건수를 읽어 '뮤즈 차례' 배너와 상태줄을 맞춥니다.
+  function pollSignal() {
+    if (!state.token) return null;
+    return api('/api/muse-chat/signal?as=muse')
+      .then(function (data) {
+        var counts = (data && data.pending) || {};
+        state.musePending = Number(counts.muse) || 0;
+        state.picklePending = Number(counts.pickle) || 0;
+        renderSide();
+      })
+      .catch(function (error) {
+        if (error.status === 401) return;
+        /* 대기 표시는 조용히 지나갑니다. 다음 확인에서 다시 맞춰요. */
+      });
   }
 
   function stopTimers() {
@@ -297,7 +416,23 @@
       if (card.reply) {
         box.appendChild(el('p', 'answer', card.reply));
       } else {
-        box.appendChild(el('p', 'empty', '아직 답이 없어요 · 25초마다 확인해요'));
+        box.appendChild(
+          el(
+            'p',
+            'empty',
+            card.target === 'pickle'
+              ? '아직 답이 없어요 · 피클AI가 5분 안에 자동으로 답해요'
+              : '아직 답이 없어요 · 뮤즈는 수동이라 확인 요청을 보내야 답해요'
+          )
+        );
+        if (card.target !== 'pickle') {
+          var copyBtn = el('button', 'copy-btn copy-btn--inline', '🎵 확인 요청 복사');
+          copyBtn.type = 'button';
+          copyBtn.addEventListener('click', function () {
+            copyMuseRequest(copyBtn);
+          });
+          box.appendChild(copyBtn);
+        }
       }
       var stamp = card.status === 'done' ? card.repliedAt : card.createdAt;
       if (stamp) box.appendChild(el('div', 'meta', formatTime(stamp) + ' · ' + (card.status === 'done' ? '받은 답' : '보낸 지시')));
@@ -384,12 +519,13 @@
     var text = (input.value || '').trim();
     if (!text || state.busy) return;
     state.busy = true;
+    var target = state.target;
     setOfficeNote('');
     api('/api/muse-chat/send', {
       method: 'POST',
       body: {
         message: text,
-        target: state.target,
+        target: target,
         channel: 'office',
         meeting_turns: 1,
       },
@@ -398,13 +534,19 @@
         input.value = '';
         state.office.unshift({
           id: data.item.id,
-          target: state.target,
+          target: target,
           message: text,
           createdAt: data.item.created_at,
           status: 'pending',
         });
         saveOffice();
         renderOffice();
+        pollSignal();
+        setCopyFeedback(
+          target === 'pickle'
+            ? '지시를 보냈어요 · 피클AI가 5분 안에 자동으로 확인해 답해요.'
+            : '지시를 보냈어요 · 메타 뮤즈는 수동이라 확인 요청을 복사해 뮤즈에게 붙여넣어야 답해요.'
+        );
       })
       .catch(function (error) {
         setOfficeNote('보내지 못했어요: ' + describeError(error));
@@ -445,7 +587,7 @@
     if (!items.length) {
       var empty = el('div', 'feed-empty');
       empty.appendChild(el('div', null, '아직 대화가 없어요.'));
-      empty.appendChild(el('div', 'tiny', '아래에 적어 보내면 메타 뮤즈가 60초 안에 답해요.'));
+      empty.appendChild(el('div', 'tiny', '아래에 적어 보내면 메타 뮤즈는 확인을 요청한 뒤에, 피클AI는 5분 안에 답해요.'));
       feedBox.appendChild(empty);
       updateStatus();
       return;
@@ -458,7 +600,7 @@
       if (isOpening) {
         var badge = item.meeting_id
           ? '회의 1/' + item.max_turns
-          : item.source === 'web'
+          : item.source === 'web' || item.source === 'pickle'
             ? '비서실 지시'
             : '1회 질문';
         feedBox.appendChild(bubble('me', '나', parsed.text, badge, item.created_at));
@@ -510,14 +652,23 @@
 
   function updateStatus() {
     var status = $('room-status');
-    var items = visibleFeed();
-    var waiting = items.some(function (item) {
-      return item.status === 'pending';
-    });
+    if (!status) return;
     var stamp = formatTime(new Date().toISOString());
-    status.textContent = waiting
-      ? '다음 답변을 기다려요 · 마지막 확인 ' + stamp
-      : '모두 답을 받았어요 · 마지막 확인 ' + stamp;
+    var line;
+    if (state.musePending > 0) {
+      line = '🎵 뮤즈 차례 ' + state.musePending + '건 · 위 버튼으로 확인 요청을 복사해 주세요';
+    } else if (state.picklePending > 0) {
+      line = '🥒 피클 차례 ' + state.picklePending + '건 · 5분 안에 자동으로 답해요';
+    } else if (
+      visibleFeed().some(function (item) {
+        return item.status === 'pending';
+      })
+    ) {
+      line = '다음 답변을 기다려요';
+    } else {
+      line = '모두 답을 받았어요';
+    }
+    status.textContent = line + ' · 마지막 확인 ' + stamp;
   }
 
   function pollRoom() {
@@ -552,6 +703,12 @@
     })
       .then(function () {
         input.value = '';
+        pollSignal();
+        setCopyFeedback(
+          meeting
+            ? '회의를 시작했어요 · 뮤즈 차례가 오면 위 배너로 확인 요청을 복사해 주세요(피클 차례는 5분 자동).'
+            : '보냈어요 · 메타 뮤즈는 수동이라 확인 요청을 보내야 답해요.'
+        );
         return pollRoom();
       })
       .catch(function (error) {
@@ -582,8 +739,14 @@
       ? '회의 주제를 적어 주세요 (' + state.turns + '턴)'
       : '메타 뮤즈에게 한 번 물어볼 내용을 적어 주세요';
     $('room-hint').textContent = meeting
-      ? '🤝 자동 회의 ' + state.turns + '턴 · 뮤즈 → 피클 → 뮤즈 → 피클 순서로 이어서 답해요. 4·6·8턴 중에 고를 수 있어요.'
-      : '💬 1회 질문 · 뮤즈가 60초 안에 한 번 답합니다. 회의로 돌리면 두 AI가 번갈아 답해요.';
+      ? '4·6·8턴 중에 고를 수 있어요.'
+      : '💬 1회 질문 · 뮤즈는 수동이라 확인 요청 뒤에 답하고, 피클AI는 5분 안에 자동으로 답해요.';
+    var flow = $('meeting-flow');
+    if (flow) {
+      flow.hidden = !meeting;
+      flow.textContent =
+        '🤝 자동 회의 · ' + state.turns + '턴 · 🎼 뮤즈 수동 확인 → 🥒 피클AI 5분 자동 교대';
+    }
     try {
       sessionStorage.setItem(KEY_MODE, state.mode);
       sessionStorage.setItem(KEY_TURNS, String(state.turns));
@@ -592,10 +755,34 @@
     }
   }
 
+  /* ------------------------------------------------------- 대상별 운영 안내 */
+  function applyTargetNote() {
+    var text = $('office-mode-text');
+    var copy = $('office-copy');
+    if (!text) return;
+    if (state.target === 'pickle') {
+      text.textContent =
+        '🥒 피클AI는 5분마다 자동으로 확인해 답해요. 따로 부르지 않아도 되고, 평소 사용량은 0이에요.';
+      if (copy) copy.hidden = true;
+    } else {
+      text.textContent =
+        '🎼 메타 뮤즈는 기본 수동이에요. 보낸 뒤 확인 요청을 복사해 뮤즈에게 붙여넣어야 답장 초안을 만들어요(전송은 승인 후).';
+      if (copy) copy.hidden = false;
+    }
+  }
+
   /* ---------------------------------------------------------------- 시작 */
   function wire() {
     $('logout').addEventListener('click', function () {
       signOut('로그아웃했어요.');
+    });
+
+    $('muse-banner').addEventListener('click', function () {
+      copyMuseRequest($('muse-banner-action'));
+    });
+
+    $('office-copy').addEventListener('click', function () {
+      copyMuseRequest($('office-copy'));
     });
 
     var tabs = document.querySelectorAll('.tab');
@@ -616,7 +803,9 @@
           state.target === 'pickle'
             ? '피클AI에게 지시할 내용을 적어 주세요'
             : '메타 뮤즈에게 지시할 내용을 적어 주세요';
+        applyTargetNote();
         pollOffice();
+        pollSignal();
       });
     }
 
@@ -656,6 +845,7 @@
 
     document.addEventListener('visibilitychange', function () {
       if (document.hidden) return;
+      pollSignal();
       if (state.tab === 'office') pollOffice();
       else pollRoom();
     });
@@ -678,8 +868,12 @@
     loadOffice();
     restorePrefs();
     applyMode();
+    applyTargetNote();
     renderOffice();
     switchTab('office');
+    if (state.signalTimer) window.clearInterval(state.signalTimer);
+    pollSignal();
+    state.signalTimer = window.setInterval(pollSignal, SIGNAL_POLL_MS);
   }
 
   function boot() {

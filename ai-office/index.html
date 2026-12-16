@@ -59,16 +59,28 @@
           </button>
         </nav>
 
+        <!-- 뮤즈 차례 배너 · 탭 공통 -->
+        <button id="muse-banner" class="muse-banner" type="button" hidden>
+          <span class="muse-banner-main">🎵 뮤즈 차례 대기 중<em id="muse-banner-count" class="muse-banner-count"></em></span>
+          <span id="muse-banner-action" class="muse-banner-action">확인 요청 복사</span>
+        </button>
+        <p id="copy-feedback" class="copy-feedback" hidden></p>
+
         <!-- 탭 1 · 비서실 지시 -->
         <section id="tab-office" class="tab-panel" role="tabpanel">
           <div class="panel-head">
             <h2>비서실 지시</h2>
-            <p class="muted small">한 번 묻고 답을 받습니다. 25초마다 새 답을 확인해요.</p>
+            <p class="muted small">피클AI는 5분마다 자동으로 확인해 답하고, 메타 뮤즈는 기본 수동이에요.</p>
           </div>
 
           <div class="segmented" id="target-picker" role="group" aria-label="지시 대상">
             <button class="seg is-active" type="button" data-target="muse">🎼 메타 뮤즈</button>
             <button class="seg" type="button" data-target="pickle">🥒 피클AI</button>
+          </div>
+
+          <div class="mode-note">
+            <p id="office-mode-text" class="small"></p>
+            <button id="office-copy" class="copy-btn" type="button" hidden>🎵 확인 요청 복사</button>
           </div>
 
           <form id="office-form" class="composer">
@@ -90,7 +102,7 @@
           <div class="panel-head panel-head--row">
             <div>
               <h2>에이전트 채팅방</h2>
-              <p class="muted small">28초마다 대화를 맞춰요.</p>
+              <p class="muted small">화면을 켜 둔 동안 28초마다 새 답을 불러와요.</p>
             </div>
             <div class="room-tools">
               <button id="room-clear" class="ghost" type="button">정리</button>
@@ -113,6 +125,7 @@
                 <button class="pill" type="button" data-turns="8">8턴</button>
               </div>
             </div>
+            <p id="meeting-flow" class="flow tiny" hidden>🎼 뮤즈 수동 확인 → 🥒 피클AI 5분 자동 → 다시 뮤즈, 이 순서로 교대해요</p>
             <form id="room-form" class="input-row">
               <textarea id="room-input" rows="2" maxlength="4000"></textarea>
               <button class="send" type="submit">보내기</button>

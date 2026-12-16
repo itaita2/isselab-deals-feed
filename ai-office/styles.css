@@ -244,6 +244,123 @@ code {
   color: #fff;
 }
 
+/* -------------------------------------------------------- 뮤즈 차례 배너 */
+.muse-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex: 0 0 auto;
+  width: 100%;
+  margin: 0;
+  padding: 9px 16px;
+  border: 0;
+  border-bottom: 1px solid #ded0f7;
+  background: #f3ecff;
+  color: var(--lav-ink);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+}
+
+.muse-banner:active {
+  background: #ebe1ff;
+}
+
+.muse-banner-main {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+  line-height: 1.3;
+}
+
+.muse-banner-count {
+  font-style: normal;
+  font-weight: 600;
+  color: #6b56b8;
+}
+
+.muse-banner-action {
+  flex: 0 0 auto;
+  border-radius: 999px;
+  padding: 6px 11px;
+  background: var(--lav-strong);
+  color: #fff;
+  font-size: 11.5px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.muse-banner.is-copied .muse-banner-action {
+  background: var(--mint-strong);
+  color: #06301f;
+}
+
+.copy-feedback {
+  margin: 0;
+  padding: 8px 16px 0;
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+/* ------------------------------------------------------------- 모드 안내 */
+.mode-note {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+}
+
+.mode-note p {
+  margin: 0;
+  color: #4e5968;
+}
+
+.copy-btn {
+  align-self: flex-start;
+  border: 1px solid var(--lav-strong);
+  background: var(--lav);
+  color: var(--lav-ink);
+  border-radius: 999px;
+  padding: 7px 13px;
+  font-size: 12.5px;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.copy-btn:active {
+  background: #d9ccff;
+}
+
+.copy-btn.is-copied {
+  border-color: var(--mint-strong);
+  background: var(--mint);
+  color: var(--mint-ink);
+}
+
+.copy-btn--inline {
+  margin-top: 9px;
+  padding: 6px 11px;
+  font-size: 12px;
+}
+
+.flow {
+  margin: 0;
+  padding: 7px 10px;
+  border-radius: 10px;
+  background: var(--lav);
+  color: var(--lav-ink);
+  font-weight: 600;
+}
+
 /* ---------------------------------------------------------------- panels */
 .tab-panel {
   display: flex;
