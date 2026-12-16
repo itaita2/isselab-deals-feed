@@ -7,6 +7,6 @@
  * googleClientId  Google Cloud OAuth "웹 애플리케이션" 클라이언트 ID
  */
 window.AI_OFFICE_CONFIG = {
-  relayUrl: "",
-  googleClientId: ""
+  relayUrl: "https://ai-office-relay-0nyf.onrender.com",
+  googleClientId: "649741043670-hrv6sdetghe1cvacg0pk8ug0ukb7b2q6.apps.googleusercontent.com"
 };
