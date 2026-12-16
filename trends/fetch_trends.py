@@ -448,6 +448,25 @@ def build_daily(history: dict[str, Any], realtime: list[dict[str, Any]]) -> list
 
 
 # --------------------------------------------------------------------------- 메인
+def load_yesterday_top(history_dir: pathlib.Path, date_key: str) -> dict[str, Any] | None:
+    """어제 마지막 기록의 1위 — '어제 vs 오늘 1위' 비교 카드에 쓴다. 기록이 없으면 None."""
+    try:
+        yesterday = dt.date.fromisoformat(date_key) - dt.timedelta(days=1)
+    except ValueError:
+        return None
+    doc = load_history(yesterday.isoformat(), history_dir)
+    for run in reversed(doc.get("runs", [])):
+        for item in run.get("items", []):
+            if item.get("rank") == 1 and item.get("keyword"):
+                return {
+                    "date": yesterday.isoformat(),
+                    "keyword": item["keyword"],
+                    "news_count": int(item.get("news_count", 0) or 0),
+                    "at": run.get("at", ""),
+                }
+    return None
+
+
 def rank_change(current_rank: int, previous_rank: int | None) -> str:
     if previous_rank is None:
         return "NEW"
@@ -500,6 +519,12 @@ def build(repo_root: pathlib.Path) -> tuple[dict[str, Any], dict[str, Any]]:
 
         articles.sort(key=lambda a: a.get("published_ts", 0), reverse=True)
         news_count = min(len(articles), NEWS_CAP)
+        # 지난 1시간 안에 발행된 기사 수 — '1시간 새 m건' 표시에 쓴다 (수집된 기사 기준)
+        now_ts = now.timestamp()
+        news_new_1h = sum(
+            1 for a in articles
+            if now_ts - 3600 <= a.get("published_ts", 0) <= now_ts + 300
+        )
         topics = [{"label": w, "from": "news"} for w in news_topic_words([a["title"] for a in articles], keyword)]
         for label in suggest:
             if len(topics) >= 8:
@@ -515,6 +540,7 @@ def build(repo_root: pathlib.Path) -> tuple[dict[str, Any], dict[str, Any]]:
                 "traffic_num": item["traffic_num"],
                 "pub_at": item["pub_at"],
                 "news_count": news_count,
+                "news_new_1h": news_new_1h,
                 "news_provider": provider_label(articles),
                 "related_naver": naver,
                 "related_topics": topics,
@@ -547,6 +573,7 @@ def build(repo_root: pathlib.Path) -> tuple[dict[str, Any], dict[str, Any]]:
                 "traffic": entry["traffic"],
                 "heat_score": score,
                 "news_count": entry["news_count"],
+                "news_new_1h": entry["news_new_1h"],
                 "news_provider": entry["news_provider"],
                 "summary": make_summary(entry["articles"], entry["news_count"], entry["traffic"]),
                 "related_naver": entry["related_naver"],
@@ -576,6 +603,7 @@ def build(repo_root: pathlib.Path) -> tuple[dict[str, Any], dict[str, Any]]:
     )
     history["runs"] = history["runs"][-RUNS_KEEP:]
     daily = build_daily(history, realtime)
+    yesterday = load_yesterday_top(history_dir, date_key)
 
     providers = {item["news_provider"] for item in realtime if item["news_provider"]}
     source_status = {
@@ -594,6 +622,7 @@ def build(repo_root: pathlib.Path) -> tuple[dict[str, Any], dict[str, Any]]:
         "source_status": source_status,
         "realtime": realtime,
         "daily": daily,
+        "yesterday": yesterday,
         "daily_runs": len(history["runs"]),
     }
     return doc, history
@@ -656,7 +685,7 @@ def main(argv: list[str] | None = None) -> int:
     write_outputs(repo_root, doc, history)
     print(f"trends.json 갱신: {doc['updated_at']} · 실시간 {len(doc['realtime'])}건 · 오늘 누적 {len(doc['daily'])}건")
     for item in doc["realtime"]:
-        print(f"  {item['rank']:2d}. {item['keyword']}  {item['heat_score']}°  뉴스 {item['news_count']}건  {item['rank_change']}")
+        print(f"  {item['rank']:2d}. {item['keyword']}  {item['heat_score']}°  뉴스 {item['news_count']}건  1시간새 {item.get('news_new_1h', 0)}건  {item['rank_change']}")
     print("  news provider:", doc["source_status"]["news_provider"])
 
     if args.push:
