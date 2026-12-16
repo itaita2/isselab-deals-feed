@@ -631,6 +631,9 @@ def git_push(repo_root: pathlib.Path) -> None:
         return
     stamp = dt.datetime.now(KST).strftime("%Y-%m-%d %H:%M")
     run("git", "commit", "-m", f"chore(trends): 실시간 급상승 피드 갱신 {stamp} KST")
+    # 다른 자동화(쿠팡 피드)가 먼저 푸시했을 수 있어 rebase 후 올린다.
+    subprocess.run(["git", "pull", "--rebase", "--autostash", "origin", "HEAD"],
+                   cwd=repo_root, capture_output=True, text=True)
     run("git", "push", "origin", "HEAD")
     print("커밋·푸시 완료")
 
