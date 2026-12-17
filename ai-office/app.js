@@ -168,27 +168,50 @@
   }
 
   /* ------------------------------------------------- 복사 · 뮤즈 차례 표시 */
+  // ① navigator.clipboard.writeText → ② 화면 밖 textarea + execCommand('copy')
   function copyText(text) {
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      return navigator.clipboard.writeText(text);
-    }
-    return new Promise(function (resolve, reject) {
+    var value = String(text === undefined || text === null ? '' : text);
+    if (!value) return Promise.reject(new Error('nothing_to_copy'));
+
+    function legacyCopy() {
+      var ok = false;
+      var area = null;
       try {
-        var area = document.createElement('textarea');
-        area.value = text;
+        area = document.createElement('textarea');
+        area.value = value;
         area.setAttribute('readonly', '');
+        area.setAttribute('aria-hidden', 'true');
         area.style.position = 'fixed';
-        area.style.top = '-1000px';
+        area.style.top = '0';
+        area.style.left = '-9999px';
+        area.style.width = '1px';
+        area.style.height = '1px';
         area.style.opacity = '0';
+        area.style.fontSize = '16px';
         document.body.appendChild(area);
+        area.focus();
         area.select();
-        var ok = document.execCommand('copy');
-        document.body.removeChild(area);
-        if (ok) resolve();
-        else reject(new Error('copy_failed'));
+        try { area.setSelectionRange(0, 99999); } catch (error) { /* 무시 */ }
+        ok = document.execCommand ? document.execCommand('copy') : false;
       } catch (error) {
-        reject(error);
+        ok = false;
       }
+      if (area && area.parentNode) area.parentNode.removeChild(area);
+      if (!ok) throw new Error('copy_failed');
+    }
+
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      try {
+        return navigator.clipboard.writeText(value).catch(function () {
+          return legacyCopy();
+        });
+      } catch (error) {
+        /* 아래 폴백으로 내려갑니다 */
+      }
+    }
+    return new Promise(function (resolve) {
+      legacyCopy();
+      resolve();
     });
   }
 
@@ -240,6 +263,28 @@
           '복사하지 못했어요. 메타 뮤즈에게 “' + MUSE_REQUEST_TEXT + '”라고 직접 보내 주세요.'
         );
       });
+  }
+
+  // 누르면 바로 복사되는 버튼. 성공하면 '✅ 복사했어요'로 바뀝니다.
+  function copyButton(textOrGetter, options) {
+    var opts = options || {};
+    var base = opts.label || '📋 복사';
+    var btn = el('button', 'copy-btn copy-btn--inline' + (opts.className ? ' ' + opts.className : ''), base);
+    btn.type = 'button';
+    if (opts.aria) btn.setAttribute('aria-label', opts.aria);
+    btn.addEventListener('click', function (event) {
+      if (event && event.stopPropagation) event.stopPropagation();
+      var value = typeof textOrGetter === 'function' ? textOrGetter() : textOrGetter;
+      copyText(value)
+        .then(function () {
+          flashCopied(btn);
+          setCopyFeedback(opts.okText || '복사했어요 · 붙여넣기만 하면 돼요');
+        })
+        .catch(function () {
+          setCopyFeedback(opts.failText || '복사하지 못했어요 · 글자를 길게 눌러 직접 복사해 주세요.');
+        });
+    });
+    return btn;
   }
 
   function renderSide() {
@@ -545,8 +590,18 @@
       row.appendChild(el('span', chipClass, card.status === 'done' ? '답변 도착' : '답변 대기'));
       box.appendChild(row);
       box.appendChild(el('p', 'ask', card.message || ''));
+      var askTools = el('div', 'card-tools');
+      askTools.appendChild(
+        copyButton(card.message || '', { label: '📋 질문 복사', aria: '보낸 지시 복사', okText: '지시한 질문을 복사했어요 · 붙여넣기만 하면 돼요' })
+      );
+      box.appendChild(askTools);
       if (card.reply) {
         box.appendChild(el('p', 'answer', card.reply));
+        var answerTools = el('div', 'card-tools');
+        answerTools.appendChild(
+          copyButton(card.reply, { label: '📋 답변 복사', aria: '받은 답변 복사', okText: '답변을 복사했어요 · 붙여넣기만 하면 돼요' })
+        );
+        box.appendChild(answerTools);
       } else {
         box.appendChild(
           el(
@@ -816,8 +871,16 @@
     if (badgeText) who.appendChild(el('span', 'chip', badgeText));
     wrap.appendChild(who);
     wrap.appendChild(el('div', 'bubble', text));
+    var metaRow = el('div', 'meta meta--tools');
     var time = formatTime(stamp);
-    if (time) wrap.appendChild(el('div', 'meta', time));
+    if (time) metaRow.appendChild(el('span', null, time));
+    metaRow.appendChild(
+      copyButton(String(text || ''), {
+        aria: (side === 'me' ? '보낸 말' : name + ' 답변') + ' 복사',
+        okText: side === 'me' ? '보낸 말을 복사했어요 · 붙여넣기만 하면 돼요' : '답변을 복사했어요 · 붙여넣기만 하면 돼요',
+      })
+    );
+    wrap.appendChild(metaRow);
     return wrap;
   }
 
@@ -840,7 +903,17 @@
         '에게 ' +
         stateText
     );
-    return line;
+    var row = el('div', 'relay-row');
+    row.appendChild(line);
+    row.appendChild(
+      copyButton(
+        function () {
+          return stripHeader(item.message).text || item.message || '';
+        },
+        { label: '📋 본문', aria: '회의 본문 복사', okText: '회의 본문을 복사했어요 · 붙여넣기만 하면 돼요' }
+      )
+    );
+    return row;
   }
 
   function updateStatus() {
