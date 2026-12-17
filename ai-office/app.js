@@ -3,8 +3,10 @@
  * - 운영 방식: 피클AI는 5분마다 자동 확인·응답, 제미나이는 서버가 무료 Gemini API로
  *   즉시(1~3초) 자동 응답, 메타 뮤즈는 기본 수동이라 사용자가 확인을 요청할 때만 답을 씁니다.
  *   그래서 뮤즈 몫이 대기 중이면 화면 위에 '뮤즈 차례' 배너를 띄워 '확인 요청' 문구를 복사하게 합니다.
- * - 탭 1 비서실 지시: 대상(피클AI / 제미나이 / 메타 뮤즈) 선택 → 1회 질문, 화면에 띄우면 즉시 ack.
+ * - 탭 1 비서실 지시: 대상(피클AI / 제미나이 / 🤖 에이전트 / 메타 뮤즈) 선택 → 1회 질문, 화면에 띄우면 즉시 ack.
  *   제미나이는 답이 1~3초 만에 오므로 짧게 다시 확인(poll)합니다.
+ * - 🤖 제미나이 에이전트는 수동 참여자입니다: 차례가 오면 질문을 복사해 제미나이 앱
+ *   '에이전트' 탭에 붙여넣고, 받은 답을 화면에서 올리면 회의가 이어집니다.
  * - 탭 2 에이전트 채팅방: 화면을 켜 둔 동안 28초마다 피드 동기화, '정리·되돌리기'는 화면에서만.
  *   자동 회의 파트너로 ✨ 제미나이(완전 자동) 또는 🎼 뮤즈(수동)를 고릅니다(기본 제미나이).
  * 프론트엔드에는 비밀값이 없습니다. 공용 키는 서버와 뮤즈·피클 쪽에만 있습니다.
@@ -43,6 +45,9 @@
     musePending: 0,
     picklePending: 0,
     geminiPending: 0,
+    agentPending: 0,
+    agentTurn: null,
+    agentHidden: false,
     officeTimer: null,
     roomTimer: null,
     signalTimer: null,
@@ -243,7 +248,116 @@
     var waiting = state.musePending > 0;
     if (banner) banner.hidden = !waiting;
     if (count) count.textContent = waiting ? ' · ' + state.musePending + '건' : '';
+    renderAgentPanel();
     updateStatus();
+  }
+
+  /* ------------------------------------------- 🤖 제미나이 에이전트 차례 칸 */
+  function showAgentNote(text) {
+    var note = $('agent-note');
+    if (!note) return;
+    note.textContent = text || '';
+    note.hidden = !text;
+  }
+
+  function renderAgentPanel() {
+    var panel = $('agent-panel');
+    if (!panel) return;
+    var item = state.agentTurn;
+    var show = Boolean(state.agentPending || item) && !state.agentHidden;
+    panel.hidden = !show;
+    if (!show) return;
+    var count = $('agent-count');
+    if (count) count.textContent = state.agentPending ? ' · ' + state.agentPending + '건' : '';
+    var turn = $('agent-turn');
+    if (turn) turn.value = item ? item.message || '' : '';
+    var meta = $('agent-turn-meta');
+    if (meta) {
+      meta.textContent = item
+        ? (item.topic ? item.topic + ' · ' : '') +
+          '회의 ' + (item.turn_index || 1) + '/' + (item.max_turns || 1) + '턴'
+        : '';
+    }
+    var send = $('agent-send');
+    if (send) {
+      send.disabled = !item;
+      send.textContent = '에이전트 답 올리기';
+    }
+  }
+
+  // 대기 중인 에이전트 턴 하나를 받아 칸에 채웁니다(20초 신호 확인 때마다).
+  function pollAgentTurn() {
+    if (!state.token) return null;
+    if (!state.agentPending) {
+      if (state.agentTurn) {
+        state.agentTurn = null;
+        renderAgentPanel();
+      }
+      return null;
+    }
+    return api('/api/gemini-agent/pending')
+      .then(function (data) {
+        var items = (data && data.items) || [];
+        var next = items[0] || null;
+        if (next && (!state.agentTurn || state.agentTurn.id !== next.id)) {
+          state.agentHidden = false; // 새 차례가 오면 접어 둔 칸을 다시 엽니다
+          showAgentNote('');
+        }
+        state.agentTurn = next;
+        renderAgentPanel();
+      })
+      .catch(function (error) {
+        if (error.status === 401) return;
+        /* 다음 확인에서 다시 시도합니다 */
+      });
+  }
+
+  function sendAgentAnswer() {
+    var item = state.agentTurn;
+    var area = $('agent-answer');
+    if (!item) {
+      showAgentNote('지금은 에이전트 차례가 없어요.');
+      return;
+    }
+    var text = ((area && area.value) || '').trim();
+    if (!text) {
+      showAgentNote('제미나이 에이전트의 답을 붙여넣어 주세요.');
+      return;
+    }
+    var button = $('agent-send');
+    if (button) {
+      button.disabled = true;
+      button.textContent = '올리는 중…';
+    }
+    api('/api/gemini-agent/reply', { method: 'POST', body: { id: item.id, reply: text } })
+      .then(function () {
+        if (area) area.value = '';
+        state.agentHidden = false;
+        showAgentNote('에이전트 답을 올렸어요 · 다음 턴(피클AI)이 이어집니다.');
+        setCopyFeedback('🤖 에이전트 답을 릴레이에 올렸어요.');
+        pollSignal();
+        if (state.tab === 'room') return pollRoom();
+        return pollOffice();
+      })
+      .catch(function (error) {
+        if (error.status === 409) {
+          showAgentNote('이미 답이 간 항목이에요 · 새 차례를 불러올게요.');
+          pollSignal();
+          return null;
+        }
+        if (error.status === 403) {
+          showAgentNote('이 항목은 에이전트 차례가 아니에요.');
+          return null;
+        }
+        showAgentNote('올리지 못했어요: ' + describeError(error));
+        return null;
+      })
+      .then(function () {
+        if (button) {
+          button.disabled = false;
+          button.textContent = '에이전트 답 올리기';
+        }
+      });
   }
 
   /* ---------------------------------------------------------------- 로그인 */
@@ -309,6 +423,8 @@
     state.musePending = 0;
     state.picklePending = 0;
     state.geminiPending = 0;
+    state.agentPending = 0;
+    state.agentTurn = null;
     clearSession();
     stopTimers();
     if (state.signalTimer) {
@@ -355,6 +471,8 @@
         state.musePending = Number(counts.muse) || 0;
         state.picklePending = Number(counts.pickle) || 0;
         state.geminiPending = Number(counts.gemini) || 0;
+        state.agentPending = Number(counts.gemini_agent) || 0;
+        pollAgentTurn();
         renderSide();
       })
       .catch(function (error) {
@@ -406,7 +524,8 @@
 
   function targetLabel(target) {
     if (target === 'pickle') return '피클AI';
-    if (target === 'gemini') return '제미나이';
+    if (target === 'gemini') return '제미나이 · 웹검색';
+    if (target === 'gemini_agent') return '제미나이 에이전트';
     return '메타 뮤즈';
   }
 
@@ -437,7 +556,9 @@
               ? '아직 답이 없어요 · 피클AI가 5분 안에 자동으로 답해요'
               : card.target === 'gemini'
                 ? '아직 답이 없어요 · 제미나이가 1~3초 안에 자동으로 답해요'
-                : '아직 답이 없어요 · 뮤즈는 수동이라 확인 요청을 보내야 답해요'
+                : card.target === 'gemini_agent'
+                  ? '아직 답이 없어요 · 위 에이전트 차례 칸에서 질문을 복사해 전달하고 답을 올려 주세요'
+                  : '아직 답이 없어요 · 뮤즈는 수동이라 확인 요청을 보내야 답해요'
           )
         );
         if (card.target === 'muse') {
@@ -481,7 +602,13 @@
         found = {
           id: item.id,
           target:
-            item.source === 'pickle' ? 'pickle' : item.source === 'gemini' ? 'gemini' : 'muse',
+            item.source === 'pickle'
+              ? 'pickle'
+              : item.source === 'gemini'
+                ? 'gemini'
+                : item.source === 'gemini-agent'
+                  ? 'gemini_agent'
+                  : 'muse',
           message: item.message,
           createdAt: item.created_at,
           status: 'pending',
@@ -589,8 +716,10 @@
           target === 'pickle'
             ? '지시를 보냈어요 · 피클AI가 5분 안에 자동으로 확인해 답해요.'
             : target === 'gemini'
-              ? '질문을 보냈어요 · 제미나이가 1~3초 안에 무료 API로 자동 답해요.'
-              : '지시를 보냈어요 · 메타 뮤즈는 수동이라 확인 요청을 복사해 뮤즈에게 붙여넣어야 답해요.'
+              ? '질문을 보냈어요 · 제미나이가 1~3초 안에 무료 API로 자동 답해요(최근 웹 헤드라인을 함께 봐요).'
+              : target === 'gemini_agent'
+                ? '보냈어요 · 🤖 에이전트 차례가 되면 위 칸에서 질문을 복사해 제미나이 앱에 전달하세요.'
+                : '지시를 보냈어요 · 메타 뮤즈는 수동이라 확인 요청을 복사해 뮤즈에게 붙여넣어야 답해요.'
         );
         if (target === 'gemini') scheduleOfficeQuick(1800);
       })
@@ -618,7 +747,15 @@
   function sideOfSource(source) {
     if (source === 'pickle') return 'pickle';
     if (source === 'gemini') return 'gemini';
+    if (source === 'gemini-agent') return 'agent';
     return 'muse';
+  }
+
+  function sideName(side) {
+    if (side === 'pickle') return '피클AI';
+    if (side === 'gemini') return '제미나이';
+    if (side === 'agent') return '제미나이 에이전트';
+    return '메타 뮤즈';
   }
 
   function visibleFeed() {
@@ -648,7 +785,7 @@
       if (isOpening) {
         var badge = item.meeting_id
           ? '회의 1/' + item.max_turns
-          : item.source === 'web' || item.source === 'pickle' || item.source === 'gemini'
+          : item.source === 'web' || item.source === 'pickle' || item.source === 'gemini' || item.source === 'gemini-agent'
             ? '비서실 지시'
             : '1회 질문';
         feedBox.appendChild(bubble('me', '나', parsed.text, badge, item.created_at));
@@ -658,15 +795,11 @@
 
       if (item.reply) {
         var side = sideOfSource(item.source);
-        feedBox.appendChild(
-          bubble(
-            side,
-            side === 'pickle' ? '피클AI' : side === 'gemini' ? '제미나이' : '메타 뮤즈',
-            item.reply,
-            item.meeting_id ? '회의 ' + item.turn_index + '/' + item.max_turns : '답변',
-            item.replied_at
-          )
-        );
+        var badgeText = item.meeting_id ? '회의 ' + item.turn_index + '/' + item.max_turns : '답변';
+        feedBox.appendChild(bubble(side, sideName(side), item.reply, badgeText, item.replied_at));
+        if (item.reply_web && side === 'gemini') {
+          feedBox.appendChild(el('div', 'bubble-note', '🌐 최근 웹 헤드라인을 참고한 답이에요'));
+        }
       }
     });
 
@@ -677,7 +810,7 @@
   function bubble(side, name, text, badgeText, stamp) {
     var wrap = el('div', 'msg msg--' + side);
     var who = el('div', 'who');
-    var marks = { me: '나', pickle: '🥒', gemini: '✨', muse: '🎼' };
+    var marks = { me: '나', pickle: '🥒', gemini: '✨', agent: '🤖', muse: '🎼' };
     who.appendChild(el('span', 'avatar', marks[side] || '🎼'));
     if (side !== 'me') who.appendChild(el('span', 'name', name));
     if (badgeText) who.appendChild(el('span', 'chip', badgeText));
@@ -689,14 +822,15 @@
   }
 
   function relayBadge(item) {
-    var to =
-      item.source === 'pickle' ? '피클AI' : item.source === 'gemini' ? '제미나이' : '메타 뮤즈';
+    var side = sideOfSource(item.source);
+    var to = sideName(side);
     var stateText = item.status === 'done' ? '전달 완료' : '전달 중';
     var gemini = item.source === 'gemini';
     var line = el(
       'div',
-      'relay-badge' + (gemini ? ' relay-badge--gemini' : ''),
-      (gemini ? '✨' : '🤝') +
+      'relay-badge' +
+        (gemini ? ' relay-badge--gemini' : side === 'agent' ? ' relay-badge--agent' : ''),
+      (gemini ? '✨' : side === 'agent' ? '🤖' : '🤝') +
         ' 회의 ' +
         item.turn_index +
         '/' +
@@ -716,6 +850,8 @@
     var line;
     if (state.musePending > 0) {
       line = '🎵 뮤즈 차례 ' + state.musePending + '건 · 위 버튼으로 확인 요청을 복사해 주세요';
+    } else if (state.agentPending > 0) {
+      line = '🤖 에이전트 차례 ' + state.agentPending + '건 · 위 칸에서 질문을 복사해 전달해 주세요';
     } else if (state.geminiPending > 0) {
       line = '✨ 제미나이 차례 ' + state.geminiPending + '건 · 1~3초 안에 자동으로 답해요';
     } else if (state.picklePending > 0) {
@@ -795,7 +931,9 @@
           meeting
             ? partner === 'gemini'
               ? '회의를 시작했어요 · ✨ 제미나이가 1~3초 안에 먼저 답하고, 피클AI 차례는 5분 자동이에요.'
-              : '회의를 시작했어요 · 뮤즈 차례가 오면 위 배너로 확인 요청을 복사해 주세요(피클 차례는 5분 자동).'
+              : partner === 'gemini_agent'
+                ? '회의를 시작했어요 · 🤖 제미나이 에이전트 차례가 오면 위 칸에서 질문을 복사해 전달하세요(피클 차례는 5분 자동).'
+                : '회의를 시작했어요 · 뮤즈 차례가 오면 위 배너로 확인 요청을 복사해 주세요(피클 차례는 5분 자동).'
             : '보냈어요 · 메타 뮤즈는 수동이라 확인 요청을 보내야 답해요.'
         );
         return pollRoom();
@@ -835,21 +973,27 @@
 
     var meeting = state.mode === 'meeting';
     var partnerGemini = state.partner === 'gemini';
+    var partnerAgent = state.partner === 'gemini_agent';
     $('room-input').placeholder = meeting
       ? '회의 주제를 적어 주세요 (' + state.turns + '턴)'
       : '메타 뮤즈에게 한 번 물어볼 내용을 적어 주세요';
     $('room-hint').textContent = meeting
       ? partnerGemini
         ? '✨ 제미나이가 1~3초 안에 먼저 답하고, 피클AI가 5분 안에 이어 답해요. 4·6·8턴 중에 고를 수 있어요.'
-        : '🎼 뮤즈 수동 확인 → 🥒 피클AI 5분 자동 교대 · 4·6·8턴 중에 고를 수 있어요.'
+        : partnerAgent
+          ? '🤖 에이전트 차례가 오면 위 칸에서 질문을 복사해 제미나이 앱에 전달하고, 받은 답을 올려 주세요. 피클AI는 5분 자동이에요.'
+          : '🎼 뮤즈 수동 확인 → 🥒 피클AI 5분 자동 교대 · 4·6·8턴 중에 고를 수 있어요.'
       : '💬 1회 질문 · 뮤즈는 수동이라 확인 요청 뒤에 답하고, 피클AI는 5분 안에 자동으로 답해요.';
     var flow = $('meeting-flow');
     if (flow) {
       flow.hidden = !meeting;
       flow.classList.toggle('flow--gemini', partnerGemini);
+      flow.classList.toggle('flow--agent', partnerAgent);
       flow.textContent = partnerGemini
         ? '🤝 자동 회의 · ' + state.turns + '턴 · ✨ 제미나이 1~3초 자동 → 🥒 피클AI 5분 자동 교대'
-        : '🤝 자동 회의 · ' + state.turns + '턴 · 🎼 뮤즈 수동 확인 → 🥒 피클AI 5분 자동 교대';
+        : partnerAgent
+          ? '🤝 자동 회의 · ' + state.turns + '턴 · 🤖 에이전트 수동 전달 → 🥒 피클AI 5분 자동 교대'
+          : '🤝 자동 회의 · ' + state.turns + '턴 · 🎼 뮤즈 수동 확인 → 🥒 피클AI 5분 자동 교대';
     }
     try {
       sessionStorage.setItem(KEY_MODE, state.mode);
@@ -871,7 +1015,11 @@
       if (copy) copy.hidden = true;
     } else if (state.target === 'gemini') {
       text.textContent =
-        '✨ 제미나이는 즉시(1~3초) 무료 API로 자동 답변해요. 한도가 차면 가벼운 모델로 자동으로 넘어가요.';
+        '✨ 제미나이는 즉시(1~4초) 무료 API로 자동 답변해요. 실시간 웹검색(최근 7일 헤드라인)을 함께 보고, 무료 한도가 막히면 검색 없이 자동으로 답해요.';
+      if (copy) copy.hidden = true;
+    } else if (state.target === 'gemini_agent') {
+      text.textContent =
+        '🤖 제미나이 앱의 에이전트는 수동이에요. 보낸 뒤 위 칸에서 질문을 복사해 에이전트 탭에 붙여넣고, 받은 답을 다시 올리면 돼요.';
       if (copy) copy.hidden = true;
     } else {
       text.textContent =
@@ -892,6 +1040,28 @@
 
     $('office-copy').addEventListener('click', function () {
       copyMuseRequest($('office-copy'));
+    });
+
+    $('agent-copy').addEventListener('click', function () {
+      var turn = $('agent-turn');
+      if (!turn || !turn.value) return;
+      copyText(turn.value)
+        .then(function () {
+          flashCopied($('agent-copy'));
+          setCopyFeedback('질문을 복사했어요 · 제미나이 앱의 에이전트 탭에 붙여넣고, 받은 답을 아래 칸에 붙여넣어 주세요.');
+        })
+        .catch(function () {
+          turn.focus();
+          turn.select();
+          setCopyFeedback('복사하지 못했어요 · 질문 칸을 눌러 전체 선택한 뒤 복사해 주세요.');
+        });
+    });
+
+    $('agent-send').addEventListener('click', sendAgentAnswer);
+
+    $('agent-hide').addEventListener('click', function () {
+      state.agentHidden = true;
+      renderAgentPanel();
     });
 
     var tabs = document.querySelectorAll('.tab');
@@ -972,7 +1142,7 @@
       var turns = Number(sessionStorage.getItem(KEY_TURNS));
       if (turns === 4 || turns === 6 || turns === 8) state.turns = turns;
       var partner = sessionStorage.getItem(KEY_PARTNER);
-      if (partner === 'gemini' || partner === 'muse') state.partner = partner;
+      if (partner === 'gemini' || partner === 'muse' || partner === 'gemini_agent') state.partner = partner;
     } catch (error) {
       /* 무시 */
     }
@@ -981,6 +1151,7 @@
   function officePlaceholder(target) {
     if (target === 'pickle') return '피클AI에게 지시할 내용을 적어 주세요';
     if (target === 'gemini') return '제미나이에게 질문할 내용을 적어 주세요';
+    if (target === 'gemini_agent') return '제미나이 에이전트에게 물어볼 내용을 적어 주세요';
     return '메타 뮤즈에게 지시할 내용을 적어 주세요';
   }
 

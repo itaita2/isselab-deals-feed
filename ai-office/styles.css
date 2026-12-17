@@ -10,6 +10,9 @@
   --sky: #d9f0ff;
   --sky-ink: #0b4a6b;
   --sky-strong: #38a0e6;
+  --agent: #dff3f8;
+  --agent-ink: #0d5468;
+  --agent-strong: #1f7a9c;
   --bg: #f5f6f8;
   --card: #ffffff;
   --ink: #191f28;
@@ -374,6 +377,16 @@ code {
   display: flex;
 }
 
+.partner-picker {
+  flex-wrap: wrap;
+}
+
+@media (max-width: 560px) {
+  .partner-picker .seg {
+    flex: 1 1 100%;
+  }
+}
+
 .partner-picker .seg {
   white-space: normal;
   word-break: keep-all;
@@ -421,6 +434,82 @@ code {
   display: flex;
   gap: 6px;
   flex: 0 0 auto;
+}
+
+/* ---------------------------------------------- 🤖 제미나이 에이전트 차례 */
+.agent-panel {
+  margin: 10px 16px 0;
+  padding: 12px 13px;
+  border: 1px solid #bfe3ec;
+  border-radius: 14px;
+  background: var(--agent);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.agent-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  color: var(--agent-ink);
+  font-size: 13.5px;
+}
+
+.agent-head strong {
+  font-weight: 800;
+}
+
+.agent-head span {
+  font-weight: 700;
+  margin-left: 4px;
+}
+
+.ghost--tiny {
+  padding: 4px 10px;
+  font-size: 11.5px;
+}
+
+.agent-turn {
+  width: 100%;
+  border: 1px dashed #9dd3e0;
+  background: #ffffff;
+  color: var(--ink);
+  border-radius: 10px;
+  padding: 9px 10px;
+  font-family: inherit;
+  font-size: 12px;
+  line-height: 1.5;
+  min-height: 84px;
+  max-height: 160px;
+  resize: vertical;
+}
+
+.agent-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+#agent-answer {
+  width: 100%;
+  border: 1px solid var(--line);
+  background: #ffffff;
+  color: var(--ink);
+  border-radius: 12px;
+  padding: 10px 11px;
+  font-family: inherit;
+  font-size: 13.5px;
+  min-height: 70px;
+  resize: vertical;
+}
+
+#agent-send {
+  align-self: flex-start;
+  background: var(--agent-strong);
+  color: #ffffff;
 }
 
 /* ------------------------------------------------------------ segmented */
@@ -629,6 +718,7 @@ textarea:focus {
 
 .msg--pickle,
 .msg--gemini,
+.msg--agent,
 .msg--muse {
   align-self: flex-start;
   align-items: flex-start;
@@ -675,6 +765,11 @@ textarea:focus {
   color: var(--sky-ink);
 }
 
+.msg--agent .avatar {
+  background: var(--agent);
+  color: var(--agent-ink);
+}
+
 .name {
   font-weight: 700;
   color: #333d4b;
@@ -714,6 +809,19 @@ textarea:focus {
   box-shadow: 0 1px 1px rgba(56, 160, 230, 0.18);
 }
 
+.msg--agent .bubble {
+  background: var(--agent);
+  color: var(--agent-ink);
+  border-top-left-radius: 6px;
+  box-shadow: 0 1px 1px rgba(31, 122, 156, 0.18);
+}
+
+.bubble-note {
+  font-size: 10.5px;
+  color: #0d5468;
+  opacity: 0.85;
+}
+
 .meta {
   font-size: 10.5px;
   color: #9aa3ad;
@@ -735,6 +843,17 @@ textarea:focus {
   background: #e3f3ff;
   color: var(--sky-ink);
   box-shadow: inset 0 0 0 1px #bfe3fa;
+}
+
+.relay-badge--agent {
+  background: var(--agent);
+  color: var(--agent-ink);
+  box-shadow: inset 0 0 0 1px #bfe3ec;
+}
+
+.flow--agent {
+  background: var(--agent);
+  color: var(--agent-ink);
 }
 
 /* ---------------------------------------------------------------- status */

@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#FEE500" />
     <meta name="robots" content="noindex, nofollow" />
-    <title>AI 비서실 · 피클 + 제미나이 + 메타 뮤즈</title>
+    <title>AI 비서실 · 피클 + 제미나이 + 에이전트 + 메타 뮤즈</title>
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
@@ -31,7 +31,7 @@
         <div class="login card">
           <div class="login-mark">🏢</div>
           <h1>AI 비서실</h1>
-          <p class="muted">피클과 제미나이, 메타 뮤즈가 함께 일하는 방입니다.<br />허용된 Google 계정으로 들어와 주세요.</p>
+          <p class="muted">피클과 제미나이, 🤖 제미나이 에이전트, 메타 뮤즈가 함께 일하는 방입니다.<br />허용된 Google 계정으로 들어와 주세요.</p>
           <div id="gsi-button" class="gsi"></div>
           <p id="login-note" class="note" hidden></p>
         </div>
@@ -66,16 +66,37 @@
         </button>
         <p id="copy-feedback" class="copy-feedback" hidden></p>
 
+        <!-- 🤖 제미나이 에이전트 차례 (탭 공통) -->
+        <section id="agent-panel" class="agent-panel" hidden>
+          <div class="agent-head">
+            <strong>🤖 제미나이 에이전트 차례<span id="agent-count"></span></strong>
+            <button id="agent-hide" class="ghost ghost--tiny" type="button">접기</button>
+          </div>
+          <p class="muted small">
+            아래 질문을 복사해 제미나이 앱의 <b>에이전트</b> 탭에 붙여넣고, 거기서 받은 답을 아래 칸에 붙여넣어 올려 주세요.
+            올리면 회의의 다음 턴(피클)이 이어집니다.
+          </p>
+          <textarea id="agent-turn" class="agent-turn" rows="4" readonly></textarea>
+          <div class="agent-row">
+            <button id="agent-copy" class="copy-btn copy-btn--inline" type="button">📋 질문 복사</button>
+            <span id="agent-turn-meta" class="muted tiny"></span>
+          </div>
+          <textarea id="agent-answer" rows="3" placeholder="제미나이 에이전트의 답을 여기에 붙여넣으세요"></textarea>
+          <button id="agent-send" class="send" type="button">에이전트 답 올리기</button>
+          <p id="agent-note" class="note" hidden></p>
+        </section>
+
         <!-- 탭 1 · 비서실 지시 -->
         <section id="tab-office" class="tab-panel" role="tabpanel">
           <div class="panel-head">
             <h2>비서실 지시</h2>
-            <p class="muted small">제미나이는 즉시(1~3초) 무료 API로 자동 답변해요. 피클AI는 5분마다 자동 확인, 메타 뮤즈는 기본 수동이에요.</p>
+            <p class="muted small">제미나이는 즉시(1~4초) 무료 API로 답하고 최근 웹 헤드라인을 함께 봐요. 피클AI는 5분 자동, 🤖 에이전트와 메타 뮤즈는 수동이에요.</p>
           </div>
 
           <div class="segmented segmented--three" id="target-picker" role="group" aria-label="지시 대상">
             <button class="seg" type="button" data-target="pickle">🥒 피클AI</button>
             <button class="seg" type="button" data-target="gemini">✨ 제미나이</button>
+            <button class="seg" type="button" data-target="gemini_agent">🤖 에이전트</button>
             <button class="seg is-active" type="button" data-target="muse">🎼 메타 뮤즈</button>
           </div>
 
@@ -103,7 +124,7 @@
           <div class="panel-head panel-head--row">
             <div>
               <h2>에이전트 채팅방</h2>
-              <p class="muted small">화면을 켜 둔 동안 28초마다 새 답을 불러와요.</p>
+              <p class="muted small">화면을 켜 둔 동안 28초마다 새 답을 불러와요. 제미나이 답에는 🌐 웹 근거 표시가 붙어요.</p>
             </div>
             <div class="room-tools">
               <button id="room-clear" class="ghost" type="button">정리</button>
@@ -128,6 +149,7 @@
             </div>
             <div class="segmented segmented--compact partner-picker" id="partner-picker" role="group" aria-label="회의 파트너" hidden>
               <button class="seg is-active" type="button" data-partner="gemini">✨ 제미나이 ↔ 피클 <span class="partner-mode">(완전 자동)</span></button>
+              <button class="seg" type="button" data-partner="gemini_agent">🤖 에이전트 ↔ 피클 <span class="partner-mode">(에이전트 수동)</span></button>
               <button class="seg" type="button" data-partner="muse">🎼 뮤즈 ↔ 피클 <span class="partner-mode">(뮤즈 수동)</span></button>
             </div>
             <p id="meeting-flow" class="flow flow--gemini tiny" hidden>🤝 자동 회의 · 4턴 · ✨ 제미나이 1~3초 자동 → 🥒 피클AI 5분 자동 교대</p>
