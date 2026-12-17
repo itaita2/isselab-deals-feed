@@ -1,15 +1,19 @@
 name: update-trends
 
 # 실시간 급상승 TOP 10 피드 자동 갱신
-#  - 매시 5분(UTC 기준 정각+5분 = 한국 시간 매시 5분)에 실행
+#  - 매시 4번(8·23·38·53분) 실행한다. 정시·30분 정각은 GitHub Actions 대기열이 가장 붐비는
+#    시간대라 스케줄이 밀리거나 건너뛰기 쉬워, 일부러 3~8분 어긋난 시각에 걸었다.
+#    (2026-12-17: 매시 5분 단일 스케줄이 9번 중 1번만 실행돼 12:12 이후 4시간 멈춘 사고가 있었다.)
 #  - trends/fetch_trends.py 가 Google Trends KR RSS · 네이버 자동완성 · Google Suggest ·
 #    Google News RSS(막히면 Bing News RSS) 를 모아 trends/trends.json 을 다시 쓴다.
 #  - 바뀐 파일만 trends/ 폴더 안에서 커밋·푸시한다 (다른 파일은 건드리지 않음).
+#  - 다른 자동화(특가 피드)가 같은 순간에 푸시해도 밀리지 않도록 rebase 후 최대 3회 재시도한다.
+#  - 마지막에 피드가 실제로 몇 분 전 것인지 확인해 로그에 남긴다.
 #  - 비용 0원: GitHub Actions 무료 실행 + GitHub Pages 정적 파일.
 
 on:
   schedule:
-    - cron: '5 * * * *'
+    - cron: '8,23,38,53 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -38,16 +42,44 @@ jobs:
       - name: 트렌드 수집
         run: python3 trends/fetch_trends.py
 
-      - name: trends/ 폴더만 커밋·푸시
+      - name: trends/ 폴더만 커밋·푸시 (충돌 시 재시도)
         run: |
           set -euo pipefail
           git config user.name "isselab-bot"
           git config user.email "isselab@users.noreply.github.com"
+          BRANCH="${GITHUB_REF_NAME:-main}"
           git add trends
           if git diff --cached --quiet; then
             echo "변경 없음 — 커밋 생략"
             exit 0
           fi
           git commit -m "chore(trends): 실시간 급상승 피드 자동 갱신 $(date -u +'%Y-%m-%d %H:%M') UTC"
-          git pull --rebase --autostash origin "${GITHUB_REF_NAME:-main}" || true
-          git push origin "HEAD:${GITHUB_REF_NAME:-main}"
+          for attempt in 1 2 3; do
+            echo "== 푸시 시도 ${attempt}회차 =="
+            git pull --rebase --autostash origin "$BRANCH" || echo "rebase 건너뜀(로컬이 최신일 수 있음)"
+            if git push origin "HEAD:$BRANCH"; then
+              echo "푸시 성공 (${attempt}회차)"
+              exit 0
+            fi
+            sleep 8
+          done
+          echo "푸시 3회 모두 실패 — 이 실행은 수집 결과를 남기지 못했습니다." >&2
+          exit 1
+
+      - name: 피드 신선도 확인
+        run: |
+          python3 - <<'PY'
+          import datetime as dt, json, pathlib, sys
+          doc = json.loads(pathlib.Path('trends/trends.json').read_text())
+          updated = doc.get('updated_at') or ''
+          try:
+              moment = dt.datetime.fromisoformat(updated)
+          except ValueError:
+              print(f'::error::updated_at 을 읽지 못했습니다: {updated!r}')
+              sys.exit(1)
+          now = dt.datetime.now(moment.tzinfo)
+          age = int((now - moment).total_seconds() // 60)
+          print(f"최신 피드: {updated} ({age}분 전) · 키워드 {len(doc.get('realtime', []))}개")
+          if age > 60:
+              print(f'::warning::피드가 {age}분 전 상태입니다 — 수집이 밀렸을 수 있어요')
+          PY
