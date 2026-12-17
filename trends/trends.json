@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-17",
- "updated_at": "2026-12-17T21:12:18+09:00",
- "updated_at_unix": 1797509538,
+ "updated_at": "2026-12-17T21:41:49+09:00",
+ "updated_at_unix": 1797511309,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 6,
+   "ok": 7,
    "total": 10
   },
   "google_suggest": {
@@ -23,30 +23,462 @@
   },
   "google_news_rss": {
    "ok": 9,
-   "total": 500,
+   "total": 471,
    "http": 200
   },
   "bing_news_rss": {
    "ok": 1,
-   "total": 12,
+   "total": 4,
    "http": 200
   },
-  "news_provider_last": "bing_news",
+  "news_provider_last": "google_news",
   "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-17T21:12:18+09:00"
+  "fetched_at": "2026-12-17T21:41:49+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "교통망",
+   "keyword": "대한민국 국세청",
    "prev_rank": null,
    "rank_change": "NEW",
    "traffic": "200+",
-   "heat_score": 84,
-   "news_count": 90,
+   "heat_score": 78,
+   "news_count": 20,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"창업부터 광역교통망까지… 충북 미래 성장판 키운다\" — 충청도민일보 등 90건이 함께 보도됐어요.",
+   "summary": "\"세수 700억서 365조원으로…국세청, 개청 60주년 맞이 ‘국세청 60년사’…\" — 세정일보 등 20건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "과세",
+     "from": "news"
+    },
+    {
+     "label": "추가이자",
+     "from": "news"
+    },
+    {
+     "label": "예치금",
+     "from": "news"
+    },
+    {
+     "label": "농협",
+     "from": "news"
+    },
+    {
+     "label": "대한민국 국세청장",
+     "from": "suggest"
+    },
+    {
+     "label": "대한민국 국세청 근로장려금",
+     "from": "suggest"
+    },
+    {
+     "label": "대한민국 국세청 홈택스",
+     "from": "suggest"
+    },
+    {
+     "label": "대한민국 국세청 차장",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "세수 700억서 365조원으로…국세청, 개청 60주년 맞이 ‘국세청 60년사’ 발간",
+     "source": "세정일보",
+     "published_at": "2026-12-17T16:39:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RbXNIZTZKT1pkTHkzT0F4eDdLb0dNNXlCM2hPZmlzeGJCbmtGcVFKcVJzTFJPVkpMQjM5NTREQWEzYVlqN3ZKOUluNVBmSlVvTjI3Wm1BVTN4MWh6aUR4YnhyZ2RaZGxObWwwZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "국세청, 오늘 근로장려금 110만가구에 지급…가구당 평균 49만원",
+     "source": "매일경제",
+     "published_at": "2026-12-17T13:29:13+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1HSmJJRVFkZWpLNUFIcFM3TDMyVzg5QnBteGR4ckd1bk95LVYxcjdWMVhsT3p0QVRRVzBkOXBBQ2ZsbVc4NXhVa2hwWWxhdDYyS1lPVw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "연말정산, 달라진 세제 혜택 꼼꼼히 챙겨야…놓친 공제도 확인",
+     "source": "한국금융신문",
+     "published_at": "2026-12-17T08:33:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9yWTBLTXBsWVNHb1UyY3VHWGN6QndyS0xlb0hUUkltMDJMR2c4Vl9uQy1yc1ExMTVjOG5yY0V2RE83ejBGRUNJTzlVVkUzem51RWNkX0FETjNYUUZZMW8tcm85aHRxSGdRb3ZEZWhwcDdCVDRCLVAzdlo5Njc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "국세청, 모범납세자에 이런 혜택줍니다…조사유예하고, 정기조사 시기도 선택할 수 있게",
+     "source": "한국세정신문",
+     "published_at": "2026-12-17T00:26:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IUHF6ZzcwSGpRcVFjWTlKaXYzWGJRcTBzSjRBMGEwV2Q3RVFzbW04OHZIeDl1aFBCZmhya1hIY1RMVVluRnl0c0NhZVJ4X2pvM0J1TlBRNGM4UklqT2xuYldDTnJ6dnZKQnYwUg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "초2 피아노 학원비도 공제될까?…올해 달라진 연말정산 혜택",
+     "source": "대한민국 정책브리핑",
+     "published_at": "2026-12-16T19:26:09+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45VFp2Y1RjTlJ5UTV1STROVlVNcXVEeDVqVGUzal9KdFdGcmVUVVdpU3d1OWdCQkdjeVNmaXBxMlhoMVVzZ1o1VUNvb000N3Q5UEpkUU9nTTRYRm83Q1FoWXJROWtBV1JYNXFZZw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-17T20:30:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "추재현",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 65,
+   "news_count": 4,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"트레이드 2회→6년 만의 친정팀 복귀→커리어하이에 결혼까지! 키움 추재현, 6…\" — 머니투데이 등 4건이 함께 보도됐어요.",
+   "related_naver": [
+    "추재현 연봉",
+    "추재현 나무위키"
+   ],
+   "related_topics": [
+    {
+     "label": "6년",
+     "from": "news"
+    },
+    {
+     "label": "키움",
+     "from": "news"
+    },
+    {
+     "label": "열애",
+     "from": "news"
+    },
+    {
+     "label": "좋은",
+     "from": "news"
+    },
+    {
+     "label": "추재현 트레이드",
+     "from": "suggest"
+    },
+    {
+     "label": "추재현 키움",
+     "from": "suggest"
+    },
+    {
+     "label": "추재현 응원가",
+     "from": "suggest"
+    },
+    {
+     "label": "추재현 결혼",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "트레이드 2회→6년 만의 친정팀 복귀→커리어하이에 결혼까지! 키움 추재현, 6년 열애 결실 \"히어로즈 돌아온 후 좋은 일 많이 생겨요\"",
+     "source": "머니투데이",
+     "published_at": "2026-12-17T21:10:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCWGl1ejNXSEdQQlktdWx5dUF5QTJXbFAwdHR0amItZkNyLTUyYmRNUE15cnRzSko3bVpKSzFnSEI1djFKcy1iZnFKM0Q0SlFGYm5laGh4N1Rlanp1NElrOVZ2anJ5RTFNUHfSAW9BVV95cUxQc3RiVThSQ0x3aU1BMzIyY3R5WUw0M0xtZlkyOWZrOHpxbjdGWFZjS1MxSk1DQVF6dTlUNmNVWDRjRmhGY2ttRXZzS0VVdHlZTjBSZlRobjJGZnROTUxDQW90ajJlYW5XOXNVYkFuX2s?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘키움→롯데→두산→키움’ 친정팀 돌아오니 경사 생겼다…추재현, 6년 열애 끝 결혼",
+     "source": "OSEN",
+     "published_at": "2026-12-17T15:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mTVRWeHI2di1aSXRuaXFQZ2FLR2VCNkNpT1VZMGFIT045MjYwTWtpWHU4QXpXWC1PTTI2SjBmM2t6VzV2MEc0NjFPVkVPOXFBUVdqTQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "키움 추재현, 19일 결혼…6년 열애 결실",
+     "source": "노컷뉴스",
+     "published_at": "2026-12-17T15:24:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UNGJTcGs3ODVOWEJJMTd2UlFNNjFVZ0d6akNZTy1PUE9wNnlaVEQ5UENfQzBqV08zVmQ2SEFVWDYzREk4WGl0SkppSEhsY0ZhWFVtS250Yi1RWG9pdVBLWThqOUU?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'축하합니다!' 키움 추재현, 6년 열애 끝 결혼한다! \"히어로즈 돌아온 후 좋은 일 많이 생겨…내년 더 좋은 모습 보여드릴 것\"",
+     "source": "스포탈코리아",
+     "published_at": "2026-12-17T15:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMHE2SnJGSXNuOTVtQkVQV3BZanhLaVNWY0hzRUYyODNrUXl5VDRpVjA5U3lzd0o1YW9mNE9IQVBZd2FuRS1taUMyUlRuZ2ZGd3hwUFh3cjFENmZCaFR3dTZUb2RXNmhycGIxMk5sLTZYWEpiSzdXU2VFLXU1MkZ4MjBB?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-17T20:30:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "어린이",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "2000+",
+   "heat_score": 94,
+   "news_count": 100,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"파주시 어린이·사회복지급식관리지원센터, 2027년 달라지는 장기요양기관 급식관…\" — 더코리아 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "어린이대공원",
+    "어린이 뮤지컬",
+    "서울어린이대공원",
+    "어린이집",
+    "어린이박물관",
+    "어린이 공연",
+    "인천어린이과학관",
+    "어린이치과"
+   ],
+   "related_topics": [
+    {
+     "label": "개관",
+     "from": "news"
+    },
+    {
+     "label": "운영",
+     "from": "news"
+    },
+    {
+     "label": "29일",
+     "from": "news"
+    },
+    {
+     "label": "안심",
+     "from": "news"
+    },
+    {
+     "label": "어린이집안전공제회",
+     "from": "suggest"
+    },
+    {
+     "label": "어린이동아",
+     "from": "suggest"
+    },
+    {
+     "label": "어린이집",
+     "from": "suggest"
+    },
+    {
+     "label": "어린이놀이시설 안전관리시스템",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "파주시 어린이·사회복지급식관리지원센터, 2027년 달라지는 장기요양기관 급식관리 기준 설명회 개최",
+     "source": "더코리아",
+     "published_at": "2026-12-17T21:32:09+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jTUM4QmtlVXRVbnRTZzVvR2MxYV9FNElmNF9WWWR1bEl4NGhvNHJwNnU1V3M4dHRMN2FsR0c5aXdRamdBc0k4aEdZbw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "군포시 산본도서관, ‘어린이 불조심 포스터’ 수상작 전시 > 뉴스",
+     "source": "더코리아",
+     "published_at": "2026-12-17T20:35:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44cVBqTlpOVWRWdzVNS3ljcGVSSjM1Q0J0WkdXd3ZlX0htbzZramJJWXhwbmtuRkFzOG42bjJ2MU5JQXRvRUY1eVpkSQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "작은교회 어린이·청소년 중독예방캠프 열린다",
+     "source": "뉴스앤넷",
+     "published_at": "2026-12-17T19:41:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GNzdnSy1UYV9ka05iWUJCU0g0dDA0OU9ESE1UcS1TcEFuMl9Oc2VsNVJBckY0RnVUeWo0cXpiR1d2YlpOQkZJaTVhQnZNdmF3SzN4R1NDbTBZVzNVZWxVcm9iN3doSVhETFE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "인천광역시교육청중앙도서관, 성탄절 전날 어린이 대상 깜짝 선물 독서 행사 운영",
+     "source": "일간투데이",
+     "published_at": "2026-12-17T19:28:35+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LY3o0cnNxNWJOZGp6SFZ4VVNEcFBLS0xCMzh1aXh5Q1BtNkQyUmhrQ2VSMFUxbS1EY1JSYjlEWlA3aUtJWjBPNW5obUNQOGE3RFRtUm1MbEQ1Wjlwb3dYS0xFb3NtbmxuMXQ0?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "부산 어린이 안심 승하차구역 확대",
+     "source": "국제신문",
+     "published_at": "2026-12-17T19:14:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNemp0Y0psVDR0dVdtam4xVk9EWTJFdXp4TWQwQjY5aFNQem5TU0E4Y3VTQk5lTkRJblZXNXExM2tTR1dQLWtFeXpBZzRVaFhlbjJGSXI1V2hLaTV6MWtLTTdoVHRjQ3duV2U1MW1ZdmRlNVVKbEl6OEdOWV90Vkprbkx5YXJ5Skt4Qk10WWN3?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-17T20:20:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "나 혼자 산다",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 75,
+   "news_count": 54,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"구성환, 알고보니 1일 2팩+요거트..습기 찬 욕실서 포착된 배우 모드 ('나…\" — 조선일보 등 54건이 함께 보도됐어요.",
+   "related_naver": [
+    "나 혼자 산다 편성표",
+    "나 혼자 산다 편성정보",
+    "나 혼자 산다 677회",
+    "나 혼자 산다 655",
+    "나 혼자 산다 675회",
+    "나 혼자 산다 676회",
+    "나 혼자 산다 과일산도",
+    "나 혼자 산다 회차정보"
+   ],
+   "related_topics": [
+    {
+     "label": "김민",
+     "from": "news"
+    },
+    {
+     "label": "나혼산",
+     "from": "news"
+    },
+    {
+     "label": "기안84",
+     "from": "news"
+    },
+    {
+     "label": "구성환",
+     "from": "news"
+    },
+    {
+     "label": "나 혼자 산다 다시보기",
+     "from": "suggest"
+    },
+    {
+     "label": "나 혼자 산다 출연진",
+     "from": "suggest"
+    },
+    {
+     "label": "나 혼자 산다 김민",
+     "from": "suggest"
+    },
+    {
+     "label": "나 혼자 산다 회차",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "구성환, 알고보니 1일 2팩+요거트..습기 찬 욕실서 포착된 배우 모드 ('나혼산')",
+     "source": "조선일보",
+     "published_at": "2026-12-17T17:50:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbUE0QWd5dTlQSklvRGNKRHItVEtIU2ozZGRQeUVrRXk2NGViMGVOMjQ2d1BFUjhQSXlIUkJXbWIzTmJZRlVibURMTGVONk8zaHhRYzRYWEVtbmNSSjZFek9ESXJNTVBsV1g3djZQdEpJS2NqUXB4VkoyREhWTXo0dVVEZmdLTnVzZXB1Z1NVUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "구성환, 알고보니 1일 2팩+요거트..습기 찬 욕실서 포착된 배우 모드 ('나혼산')",
+     "source": "OSEN",
+     "published_at": "2026-12-17T17:48:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90RUYwN3ExeEdEc1hRSkhNUFh5UXBYcTRvSl9jOHNkem5POFVrVENHMXlYc3duNVdqYTJZWDNSTWdPNkFBNDU2Z2pNVVd6N2JZQXdlQg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "MBC가 발굴한 김민, KBS서 코인 떡상‥동두천 자연인 콘셉트로 단독 예능",
+     "source": "뉴스엔",
+     "published_at": "2026-12-17T15:50:30+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VTDNydkg3dVh3VWpRNy1TOEZtUjhQS2NrUm5NcDY5dEt2cWdkNjV2bWdubUNCY0hGZHVNcDB5QVFuTGNBUFhyVnJvX2oxVExReUluYlA2cjhfWk5Cc3JCRWRsNUlBV3Iz?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "구성환, 영화 촬영 앞두고 자기 관리 돌입…1일 2팩에 건강 식단까지",
+     "source": "Queen 이코노미퀸",
+     "published_at": "2026-12-17T15:17:30+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MbjY4RlVqZVRrX3YyN0VXbGlvdmNUbW1QQkRZSEJMMXJiU3k0TG9odmVxUnB6bl9UVlo1OWZfWVlabDN3d2M2bi02cTM4MjJXTVh2N0tXVjlhUHNVdjVlaE1FMXpnZlFY?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "MBC ‘나혼산’ 구성환, 고흥 촬영지 욕실에서 아침 먹은 이유",
+     "source": "뉴스인스타",
+     "published_at": "2026-12-17T15:14:25+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15V2wxaWVrU2pVcERuYXVaOFhBODFvclJwcHNrV3F5WHd1NGd0VEx6R29RV29tVlY4Sk9udzh4bVVpZTNHUjVPSFVUSV9ucE4wVWU3RzNLMjVrVlpuMEIzaGFYRQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-17T20:20:00+09:00"
+  },
+  {
+   "rank": 5,
+   "keyword": "sxmb",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 56,
+   "news_count": 4,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"XSMB 16/12- Kết quả xổ số miền Bắc hôm nay…\" — Thể Thao Văn Hóa 등 4건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "XSMB",
+     "from": "news"
+    },
+    {
+     "label": "mi",
+     "from": "news"
+    },
+    {
+     "label": "nay",
+     "from": "news"
+    },
+    {
+     "label": "qu",
+     "from": "news"
+    },
+    {
+     "label": "sxmb th2",
+     "from": "suggest"
+    },
+    {
+     "label": "sxmb thu7",
+     "from": "suggest"
+    },
+    {
+     "label": "sxmb_moni",
+     "from": "suggest"
+    },
+    {
+     "label": "sxmb30ngay",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "XSMB 16/12- Kết quả xổ số miền Bắc hôm nay 16/12/2026",
+     "source": "Thể Thao Văn Hóa",
+     "published_at": "2026-12-17T01:28:00+09:00",
+     "url": "https://thethaovanhoa.vn/xsmb-16-12-ket-qua-xo-so-mien-bac-hom-nay-16-12-2026-truc-tiep-xo-so-hom-nay-ngay-16-thang-12-20261216074336235.htm",
+     "provider": "bing_news"
+    },
+    {
+     "title": "XSMB 17/12, Trực tiếp xổ số miền Bắc thứ 5 ngày 17/12/2026",
+     "source": "Đài tiếng nói Nhân dân Thành phố Hồ Chí Minh",
+     "published_at": "2026-12-17T00:57:00+09:00",
+     "url": "https://voh.com.vn/xsmb-17-12-truc-tiep-xo-so-mien-bac-thu-5-ngay-17-12-2026-686865.html",
+     "provider": "bing_news"
+    },
+    {
+     "title": "XSMB 15/12- Kết quả xổ số miền Bắc hôm nay 15/12/2026",
+     "source": "Thể Thao Văn Hóa",
+     "published_at": "2026-12-16T16:58:00+09:00",
+     "url": "https://thethaovanhoa.vn/xsmb-15-12-ket-qua-xo-so-mien-bac-hom-nay-15-12-2026-truc-tiep-xo-so-hom-nay-ngay-15-thang-12-20261215094853996.htm",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Indian Railways to Prioritize Facilities for Poor and Middle Class",
+     "source": "Asianet Newsable",
+     "published_at": "2026-12-12T12:00:00+09:00",
+     "url": "https://newsable.asianetnews.com/india/indian-railways-to-prioritize-facilities-for-poor-and-middle-class-articleshow-sxmb4yg",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-17T20:20:00+09:00"
+  },
+  {
+   "rank": 6,
+   "keyword": "교통망",
+   "prev_rank": 1,
+   "rank_change": "▼5",
+   "traffic": "200+",
+   "heat_score": 72,
+   "news_count": 90,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"태백시, 미래산업 교통망 확충 사활\" — G1방송 등 90건이 함께 보도됐어요.",
    "related_naver": [
     "교통 마이너 갤러리",
     "교통마이너",
@@ -87,11 +519,18 @@
      "from": "suggest"
     },
     {
-     "label": "교통망 gis db",
+     "label": "교통망도",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "태백시, 미래산업 교통망 확충 사활",
+     "source": "G1방송",
+     "published_at": "2026-12-17T21:33:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tXzZWRnVELTI5Rm5pMWZtLUJTdEhQMXk2dm1OZzh4NVhOOG9pMHhsZlRkQ0NXdmpCdFZJSE55aW95c2VxbW9VSzBxWWVZb3pMQVMwck1DRHpJTWVzRnNTSlNoZko?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "창업부터 광역교통망까지… 충북 미래 성장판 키운다",
      "source": "충청도민일보",
@@ -119,28 +558,21 @@
      "published_at": "2026-12-17T17:41:15+09:00",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zTk5iZVVkbFRpYjJBQmdrakM3QjlpLUNldE9HNHpFTGRiVkIyZGVsYkpsSy1CZWJQbHNtZW0xVXYxWWRnVGlvY1NWLWVLTGlHaWNDb2tWR3lMWUR3bldMXw?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "당진, 미래 교통망될 도로 2개 노선 국가계획 반영",
-     "source": "서울일보",
-     "published_at": "2026-12-17T17:35:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OMzJxRGtvblcyaDcxSjNMMmdlMnUwMDZXcW9GZFZzRkYtaFcyTHpNOVJueHZ5ekhjQjVuVUtLdXFsMWFsQ1NHeHVhZ3U1a0ZHNWZfUktnWEhlRGdiQmRCeHYyRXRLT0RNTEVR0gFvQVVfeXFMTTExYk0yQTRpQ3VVTmNOZTRZckhQVTNDdUdzbFJxM18tTG5RaURHRXJqTUotZVFKZVpDZHUxWHdfcHJqSXFpTmNtUVhOVDJ2ZVczZDE0WmN6S1owaFpHVUlUcE9lcGhveDNKbTQtQk9B?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-17T19:50:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 7,
    "keyword": "한파",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "▼5",
    "traffic": "500+",
-   "heat_score": 86,
-   "news_count": 99,
-   "news_new_1h": 0,
+   "heat_score": 75,
+   "news_count": 100,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"계양구 작전2동 자율방재단, 겨울철 한파 쉼터 점검\" — 일간투데이 등 99건이 함께 보도됐어요.",
+   "summary": "\"[백화점산책 ]롯데백화점 대전점, ‘한파 대비 침구 특가전’\" — 금강일보 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "한파 뜻",
     "한판집",
@@ -187,6 +619,13 @@
    ],
    "articles": [
     {
+     "title": "[백화점산책 ]롯데백화점 대전점, ‘한파 대비 침구 특가전’",
+     "source": "금강일보",
+     "published_at": "2026-12-17T20:53:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vcHlsNm1CeHNaMmV1c0FLU1hQb2FMYUJ1b3NDMnFTUHhrcXhrc3Bxc0p0QTU3R2lqWEh0YWxXS1g2X244WnVSWGFGTEJtenpTRDZHd19hXy1zM3lvSGRSN0VsLXE5NTdjdWc?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "계양구 작전2동 자율방재단, 겨울철 한파 쉼터 점검",
      "source": "일간투데이",
      "published_at": "2026-12-17T19:45:14+09:00",
@@ -213,28 +652,21 @@
      "published_at": "2026-12-17T19:24:52+09:00",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tay1DN283S0daNjFQeGdZdzljQzNVVy1KX1pqRlRLMmtzbmpvR0dNZ3k3ZWFUa2NOc2FrZ3MxTk42UVZrNWR5MGZEWmY2NDdiREpqcFZ0NFBFUUtZQzB0M2wyQkxySWpiZjNDdElB?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "\"밤사이 얼어붙을라\"···강원 고성군, 한파 대비 수도관 동파 예방 집중 홍보",
-     "source": "이뉴스투데이",
-     "published_at": "2026-12-17T19:02:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92RjRMTXdZOXlCS1BSYkxIMFdoX1BSSEUybl9BRmt0YnY2UElrdnNlTzFpdUEtdXBJY0ljNmVqVnJiUTk0cGpnNnJZTi1DNGVNVTVSblI2LWJoYTVaYk5NVWpBR1J2YW90ZFVKeTJRbUo?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-17T19:40:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 8,
    "keyword": "두산 베어스",
-   "prev_rank": 2,
-   "rank_change": "▼1",
+   "prev_rank": 3,
+   "rank_change": "▼5",
    "traffic": "200+",
-   "heat_score": 75,
-   "news_count": 56,
-   "news_new_1h": 1,
+   "heat_score": 63,
+   "news_count": 55,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"트레이드 2회→6년 만의 친정팀 복귀→커리어하이에 결혼까지! 키움 추재현, 6…\" — 스타뉴스 등 56건이 함께 보도됐어요.",
+   "summary": "\"트레이드 2회→6년 만의 친정팀 복귀→커리어하이에 결혼까지! 키움 추재현, 6…\" — 머니투데이 등 55건이 함께 보도됐어요.",
    "related_naver": [
     "두산 베어스 갤러리",
     "두산 베어스 선수",
@@ -251,15 +683,15 @@
      "from": "news"
     },
     {
-     "label": "2년",
-     "from": "news"
-    },
-    {
      "label": "기념",
      "from": "news"
     },
     {
      "label": "골든글러브",
+     "from": "news"
+    },
+    {
+     "label": "고영섭",
      "from": "news"
     },
     {
@@ -271,20 +703,34 @@
      "from": "suggest"
     },
     {
-     "label": "두산 베어스 대 lg 트윈스",
+     "label": "두산 베어스 정수빈",
      "from": "suggest"
     },
     {
-     "label": "두산 베어스 선수 명단",
+     "label": "두산 베어스 위팬",
      "from": "suggest"
     }
    ],
    "articles": [
     {
      "title": "트레이드 2회→6년 만의 친정팀 복귀→커리어하이에 결혼까지! 키움 추재현, 6년 열애 결실 \"히어로즈 돌아온 후 좋은 일 많이 생겨요\"",
+     "source": "머니투데이",
+     "published_at": "2026-12-17T21:10:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCWGl1ejNXSEdQQlktdWx5dUF5QTJXbFAwdHR0amItZkNyLTUyYmRNUE15cnRzSko3bVpKSzFnSEI1djFKcy1iZnFKM0Q0SlFGYm5laGh4N1Rlanp1NElrOVZ2anJ5RTFNUHfSAW9BVV95cUxQc3RiVThSQ0x3aU1BMzIyY3R5WUw0M0xtZlkyOWZrOHpxbjdGWFZjS1MxSk1DQVF6dTlUNmNVWDRjRmhGY2ttRXZzS0VVdHlZTjBSZlRobjJGZnROTUxDQW90ajJlYW5XOXNVYkFuX2s?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "트레이드 2회→6년 만의 친정팀 복귀→커리어하이에 결혼까지! 키움 추재현, 6년 열애 결실 \"히어로즈 돌아온 후 좋은 일 많이 생겨요\"",
      "source": "스타뉴스",
      "published_at": "2026-12-17T21:10:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jdWJhLWNqcURsa2xwdDlnYm9xT2NfMThNX2FPcVpJX1cwb0JnbGZ0d2JqV3pEYTFLelBtLTNIUVBkeGNnbG80NmgzdVprbHVNUFlRbEtQZHRtSVc0VUxoSGl3dVl6TDBERndEbTFyQW5oYjQxRlE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "어떻게 이보다 더 잘할 수 있단 말인가...벤자민, 짐 싸야할 운명인가",
+     "source": "스포츠조선",
+     "published_at": "2026-12-17T21:07:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkVGcxdU9uSTdVYmR2WHJwd0M0R1loYjdnT0pTVGRfN1FmN3NSMG1qdDhBLTExOWkwbUhmSmFjV29laTBlUUx5TTZpbVY1aUpJcmdwemh4Wm51ZnQ3UHlvUDVjMFE1bUZGZjcyZFprQ3hjbVVGck0wblMxdFhDZw?oc=5",
      "provider": "google_news"
     },
     {
@@ -295,40 +741,26 @@
      "provider": "google_news"
     },
     {
-     "title": "NPB 1군 '0경기' 방출→韓 전반기 ERA 8.10→후반기 1.58 '극적 반등'…24세 좌완 반전 스토리, 日 현지도 주목",
-     "source": "www.xportsnews.com",
-     "published_at": "2026-12-17T18:00:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EYy00RzR4UVV3dEZWTE9VMTc2SjNDaldaeEg3VUdpcy1Va3hlQi01Q2tjRzdha0swMTVqRVRnbjdfMXU0MV9YbEpFbjVIMEhuTUNxYg?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "KBO, 2027년 비디오 판독센터 운영 대행사 공개 입찰... 잠실야구장 이전 시스템 구축 포함",
      "source": "머니투데이",
      "published_at": "2026-12-17T17:03:53+09:00",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PS05FRWhvbWRhcFZzdjZ6SC1ONUM5QVBiRHduNkxyVl9yYm9jRGRiQ0tyMTBwcmxfYjJxX3RtTEZPWEZGOVhNNG1MMDVqSzZld25hNEFTVUllclhRTWNucEtWYndlTFdmRGfSAW9BVV95cUxOMFN5WGpob2lqdkN3SEtPX1NvZ2FPRnpBR21wbEY2cHR4ME1yTUlMNkhMZlBGeDB1bTQxYU56Rjk4M1I3eld1UmRUcEFIVlZYb19kT0h2WXlGSVZkVnNiTkZrY0FtVEU3R3hQTl9lSFE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "KBO, 2027년 비디오 판독센터 운영 대행사 공개 입찰... 잠실야구장 이전 시스템 구축 포함",
-     "source": "스타뉴스",
-     "published_at": "2026-12-17T17:03:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11ZEJ2RGRrUEZGdDRXNkpjelB5cERhaXdCSzFPczdtQXlJT3VLVDRJN0VGUnVHUFVVRW9WZFlzMkRCUnN2cFZNeURRZTlEOXNTeVdaMDI3elh0TTNQSVRhWnFCWklnV0hZWW42UVRIYkFpLWJkYmc?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-17T19:20:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 9,
    "keyword": "윤석민",
-   "prev_rank": 3,
-   "rank_change": "▼1",
+   "prev_rank": 4,
+   "rank_change": "▼5",
    "traffic": "200+",
-   "heat_score": 72,
-   "news_count": 58,
+   "heat_score": 59,
+   "news_count": 46,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"류현진, '♥배지현'과 러브스토리 \"3년간 장거리 연애…비행기값 대줬다\" (라…\" — 픽콘 등 58건이 함께 보도됐어요.",
+   "summary": "\"지연과 이혼 2년 만에…\"지금처럼 사랑\" 황재균, 방송 중 `열애 들통`?[M…\" — 마이데일리 등 46건이 함께 보도됐어요.",
    "related_naver": [
     "윤석민 나무위키",
     "윤석민 장모",
@@ -345,11 +777,11 @@
      "from": "news"
     },
     {
-     "label": "류현진",
+     "label": "황재균",
      "from": "news"
     },
     {
-     "label": "황재균",
+     "label": "류현진",
      "from": "news"
     },
     {
@@ -374,13 +806,6 @@
     }
    ],
    "articles": [
-    {
-     "title": "류현진, '♥배지현'과 러브스토리 \"3년간 장거리 연애…비행기값 대줬다\" (라스)",
-     "source": "픽콘",
-     "published_at": "2026-12-17T17:20:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBiVnV5M1BCRkNPWjZ1U0ZHazNxUGp5b2JZT1ZmYVV5ZGhEaDZDZ1NPVXBRdHB0N2hrWXNQUFNvRWJ0ZjFIeEZHeS1RUlBkS3dYOGZSeno4cjlKS1NsUGkwbFNFVTV2WDRweC1fcjZWazlKdzNmVTUxRlhn?oc=5",
-     "provider": "google_news"
-    },
     {
      "title": "지연과 이혼 2년 만에…\"지금처럼 사랑\" 황재균, 방송 중 `열애 들통`?[MD이슈]",
      "source": "마이데일리",
@@ -408,17 +833,24 @@
      "published_at": "2026-12-17T12:26:48+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVZmMyNG1vWnhZVnBUTWJMb1owelBOM1Vhc0x2OGR0QWU0aVBJY1loT2xvSWtHS3BtRGhzMDNIZkRrdl9FajlBZzlPSQ?oc=5",
      "provider": "google_news"
+    },
+    {
+     "title": "MBC ‘라디오스타’ 류현진 X 윤석민 X 황재균 X 양현종, 야구도 입담도 국가대표급! 최고의 1분 윤석민, 웃픈 미국 생활…",
+     "source": "e뉴스페이퍼",
+     "published_at": "2026-12-17T12:11:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RZ3lvY2ZKemRHWFdIbHJYYzNZdTMzQ1NHbGJzUlVpX3Q2b1RJYlRQb2RMdWV1dEhJT3RaT3pHTW5HbkFRMjNKQ2pWTTQtWDU4VllVNy1Ja0pTX3ljYWhHM0gwUU5qTVRRai1pQmtuWkt3Zw?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-17T19:20:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 10,
    "keyword": "england vs south africa",
-   "prev_rank": 4,
-   "rank_change": "▼1",
-   "traffic": "100+",
-   "heat_score": 47,
+   "prev_rank": 5,
+   "rank_change": "▼5",
+   "traffic": "200+",
+   "heat_score": 38,
    "news_count": 2,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -438,15 +870,15 @@
      "from": "suggest"
     },
     {
+     "label": "england vs south africa test",
+     "from": "suggest"
+    },
+    {
      "label": "england vs south africa t20",
      "from": "suggest"
     },
     {
      "label": "england vs south africa rugby",
-     "from": "suggest"
-    },
-    {
-     "label": "england vs south africa test",
      "from": "suggest"
     }
    ],
@@ -467,405 +899,6 @@
     }
    ],
    "pub_at": "2026-12-17T19:00:00+09:00"
-  },
-  {
-   "rank": 6,
-   "keyword": "장윤정",
-   "prev_rank": 5,
-   "rank_change": "▼1",
-   "traffic": "5000+",
-   "heat_score": 83,
-   "news_count": 75,
-   "news_new_1h": 3,
-   "news_provider": "Google News",
-   "summary": "\"정신력 강한 장윤정도 무너졌다..47세 갱년기 \"내 감정기복에 어지러워\"\" — 스포츠조선 등 75건이 함께 보도됐어요.",
-   "related_naver": [
-    "장윤정엄마별세",
-    "장윤정 나무위키",
-    "장윤정 노래",
-    "장윤정 식이섬유",
-    "장윤정 콘서트",
-    "장윤정 초혼",
-    "장윤정 엄마",
-    "장윤정셋째"
-   ],
-   "related_topics": [
-    {
-     "label": "징역",
-     "from": "news"
-    },
-    {
-     "label": "10개월",
-     "from": "news"
-    },
-    {
-     "label": "모친",
-     "from": "news"
-    },
-    {
-     "label": "사기",
-     "from": "news"
-    },
-    {
-     "label": "장윤정 엄마 장례식",
-     "from": "suggest"
-    },
-    {
-     "label": "장윤정 엄마",
-     "from": "suggest"
-    },
-    {
-     "label": "장윤정 이혼",
-     "from": "suggest"
-    },
-    {
-     "label": "장윤정 노래",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "정신력 강한 장윤정도 무너졌다..47세 갱년기 \"내 감정기복에 어지러워\"",
-     "source": "스포츠조선",
-     "published_at": "2026-12-17T20:39:09+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYTR3R2JfblUzNjdoSDUwNzItOUVHckVzYzFuSGNoNTZSYTBqUVhiYjZZV2JyOTh4c2UzMXRUaG9uV05yMDBSeEUzMjNVYVJjNlhJWi1aOTZvcXN3U05SQWlEZzdWN0dwY0xEdXdkd2V4THZ6aS1pYlEtQXBvSHRzS0RSZkk?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "딸 장윤정 이름 내세워 3100만원 가로챈 모친… 2심도 징역 10개월",
-     "source": "스페셜타임스",
-     "published_at": "2026-12-17T20:38:14+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Wb3V5RTZUQmpCd01nZXJUaEpBQS1ZLWNOWlkyODdfS1pzMXdvSHdCbWZfcEhJaGZPZWJPOWFhWDF3c0ZvU1BINDZxbVBWTHdJYWpBNHlBOURHSU1udUdlRExqUUhfUXo1QnUybTdpUTF1eVE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "가수 장윤정 모친, 투자 사기 항소심도 징역 10개월",
-     "source": "시사 앤 뉴스",
-     "published_at": "2026-12-17T20:29:37+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4wNmVPS2dCQ29BbVhPSThvMXhHNV92RkFmVmtZZ3JSWnVCUW5BNjhUbC1ua0wwNEhmTWx4cHBGN1pnRGRJSFhCM1FBS1A?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "딸 이름 팔아 사기 친 장윤정 모친…항소심도 징역 10개월",
-     "source": "JTBC",
-     "published_at": "2026-12-17T20:09:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBySXhfRG1ET3Z5VWdKSnNBemVtQWZFZXo0MUs3c2JlVjFnZU5GWHQ1bk5FZE9vYnpXbUphRndJZXpWMGd3UWpBSnU4N0VvTHQwdDBJ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "장윤정, 건강검진 후 혈관 관리 한다더니 \"MSG 필요하면 넣어\"('장공장')",
-     "source": "OSEN",
-     "published_at": "2026-12-17T19:53:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OZzR3WmoxNERsalp1bG9RaW9MclpCQmN2NmFnLW10WnR5MFhpa2JjRWdpUGZQb2YxSkktUFBHTTNzLUVRMnV0MnNNaVF6ZWVkdnhqbA?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-17T18:50:00+09:00"
-  },
-  {
-   "rank": 7,
-   "keyword": "울산 현대모비스 대 원주 db",
-   "prev_rank": 6,
-   "rank_change": "▼1",
-   "traffic": "1000+",
-   "heat_score": 68,
-   "news_count": 34,
-   "news_new_1h": 11,
-   "news_provider": "Google News",
-   "summary": "\"[사진] 승리 기쁨 나누는 엘런슨과 원주 DB 선수들\" — Chosunbiz 등 34건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "베즐리",
-     "from": "news"
-    },
-    {
-     "label": "3점슛",
-     "from": "news"
-    },
-    {
-     "label": "박무빈",
-     "from": "news"
-    },
-    {
-     "label": "수비",
-     "from": "news"
-    },
-    {
-     "label": "울산 현대모비스 대 원주 db 통계",
-     "from": "suggest"
-    },
-    {
-     "label": "울산 현대모비스 대 원주 db 순위",
-     "from": "suggest"
-    },
-    {
-     "label": "울산 현대모비스 대 원주 db 경기",
-     "from": "suggest"
-    },
-    {
-     "label": "울산 현대모비스 대 원주 db 방송 채널",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "[사진] 승리 기쁨 나누는 엘런슨과 원주 DB 선수들",
-     "source": "Chosunbiz",
-     "published_at": "2026-12-17T21:02:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQkd3OXB2X1ZrTDV5Z2xzbkx1RlNhMlhwQkU1SFFuelFmUWxzMGpkQ3NVYkdZWVlpNHIwa3ZXMVU3anMyTXVTLXFjYVVIcDlnLVV0Z1RmZjhyX2dUTkh4ZmJKZjA2a1YxTWhlZW82c1VhRW8xY3VyX1ZSbks5NW1UWmpJWVAtRERl0gGcAUFVX3lxTE0wdXVlQk5pMVFva0xoZVY5aHZ5QU4xcjZoTVNqMkIzeUE2eFpBOElaUDQyS1NyTUt4NVRiOHQwRjZhVS1RV1JZdnBWRW0tcDhfWk9DcHgyMVZJb1RLWm11N2VuQ1dlVHQtNnpFNUl2SWtSRWQycFEyNzZGX3pVMG5TM05hUUJ3cGFkZkFfRTFUNTNFUWVvMkRrLUxpWA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[사진] 승리 기쁨 나누는 엘런슨과 원주 DB 선수들",
-     "source": "OSEN",
-     "published_at": "2026-12-17T21:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SaEZ0VWcwM2lleXRRbW5JeGw1V25FVjBUVWJqanVTWVhBVE9UQ2NEMTJXVWp5TTRVVjBCNTRBa0xPVTBDaTRkMzlWRUE5Q3UtdG5iSg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[사진] 이우석, 수비 들어와",
-     "source": "조선일보",
-     "published_at": "2026-12-17T20:56:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQVgyX0dfYjBQN1V3VXdheUJoeTJSekNZMWdTaG1CblZkTk5NNFdFc09Pa241TmNrVEJETGtlV3htZ0tfa2FGX1V5SGcxaGlyQzlWOEd2N1NNS2RzZ2toVHNqV01YSmUzSk1GM2JpNmVWaTRzd2JsRHdYb3dnUHZQcFpCX2VWV282?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[BK 리뷰] ‘엘런슨 결승 점퍼’ DB, 현대모비스에 역전승 … LG와 공동 5위",
-     "source": "바스켓코리아",
-     "published_at": "2026-12-17T20:54:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1KeDdTcVlzeU0ydHRVangyRzd6NEFUU3NORXlOcWJTSlk0YzhmTFhXQ0t0bDBnTFBCNUNFRFVCMU5Xdm1EdmFCZVFpWXU1Q0FoWmFIa25iTHlRZ0Q3YlRrSWJ5VXdhRUxJLTJlSHl0NjJhbHpGaWxR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[사진] 이유진, 수비할 틈이 없지",
-     "source": "조선일보",
-     "published_at": "2026-12-17T20:46:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX3dFdDJvSVE4M2NKZXBuZWVoanh4dWZIN1FvQVBudVJ6TFZiQnlvQXhqcnhwUEZRdzIzTlFrd25TUFZYTUpaenR1NXFxUFNYOTY3ellzQ3NCTEFpOVdPNHBCN0c3RWRTX0pEdEJ3ZndrbFZ1SnBoQmZoTmJjNHhKRVdyQWFtcklh?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-17T18:50:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "배두나",
-   "prev_rank": 7,
-   "rank_change": "▼1",
-   "traffic": "500+",
-   "heat_score": 67,
-   "news_count": 85,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"“배우로 한물 갔으니 시집이나 가라” 모욕 싹 뒤집고…할리우드 진출 성공한 '…\" — 위키트리 등 85건이 함께 보도됐어요.",
-   "related_naver": [
-    "배두나 류승범",
-    "배두나 나무위키",
-    "배두나 가족계획",
-    "배두나 리즈",
-    "배두나 드라마",
-    "배두나 풀무원",
-    "배두나 영화",
-    "배두나 신하균"
-   ],
-   "related_topics": [
-    {
-     "label": "유퀴즈",
-     "from": "news"
-    },
-    {
-     "label": "가족계획2",
-     "from": "news"
-    },
-    {
-     "label": "시집이나",
-     "from": "news"
-    },
-    {
-     "label": "갔으니",
-     "from": "news"
-    },
-    {
-     "label": "배두나 나이",
-     "from": "suggest"
-    },
-    {
-     "label": "배두나 결혼",
-     "from": "suggest"
-    },
-    {
-     "label": "배두나 남편",
-     "from": "suggest"
-    },
-    {
-     "label": "배두나 재산",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "“배우로 한물 갔으니 시집이나 가라” 모욕 싹 뒤집고…할리우드 진출 성공한 '톱배우'",
-     "source": "위키트리",
-     "published_at": "2026-12-17T20:50:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nVi1sSjBwem8tUEVRbHZFb2Fxd3V4WHk4eE9rRDRhS1VuejMzVUZKY2RRWmk2Nml6NFlqZWJFYUtSeVd2NUhic1ZrWHNhcnRfcE5CRmtR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "배두나, 이준혁 발언 해명…“가장 우울하게 만드는 사람”",
-     "source": "재경일보",
-     "published_at": "2026-12-17T20:18:24+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE55OGRxSm1rT3ZQenhzRGk5N2NmR1FpOXpOY3A0WE1TeHE5TGdCY2ZETTQyRjUyVjZQWnh0T1o4bjNwbEdlRTlsSy1qVQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "배두나 출연 유 퀴즈 373회 최고 시청률 6.3% 기록",
-     "source": "재경일보",
-     "published_at": "2026-12-17T19:53:10+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0bGlmRnF0TnNaY0tvMElTRk1WUUR6MlNjbzM0aGw3VmVySHlNR3VVckNPZ0VYZ3VpNjFvanVCWWdqU2RBY1JSNVZtOA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "배두나 '유퀴즈' 출연…할리우드 진출 비화 공개",
-     "source": "재경일보",
-     "published_at": "2026-12-17T19:52:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xRWhnUGNydEpzVk5HN0tRVE4za19hUW55TzR2X1pUOGpvczM2cTZReWhlUHI1UWVvLUh3WVVNMTVQSF9DSTNCaTB0UQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "배두나, '가족계획2' 조민수와 강렬한 모녀 대립",
-     "source": "톱스타뉴스",
-     "published_at": "2026-12-17T19:06:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnVUpUYzJuMWZpWFVwQVZlV0dMaDR2SjlMQVZSNU80Vmk3RFRSMU4tcDNSaXl4QUtlR0tLRGhVcGNHWUtmOXk3T2VydG9ucU9IaVgwQzFMSndYZm1aWVpaOWZXbnFmcldrRUkyZDk1ZERrZw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-17T18:20:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "india national cricket team vs sri lanka national cricket team",
-   "prev_rank": 8,
-   "rank_change": "▼1",
-   "traffic": "100+",
-   "heat_score": 32,
-   "news_count": 1,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"Afghanistan vs Bangladesh in UAE, 2026 sche…\" — Cricbuzz 보도로 순위에 올랐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "india national cricket team vs sri lanka national cricket team match scorecard",
-     "from": "suggest"
-    },
-    {
-     "label": "india national cricket team vs sri lanka national cricket team standings",
-     "from": "suggest"
-    },
-    {
-     "label": "india national cricket team vs sri lanka national cricket team matches",
-     "from": "suggest"
-    },
-    {
-     "label": "india national cricket team vs sri lanka national cricket team highlights",
-     "from": "suggest"
-    },
-    {
-     "label": "india national cricket team vs sri lanka national cricket team match scorecard highlights",
-     "from": "suggest"
-    },
-    {
-     "label": "india national cricket team vs sri lanka national cricket team match scorecard live",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "Afghanistan vs Bangladesh in UAE, 2026 schedule, live scores and results",
-     "source": "Cricbuzz",
-     "published_at": "2026-12-17T10:47:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRWpzQjhHRUNXSEFmd01lR2l0eEJlWWx6U21ERDlJUzNyb0RLMGpGcWgzTzFqSVZ3dENZVVhrM29LYjVwYUpvMFVKRTNDQnVBQ1hXOEdDX0RBeWVoN1hrZEcwbUxOdFhEVk5JS0pQaVRlRHIxbzVfcHZMZGN3TFBKQmZWcmR6Tjc3ZkNQdGtJcEhnUHR5SWc?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-17T17:40:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "ตรวจหวย",
-   "prev_rank": 9,
-   "rank_change": "▼1",
-   "traffic": "1000+",
-   "heat_score": 52,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"ตรวจหวย 17 ธันวาคม 2569 ตรวจผลสลากกินแบ่งรั…\" — ไทยรัฐ 등 12건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "ตรวจหวย 번역",
-     "from": "suggest"
-    },
-    {
-     "label": "ตรวจหวย ย้อน หลัง",
-     "from": "suggest"
-    },
-    {
-     "label": "ตรวจหวย16-09-2026",
-     "from": "suggest"
-    },
-    {
-     "label": "ตรวจหวย 16 พฤศจิกายน",
-     "from": "suggest"
-    },
-    {
-     "label": "ตรวจหวย1พฤศจิกายน2569",
-     "from": "suggest"
-    },
-    {
-     "label": "ตรวจหวย1ตุลาคม2569",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "ตรวจหวย 17 ธันวาคม 2569 ตรวจผลสลากกินแบ่งรัฐบาลล่าสุด เช็กรางวัล ...",
-     "source": "ไทยรัฐ",
-     "published_at": "2026-12-17T12:04:00+09:00",
-     "url": "https://www.thairath.co.th/lottery/latest-result/2978641",
-     "provider": "bing_news"
-    },
-    {
-     "title": "ตรวจผลสลาก N3 หวย 3 ตัว งวดวันที่ 17 ธันวาคม 2569",
-     "source": "th.headtopics.com",
-     "published_at": "2026-12-17T11:53:00+09:00",
-     "url": "https://th.headtopics.com/news/360536193623359116516-90811130",
-     "provider": "bing_news"
-    },
-    {
-     "title": "หวยออกแล้ว ตรวจหวย ธ.ก.ส. 17 ธ.ค.69 รางวัลที่ 1 เลขออกอะไรวันนี้",
-     "source": "กรุงเทพธุรกิจ",
-     "published_at": "2026-12-17T11:13:00+09:00",
-     "url": "https://www.bangkokbiznews.com/news/news-update/1265104",
-     "provider": "bing_news"
-    },
-    {
-     "title": "ตรวจหวย 17 ธันวาคม 2569 ผลสลากกินแบ่งรัฐบาล หวย 17/12/69",
-     "source": "Sanook.com",
-     "published_at": "2026-12-17T09:48:00+09:00",
-     "url": "https://www.sanook.com/news/9915698/",
-     "provider": "bing_news"
-    },
-    {
-     "title": "ตรวจหวย 17/12/69 ผลสลากกินแบ่งรัฐบาล ตรวจลอตเตอรี่ 17 ธ.ค. 69",
-     "source": "Sanook.com",
-     "published_at": "2026-12-17T09:47:00+09:00",
-     "url": "https://www.sanook.com/news/9915742/",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-17T17:30:00+09:00"
   }
  ],
  "daily": [
@@ -896,16 +929,12 @@
    "total_heat": 422.0,
    "news_count": 12,
    "traffic": "1000+",
-   "summary": "\"ตรวจหวย 17 ธันวาคม 2569 ตรวจผลสลากกินแบ่งรั…\" — ไทยรัฐ 등 12건이 함께 보도됐어요.",
+   "summary": "",
    "related_naver": [],
-   "related_topics": [
-    "ตรวจหวย 번역",
-    "ตรวจหวย ย้อน หลัง",
-    "ตรวจหวย16-09-2026"
-   ],
+   "related_topics": [],
    "first_seen": "2026-12-17T18:41:32+09:00",
    "last_seen": "2026-12-17T21:12:18+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
    "rank": 3,
@@ -1045,5 +1074,5 @@
   }
  ],
  "yesterday": null,
- "daily_runs": 18
+ "daily_runs": 19
 }
