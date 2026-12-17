@@ -1015,7 +1015,7 @@
       if (copy) copy.hidden = true;
     } else if (state.target === 'gemini') {
       text.textContent =
-        '✨ 제미나이는 즉시(1~4초) 무료 API로 자동 답변해요. 실시간 웹검색(최근 7일 헤드라인)을 함께 보고, 무료 한도가 막히면 검색 없이 자동으로 답해요.';
+        '✨ 제미나이는 즉시(1~4초) 무료 API로 자동 답변해요 · 실시간 웹검색 ON(최근 7일 헤드라인). 무료 한도가 막히면 검색 없이 자동으로 답해요.';
       if (copy) copy.hidden = true;
     } else if (state.target === 'gemini_agent') {
       text.textContent =
