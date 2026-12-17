@@ -3,9 +3,9 @@
  "app": "isselab-trends-top10",
  "geo": "KR",
  "lang": "ko",
- "date": "2026-12-17",
- "updated_at": "2026-12-17T23:56:47+09:00",
- "updated_at_unix": 1797519407,
+ "date": "2026-12-18",
+ "updated_at": "2026-12-18T00:29:20+09:00",
+ "updated_at_unix": 1797521360,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,31 +22,313 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 9,
-   "total": 517,
+   "ok": 10,
+   "total": 664,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 1,
-   "total": 12,
-   "http": 200
+   "ok": 0,
+   "total": 0,
+   "http": null
   },
   "news_provider_last": "google_news",
-  "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-17T23:56:47+09:00"
+  "news_provider": "Google News",
+  "fetched_at": "2026-12-18T00:29:20+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "노무현",
+   "keyword": "연구",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 88,
+   "news_count": 100,
+   "news_new_1h": 2,
+   "news_provider": "Google News",
+   "summary": "\"“AI 시대, 대학은 사회적 부 창출해야…연구 넘어 창업 키울 것”\" — 중앙일보 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "가시제거연구소",
+    "연구실안전교육",
+    "한국연구재단",
+    "리퍼연구소",
+    "청소연구소",
+    "연구개",
+    "집반찬연구소",
+    "가로세로연구소"
+   ],
+   "related_topics": [
+    {
+     "label": "원자로",
+     "from": "news"
+    },
+    {
+     "label": "선정",
+     "from": "news"
+    },
+    {
+     "label": "건물",
+     "from": "news"
+    },
+    {
+     "label": "완료",
+     "from": "news"
+    },
+    {
+     "label": "연구실안전교육시스템",
+     "from": "suggest"
+    },
+    {
+     "label": "연구실 안전교육",
+     "from": "suggest"
+    },
+    {
+     "label": "연구원",
+     "from": "suggest"
+    },
+    {
+     "label": "연구재단",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "“AI 시대, 대학은 사회적 부 창출해야…연구 넘어 창업 키울 것”",
+     "source": "중앙일보",
+     "published_at": "2026-12-18T00:12:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBneGwxQlE0dnQ0SUhfMTQzM1RsNUJLYzVrdDA0STh3SFNQRFR0MlV5ZVlnaHFhY0FENHpLb1pYb0xHdnQ5SHpGeVdjaEtpR2FBUTNqYy13?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“AI 시대, 대학은 사회적 부 창출해야…연구 넘어 창업 키울 것”",
+     "source": "미주중앙일보",
+     "published_at": "2026-12-18T00:12:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RN01CZUlBUDNTU0dXTURrcENIX2wzdDBfbWF4NW11d2o5bjNkVjlaMV9UYWFqQlN0enpONE9OZ3B4Tkd5Z3ZpbXJxVXVfa2o5cklRU2VGc1YzSHdFTXJ5SEhR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "서울대 대학원생 3명 중 1명 학업·연구에 '경제적 어려움' 겪어 … 최저임금 미달·연구실 폭언 사례도 확인",
+     "source": "대학지성 In&Out",
+     "published_at": "2026-12-17T22:16:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55dVU3RkhYa2h5dnZLbl85SE9OXzIxSk1pdzIxVDVsM1Y2ejBHaUMyV1RYd1pPa29uZXlidWVRYmhOaHBFdzYtc2hBejllbHBlTDhJY1UwaTRVUGtHRnRRN1phdjU3MnZXN2ttRA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "천안시, 상명대와 ‘관·학협력 공공디자인 연구용역’ 최종보고회",
+     "source": "경충일보",
+     "published_at": "2026-12-17T22:04:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yQnl5Q1Q3WFlnNHM1V3hiR1FvTERORlloNk42Zl9YeW03SVNtOTJENXhweWNRb19MVEU4blIzWEc3WG5PZnc4MWhWenlmYzhWbWxDZzJld0g?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "연구성과 뒤엔 '숨은 주역들'…국립농업과학원의 특별한 시상식",
+     "source": "머니투데이",
+     "published_at": "2026-12-17T21:29:40+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5seE4yMU9FLVNHZHpBc3J6QnF3ZkR5YzYwMHRGNzRwWjQxeUFMVUhQQ3lNdC14Vk9qQm0tTUhES2lmc3FwcV9palhvY1pwRkJlWFRwOW8zQ0dwOUJaRGtOcXdlcjdPcWR1SGVj0gFwQVVfeXFMUFhLdG9sUll5dE9JR1k2aHNEYjViMHFhU0pfOEhwSHJKMlc5OFpCU0VFUFR2RVZORWk2djJnUmszUWY4MTF0NnB4LWtNVF8yOVpKQnhWd3g0NkRKMDRvSkpPMEJGOTlFMnRSQjZTUzNZQQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-17T23:10:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "압구정동",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 84,
+   "news_count": 39,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"112억 넘던 압구정 아파트마저…5개월 만에 무슨 일이?\" — 한국경제 등 39건이 함께 보도됐어요.",
+   "related_naver": [
+    "압구정동 현대아파트",
+    "압구정동 날씨",
+    "압구정동 맛집",
+    "압구정 도원",
+    "압구정 동안중심의원",
+    "압구정 동물병원",
+    "압구정동 아파트",
+    "압구정동물의료센터"
+   ],
+   "related_topics": [
+    {
+     "label": "아파트",
+     "from": "news"
+    },
+    {
+     "label": "60억",
+     "from": "news"
+    },
+    {
+     "label": "김동현",
+     "from": "news"
+    },
+    {
+     "label": "거래",
+     "from": "news"
+    },
+    {
+     "label": "압구정동 현대아파트",
+     "from": "suggest"
+    },
+    {
+     "label": "압구정동 현대아파트 30 평 시세",
+     "from": "suggest"
+    },
+    {
+     "label": "압구정동 맛집",
+     "from": "suggest"
+    },
+    {
+     "label": "압구정동 날씨",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "112억 넘던 압구정 아파트마저…5개월 만에 무슨 일이?",
+     "source": "한국경제",
+     "published_at": "2026-12-17T17:29:57+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9heGZIcFJmNWNmQnpuTmZOTE5PNml4YTlEaUZ1SHpFRk40RlB1S2lOQjU1WFRRR2FxQlVOZXlFZUNsNWtRNVlmWDZpNXVsVllONUIwcENCYXJYdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "강남발 집값 하락, 어디까지 이어질까",
+     "source": "톱클래스",
+     "published_at": "2026-12-17T17:19:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tOE44QkF4VGJxTUJhc3VzTXlHQS00M3h2RmdfeGhTWnZmeG5NM1VqWVJMY18xU1piZGFYSUxvcjZTYXYtTXJnYTVKbUJISW9pdEtaOFBwX0YzNzBaTFdxN0dpVHcwWjBqeThDQdIBcEFVX3lxTE5qZ1hMSkktNER4bERzcWxEd2JZSE1KQ3VmczJoa0U3bHk1OE1uQlV4VmNRVzhEdFRER1NaMzVlNjhNN3dULXYxeTdfaVZ0QjREdm1OSGpwOHNZZ0VtdV80YmpmUk5hWDV2aXlPMm9aVms?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "압구정 현대 반토막 거래 진행…서울 아파트 낙폭 두배로",
+     "source": "세상을 바꾸는 시민언론 민들레",
+     "published_at": "2026-12-17T14:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Kc0V6Q0pWUVU0NV9fY0dvc2k1VTVaYTh6VTZ1ejE5dXBvdVZ6UjBEdDROX3NNdTA1NG1ZcHg1a2FKVWtSenF5dDlpUGEyRXpRRGxtMkgzWVhKcTUxMnJhTjl2Z05GcTViVTlFSg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "압구정 현대3차 호가 두 달 새 8억 하락…고가일수록 더 내렸다",
+     "source": "재경일보",
+     "published_at": "2026-12-17T11:16:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KQ0FUWERCakNLYnJiWFNQRnZHVkV6VWVYeXZPZzhCUmRHQUNSWGNfOWVaWDlMTDhxVE9IcmR4c256V2RFb3pNaUI2WQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "압구정동 한양4 84억원 거래…2026년 12월 16일 서울 아파트 실거래가 [MAI부동산]",
+     "source": "매일경제",
+     "published_at": "2026-12-17T08:56:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fUUJ6Vi1VV0ZxRXRVak44NGt1TFVQOTd3ZE5JR3FpMEpIWlR5QnduY3JGS2picUR6WHNaaXJodUJIajV0SDBCcTdpd0R1a1I4S3ZCZ3hJa0g?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-17T23:00:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "편의점",
    "prev_rank": null,
    "rank_change": "NEW",
    "traffic": "100+",
-   "heat_score": 80,
-   "news_count": 49,
+   "heat_score": 78,
+   "news_count": 92,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"이재명 대통령 지지율은 왜 하락하는가…역대 대통령 집권 2년 차 비교\" — 강릉뉴스 등 49건이 함께 보도됐어요.",
+   "summary": "\"CU, 외국인 고객 4000만명 돌파…‘K-편의점’ 글로벌 쇼핑 명소 부상\" — 비즈월드 등 92건이 함께 보도됐어요.",
+   "related_naver": [
+    "편의점 택배",
+    "근처 편의점",
+    "편의점 샛별이",
+    "gs편의점",
+    "편의점 atm",
+    "편의점 행사",
+    "편의점 창업비용",
+    "편의점 전자담배"
+   ],
+   "related_topics": [
+    {
+     "label": "GS25",
+     "from": "news"
+    },
+    {
+     "label": "외국인",
+     "from": "news"
+    },
+    {
+     "label": "CU",
+     "from": "news"
+    },
+    {
+     "label": "연말",
+     "from": "news"
+    },
+    {
+     "label": "편의점 택배",
+     "from": "suggest"
+    },
+    {
+     "label": "편의점 꿀조합",
+     "from": "suggest"
+    },
+    {
+     "label": "편의점 알바",
+     "from": "suggest"
+    },
+    {
+     "label": "편의점 샛별이",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "CU, 외국인 고객 4000만명 돌파…‘K-편의점’ 글로벌 쇼핑 명소 부상",
+     "source": "비즈월드",
+     "published_at": "2026-12-17T20:14:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DcHgzUzdOdHEzQzFZZk52V0o3NEwwZ0JNcmNmVkc5UmFfR19ZbUYwU1pFRkE3U3JuMGdQdnRIVHRBUGV5TnluR01EQ2JDdHF5QkRGWWItNndQS29tUWl5eHdFTS11dWViZVE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "송혜교, “나 이거 좋아해” 외치며 편의점 싹쓸이한 ‘의외의 간식’",
+     "source": "스포츠경향",
+     "published_at": "2026-12-17T19:09:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hZ2VSeDBTQVRFNlBFV3JwdEY3VXUzb0NaOWhZN2tyeTBGNFhoWDktalFsOGNCZjZCU1ZVRjBfNjFGOUktbURXWGlZUTA2d0R1UHh1bW1ZVzJjRV96dnfSAWNBVV95cUxPWFI2Vm1Jbmd6Wkh2RXpPWjBsVFdrbmRBYzJpWUZVUWpjZHRIeFdrMjJrNmNpZ05nZnc0aU9UX0x4dWk0Tm9heTdiaFB2eXF0OW1hMjhMTXd2azMzUjRMV2k5dkE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "GS25, 자체 커피 300원 인하…가격 내리니 구매 고객 늘어",
+     "source": "SBS Biz",
+     "published_at": "2026-12-17T18:06:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ueHd6UVVwTXZwWmRvU0VyUGhTQkZ6aU5EUjVNSDY0ZXBzMjRxUUV2V3FPRWxLVlNyS2tucE9odTNGaWlPQk52LTVKMEZsZ09NdmFZ0gFYQVVfeXFMUDRNVFowNW9HQ25Oc21JdVdleU92UVE2aDhfd2lQcU1yYVhYQjB4S0lYUXRxVlRxS1pfT0x6bS1rSVpwOVl5Rm9RMUFXVVBfMHFMTV9pUTRRSQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“편의점도 AI 비서가 검색·주문”…BGF리테일, 글로벌 AI 표준 ‘포피’ 합류",
+     "source": "마이데일리",
+     "published_at": "2026-12-17T17:56:53+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QeTgxSGRBX1g4VVZUZFo1d2RXbmZSaTJnM01kTmtOMm1EMk5TWjlZMmtpWGhJS3NkbUxkMkdoQkItZHh6endTSkQ1R1JNUTFPY0xQUHdYZmlFX21jeVZfSA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "배달앱·편의점에서 쌓은 포인트로 여행 간다 : 현대카드, NOL 특화카드 2종 공개",
+     "source": "Howl.Link",
+     "published_at": "2026-12-17T17:43:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBucndKakYtWThnZGlGWXRJWlVuc3BLdnFZZkx0STF4TTYzaVRzM01FM1lEQ0dKckJoMFFB?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-17T23:00:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "노무현",
+   "prev_rank": 1,
+   "rank_change": "▼3",
+   "traffic": "200+",
+   "heat_score": 75,
+   "news_count": 51,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"이재명 대통령 지지율은 왜 하락하는가…역대 대통령 집권 2년 차 비교\" — 강릉뉴스 등 51건이 함께 보도됐어요.",
    "related_naver": [
     "노무현 사위",
     "노무현재단",
@@ -63,11 +345,11 @@
      "from": "news"
     },
     {
-     "label": "대통령",
+     "label": "조희대",
      "from": "news"
     },
     {
-     "label": "조희대",
+     "label": "대통령",
      "from": "news"
     },
     {
@@ -127,12 +409,12 @@
    "pub_at": "2026-12-17T22:40:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 5,
    "keyword": "stray kids skz-replay 2026 pt.2",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "▼3",
    "traffic": "100+",
-   "heat_score": 80,
+   "heat_score": 70,
    "news_count": 74,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -196,16 +478,16 @@
    "pub_at": "2026-12-17T22:40:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 6,
    "keyword": "스타필드 빌리지 청주",
-   "prev_rank": 1,
-   "rank_change": "▼2",
+   "prev_rank": 3,
+   "rank_change": "▼3",
    "traffic": "100+",
-   "heat_score": 78,
-   "news_count": 87,
+   "heat_score": 68,
+   "news_count": 83,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"신세계프라퍼티, '스타필드 빌리지 청주'로 지역 쇼핑·체험 판도 뒤집는다\" — 비즈월드 등 87건이 함께 보도됐어요.",
+   "summary": "\"신세계프라퍼티, '스타필드 빌리지 청주'로 지역 쇼핑·체험 판도 뒤집는다\" — 비즈월드 등 83건이 함께 보도됐어요.",
    "related_naver": [
     "스타필드 빌리지 청주 입점 브랜드",
     "스타필드 빌리지 청주점",
@@ -238,15 +520,15 @@
      "from": "suggest"
     },
     {
+     "label": "스타필드 빌리지 청주점",
+     "from": "suggest"
+    },
+    {
      "label": "스타필드 빌리지 청주 채용",
      "from": "suggest"
     },
     {
      "label": "스타필드 빌리지 청주 입점",
-     "from": "suggest"
-    },
-    {
-     "label": "스타필드 빌리지 청주점",
      "from": "suggest"
     }
    ],
@@ -280,24 +562,24 @@
      "provider": "google_news"
     },
     {
-     "title": "[르포] 평일 낮에도 북적… \"모처럼 활기 느껴져요\"",
-     "source": "www.cctoday.co.kr",
-     "published_at": "2026-12-17T18:15:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96VUtHZ1JpR2wxeGZXa1hLT1BZazNCYjNzMlI3MGp0dVk4Z0dwSHBURU50UHhKdS1pOFlsRmxWU0l6VjRqaU5UZGxTemY4Q1lZOUloTmd3TEd0V2ppNDRRdGlibDgtajlBTXE5XzZB?oc=5",
+     "title": "충청권 첫 스타필드 베일 벗다",
+     "source": "충청매일",
+     "published_at": "2026-12-17T18:25:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lSUdXa0JVcm9iYmxybEwtUlFidW1kNEI0VXhnY3A2MEVrVVNzcnNhSklVRE45ZllOZjNlREtoZGRmSnV5MC00TlFxZUdTRFdDMlRlYUNmMDBVc005YWxOX2FFLWpJUlRYZHc?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-17T22:00:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 7,
    "keyword": "정동원",
-   "prev_rank": 2,
-   "rank_change": "▼2",
+   "prev_rank": 4,
+   "rank_change": "▼3",
    "traffic": "200+",
-   "heat_score": 70,
+   "heat_score": 61,
    "news_count": 23,
-   "news_new_1h": 2,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"'미스터트롯4' 정동원 잇는 신동 출몰했나···7살 박차오름, 올하트 획득\" — Chosunbiz 등 23건이 함께 보도됐어요.",
    "related_naver": [
@@ -340,7 +622,7 @@
      "from": "suggest"
     },
     {
-     "label": "정동원 엄마",
+     "label": "정동원 오토바이",
      "from": "suggest"
     }
    ],
@@ -384,16 +666,16 @@
    "pub_at": "2026-12-17T21:50:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 8,
    "keyword": "수익률",
-   "prev_rank": 3,
-   "rank_change": "▼2",
+   "prev_rank": 5,
+   "rank_change": "▼3",
    "traffic": "200+",
-   "heat_score": 76,
-   "news_count": 94,
+   "heat_score": 67,
+   "news_count": 96,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"에버코어 ISI, 아리스타 네트웍스 ‘시장수익률 상회’ 유지…목표가 $250\" — Investing.com 한국어 등 94건이 함께 보도됐어요.",
+   "summary": "\"에버코어 ISI, 아리스타 네트웍스 ‘시장수익률 상회’ 유지…목표가 $250\" — Investing.com 한국어 등 96건이 함께 보도됐어요.",
    "related_naver": [
     "수익률 계산기",
     "국채수익률",
@@ -478,110 +760,16 @@
    "pub_at": "2026-12-17T21:40:00+09:00"
   },
   {
-   "rank": 6,
-   "keyword": "소방관",
-   "prev_rank": 4,
-   "rank_change": "▼2",
-   "traffic": "2000+",
-   "heat_score": 72,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"민준식 소방위 ‘2026 하반기 자랑스러운 양양소방관’ 선정\" — 강원도민일보 등 12건이 함께 보도됐어요.",
-   "related_naver": [
-    "소방관 계급",
-    "소방관 영화",
-    "소방관 월급",
-    "소방관 되는법",
-    "소방관 시험",
-    "소방관 연봉",
-    "소방관 성폭행",
-    "소방관리사"
-   ],
-   "related_topics": [
-    {
-     "label": "제80기",
-     "from": "news"
-    },
-    {
-     "label": "2명이",
-     "from": "news"
-    },
-    {
-     "label": "가장",
-     "from": "news"
-    },
-    {
-     "label": "신임",
-     "from": "news"
-    },
-    {
-     "label": "소방관 삼촌",
-     "from": "suggest"
-    },
-    {
-     "label": "소방관 월급",
-     "from": "suggest"
-    },
-    {
-     "label": "소방관 영화",
-     "from": "suggest"
-    },
-    {
-     "label": "소방관 되는법",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "민준식 소방위 ‘2026 하반기 자랑스러운 양양소방관’ 선정",
-     "source": "강원도민일보",
-     "published_at": "2026-12-17T14:28:00+09:00",
-     "url": "https://www.kado.net/news/articleView.html?idxno=2092115",
-     "provider": "bing_news"
-    },
-    {
-     "title": "“가장 절박한 순간, 가장 먼저 달려가는 사람 되고 싶어요”…제80기 이서정·장광영·최승빈 소방관 [인터뷰]",
-     "source": "경기일보",
-     "published_at": "2026-12-17T11:03:00+09:00",
-     "url": "https://www.kyeonggi.com/article/20261217580020",
-     "provider": "bing_news"
-    },
-    {
-     "title": "‘경기도의 안전을 책임질 새 얼굴’…꿈을 향해 달리는 제80기 신임 소방관",
-     "source": "경기일보",
-     "published_at": "2026-12-17T10:59:00+09:00",
-     "url": "https://www.kyeonggi.com/article/20261217580017",
-     "provider": "bing_news"
-    },
-    {
-     "title": "퇴근하다 차량화재 목격한 울산 소방관 2명, 2차 사고 막아",
-     "source": "오마이뉴스 on MSN",
-     "published_at": "2026-12-17T10:12:17+09:00",
-     "url": "https://www.msn.com/ko-kr/news/other/%ED%87%B4%EA%B7%BC%ED%95%98%EB%8B%A4-%EC%B0%A8%EB%9F%89%ED%99%94%EC%9E%AC-%EB%AA%A9%EA%B2%A9%ED%95%9C-%EC%9A%B8%EC%82%B0-%EC%86%8C%EB%B0%A9%EA%B4%80-2%EB%AA%85-2%EC%B0%A8-%EC%82%AC%EA%B3%A0-%EB%A7%89%EC%95%84/ar-AA2jLP0A",
-     "provider": "bing_news"
-    },
-    {
-     "title": "강진소방서, 4분기‘강(한)·진(眞) 소방관’우수직원 시상",
-     "source": "dhtoday.com",
-     "published_at": "2026-12-17T06:39:00+09:00",
-     "url": "https://www.dhtoday.com/news/articleView.html?idxno=275635",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-17T21:20:00+09:00"
-  },
-  {
-   "rank": 7,
+   "rank": 9,
    "keyword": "검단신도시",
-   "prev_rank": 5,
+   "prev_rank": 7,
    "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 59,
-   "news_count": 16,
+   "heat_score": 53,
+   "news_count": 17,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"연내 착공 계획했던 검단신도시 연결도로 개설사업…예산 문제로 내년으로\" — 중부일보 등 16건이 함께 보도됐어요.",
+   "summary": "\"연내 착공 계획했던 검단신도시 연결도로 개설사업…예산 문제로 내년으로\" — 중부일보 등 17건이 함께 보도됐어요.",
    "related_naver": [
     "검단신도시 맛집",
     "검단신도시 아파트",
@@ -602,11 +790,11 @@
      "from": "news"
     },
     {
-     "label": "인천시의원",
+     "label": "인천시의회",
      "from": "news"
     },
     {
-     "label": "개발이익",
+     "label": "인천시의원",
      "from": "news"
     },
     {
@@ -631,7 +819,7 @@
      "title": "연내 착공 계획했던 검단신도시 연결도로 개설사업…예산 문제로 내년으로",
      "source": "중부일보",
      "published_at": "2026-12-17T12:48:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jT2ZUMnp5U2cwQ2dWbWRDWldkSExfdVh4OThYR3c4c0VsMzBnR3JHcUpXSUdBV0hLcUpvSVdRTG9QSDUyYWVIUkxMMHA4ZWItN0xJMnljLVh0Wk5xY0ZIMVZ3X2otenR1cTRheWstMA?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2QWhzVGVRZVRzVmhVaW9JWm1FTFhBbkpwN3RubUt3LTlkTlFkQ2dyaUNHdlBYX2xxd1B0ZUVrM3QwZzBrVXRxUnNveUd5SnNwc3k5WlBoUkpKbVFXNWxFN2NjZndYMUdEVGFNbm5B?oc=5",
      "provider": "google_news"
     },
     {
@@ -666,468 +854,353 @@
    "pub_at": "2026-12-17T21:20:00+09:00"
   },
   {
-   "rank": 8,
-   "keyword": "조혜련",
+   "rank": 10,
+   "keyword": "소방관",
    "prev_rank": 6,
-   "rank_change": "▼2",
-   "traffic": "500+",
-   "heat_score": 69,
-   "news_count": 65,
+   "rank_change": "▼4",
+   "traffic": "2000+",
+   "heat_score": 72,
+   "news_count": 89,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"조혜련 어머니 칠순잔치서 강호동 축의금 1020만원 해프닝\" — 재경일보 등 65건이 함께 보도됐어요.",
+   "summary": "\"강진소방서 4분기 ‘강·진 소방관’우수직원 시상\" — 도민연합뉴스 등 89건이 함께 보도됐어요.",
    "related_naver": [
-    "조혜련 염색샴푸",
-    "조혜련 나무위키",
-    "조혜련 연극",
-    "조혜련 풋패드",
-    "조혜련 남동생",
-    "조혜련 종교",
-    "조혜련 성경책",
-    "조혜련힐링풋패드"
+    "소방관 계급",
+    "소방관 영화",
+    "소방관 월급",
+    "소방관 되는법",
+    "소방관 시험",
+    "소방관 연봉",
+    "소방관 성폭행",
+    "소방관리사"
    ],
    "related_topics": [
     {
-     "label": "서인영",
+     "label": "소방방재신문",
      "from": "news"
     },
     {
-     "label": "바타",
+     "label": "FPN",
      "from": "news"
     },
     {
-     "label": "강호동",
+     "label": "신임",
      "from": "news"
     },
     {
-     "label": "지예은",
+     "label": "추미애",
      "from": "news"
     },
     {
-     "label": "조혜련 나이",
+     "label": "소방관 삼촌",
      "from": "suggest"
     },
     {
-     "label": "조혜련 남편",
+     "label": "소방관 월급",
      "from": "suggest"
     },
     {
-     "label": "조혜련 태보",
+     "label": "소방관 영화",
      "from": "suggest"
     },
     {
-     "label": "조혜련 담배 짤",
+     "label": "소방관 되는법",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "조혜련 어머니 칠순잔치서 강호동 축의금 1020만원 해프닝",
-     "source": "재경일보",
-     "published_at": "2026-12-17T23:32:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wOUFBVFEyWGhDZmlXT0o3SmNpU0RRbno4VVVtM01KTVQwUlhEZW9OakI0UTMwbWxPRlB1WThUNUtHLUpTQTJ0aVFEWQ?oc=5",
+     "title": "강진소방서 4분기 ‘강·진 소방관’우수직원 시상",
+     "source": "도민연합뉴스",
+     "published_at": "2026-12-18T00:00:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BMGlkUU9BajRrdFR5NUZ0a3RwNXRST1pMUktjdVllOVlNVXBMbnJkTEVubmh2T0gtSE44czFSNHoxSTRPYnJjV3NsSWVXQ3BIZFVZcUJNN2g2eFhhaklqRDFUeEpFSnZyUmc?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "조혜련 “과거 지상렬 발언에 심쿵한 적 있어…子 같이 키우자고” [RE:뷰]",
-     "source": "TV리포트",
-     "published_at": "2026-12-17T20:44:34+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xQXhkWFZTYVdYYW1GYjJsMk5Uak8tZ3kyUlItX0htOVJ3ZHhfMUxXNDRzTWlKSkFCejVRcjR2d1o2eGhONTRrNWtPRHk0TG9uSU1mYjNCTlRWOEl50gFiQVVfeXFMUHJMZmVVVVpEeS1oN3RYRUZhZFdqS09Jb1lHNUc5eWNySThDeVRSUXJUeFpWZUt4NUJCVlV6a2NJRG1QTGVlYXhKVEpDamhTLUFXMGh6V1lRaVFoYVVqUTJEVUE?oc=5",
+     "title": "강진소방서, 4분기 ‘강(한)·진(眞) 소방관’ 우수직원 2명 시상",
+     "source": "웹이코노미",
+     "published_at": "2026-12-17T22:59:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VZHpGbVVNNXg1M3VNRjhZZjVKeFFnMVNBV0lJZktKWGN5alBXdlMzTzhHSlNJR2txUzRuSmw1ZVBTVUtBUEkxLWdDRHFXTGpxMEhXU0h1cEZYdk45MDNPaWVxYXd5UXdyQVpkdG83RVlsQQ?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "조혜련, 강호동에게 ‘1020만원’ 받았는데…”사흘 만에 돌려달라고” (‘유행꼰대’)",
-     "source": "MHN스포츠",
-     "published_at": "2026-12-17T18:13:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wRk95ZXFFaXZkZFZZVm1KUTZCdlBXX1cxTkdkLXNtOW9MRzRPZTJrblFKUmVyWU5NTk96anU4ZXVtSlFaVUNmbVdXaDc5LWZLV2VBYlNqeUJUU0FqMWlORU9Xdw?oc=5",
+     "title": "노원소방서, 119REO와 폐소방장비 자원순환 업무협약",
+     "source": "소방신문",
+     "published_at": "2026-12-17T20:02:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Zb1FKOVdTWGhjQ0lFODhoXzNLa0QxYTU1UFFJMDZNLTJuV3lRSEhzSTlYLW14QUZ0WHJNZU9LbTZvVnotVWx4YVZGdDNNREpPRDNleHRqN0g0ZW90bmtkbGk2ZWZPNWREalFN?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "조혜련 \"강호동, 우리 엄마 칠순에 1020만 원 내\"",
-     "source": "마이데일리",
-     "published_at": "2026-12-17T17:12:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPTHJvZjJPVDVpNGxUbEJER1hiTGlncmlOTVV5X1llbGhSMEhHS0Z5VE1Hb3VpX2k3UUJLaXJyUEIxUzFVV1pTRW1FbUhwWXRQZ2haRGVNX0JHcm9TRmFqVA?oc=5",
+     "title": "[숏폼뉴스] \"이제 너희 차례다\" 선배 소방관의 마지막 임무",
+     "source": "기호일보",
+     "published_at": "2026-12-17T19:34:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sekEwWXlic3FUZWxyNktEUWw1RXV1cGM0bjk1UllRVk9YaXFhTEg1RUZZUkx4TG9sTGw0bWJuSE8zN1N1VHY4LXBYMDhLSWd4RmpvS3U3S0JoTUl5OEVOOHMyX2FoOGg0SWRKSThVcw?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "\"평생 바쳐야겠다 생각했는데\"…조혜련, 강호동 '1020만원 축의금' 반전 사연",
-     "source": "뉴시스",
-     "published_at": "2026-12-17T15:58:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GUGluQVBlU2ppS0lXWHgwMlpna0tGZFRQMkdkeGhPOFFoa0xBUDM3Wk01TG80ZHNnS2c0SmJ0c1laMVdqNEItRTJHU2hTaWtTZzNPRG1hWWlRLUk3SlhIV9IBeEFVX3lxTE5BMTM2dHk0YkFqa0hNRUJzeEhLZ0pOVXBaeUU4T2FjTFVfQi1QRnZuMm1ia2VSbTNGLXI0eUYtNHFlTG1aaEw5cS11T1pTaG1GUjE1S0lfTWxCVzJ2dzMxNjg3UVlydUJtRFFUd2U2NWs4WFp1SzF6Xw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-17T21:10:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "모더나",
-   "prev_rank": 7,
-   "rank_change": "▼2",
-   "traffic": "500+",
-   "heat_score": 60,
-   "news_count": 24,
-   "news_new_1h": 4,
-   "news_provider": "Google News",
-   "summary": "\"TD Cowen, 암 임상 업데이트에도 모더나 투자의견 ‘보유’ 유지\" — Investing.com 한국어 등 24건이 함께 보도됐어요.",
-   "related_naver": [
-    "모더나 주가",
-    "모더나 주식",
-    "모더나 암 치료제",
-    "모더나 로트번호",
-    "화이자 모더나",
-    "모더나 백신",
-    "모더나 암",
-    "모더나 화이자"
-   ],
-   "related_topics": [
-    {
-     "label": "방광암",
-     "from": "news"
-    },
-    {
-     "label": "백신",
-     "from": "news"
-    },
-    {
-     "label": "급등",
-     "from": "news"
-    },
-    {
-     "label": "머크",
-     "from": "news"
-    },
-    {
-     "label": "모더나 주가",
-     "from": "suggest"
-    },
-    {
-     "label": "모더나 암백신",
-     "from": "suggest"
-    },
-    {
-     "label": "모더나 백신",
-     "from": "suggest"
-    },
-    {
-     "label": "모더나 주식",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "TD Cowen, 암 임상 업데이트에도 모더나 투자의견 ‘보유’ 유지",
-     "source": "Investing.com 한국어",
-     "published_at": "2026-12-17T23:33:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1temZJejFvdU81Z3QtRGVoNDliZmM4MFh1RjdvWllUWjUxYldvZ2FxT2F0YWxsZmg1NUQzSTk3ZTRGUW1XWC1sa1MtRDMtak8yaGZGQU5zQnhfWldLcUZPSXNpN0JJTUdkSzBOcVpGMjAzWTNW?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "머크·모더나, 방광암 mRNA 백신 2상 중간분석 통과",
-     "source": "바이오북미디어",
-     "published_at": "2026-12-17T23:08:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0temkxRWRWenBBcUdQREZmOTUycW95QW1SdkJmRGpzTjQzS0lQSFdrbmpzTWxVWVVWcW5nbjlrUUxSeU5PRnNhUDRBTWJJbHEtQUU2MTl3?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "제프리스, 방광암 임상시험 소식에도 모더나 투자의견 ‘보유’ 유지",
-     "source": "Investing.com 한국어",
-     "published_at": "2026-12-17T23:07:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13TVRTQ0JHVHdfSkl5bExTYWw5NHh3MDBTU2RwUWhoR2NqZVZOZFgtSE5NTzg0czlpOFBNQUhyRDNaQzhocnZ4VGhUZ0dkTEVGTmZvdjRFazBoTVZZTC0wS2dlVlVobTE0blhzR29kaWMyN3Rk?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Bernstein SocGen, 임상 중간 결과에도 모더나 목표가 45달러 유지",
-     "source": "Investing.com 한국어",
-     "published_at": "2026-12-17T23:07:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LYkxiWXRVR3RmMHItUDhKVkN1VnRhTVRrVUpUTmVtOTVjOVphSXM3eGpFcTI3RkRRd2lLTERZUExzMlVpeVRkSGRDY3VTVFFNMzE0TnBVd1h6UVpsNGV3dGpFdTBzblVpcHpBQTFhVDUxMmJH?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "UBS 데스크 “모더나 급등세, 중간 결과 불확실성에 꺾일 수도”",
-     "source": "Investing.com 한국어",
-     "published_at": "2026-12-17T22:50:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HQWpIR2JQekJEMkVJdl9BWWJJczY3Q292MFQ5TVJja1IzSkRRM1VBTThGeC1Fd2lfNmNJMG9yTG1mMnJWSVhZNzhsYlBOX3ZybHRKRkVYQWZDUGxfZXg0VFJUWjVucUpWM2JPcXcydkE?oc=5",
+     "title": "충남소방, 어린이 불조심 포스터 공모전 우수작 16점 선정 - FPN-소방방재신문",
+     "source": "FPN-소방방재신문",
+     "published_at": "2026-12-17T18:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBJZ3RQNVpvR0lFTklfaTBJYUVaVTN4bHN5M0dsN3lNUkhTM2hMQ0VuMWdfNGZ1dXhOVmx3NnlnSl9JQUpwcXc?oc=5",
      "provider": "google_news"
     }
    ],
-   "pub_at": "2026-12-17T21:00:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "전인화",
-   "prev_rank": 8,
-   "rank_change": "▼2",
-   "traffic": "200+",
-   "heat_score": 60,
-   "news_count": 85,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"'편스토랑' 전인화, 선한 인상 훈남 아들 최초 공개...母에 세상 다정·애교…\" — 조이뉴스24 등 85건이 함께 보도됐어요.",
-   "related_naver": [
-    "전인화 리즈",
-    "전인화 선크림",
-    "전인화크림",
-    "유동근 전인화",
-    "전인화쿠션",
-    "전인환",
-    "전인화 후라이팬",
-    "전인화 유동근"
-   ],
-   "related_topics": [
-    {
-     "label": "편스토랑",
-     "from": "news"
-    },
-    {
-     "label": "유동근",
-     "from": "news"
-    },
-    {
-     "label": "아들",
-     "from": "news"
-    },
-    {
-     "label": "공개",
-     "from": "news"
-    },
-    {
-     "label": "전인화 나이",
-     "from": "suggest"
-    },
-    {
-     "label": "전인화 자녀",
-     "from": "suggest"
-    },
-    {
-     "label": "전인화 아들",
-     "from": "suggest"
-    },
-    {
-     "label": "전인화 재산",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "'편스토랑' 전인화, 선한 인상 훈남 아들 최초 공개...母에 세상 다정·애교 폭발 \"母가 제일 예뻐\"",
-     "source": "조이뉴스24",
-     "published_at": "2026-12-17T23:02:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JMDVFZkFMYmJVSUxjMUZnU05LVDk1SXI4UFo0UnhFWVk2bFRLTWk0WkNrZW9sVTIzaTY1UV9kbHlaUFI1OWlfRmtabFFWUkU?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "전인화 대단하네..아들 \"평생 母방귀 뀐 모습 본 적 없어(편스토랑)",
-     "source": "OSEN",
-     "published_at": "2026-12-17T22:57:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrT0ZsVzNLWm9JVGdISHpSZjhoVktKZDRRd1puaHFXUnJWZFA0cU84ZVlQRTVLdzg4Z3BzTFE3WkV6MlFmQUVOQm13cm5ZN3NSdUJ6Nw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘편스토랑’ 전인화 집밥 레시피 공개",
-     "source": "톱스타뉴스",
-     "published_at": "2026-12-17T22:49:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41d2RRN0lVQkh2dDJCRFMwdmdyNk9KbVA0VkdsQ2o3OWRiTUc0R2piWHVfamlZN2ppbHR6ODFyQm1TalVrV3RkdHIyU0thZ2Y2NHgzYTVVTUttRmQtcWQzNjZKWlVwUnZhbThDY0JBSFBmZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "전인화, '30년 동거' 시어머니 유언 공개..유동근 제압 비법 [편스토랑][★밤TView]",
-     "source": "스타뉴스",
-     "published_at": "2026-12-17T22:06:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSzI4SGxCV0NlQ2dqX0VzNU94amU3M3NfZWk3Y3R0YVg4TlREQmFHeUpkMlBiWkthNnlUaWpFTmlFT0FxLWVFUUNNa19tRU1rUGs5bE5zMkZrQzFjbHQ0NkJEQk5xazRzeWJnSl95RVg1UUpPLTRLYTJ2cUk3Vk9ycw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'편스토랑' 전인화, '감칠맛 폭발' 만능 맛간장 레시피 공개...구운 파·양파가 킥 \"모든 요리에 활용\"",
-     "source": "조이뉴스24",
-     "published_at": "2026-12-17T21:57:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZVk1GY1lUZE5oUzUxeExRdEY3SGVyR25FZ1NRdjRZUVkyeTZwd3hmSlBnMHVaTFpKT1gxSWlqOEx6cS1NSS00RGZXczJ5U0E?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-17T20:50:00+09:00"
+   "pub_at": "2026-12-17T21:20:00+09:00"
   }
  ],
  "daily": [
   {
    "rank": 1,
-   "keyword": "liverpool vs bournemouth",
+   "keyword": "연구",
    "heat_score": 100,
-   "peak_heat": 92,
-   "appearances": 5,
+   "peak_heat": 88,
+   "appearances": 1,
    "best_rank": 1,
-   "total_heat": 423.0,
-   "news_count": 30,
-   "traffic": "500+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-17T06:59:23+09:00",
-   "last_seen": "2026-12-17T07:32:13+09:00",
-   "in_realtime": false
+   "total_heat": 88.0,
+   "news_count": 100,
+   "traffic": "200+",
+   "summary": "\"“AI 시대, 대학은 사회적 부 창출해야…연구 넘어 창업 키울 것”\" — 중앙일보 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "가시제거연구소",
+    "연구실안전교육",
+    "한국연구재단"
+   ],
+   "related_topics": [
+    "원자로",
+    "선정",
+    "건물"
+   ],
+   "first_seen": "2026-12-18T00:29:20+09:00",
+   "last_seen": "2026-12-18T00:29:20+09:00",
+   "in_realtime": true
   },
   {
    "rank": 2,
-   "keyword": "ตรวจหวย",
-   "heat_score": 100,
-   "peak_heat": 83,
-   "appearances": 6,
-   "best_rank": 1,
-   "total_heat": 422.0,
-   "news_count": 12,
-   "traffic": "1000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-17T18:41:32+09:00",
-   "last_seen": "2026-12-17T21:12:18+09:00",
-   "in_realtime": false
+   "keyword": "압구정동",
+   "heat_score": 95,
+   "peak_heat": 84,
+   "appearances": 1,
+   "best_rank": 2,
+   "total_heat": 84.0,
+   "news_count": 39,
+   "traffic": "500+",
+   "summary": "\"112억 넘던 압구정 아파트마저…5개월 만에 무슨 일이?\" — 한국경제 등 39건이 함께 보도됐어요.",
+   "related_naver": [
+    "압구정동 현대아파트",
+    "압구정동 날씨",
+    "압구정동 맛집"
+   ],
+   "related_topics": [
+    "아파트",
+    "60억",
+    "김동현"
+   ],
+   "first_seen": "2026-12-18T00:29:20+09:00",
+   "last_seen": "2026-12-18T00:29:20+09:00",
+   "in_realtime": true
   },
   {
    "rank": 3,
-   "keyword": "황희찬",
-   "heat_score": 99,
-   "peak_heat": 91,
-   "appearances": 5,
-   "best_rank": 2,
-   "total_heat": 417.0,
-   "news_count": 81,
-   "traffic": "500+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-17T06:59:23+09:00",
-   "last_seen": "2026-12-17T07:32:13+09:00",
-   "in_realtime": false
+   "keyword": "편의점",
+   "heat_score": 89,
+   "peak_heat": 78,
+   "appearances": 1,
+   "best_rank": 3,
+   "total_heat": 78.0,
+   "news_count": 92,
+   "traffic": "100+",
+   "summary": "\"CU, 외국인 고객 4000만명 돌파…‘K-편의점’ 글로벌 쇼핑 명소 부상\" — 비즈월드 등 92건이 함께 보도됐어요.",
+   "related_naver": [
+    "편의점 택배",
+    "근처 편의점",
+    "편의점 샛별이"
+   ],
+   "related_topics": [
+    "GS25",
+    "외국인",
+    "CU"
+   ],
+   "first_seen": "2026-12-18T00:29:20+09:00",
+   "last_seen": "2026-12-18T00:29:20+09:00",
+   "in_realtime": true
   },
   {
    "rank": 4,
-   "keyword": "전 청조",
-   "heat_score": 96,
-   "peak_heat": 95,
-   "appearances": 5,
-   "best_rank": 1,
-   "total_heat": 408.0,
-   "news_count": 48,
-   "traffic": "5000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-17T16:13:46+09:00",
-   "last_seen": "2026-12-17T18:11:43+09:00",
-   "in_realtime": false
+   "keyword": "노무현",
+   "heat_score": 85,
+   "peak_heat": 75,
+   "appearances": 1,
+   "best_rank": 4,
+   "total_heat": 75.0,
+   "news_count": 51,
+   "traffic": "200+",
+   "summary": "\"이재명 대통령 지지율은 왜 하락하는가…역대 대통령 집권 2년 차 비교\" — 강릉뉴스 등 51건이 함께 보도됐어요.",
+   "related_naver": [
+    "노무현 사위",
+    "노무현재단",
+    "노무현 유서"
+   ],
+   "related_topics": [
+    "곽상언",
+    "탄핵",
+    "조희대"
+   ],
+   "first_seen": "2026-12-18T00:29:20+09:00",
+   "last_seen": "2026-12-18T00:29:20+09:00",
+   "in_realtime": true
   },
   {
    "rank": 5,
-   "keyword": "김도영",
-   "heat_score": 94,
-   "peak_heat": 89,
-   "appearances": 5,
-   "best_rank": 2,
-   "total_heat": 396.0,
-   "news_count": 91,
+   "keyword": "소방관",
+   "heat_score": 82,
+   "peak_heat": 72,
+   "appearances": 1,
+   "best_rank": 10,
+   "total_heat": 72.0,
+   "news_count": 89,
    "traffic": "2000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-17T16:13:46+09:00",
-   "last_seen": "2026-12-17T18:11:43+09:00",
-   "in_realtime": false
+   "summary": "\"강진소방서 4분기 ‘강·진 소방관’우수직원 시상\" — 도민연합뉴스 등 89건이 함께 보도됐어요.",
+   "related_naver": [
+    "소방관 계급",
+    "소방관 영화",
+    "소방관 월급"
+   ],
+   "related_topics": [
+    "소방방재신문",
+    "FPN",
+    "신임"
+   ],
+   "first_seen": "2026-12-18T00:29:20+09:00",
+   "last_seen": "2026-12-18T00:29:20+09:00",
+   "in_realtime": true
   },
   {
    "rank": 6,
-   "keyword": "두산에너빌리티",
-   "heat_score": 91,
-   "peak_heat": 82,
-   "appearances": 5,
-   "best_rank": 3,
-   "total_heat": 386.0,
-   "news_count": 54,
-   "traffic": "200+",
-   "summary": "",
+   "keyword": "stray kids skz-replay 2026 pt.2",
+   "heat_score": 80,
+   "peak_heat": 70,
+   "appearances": 1,
+   "best_rank": 5,
+   "total_heat": 70.0,
+   "news_count": 74,
+   "traffic": "100+",
+   "summary": "\"스트레이 키즈, 오늘 '스키즈 리플레이 2026 파트 투' 발매…총 21곡\" — 뉴시스 등 74건이 함께 보도됐어요.",
    "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-17T06:59:23+09:00",
-   "last_seen": "2026-12-17T07:32:13+09:00",
-   "in_realtime": false
+   "related_topics": [
+    "스트레이",
+    "키즈",
+    "발매"
+   ],
+   "first_seen": "2026-12-18T00:29:20+09:00",
+   "last_seen": "2026-12-18T00:29:20+09:00",
+   "in_realtime": true
   },
   {
    "rank": 7,
-   "keyword": "종정",
-   "heat_score": 90,
-   "peak_heat": 85,
-   "appearances": 5,
-   "best_rank": 3,
-   "total_heat": 381.0,
-   "news_count": 50,
-   "traffic": "2000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-17T17:11:57+09:00",
-   "last_seen": "2026-12-17T19:12:22+09:00",
-   "in_realtime": false
+   "keyword": "스타필드 빌리지 청주",
+   "heat_score": 77,
+   "peak_heat": 68,
+   "appearances": 1,
+   "best_rank": 6,
+   "total_heat": 68.0,
+   "news_count": 83,
+   "traffic": "100+",
+   "summary": "\"신세계프라퍼티, '스타필드 빌리지 청주'로 지역 쇼핑·체험 판도 뒤집는다\" — 비즈월드 등 83건이 함께 보도됐어요.",
+   "related_naver": [
+    "스타필드 빌리지 청주 입점 브랜드",
+    "스타필드 빌리지 청주점",
+    "스타필드 빌리지 청주 입점"
+   ],
+   "related_topics": [
+    "이마트",
+    "개점",
+    "오픈"
+   ],
+   "first_seen": "2026-12-18T00:29:20+09:00",
+   "last_seen": "2026-12-18T00:29:20+09:00",
+   "in_realtime": true
   },
   {
    "rank": 8,
-   "keyword": "노원구",
-   "heat_score": 90,
-   "peak_heat": 84,
-   "appearances": 5,
-   "best_rank": 1,
-   "total_heat": 379.0,
-   "news_count": 99,
+   "keyword": "수익률",
+   "heat_score": 76,
+   "peak_heat": 67,
+   "appearances": 1,
+   "best_rank": 8,
+   "total_heat": 67.0,
+   "news_count": 96,
    "traffic": "200+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-17T17:11:57+09:00",
-   "last_seen": "2026-12-17T19:12:22+09:00",
-   "in_realtime": false
+   "summary": "\"에버코어 ISI, 아리스타 네트웍스 ‘시장수익률 상회’ 유지…목표가 $250\" — Investing.com 한국어 등 96건이 함께 보도됐어요.",
+   "related_naver": [
+    "수익률 계산기",
+    "국채수익률",
+    "주식 수익률 계산기"
+   ],
+   "related_topics": [
+    "시장수익률",
+    "투자의견",
+    "상회"
+   ],
+   "first_seen": "2026-12-18T00:29:20+09:00",
+   "last_seen": "2026-12-18T00:29:20+09:00",
+   "in_realtime": true
   },
   {
    "rank": 9,
-   "keyword": "조혜련",
-   "heat_score": 89,
-   "peak_heat": 81,
-   "appearances": 5,
-   "best_rank": 1,
-   "total_heat": 375.0,
-   "news_count": 65,
-   "traffic": "500+",
-   "summary": "\"조혜련 어머니 칠순잔치서 강호동 축의금 1020만원 해프닝\" — 재경일보 등 65건이 함께 보도됐어요.",
+   "keyword": "정동원",
+   "heat_score": 69,
+   "peak_heat": 61,
+   "appearances": 1,
+   "best_rank": 7,
+   "total_heat": 61.0,
+   "news_count": 23,
+   "traffic": "200+",
+   "summary": "\"'미스터트롯4' 정동원 잇는 신동 출몰했나···7살 박차오름, 올하트 획득\" — Chosunbiz 등 23건이 함께 보도됐어요.",
    "related_naver": [
-    "조혜련 염색샴푸",
-    "조혜련 나무위키",
-    "조혜련 연극"
+    "정동원 제대",
+    "정동원 나무위키",
+    "정동원 군대"
    ],
    "related_topics": [
-    "서인영",
-    "바타",
-    "강호동"
+    "복무",
+    "깜짝",
+    "기다려줘서"
    ],
-   "first_seen": "2026-12-17T22:14:39+09:00",
-   "last_seen": "2026-12-17T23:56:47+09:00",
+   "first_seen": "2026-12-18T00:29:20+09:00",
+   "last_seen": "2026-12-18T00:29:20+09:00",
    "in_realtime": true
   },
   {
    "rank": 10,
-   "keyword": "2030 년 fifa 월드컵",
-   "heat_score": 88,
-   "peak_heat": 88,
-   "appearances": 5,
-   "best_rank": 1,
-   "total_heat": 372.0,
-   "news_count": 51,
-   "traffic": "1000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-17T18:11:43+09:00",
-   "last_seen": "2026-12-17T20:12:53+09:00",
-   "in_realtime": false
+   "keyword": "검단신도시",
+   "heat_score": 60,
+   "peak_heat": 53,
+   "appearances": 1,
+   "best_rank": 9,
+   "total_heat": 53.0,
+   "news_count": 17,
+   "traffic": "200+",
+   "summary": "\"연내 착공 계획했던 검단신도시 연결도로 개설사업…예산 문제로 내년으로\" — 중부일보 등 17건이 함께 보도됐어요.",
+   "related_naver": [
+    "검단신도시 맛집",
+    "검단신도시 아파트",
+    "검단신도시 미용실"
+   ],
+   "related_topics": [
+    "양인모",
+    "문화",
+    "인천시의회"
+   ],
+   "first_seen": "2026-12-18T00:29:20+09:00",
+   "last_seen": "2026-12-18T00:29:20+09:00",
+   "in_realtime": true
   }
  ],
- "yesterday": null,
- "daily_runs": 24
+ "yesterday": {
+  "date": "2026-12-17",
+  "keyword": "노무현",
+  "news_count": 49,
+  "at": "2026-12-17T23:56:47+09:00"
+ },
+ "daily_runs": 1
 }
