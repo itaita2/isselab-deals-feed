@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-18",
- "updated_at": "2026-12-18T20:41:35+09:00",
- "updated_at_unix": 1797594095,
+ "updated_at": "2026-12-18T21:11:32+09:00",
+ "updated_at_unix": 1797595892,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 10,
+   "ok": 9,
    "total": 10
   },
   "google_suggest": {
@@ -23,30 +23,397 @@
   },
   "google_news_rss": {
    "ok": 9,
-   "total": 585,
-   "http": 429
+   "total": 573,
+   "http": 200
   },
   "bing_news_rss": {
    "ok": 1,
-   "total": 12,
+   "total": 6,
    "http": 200
   },
-  "news_provider_last": "bing_news",
+  "news_provider_last": "google_news",
   "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-18T20:41:35+09:00"
+  "fetched_at": "2026-12-18T21:11:32+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "사업",
+   "keyword": "키키",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "500+",
-   "heat_score": 93,
-   "news_count": 100,
-   "news_new_1h": 5,
+   "traffic": "100+",
+   "heat_score": 79,
+   "news_count": 69,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"이삼남 대덕구의회 의원, 지역업체 공공사업 참여 확대 촉구\" — 타임뉴스 등 100건이 함께 보도됐어요.",
+   "summary": "\"‘뮤비 소원’ 풀었다⋯ 이노션, 키키·트립닷컴 겨울 캠페인\" — 브릿지경제 등 69건이 함께 보도됐어요.",
+   "related_naver": [
+    "키키 나무위키",
+    "키키 이솔",
+    "키키 지유",
+    "키키 키야",
+    "키키 수이",
+    "키키코",
+    "키키 하음",
+    "키키렌즈"
+   ],
+   "related_topics": [
+    {
+     "label": "선정",
+     "from": "news"
+    },
+    {
+     "label": "빌보드",
+     "from": "news"
+    },
+    {
+     "label": "최고의",
+     "from": "news"
+    },
+    {
+     "label": "NME",
+     "from": "news"
+    },
+    {
+     "label": "키키 키야",
+     "from": "suggest"
+    },
+    {
+     "label": "키키 지유",
+     "from": "suggest"
+    },
+    {
+     "label": "키키 이솔",
+     "from": "suggest"
+    },
+    {
+     "label": "키키 하음",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "‘뮤비 소원’ 풀었다⋯ 이노션, 키키·트립닷컴 겨울 캠페인",
+     "source": "브릿지경제",
+     "published_at": "2026-12-18T20:46:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TWm9wa0tuQThtcm5HbXZhVS1JUUMzT2dlUmk4TWFLang2MEhVVU9wYTROWTdWZjFZTjEyTzh1a3FZM2plWjZQYTFBSWJ1ejFmRmFSWGxTVmtfZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "키키, 해외 유수 매체 연말결산서 집중 조명….\"올해 최고의 K팝\" 호평 릴레이",
+     "source": "SPOTV NEWS",
+     "published_at": "2026-12-18T17:33:41+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpcDJ6MjdZZlB2NDlkNUNTTWxfM2I5eUFkd2NXN2JsZ2d4QTFLNVhmZUswYXlKdDdZd3VsRm5BU1NmRzJFVzdwUFFQRWo0RGplWDhRUkpfOXM5YmlsYmU4WjJZT2lxOXZyOUxtTWJuenA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "키키 ‘404 (New Era)’, 美 빌보드·英 NME가 꼽은 올해의 노래",
+     "source": "브레이크뉴스",
+     "published_at": "2026-12-18T17:12:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBncC1hVGtsaTl0VmtPX3E5eE9KMUJGUzYtTGMwUzNENVp6TnZUMXdVM2lDZnN6Z0YwUVYyVGZ5a0xSdzdRdENJ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "키키 ‘404’, 美 빌보드·英 NME 등 글로벌 평단 호평",
+     "source": "JTBC",
+     "published_at": "2026-12-18T17:08:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzWENCdXY1V2V1b2llYk1USXlJbV9YVEZXZjJpNUhTS002bWhLUHZTcHFvc3E5STFyZ2ZJZm40Smxrd2g1ZThOaEwwb3AtYzYya2JLZg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "키키, 美·英 평단 홀렸다..'404 (New Era)' 올해 최고의 노래 줄선정",
+     "source": "스타뉴스",
+     "published_at": "2026-12-18T16:38:43+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAteDJFMGVDemplV1lKYmxKUzY4ZjVfd3M1ckI3b3dVakZaWngzNk8wQnBsUk12MHM1YUdVNFowdDlpZ2FrcUxzTUx4RVJsa21lREp1T3BadTBqbXhCcV80aGNDQmVMYnRLU1dxWlBZQWdienhl?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-18T20:00:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "치지직",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "2000+",
+   "heat_score": 75,
+   "news_count": 6,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"키보드 소리로 내용 맞혔다…GPT-6.3 아스트라에 보안 우려\" — 아주경제 등 6건이 함께 보도됐어요.",
+   "related_naver": [
+    "치지직 에펨",
+    "치지직 갤러리",
+    "치지직컵",
+    "치지직컵 2026",
+    "치지직 펨코",
+    "펨코 치지직",
+    "치지직갤",
+    "치지직 리캡"
+   ],
+   "related_topics": [
+    {
+     "label": "네이버",
+     "from": "news"
+    },
+    {
+     "label": "연말",
+     "from": "news"
+    },
+    {
+     "label": "괴물컵",
+     "from": "news"
+    },
+    {
+     "label": "치지직컵",
+     "from": "suggest"
+    },
+    {
+     "label": "치지직 펨코",
+     "from": "suggest"
+    },
+    {
+     "label": "치지직 갤러리",
+     "from": "suggest"
+    },
+    {
+     "label": "치지직 에펨",
+     "from": "suggest"
+    },
+    {
+     "label": "치지직 갤",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "키보드 소리로 내용 맞혔다…GPT-6.3 아스트라에 보안 우려",
+     "source": "아주경제",
+     "published_at": "2026-12-18T14:55:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qQTZHVmdNNU1QYkdqdk90MF9aRVItRHRhV3hEXzBxYzdNVERFZ2NpTFhTVlBaQUFiakFNLU1lSDl5Zkk4TGRleEpLVHFPYnpLUWQ0OHp1WFVNd9IBWEFVX3lxTE9PR29CbXRCdFQ1TW9zcFQxWXpKQ1JhbVhfdVZ1dlpYSWp3MWl3M3l3VW5Cc0lyYXgwVVc4OVVnVWtSakNHWUlMTGtvbWVuOEYySzVwaEZGdk8?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "괴물쥐, '2026 괴물컵' 개최 … 원딜 뱅, 정글 앰비션, 서폿 베릴, 탑 플레임 등 한자리에",
+     "source": "경향게임스",
+     "published_at": "2026-12-18T14:53:37+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pdzU5YVVscHF1TlVROENRcUVUMDNzeklBTDZYeG5PSVJpR0k5LWNTdEdiZ0xkYzdCRmVHQmdWZU5XYThlR0lZWXFDLXlMS0ZFVGpEX255RHpJZ0Q2bWhVa3FtcDl0SEsxZUN1eA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "치지직 연말 빛낼 역대급 라인업, ‘괴물컵’ 열린다",
+     "source": "게임플",
+     "published_at": "2026-12-18T11:29:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aM0NVWWxqdmtZSDFOeWZvTXdQTkI2WnBlR2tkOXFrdWJZYThxR0VxTlFIY3ZXemxDenZLVHdYTTh3Q2NIRHBCWHRMcFd1R3FUbU5tYkNsOHhtLW9mb2l0c3RUUEtkSGYwWEE5RQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "네이버 치지직 출범 3주년…내년 오리지널 콘텐츠 강화한다",
+     "source": "전자신문",
+     "published_at": "2026-12-17T16:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5lWHptX2swVUljYUZ5Nnc1RnlnandvanpwR3IydU1uQkJlQ0MxX3JUMGIzNDFjV2hhNmJlQkZTNWVKb0xMdjdFV1VpSHNPdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "지도부터 웹툰·쇼핑…네이버, 연말 프로모션 모아보기",
+     "source": "파이낸셜포스트",
+     "published_at": "2026-12-17T13:46:35+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlQV9hdlhrcnJmaEU4amRYWjQwaUozcVhnY1h0WVV0elB6eWI4ZU85OFlNY3RkVmZYNXBwelFLNXN0V01WYXMyWjZkSnVFdGdOZGVxaFRncDItc2pYWUVfOHdoT3FXWFBkbXJzM05UckJ4N1JV?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-18T19:50:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "설현",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 73,
+   "news_count": 71,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"송혜교는 너덜너덜, 설현은 백지…‘천천히 강렬하게’ 다른 대본 활용법 [MK★…\" — 매일경제 등 71건이 함께 보도됐어요.",
+   "related_naver": [
+    "설현 나락",
+    "설현 나무위키",
+    "설현 근황",
+    "aoa 설현",
+    "설현 포즈",
+    "설현 입간판",
+    "설현아역",
+    "설현 노래"
+   ],
+   "related_topics": [
+    {
+     "label": "송혜교",
+     "from": "news"
+    },
+    {
+     "label": "강렬하게",
+     "from": "news"
+    },
+    {
+     "label": "천천히",
+     "from": "news"
+    },
+    {
+     "label": "홍건데",
+     "from": "news"
+    },
+    {
+     "label": "설현 논란",
+     "from": "suggest"
+    },
+    {
+     "label": "설현 연기력",
+     "from": "suggest"
+    },
+    {
+     "label": "설현 근황",
+     "from": "suggest"
+    },
+    {
+     "label": "설현 지코",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "송혜교는 너덜너덜, 설현은 백지…‘천천히 강렬하게’ 다른 대본 활용법 [MK★이슈]",
+     "source": "매일경제",
+     "published_at": "2026-12-18T20:50:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4WlBGVUhrSFB6NkZJbW5fWlZrR0FyQTkxSzJVbGZ1c2hSX2FrVldjajNyYzZ0UUlod1ZjcWFLb2ZaUEw2eklpX3JqbE5UajgxT0dCQ295bw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "31세 설현, “달걀 150알 먹느라 두 판씩, 세 판씩 주문”…매일 2알씩 먹인 실험 결과는 [그들의 건강美학]",
+     "source": "헤럴드경제",
+     "published_at": "2026-12-18T19:14:12+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9maG9aLU93V3M0Ynhfc1VBZEdHT29LVzZ2Sm5tQlJTaVJhS201RTFQaG5TUnVYNks2N2xfSEtHYWYwOVpCNTlmODUtRkpQRUptU0ZpeGlB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "8회에 걸쳐 쌓은 서사…‘천천히 강렬하게’ 질주 시작 [OTT 리뷰]",
+     "source": "데일리안",
+     "published_at": "2026-12-18T17:08:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQeFNLdnB5eXZ4dGhQcWtGZnNPVGNVaVdtbkdSczBFUnFUSjB3UDdvSDgzREhBOEZ4bmZTZFlGUWpKRUxqNHc4Y1RqN241UTRUWjhMZ2trSUsyX1pBWDFYNnFtUm1tTTVKZlpKeHNVUnUwRWpKWEdkX0tKdHZqQ1RZV1BCTFdWbG5ZYUZWMnBGQUtEYnA4UVhPNVBPajBKMDBDUExHc2tUZDNsOVk1MlBDNzUtTDJJOWd1Ukp4UWE1NWlkQWlEUjJ5WnEzWmllbWZzQTViVU53UmRkSDR5dnVwcUIwWVZ0VzluaXlVek9SaGVBa1VQakhUQXN4Y25CRGtYSFdIT3ZIZGw0SFE4THRFZGRhNHJfTU1O?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "`천천히 강렬하게` 설현, 연기력 논란 뒤집을까 [MD이슈]",
+     "source": "마이데일리",
+     "published_at": "2026-12-18T16:42:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TTlU2ZHZBSkNYa1BjcFpVdEliVXlEZHc2NHQ0bVo0dEpSU2N0alhTSHpXdnhvaWxzSnVDaWoxQzVjMlFsbXJtZ1JYWWFxaFM1djRpaS1CLW9TS2VydEVnTw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "설현, 달걀 150알 먹은 사연은?…치킨부터 케이크까지 반전 먹방 고백",
+     "source": "뷰티트래블뉴스",
+     "published_at": "2026-12-18T16:40:54+09:00",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaFdHSmNDSHBPOWdwWENycTllVE1pM2l3RFVyd1FyWExDd2N1Qk9jUUVkbElvUGtiNmlLdnVYZGhVUlRLRk92ZTVkNHZjbUtKd19lZEhHUEx1MkxKa19rNFB0NXJCYlFlaXpkblg4a1g1TGlQNnFQSUZ0OF9IemtPMy1fXzJ5TXc?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-18T19:50:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "icc cwc qualifiers playoff",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "5000+",
+   "heat_score": 74,
+   "news_count": 6,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"NEP Vs NAM ODI Match Highlights in Telugu:…\" — Times Now Telugu 등 6건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "Nepal",
+     "from": "news"
+    },
+    {
+     "label": "Qualifier",
+     "from": "news"
+    },
+    {
+     "label": "Namibia",
+     "from": "news"
+    },
+    {
+     "label": "Score",
+     "from": "news"
+    },
+    {
+     "label": "icc cwc qualifiers playoff schedule",
+     "from": "suggest"
+    },
+    {
+     "label": "icc cwc qualifiers playoff table",
+     "from": "suggest"
+    },
+    {
+     "label": "icc cwc qualifiers playoff points table",
+     "from": "suggest"
+    },
+    {
+     "label": "icc cwc qualifiers playoff standings",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "NEP Vs NAM ODI Match Highlights in Telugu: Nepal వర్సెస్ Namibia మ్యాచ్ ఫలితం, ODI, హైలైట్స్. క్రికెట్ ...",
+     "source": "Times Now Telugu",
+     "published_at": "2026-12-18T13:05:00+09:00",
+     "url": "https://telugu.timesnownews.com/sports/cricket/live-score/nepal-vs-namibia-live-score-icc-cricket-world-cup-qualifiers-playoff-2026-npna12182026276109",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Nepal vs Namibia Live Score",
+     "source": "India Today",
+     "published_at": "2026-12-18T12:54:00+09:00",
+     "url": "https://www.indiatoday.in/live-score/cricket/nepal-namibia-live-cricket-scorecard-276109",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Nepal confirm CWC27 Qualifier berth with win over Namibia",
+     "source": "International Cricket Council",
+     "published_at": "2026-12-18T12:27:00+09:00",
+     "url": "https://www.icc-cricket.com/news/nepal-confirm-cwc27-qualifier-berth-with-win-over-namibia",
+     "provider": "bing_news"
+    },
+    {
+     "title": "ICC Cricket World Cup Qualifier 2026/27",
+     "source": "cricinfo.com",
+     "published_at": "2026-12-17T18:47:00+09:00",
+     "url": "https://www.cricinfo.com/series/icc-cricket-world-cup-qualifier-2026-27-1556918",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Jersey vs Canada Live Score",
+     "source": "India Today",
+     "published_at": "2026-12-17T01:00:00+09:00",
+     "url": "https://www.indiatoday.in/live-score/cricket/jersey-canada-live-cricket-scorecard-276108",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-18T19:40:00+09:00"
+  },
+  {
+   "rank": 5,
+   "keyword": "사업",
+   "prev_rank": 1,
+   "rank_change": "▼4",
+   "traffic": "1000+",
+   "heat_score": 80,
+   "news_count": 100,
+   "news_new_1h": 2,
+   "news_provider": "Google News",
+   "summary": "\"이상일 용인시장, '경강선 연장' 국가철도망 신규사업 반영 재차 촉구\" — 전자신문 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "사업자번호조회",
     "개인사업자 등록",
@@ -63,15 +430,15 @@
      "from": "news"
     },
     {
-     "label": "수상",
-     "from": "news"
-    },
-    {
      "label": "농촌진흥사업",
      "from": "news"
     },
     {
      "label": "우수기관",
+     "from": "news"
+    },
+    {
+     "label": "수상",
      "from": "news"
     },
     {
@@ -93,10 +460,10 @@
    ],
    "articles": [
     {
-     "title": "이삼남 대덕구의회 의원, 지역업체 공공사업 참여 확대 촉구",
-     "source": "타임뉴스",
-     "published_at": "2026-12-18T20:14:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SOEZJbXptbjVfQk80elNwUVktWGowX2RUNWlSZDRqN1lDLTdYeFVLTGhOU3lMY09PYnJ3LVB3NEhzZjktZTI1RUszVlJaVERTZ0MxdQ?oc=5",
+     "title": "이상일 용인시장, '경강선 연장' 국가철도망 신규사업 반영 재차 촉구",
+     "source": "전자신문",
+     "published_at": "2026-12-18T20:38:54+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBIRWNOQnZySUpmNElER2swU2REa1dBejU3OFBqaVJDb0ZPYmROOWIzcmJVcFhraWYyQldFdmw2Y0pmR2pIcmIteFBTZWRwZw?oc=5",
      "provider": "google_news"
     },
     {
@@ -131,106 +498,12 @@
    "pub_at": "2026-12-18T19:30:00+09:00"
   },
   {
-   "rank": 2,
-   "keyword": "로벤",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "200+",
-   "heat_score": 74,
-   "news_count": 17,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"[잡담] 로벤에 활기가 도는구나\" — 인벤 등 17건이 함께 보도됐어요.",
-   "related_naver": [
-    "로벤하우스",
-    "로벤타",
-    "로벤타 성수",
-    "행궁동 로벤타",
-    "로벤스타인",
-    "로벤틱",
-    "로벤타 수원행궁",
-    "반지공방 로벤타"
-   ],
-   "related_topics": [
-    {
-     "label": "잡담",
-     "from": "news"
-    },
-    {
-     "label": "로벤에",
-     "from": "news"
-    },
-    {
-     "label": "로벤이",
-     "from": "news"
-    },
-    {
-     "label": "개병신",
-     "from": "news"
-    },
-    {
-     "label": "로벤스타인",
-     "from": "suggest"
-    },
-    {
-     "label": "로벤스타인 양압기",
-     "from": "suggest"
-    },
-    {
-     "label": "로벤스",
-     "from": "suggest"
-    },
-    {
-     "label": "로벤타",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "[잡담] 로벤에 활기가 도는구나",
-     "source": "인벤",
-     "published_at": "2026-12-18T19:47:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GdFFzdkdLNUtkdnVlVC1nZHJVeDhXRmVhN1k0UDgycU1NOGI0RjNBSnNhenB3bERNVFNkZUx5X21obTBVQWlmcUlzV1h2UlVGYUZRU2ctT2FjMll5LXFN?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[잡담] 이제 로벤이 무섭구나",
-     "source": "인벤",
-     "published_at": "2026-12-18T13:19:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9IeDJLQkNFUHhWYWhWWjRWUDVZc1JGcmVfdWs0MmlzdzNKYmVtcV9FZ0htTjExbE4wMlJ2Vi11RUZZUkFXb0JCaEUxaE5lMVVjRXBnSmd5aGQxdFhy?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[잡담] 내일 킨텍스 로벤 레벨별 나이",
-     "source": "인벤",
-     "published_at": "2026-12-18T08:37:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBEVWtVMUVXd25OS21VSlhwc1VSWEhhdzNZYjdyZzYzb2RUV2lZcXY5UDhDS2ZKR2ZqQ1BjOVBLeVAyLUd2dVBNQVlVbmlkajlKX2VuQVc2MjhKTkhmMjY1eHM4aUpOZ0h5SC16N2JlcFhHcFpwZkZFVw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[잡담] 로벤엔 공주님 인척 하는 공주로붕이들이 많네",
-     "source": "인벤",
-     "published_at": "2026-12-17T21:11:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51d1dGOVFZa0dFOHpWdGs0TWUtdmQyWXdJRDFPVEswY3p3TnlJZlBpSFZCRERfVFp4M01QQzJSZzBFak52bmhiNmNLOWRBQlJrZC1Oc3NheXdQdGliTGRZ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[잡담] 로벤이 응가똥벤이 되어버렸",
-     "source": "인벤",
-     "published_at": "2026-12-17T16:47:10+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBV1dYLXgxUkJsTWhOUk5PZmdlX09jMEpXNVltb2dmVlBxYUVXZnNEaXFqZkRMVVBhekwwV0xuRzhoaDBWSzgzS05PMTJtV1NwczdLOXM4Y21CcGdqVlZN?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-18T19:30:00+09:00"
-  },
-  {
-   "rank": 3,
+   "rank": 6,
    "keyword": "배우자",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "200+",
-   "heat_score": 81,
+   "prev_rank": 3,
+   "rank_change": "▼3",
+   "traffic": "500+",
+   "heat_score": 73,
    "news_count": 82,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -319,16 +592,110 @@
    "pub_at": "2026-12-18T19:30:00+09:00"
   },
   {
-   "rank": 4,
-   "keyword": "kbs",
-   "prev_rank": 1,
-   "rank_change": "▼3",
-   "traffic": "200+",
-   "heat_score": 79,
-   "news_count": 100,
-   "news_new_1h": 5,
+   "rank": 7,
+   "keyword": "로벤",
+   "prev_rank": 2,
+   "rank_change": "▼5",
+   "traffic": "500+",
+   "heat_score": 60,
+   "news_count": 17,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"전쟁 장기화 이란 경제 10.8% 역성장…에너지난도 심화\" — KBS 뉴스 등 100건이 함께 보도됐어요.",
+   "summary": "\"[잡담] 로벤에 활기가 도는구나\" — 인벤 등 17건이 함께 보도됐어요.",
+   "related_naver": [
+    "로벤하우스",
+    "로벤타",
+    "로벤타 성수",
+    "행궁동 로벤타",
+    "로벤스타인",
+    "로벤틱",
+    "로벤타 수원행궁",
+    "반지공방 로벤타"
+   ],
+   "related_topics": [
+    {
+     "label": "잡담",
+     "from": "news"
+    },
+    {
+     "label": "로벤에",
+     "from": "news"
+    },
+    {
+     "label": "로벤이",
+     "from": "news"
+    },
+    {
+     "label": "개병신",
+     "from": "news"
+    },
+    {
+     "label": "로벤스타인",
+     "from": "suggest"
+    },
+    {
+     "label": "로벤스타인 양압기",
+     "from": "suggest"
+    },
+    {
+     "label": "로벤스",
+     "from": "suggest"
+    },
+    {
+     "label": "로벤 축구",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "[잡담] 로벤에 활기가 도는구나",
+     "source": "인벤",
+     "published_at": "2026-12-18T19:47:49+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GdFFzdkdLNUtkdnVlVC1nZHJVeDhXRmVhN1k0UDgycU1NOGI0RjNBSnNhenB3bERNVFNkZUx5X21obTBVQWlmcUlzV1h2UlVGYUZRU2ctT2FjMll5LXFN?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[잡담] 이제 로벤이 무섭구나",
+     "source": "인벤",
+     "published_at": "2026-12-18T13:19:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9IeDJLQkNFUHhWYWhWWjRWUDVZc1JGcmVfdWs0MmlzdzNKYmVtcV9FZ0htTjExbE4wMlJ2Vi11RUZZUkFXb0JCaEUxaE5lMVVjRXBnSmd5aGQxdFhy?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[잡담] 내일 킨텍스 로벤 레벨별 나이",
+     "source": "인벤",
+     "published_at": "2026-12-18T08:37:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBEVWtVMUVXd25OS21VSlhwc1VSWEhhdzNZYjdyZzYzb2RUV2lZcXY5UDhDS2ZKR2ZqQ1BjOVBLeVAyLUd2dVBNQVlVbmlkajlKX2VuQVc2MjhKTkhmMjY1eHM4aUpOZ0h5SC16N2JlcFhHcFpwZkZFVw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[잡담] 로벤엔 공주님 인척 하는 공주로붕이들이 많네",
+     "source": "인벤",
+     "published_at": "2026-12-17T21:11:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51d1dGOVFZa0dFOHpWdGs0TWUtdmQyWXdJRDFPVEswY3p3TnlJZlBpSFZCRERfVFp4M01QQzJSZzBFak52bmhiNmNLOWRBQlJrZC1Oc3NheXdQdGliTGRZ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[잡담] 로벤이 응가똥벤이 되어버렸",
+     "source": "인벤",
+     "published_at": "2026-12-17T16:47:10+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBV1dYLXgxUkJsTWhOUk5PZmdlX09jMEpXNVltb2dmVlBxYUVXZnNEaXFqZkRMVVBhekwwV0xuRzhoaDBWSzgzS05PMTJtV1NwczdLOXM4Y21CcGdqVlZN?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-18T19:30:00+09:00"
+  },
+  {
+   "rank": 8,
+   "keyword": "kbs",
+   "prev_rank": 4,
+   "rank_change": "▼4",
+   "traffic": "200+",
+   "heat_score": 64,
+   "news_count": 100,
+   "news_new_1h": 4,
+   "news_provider": "Google News",
+   "summary": "\"고지 방송\" — KBS 뉴스 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "kbs온에어",
     "kbs 편성표",
@@ -339,19 +706,19 @@
    ],
    "related_topics": [
     {
-     "label": "2명",
-     "from": "news"
-    },
-    {
      "label": "AI",
      "from": "news"
     },
     {
-     "label": "연예대상",
+     "label": "2명",
      "from": "news"
     },
     {
-     "label": "민주당",
+     "label": "정부",
+     "from": "news"
+    },
+    {
+     "label": "프로야구",
      "from": "news"
     },
     {
@@ -367,60 +734,60 @@
      "from": "suggest"
     },
     {
-     "label": "kbs 뉴스",
+     "label": "kbs 편성표",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "고지 방송",
+     "source": "KBS 뉴스",
+     "published_at": "2026-12-18T21:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWQlAzM05wd1M5cUNZVVFQUUkyYUZ6VnYtbGNzU3NmUjdMeU9RSUtDNVJ5VXBCeHNwRlByRTFpSk1neWhsaVI3OGJyVXZnOEtFS0FONG85T3ZiMzg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "오프닝",
+     "source": "KBS 뉴스",
+     "published_at": "2026-12-18T21:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tZzBMY3hBNFlyTW5Cd1F2NngyY2VsRU5GUFFxQWZpY1dfVTZXa0J0Nkk4eGk5c0NRNzAxVXpMTUUyWXdmTmpnUjdENDJhck4zZ1FjM21UdVQtOWM?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이 대통령 “마러라고 초청 뜻깊어…한미동맹 황금기 여는 전기 되길”",
+     "source": "KBS 뉴스",
+     "published_at": "2026-12-18T21:02:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3R2JMRFYtcm5UMDZsTmM4cHdKOFNEYUsyU0JDb1lZdXNhWGFEY2lwdWJLWGozZDhXUFVoZWZlUnNYbE8zQkUyX3E5TWNNMENuTDk5R1dtWmp3R2s?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "청와대 “한미정상 골프 회동, 계획된 일정 없어”",
+     "source": "KBS 뉴스",
+     "published_at": "2026-12-18T20:35:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tb1VvYjBWbW54elpHUUJXNXBwdVV5eUZXdlVmZmx4X25ja3BjUzVaYW9DVVVOY0ZzaFJLZDlXanVUUE04aGhZdzluYWZEUmYxeUk1ZGkzYXRkQm8?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "전쟁 장기화 이란 경제 10.8% 역성장…에너지난도 심화",
      "source": "KBS 뉴스",
      "published_at": "2026-12-18T20:02:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yMXQ2TEVYVy1NazBaVUtSMFpqMmFpeU5Bbl9pX2RoZUM2MlRoaUNPZnRYNW02UjVoWGRfbjRDc2hiQlkwcUpLeWxXREZ0NDFGRVdkMFFjS0NyNms?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "특검, ‘140억 대 납품 비리’ 전·현직 선관위 직원 2명 구속영장 청구",
-     "source": "KBS 뉴스",
-     "published_at": "2026-12-18T19:56:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FTEtzcXdVRUJRSjdVbDkybXdJYjZqcGVjZF9YN0dWSkoxLWw3N1NLWmtLcmZlT2plM2xaU3NnMTAwdlE1ZGlzbktCTUZHd21oZUJXeFZoZElXem8?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[뉴스7 충북 클로징]",
-     "source": "KBS 뉴스",
-     "published_at": "2026-12-18T19:52:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aX2VhRDBqeExvR1hXcjVNb1FoaGN1U243RlFQWWVBejVsckVBUkVTRVVxM1d0dmJWVEN2OTBidzdEMldvTlZTNnRDNGx5Z0RsUFk1akpXYV9kMGc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "영등포구 초등학교 앞에서 시내버스 사고…다친 사람 없어",
-     "source": "KBS 뉴스",
-     "published_at": "2026-12-18T19:51:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuOHNDczdHTW5GX1NyMVF1UWlJbWlCRGpGN2RMRDFIa2xWV3FWcnY1UGVtZjEzUjRxMUVVRGhZUWVlMlpQNWd4SEJvWGNWMTcyV2ZOcDl4YmRXZjg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "환자 4명 숨진 정신병원서 환자 간 폭행…경찰 수사 착수",
-     "source": "KBS 뉴스",
-     "published_at": "2026-12-18T19:49:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43WjhYVDRnUzh3bVJGZUVXOE9RRl9qQnBSTjU1eTRObEN4TEdWZWxmRnZyc0N4TUFNX0wtRThHbW5uOEJYc05IZHJLVk10aTdhd283QzdCdlNWb28?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-18T19:00:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 9,
    "keyword": "박동원",
-   "prev_rank": 2,
-   "rank_change": "▼3",
+   "prev_rank": 5,
+   "rank_change": "▼4",
    "traffic": "2000+",
-   "heat_score": 81,
-   "news_count": 35,
-   "news_new_1h": 1,
+   "heat_score": 65,
+   "news_count": 36,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"LG 우승 이끈 박동원…FA 협상서 4년 보장 못 받아\" — 재경일보 등 35건이 함께 보도됐어요.",
+   "summary": "\"LG 우승 이끈 박동원…FA 협상서 4년 보장 못 받아\" — 재경일보 등 36건이 함께 보도됐어요.",
    "related_naver": [
     "박동원 fa",
     "박동원 삼성",
@@ -437,15 +804,15 @@
      "from": "news"
     },
     {
-     "label": "LG",
-     "from": "news"
-    },
-    {
      "label": "포수",
      "from": "news"
     },
     {
-     "label": "없다",
+     "label": "LG",
+     "from": "news"
+    },
+    {
+     "label": "양의지",
      "from": "news"
     },
     {
@@ -453,11 +820,11 @@
      "from": "suggest"
     },
     {
-     "label": "박동원 이적",
+     "label": "박동원 삼성",
      "from": "suggest"
     },
     {
-     "label": "박동원 삼성",
+     "label": "박동원 이적",
      "from": "suggest"
     },
     {
@@ -505,16 +872,16 @@
    "pub_at": "2026-12-18T18:50:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 10,
    "keyword": "천천히 강렬하게",
-   "prev_rank": 3,
-   "rank_change": "▼3",
-   "traffic": "2000+",
-   "heat_score": 84,
+   "prev_rank": 6,
+   "rank_change": "▼4",
+   "traffic": "5000+",
+   "heat_score": 72,
    "news_count": 92,
-   "news_new_1h": 0,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"송혜교 숏컷, '천천히 강렬하게' 속 헤어가 유독 잘 어울리는 이유\" — 코스모폴리탄 코리아 등 92건이 함께 보도됐어요.",
+   "summary": "\"송혜교는 너덜너덜, 설현은 백지…‘천천히 강렬하게’ 다른 대본 활용법 [MK★…\" — 매일경제 등 92건이 함께 보도됐어요.",
    "related_naver": [
     "천천히 강렬하게 아역",
     "천천히 강렬하게 수위",
@@ -561,6 +928,13 @@
    ],
    "articles": [
     {
+     "title": "송혜교는 너덜너덜, 설현은 백지…‘천천히 강렬하게’ 다른 대본 활용법 [MK★이슈]",
+     "source": "매일경제",
+     "published_at": "2026-12-18T20:50:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4WlBGVUhrSFB6NkZJbW5fWlZrR0FyQTkxSzJVbGZ1c2hSX2FrVldjajNyYzZ0UUlod1ZjcWFLb2ZaUEw2eklpX3JqbE5UajgxT0dCQ295bw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "송혜교 숏컷, '천천히 강렬하게' 속 헤어가 유독 잘 어울리는 이유",
      "source": "코스모폴리탄 코리아",
      "published_at": "2026-12-18T18:10:00+09:00",
@@ -575,398 +949,21 @@
      "provider": "google_news"
     },
     {
+     "title": "‘천천히 강렬하게’ 노희경 작가, 유재석 만난다…내년 1월 ‘유퀴즈’ 출격 [공식]",
+     "source": "매일경제",
+     "published_at": "2026-12-18T17:57:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5qYkNYcjhfdUNQM0xxZ1o4MFhyQTZydWtTTFV1QnRLS3BfTEhUUTNkNThYQTB6dFRJWTVJUmYwczBDc2xPbVE?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "천천히 강렬하게, 송혜교·공유의 새로운 도전 담은 파트2 공개",
      "source": "중앙이코노미뉴스",
      "published_at": "2026-12-18T17:56:24+09:00",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UUWthck9vcE1TRnVEdE5vUVNCUURfWTJjZnNRb0RnVDBOMVBqblREQ1NJcWNRblFwdDRKRm8tVHQ5dTNVRTRMYlZ4aTlQZFppcEFVd1BuZW1YN0ctSXhOcUNuWjQwcVhqaVlRWEZORmNldw?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "느리고 때론 불편하지만…‘천천히 강렬하게’ [양추리]",
-     "source": "매일경제",
-     "published_at": "2026-12-18T17:47:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5lcnFtMFlGcVRmVnozYW1tVlRYZVdLWF9SV1dFZWRTOFluVWsyZVJiNllPZ1hXbHlKNEZKb2NYMzEtRlZuSnc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "버림받은 자매, 노래로 꿈꾸다…‘천천히 강렬하게’ 성장기 시작",
-     "source": "전남일보|진일보",
-     "published_at": "2026-12-18T17:14:43+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Ib3g5ZkpBMms4T0FrX0xBdUMxUzVFdm9kMXc5Wmxfc1FDTTZaam1rM001NUdoSGJaMUEza1JRc3hjYzNreXNoU3pGNHNLRVlxQ1dURDh2Rzl5Vi1iajNEM0pjdnpoLTVQblhSZm13SQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-18T18:40:00+09:00"
-  },
-  {
-   "rank": 7,
-   "keyword": "남희석",
-   "prev_rank": 4,
-   "rank_change": "▼3",
-   "traffic": "100+",
-   "heat_score": 60,
-   "news_count": 36,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"'서울대·고대·이대 합격' 남희석 딸, 4년 전 유튜브 출연 재조명 \"장래희망…\" — 엑스포츠뉴스 등 36건이 함께 보도됐어요.",
-   "related_naver": [
-    "남희석 나무위키",
-    "남희석 출연료",
-    "남희석 와이프",
-    "남희석 아버지",
-    "남희석 조상",
-    "남희석 큰딸",
-    "남희석 첫째",
-    "남희석 남보령"
-   ],
-   "related_topics": [
-    {
-     "label": "서울대",
-     "from": "news"
-    },
-    {
-     "label": "합격",
-     "from": "news"
-    },
-    {
-     "label": "이대",
-     "from": "news"
-    },
-    {
-     "label": "동시",
-     "from": "news"
-    },
-    {
-     "label": "남희석 첫째딸 대학",
-     "from": "suggest"
-    },
-    {
-     "label": "남희석 부인",
-     "from": "suggest"
-    },
-    {
-     "label": "남희석 자녀",
-     "from": "suggest"
-    },
-    {
-     "label": "남희석 큰딸",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "'서울대·고대·이대 합격' 남희석 딸, 4년 전 유튜브 출연 재조명 \"장래희망=의사\" [엑's 이슈]",
-     "source": "엑스포츠뉴스",
-     "published_at": "2026-12-18T17:40:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9uUzhUMnhHN0ptRFJyQmNCVVRuTHVaRWtaN0NZVEdCREZwZmhvczRjNXp2RHgyWFhQMmtuTWNDeGFtX1dEV3RPeXlORktnQzdyUFhYUw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘서울대 유전자’ 남희석 딸, 이대에 고대까지 추가요...자식농사 활짝 웃었다",
-     "source": "뉴스엔",
-     "published_at": "2026-12-18T15:06:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15SGVxSWpPMG01WlhuQ1g3THJoRmM4a1M3aGpBT2VQOWpBVzYzSnZSOTBHUUNGVlJoWjE3M0o4QUxFYmlVY2JBQ1FJZ3JMTlJYM2wxSC0ySDA2cW5qdXBldXhTOVVIYUFu?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'남희석 딸' 하령 양, 서울대·이대 모두 합격…치과의사 母와 동문될까",
-     "source": "서플 뉴스",
-     "published_at": "2026-12-18T14:50:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QMXo2bFZzN2NtajZnMVV2S19YcFpwNzVaZGdqSXdXY20tRThuUnlzTThZemI0QTNxSkZBNEl0SXJXdUloR2Y3R2VrOGZrUFlNSHR4UTBtU3NESWJr?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'남희석 딸' 하령 양, 서울대·이대 모두 합격…치과의사 母와 동문될까",
-     "source": "픽콘",
-     "published_at": "2026-12-18T14:43:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44R05MU2F5UXd1YW11S2hKU2VsVS1ONHE0OWdwRWM5TjB1ZWdqWWMyVHk2WG1POEYzSE93aVBibmxuaEtiOXNQVjJzb1NwZS1tbGd3OEdDcTZwenNOSGlvTkpLUklLaEcyUWdYbXBMdEZlN1NpREx2N2tB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'남희석 딸' 하령 양, 서울대·이대 모두 합격…치과의사 母와 동문될까",
-     "source": "Chosunbiz",
-     "published_at": "2026-12-18T14:43:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT3lMeGNhTW1HVG8xb3J6QU8xMnNZM0k4UWhNajl2M0tNd1otRVQ0c2N5U0dRWDdQa1dvTXVHOXdEREt1Y1prN0tBY0hpaWdQaThiRTY1dFFnVzVheVRiYU9hQmZxakFXOUxjTWMydGdGX1BWbVV2WlJkQldwaUFIQjRDbHhKdjdDZi1vUEZoSXF0bVXSAacBQVVfeXFMTXBKUVRWdS1ZbGxnZ2FqR1NUb29sVHkzckVhbUxxMTFQbFBwSWxpVTN1YlZPNmNkMkg0bmhkdGl2QzdtMXcwT2RNZlByRUNrZGJkUUJleGdWWGVyZDNCWTREOXMxRkFfWnpRMUwxUTlsREhHSTJNRnhzWkI0ZVpmYlFLZ1JwSWU0NGhUVkUzaXdsUy0tY1UyckpaTFV4TThnbGxYU3AzbWM?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-18T18:30:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "가요대축제",
-   "prev_rank": 6,
-   "rank_change": "▼2",
-   "traffic": "500+",
-   "heat_score": 72,
-   "news_count": 100,
-   "news_new_1h": 11,
-   "news_provider": "Google News",
-   "summary": "\"이수만 가요대축제 개막 선언…A2O 세 그룹 총출동\" — 재경일보 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "2026 가요대축제",
-    "kbs 가요대축제 2026",
-    "가요대축제 라인업",
-    "kbs 가요대축제",
-    "가요대축제 방청",
-    "2026 가요대축제 라인업",
-    "kbs 가요대축제 방청신청",
-    "2026 가요대축제 방청"
-   ],
-   "related_topics": [
-    {
-     "label": "KBS",
-     "from": "news"
-    },
-    {
-     "label": "이수만",
-     "from": "news"
-    },
-    {
-     "label": "A2O",
-     "from": "news"
-    },
-    {
-     "label": "출격",
-     "from": "news"
-    },
-    {
-     "label": "가요대축제 라인업",
-     "from": "suggest"
-    },
-    {
-     "label": "가요대축제 2026",
-     "from": "suggest"
-    },
-    {
-     "label": "가요대축제 방청",
-     "from": "suggest"
-    },
-    {
-     "label": "가요대축제 방청신청",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "이수만 가요대축제 개막 선언…A2O 세 그룹 총출동",
-     "source": "재경일보",
-     "published_at": "2026-12-18T20:35:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10LWdqUGl4Y2tWdmhyNzVNUV8zRUk3Zmp2a09rYUdvbHJjNGJEY1FsVnZnUkdoYXdSSGE3YURXREVfYWFmU3RrWEgyQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'카리나 산타걸' 이을 '21세' 여돌 착장 등장...방지민, '초미니 레드 드레스 입고 추영우와 손하트('가요대축제')",
-     "source": "mhnse.com",
-     "published_at": "2026-12-18T20:29:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TQzczbklsbFdSZHFzS0FwUG9ZX1dLOUNVRVg4SmVXZzJiNTQwUnNHNlNQeWctS25DOFZUdTFrY3VqR3lEb2s2Qms2dUktY0JMTzhCeWxaXzBxU21GbDVIQ1JGdw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "베스티, 오늘(18일) ‘2026 KBS 가요대축제 글로벌 페스티벌’ 출격!",
-     "source": "RNX뉴스",
-     "published_at": "2026-12-18T20:24:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Sem1qamc0MXozRmRPTmNYTWlLYUxxVXRpSEJ5REhHaHNKOWtBakh2ME9sSzFzZnRGbTNHeVUzUnFUNWxfcnNQbk1FaFlxU3JvNXd6MTgza1FaWUdVYmtSZkp3?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이수만, A2O 사단 이끌고 '가요대축제' 오프닝 장식 \"새로운 순간\"",
-     "source": "스타뉴스",
-     "published_at": "2026-12-18T20:16:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xSWlfbVZlNld3LVNOVUEtRGV1WGhxa0R2Tl9mVnljMEpDeUprT3VEdjU5U2tVS3pFeXlFLVhNYnZaQ1BkeVNwSDk4SndNWHdmcVc4TzA4OXZOUjFnT2xtRnVHaXdJc0pHQlYySHhjTnZjcFE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[왓IS] ‘가요대축제’ 개회사 이수만, A2O 라이트·메이·소울 출격...18분 오프닝 채웠다",
-     "source": "일간스포츠",
-     "published_at": "2026-12-18T20:16:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11dGxPVUxYNWdXbnpROUJ1MElUZm1jc0hVcGlxT2JLaTQ4U2hkdEVLb1lYd210NW4wY01TRk45ZE00T2FIbVpUclVRWDdlRE1iTE94VTRoTktqalE?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-18T18:20:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "임은정",
-   "prev_rank": 5,
-   "rank_change": "▼4",
-   "traffic": "1000+",
-   "heat_score": 63,
-   "news_count": 23,
-   "news_new_1h": 3,
-   "news_provider": "Google News",
-   "summary": "\"임은정, 한준호 장관 임명 전부터 반대…\"대통령 말려달라 했다\"\" — 톱스타뉴스 등 23건이 함께 보도됐어요.",
-   "related_naver": [
-    "임은정 검사",
-    "임은정 대표"
-   ],
-   "related_topics": [
-    {
-     "label": "한준호",
-     "from": "news"
-    },
-    {
-     "label": "경찰청",
-     "from": "news"
-    },
-    {
-     "label": "중수청",
-     "from": "news"
-    },
-    {
-     "label": "헌혈",
-     "from": "news"
-    },
-    {
-     "label": "임은정 검사",
-     "from": "suggest"
-    },
-    {
-     "label": "임은정 검사 남편 직업",
-     "from": "suggest"
-    },
-    {
-     "label": "임은정 한준호",
-     "from": "suggest"
-    },
-    {
-     "label": "임은정 검사 남편 프로필",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "임은정, 한준호 장관 임명 전부터 반대…\"대통령 말려달라 했다\"",
-     "source": "톱스타뉴스",
-     "published_at": "2026-12-18T20:25:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5PNEFEM09HN0ZnNllDMEVuNDdhcGxPSGt0cFdEYjY0bFhfSU9Jc0p3RUFrOWtiSnR5UFlSV0JxVTVNQTd4VGpEZnJpMjV1N1VlZDJRZzNBOUtqbGN4dGtGTk5iWU5qam0xMVlqajRaVTdVUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "임은정 “헌혈·골수구별 못 한 한준호, 경찰청·중수청 구별하겠냐고 걱정하는 시민과 공직자들 많아”",
-     "source": "강원일보",
-     "published_at": "2026-12-18T20:16:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kTmtpanhfdHBmbE8wZnFSZk1SZlZ1bEh1N2tEWjRHU2lrS0JRQXVtelNreEsyRjdxQk5Pb25vaXZpUThMVTVhS2tta1lDUVozdVMzczBJZFhRNDQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "한준호 저격한 임은정 \"헌혈·골수 구별 못하는데 경찰청·중수청은 하겠나\"",
-     "source": "매일경제",
-     "published_at": "2026-12-18T19:45:59+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBdGdKZmlxUU1qQW5iMTlIZjNmdXBDVDJUWVRxRFpNVEZXbWlOZUVraFYtZ2NqZXVwZUdTOWIzWU52enhIcWtleDlSVV96NzRwbDlaQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“헌혈과 골수기증도 구별 못하는데…” 임은정, 한준호 맹폭 [현장영상]",
-     "source": "채널A",
-     "published_at": "2026-12-18T19:03:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yUWlETTZBYWczNEZkMnVBZ3gza1g1ODBzY29Vd2NObFRvZmI2SnZMZmhTSVJJT1pCZEpwZUwyZEFVQjNaODhSVDY0akhVdGpDb3UtWGE4YVVZZk54WWfSAWNBVV95cUxQd1dMZUkycmx3bFhEaFRpSlVUejdUMXgzdEc1TndjLUxKTksxM1pnZlU4X2pBTDZsWWl2dWpXbHBEWWlDc093RTNoTDlTLWJfRkZaVzdlQ3hoT1A5Sll1SlBOU2M?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "임은정 “한준호, 헌혈·골수 구별 못 하는데 경찰청·중수청 구별하겠나”",
-     "source": "위키트리",
-     "published_at": "2026-12-18T18:49:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ENzBvOUp2NFVkRzVOWjh3VXJ2ekEtS1Nlc2RXZ0hUMkJpVkR4ckpvZVNiWkRqRTNrSkJIUFh5RmtsZzBxY2puQS1yUmlDZFpKczhma0hB?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-18T18:20:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "2호선",
-   "prev_rank": 7,
-   "rank_change": "▼3",
-   "traffic": "1000+",
-   "heat_score": 56,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"서울 지하철 2호선 신호 장애→운행 중단\" — 톱스타뉴스 on MSN 등 12건이 함께 보도됐어요.",
-   "related_naver": [
-    "2호선 노선도",
-    "서울 2호선 노선도",
-    "부산 2호선",
-    "2호선 세입자",
-    "2호선 김포",
-    "2호선 막차",
-    "2호선 파업",
-    "부산 2호선 노선도"
-   ],
-   "related_topics": [
-    {
-     "label": "퇴근길",
-     "from": "news"
-    },
-    {
-     "label": "지하철",
-     "from": "news"
-    },
-    {
-     "label": "운행",
-     "from": "news"
-    },
-    {
-     "label": "서울",
-     "from": "news"
-    },
-    {
-     "label": "2호선 신호장애",
-     "from": "suggest"
-    },
-    {
-     "label": "2호선 지연",
-     "from": "suggest"
-    },
-    {
-     "label": "2호선 고장",
-     "from": "suggest"
-    },
-    {
-     "label": "2호선 정차",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "서울 지하철 2호선 신호 장애→운행 중단",
-     "source": "톱스타뉴스 on MSN",
-     "published_at": "2026-12-18T11:58:45+09:00",
-     "url": "https://www.msn.com/ko-kr/news/other/%EC%84%9C%EC%9A%B8-%EC%A7%80%ED%95%98%EC%B2%A0-2%ED%98%B8%EC%84%A0-%EC%8B%A0%ED%98%B8-%EC%9E%A5%EC%95%A0-%EC%9A%B4%ED%96%89-%EC%A4%91%EB%8B%A8/ar-AA2jRw3v",
-     "provider": "bing_news"
-    },
-    {
-     "title": "퇴근길 서울 지하철 2호선 신호 장애…22분 만에 복구(종합)",
-     "source": "이데일리 on MSN",
-     "published_at": "2026-12-18T10:50:37+09:00",
-     "url": "https://www.msn.com/ko-kr/news/other/%ED%87%B4%EA%B7%BC%EA%B8%B8-%EC%84%9C%EC%9A%B8-%EC%A7%80%ED%95%98%EC%B2%A0-2%ED%98%B8%EC%84%A0-%EC%8B%A0%ED%98%B8-%EC%9E%A5%EC%95%A0-22%EB%B6%84-%EB%A7%8C%EC%97%90-%EB%B3%B5%EA%B5%AC-%EC%A2%85%ED%95%A9/ar-AA2jRjpW",
-     "provider": "bing_news"
-    },
-    {
-     "title": "서울 지하철 2호선, 신호 장애로 퇴근길 운행 지연…22분만에 복구",
-     "source": "머니투데이",
-     "published_at": "2026-12-18T07:16:00+09:00",
-     "url": "https://www.mt.co.kr/society/2026/12/18/2026121819511597788",
-     "provider": "bing_news"
-    },
-    {
-     "title": "퇴근길 서울 지하철 2호선 줄줄이 멈췄다…신호 장애에 운행 지연",
-     "source": "경기일보",
-     "published_at": "2026-12-18T06:46:00+09:00",
-     "url": "https://www.kyeonggi.com/article/20261218580310",
-     "provider": "bing_news"
-    },
-    {
-     "title": "[속보] 퇴근길 지하철 신대방-합정역 신호장애로 2호선 운행 차질…신호는 22분만 복구",
-     "source": "디지털타임스",
-     "published_at": "2026-12-18T06:19:00+09:00",
-     "url": "https://www.dt.co.kr/article/12101380",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-18T18:20:00+09:00"
   }
  ],
  "daily": [
@@ -1147,5 +1144,5 @@
   "news_count": 49,
   "at": "2026-12-17T23:56:47+09:00"
  },
- "daily_runs": 42
+ "daily_runs": 43
 }
