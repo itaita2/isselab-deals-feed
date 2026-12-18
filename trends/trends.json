@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-18",
- "updated_at": "2026-12-18T10:56:20+09:00",
- "updated_at_unix": 1797558980,
+ "updated_at": "2026-12-18T11:07:22+09:00",
+ "updated_at_unix": 1797559642,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,35 +14,129 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 9,
+   "ok": 10,
    "total": 10
   },
   "google_suggest": {
-   "ok": 9,
+   "ok": 10,
    "total": 10
   },
   "google_news_rss": {
-   "ok": 10,
-   "total": 759,
+   "ok": 9,
+   "total": 723,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": null
+   "ok": 1,
+   "total": 12,
+   "http": 200
   },
   "news_provider_last": "google_news",
-  "news_provider": "Google News",
-  "fetched_at": "2026-12-18T10:56:20+09:00"
+  "news_provider": "Bing News · Google News",
+  "fetched_at": "2026-12-18T11:07:22+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "오늘의운세",
+   "keyword": "병무청",
    "prev_rank": null,
    "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 90,
+   "news_count": 63,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"제주 입영판정검사 내년부터 연 3회·22일로 확대\" — 한라일보 등 63건이 함께 보도됐어요.",
+   "related_naver": [
+    "병무청 홈페이지",
+    "병무청 전화번호",
+    "병무청 누리집",
+    "병무청 신체검사",
+    "병무청장",
+    "인천병무청",
+    "서울지방병무청",
+    "대전병무청"
+   ],
+   "related_topics": [
+    {
+     "label": "병역판정검사",
+     "from": "news"
+    },
+    {
+     "label": "1월",
+     "from": "news"
+    },
+    {
+     "label": "본인선택",
+     "from": "news"
+    },
+    {
+     "label": "사회복무대상",
+     "from": "news"
+    },
+    {
+     "label": "병무청 누리집",
+     "from": "suggest"
+    },
+    {
+     "label": "병무청 전화번호",
+     "from": "suggest"
+    },
+    {
+     "label": "병무청장",
+     "from": "suggest"
+    },
+    {
+     "label": "병무청 민원포털",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "제주 입영판정검사 내년부터 연 3회·22일로 확대",
+     "source": "한라일보",
+     "published_at": "2026-12-18T09:49:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XalZjZzUxanBvRjFtZloxQnZ4cjdJaWl4UFNDRjhPRjFBNHc5ZWNoWXlHWEREVmpZLVFmX0tsejhFSnR5QUJUNUk0eFhfMDY2bjhXcDBoQ0ExS3cyS25zY3k1cFBPQ0w4cGc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "제주 입영판정검사 연 2회→3회…검사장 선택 폭도 확대",
+     "source": "연합뉴스",
+     "published_at": "2026-12-18T09:37:30+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RbENxSGU1NkVDaVBUOGhkbkZpRF9oc2gyblgwM0tVZWxRbzRFNVc4bU1WTWt6bmZqYXBBTTF0QUFVVzFvXzRmbGstZ3pHV3ozaVlNR2JyUGhVbFnSAWBBVV95cUxPT3p1Q2JvQ0hWYktTMlZPZzF3RVhQRGZRMGhqa0pNZVJtOXVlWWtKTUdFNGktU0Q3TTBTemJiTS1tYk1wakd2MVJmSGNhZTFUM3FPVGRNNUlQWmtlTWdiNC0?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[패트롤]영천시-대구시의회-대구환경청-대구경북병무청",
+     "source": "에너지경제신문",
+     "published_at": "2026-12-17T21:18:12+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LcGdaUzkzc2x0S0FsbURoeG1tTlJKYndVR0pWYVhJdXVjdFI3R2FIaXZLdmt3TzhrQkdmbm8zNlV4OUxfOUdERmhuQ1FJelB3cWRBS29Xd3NETmM?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "병무청, 안전보건 우수기관 시상… 내년도 관리 방향 논의",
+     "source": "타임뉴스",
+     "published_at": "2026-12-17T20:11:23+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zY2NWbmdkYy1LSlRKRG9pNVlTTzdiNmdFTlB0NFhpSks2ZW5ybElZd1g1eDBVVVd3WElVMk9rSDhTa2VBQW9rY2xhU1VtWWxaSl91TA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "대구경북병무청, 2026년 사회복무대상 자체 시상식 개최",
+     "source": "NSP통신",
+     "published_at": "2026-12-17T17:29:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDTFBQMXhyLWhZOGtPZlhubUEwU3pTd0R3LWZSMy1ZODQ0dko2UmxyY3pTWnNRZ3NlQ0F6ODRGOU5GMGZMNFlUQy1sVzJGa0JfTFpfQk1mdkJPS0lJT05QSQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-18T10:00:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "오늘의운세",
+   "prev_rank": 1,
+   "rank_change": "▼1",
    "traffic": "2000+",
-   "heat_score": 100,
+   "heat_score": 97,
    "news_count": 100,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -125,16 +219,16 @@
    "pub_at": "2026-12-18T09:50:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "쵸비",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 84,
-   "news_count": 88,
-   "news_new_1h": 0,
+   "heat_score": 81,
+   "news_count": 90,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"젠지 ‘쵸비’ 정지훈, ‘2026 LCK 어워드’ 올해의 선수상 등 5관왕\" — 워크투데이 등 88건이 함께 보도됐어요.",
+   "summary": "\"‘쵸비’ 정지훈 첫 LCK 올해의 선수…젠지 4개 부문 석권\" — 재경일보 등 90건이 함께 보도됐어요.",
    "related_naver": [
     "쵸비 나무위키",
     "쵸비 성수",
@@ -167,19 +261,26 @@
      "from": "suggest"
     },
     {
+     "label": "쵸비 나이",
+     "from": "suggest"
+    },
+    {
      "label": "쵸비츠",
      "from": "suggest"
     },
     {
      "label": "쵸비 메이플 닉",
      "from": "suggest"
-    },
-    {
-     "label": "쵸비 나이",
-     "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "‘쵸비’ 정지훈 첫 LCK 올해의 선수…젠지 4개 부문 석권",
+     "source": "재경일보",
+     "published_at": "2026-12-18T11:01:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XNy1NekxWY3d3RDNIV09HS0g0X1F5c0lWV1BRMGE1Q1VIdENOZjd2U25SNVVzUklvYXBNMkdDY1daSVlNS0tURWtBVQ?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "젠지 ‘쵸비’ 정지훈, ‘2026 LCK 어워드’ 올해의 선수상 등 5관왕",
      "source": "워크투데이",
@@ -207,28 +308,21 @@
      "published_at": "2026-12-17T22:58:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IZGVCZ3hGa2lacVlubzBoTFIxRGxEMXpDcndKWEtwcXZkRDFuNFRJd2wxdmlnN05QRlJuS2otWkE4UTVKakx4OGg3MmZINS01LUtHLXVXbw?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "쵸비 정지훈, 생애 첫 LCK 올해의 선수 선정",
-     "source": "재경일보",
-     "published_at": "2026-12-17T21:48:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96OFliQW1mNVJjOGdtOHRLNENiYmtmNTZHRFlnTW1WLXZNb21mZjdMM0huQ1FTQWRwMUZOTGJUYm95dVBVMmNKY0RmQQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-18T09:50:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "감사",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 82,
+   "heat_score": 79,
    "news_count": 97,
    "news_new_1h": 13,
    "news_provider": "Google News",
-   "summary": "\"김준성 서울시의원, 출입기자단이 뽑은 ‘2026 행정사무감사 우수의원상’ 수상\" — 대한일보 등 97건이 함께 보도됐어요.",
+   "summary": "\"인천유나이티드, ‘인턴 특혜 채용’ 의혹 추가 감사…필요 시 수사 의뢰\" — 경기일보 등 97건이 함께 보도됐어요.",
    "related_naver": [
     "감사 김동률",
     "감사합니다",
@@ -275,10 +369,31 @@
    ],
    "articles": [
     {
+     "title": "인천유나이티드, ‘인턴 특혜 채용’ 의혹 추가 감사…필요 시 수사 의뢰",
+     "source": "경기일보",
+     "published_at": "2026-12-18T11:01:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OM1h6em11TXM0T0JlaXdtUzFKNzNQeko3ZjlfaGlOdHBsZlFwSEEtbFNfYUQ5UWZsOXhfTEVSYy0xSFNmcjlCOERJRk8td3VwN0dPVFM5dG5jSzg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이충우, “㈜토암콘크리트 성금 기탁에 감사… 시민 모두가 따뜻한 겨울 보내도록 할 것”",
+     "source": "서울뉴스통신",
+     "published_at": "2026-12-18T10:57:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qSXZyU3pYUlFvZWIxakthMHV2SHM5Q1JuLUsxNXlHYjBFTHpZa3VlOUpDaURRMFA5YmpJZjZrajdfQVJPX29GYjdUQV80dTA4NDVTLU5WRHJPYkxVby1DWWFFc3JzLV94QnVN?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "김준성 서울시의원, 출입기자단이 뽑은 ‘2026 행정사무감사 우수의원상’ 수상",
      "source": "대한일보",
      "published_at": "2026-12-18T10:53:15+09:00",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84UDhpc2IwWFp5cmpuU1BmMDFlUlZnXzJsSG14YjBzbUFteUpPNDBrSVB3aXFmMGFUVzFLaU5DLVlEdXIwY21YOERqVUM4NkhSNW5wT2djNDVjaWV5QmplOGV4aFNrTTA2d3c4b3loaw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "박은주 도의원, 행정사무감사 우수의원상 수상",
+     "source": "파주타임스",
+     "published_at": "2026-12-18T10:52:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6WUg4Uml5NjJ1SHpBM0pzeWduMlV2QWlTOTBfZWlob0JMRkVZSWFuZGh0cWhvazV2UXZwWW5rVTdkYkdyaDZsQWcwdTZveWZNeERoWXRYZ0EzVUhUZVFsb1lKd2J1RWl0bHc?oc=5",
      "provider": "google_news"
     },
     {
@@ -287,42 +402,21 @@
      "published_at": "2026-12-18T10:47:59+09:00",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yWUlHN3p0c29rYW9EMWpyWk93WDRZaXQ2SkREUXAtdE8xMy10VkVTbnB3Z2dMNDlIbkRpem5UaDRiTHgwbmJrWWtabVl4WlI0OEFxX1U0OGhzVlhIbEoyS2VLdFVzQ0hjWmtub3dJZmwzekFpeGFISkI2MjE?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "경기도의회 농정해양위, 행정사무감사 우수위원 6명 선정",
-     "source": "천지일보",
-     "published_at": "2026-12-18T10:47:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjMEVOMW0wY3ZhVmpCZVlvd19FVk9xQ2FRbjVmYjJ6YmUxUExhOUpfOTVhQzUwcExxTFFlN0dHZHlIeFlWeWdMMXhLLWVtM3d6a3NWZXhMRWQ3S0ExWk43LWJJX1IxMkVqWEE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "정종혁 경기도의원, 2026년 행정사무감사 우수의원 표창 수상",
-     "source": "서프라이즈뉴스",
-     "published_at": "2026-12-18T10:44:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tUDlyaHlRbXhzWXBDMnNvYll4ZGNsazFvN0JMUmVvRGhlajNKTmc5UFdDMjZWZU8zZTJ2UDlGamk3V3pkT285ZFYxc1dTU2RDU25JWTVTTlV1U2NleDZZb1ZqZXhDNDIzS25JQ0lB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "장한별 의원, 기획재정위원회 ‘2026년도 행정사무감사 우수위원’ 수상",
-     "source": "서프라이즈뉴스",
-     "published_at": "2026-12-18T10:44:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IUE5Leks3TEJzcmV1aElxdHdESGhiWWFhQ3pKOUR4b3VUOENmanJzeEhIblp2Y3BkNHN1UU04M3JYMlNLZExSYURVbzhoQ2hydDR6UjFKb0lxbGxtWWtBSnVVQkhXWU5nam4za0JB?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-18T09:30:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "산타",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 4,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 79,
-   "news_count": 100,
-   "news_new_1h": 21,
-   "news_provider": "Google News",
-   "summary": "\"“산타도 쉬어 가세요”…까사미아, AI로 만든 크리스마스 영상 공개\" — 한국경제 등 100건이 함께 보도됐어요.",
+   "heat_score": 63,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"JTBC 특집 방송 '산타셰프'… 연말 맞아 환아 가족들에게 선사하는 특별한…\" — JTBC뉴스 on MSN 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "산타 카리나",
     "산타페",
@@ -339,15 +433,15 @@
      "from": "news"
     },
     {
-     "label": "선물",
+     "label": "산타셰프",
      "from": "news"
     },
     {
-     "label": "분천산타마을",
+     "label": "특별한",
      "from": "news"
     },
     {
-     "label": "산타가",
+     "label": "이벤트",
      "from": "news"
     },
     {
@@ -369,50 +463,144 @@
    ],
    "articles": [
     {
-     "title": "“산타도 쉬어 가세요”…까사미아, AI로 만든 크리스마스 영상 공개",
-     "source": "한국경제",
-     "published_at": "2026-12-18T10:42:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEcldMQTNXb2NFTmpUSkxHd3hFelhmRVRNdENJVkdfTXF1clZIeHFfVG03MmNHSHMtSm9hYmlUQjdBUXNzX1NFRm11Z05yNVBFZHpUSFdHUmdZQQ?oc=5",
-     "provider": "google_news"
+     "title": "JTBC 특집 방송 '산타셰프'… 연말 맞아 환아 가족들에게 선사하는 특별한 한 끼!",
+     "source": "JTBC뉴스 on MSN",
+     "published_at": "2026-12-18T01:35:01+09:00",
+     "url": "https://www.msn.com/ko-kr/entertainment/%EC%9D%BC%EB%B0%98/jtbc-%ED%8A%B9%EC%A7%91-%EB%B0%A9%EC%86%A1-%EC%82%B0%ED%83%80%EC%85%B0%ED%94%84-%EC%97%B0%EB%A7%90-%EB%A7%9E%EC%95%84-%ED%99%98%EC%95%84-%EA%B0%80%EC%A1%B1%EB%93%A4%EC%97%90%EA%B2%8C-%EC%84%A0%EC%82%AC%ED%95%98%EB%8A%94-%ED%8A%B9%EB%B3%84%ED%95%9C-%ED%95%9C-%EB%81%BC/ar-AA2jP5oe",
+     "provider": "bing_news"
     },
     {
-     "title": "트리니티항공 임직원, 아이들 위한 산타로 변신",
-     "source": "ER 이코노믹리뷰",
-     "published_at": "2026-12-18T10:32:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5M09iYlQ0bHNUa0VsZUFsM1htNjdsUzhFck9nVEprc1drWE5GX1lNS1JNVlplVFJ6WnVXRVlNdjZESlRVc0oxRlg1Ql8zbmVpNmNUY3VTRmMxM0luOU5HeWdTZnR0b185ZVdVcQ?oc=5",
-     "provider": "google_news"
+     "title": "산타클로스를 만나러 갑니다…세계의 산타마을 여행",
+     "source": "여행레저신문",
+     "published_at": "2026-12-18T00:32:00+09:00",
+     "url": "https://thetravelnews.co.kr/2026/12/world-santa-claus-villages/",
+     "provider": "bing_news"
     },
     {
-     "title": "[카드] 현대차증권, 크리스마스 맞이 '산타 레오' 인증샷 이벤트…연말 나눔 실천",
-     "source": "프라임경제",
-     "published_at": "2026-12-18T10:32:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YMlZEaUYxblJKUm9rTmxQRXEwYzdxYWNJdV9WQmwtZUlpVUlLc0pEZFg3cnYtSXBNVW9mV1Ewa2x1Qnh0dF8wd1lhMWFGY1N2UlFXSFlTSDJybGJJaGUxYmljYXlNdw?oc=5",
-     "provider": "google_news"
+     "title": "횡성 (장)‘신상 산타’가 전하는 크리스마스 선물",
+     "source": "쿠키뉴스",
+     "published_at": "2026-12-17T22:10:00+09:00",
+     "url": "https://www.kukinews.com/article/view/kuk202612170240?mtm_campaign=naver",
+     "provider": "bing_news"
     },
     {
-     "title": "계룡시어린이·사회복지급식관리지원센터, ‘찾아가는 용용산타’ 특화사업 운영",
-     "source": "일간투데이",
-     "published_at": "2026-12-18T10:29:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVNTRlUGNSODhpOHZCZFpkQzRoRjlxMmNTRmV1bUNGSjl2UkI0d1A2QVgtOEo2SkFnenllX2ZqREtsOFdnamhjblMyTjVmVWJ1QVUwaEtjd3BvdFhfUXdDeGpoZUVHamc3b2VR?oc=5",
-     "provider": "google_news"
+     "title": "현대차증권, '산타 레오' 인증샷 이벤트…발달장애인 예술가 창작 지원",
+     "source": "파이낸셜뉴스",
+     "published_at": "2026-12-17T21:49:00+09:00",
+     "url": "https://www.fnnews.com/news/202612181031208491",
+     "provider": "bing_news"
     },
     {
-     "title": "MK Pick | 피자헛, 크리스마스 프로모션 ‘산타의 선물’ 진행",
-     "source": "매일경제",
-     "published_at": "2026-12-18T10:29:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ucWpkc21RclVNdlJoS0duSWYxSkg1RmRDT0cyVm1MU1RTTlNHS1QzSzJXTVNPQk9rRERBUTJ4dHNLT2JscmUtWmRHcS00cV9F?oc=5",
-     "provider": "google_news"
+     "title": "'고딩형사' 윤경호·김혜윤, 교복 입고 일일 산타 변신…크리스마스 특별 이벤트",
+     "source": "iMBC 연예",
+     "published_at": "2026-12-17T21:39:00+09:00",
+     "url": "https://enews.imbc.com/News/RetrieveNewsInfo/528547",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-18T09:30:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
+   "keyword": "anthropic",
+   "prev_rank": 7,
+   "rank_change": "▲1",
+   "traffic": "100+",
+   "heat_score": 69,
+   "news_count": 98,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"Anthropic, 적격 최종 고객 대상으로 데이터 미보존 베타 확대\" — Unite.AI 등 98건이 함께 보도됐어요.",
+   "related_naver": [
+    "ANTHROPIC* CLAUDE SUB",
+    "Anthropic",
+    "anthropic 뜻",
+    "Anthropic, PBC",
+    "anthropic pbc",
+    "ANTHROPIC* CLAUDE",
+    "anthropic ai",
+    "ANTHROPIC* CLA"
+   ],
+   "related_topics": [
+    {
+     "label": "투자의견",
+     "from": "news"
+    },
+    {
+     "label": "개시",
+     "from": "news"
+    },
+    {
+     "label": "AI",
+     "from": "news"
+    },
+    {
+     "label": "Claude",
+     "from": "news"
+    },
+    {
+     "label": "anthropic stock",
+     "from": "suggest"
+    },
+    {
+     "label": "anthropic 주가",
+     "from": "suggest"
+    },
+    {
+     "label": "anthropic 뜻",
+     "from": "suggest"
+    },
+    {
+     "label": "anthropic api",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "Anthropic, 적격 최종 고객 대상으로 데이터 미보존 베타 확대",
+     "source": "Unite.AI",
+     "published_at": "2026-12-18T04:20:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV2F0dmdWRnRfc3RSNEFvWG5xVGQ3bUl4dzhnYVl2dWNtREREZmxLemZrYzMwNU5mUThlQU4wUnFfalFwaUdrZndnb1FGWGkzTHp2ZjFkdktPeWNDVUJIeGRCWmZlRklBZlAxaW9yVUh0RGhTenRzUHBreVVsMDM2ODhEQ2dia0JROUNiOUlaZ0lseGlCNkJaRw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "Anthropic, Claude 빠른 쓰기와 실시간 번역 베타 출시",
+     "source": "Unite.AI",
+     "published_at": "2026-12-18T03:23:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNHE5b2NfTlpRcVBpeWNvejYwd3JNZmJZWjAydTFaNDcwSDlKYkVIdVliMEJOUVBydzJaV1RfVTVzTlZLZ3o0UUpyUWczNXk5dnVTcUZBb3hBVm1LSUN1WnVad0JTQzNGdzhJS2VSNF8za21OOEt3SVNRTTdZRG5lSzdPT3c5c1JybFg0cnNSR2NPV3lnX1E?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "Anthropic, 실험실 검증 보조금과 함께 Claude Conjectures 공개",
+     "source": "Unite.AI",
+     "published_at": "2026-12-18T02:37:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNHlvSmZnT2pZLXM4SnJDQ0xqcjZXYXgyTVZDN2VLMXVSdHNQSG5CQzhuclhEZ1U5Q1E5d2toTHhZUWR3azFXdmVJbHdDZi1tQVBoVnR6Y0xheTdlNnlRU2dOeV9JeVNBUXdnWm96bEVuV1VWSUxTUVdkdk1yYkVNb3lBbE5LaFBXV3NweGh5VlFUMjNE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "Super Micro Soars 7%, Dell Up 7% as Anthropic Eyes $17 Billion for Nvidia Chips",
+     "source": "TIKR.com",
+     "published_at": "2026-12-18T00:50:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbThZVGNHSzlDQ3A3d1plcU1vejJvRjZHVHNZcXpGNFNyVFBrTklnUGpKYlFWT0h1SGstSjFEaG5HaFBDcUxEMDRoSUtIZE42VTVrd0Z1SHFkOS1pNWgtN1QxbjJLTXdSVFJ2akZIeUdvN0NLN2VVUkh5WnRGV3BfT1FYbXZob254RDhkdnJfQXJMVXZlMl91eTlxOVhQU2dVZVdKWXV6NA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "전 OpenAI·Anthropic 직원들, 선서하고 \"전 직장이 안전을 소홀히 했다\" 폭로",
+     "source": "Korben",
+     "published_at": "2026-12-18T00:23:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSjZMQmpNbV9HM2hqcjNfeGl4TkdGclg0VlppeV9jcnhSMnl3c0l0ZHF5Tnd4aFcwNXRqdVp4MWc5d3NqZXoyX2IwRDhmTW1FSl9HWEtod29OWDg4T2NNSnlkcVl1QUFKYWxQbmNRUmhPYktMQm9fUjF2aW4wUkV2RFdSa2NyWnhMMTRUcms4eklaR0pDck12eE1UUzBabmFMLVE5SlBOa05rNEwybUJXLXA5NXNjWkQyRVNERllnYnVnTVJfVGV4ZWZINkh4NG42VVpzNg?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-18T09:20:00+09:00"
+  },
+  {
+   "rank": 7,
    "keyword": "항공대",
-   "prev_rank": 1,
-   "rank_change": "▼4",
+   "prev_rank": 5,
+   "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 66,
+   "heat_score": 60,
    "news_count": 21,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -501,16 +689,16 @@
    "pub_at": "2026-12-18T09:20:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 8,
    "keyword": "현대차",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 6,
+   "rank_change": "▼2",
    "traffic": "100+",
-   "heat_score": 69,
+   "heat_score": 63,
    "news_count": 100,
-   "news_new_1h": 25,
+   "news_new_1h": 28,
    "news_provider": "Google News",
-   "summary": "\"하나은행, 현대차·기아와 업무협약...해외 진출 협력사에 자금 공급\" — 한국경제 등 100건이 함께 보도됐어요.",
+   "summary": "\"[데스크리포트 12월] 현대차그룹 '테슬라만큼 해?'에서 답 찾으면 안 된다,…\" — 비즈니스포스트 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "현대차 주가",
     "현대차 종류",
@@ -557,144 +745,50 @@
    ],
    "articles": [
     {
-     "title": "하나은행, 현대차·기아와 업무협약...해외 진출 협력사에 자금 공급",
-     "source": "한국경제",
-     "published_at": "2026-12-18T10:44:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IdWtxY2VKeFhUQ0tUMFVZSjhPNGFoRmJyWk1rUFFOX0l5NHplTmhQaFNjM0tlZTEwNWw5SFc2UGNVc2JXbXBQS1RzSFpKU0hqVHdMVDY2RXZ5QQ?oc=5",
+     "title": "[데스크리포트 12월] 현대차그룹 '테슬라만큼 해?'에서 답 찾으면 안 된다, 정의선의 복잡한 셈법",
+     "source": "비즈니스포스트",
+     "published_at": "2026-12-18T11:03:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xdzlIZk9DTXdLdjIzZWpyNXl1RklhZHM4OHRVa2EwQmFESTVYWXNuWVZ6TWZsbjdtUEhEcklKMjIxRFdsMEMtN2VFN1A5aUZWSjBPdy02cUF3VHA3RU1mRjkwdjB6TkstN3pjbWc5VERMNEk?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "현대차증권, 산타 '레오' 인증샷 이벤트…\"발달장애 예술가 지원\"",
-     "source": "글로벌이코노믹",
-     "published_at": "2026-12-18T10:38:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONElqVUVOVkFWQ29DekxHSlpFMVgydGpNMzhjYVYybmEtdWZnaEZ2UEZVaXc4ZzBZdENxZlNUamRqcElVbmpYdXdSanhmOElhbVFYWDFWQ1hQVjF6cDJCdXBNZnNsQ3pEM1BxcGpLQklfTmp5SHR4Z2VhMVNIakZ6TmFrb2Q?oc=5",
+     "title": "현대차, 커스터머 GT 레이싱 진출",
+     "source": "부산일보",
+     "published_at": "2026-12-18T10:56:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PQVZHT19PQXZ6cHNZQUtNN0c4ZUgwRmJTTkFTWXJjRi1xWHo3SWZndHUxeE50SHNCTXZJZkYycjhORzEzWnF1T2Q2SWVzOE5raEVUdF9pcURrZnF3YWlfVGZGMVZJb3VCcTNxaDVfVjQzcDJF?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "‘후륜구동 경주차’ 개발나선 현대차…한국 모터스포츠 세계로 나간다",
-     "source": "EV라운지",
-     "published_at": "2026-12-18T10:38:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vUzl4TUs2cDFoRzdMS3R4WXNTdWpieFEwbjZoRlBwSzNrWXpOYTdyNmJlQmhDeU9OY0dWZHZkUjhjelhTdHVJc056UU1KUkRmTm5YaU1odHBiZU80SGFQUVptaXQ4ZDR4cDBvbktmSGdHelk?oc=5",
+     "title": "현대차그룹, 새만금 AI 데이터센터 사업비 10조로 확대…내년 3월 착공",
+     "source": "www.fetv.co.kr",
+     "published_at": "2026-12-18T10:54:41+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EQTlxNFVDcDlaWmdjS0IxYnpqaXJiRWx6emMtd2lpMEZkQXpoWDJzeHpBQ1NNazVwTGpWdmdPWXNGQzg2ZUxEZDVzLWFXR0xrbnJYLVk4bm12dzJia09WM1JjbUNBaDE2?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "현대차그룹, 새만금 AI 데이터센터·태양광 발전 투자협약 체결",
-     "source": "아시아투데이",
-     "published_at": "2026-12-18T10:36:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoU2NpVkE5dGJXTnRwSURubGlpRXNra3czQVhCYWUzQmktTXhzX01UZlhVbmFXQWZRTVlJVENQRHhkVlV4TEJKa2FLdkhubzVjcjlmT2poWGUtRndfYjZTN0piMnRXZFFGR0lMOWFB?oc=5",
+     "title": "현대차 '새만금 AI 데이터센터' 건립…내년 3월 착공 본궤도",
+     "source": "연합뉴스",
+     "published_at": "2026-12-18T10:48:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QWWszaVVodXBKbEMyeXd2Z0hrZVJ2dTEtRGFwejBvMUxRQzhuNGhnU1Qwc1NzUERoendkUXV3ay04dnFMYkg5MzZ5OWhRV1hMYkFsVUNQNVFtQlHSAWBBVV95cUxQTi1pc3ZqV2h3NWI2U08zUXFoVm1iSkthbHhGWUMzNTRmRUp4V0pnWkJncnFVcGdwRlB4bzFRcVhid0dTY043dy1YVGFlZm9LNHN1M3IzOF9XTy1tZzJLaWs?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "현대차그룹, 새만금 AI 데이터센터 투자 5.8조→10조 확대",
-     "source": "연합인포맥스",
-     "published_at": "2026-12-18T10:35:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90dEk4WHdlNXJBZy1ONmg2N2FBZ3lFVy1qVXpIeDlieEtjWHZGLWNGVi1rR2JvM2wtUHd3aGVZeml3OG5iNWZXeEV2TjZaV29Xd1lfMzVCWnJTdDlDY1VPbDE4VV9UbjFaVDU2OXNsUWc?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-18T09:20:00+09:00"
-  },
-  {
-   "rank": 7,
-   "keyword": "anthropic",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "100+",
-   "heat_score": 66,
-   "news_count": 97,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"Anthropic, 적격 최종 고객 대상으로 데이터 미보존 베타 확대\" — Unite.AI 등 97건이 함께 보도됐어요.",
-   "related_naver": [
-    "ANTHROPIC* CLAUDE SUB",
-    "Anthropic",
-    "anthropic 뜻",
-    "Anthropic, PBC",
-    "anthropic pbc",
-    "ANTHROPIC* CLAUDE",
-    "anthropic ai",
-    "ANTHROPIC* CLA"
-   ],
-   "related_topics": [
-    {
-     "label": "투자의견",
-     "from": "news"
-    },
-    {
-     "label": "개시",
-     "from": "news"
-    },
-    {
-     "label": "AI",
-     "from": "news"
-    },
-    {
-     "label": "Claude",
-     "from": "news"
-    },
-    {
-     "label": "anthropic stock",
-     "from": "suggest"
-    },
-    {
-     "label": "anthropic 주가",
-     "from": "suggest"
-    },
-    {
-     "label": "anthropic api",
-     "from": "suggest"
-    },
-    {
-     "label": "anthropic 뜻",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "Anthropic, 적격 최종 고객 대상으로 데이터 미보존 베타 확대",
-     "source": "Unite.AI",
-     "published_at": "2026-12-18T04:20:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV2F0dmdWRnRfc3RSNEFvWG5xVGQ3bUl4dzhnYVl2dWNtREREZmxLemZrYzMwNU5mUThlQU4wUnFfalFwaUdrZndnb1FGWGkzTHp2ZjFkdktPeWNDVUJIeGRCWmZlRklBZlAxaW9yVUh0RGhTenRzUHBreVVsMDM2ODhEQ2dia0JROUNiOUlaZ0lseGlCNkJaRw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Anthropic, Claude 빠른 쓰기와 실시간 번역 베타 출시",
-     "source": "Unite.AI",
-     "published_at": "2026-12-18T03:23:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNHE5b2NfTlpRcVBpeWNvejYwd3JNZmJZWjAydTFaNDcwSDlKYkVIdVliMEJOUVBydzJaV1RfVTVzTlZLZ3o0UUpyUWczNXk5dnVTcUZBb3hBVm1LSUN1WnVad0JTQzNGdzhJS2VSNF8za21OOEt3SVNRTTdZRG5lSzdPT3c5c1JybFg0cnNSR2NPV3lnX1E?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Anthropic, 실험실 검증 보조금과 함께 Claude Conjectures 공개",
-     "source": "Unite.AI",
-     "published_at": "2026-12-18T02:37:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNHlvSmZnT2pZLXM4SnJDQ0xqcjZXYXgyTVZDN2VLMXVSdHNQSG5CQzhuclhEZ1U5Q1E5d2toTHhZUWR3azFXdmVJbHdDZi1tQVBoVnR6Y0xheTdlNnlRU2dOeV9JeVNBUXdnWm96bEVuV1VWSUxTUVdkdk1yYkVNb3lBbE5LaFBXV3NweGh5VlFUMjNE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Super Micro Soars 7%, Dell Up 7% as Anthropic Eyes $17 Billion for Nvidia Chips",
-     "source": "TIKR.com",
-     "published_at": "2026-12-18T00:50:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbThZVGNHSzlDQ3A3d1plcU1vejJvRjZHVHNZcXpGNFNyVFBrTklnUGpKYlFWT0h1SGstSjFEaG5HaFBDcUxEMDRoSUtIZE42VTVrd0Z1SHFkOS1pNWgtN1QxbjJLTXdSVFJ2akZIeUdvN0NLN2VVUkh5WnRGV3BfT1FYbXZob254RDhkdnJfQXJMVXZlMl91eTlxOVhQU2dVZVdKWXV6NA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "전 OpenAI·Anthropic 직원들, 선서하고 \"전 직장이 안전을 소홀히 했다\" 폭로",
-     "source": "Korben",
-     "published_at": "2026-12-18T00:23:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSjZMQmpNbV9HM2hqcjNfeGl4TkdGclg0VlppeV9jcnhSMnl3c0l0ZHF5Tnd4aFcwNXRqdVp4MWc5d3NqZXoyX2IwRDhmTW1FSl9HWEtod29OWDg4T2NNSnlkcVl1QUFKYWxQbmNRUmhPYktMQm9fUjF2aW4wUkV2RFdSa2NyWnhMMTRUcms4eklaR0pDck12eE1UUzBabmFMLVE5SlBOa05rNEwybUJXLXA5NXNjWkQyRVNERllnYnVnTVJfVGV4ZWZINkh4NG42VVpzNg?oc=5",
+     "title": "현대차 신형 싼타페 계약 돌입, 3856만원부터",
+     "source": "ER 이코노믹리뷰",
+     "published_at": "2026-12-18T10:47:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02OUEzTHl4Yzhudmc4akd2UFFLV1NVWFA3NmtRc0tKWUU4ZkVxM2VRUW1QSURnaTlIWGo4Mm00Mk00d0hiTXFocXAyX3FaWXA0VDZzdDhXV29fRXhyQTEtRDl3S1pwQUtlMkJpMA?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-18T09:20:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "해약환급금",
-   "prev_rank": 2,
-   "rank_change": "▼6",
+   "prev_rank": 8,
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 74,
+   "heat_score": 71,
    "news_count": 87,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -783,16 +877,16 @@
    "pub_at": "2026-12-18T09:10:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "분리수거",
-   "prev_rank": 3,
-   "rank_change": "▼6",
+   "prev_rank": 9,
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 70,
-   "news_count": 68,
+   "heat_score": 67,
+   "news_count": 67,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"함양군, 배출·수거 체계 개편 성과 분리배출 모범시설 공모전 최우수\" — 국제뉴스 등 68건이 함께 보도됐어요.",
+   "summary": "\"함양군, 배출·수거 체계 개편 성과 분리배출 모범시설 공모전 최우수\" — 국제뉴스 등 67건이 함께 보도됐어요.",
    "related_naver": [
     "분리수거함",
     "분리수거통",
@@ -871,30 +965,6 @@
      "source": "패트론타임스",
      "published_at": "2026-12-17T22:02:10+09:00",
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02YVRFeVpfU3FmOU9yN0N5MVV2bV9pT0lSOXRYRkIyaVRfQi1wMHJkS2ZSS1dsVUZaTkRVV2xmRnBjbnJYZFVGQm1OSmVSU1E5bldV?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-18T09:00:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "필라데피아 대 댈러스",
-   "prev_rank": 4,
-   "rank_change": "▼6",
-   "traffic": "1000+",
-   "heat_score": 44,
-   "news_count": 1,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"NBA 컵 2026-27 조별 순위·득실차·와일드카드·8강 대진표 | All…\" — 懂球帝 보도로 순위에 올랐어요.",
-   "related_naver": [],
-   "related_topics": [],
-   "articles": [
-    {
-     "title": "NBA 컵 2026-27 조별 순위·득실차·와일드카드·8강 대진표 | All Football",
-     "source": "懂球帝",
-     "published_at": "2026-12-15T11:49:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9WMElXQmlsTkgyLXZobXc1d1BGeHp3a1VNVm1RMW1YTjhZMHlTMWZsTlN2ZGlVa1lsa21vZGs4RHAtdUpEa28zMndR?oc=5",
      "provider": "google_news"
     }
    ],
@@ -1079,5 +1149,5 @@
   "news_count": 49,
   "at": "2026-12-17T23:56:47+09:00"
  },
- "daily_runs": 22
+ "daily_runs": 23
 }
