@@ -1,8 +1,8 @@
 {
-  "schema": 4,
-  "partner_id": "AF7699899",
-  "updated_at": "2026-12-18",
-  "note": "미니앱 src/data/deals.ts와 특가 피드(deals.json)는 python3 coupang_pick/build_deals_feed.py로 만듭니다.",
+  "schema": 1,
+  "partnerId": "AF7699899",
+  "updatedAt": "2026-12-18",
+  "note": "진짜 특가 판독기(isselab-deal-check)가 실행 중에 받아 가는 특가 목록입니다. 가격은 확인 시점 기준이며 쿠팡에서 달라질 수 있습니다. 이 목록에는 쿠팡 파트너스 활동의 일환으로 수수료를 받는 링크가 들어 있습니다.",
   "categories": [
     {
       "id": "goldbox",
@@ -51,13 +51,14 @@
       "order": 1,
       "category": "goldbox",
       "isGoldbox": true,
+      "isRocketFresh": false,
       "tag": "탄산음료",
       "title": "코카콜라 오리지널, 350ml, 24개",
       "blurb": "350ml 24캔, 한 박스 두고 마시기 좋은 구성",
       "alt": "코카콜라 오리지널 350ml 24개",
-      "listPrice": 30900,
+      "originalPrice": 30900,
       "price": 18680,
-      "discount": 40,
+      "discountPct": 40,
       "valueLine": "1L당 2,224원",
       "unit": {
         "total": 8.4,
@@ -66,8 +67,6 @@
       },
       "heat": "무난",
       "popular": 371234,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9371774&itemId=22420087522&vendorItemId=88377301407",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 325962,
@@ -79,20 +78,23 @@
           "date": "2026-12-18",
           "price": 18680
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9371774&itemId=22420087522&vendorItemId=88377301407",
+      "imagePath": "images/coke350.webp"
     },
     {
       "id": "sprite350",
       "order": 2,
       "category": "goldbox",
       "isGoldbox": true,
+      "isRocketFresh": false,
       "tag": "탄산음료",
       "title": "스프라이트 제로 사이다, 350ml, 24개",
       "blurb": "350ml 24캔, 제로 사이다 한 박스",
       "alt": "스프라이트 제로 사이다 350ml 24개",
-      "listPrice": 23000,
+      "originalPrice": 23000,
       "price": 11980,
-      "discount": 48,
+      "discountPct": 48,
       "valueLine": "1L당 1,426원",
       "unit": {
         "total": 8.4,
@@ -101,28 +103,29 @@
       },
       "heat": "좋은 값",
       "popular": 21895,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9391860017&itemId=24339427562&vendorItemId=88377301288",
-      "isRocketFresh": false,
       "reviewSummary": null,
       "priceHistory": [
         {
           "date": "2026-12-18",
           "price": 11980
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9391860017&itemId=24339427562&vendorItemId=88377301288",
+      "imagePath": "images/sprite350.webp"
     },
     {
       "id": "powerade-600",
       "order": 3,
       "category": "goldbox",
       "isGoldbox": true,
+      "isRocketFresh": false,
       "tag": "이온음료",
       "title": "파워에이드 마운틴 블라스트, 600ml, 20개",
       "blurb": "600ml 20병, 운동 뒤 마시기 좋은 크기",
       "alt": "파워에이드 마운틴 블라스트 600ml 20개",
-      "listPrice": 29400,
+      "originalPrice": 29400,
       "price": 17300,
-      "discount": 41,
+      "discountPct": 41,
       "valueLine": "1L당 1,442원",
       "unit": {
         "total": 12,
@@ -131,8 +134,6 @@
       },
       "heat": "무난",
       "popular": 105245,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8157286425&itemId=20072566228&vendorItemId=3000415078",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 98927,
@@ -144,20 +145,23 @@
           "date": "2026-12-18",
           "price": 17300
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8157286425&itemId=20072566228&vendorItemId=3000415078",
+      "imagePath": "images/powerade-600.webp"
     },
     {
       "id": "georgia-americano",
       "order": 4,
       "category": "goldbox",
       "isGoldbox": true,
+      "isRocketFresh": false,
       "tag": "커피",
       "title": "조지아 크래프트 아메리카노, 470ml, 24개",
       "blurb": "470ml 24캔, 사무실에 두고 마시기 좋은 캔커피",
       "alt": "조지아 크래프트 아메리카노 470ml 24개",
-      "listPrice": 46000,
+      "originalPrice": 46000,
       "price": 17480,
-      "discount": 62,
+      "discountPct": 62,
       "valueLine": "1L당 1,550원",
       "unit": {
         "total": 11.28,
@@ -166,8 +170,6 @@
       },
       "heat": "좋은 값",
       "popular": 35330,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8245824385&itemId=27239055720&vendorItemId=94034890092",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 34677,
@@ -179,20 +181,23 @@
           "date": "2026-12-18",
           "price": 17480
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8245824385&itemId=27239055720&vendorItemId=94034890092",
+      "imagePath": "images/georgia-americano.webp"
     },
     {
       "id": "comet-kitchentowel130",
       "order": 5,
       "category": "goldbox",
       "isGoldbox": true,
+      "isRocketFresh": false,
       "tag": "주방",
       "title": "코멧 천연펄프 키친타올 롤형 2겹 130매, 6롤, 2개",
       "blurb": "6롤 두 팩, 주방 기름때 닦기 좋은 구성",
       "alt": "코멧 천연펄프 키친타올 130매 6롤 2개",
-      "listPrice": 14600,
+      "originalPrice": 14600,
       "price": 6980,
-      "discount": 52,
+      "discountPct": 52,
       "valueLine": "1롤당 582원",
       "unit": {
         "total": 12,
@@ -201,28 +206,29 @@
       },
       "heat": "좋은 값",
       "popular": 49048,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8724035718&itemId=25531535580&vendorItemId=92523243204",
-      "isRocketFresh": false,
       "reviewSummary": null,
       "priceHistory": [
         {
           "date": "2026-12-18",
           "price": 6980
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8724035718&itemId=25531535580&vendorItemId=92523243204",
+      "imagePath": "images/comet-kitchentowel130.webp"
     },
     {
       "id": "tspower",
       "order": 6,
       "category": "goldbox",
       "isGoldbox": true,
+      "isRocketFresh": false,
       "tag": "세탁세제",
       "title": "탐사 파워워시 액체세제 본품, 2.5L, 4개",
       "blurb": "2.5L 네 통, 한 통씩 쓰는 대용량 세제",
       "alt": "탐사 파워워시 액체세제 2.5L 4개",
-      "listPrice": 14900,
+      "originalPrice": 14900,
       "price": 9990,
-      "discount": 33,
+      "discountPct": 33,
       "valueLine": "1L당 999원",
       "unit": {
         "total": 10,
@@ -231,8 +237,6 @@
       },
       "heat": "무난",
       "popular": 272878,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=305732568&itemId=963650372&vendorItemId=5366789544",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.7,
         "reviewCount": 262561,
@@ -256,20 +260,23 @@
           "date": "2026-12-18",
           "price": 9990
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=305732568&itemId=963650372&vendorItemId=5366789544",
+      "imagePath": "images/tspower.webp"
     },
     {
       "id": "gomgom-egg20",
       "order": 7,
       "category": "goldbox",
       "isGoldbox": true,
+      "isRocketFresh": false,
       "tag": "신선식품",
       "title": "곰곰 1+등급 무항생제 특란, 20구, 1개",
       "blurb": "20구 한 판, 냉장고에 넣어 두고 꺼내 쓰는 계란",
       "alt": "곰곰 1+등급 무항생제 특란 20구",
-      "listPrice": 8680,
+      "originalPrice": 8680,
       "price": 8110,
-      "discount": 7,
+      "discountPct": 7,
       "valueLine": "1구당 406원",
       "unit": {
         "total": 20,
@@ -278,8 +285,6 @@
       },
       "heat": "무난",
       "popular": 80200,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=6512226336&itemId=14388904066&vendorItemId=81633174910",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 79716,
@@ -291,20 +296,23 @@
           "date": "2026-12-18",
           "price": 8110
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=6512226336&itemId=14388904066&vendorItemId=81633174910",
+      "imagePath": "images/gomgom-egg20.webp"
     },
     {
       "id": "bokkeumjari-jam",
       "order": 8,
       "category": "goldbox",
       "isGoldbox": true,
+      "isRocketFresh": false,
       "tag": "조미료",
       "title": "복음자리 딸기잼, 500g, 2개",
       "blurb": "500g 두 통, 토스트에 바르기 좋은 딸기잼",
       "alt": "복음자리 딸기잼 500g 2개",
-      "listPrice": 17960,
+      "originalPrice": 17960,
       "price": 12840,
-      "discount": 29,
+      "discountPct": 29,
       "valueLine": "100g당 1,284원",
       "unit": {
         "total": 1000,
@@ -313,8 +321,6 @@
       },
       "heat": "무난",
       "popular": 163184,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=2453926&itemId=18172588078&vendorItemId=85321890313",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 151525,
@@ -326,20 +332,23 @@
           "date": "2026-12-18",
           "price": 12840
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=2453926&itemId=18172588078&vendorItemId=85321890313",
+      "imagePath": "images/bokkeumjari-jam.webp"
     },
     {
       "id": "funklin-drain",
       "order": 9,
       "category": "goldbox",
       "isGoldbox": true,
+      "isRocketFresh": false,
       "tag": "주방",
       "title": "펑크린 울트라겔 배수관 세정제, 500ml, 2개",
       "blurb": "500ml 두 통, 싱크대 배수관 막힘에 붓는 세정제",
       "alt": "펑크린 울트라겔 배수관 세정제 500ml 2개",
-      "listPrice": 11140,
+      "originalPrice": 11140,
       "price": 7480,
-      "discount": 33,
+      "discountPct": 33,
       "valueLine": "1L당 7,480원",
       "unit": {
         "total": 1,
@@ -348,8 +357,6 @@
       },
       "heat": "무난",
       "popular": 22284,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7196702728&itemId=18202284707&vendorItemId=88825982856",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 21143,
@@ -361,20 +368,23 @@
           "date": "2026-12-18",
           "price": 7480
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7196702728&itemId=18202284707&vendorItemId=88825982856",
+      "imagePath": "images/funklin-drain.webp"
     },
     {
       "id": "maniker-drumstick",
       "order": 10,
       "category": "goldbox",
       "isGoldbox": true,
+      "isRocketFresh": false,
       "tag": "신선식품",
       "title": "마니커 닭터의자연 무항생제 1등급 닭다리살 (냉장), 500g, 1개",
       "blurb": "냉장 닭다리살 500g, 구이나 볶음에 바로 쓰기 좋아요",
       "alt": "마니커 닭터의자연 무항생제 닭다리살 500g",
-      "listPrice": 9280,
+      "originalPrice": 9280,
       "price": 8280,
-      "discount": 11,
+      "discountPct": 11,
       "valueLine": "100g당 1,656원",
       "unit": {
         "total": 500,
@@ -383,28 +393,29 @@
       },
       "heat": "무난",
       "popular": 23605,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=1478827813&itemId=2540565032&vendorItemId=70533188104",
-      "isRocketFresh": false,
       "reviewSummary": null,
       "priceHistory": [
         {
           "date": "2026-12-18",
           "price": 8280
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=1478827813&itemId=2540565032&vendorItemId=70533188104",
+      "imagePath": "images/maniker-drumstick.webp"
     },
     {
       "id": "naturpong-dishwasher",
       "order": 11,
       "category": "goldbox",
       "isGoldbox": true,
+      "isRocketFresh": false,
       "tag": "주방",
       "title": "자연퐁 스팀워시 식기세척기용 세제 베이킹소다 55입, 550g, 2개",
       "blurb": "55입 두 통, 식기세척기 돌릴 때 한 알씩",
       "alt": "자연퐁 스팀워시 식기세척기 세제 베이킹소다 55입 2개",
-      "listPrice": 38200,
+      "originalPrice": 38200,
       "price": 17900,
-      "discount": 53,
+      "discountPct": 53,
       "valueLine": "1입당 163원",
       "unit": {
         "total": 110,
@@ -413,8 +424,6 @@
       },
       "heat": "좋은 값",
       "popular": 31077,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=5274574072&itemId=11803436979&vendorItemId=88356721821",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 30078,
@@ -426,20 +435,23 @@
           "date": "2026-12-18",
           "price": 17900
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=5274574072&itemId=11803436979&vendorItemId=88356721821",
+      "imagePath": "images/naturpong-dishwasher.webp"
     },
     {
       "id": "duracell-aaa12",
       "order": 12,
       "category": "goldbox",
       "isGoldbox": true,
+      "isRocketFresh": false,
       "tag": "생활필수",
       "title": "듀라셀 알카라인 딜리버리팩 AAA 건전지, 12개입, 1개",
       "blurb": "AAA 12알, 리모컨·장난감에 쓰는 건전지",
       "alt": "듀라셀 알카라인 AAA 건전지 12개입",
-      "listPrice": 12990,
+      "originalPrice": 12990,
       "price": 8310,
-      "discount": 36,
+      "discountPct": 36,
       "valueLine": "1개당 692원",
       "unit": {
         "total": 12,
@@ -448,8 +460,6 @@
       },
       "heat": "무난",
       "popular": 66074,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7104553961&itemId=24232031738&vendorItemId=92378243224",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 56754,
@@ -461,20 +471,23 @@
           "date": "2026-12-18",
           "price": 8310
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7104553961&itemId=24232031738&vendorItemId=92378243224",
+      "imagePath": "images/duracell-aaa12.webp"
     },
     {
       "id": "downy-whitetea",
       "order": 13,
       "category": "goldbox",
       "isGoldbox": true,
+      "isRocketFresh": false,
       "tag": "섬유유연제",
       "title": "다우니 호텔 컬렉션 화이트티 초고농축 섬유유연제 본품, 1.05L, 3개",
       "blurb": "1.05L 세 통, 호텔 컬렉션 화이트티 향",
       "alt": "다우니 호텔 컬렉션 화이트티 섬유유연제 1.05L 3개",
-      "listPrice": 21700,
+      "originalPrice": 21700,
       "price": 16490,
-      "discount": 24,
+      "discountPct": 24,
       "valueLine": "1L당 5,235원",
       "unit": {
         "total": 3.15,
@@ -483,8 +496,6 @@
       },
       "heat": "무난",
       "popular": 18550,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9235174023&itemId=26803409478&vendorItemId=93773827051",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.7,
         "reviewCount": 3950,
@@ -496,20 +507,23 @@
           "date": "2026-12-18",
           "price": 16490
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9235174023&itemId=26803409478&vendorItemId=93773827051",
+      "imagePath": "images/downy-whitetea.webp"
     },
     {
       "id": "tspet-tofu-litter",
       "order": 14,
       "category": "goldbox",
       "isGoldbox": true,
+      "isRocketFresh": false,
       "tag": "반려동물",
       "title": "탐사 고양이 두부모래 7L, 6개, 오리지널",
       "blurb": "7L 여섯 봉, 화장실 갈아 주기 좋은 대용량",
       "alt": "탐사 고양이 두부모래 7L 6개",
-      "listPrice": 60000,
+      "originalPrice": 60000,
       "price": 21980,
-      "discount": 63,
+      "discountPct": 63,
       "valueLine": "1L당 523원",
       "unit": {
         "total": 42,
@@ -518,8 +532,6 @@
       },
       "heat": "좋은 값",
       "popular": 148594,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=201860684&itemId=589440615&vendorItemId=4543610276",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 136759,
@@ -531,20 +543,23 @@
           "date": "2026-12-18",
           "price": 21980
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=201860684&itemId=589440615&vendorItemId=4543610276",
+      "imagePath": "images/tspet-tofu-litter.webp"
     },
     {
       "id": "sunjin-pork-belly",
       "order": 15,
       "category": "goldbox",
       "isGoldbox": true,
+      "isRocketFresh": false,
       "tag": "신선식품",
       "title": "선진포크한돈 시그니처 삼겹살 (냉장), 500g, 1개",
       "blurb": "냉장 삼겹살 500g, 구이용으로 한 팩",
       "alt": "선진포크한돈 시그니처 삼겹살 500g",
-      "listPrice": 19900,
+      "originalPrice": 19900,
       "price": 16370,
-      "discount": 18,
+      "discountPct": 18,
       "valueLine": "100g당 3,274원",
       "unit": {
         "total": 500,
@@ -553,8 +568,6 @@
       },
       "heat": "무난",
       "popular": 13235,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7709017324&itemId=20659662223&vendorItemId=87723874071",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.6,
         "reviewCount": 11713,
@@ -566,20 +579,23 @@
           "date": "2026-12-18",
           "price": 16370
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7709017324&itemId=20659662223&vendorItemId=87723874071",
+      "imagePath": "images/sunjin-pork-belly.webp"
     },
     {
       "id": "ariul-cleanpad",
       "order": 16,
       "category": "goldbox",
       "isGoldbox": true,
+      "isRocketFresh": false,
       "tag": "클렌징",
       "title": "아리얼 스트레스 릴리빙 퓨어풀 립앤아이 리무버 패드 30p, 55g, 5개",
       "blurb": "30매 다섯 통, 진한 화장 지울 때 한 장씩",
       "alt": "아리얼 립앤아이 리무버 패드 30매 5개",
-      "listPrice": 22500,
+      "originalPrice": 22500,
       "price": 10050,
-      "discount": 55,
+      "discountPct": 55,
       "valueLine": "1매당 67원",
       "unit": {
         "total": 150,
@@ -588,34 +604,33 @@
       },
       "heat": "좋은 값",
       "popular": 39548,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=2197659275&itemId=17758529737&vendorItemId=86288957267",
-      "isRocketFresh": false,
       "reviewSummary": null,
       "priceHistory": [
         {
           "date": "2026-12-18",
           "price": 10050
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=2197659275&itemId=17758529737&vendorItemId=86288957267",
+      "imagePath": "images/ariul-cleanpad.webp"
     },
     {
       "id": "flossers-mint",
       "order": 17,
       "category": "goldbox",
       "isGoldbox": true,
+      "isRocketFresh": false,
       "tag": "생활필수",
       "title": "플랙커스 마이크로 민트 치실, 8cm, 300개입, 1개",
       "blurb": "300개입 한 통, 양치 뒤 한 개씩 쓰는 치실",
       "alt": "플랙커스 마이크로 민트 치실 300개입",
-      "listPrice": 16400,
+      "originalPrice": 16400,
       "price": 10360,
-      "discount": 37,
+      "discountPct": 37,
       "valueLine": "300개입 · 민트향 마이크로 치실",
       "unit": null,
       "heat": "무난",
       "popular": 29846,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7196964742&itemId=5566376223&vendorItemId=72865742197",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 27402,
@@ -627,20 +642,23 @@
           "date": "2026-12-18",
           "price": 10360
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7196964742&itemId=5566376223&vendorItemId=72865742197",
+      "imagePath": "images/flossers-mint.webp"
     },
     {
       "id": "denigris-vinegar",
       "order": 18,
       "category": "goldbox",
       "isGoldbox": true,
+      "isRocketFresh": false,
       "tag": "조미료",
       "title": "데니그리스 유기농 사과 식초, 1L, 1개",
       "blurb": "1L 한 병, 샐러드와 물에 타 마시기 좋은 사과 식초",
       "alt": "데니그리스 유기농 사과 식초 1L",
-      "listPrice": 22000,
+      "originalPrice": 22000,
       "price": 6440,
-      "discount": 71,
+      "discountPct": 71,
       "valueLine": "1L당 6,440원",
       "unit": {
         "total": 1,
@@ -649,8 +667,6 @@
       },
       "heat": "할인 큼",
       "popular": 97797,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7992079901&itemId=11652049882&vendorItemId=78926482958",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 97092,
@@ -662,20 +678,23 @@
           "date": "2026-12-18",
           "price": 6440
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7992079901&itemId=11652049882&vendorItemId=78926482958",
+      "imagePath": "images/denigris-vinegar.webp"
     },
     {
       "id": "smoked-duck-200",
       "order": 19,
       "category": "goldbox",
       "isGoldbox": true,
+      "isRocketFresh": false,
       "tag": "먹거리",
       "title": "다향 훈제오리, 200g, 3개",
       "blurb": "200g 세 팩, 데우기만 하면 되는 저녁 반찬",
       "alt": "다향 훈제오리 200g 3개",
-      "listPrice": 15900,
+      "originalPrice": 15900,
       "price": 11900,
-      "discount": 25,
+      "discountPct": 25,
       "valueLine": "100g당 1,983원",
       "unit": {
         "total": 600,
@@ -684,8 +703,6 @@
       },
       "heat": "무난",
       "popular": 59132,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7243716923&itemId=18410893653&vendorItemId=85553342481",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 47751,
@@ -697,20 +714,23 @@
           "date": "2026-12-18",
           "price": 11900
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7243716923&itemId=18410893653&vendorItemId=85553342481",
+      "imagePath": "images/smoked-duck-200.webp"
     },
     {
       "id": "oreo-wafer",
       "order": 20,
       "category": "goldbox",
       "isGoldbox": true,
+      "isRocketFresh": false,
       "tag": "간식",
       "title": "오레오 웨하스스틱 초코, 510g, 2개",
       "blurb": "510g 두 봉지, 커피 옆에 두고 집어 먹는 과자",
       "alt": "오레오 웨하스스틱 초코 510g 2개",
-      "listPrice": 22550,
+      "originalPrice": 22550,
       "price": 18490,
-      "discount": 18,
+      "discountPct": 18,
       "valueLine": "100g당 1,813원",
       "unit": {
         "total": 1020,
@@ -719,8 +739,6 @@
       },
       "heat": "무난",
       "popular": 46636,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=877132&itemId=18171465973&vendorItemId=85320817060",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 44112,
@@ -732,20 +750,23 @@
           "date": "2026-12-18",
           "price": 18490
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=877132&itemId=18171465973&vendorItemId=85320817060",
+      "imagePath": "images/oreo-wafer.webp"
     },
     {
       "id": "tissue",
       "order": 21,
       "category": "life",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "생활필수",
       "title": "코멧 순백 3겹 라벤더 바닐라 롤화장지, 30m, 30롤",
       "blurb": "한 달은 넉넉한 30롤 구성",
       "alt": "코멧 순백 3겹 라벤더 바닐라 롤화장지 30롤",
-      "listPrice": 19900,
+      "originalPrice": 19900,
       "price": 10890,
-      "discount": 45,
+      "discountPct": 45,
       "valueLine": "1롤당 363원",
       "unit": {
         "total": 30,
@@ -754,8 +775,6 @@
       },
       "heat": "좋은 값",
       "popular": 0,
-      "link": "https://link.coupang.com/a/jtZvlsHBaC",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.7,
         "reviewCount": 972209,
@@ -785,20 +804,23 @@
           "date": "2026-12-18",
           "price": 10890
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/a/jtZvlsHBaC",
+      "imagePath": "images/tissue.webp"
     },
     {
       "id": "tumbler",
       "order": 22,
       "category": "kitchen",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "겨울보온",
       "title": "클리나 원터치 텀블러, 블랙, 500ml",
       "blurb": "사무실 책상과 차 안에 하나씩",
       "alt": "클리나 원터치 텀블러 500ml 블랙",
-      "listPrice": 19900,
+      "originalPrice": 19900,
       "price": 9900,
-      "discount": 50,
+      "discountPct": 50,
       "valueLine": "1L당 19,800원",
       "unit": {
         "total": 0.5,
@@ -807,8 +829,6 @@
       },
       "heat": "좋은 값",
       "popular": 0,
-      "link": "https://link.coupang.com/a/jtZy3I3dTg",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.6,
         "reviewCount": 28044,
@@ -838,20 +858,23 @@
           "date": "2026-12-18",
           "price": 9900
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/a/jtZy3I3dTg",
+      "imagePath": "images/tumbler.webp"
     },
     {
       "id": "duck",
       "order": 23,
       "category": "food",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "먹거리",
       "title": "다향 훈제오리, 600g",
       "blurb": "데우기만 하면 저녁 반찬 하나",
       "alt": "다향 훈제오리 600g",
-      "listPrice": 16900,
+      "originalPrice": 16900,
       "price": 9500,
-      "discount": 44,
+      "discountPct": 44,
       "valueLine": "100g당 1,583원",
       "unit": {
         "total": 600,
@@ -860,8 +883,6 @@
       },
       "heat": "무난",
       "popular": 0,
-      "link": "https://link.coupang.com/a/jtZAjmLqbk",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.7,
         "reviewCount": 37915,
@@ -891,20 +912,23 @@
           "date": "2026-12-18",
           "price": 9500
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/a/jtZAjmLqbk",
+      "imagePath": "images/duck.webp"
     },
     {
       "id": "softener",
       "order": 24,
       "category": "life",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "생활필수",
       "title": "르샤트라1802 인퓨전 초고농축 섬유유연제 피오니부케향, 5.7L",
       "blurb": "대용량 한 통, 한겨울 내내",
       "alt": "르샤트라1802 인퓨전 초고농축 섬유유연제 5.7L",
-      "listPrice": 36200,
+      "originalPrice": 36200,
       "price": 12830,
-      "discount": 65,
+      "discountPct": 65,
       "valueLine": "1L당 2,251원",
       "unit": {
         "total": 5.7,
@@ -913,8 +937,6 @@
       },
       "heat": "할인 큼",
       "popular": 0,
-      "link": "https://link.coupang.com/a/jtZBoaBDGK",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 39727,
@@ -944,20 +966,23 @@
           "date": "2026-12-18",
           "price": 12830
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/a/jtZBoaBDGK",
+      "imagePath": "images/softener.webp"
     },
     {
       "id": "socks",
       "order": 25,
       "category": "fashion",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "겨울필수",
       "title": "양과말 털빠짐없는 무압박 수면양말 4P",
       "blurb": "발 시린 밤에 돌려 신기 좋은 두께",
       "alt": "양과말 무압박 수면양말 4켤레",
-      "listPrice": 31900,
+      "originalPrice": 31900,
       "price": 7900,
-      "discount": 75,
+      "discountPct": 75,
       "valueLine": "1켤레당 1,975원",
       "unit": {
         "total": 4,
@@ -966,8 +991,6 @@
       },
       "heat": "할인 큼",
       "popular": 0,
-      "link": "https://link.coupang.com/a/jtZCk7W5JY",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.5,
         "reviewCount": 411,
@@ -991,26 +1014,27 @@
           "date": "2026-12-18",
           "price": 7900
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/a/jtZCk7W5JY",
+      "imagePath": "images/socks.webp"
     },
     {
       "id": "earbuds",
       "order": 26,
       "category": "digital",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "디지털",
       "title": "샤오미 레드미 버즈 6 플레이 블루투스 이어폰, 핑크",
       "blurb": "정가 48,800원짜리를 12,600원에",
       "alt": "샤오미 레드미 버즈 6 플레이 이어폰 핑크",
-      "listPrice": 48800,
+      "originalPrice": 48800,
       "price": 12600,
-      "discount": 74,
+      "discountPct": 74,
       "valueLine": "블루투스 5.4 · 최대 30시간 재생",
       "unit": null,
       "heat": "할인 큼",
       "popular": 0,
-      "link": "https://link.coupang.com/a/jtZDWi1cU8",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.7,
         "reviewCount": 7923,
@@ -1040,20 +1064,23 @@
           "date": "2026-12-18",
           "price": 12600
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/a/jtZDWi1cU8",
+      "imagePath": "images/earbuds.webp"
     },
     {
       "id": "wipes",
       "order": 27,
       "category": "life",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "생활필수",
       "title": "담다 대용량 캡형 물티슈 100매 x 20팩",
       "blurb": "장당 11원꼴, 화장실·주방에 한 팩씩",
       "alt": "담다 대용량 캡형 물티슈 20팩",
-      "listPrice": 39900,
+      "originalPrice": 39900,
       "price": 21740,
-      "discount": 46,
+      "discountPct": 46,
       "valueLine": "100매당 1,087원",
       "unit": {
         "total": 2000,
@@ -1062,8 +1089,6 @@
       },
       "heat": "좋은 값",
       "popular": 0,
-      "link": "https://link.coupang.com/a/jtGCGiDEmi",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.6,
         "reviewCount": 2204,
@@ -1087,20 +1112,23 @@
           "date": "2026-12-18",
           "price": 21740
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/a/jtGCGiDEmi",
+      "imagePath": "images/wipes.webp"
     },
     {
       "id": "hotpack",
       "order": 28,
       "category": "life",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "겨울필수",
       "title": "핫타임 핫팩 핫 보온대 160g, 50개",
       "blurb": "외투 주머니에 하나씩 넣어 두기 좋은 구성",
       "alt": "핫타임 핫팩 보온대 160g 50개",
-      "listPrice": 50000,
+      "originalPrice": 50000,
       "price": 27160,
-      "discount": 46,
+      "discountPct": 46,
       "valueLine": "1개당 543원",
       "unit": {
         "total": 50,
@@ -1109,8 +1137,6 @@
       },
       "heat": "좋은 값",
       "popular": 0,
-      "link": "https://link.coupang.com/a/jtG4unXaMf",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 4292,
@@ -1134,20 +1160,23 @@
           "date": "2026-12-18",
           "price": 27160
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/a/jtG4unXaMf",
+      "imagePath": "images/hotpack.webp"
     },
     {
       "id": "water",
       "order": 29,
       "category": "food",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "먹거리",
       "title": "탐사 샘물, 2L, 12병",
       "blurb": "무거운 생수를 들고 오지 않아도",
       "alt": "탐사 샘물 2L 12병",
-      "listPrice": 9980,
+      "originalPrice": 9980,
       "price": 5590,
-      "discount": 44,
+      "discountPct": 44,
       "valueLine": "1L당 233원",
       "unit": {
         "total": 24,
@@ -1156,8 +1185,6 @@
       },
       "heat": "무난",
       "popular": 0,
-      "link": "https://link.coupang.com/a/jtG592nDCS",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.9,
         "reviewCount": 634545,
@@ -1187,20 +1214,23 @@
           "date": "2026-12-18",
           "price": 5590
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/a/jtG592nDCS",
+      "imagePath": "images/water.webp"
     },
     {
       "id": "handcream",
       "order": 30,
       "category": "beauty",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "겨울케어",
       "title": "카밀 핸드 앤 네일 크림 클래식, 100ml, 3개",
       "blurb": "하나는 가방에, 하나는 책상에",
       "alt": "카밀 핸드 앤 네일 크림 100ml 3개",
-      "listPrice": 21600,
+      "originalPrice": 21600,
       "price": 7740,
-      "discount": 64,
+      "discountPct": 64,
       "valueLine": "100ml당 2,580원",
       "unit": {
         "total": 300,
@@ -1209,8 +1239,6 @@
       },
       "heat": "좋은 값",
       "popular": 0,
-      "link": "https://link.coupang.com/a/jtG7GJi6Vg",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 53619,
@@ -1234,20 +1262,23 @@
           "date": "2026-12-18",
           "price": 7740
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/a/jtG7GJi6Vg",
+      "imagePath": "images/handcream.webp"
     },
     {
       "id": "humidifier",
       "order": 31,
       "category": "digital",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "겨울가전",
       "title": "홈플래닛 초음파 가습기 4L, 화이트",
       "blurb": "침실에서 밤새 켜 두기 좋은 4L",
       "alt": "홈플래닛 초음파 가습기 4L",
-      "listPrice": 49500,
+      "originalPrice": 49500,
       "price": 23690,
-      "discount": 52,
+      "discountPct": 52,
       "valueLine": "1L당 5,922원",
       "unit": {
         "total": 4,
@@ -1256,8 +1287,6 @@
       },
       "heat": "좋은 값",
       "popular": 0,
-      "link": "https://link.coupang.com/a/jtG887He44",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.6,
         "reviewCount": 52035,
@@ -1287,26 +1316,27 @@
           "date": "2026-12-18",
           "price": 23690
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/a/jtG887He44",
+      "imagePath": "images/humidifier.webp"
     },
     {
       "id": "charger",
       "order": 32,
       "category": "digital",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "디지털",
       "title": "맥스틸 25W GaN 2포트 PD PPS 초고속 충전기 C타입",
       "blurb": "하나 더 사 두기 좋은 값",
       "alt": "맥스틸 25W GaN 초고속 충전기",
-      "listPrice": 12000,
+      "originalPrice": 12000,
       "price": 3990,
-      "discount": 67,
+      "discountPct": 67,
       "valueLine": "25W 2포트 · GaN 초고속",
       "unit": null,
       "heat": "할인 큼",
       "popular": 0,
-      "link": "https://link.coupang.com/a/jtHaZ1PJEi",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.7,
         "reviewCount": 4496,
@@ -1336,26 +1366,27 @@
           "date": "2026-12-18",
           "price": 3990
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/a/jtHaZ1PJEi",
+      "imagePath": "images/charger.webp"
     },
     {
       "id": "electricblanket",
       "order": 33,
       "category": "digital",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "겨울난방",
       "title": "한일의료기 탄소열선 고급 전기요 HL-D205, 북극곰, M (100 x 180 cm)",
       "blurb": "이불 밑에 깔아 두는 겨울 필수품",
       "alt": "한일의료기 탄소열선 고급 전기요 북극곰 M",
-      "listPrice": 79500,
+      "originalPrice": 79500,
       "price": 27900,
-      "discount": 65,
+      "discountPct": 65,
       "valueLine": "M · 탄소열선 전기요",
       "unit": null,
       "heat": "할인 큼",
       "popular": 0,
-      "link": "https://link.coupang.com/a/jv7buh1sJ2",
-      "isRocketFresh": false,
       "reviewSummary": null,
       "priceHistory": [
         {
@@ -1370,26 +1401,27 @@
           "date": "2026-12-18",
           "price": 27900
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/a/jv7buh1sJ2",
+      "imagePath": "images/electricblanket.webp"
     },
     {
       "id": "neckwarmer",
       "order": 34,
       "category": "fashion",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "겨울필수",
       "title": "해피블루 남자 넥워머 겨울용 목토시",
       "blurb": "목까지 덮는 기모 목토시",
       "alt": "해피블루 남자 넥워머 겨울용 목토시",
-      "listPrice": 39900,
+      "originalPrice": 39900,
       "price": 10970,
-      "discount": 73,
+      "discountPct": 73,
       "valueLine": "기모 안감 · 목토시",
       "unit": null,
       "heat": "할인 큼",
       "popular": 0,
-      "link": "https://link.coupang.com/a/jv7fBImGQ0",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.9,
         "reviewCount": 355,
@@ -1409,20 +1441,23 @@
           "date": "2026-12-18",
           "price": 10970
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/a/jv7fBImGQ0",
+      "imagePath": "images/neckwarmer.webp"
     },
     {
       "id": "kitchentowel",
       "order": 35,
       "category": "life",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "생활필수",
       "title": "코멧 깨끗한 천연펄프 2겹 키친타월 150매, 8롤, 1개",
       "blurb": "주방 기름때 닦는 8롤 구성",
       "alt": "코멧 깨끗한 천연펄프 2겹 키친타월 150매 8롤",
-      "listPrice": 11500,
+      "originalPrice": 11500,
       "price": 6870,
-      "discount": 40,
+      "discountPct": 40,
       "valueLine": "1롤당 859원",
       "unit": {
         "total": 8,
@@ -1431,8 +1466,6 @@
       },
       "heat": "무난",
       "popular": 0,
-      "link": "https://link.coupang.com/a/jv7hMpRitU",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 249874,
@@ -1452,20 +1485,23 @@
           "date": "2026-12-18",
           "price": 6870
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/a/jv7hMpRitU",
+      "imagePath": "images/kitchentowel.webp"
     },
     {
       "id": "dishsoap",
       "order": 36,
       "category": "life",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "생활필수",
       "title": "순샘 구연산 자몽향 주방세제 리필, 1.6L, 2개",
       "blurb": "1.6L 두 통, 1L당 2,375원꼴",
       "alt": "순샘 구연산 자몽향 주방세제 리필 1.6L 2개",
-      "listPrice": 26000,
+      "originalPrice": 26000,
       "price": 7600,
-      "discount": 71,
+      "discountPct": 71,
       "valueLine": "1L당 2,375원",
       "unit": {
         "total": 3.2,
@@ -1474,8 +1510,6 @@
       },
       "heat": "할인 큼",
       "popular": 0,
-      "link": "https://link.coupang.com/a/jv7llfBKHA",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 93096,
@@ -1495,20 +1529,23 @@
           "date": "2026-12-18",
           "price": 7600
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/a/jv7llfBKHA",
+      "imagePath": "images/dishsoap.webp"
     },
     {
       "id": "yakgwa",
       "order": 37,
       "category": "food",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "간식",
       "title": "김영숙명인 우리밀 찹쌀 약과, 1kg, 1개",
       "blurb": "연말 손님상에 올리기 좋은 1kg",
       "alt": "김영숙명인 우리밀 찹쌀 약과 1kg",
-      "listPrice": 35000,
+      "originalPrice": 35000,
       "price": 16200,
-      "discount": 54,
+      "discountPct": 54,
       "valueLine": "100g당 1,620원",
       "unit": {
         "total": 1000,
@@ -1517,8 +1554,6 @@
       },
       "heat": "좋은 값",
       "popular": 0,
-      "link": "https://link.coupang.com/a/jv7nx6ZzWu",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.7,
         "reviewCount": 2353,
@@ -1538,20 +1573,23 @@
           "date": "2026-12-18",
           "price": 16200
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/a/jv7nx6ZzWu",
+      "imagePath": "images/yakgwa.webp"
     },
     {
       "id": "fishcake",
       "order": 38,
       "category": "food",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "겨울국물",
       "title": "삼진어묵 오동통 모듬어묵 + 스프, 700g, 1개",
       "blurb": "스프까지 들어 있어 무 하나 넣고 끓이면 어묵탕",
       "alt": "삼진어묵 오동통 모듬어묵 + 스프 700g",
-      "listPrice": 10680,
+      "originalPrice": 10680,
       "price": 7980,
-      "discount": 25,
+      "discountPct": 25,
       "valueLine": "100g당 1,140원",
       "unit": {
         "total": 700,
@@ -1560,8 +1598,6 @@
       },
       "heat": "무난",
       "popular": 0,
-      "link": "https://link.coupang.com/a/jv7ABPMIge",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 20960,
@@ -1581,26 +1617,27 @@
           "date": "2026-12-18",
           "price": 7980
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/a/jv7ABPMIge",
+      "imagePath": "images/fishcake.webp"
     },
     {
       "id": "heatingtent",
       "order": 39,
       "category": "life",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "겨울난방",
       "title": "알뜨리 트리플 원터치 난방텐트",
       "blurb": "침대 위에 바로 올리는 원터치 난방텐트",
       "alt": "알뜨리 트리플 원터치 난방텐트",
-      "listPrice": 41470,
+      "originalPrice": 41470,
       "price": 22110,
-      "discount": 47,
+      "discountPct": 47,
       "valueLine": "원터치 · 난방텐트",
       "unit": null,
       "heat": "좋은 값",
       "popular": 0,
-      "link": "https://link.coupang.com/a/jxMPq6NH9o",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.5,
         "reviewCount": 3001,
@@ -1616,26 +1653,27 @@
           "date": "2026-12-18",
           "price": 22110
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/a/jxMPq6NH9o",
+      "imagePath": "images/heatingtent.webp"
     },
     {
       "id": "sofapad",
       "order": 40,
       "category": "kitchen",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "겨울홈",
       "title": "라뽐므 노르빅 극세사 겨울 소파패드",
       "blurb": "극세사로 덮는 겨울 소파패드",
       "alt": "라뽐므 노르빅 극세사 겨울 소파패드",
-      "listPrice": 65700,
+      "originalPrice": 65700,
       "price": 17730,
-      "discount": 73,
+      "discountPct": 73,
       "valueLine": "극세사 · 겨울 소파패드",
       "unit": null,
       "heat": "할인 큼",
       "popular": 0,
-      "link": "https://link.coupang.com/a/jxMRMKb5l6",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.6,
         "reviewCount": 1766,
@@ -1651,26 +1689,27 @@
           "date": "2026-12-18",
           "price": 17730
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/a/jxMRMKb5l6",
+      "imagePath": "images/sofapad.webp"
     },
     {
       "id": "sleepmask",
       "order": 41,
       "category": "life",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "숙면",
       "title": "슬립핏 4D 고급 암막 수면안대",
       "blurb": "빛은 막고 눈에는 닿지 않는 4D 입체 수면안대",
       "alt": "슬립핏 4D 고급 암막 수면안대",
-      "listPrice": 35000,
+      "originalPrice": 35000,
       "price": 5900,
-      "discount": 83,
+      "discountPct": 83,
       "valueLine": "4D 입체 · 암막 수면안대",
       "unit": null,
       "heat": "할인 큼",
       "popular": 0,
-      "link": "https://link.coupang.com/a/jxMUhzcTro",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.7,
         "reviewCount": 863,
@@ -1686,26 +1725,27 @@
           "date": "2026-12-18",
           "price": 5900
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/a/jxMUhzcTro",
+      "imagePath": "images/sleepmask.webp"
     },
     {
       "id": "ellecream",
       "order": 42,
       "category": "beauty",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "겨울보습",
       "title": "ELLE PARIS 프로바이오티크 세라마이드 속보습 크림, 100g, 1개",
       "blurb": "겨울 건조한 얼굴에 바르는 세라마이드 보습 크림",
       "alt": "ELLE PARIS 프로바이오티크 세라마이드 속보습 크림 100g",
-      "listPrice": 26000,
+      "originalPrice": 26000,
       "price": 6990,
-      "discount": 73,
+      "discountPct": 73,
       "valueLine": "100g · 세라마이드 보습 크림",
       "unit": null,
       "heat": "할인 큼",
       "popular": 0,
-      "link": "https://link.coupang.com/a/jxMWKckloG",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.7,
         "reviewCount": 136,
@@ -1721,20 +1761,23 @@
           "date": "2026-12-18",
           "price": 6990
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/a/jxMWKckloG",
+      "imagePath": "images/ellecream.webp"
     },
     {
       "id": "porkbelly",
       "order": 43,
       "category": "food",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "집밥",
       "title": "친절정육점 벌집 삼겹살, 500g, 2개",
       "blurb": "칼집이 있어 굽기만 하면 되는 500g 두 팩",
       "alt": "친절정육점 벌집 삼겹살 500g 2개",
-      "listPrice": 19800,
+      "originalPrice": 19800,
       "price": 12420,
-      "discount": 37,
+      "discountPct": 37,
       "valueLine": "100g당 1,242원",
       "unit": {
         "total": 1000,
@@ -1743,8 +1786,6 @@
       },
       "heat": "무난",
       "popular": 0,
-      "link": "https://link.coupang.com/a/jxMY7knP52",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.4,
         "reviewCount": 2384,
@@ -1760,20 +1801,23 @@
           "date": "2026-12-18",
           "price": 12420
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/a/jxMY7knP52",
+      "imagePath": "images/porkbelly.webp"
     },
     {
       "id": "hanger",
       "order": 44,
       "category": "kitchen",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "생활정리",
       "title": "샤바스 논슬립 어깨뿔방지 옷걸이, 베이지, 50개",
       "blurb": "어깨뿔이 생기지 않는 논슬립 옷걸이 50개",
       "alt": "샤바스 논슬립 어깨뿔방지 옷걸이 베이지 50개",
-      "listPrice": 35900,
+      "originalPrice": 35900,
       "price": 27900,
-      "discount": 22,
+      "discountPct": 22,
       "valueLine": "1개당 558원",
       "unit": {
         "total": 50,
@@ -1782,8 +1826,6 @@
       },
       "heat": "무난",
       "popular": 0,
-      "link": "https://link.coupang.com/a/jxM1dqsQHk",
-      "isRocketFresh": false,
       "reviewSummary": null,
       "priceHistory": [
         {
@@ -1794,20 +1836,23 @@
           "date": "2026-12-18",
           "price": 27900
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/a/jxM1dqsQHk",
+      "imagePath": "images/hanger.webp"
     },
     {
       "id": "battery",
       "order": 45,
       "category": "life",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "생활필수",
       "title": "벡셀 아이프라임 알카라인 AA건전지, 40개입",
       "blurb": "리모컨·장난감 대비용 40알",
       "alt": "벡셀 AA건전지 40개입",
-      "listPrice": 22000,
+      "originalPrice": 22000,
       "price": 10340,
-      "discount": 53,
+      "discountPct": 53,
       "valueLine": "1개당 258원",
       "unit": {
         "total": 40,
@@ -1816,8 +1861,6 @@
       },
       "heat": "좋은 값",
       "popular": 0,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7370852457&itemId=22052097472&vendorItemId=89099363642",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.7,
         "reviewCount": 59111,
@@ -1841,20 +1884,23 @@
           "date": "2026-12-18",
           "price": 10340
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7370852457&itemId=22052097472&vendorItemId=89099363642",
+      "imagePath": "images/battery.webp"
     },
     {
       "id": "humidifier2",
       "order": 46,
       "category": "digital",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "겨울가전",
       "title": "2L 대용량 가습기 듀얼 미스트 무드등, 베이지",
       "blurb": "듀얼 미스트에 습도 표시까지",
       "alt": "2L 대용량 가습기 듀얼 미스트 베이지",
-      "listPrice": 17400,
+      "originalPrice": 17400,
       "price": 14150,
-      "discount": 19,
+      "discountPct": 19,
       "valueLine": "1L당 7,075원",
       "unit": {
         "total": 2,
@@ -1863,8 +1909,6 @@
       },
       "heat": "무난",
       "popular": 0,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9774186167&itemId=29258614129&vendorItemId=96176548114",
-      "isRocketFresh": false,
       "reviewSummary": null,
       "priceHistory": [
         {
@@ -1883,26 +1927,27 @@
           "date": "2026-12-18",
           "price": 14150
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9774186167&itemId=29258614129&vendorItemId=96176548114",
+      "imagePath": "images/humidifier2.webp"
     },
     {
       "id": "hipass",
       "order": 47,
       "category": "digital",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "차량용품",
       "title": "엠피온 무선 하이패스 단말기 SET-525A + 태양광 거치대",
       "blurb": "무선 하이패스, 거치대 포함 세트",
       "alt": "엠피온 무선 하이패스 단말기 SET-525A",
-      "listPrice": 99000,
+      "originalPrice": 99000,
       "price": 62900,
-      "discount": 36,
+      "discountPct": 36,
       "valueLine": "건전지 없이 쓰는 태양광 충전",
       "unit": null,
       "heat": "무난",
       "popular": 0,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=20166150&itemId=80101346&vendorItemId=3136078663",
-      "isRocketFresh": false,
       "reviewSummary": null,
       "priceHistory": [
         {
@@ -1921,20 +1966,23 @@
           "date": "2026-12-18",
           "price": 62900
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=20166150&itemId=80101346&vendorItemId=3136078663",
+      "imagePath": "images/hipass.webp"
     },
     {
       "id": "calendar",
       "order": 48,
       "category": "life",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "연말준비",
       "title": "아르누보 2027 레트로 탁상 달력, 2개",
       "blurb": "2027년 탁상 달력 두 권",
       "alt": "아르누보 2027 레트로 탁상 달력 2개",
-      "listPrice": 20000,
+      "originalPrice": 20000,
       "price": 6910,
-      "discount": 65,
+      "discountPct": 65,
       "valueLine": "1개당 3,455원",
       "unit": {
         "total": 2,
@@ -1943,8 +1991,6 @@
       },
       "heat": "할인 큼",
       "popular": 0,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9795394943&itemId=29370498669&vendorItemId=96282685666",
-      "isRocketFresh": false,
       "reviewSummary": null,
       "priceHistory": [
         {
@@ -1963,20 +2009,23 @@
           "date": "2026-12-18",
           "price": 6910
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9795394943&itemId=29370498669&vendorItemId=96282685666",
+      "imagePath": "images/calendar.webp"
     },
     {
       "id": "banana",
       "order": 49,
       "category": "food",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "로켓프레시",
       "title": "돌 스위티오 바나나, 1kg 내외",
       "blurb": "아침에 하나씩, 1kg",
       "alt": "돌 스위티오 바나나 1kg",
-      "listPrice": 4910,
+      "originalPrice": 4910,
       "price": 4100,
-      "discount": 16,
+      "discountPct": 16,
       "valueLine": "1kg당 4,100원",
       "unit": {
         "total": 1,
@@ -1985,8 +2034,6 @@
       },
       "heat": "무난",
       "popular": 0,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=218520566&itemId=490814306&vendorItemId=4242007843",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.6,
         "reviewCount": 753097,
@@ -2016,20 +2063,23 @@
           "date": "2026-12-18",
           "price": 4100
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=218520566&itemId=490814306&vendorItemId=4242007843",
+      "imagePath": "images/banana.webp"
     },
     {
       "id": "nowfoods",
       "order": 50,
       "category": "health",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "건강",
       "title": "나우푸드 L-테아닌 200mg 베지 캡슐, 120정",
       "blurb": "하루 한 알, 120일분",
       "alt": "나우푸드 L-테아닌 200mg 120정",
-      "listPrice": 26490,
+      "originalPrice": 26490,
       "price": 22520,
-      "discount": 15,
+      "discountPct": 15,
       "valueLine": "1정당 188원",
       "unit": {
         "total": 120,
@@ -2038,8 +2088,6 @@
       },
       "heat": "무난",
       "popular": 0,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9412547049&itemId=11431437027&vendorItemId=3272558772",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 5049,
@@ -2063,26 +2111,27 @@
           "date": "2026-12-18",
           "price": 22520
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9412547049&itemId=11431437027&vendorItemId=3272558772",
+      "imagePath": "images/nowfoods.webp"
     },
     {
       "id": "insole",
       "order": 51,
       "category": "fashion",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "패션특가",
       "title": "이노벨런스 기능성 아치 쿠션 깔창",
       "blurb": "60,000원짜리를 9,800원에",
       "alt": "이노벨런스 기능성 아치 쿠션 깔창",
-      "listPrice": 60000,
+      "originalPrice": 60000,
       "price": 9800,
-      "discount": 84,
+      "discountPct": 84,
       "valueLine": "아치 쿠션 기능성 깔창",
       "unit": null,
       "heat": "할인 큼",
       "popular": 0,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8260852238&itemId=23797483244&vendorItemId=90821456619",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.5,
         "reviewCount": 7104,
@@ -2106,26 +2155,27 @@
           "date": "2026-12-18",
           "price": 9800
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8260852238&itemId=23797483244&vendorItemId=90821456619",
+      "imagePath": "images/insole.webp"
     },
     {
       "id": "balaclava",
       "order": 52,
       "category": "fashion",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "겨울필수",
       "title": "라세르 겨울 방한 기모 바라클라바",
       "blurb": "목·얼굴까지 덮는 기모 방한",
       "alt": "라세르 겨울 방한 기모 바라클라바",
-      "listPrice": 65000,
+      "originalPrice": 65000,
       "price": 9800,
-      "discount": 85,
+      "discountPct": 85,
       "valueLine": "기모 안감 · 남녀공용",
       "unit": null,
       "heat": "할인 큼",
       "popular": 0,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8384438668&itemId=24231896813&vendorItemId=91249474951",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.6,
         "reviewCount": 2212,
@@ -2149,20 +2199,23 @@
           "date": "2026-12-18",
           "price": 9800
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8384438668&itemId=24231896813&vendorItemId=91249474951",
+      "imagePath": "images/balaclava.webp"
     },
     {
       "id": "belt",
       "order": 53,
       "category": "fashion",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "패션특가",
       "title": "라이프컴바인 1+1 남성 가죽벨트",
       "blurb": "두 개를 9,800원에",
       "alt": "라이프컴바인 남성 가죽벨트 1+1",
-      "listPrice": 65000,
+      "originalPrice": 65000,
       "price": 9800,
-      "discount": 85,
+      "discountPct": 85,
       "valueLine": "1개당 4,900원",
       "unit": {
         "total": 2,
@@ -2171,8 +2224,6 @@
       },
       "heat": "할인 큼",
       "popular": 0,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8174334666&itemId=23357787868&vendorItemId=90388335301",
-      "isRocketFresh": false,
       "reviewSummary": null,
       "priceHistory": [
         {
@@ -2191,26 +2242,27 @@
           "date": "2026-12-18",
           "price": 9800
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8174334666&itemId=23357787868&vendorItemId=90388335301",
+      "imagePath": "images/belt.webp"
     },
     {
       "id": "earring",
       "order": 54,
       "category": "fashion",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "액세서리",
       "title": "FISIVER 미니 큐빅 귀걸이, S999 순은침",
       "blurb": "데일리로 매는 미니 큐빅",
       "alt": "FISIVER 미니 큐빅 귀걸이",
-      "listPrice": 51900,
+      "originalPrice": 51900,
       "price": 13900,
-      "discount": 73,
+      "discountPct": 73,
       "valueLine": "순은침 · 알레르기 부담 적음",
       "unit": null,
       "heat": "할인 큼",
       "popular": 0,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9731986420&itemId=29122625969&vendorItemId=96046927197",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.7,
         "reviewCount": 283,
@@ -2234,20 +2286,23 @@
           "date": "2026-12-18",
           "price": 13900
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9731986420&itemId=29122625969&vendorItemId=96046927197",
+      "imagePath": "images/earring.webp"
     },
     {
       "id": "hairband",
       "order": 55,
       "category": "fashion",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "액세서리",
       "title": "헤어센틱 무매듭 머리끈 500개 + 파우치 5개",
       "blurb": "500개면 몇 년은 씁니다",
       "alt": "헤어센틱 무매듭 머리끈 500개",
-      "listPrice": 50000,
+      "originalPrice": 50000,
       "price": 8900,
-      "discount": 82,
+      "discountPct": 82,
       "valueLine": "1개당 18원",
       "unit": {
         "total": 500,
@@ -2256,8 +2311,6 @@
       },
       "heat": "할인 큼",
       "popular": 0,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9612806766&itemId=28700458335&vendorItemId=95641508517",
-      "isRocketFresh": false,
       "reviewSummary": null,
       "priceHistory": [
         {
@@ -2276,26 +2329,27 @@
           "date": "2026-12-18",
           "price": 8900
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9612806766&itemId=28700458335&vendorItemId=95641508517",
+      "imagePath": "images/hairband.webp"
     },
     {
       "id": "mask",
       "order": 56,
       "category": "fashion",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "겨울필수",
       "title": "타이탄워크 에어홀 방한마스크, 김서림 방지 기모",
       "blurb": "안경 써도 김서림 덜한 방한마스크",
       "alt": "타이탄워크 에어홀 방한마스크",
-      "listPrice": 42900,
+      "originalPrice": 42900,
       "price": 18900,
-      "discount": 56,
+      "discountPct": 56,
       "valueLine": "에어홀 · 김서림 방지",
       "unit": null,
       "heat": "좋은 값",
       "popular": 0,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8409323754&itemId=24313266834&vendorItemId=91329097733",
-      "isRocketFresh": false,
       "reviewSummary": null,
       "priceHistory": [
         {
@@ -2314,26 +2368,27 @@
           "date": "2026-12-18",
           "price": 18900
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8409323754&itemId=24313266834&vendorItemId=91329097733",
+      "imagePath": "images/mask.webp"
     },
     {
       "id": "slipper",
       "order": 57,
       "category": "fashion",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "패션특가",
       "title": "누베 2세대 무중력 에어쿠션 EVA 슬리퍼",
       "blurb": "64,500원짜리를 18,900원에",
       "alt": "누베 2세대 무중력 에어쿠션 슬리퍼",
-      "listPrice": 64500,
+      "originalPrice": 64500,
       "price": 18900,
-      "discount": 71,
+      "discountPct": 71,
       "valueLine": "EVA 통세척 · 가벼운 쿠션",
       "unit": null,
       "heat": "할인 큼",
       "popular": 0,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9516933528&itemId=28366367029&vendorItemId=95318815755",
-      "isRocketFresh": false,
       "reviewSummary": null,
       "priceHistory": [
         {
@@ -2352,26 +2407,27 @@
           "date": "2026-12-18",
           "price": 18900
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9516933528&itemId=28366367029&vendorItemId=95318815755",
+      "imagePath": "images/slipper.webp"
     },
     {
       "id": "backpack",
       "order": 58,
       "category": "fashion",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "패션특가",
       "title": "스위스톤 대용량 노트북 백팩 확장형 ST4D18",
       "blurb": "노트북 수납 + 확장 지퍼",
       "alt": "스위스톤 대용량 노트북 백팩 ST4D18",
-      "listPrice": 98000,
+      "originalPrice": 98000,
       "price": 29800,
-      "discount": 70,
+      "discountPct": 70,
       "valueLine": "노트북 수납 · 확장형",
       "unit": null,
       "heat": "할인 큼",
       "popular": 0,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9152056213&itemId=29058362309&vendorItemId=91686147684",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.7,
         "reviewCount": 2366,
@@ -2395,20 +2451,23 @@
           "date": "2026-12-18",
           "price": 29800
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9152056213&itemId=29058362309&vendorItemId=91686147684",
+      "imagePath": "images/backpack.webp"
     },
     {
       "id": "pouch",
       "order": 59,
       "category": "fashion",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "여행",
       "title": "미니유 프리미엄 여행용 압축파우치 6종 세트",
       "blurb": "캐리어 정리용 6종",
       "alt": "미니유 여행용 압축파우치 6종 세트",
-      "listPrice": 99900,
+      "originalPrice": 99900,
       "price": 22800,
-      "discount": 77,
+      "discountPct": 77,
       "valueLine": "1종당 3,800원",
       "unit": {
         "total": 6,
@@ -2417,8 +2476,6 @@
       },
       "heat": "할인 큼",
       "popular": 0,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9147855840&itemId=26933297039&vendorItemId=93905721667",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 306,
@@ -2442,20 +2499,23 @@
           "date": "2026-12-18",
           "price": 22800
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9147855840&itemId=26933297039&vendorItemId=93905721667",
+      "imagePath": "images/pouch.webp"
     },
     {
       "id": "knit",
       "order": 60,
       "category": "fashion",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "겨울의류",
       "title": "라뷰드 슬림핏 골지 니트 목폴라, 2개 세트",
       "blurb": "목폴라 두 장을 19,800원에",
       "alt": "라뷰드 슬림핏 골지 니트 목폴라 2개",
-      "listPrice": 95240,
+      "originalPrice": 95240,
       "price": 19800,
-      "discount": 79,
+      "discountPct": 79,
       "valueLine": "1개당 9,900원",
       "unit": {
         "total": 2,
@@ -2464,8 +2524,6 @@
       },
       "heat": "할인 큼",
       "popular": 0,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9041826436&itemId=26529685032&vendorItemId=93503849555",
-      "isRocketFresh": false,
       "reviewSummary": null,
       "priceHistory": [
         {
@@ -2484,20 +2542,23 @@
           "date": "2026-12-18",
           "price": 19800
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9041826436&itemId=26529685032&vendorItemId=93503849555",
+      "imagePath": "images/knit.webp"
     },
     {
       "id": "training",
       "order": 61,
       "category": "fashion",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "겨울의류",
       "title": "시온 사이드 스냅 와이드 트레이닝팬츠 1+1",
       "blurb": "트레이닝팬츠 두 장 묶음",
       "alt": "시온 사이드 스냅 와이드 트레이닝팬츠 1+1",
-      "listPrice": 69900,
+      "originalPrice": 69900,
       "price": 39700,
-      "discount": 43,
+      "discountPct": 43,
       "valueLine": "1개당 19,850원",
       "unit": {
         "total": 2,
@@ -2506,8 +2567,6 @@
       },
       "heat": "무난",
       "popular": 0,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9114209055&itemId=26802709878&vendorItemId=93736151853",
-      "isRocketFresh": false,
       "reviewSummary": null,
       "priceHistory": [
         {
@@ -2526,26 +2585,27 @@
           "date": "2026-12-18",
           "price": 39700
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9114209055&itemId=26802709878&vendorItemId=93736151853",
+      "imagePath": "images/training.webp"
     },
     {
       "id": "heatvest",
       "order": 62,
       "category": "fashion",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "겨울필수",
       "title": "2026 갓힛 발열조끼 온열 패딩, 배터리 포함",
       "blurb": "배터리까지 포함된 발열조끼",
       "alt": "갓힛 발열조끼 온열 패딩 배터리 포함",
-      "listPrice": 89900,
+      "originalPrice": 89900,
       "price": 59800,
-      "discount": 33,
+      "discountPct": 33,
       "valueLine": "보조배터리 포함 · 3단 온도",
       "unit": null,
       "heat": "무난",
       "popular": 0,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9209321264&itemId=27202121812&vendorItemId=94181236577",
-      "isRocketFresh": false,
       "reviewSummary": null,
       "priceHistory": [
         {
@@ -2564,26 +2624,27 @@
           "date": "2026-12-18",
           "price": 59800
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9209321264&itemId=27202121812&vendorItemId=94181236577",
+      "imagePath": "images/heatvest.webp"
     },
     {
       "id": "labshin",
       "order": 63,
       "category": "life",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "생활위생",
       "title": "랩신 V3 손소독 티슈 캡형, 60개입, 6개",
       "blurb": "손 닿는 곳마다 한 통씩 두는 손소독 티슈 6통",
       "alt": "랩신 V3 손소독 티슈 캡형 60개입 6개",
-      "listPrice": 77400,
+      "originalPrice": 77400,
       "price": 23900,
-      "discount": 69,
+      "discountPct": 69,
       "valueLine": "60개입 · 6통",
       "unit": null,
       "heat": "할인 큼",
       "popular": 0,
-      "link": "https://link.coupang.com/a/jzrjz6B3dc",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 14644,
@@ -2595,72 +2656,77 @@
           "date": "2026-12-18",
           "price": 23900
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/a/jzrjz6B3dc",
+      "imagePath": "images/labshin.webp"
     },
     {
       "id": "windyfilm",
       "order": 64,
       "category": "life",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "겨울단열",
       "title": "핀즈 외풍차단 비닐 창문 방풍비닐, 1개",
       "blurb": "문풍지로 못 막는 창문 외풍을 비닐 한 장으로",
       "alt": "핀즈 외풍차단 비닐 창문 방풍비닐",
-      "listPrice": 45000,
+      "originalPrice": 45000,
       "price": 14480,
-      "discount": 68,
+      "discountPct": 68,
       "valueLine": "창문 외풍차단 · 1장",
       "unit": null,
       "heat": "할인 큼",
       "popular": 0,
-      "link": "https://link.coupang.com/a/jzrIgkolj2",
-      "isRocketFresh": false,
       "reviewSummary": null,
       "priceHistory": [
         {
           "date": "2026-12-18",
           "price": 14480
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/a/jzrIgkolj2",
+      "imagePath": "images/windyfilm.webp"
     },
     {
       "id": "xmas",
       "order": 65,
       "category": "life",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "연말",
       "title": "러블리팜 LED 크리스마스 매직벌룬 + 아크릴 트리 세트",
       "blurb": "벌룬과 아크릴 트리로 크리스마스 분위기를 한 번에",
       "alt": "러블리팜 LED 크리스마스 매직벌룬 아크릴 트리 세트",
-      "listPrice": 71820,
+      "originalPrice": 71820,
       "price": 33390,
-      "discount": 54,
+      "discountPct": 54,
       "valueLine": "벌룬 8 + 아크릴 트리 4",
       "unit": null,
       "heat": "좋은 값",
       "popular": 0,
-      "link": "https://link.coupang.com/a/jzrEIYtwbI",
-      "isRocketFresh": false,
       "reviewSummary": null,
       "priceHistory": [
         {
           "date": "2026-12-18",
           "price": 33390
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/a/jzrEIYtwbI",
+      "imagePath": "images/xmas.webp"
     },
     {
       "id": "busaapple",
       "order": 66,
       "category": "food",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "제철과일",
       "title": "산지직송 아삭상큼달콤 국내산 부사사과, 1박스, 3kg",
       "blurb": "아삭한 국내산 부사사과 3kg 한 박스",
       "alt": "산지직송 국내산 부사사과 3kg",
-      "listPrice": 29900,
+      "originalPrice": 29900,
       "price": 8900,
-      "discount": 70,
+      "discountPct": 70,
       "valueLine": "1kg당 2,967원",
       "unit": {
         "total": 3,
@@ -2669,34 +2735,33 @@
       },
       "heat": "할인 큼",
       "popular": 0,
-      "link": "https://link.coupang.com/a/jzrTKFhfd6",
-      "isRocketFresh": false,
       "reviewSummary": null,
       "priceHistory": [
         {
           "date": "2026-12-18",
           "price": 8900
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/a/jzrTKFhfd6",
+      "imagePath": "images/busaapple.webp"
     },
     {
       "id": "eleccontrol",
       "order": 67,
       "category": "digital",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "겨울난방",
       "title": "HanilMedical 전기요 온도조절기 4PIN HL-203D, 1개",
       "blurb": "전기요 컨트롤러가 맛갔을 때 이것만 바꾸면 됩니다",
       "alt": "HanilMedical 전기요 온도조절기 4PIN HL-203D",
-      "listPrice": 34000,
+      "originalPrice": 34000,
       "price": 10000,
-      "discount": 71,
+      "discountPct": 71,
       "valueLine": "4PIN · 전기요 컨트롤러",
       "unit": null,
       "heat": "할인 큼",
       "popular": 0,
-      "link": "https://link.coupang.com/a/jzrWZ84ptk",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.6,
         "reviewCount": 323,
@@ -2708,46 +2773,50 @@
           "date": "2026-12-18",
           "price": 10000
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/a/jzrWZ84ptk",
+      "imagePath": "images/eleccontrol.webp"
     },
     {
       "id": "knitzip",
       "order": 68,
       "category": "fashion",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "겨울의류",
       "title": "아이미리 베라 하프지퍼 페어아일 패턴 니트",
       "blurb": "하프지퍼 페어아일 니트, 겨울에 입기 좋은 두께",
       "alt": "아이미리 베라 하프지퍼 페어아일 패턴 니트",
-      "listPrice": 57800,
+      "originalPrice": 57800,
       "price": 17900,
-      "discount": 69,
+      "discountPct": 69,
       "valueLine": "하프지퍼 · 페어아일",
       "unit": null,
       "heat": "할인 큼",
       "popular": 0,
-      "link": "https://link.coupang.com/a/jzrZcQXWHQ",
-      "isRocketFresh": false,
       "reviewSummary": null,
       "priceHistory": [
         {
           "date": "2026-12-18",
           "price": 17900
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/a/jzrZcQXWHQ",
+      "imagePath": "images/knitzip.webp"
     },
     {
       "id": "samyang1963",
       "order": 69,
       "category": "food",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "봉지라면",
       "title": "삼양 1963 라면 131g, 12개",
       "blurb": "한 봉지에 1,014원꼴",
       "alt": "삼양 1963 라면 131g 12개",
-      "listPrice": 18450,
+      "originalPrice": 18450,
       "price": 12170,
-      "discount": 34,
+      "discountPct": 34,
       "valueLine": "100g당 774원",
       "unit": {
         "total": 1572,
@@ -2756,8 +2825,6 @@
       },
       "heat": "무난",
       "popular": 37678,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9143515625&itemId=26974495960&vendorItemId=93943366171",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.5,
         "reviewCount": 13952,
@@ -2781,20 +2848,23 @@
           "date": "2026-12-18",
           "price": 12170
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9143515625&itemId=26974495960&vendorItemId=93943366171",
+      "imagePath": "images/samyang1963.webp"
     },
     {
       "id": "neoguri",
       "order": 70,
       "category": "food",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "봉지라면",
       "title": "너구리 얼큰한맛 120g, 10개",
       "blurb": "매운 얼큰한 국물, 열 봉지",
       "alt": "농심 너구리 얼큰한맛 120g 10개",
-      "listPrice": 13600,
+      "originalPrice": 13600,
       "price": 9270,
-      "discount": 32,
+      "discountPct": 32,
       "valueLine": "100g당 772원",
       "unit": {
         "total": 1200,
@@ -2803,8 +2873,6 @@
       },
       "heat": "무난",
       "popular": 306100,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8826288636&itemId=25720094938&vendorItemId=85068267775",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 302280,
@@ -2834,20 +2902,23 @@
           "date": "2026-12-18",
           "price": 9270
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8826288636&itemId=25720094938&vendorItemId=85068267775",
+      "imagePath": "images/neoguri.webp"
     },
     {
       "id": "samyang-ramen",
       "order": 71,
       "category": "food",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "봉지라면",
       "title": "삼양라면 120g, 10개",
       "blurb": "한 봉지 616원, 가장 익숙한 그 맛",
       "alt": "삼양라면 120g 10개",
-      "listPrice": 7360,
+      "originalPrice": 7360,
       "price": 6160,
-      "discount": 16,
+      "discountPct": 16,
       "valueLine": "100g당 513원",
       "unit": {
         "total": 1200,
@@ -2856,8 +2927,6 @@
       },
       "heat": "무난",
       "popular": 233170,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7460637047&itemId=20016461988&vendorItemId=84994379967",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.7,
         "reviewCount": 216398,
@@ -2881,20 +2950,23 @@
           "date": "2026-12-18",
           "price": 6160
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7460637047&itemId=20016461988&vendorItemId=84994379967",
+      "imagePath": "images/samyang-ramen.webp"
     },
     {
       "id": "paldo-jjambbong",
       "order": 72,
       "category": "food",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "봉지라면",
       "title": "팔도 바지락 짬뽕 120g, 4개",
       "blurb": "바지락 들어간 얼큰 짬뽕 4봉지",
       "alt": "팔도 바지락 짬뽕 120g 4개",
-      "listPrice": 6200,
+      "originalPrice": 6200,
       "price": 4400,
-      "discount": 29,
+      "discountPct": 29,
       "valueLine": "100g당 917원",
       "unit": {
         "total": 480,
@@ -2903,8 +2975,6 @@
       },
       "heat": "무난",
       "popular": 3687,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9778472837&itemId=29273764331&vendorItemId=96190734819",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.6,
         "reviewCount": 2467,
@@ -2928,20 +2998,23 @@
           "date": "2026-12-18",
           "price": 4400
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9778472837&itemId=29273764331&vendorItemId=96190734819",
+      "imagePath": "images/paldo-jjambbong.webp"
     },
     {
       "id": "ramen-set19",
       "order": 73,
       "category": "food",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "라면세트",
       "title": "참깨세트 인기 봉지라면 4종 19개입",
       "blurb": "짜파게티·참깨·너구리·신라면 19봉지",
       "alt": "참깨세트 인기 봉지라면 4종 19개입",
-      "listPrice": 36900,
+      "originalPrice": 36900,
       "price": 25500,
-      "discount": 31,
+      "discountPct": 31,
       "valueLine": "1봉당 1,342원",
       "unit": {
         "total": 19,
@@ -2950,8 +3023,6 @@
       },
       "heat": "무난",
       "popular": 3036,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9116050524&itemId=26812701245&vendorItemId=90957685527",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.7,
         "reviewCount": 2865,
@@ -2975,20 +3046,23 @@
           "date": "2026-12-18",
           "price": 25500
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9116050524&itemId=26812701245&vendorItemId=90957685527",
+      "imagePath": "images/ramen-set19.webp"
     },
     {
       "id": "ricenoodle",
       "order": 74,
       "category": "food",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "쌀국수",
       "title": "한끼든든 쌀국수 멸치맛, 92g, 12개",
       "blurb": "끓는 물만 있으면 되는 쌀국수 12개",
       "alt": "한끼든든 쌀국수 멸치맛 92g 12개",
-      "listPrice": 38400,
+      "originalPrice": 38400,
       "price": 34900,
-      "discount": 9,
+      "discountPct": 9,
       "valueLine": "100g당 3,161원",
       "unit": {
         "total": 1104,
@@ -2997,8 +3071,6 @@
       },
       "heat": "무난",
       "popular": 5948,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=6380326858&itemId=15759531163&vendorItemId=93361494959",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.7,
         "reviewCount": 5656,
@@ -3022,20 +3094,23 @@
           "date": "2026-12-18",
           "price": 34900
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=6380326858&itemId=15759531163&vendorItemId=93361494959",
+      "imagePath": "images/ricenoodle.webp"
     },
     {
       "id": "jinramen",
       "order": 75,
       "category": "food",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "봉지라면",
       "title": "오뚜기 진라면 매운맛 120g, 10개",
       "blurb": "국물 맛으로 오래 사랑받은 매운맛",
       "alt": "오뚜기 진라면 매운맛 120g 10개",
-      "listPrice": 7960,
+      "originalPrice": 7960,
       "price": 7200,
-      "discount": 10,
+      "discountPct": 10,
       "valueLine": "100g당 600원",
       "unit": {
         "total": 1200,
@@ -3044,8 +3119,6 @@
       },
       "heat": "무난",
       "popular": 592488,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=14111627&itemId=74631711&vendorItemId=85320059113",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 592629,
@@ -3075,20 +3148,23 @@
           "date": "2026-12-18",
           "price": 7200
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=14111627&itemId=74631711&vendorItemId=85320059113",
+      "imagePath": "images/jinramen.webp"
     },
     {
       "id": "tangerine",
       "order": 76,
       "category": "food",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "제철과일",
       "title": "귤탐 당도선별 11Brix 감귤, 2kg",
       "blurb": "겨울 간식 1등, 당도선별 로열과",
       "alt": "귤탐 당도선별 11Brix 감귤 2kg",
-      "listPrice": 20900,
+      "originalPrice": 20900,
       "price": 11740,
-      "discount": 44,
+      "discountPct": 44,
       "valueLine": "1kg당 5,870원",
       "unit": {
         "total": 2,
@@ -3097,8 +3173,6 @@
       },
       "heat": "무난",
       "popular": 155028,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9225706227&itemId=16349390568&vendorItemId=82703198400",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.6,
         "reviewCount": 154827,
@@ -3122,20 +3196,23 @@
           "date": "2026-12-18",
           "price": 11740
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9225706227&itemId=16349390568&vendorItemId=82703198400",
+      "imagePath": "images/tangerine.webp"
     },
     {
       "id": "apple-cheongsong",
       "order": 77,
       "category": "food",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "제철과일",
       "title": "정품 고당도 청송 부사사과, 5kg (대과)",
       "blurb": "한 알씩 챙겨 먹기 좋은 5kg 상자",
       "alt": "정품 고당도 청송 부사사과 5kg 대과",
-      "listPrice": 125000,
+      "originalPrice": 125000,
       "price": 59500,
-      "discount": 52,
+      "discountPct": 52,
       "valueLine": "1kg당 11,900원",
       "unit": {
         "total": 5,
@@ -3144,8 +3221,6 @@
       },
       "heat": "좋은 값",
       "popular": 204,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9794910932&itemId=29327583782&vendorItemId=96241868393",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": null,
         "reviewCount": 204,
@@ -3169,20 +3244,23 @@
           "date": "2026-12-18",
           "price": 59500
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9794910932&itemId=29327583782&vendorItemId=96241868393",
+      "imagePath": "images/apple-cheongsong.webp"
     },
     {
       "id": "shinemuscat",
       "order": 78,
       "category": "food",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "제철과일",
       "title": "최대 21brix 고당도선별 샤인머스켓, 2kg 내외",
       "blurb": "정가 79,700원에서 15,900원까지",
       "alt": "최대 21brix 고당도선별 샤인머스켓 2kg",
-      "listPrice": 79700,
+      "originalPrice": 79700,
       "price": 15900,
-      "discount": 80,
+      "discountPct": 80,
       "valueLine": "1kg당 7,950원",
       "unit": {
         "total": 2,
@@ -3191,8 +3269,6 @@
       },
       "heat": "할인 큼",
       "popular": 166,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9793855609&itemId=29442648310&vendorItemId=96352128053",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": null,
         "reviewCount": 166,
@@ -3216,20 +3292,23 @@
           "date": "2026-12-18",
           "price": 15900
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9793855609&itemId=29442648310&vendorItemId=96352128053",
+      "imagePath": "images/shinemuscat.webp"
     },
     {
       "id": "apple-hongro",
       "order": 79,
       "category": "food",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "제철과일",
       "title": "고당도 햇 사과 아삭 홍로, 4kg 대과",
       "blurb": "아삭한 식감 좋은 4kg 상자",
       "alt": "고당도 햇 사과 아삭 홍로 4kg 대과",
-      "listPrice": 51600,
+      "originalPrice": 51600,
       "price": 29800,
-      "discount": 42,
+      "discountPct": 42,
       "valueLine": "1kg당 7,450원",
       "unit": {
         "total": 4,
@@ -3238,8 +3317,6 @@
       },
       "heat": "무난",
       "popular": 753,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9711420808&itemId=29056488220&vendorItemId=95983053986",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": null,
         "reviewCount": 753,
@@ -3263,20 +3340,23 @@
           "date": "2026-12-18",
           "price": 29800
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9711420808&itemId=29056488220&vendorItemId=95983053986",
+      "imagePath": "images/apple-hongro.webp"
     },
     {
       "id": "apple-gb",
       "order": 80,
       "category": "food",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "제철과일",
       "title": "과즙가득 고당도 경북 햇 부사사과, 5kg 특대과",
       "blurb": "과즙 많은 특대과 5kg",
       "alt": "과즙가득 고당도 경북 햇 부사사과 5kg 특대과",
-      "listPrice": 68000,
+      "originalPrice": 68000,
       "price": 47000,
-      "discount": 31,
+      "discountPct": 31,
       "valueLine": "1kg당 9,400원",
       "unit": {
         "total": 5,
@@ -3285,8 +3365,6 @@
       },
       "heat": "무난",
       "popular": 30,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9813929213&itemId=29391730880&vendorItemId=96302996666",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": null,
         "reviewCount": 30,
@@ -3310,20 +3388,23 @@
           "date": "2026-12-18",
           "price": 47000
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9813929213&itemId=29391730880&vendorItemId=96302996666",
+      "imagePath": "images/apple-gb.webp"
     },
     {
       "id": "acts-std",
       "order": 81,
       "category": "life",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "세탁세제",
       "title": "액츠 퍼펙트 실내건조 액상세제 일반용, 2.7L, 3개",
       "blurb": "실내건조 냄새까지 잡는 8.1L",
       "alt": "액츠 퍼펙트 실내건조 액상세제 2.7L 3개",
-      "listPrice": 47700,
+      "originalPrice": 47700,
       "price": 26450,
-      "discount": 45,
+      "discountPct": 45,
       "valueLine": "1L당 3,265원",
       "unit": {
         "total": 8.1,
@@ -3332,8 +3413,6 @@
       },
       "heat": "좋은 값",
       "popular": 123941,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9711973763&itemId=28833244715&vendorItemId=95809779160",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 124036,
@@ -3357,20 +3436,23 @@
           "date": "2026-12-18",
           "price": 26450
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9711973763&itemId=28833244715&vendorItemId=95809779160",
+      "imagePath": "images/acts-std.webp"
     },
     {
       "id": "superwash",
       "order": 82,
       "category": "life",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "가루세제",
       "title": "슈퍼워시 가루세제 본품, 10kg",
       "blurb": "1kg당 903원, 10kg 대용량",
       "alt": "슈퍼워시 가루세제 10kg",
-      "listPrice": 14800,
+      "originalPrice": 14800,
       "price": 9030,
-      "discount": 39,
+      "discountPct": 39,
       "valueLine": "1kg당 903원",
       "unit": {
         "total": 10,
@@ -3379,8 +3461,6 @@
       },
       "heat": "무난",
       "popular": 43283,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=6299695797&itemId=24122488788&vendorItemId=86420223759",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": null,
         "reviewCount": 43283,
@@ -3404,20 +3484,23 @@
           "date": "2026-12-18",
           "price": 9030
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=6299695797&itemId=24122488788&vendorItemId=86420223759",
+      "imagePath": "images/superwash.webp"
     },
     {
       "id": "spark-powder",
       "order": 83,
       "category": "life",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "가루세제",
       "title": "스파크 오리지널 분말세제 본품, 5.5kg",
       "blurb": "1kg당 1,509원, 5.5kg 한 통",
       "alt": "스파크 오리지널 분말세제 5.5kg",
-      "listPrice": 13600,
+      "originalPrice": 13600,
       "price": 8300,
-      "discount": 39,
+      "discountPct": 39,
       "valueLine": "1kg당 1,509원",
       "unit": {
         "total": 5.5,
@@ -3426,8 +3509,6 @@
       },
       "heat": "무난",
       "popular": 43248,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9335439456&itemId=19610359789&vendorItemId=86717343361",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.7,
         "reviewCount": 39919,
@@ -3451,20 +3532,23 @@
           "date": "2026-12-18",
           "price": 8300
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9335439456&itemId=19610359789&vendorItemId=86717343361",
+      "imagePath": "images/spark-powder.webp"
     },
     {
       "id": "schlecker",
       "order": 84,
       "category": "life",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "세탁세제",
       "title": "쉬슬러 액체세제 에이프릴 본품, 2.5L, 4개",
       "blurb": "10L 묶음, 1L당 1,683원",
       "alt": "쉬슬러 액체세제 에이프릴 2.5L 4개",
-      "listPrice": 29900,
+      "originalPrice": 29900,
       "price": 16830,
-      "discount": 44,
+      "discountPct": 44,
       "valueLine": "1L당 1,683원",
       "unit": {
         "total": 10,
@@ -3473,8 +3557,6 @@
       },
       "heat": "무난",
       "popular": 50393,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=1443576519&itemId=25821486305&vendorItemId=92054229067",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.7,
         "reviewCount": 45780,
@@ -3498,20 +3580,23 @@
           "date": "2026-12-18",
           "price": 16830
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=1443576519&itemId=25821486305&vendorItemId=92054229067",
+      "imagePath": "images/schlecker.webp"
     },
     {
       "id": "acts-deep",
       "order": 85,
       "category": "life",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "세탁세제",
       "title": "액츠 퍼펙트 딥클린 액상세제 리필, 2L, 2개",
       "blurb": "1L당 1,993원, 리필 두 통",
       "alt": "액츠 퍼펙트 딥클린 액상세제 리필 2L 2개",
-      "listPrice": 20800,
+      "originalPrice": 20800,
       "price": 7970,
-      "discount": 62,
+      "discountPct": 62,
       "valueLine": "1L당 1,992원",
       "unit": {
         "total": 4,
@@ -3520,8 +3605,6 @@
       },
       "heat": "좋은 값",
       "popular": 23928,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8123748439&itemId=23053721197&vendorItemId=95810175871",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 21904,
@@ -3545,20 +3628,23 @@
           "date": "2026-12-18",
           "price": 7970
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8123748439&itemId=23053721197&vendorItemId=95810175871",
+      "imagePath": "images/acts-deep.webp"
     },
     {
       "id": "acts-baking",
       "order": 86,
       "category": "life",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "세탁세제",
       "title": "액츠 퍼펙트 베이킹소다 액상세제 리필, 2L, 2개",
       "blurb": "베이킹소다 리필 4L",
       "alt": "액츠 퍼펙트 베이킹소다 액상세제 리필 2L 2개",
-      "listPrice": 20800,
+      "originalPrice": 20800,
       "price": 8970,
-      "discount": 57,
+      "discountPct": 57,
       "valueLine": "1L당 2,242원",
       "unit": {
         "total": 4,
@@ -3567,8 +3653,6 @@
       },
       "heat": "좋은 값",
       "popular": 34992,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7648421829&itemId=23053834459&vendorItemId=95810175872",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 34860,
@@ -3592,20 +3676,23 @@
           "date": "2026-12-18",
           "price": 8970
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7648421829&itemId=23053834459&vendorItemId=95810175872",
+      "imagePath": "images/acts-baking.webp"
     },
     {
       "id": "pizi-detergent",
       "order": 87,
       "category": "life",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "세탁세제",
       "title": "피지 모락셀라 냄새제거 세탁세제 코튼향, 2.1L",
       "blurb": "운동복 냄새 잡는 2.1L",
       "alt": "피지 모락셀라 냄새제거 세탁세제 2.1L",
-      "listPrice": 30900,
+      "originalPrice": 30900,
       "price": 15790,
-      "discount": 49,
+      "discountPct": 49,
       "valueLine": "1L당 7,519원",
       "unit": {
         "total": 2.1,
@@ -3614,8 +3701,6 @@
       },
       "heat": "좋은 값",
       "popular": 39513,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8527004003&itemId=24689455523&vendorItemId=95175775104",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 28877,
@@ -3639,20 +3724,23 @@
           "date": "2026-12-18",
           "price": 15790
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8527004003&itemId=24689455523&vendorItemId=95175775104",
+      "imagePath": "images/pizi-detergent.webp"
     },
     {
       "id": "touch-detergent",
       "order": 88,
       "category": "life",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "세탁세제",
       "title": "터치 고농축 액체세제 코델리아, 3.05L, 8개",
       "blurb": "24.4L 대용량, 1L당 1,610원",
       "alt": "터치 고농축 액체세제 코델리아 3.05L 8개",
-      "listPrice": 69000,
+      "originalPrice": 69000,
       "price": 39300,
-      "discount": 43,
+      "discountPct": 43,
       "valueLine": "1L당 1,611원",
       "unit": {
         "total": 24.4,
@@ -3661,8 +3749,6 @@
       },
       "heat": "무난",
       "popular": 19249,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7206437724&itemId=23645814389&vendorItemId=90941717080",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.7,
         "reviewCount": 18624,
@@ -3686,26 +3772,27 @@
           "date": "2026-12-18",
           "price": 39300
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7206437724&itemId=23645814389&vendorItemId=90941717080",
+      "imagePath": "images/touch-detergent.webp"
     },
     {
       "id": "tefal-onepick",
       "order": 89,
       "category": "kitchen",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "인덕션팬",
       "title": "테팔 인덕션 원픽냄비팬, 22cm, 양송이베이지",
       "blurb": "한 개로 볶고 끓이는 22cm",
       "alt": "테팔 인덕션 원픽냄비팬 22cm 양송이베이지",
-      "listPrice": 80700,
+      "originalPrice": 80700,
       "price": 29580,
-      "discount": 63,
+      "discountPct": 63,
       "valueLine": "22cm · 인덕션 겸용",
       "unit": null,
       "heat": "좋은 값",
       "popular": 8853,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8971282403&itemId=15002739401&vendorItemId=82225588796",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 8709,
@@ -3729,26 +3816,27 @@
           "date": "2026-12-18",
           "price": 29580
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8971282403&itemId=15002739401&vendorItemId=82225588796",
+      "imagePath": "images/tefal-onepick.webp"
     },
     {
       "id": "tefal-mint",
       "order": 90,
       "category": "kitchen",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "편수냄비",
       "title": "테팔 인덕션 티타늄 블라썸 편수냄비, 18cm, 민트",
       "blurb": "라면 한 개 딱 좋은 18cm",
       "alt": "테팔 인덕션 티타늄 블라썸 편수냄비 18cm 민트",
-      "listPrice": 90600,
+      "originalPrice": 90600,
       "price": 31110,
-      "discount": 66,
+      "discountPct": 66,
       "valueLine": "18cm · 민트",
       "unit": null,
       "heat": "할인 큼",
       "popular": 1398,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7297097532&itemId=18664089260&vendorItemId=85798632245",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 1398,
@@ -3772,20 +3860,23 @@
           "date": "2026-12-18",
           "price": 31110
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7297097532&itemId=18664089260&vendorItemId=85798632245",
+      "imagePath": "images/tefal-mint.webp"
     },
     {
       "id": "steel-pot3",
       "order": 91,
       "category": "kitchen",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "냄비세트",
       "title": "테인리스 솥 3종 세트",
       "blurb": "편수·양수·전골 한 번에",
       "alt": "테인리스 솥 3종 세트",
-      "listPrice": 119000,
+      "originalPrice": 119000,
       "price": 26500,
-      "discount": 78,
+      "discountPct": 78,
       "valueLine": "1개당 8,833원",
       "unit": {
         "total": 3,
@@ -3794,8 +3885,6 @@
       },
       "heat": "할인 큼",
       "popular": 4100,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8707391388&itemId=25287156446&vendorItemId=95983954671",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.3,
         "reviewCount": 3235,
@@ -3819,20 +3908,23 @@
           "date": "2026-12-18",
           "price": 26500
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8707391388&itemId=25287156446&vendorItemId=95983954671",
+      "imagePath": "images/steel-pot3.webp"
     },
     {
       "id": "potset-yc300",
       "order": 92,
       "category": "kitchen",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "냄비세트",
       "title": "냄비세트 인덕션 멀티핸들 5종세트 YC300, 아이보리",
       "blurb": "손잡이 탈착되는 5종 세트",
       "alt": "냄비세트 인덕션 멀티핸들 5종세트 YC300 아이보리",
-      "listPrice": 122000,
+      "originalPrice": 122000,
       "price": 34900,
-      "discount": 71,
+      "discountPct": 71,
       "valueLine": "1개당 6,980원",
       "unit": {
         "total": 5,
@@ -3841,8 +3933,6 @@
       },
       "heat": "할인 큼",
       "popular": 3324,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8108754809&itemId=22963103516&vendorItemId=96194689039",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.7,
         "reviewCount": 3242,
@@ -3866,20 +3956,23 @@
           "date": "2026-12-18",
           "price": 34900
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8108754809&itemId=22963103516&vendorItemId=96194689039",
+      "imagePath": "images/potset-yc300.webp"
     },
     {
       "id": "happycall-set",
       "order": 93,
       "category": "kitchen",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "쿡웨어세트",
       "title": "해피콜 풀인덕션 냄비 후라이팬 세트 3종(5P) SAVE",
       "blurb": "정가 149,700원에서 69,890원",
       "alt": "해피콜 풀인덕션 냄비 후라이팬 세트 3종 5P",
-      "listPrice": 149700,
+      "originalPrice": 149700,
       "price": 69890,
-      "discount": 53,
+      "discountPct": 53,
       "valueLine": "1개당 13,978원",
       "unit": {
         "total": 5,
@@ -3888,8 +3981,6 @@
       },
       "heat": "좋은 값",
       "popular": 147,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8864276091&itemId=25852211313&vendorItemId=92838626358",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.6,
         "reviewCount": 146,
@@ -3913,26 +4004,27 @@
           "date": "2026-12-18",
           "price": 69890
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8864276091&itemId=25852211313&vendorItemId=92838626358",
+      "imagePath": "images/happycall-set.webp"
     },
     {
       "id": "cookncook-pan",
       "order": 94,
       "category": "kitchen",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "프라이팬",
       "title": "쿡앤쿡 인덕션 베로나 멀티플렉스 팬, 20cm, 크림아이보리",
       "blurb": "계란·토스트 하나 굽기 좋은 20cm",
       "alt": "쿡앤쿡 인덕션 베로나 멀티플렉스 팬 20cm",
-      "listPrice": 47900,
+      "originalPrice": 47900,
       "price": 24900,
-      "discount": 48,
+      "discountPct": 48,
       "valueLine": "20cm · 인덕션 겸용",
       "unit": null,
       "heat": "좋은 값",
       "popular": 16035,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9068076052&itemId=5209920602&vendorItemId=72519053638",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.6,
         "reviewCount": 15749,
@@ -3956,26 +4048,27 @@
           "date": "2026-12-18",
           "price": 24900
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9068076052&itemId=5209920602&vendorItemId=72519053638",
+      "imagePath": "images/cookncook-pan.webp"
     },
     {
       "id": "tspceramic",
       "order": 95,
       "category": "kitchen",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "편수냄비",
       "title": "탐사 세라믹 편수 냄비 (인덕션 사용 가능), 18cm, 딥블랙",
       "blurb": "코팅 편한 18cm 편수",
       "alt": "탐사 세라믹 편수 냄비 18cm 딥블랙",
-      "listPrice": 21900,
+      "originalPrice": 21900,
       "price": 14070,
-      "discount": 36,
+      "discountPct": 36,
       "valueLine": "18cm · 인덕션 겸용",
       "unit": null,
       "heat": "무난",
       "popular": 7959,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=6961960015&itemId=16952282300&vendorItemId=84129626381",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.6,
         "reviewCount": 7644,
@@ -3999,26 +4092,27 @@
           "date": "2026-12-18",
           "price": 14070
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=6961960015&itemId=16952282300&vendorItemId=84129626381",
+      "imagePath": "images/tspceramic.webp"
     },
     {
       "id": "comest-pot",
       "order": 96,
       "category": "kitchen",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "한손냄비",
       "title": "코멧 키친 세라믹 한손 냄비, 18cm, 베이지",
       "blurb": "자취 첫 냄비로 무난한 18cm",
       "alt": "코멧 키친 세라믹 한손 냄비 18cm 베이지",
-      "listPrice": 21800,
+      "originalPrice": 21800,
       "price": 14990,
-      "discount": 31,
+      "discountPct": 31,
       "valueLine": "18cm · 한손",
       "unit": null,
       "heat": "무난",
       "popular": 1181,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8915923066&itemId=26050162484&vendorItemId=93031582312",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.6,
         "reviewCount": 12297,
@@ -4042,20 +4136,23 @@
           "date": "2026-12-18",
           "price": 14990
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8915923066&itemId=26050162484&vendorItemId=93031582312",
+      "imagePath": "images/comest-pot.webp"
     },
     {
       "id": "parseul-set",
       "order": 97,
       "category": "kitchen",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "냄비세트",
       "title": "파르셀 올스텐 IH 냄비세트 3종",
       "blurb": "편수·양수·전골 스테인리스 세트",
       "alt": "파르셀 올스텐 IH 냄비세트 3종",
-      "listPrice": 53600,
+      "originalPrice": 53600,
       "price": 29800,
-      "discount": 44,
+      "discountPct": 44,
       "valueLine": "1개당 9,933원",
       "unit": {
         "total": 3,
@@ -4064,8 +4161,6 @@
       },
       "heat": "무난",
       "popular": 1432,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8271486915&itemId=23838596983&vendorItemId=90862215471",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.3,
         "reviewCount": 1432,
@@ -4089,26 +4184,27 @@
           "date": "2026-12-18",
           "price": 29800
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8271486915&itemId=23838596983&vendorItemId=90862215471",
+      "imagePath": "images/parseul-set.webp"
     },
     {
       "id": "comest-alum",
       "order": 98,
       "category": "kitchen",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "양은냄비",
       "title": "코멧 국내생산 편수 노란 양은냄비, 18cm",
       "blurb": "라면 하나 끓이는 18cm",
       "alt": "코멧 국내생산 편수 노란 양은냄비 18cm",
-      "listPrice": 12000,
+      "originalPrice": 12000,
       "price": 8990,
-      "discount": 25,
+      "discountPct": 25,
       "valueLine": "18cm · 양은",
       "unit": null,
       "heat": "무난",
       "popular": 3394,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7912121925&itemId=21713514954&vendorItemId=88762887241",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.6,
         "reviewCount": 3205,
@@ -4132,20 +4228,23 @@
           "date": "2026-12-18",
           "price": 8990
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7912121925&itemId=21713514954&vendorItemId=88762887241",
+      "imagePath": "images/comest-alum.webp"
     },
     {
       "id": "oyeah-pot2",
       "order": 99,
       "category": "kitchen",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "냄비세트",
       "title": "OYEAH 알루미늄 합금 세라믹 냄비 2종 세트, 1.5L+2.8L",
       "blurb": "1.5L·2.8L 두 개 세트",
       "alt": "OYEAH 알루미늄 합금 세라믹 냄비 2종 세트",
-      "listPrice": 49800,
+      "originalPrice": 49800,
       "price": 26900,
-      "discount": 46,
+      "discountPct": 46,
       "valueLine": "1L당 6,256원",
       "unit": {
         "total": 4.3,
@@ -4154,8 +4253,6 @@
       },
       "heat": "좋은 값",
       "popular": 2312,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8972197281&itemId=26260322268&vendorItemId=96389184303",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.6,
         "reviewCount": 2094,
@@ -4179,20 +4276,23 @@
           "date": "2026-12-18",
           "price": 26900
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8972197281&itemId=26260322268&vendorItemId=96389184303",
+      "imagePath": "images/oyeah-pot2.webp"
     },
     {
       "id": "illiyoon-lotion",
       "order": 100,
       "category": "beauty",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "바디로션",
       "title": "일리윤 세라마이드 아토 로션, 175ml",
       "blurb": "건조한 겨울 몸에 바르는 로션",
       "alt": "일리윤 세라마이드 아토 로션 175ml",
-      "listPrice": 18000,
+      "originalPrice": 18000,
       "price": 7900,
-      "discount": 56,
+      "discountPct": 56,
       "valueLine": "100ml당 4,514원",
       "unit": {
         "total": 175,
@@ -4201,8 +4301,6 @@
       },
       "heat": "좋은 값",
       "popular": 152770,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9039379842&itemId=29243096889&vendorItemId=96161511764",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 150884,
@@ -4232,20 +4330,23 @@
           "date": "2026-12-18",
           "price": 7900
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9039379842&itemId=29243096889&vendorItemId=96161511764",
+      "imagePath": "images/illiyoon-lotion.webp"
     },
     {
       "id": "cetaphil",
       "order": 101,
       "category": "beauty",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "바디로션",
       "title": "세타필 모이스춰라이징 로션, 591ml",
       "blurb": "1년 쓰는 대용량 591ml",
       "alt": "세타필 모이스춰라이징 로션 591ml",
-      "listPrice": 24500,
+      "originalPrice": 24500,
       "price": 12360,
-      "discount": 50,
+      "discountPct": 50,
       "valueLine": "100ml당 2,091원",
       "unit": {
         "total": 591,
@@ -4254,8 +4355,6 @@
       },
       "heat": "좋은 값",
       "popular": 256791,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7164345502&itemId=17686805619&vendorItemId=80519514876",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 233635,
@@ -4285,20 +4384,23 @@
           "date": "2026-12-18",
           "price": 12360
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7164345502&itemId=17686805619&vendorItemId=80519514876",
+      "imagePath": "images/cetaphil.webp"
     },
     {
       "id": "drg-snail",
       "order": 102,
       "category": "beauty",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "수분크림",
       "title": "닥터지 블랙 스네일크림, 50ml",
       "blurb": "리뷰 9만 건이 넘는 수분 크림",
       "alt": "닥터지 블랙 스네일크림 50ml",
-      "listPrice": 27000,
+      "originalPrice": 27000,
       "price": 11210,
-      "discount": 58,
+      "discountPct": 58,
       "valueLine": "10ml당 2,242원",
       "unit": {
         "total": 50,
@@ -4307,8 +4409,6 @@
       },
       "heat": "좋은 값",
       "popular": 97724,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8633754180&itemId=439209653&vendorItemId=4086452551",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 87678,
@@ -4332,20 +4432,23 @@
           "date": "2026-12-18",
           "price": 11210
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8633754180&itemId=439209653&vendorItemId=4086452551",
+      "imagePath": "images/drg-snail.webp"
     },
     {
       "id": "illiyoon-cream",
       "order": 103,
       "category": "beauty",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "수분크림",
       "title": "일리윤 히알루론 모이스춰 수분크림, 100ml",
       "blurb": "히알루론 수분 크림 100ml",
       "alt": "일리윤 히알루론 모이스춰 수분크림 100ml",
-      "listPrice": 14900,
+      "originalPrice": 14900,
       "price": 8190,
-      "discount": 45,
+      "discountPct": 45,
       "valueLine": "10ml당 819원",
       "unit": {
         "total": 100,
@@ -4354,8 +4457,6 @@
       },
       "heat": "좋은 값",
       "popular": 72633,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=1176713569&itemId=2155653933&vendorItemId=70153899684",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 70391,
@@ -4379,20 +4480,23 @@
           "date": "2026-12-18",
           "price": 8190
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=1176713569&itemId=2155653933&vendorItemId=70153899684",
+      "imagePath": "images/illiyoon-cream.webp"
     },
     {
       "id": "drg-barrier",
       "order": 104,
       "category": "beauty",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "장벽크림",
       "title": "닥터지 더모이스처 배리어디 인텐스 크림, 100ml",
       "blurb": "정가 38,000원에서 12,540원",
       "alt": "닥터지 더모이스처 배리어디 인텐스 크림 100ml",
-      "listPrice": 38000,
+      "originalPrice": 38000,
       "price": 12540,
-      "discount": 67,
+      "discountPct": 67,
       "valueLine": "10ml당 1,254원",
       "unit": {
         "total": 100,
@@ -4401,8 +4505,6 @@
       },
       "heat": "할인 큼",
       "popular": 6989,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8287971621&itemId=23900602212&vendorItemId=86421470806",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 6648,
@@ -4426,20 +4528,23 @@
           "date": "2026-12-18",
           "price": 12540
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8287971621&itemId=23900602212&vendorItemId=86421470806",
+      "imagePath": "images/drg-barrier.webp"
     },
     {
       "id": "ahc-set",
       "order": 105,
       "category": "beauty",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "기초세트",
       "title": "AHC 바이탈 골든 콜라겐 유스 토탈 케어 5종 세트",
       "blurb": "토너부터 크림까지 5종",
       "alt": "AHC 바이탈 골든 콜라겐 유스 토탈 케어 5종 세트",
-      "listPrice": 119600,
+      "originalPrice": 119600,
       "price": 34120,
-      "discount": 71,
+      "discountPct": 71,
       "valueLine": "1종당 6,824원",
       "unit": {
         "total": 5,
@@ -4448,8 +4553,6 @@
       },
       "heat": "할인 큼",
       "popular": 20645,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=6641056251&itemId=15181053236&vendorItemId=82402320512",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.7,
         "reviewCount": 20378,
@@ -4473,20 +4576,23 @@
           "date": "2026-12-18",
           "price": 34120
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=6641056251&itemId=15181053236&vendorItemId=82402320512",
+      "imagePath": "images/ahc-set.webp"
     },
     {
       "id": "roundlab-ampoule",
       "order": 106,
       "category": "beauty",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "앰플",
       "title": "라운드랩 1025 독도 앰플, 45g",
       "blurb": "정가 28,000원에서 7,500원",
       "alt": "라운드랩 1025 독도 앰플 45g",
-      "listPrice": 28000,
+      "originalPrice": 28000,
       "price": 7500,
-      "discount": 73,
+      "discountPct": 73,
       "valueLine": "10g당 1,667원",
       "unit": {
         "total": 45,
@@ -4495,8 +4601,6 @@
       },
       "heat": "할인 큼",
       "popular": 4346,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=2032659726&itemId=3456356314&vendorItemId=71442742522",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 3781,
@@ -4520,20 +4624,23 @@
           "date": "2026-12-18",
           "price": 7500
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=2032659726&itemId=3456356314&vendorItemId=71442742522",
+      "imagePath": "images/roundlab-ampoule.webp"
     },
     {
       "id": "tonymoly-toner",
       "order": 107,
       "category": "beauty",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "토너",
       "title": "토니모리 세라마이드 모찌 토너, 100ml",
       "blurb": "5,000원대 진입 토너",
       "alt": "토니모리 세라마이드 모찌 토너 100ml",
-      "listPrice": 5000,
+      "originalPrice": 5000,
       "price": 4750,
-      "discount": 5,
+      "discountPct": 5,
       "valueLine": "10ml당 475원",
       "unit": {
         "total": 100,
@@ -4542,8 +4649,6 @@
       },
       "heat": "무난",
       "popular": 49634,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=6838552098&itemId=24217763215&vendorItemId=95436470738",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": null,
         "reviewCount": 49634,
@@ -4567,20 +4672,23 @@
           "date": "2026-12-18",
           "price": 4750
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=6838552098&itemId=24217763215&vendorItemId=95436470738",
+      "imagePath": "images/tonymoly-toner.webp"
     },
     {
       "id": "stridex",
       "order": 108,
       "category": "beauty",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "패드",
       "title": "스트라이덱스 센시티브 패드 180g, 55매입",
       "blurb": "55매 한 통, 얼굴 닦아 쓰는 패드",
       "alt": "스트라이덱스 센시티브 패드 55매입",
-      "listPrice": 11900,
+      "originalPrice": 11900,
       "price": 9200,
-      "discount": 23,
+      "discountPct": 23,
       "valueLine": "1매당 167원",
       "unit": {
         "total": 55,
@@ -4589,8 +4697,6 @@
       },
       "heat": "무난",
       "popular": 25365,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9304178450&itemId=23743312359&vendorItemId=3608104677",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 24495,
@@ -4614,20 +4720,23 @@
           "date": "2026-12-18",
           "price": 9200
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9304178450&itemId=23743312359&vendorItemId=3608104677",
+      "imagePath": "images/stridex.webp"
     },
     {
       "id": "drg-cica",
       "order": 109,
       "category": "beauty",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "진정세트",
       "title": "닥터지 레드 블레미쉬 시카 토너 200ml + 로션 150ml 세트",
       "blurb": "토너·로션 두 개를 22,950원에",
       "alt": "닥터지 레드 블레미쉬 시카 토너 로션 세트",
-      "listPrice": 60000,
+      "originalPrice": 60000,
       "price": 22950,
-      "discount": 62,
+      "discountPct": 62,
       "valueLine": "1종당 11,475원",
       "unit": {
         "total": 2,
@@ -4636,8 +4745,6 @@
       },
       "heat": "좋은 값",
       "popular": 11952,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=6543627791&itemId=14579392052&vendorItemId=81821492138",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 11864,
@@ -4661,20 +4768,23 @@
           "date": "2026-12-18",
           "price": 22950
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=6543627791&itemId=14579392052&vendorItemId=81821492138",
+      "imagePath": "images/drg-cica.webp"
     },
     {
       "id": "welajou",
       "order": 110,
       "category": "beauty",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "앰플",
       "title": "웰라쥬 리얼 히알루로닉 블루 앰플, 100ml",
       "blurb": "리뷰 2만 7천 건의 수분 앰플",
       "alt": "웰라쥬 리얼 히알루로닉 블루 앰플 100ml",
-      "listPrice": 28000,
+      "originalPrice": 28000,
       "price": 17670,
-      "discount": 37,
+      "discountPct": 37,
       "valueLine": "10ml당 1,767원",
       "unit": {
         "total": 100,
@@ -4683,8 +4793,6 @@
       },
       "heat": "무난",
       "popular": 27555,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=6146620481&itemId=21287117540&vendorItemId=79107118397",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 21440,
@@ -4708,26 +4816,27 @@
           "date": "2026-12-18",
           "price": 17670
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=6146620481&itemId=21287117540&vendorItemId=79107118397",
+      "imagePath": "images/welajou.webp"
     },
     {
       "id": "lactofit",
       "order": 111,
       "category": "health",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "유산균",
       "title": "락토핏 다이어트 유산균 60p, 120g",
       "blurb": "60포 들이 한 통",
       "alt": "락토핏 다이어트 유산균 60p 120g",
-      "listPrice": 25900,
+      "originalPrice": 25900,
       "price": 13660,
-      "discount": 47,
+      "discountPct": 47,
       "valueLine": "60포입",
       "unit": null,
       "heat": "좋은 값",
       "popular": 24240,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7956476557&itemId=21983529029&vendorItemId=91737207467",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.7,
         "reviewCount": 24038,
@@ -4751,20 +4860,23 @@
           "date": "2026-12-18",
           "price": 13660
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7956476557&itemId=21983529029&vendorItemId=91737207467",
+      "imagePath": "images/lactofit.webp"
     },
     {
       "id": "ilyang-postbio",
       "order": 112,
       "category": "health",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "유산균",
       "title": "일양약품 장건강 포스트바이오틱스, 150g, 3개",
       "blurb": "세 통 묶음, 450g",
       "alt": "일양약품 장건강 포스트바이오틱스 150g 3개",
-      "listPrice": 45000,
+      "originalPrice": 45000,
       "price": 28350,
-      "discount": 37,
+      "discountPct": 37,
       "valueLine": "1g당 63원",
       "unit": {
         "total": 450,
@@ -4773,8 +4885,6 @@
       },
       "heat": "무난",
       "popular": 3768,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9245989840&itemId=10305181656&vendorItemId=80008724654",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.6,
         "reviewCount": 3769,
@@ -4798,20 +4908,23 @@
           "date": "2026-12-18",
           "price": 28350
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9245989840&itemId=10305181656&vendorItemId=80008724654",
+      "imagePath": "images/ilyang-postbio.webp"
     },
     {
       "id": "alive-man80",
       "order": 113,
       "category": "health",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "멀티비타민",
       "title": "얼라이브 원스데일리 포 맨 멀티비타민, 80정",
       "blurb": "남성용 멀티비타민 80정",
       "alt": "얼라이브 원스데일리 포 맨 멀티비타민 80정",
-      "listPrice": 46600,
+      "originalPrice": 46600,
       "price": 25850,
-      "discount": 45,
+      "discountPct": 45,
       "valueLine": "1정당 323원",
       "unit": {
         "total": 80,
@@ -4820,8 +4933,6 @@
       },
       "heat": "좋은 값",
       "popular": 65797,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9405085004&itemId=27136780037&vendorItemId=81352051865",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 63826,
@@ -4845,20 +4956,23 @@
           "date": "2026-12-18",
           "price": 25850
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9405085004&itemId=27136780037&vendorItemId=81352051865",
+      "imagePath": "images/alive-man80.webp"
     },
     {
       "id": "alive-man60",
       "order": 114,
       "category": "health",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "멀티비타민",
       "title": "얼라이브 원스데일리 포 맨 멀티비타민, 60정",
       "blurb": "한 통에 두 달, 60정",
       "alt": "얼라이브 원스데일리 포 맨 멀티비타민 60정",
-      "listPrice": 35000,
+      "originalPrice": 35000,
       "price": 17450,
-      "discount": 50,
+      "discountPct": 50,
       "valueLine": "1정당 291원",
       "unit": {
         "total": 60,
@@ -4867,8 +4981,6 @@
       },
       "heat": "좋은 값",
       "popular": 65797,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9405085004&itemId=27689992950&vendorItemId=3000065023",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 63814,
@@ -4892,20 +5004,23 @@
           "date": "2026-12-18",
           "price": 17450
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9405085004&itemId=27689992950&vendorItemId=3000065023",
+      "imagePath": "images/alive-man60.webp"
     },
     {
       "id": "alive-man30",
       "order": 115,
       "category": "health",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "멀티비타민",
       "title": "얼라이브 원스데일리 포맨 멀티비타민, 30정",
       "blurb": "한 달분 30정",
       "alt": "얼라이브 원스데일리 포맨 멀티비타민 30정",
-      "listPrice": 13900,
+      "originalPrice": 13900,
       "price": 12510,
-      "discount": 10,
+      "discountPct": 10,
       "valueLine": "1정당 417원",
       "unit": {
         "total": 30,
@@ -4914,8 +5029,6 @@
       },
       "heat": "무난",
       "popular": 65797,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9405085004&itemId=21019421422&vendorItemId=84970944855",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 65412,
@@ -4939,20 +5052,23 @@
           "date": "2026-12-18",
           "price": 12510
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9405085004&itemId=21019421422&vendorItemId=84970944855",
+      "imagePath": "images/alive-man30.webp"
     },
     {
       "id": "kamut-enzyme",
       "order": 116,
       "category": "health",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "효소",
       "title": "카무트 골드 카무트효소 30p, 90g, 6개",
       "blurb": "정가 210,000원에서 74,000원",
       "alt": "카무트 골드 카무트효소 30p 90g 6개",
-      "listPrice": 210000,
+      "originalPrice": 210000,
       "price": 74000,
-      "discount": 65,
+      "discountPct": 65,
       "valueLine": "1g당 137원",
       "unit": {
         "total": 540,
@@ -4961,8 +5077,6 @@
       },
       "heat": "할인 큼",
       "popular": 76612,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9867708454&itemId=29477110891&vendorItemId=86471114943",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.7,
         "reviewCount": 89592,
@@ -4986,20 +5100,23 @@
           "date": "2026-12-18",
           "price": 74000
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9867708454&itemId=29477110891&vendorItemId=86471114943",
+      "imagePath": "images/kamut-enzyme.webp"
     },
     {
       "id": "gnm-q10",
       "order": 117,
       "category": "health",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "코큐텐",
       "title": "GNM 코엔자임Q10 비타민 미네랄 10종 / 코큐텐, 120정",
       "blurb": "120정 한 통",
       "alt": "GNM 코엔자임Q10 비타민 미네랄 120정",
-      "listPrice": 50000,
+      "originalPrice": 50000,
       "price": 27460,
-      "discount": 45,
+      "discountPct": 45,
       "valueLine": "1정당 229원",
       "unit": {
         "total": 120,
@@ -5008,8 +5125,6 @@
       },
       "heat": "좋은 값",
       "popular": 26138,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9620592425&itemId=28728548132&vendorItemId=70435758436",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.7,
         "reviewCount": 25981,
@@ -5033,20 +5148,23 @@
           "date": "2026-12-18",
           "price": 27460
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9620592425&itemId=28728548132&vendorItemId=70435758436",
+      "imagePath": "images/gnm-q10.webp"
     },
     {
       "id": "nutrikei-ps",
       "order": 118,
       "category": "health",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "포스파티딜세린",
       "title": "뉴트리케이 두뇌엔 포커스 PS 80 포스파티딜세린, 6박스",
       "blurb": "6박스 묶음, 30g",
       "alt": "뉴트리케이 두뇌엔 포커스 PS 80 포스파티딜세린 6박스",
-      "listPrice": 123100,
+      "originalPrice": 123100,
       "price": 108000,
-      "discount": 12,
+      "discountPct": 12,
       "valueLine": "1박스당 18,000원",
       "unit": {
         "total": 6,
@@ -5055,8 +5173,6 @@
       },
       "heat": "무난",
       "popular": 17128,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9050666907&itemId=26563268314&vendorItemId=93552707557",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.7,
         "reviewCount": 17066,
@@ -5080,26 +5196,27 @@
           "date": "2026-12-18",
           "price": 108000
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9050666907&itemId=26563268314&vendorItemId=93552707557",
+      "imagePath": "images/nutrikei-ps.webp"
     },
     {
       "id": "yexxi-20k",
       "order": 119,
       "category": "digital",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "보조배터리",
       "title": "YEXXI 대용량 고속충전 보조배터리 20000mAh PD 22.5W, 블랙",
       "blurb": "정가 159,000원에서 18,900원",
       "alt": "YEXXI 대용량 보조배터리 20000mAh 블랙",
-      "listPrice": 159000,
+      "originalPrice": 159000,
       "price": 18900,
-      "discount": 88,
+      "discountPct": 88,
       "valueLine": "20000mAh · PD 22.5W",
       "unit": null,
       "heat": "할인 큼",
       "popular": 3803,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8793831207&itemId=27209030434&vendorItemId=96463818515",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": null,
         "reviewCount": 3803,
@@ -5123,26 +5240,27 @@
           "date": "2026-12-18",
           "price": 18900
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8793831207&itemId=27209030434&vendorItemId=96463818515",
+      "imagePath": "images/yexxi-20k.webp"
     },
     {
       "id": "klife-20k",
       "order": 120,
       "category": "digital",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "보조배터리",
       "title": "KLIFE 고속충전 대용량 보조배터리 20000mAh PD 22.5W",
       "blurb": "잔량 표시되는 20000mAh",
       "alt": "KLIFE 고속충전 대용량 보조배터리 20000mAh",
-      "listPrice": 56800,
+      "originalPrice": 56800,
       "price": 18800,
-      "discount": 67,
+      "discountPct": 67,
       "valueLine": "20000mAh · PD 22.5W",
       "unit": null,
       "heat": "할인 큼",
       "popular": 9954,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7295770123&itemId=18657342774&vendorItemId=96184304860",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.7,
         "reviewCount": 9911,
@@ -5166,26 +5284,27 @@
           "date": "2026-12-18",
           "price": 18800
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7295770123&itemId=18657342774&vendorItemId=96184304860",
+      "imagePath": "images/klife-20k.webp"
     },
     {
       "id": "smatec-dual",
       "order": 121,
       "category": "digital",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "보조배터리",
       "title": "스마텍 듀얼포트 슬림보조배터리 20000mAh, 화이트",
       "blurb": "정가 55,000원에서 13,400원",
       "alt": "스마텍 듀얼포트 슬림보조배터리 20000mAh 화이트",
-      "listPrice": 55000,
+      "originalPrice": 55000,
       "price": 13400,
-      "discount": 76,
+      "discountPct": 76,
       "valueLine": "20000mAh · 듀얼포트",
       "unit": null,
       "heat": "할인 큼",
       "popular": 1793,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=6161843696&itemId=27501359962&vendorItemId=85850475001",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.4,
         "reviewCount": 1403,
@@ -5209,26 +5328,27 @@
           "date": "2026-12-18",
           "price": 13400
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=6161843696&itemId=27501359962&vendorItemId=85850475001",
+      "imagePath": "images/smatec-dual.webp"
     },
     {
       "id": "bova-grip",
       "order": 122,
       "category": "digital",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "보조배터리",
       "title": "보바 그립 22.5W 고속충전 보조배터리 20000mAh, 블랙",
       "blurb": "손에 쥐는 그립형 20000mAh",
       "alt": "보바 그립 고속충전 보조배터리 20000mAh 블랙",
-      "listPrice": 151330,
+      "originalPrice": 151330,
       "price": 44900,
-      "discount": 70,
+      "discountPct": 70,
       "valueLine": "20000mAh · 그립형",
       "unit": null,
       "heat": "할인 큼",
       "popular": 4229,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9326353225&itemId=27646278805&vendorItemId=94608823409",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 4161,
@@ -5252,26 +5372,27 @@
           "date": "2026-12-18",
           "price": 44900
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9326353225&itemId=27646278805&vendorItemId=94608823409",
+      "imagePath": "images/bova-grip.webp"
     },
     {
       "id": "anker-nano45",
       "order": 123,
       "category": "digital",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "보조배터리",
       "title": "앤커 나노 파워뱅크 케이블 일체형 45W 보조배터리 10000mAh, 화이트",
       "blurb": "케이블 붙은 45W 10000mAh",
       "alt": "앤커 나노 파워뱅크 45W 보조배터리 10000mAh",
-      "listPrice": 69990,
+      "originalPrice": 69990,
       "price": 59900,
-      "discount": 14,
+      "discountPct": 14,
       "valueLine": "10000mAh · 45W",
       "unit": null,
       "heat": "무난",
       "popular": 873,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9636180670&itemId=27096583253&vendorItemId=94064775006",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 855,
@@ -5295,26 +5416,27 @@
           "date": "2026-12-18",
           "price": 59900
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9636180670&itemId=27096583253&vendorItemId=94064775006",
+      "imagePath": "images/anker-nano45.webp"
     },
     {
       "id": "thousta-30k",
       "order": 124,
       "category": "digital",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "보조배터리",
       "title": "THOUSTA 대용량 보조배터리 고속충전 30000mAh, 블랙",
       "blurb": "30000mAh, 캠핑·차박용",
       "alt": "THOUSTA 대용량 보조배터리 30000mAh 블랙",
-      "listPrice": 49800,
+      "originalPrice": 49800,
       "price": 19800,
-      "discount": 60,
+      "discountPct": 60,
       "valueLine": "30000mAh · PD 22.5W",
       "unit": null,
       "heat": "좋은 값",
       "popular": 3007,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8826286777&itemId=25720026926&vendorItemId=92284873098",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.6,
         "reviewCount": 2378,
@@ -5338,26 +5460,27 @@
           "date": "2026-12-18",
           "price": 19800
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8826286777&itemId=25720026926&vendorItemId=92284873098",
+      "imagePath": "images/thousta-30k.webp"
     },
     {
       "id": "modis-mag",
       "order": 125,
       "category": "digital",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "무선충전",
       "title": "모디스 초경량 무선 충전 맥세이프 보조배터리 5000mAh, 화이트",
       "blurb": "7,000원대 초경량 5000mAh",
       "alt": "모디스 초경량 무선 충전 보조배터리 5000mAh",
-      "listPrice": 10900,
+      "originalPrice": 10900,
       "price": 7150,
-      "discount": 34,
+      "discountPct": 34,
       "valueLine": "5000mAh · 무선충전",
       "unit": null,
       "heat": "무난",
       "popular": 1981,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8915291155&itemId=26047227258&vendorItemId=93028704269",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": null,
         "reviewCount": 1981,
@@ -5381,26 +5504,27 @@
           "date": "2026-12-18",
           "price": 7150
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8915291155&itemId=26047227258&vendorItemId=93028704269",
+      "imagePath": "images/modis-mag.webp"
     },
     {
       "id": "covernat-puffer",
       "order": 126,
       "category": "fashion",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "숏패딩",
       "title": "커버낫 남녀공용 논 퀼팅 숏 푸퍼 패딩",
       "blurb": "정가 239,000원에서 84,150원",
       "alt": "커버낫 남녀공용 논 퀼팅 숏 푸퍼 패딩",
-      "listPrice": 239000,
+      "originalPrice": 239000,
       "price": 84150,
-      "discount": 65,
+      "discountPct": 65,
       "valueLine": "숏 푸퍼 · 남녀공용",
       "unit": null,
       "heat": "할인 큼",
       "popular": 24,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9214577856&itemId=27221564138&vendorItemId=94111879121",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": null,
         "reviewCount": 24,
@@ -5424,26 +5548,27 @@
           "date": "2026-12-18",
           "price": 84150
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9214577856&itemId=27221564138&vendorItemId=94111879121",
+      "imagePath": "images/covernat-puffer.webp"
     },
     {
       "id": "pga-down",
       "order": 127,
       "category": "fashion",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "덕다운",
       "title": "PGA 26FW 남성 덕다운믹스 후드 패딩점퍼 PGMJP64991",
       "blurb": "정가 398,000원에서 129,900원",
       "alt": "PGA 남성 덕다운믹스 후드 패딩점퍼",
-      "listPrice": 398000,
+      "originalPrice": 398000,
       "price": 129900,
-      "discount": 67,
+      "discountPct": 67,
       "valueLine": "덕다운믹스 · 후드",
       "unit": null,
       "heat": "할인 큼",
       "popular": 25,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9823899960&itemId=29423644219&vendorItemId=96382035495",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": null,
         "reviewCount": 25,
@@ -5467,20 +5592,23 @@
           "date": "2026-12-18",
           "price": 129900
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9823899960&itemId=29423644219&vendorItemId=96382035495",
+      "imagePath": "images/pga-down.webp"
     },
     {
       "id": "mypetdoctor",
       "order": 128,
       "category": "pet",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "강아지사료",
       "title": "마이펫닥터 강아지 시그니처 티어스 컨트롤 기능성 사료, 1kg",
       "blurb": "눈물 자국 고민에 맞춘 1kg",
       "alt": "마이펫닥터 강아지 시그니처 티어스 컨트롤 사료 1kg",
-      "listPrice": 30000,
+      "originalPrice": 30000,
       "price": 17100,
-      "discount": 43,
+      "discountPct": 43,
       "valueLine": "1kg당 17,100원",
       "unit": {
         "total": 1,
@@ -5489,8 +5617,6 @@
       },
       "heat": "무난",
       "popular": 27291,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=6224528154&itemId=12475256045&vendorItemId=79744077664",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 25659,
@@ -5514,20 +5640,23 @@
           "date": "2026-12-18",
           "price": 17100
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=6224528154&itemId=12475256045&vendorItemId=79744077664",
+      "imagePath": "images/mypetdoctor.webp"
     },
     {
       "id": "tspet-chicken",
       "order": 129,
       "category": "pet",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "강아지사료",
       "title": "탐사 강아지 사료 치킨 레시피, 6kg",
       "blurb": "1kg당 4,998원, 6kg 한 포",
       "alt": "탐사 강아지 사료 치킨 레시피 6kg",
-      "listPrice": 42790,
+      "originalPrice": 42790,
       "price": 29990,
-      "discount": 30,
+      "discountPct": 30,
       "valueLine": "1kg당 4,998원",
       "unit": {
         "total": 6,
@@ -5536,8 +5665,6 @@
       },
       "heat": "무난",
       "popular": 22756,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=62318399&itemId=217880717&vendorItemId=83935569151",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 77190,
@@ -5561,20 +5688,23 @@
           "date": "2026-12-18",
           "price": 29990
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=62318399&itemId=217880717&vendorItemId=83935569151",
+      "imagePath": "images/tspet-chicken.webp"
     },
     {
       "id": "royal-puppy",
       "order": 130,
       "category": "pet",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "퍼피사료",
       "title": "로얄캐닌 미니 인도어 퍼피 1.5kg",
       "blurb": "1.5kg, 어린 강아지용",
       "alt": "로얄캐닌 미니 인도어 퍼피 1.5kg",
-      "listPrice": 27900,
+      "originalPrice": 27900,
       "price": 21390,
-      "discount": 23,
+      "discountPct": 23,
       "valueLine": "1kg당 14,260원",
       "unit": {
         "total": 1.5,
@@ -5583,8 +5713,6 @@
       },
       "heat": "무난",
       "popular": 16392,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=5346340118&itemId=15276064396&vendorItemId=95414137420",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": null,
         "reviewCount": 16392,
@@ -5608,20 +5736,23 @@
           "date": "2026-12-18",
           "price": 21390
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=5346340118&itemId=15276064396&vendorItemId=95414137420",
+      "imagePath": "images/royal-puppy.webp"
     },
     {
       "id": "deerlabs",
       "order": 131,
       "category": "pet",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "수제사료",
       "title": "디어랩스 강아지 울애기 쌩쌩 프리미엄 스팀 베이크드 수제사료, 1kg, 2개",
       "blurb": "정가 110,000원에서 54,600원",
       "alt": "디어랩스 강아지 스팀 베이크드 수제사료 1kg 2개",
-      "listPrice": 110000,
+      "originalPrice": 110000,
       "price": 54600,
-      "discount": 50,
+      "discountPct": 50,
       "valueLine": "1kg당 27,300원",
       "unit": {
         "total": 2,
@@ -5630,8 +5761,6 @@
       },
       "heat": "좋은 값",
       "popular": 5926,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9287038199&itemId=28862394356&vendorItemId=95795903562",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.7,
         "reviewCount": 5322,
@@ -5655,20 +5784,23 @@
           "date": "2026-12-18",
           "price": 54600
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9287038199&itemId=28862394356&vendorItemId=95795903562",
+      "imagePath": "images/deerlabs.webp"
     },
     {
       "id": "naturallab",
       "order": 132,
       "category": "pet",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "기능성사료",
       "title": "네츄럴랩 강아지 케어 유기농 기능성 사료, 2.5kg",
       "blurb": "관절·눈 건강 2.5kg",
       "alt": "네츄럴랩 강아지 케어 유기농 기능성 사료 2.5kg",
-      "listPrice": 35200,
+      "originalPrice": 35200,
       "price": 22770,
-      "discount": 35,
+      "discountPct": 35,
       "valueLine": "1kg당 9,108원",
       "unit": {
         "total": 2.5,
@@ -5677,8 +5809,6 @@
       },
       "heat": "무난",
       "popular": 19897,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=5696057697&itemId=24949776072&vendorItemId=76736025871",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.7,
         "reviewCount": 18939,
@@ -5702,20 +5832,23 @@
           "date": "2026-12-18",
           "price": 22770
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=5696057697&itemId=24949776072&vendorItemId=76736025871",
+      "imagePath": "images/naturallab.webp"
     },
     {
       "id": "labiandog",
       "order": 133,
       "category": "pet",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "건식사료",
       "title": "라비앙독 전연령 강아지 S 건식사료, 4.8kg",
       "blurb": "1kg당 7,302원, 4.8kg",
       "alt": "라비앙독 전연령 강아지 건식사료 4.8kg",
-      "listPrice": 55000,
+      "originalPrice": 55000,
       "price": 35050,
-      "discount": 36,
+      "discountPct": 36,
       "valueLine": "1kg당 7,302원",
       "unit": {
         "total": 4.8,
@@ -5724,8 +5857,6 @@
       },
       "heat": "무난",
       "popular": 16028,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9364472264&itemId=27126094174&vendorItemId=75475779834",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 14083,
@@ -5749,20 +5880,23 @@
           "date": "2026-12-18",
           "price": 35050
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9364472264&itemId=27126094174&vendorItemId=75475779834",
+      "imagePath": "images/labiandog.webp"
     },
     {
       "id": "anf-soft",
       "order": 134,
       "category": "pet",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "소프트사료",
       "title": "ANF 전연령용 독 소프트사료, 연어, 1.2kg",
       "blurb": "말랑한 소프트 사료 1.2kg",
       "alt": "ANF 전연령용 독 소프트사료 연어 1.2kg",
-      "listPrice": 18800,
+      "originalPrice": 18800,
       "price": 12180,
-      "discount": 35,
+      "discountPct": 35,
       "valueLine": "1kg당 10,150원",
       "unit": {
         "total": 1.2,
@@ -5771,8 +5905,6 @@
       },
       "heat": "무난",
       "popular": 8467,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=1831882833&itemId=3115798877&vendorItemId=86125826730",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.8,
         "reviewCount": 5566,
@@ -5796,20 +5928,23 @@
           "date": "2026-12-18",
           "price": 12180
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=1831882833&itemId=3115798877&vendorItemId=86125826730",
+      "imagePath": "images/anf-soft.webp"
     },
     {
       "id": "cesar-adult",
       "order": 135,
       "category": "pet",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "건식사료",
       "title": "시저 어덜트 강아지 건식사료, 소, 1kg, 2개",
       "blurb": "소고기 1kg 두 봉",
       "alt": "시저 어덜트 강아지 건식사료 1kg 2개",
-      "listPrice": 17000,
+      "originalPrice": 17000,
       "price": 14980,
-      "discount": 12,
+      "discountPct": 12,
       "valueLine": "1kg당 7,490원",
       "unit": {
         "total": 2,
@@ -5818,8 +5953,6 @@
       },
       "heat": "무난",
       "popular": 25842,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8596103075&itemId=19790203129&vendorItemId=86892826948",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.7,
         "reviewCount": 20931,
@@ -5843,20 +5976,23 @@
           "date": "2026-12-18",
           "price": 14980
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8596103075&itemId=19790203129&vendorItemId=86892826948",
+      "imagePath": "images/cesar-adult.webp"
     },
     {
       "id": "tspet-puppy",
       "order": 136,
       "category": "pet",
       "isGoldbox": false,
+      "isRocketFresh": false,
       "tag": "퍼피사료",
       "title": "탐사 퍼피 도그푸드, 연어, 2.5kg",
       "blurb": "1kg당 3,796원 입문 사료",
       "alt": "탐사 퍼피 도그푸드 연어 2.5kg",
-      "listPrice": 13600,
+      "originalPrice": 13600,
       "price": 9490,
-      "discount": 30,
+      "discountPct": 30,
       "valueLine": "1kg당 3,796원",
       "unit": {
         "total": 2.5,
@@ -5865,8 +6001,6 @@
       },
       "heat": "무난",
       "popular": 3856,
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7732722258&itemId=20783284607&vendorItemId=87853027818",
-      "isRocketFresh": false,
       "reviewSummary": {
         "rating": 4.7,
         "reviewCount": 1591,
@@ -5890,7 +6024,9 @@
           "date": "2026-12-18",
           "price": 9490
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7732722258&itemId=20783284607&vendorItemId=87853027818",
+      "imagePath": "images/tspet-puppy.webp"
     },
     {
       "id": "fresh-egg-gomgom-large",
@@ -5902,9 +6038,9 @@
       "title": "곰곰 무항생제 신선한 대란, 30구, 1개",
       "blurb": "한 판이면 일주일 반찬 걱정 끝",
       "alt": "곰곰 무항생제 신선한 대란 30구",
-      "listPrice": 7190,
+      "originalPrice": 7190,
       "price": 7190,
-      "discount": 0,
+      "discountPct": 0,
       "valueLine": "1구당 240원",
       "unit": {
         "total": 30,
@@ -5925,7 +6061,6 @@
         "highlightsSource": "쿠팡 파트너스 포털 구매평 요약",
         "highlightsCheckedAt": "2026-12-16"
       },
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=1271064981&itemId=2275730724&vendorItemId=70272921582",
       "priceHistory": [
         {
           "date": "2026-12-15",
@@ -5943,7 +6078,9 @@
           "date": "2026-12-18",
           "price": 7190
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=1271064981&itemId=2275730724&vendorItemId=70272921582",
+      "imagePath": "images/fresh-egg-gomgom-large.webp"
     },
     {
       "id": "fresh-egg-gomgom-xl",
@@ -5955,9 +6092,9 @@
       "title": "곰곰 무항생제 신선한 특란, 30구, 1개",
       "blurb": "특란이라 계란말이·프라이에 넉넉",
       "alt": "곰곰 무항생제 신선한 특란 30구",
-      "listPrice": 7090,
+      "originalPrice": 7090,
       "price": 7090,
-      "discount": 0,
+      "discountPct": 0,
       "valueLine": "1구당 236원",
       "unit": {
         "total": 30,
@@ -5972,7 +6109,6 @@
         "highlights": [],
         "checkedAt": "2026-12-16"
       },
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=1271113288&itemId=2275793934&vendorItemId=70272921457",
       "priceHistory": [
         {
           "date": "2026-12-15",
@@ -5990,7 +6126,9 @@
           "date": "2026-12-18",
           "price": 7090
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=1271113288&itemId=2275793934&vendorItemId=70272921457",
+      "imagePath": "images/fresh-egg-gomgom-xl.webp"
     },
     {
       "id": "fresh-milk-seoul-23",
@@ -6002,9 +6140,9 @@
       "title": "서울우유 1급A우유, 2.3L, 1개",
       "blurb": "대용량 2.3L, 커피·시리얼에 든든",
       "alt": "서울우유 1급A우유 2.3L",
-      "listPrice": 7570,
+      "originalPrice": 7570,
       "price": 7570,
-      "discount": 0,
+      "discountPct": 0,
       "valueLine": "1L당 3,291원",
       "unit": {
         "total": 2.3,
@@ -6025,7 +6163,6 @@
         "highlightsSource": "공개 리뷰(블로그·다나와 등) 요약",
         "highlightsCheckedAt": "2026-12-16"
       },
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=130180913&itemId=383114455&vendorItemId=3930090438",
       "priceHistory": [
         {
           "date": "2026-12-15",
@@ -6043,7 +6180,9 @@
           "date": "2026-12-18",
           "price": 7570
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=130180913&itemId=383114455&vendorItemId=3930090438",
+      "imagePath": "images/fresh-milk-seoul-23.webp"
     },
     {
       "id": "fresh-milk-gomgom-1a",
@@ -6055,9 +6194,9 @@
       "title": "곰곰 신선한 1A 우유, 900ml, 2개",
       "blurb": "900ml 두 병, 매일 한 잔씩",
       "alt": "곰곰 신선한 1A 우유 900ml 2개",
-      "listPrice": 3690,
+      "originalPrice": 3690,
       "price": 3690,
-      "discount": 0,
+      "discountPct": 0,
       "valueLine": "1L당 2,050원",
       "unit": {
         "total": 1.8,
@@ -6072,7 +6211,6 @@
         "highlights": [],
         "checkedAt": "2026-12-16"
       },
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=1232968322&itemId=2189623987&vendorItemId=70187605147",
       "priceHistory": [
         {
           "date": "2026-12-15",
@@ -6090,7 +6228,9 @@
           "date": "2026-12-18",
           "price": 3690
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=1232968322&itemId=2189623987&vendorItemId=70187605147",
+      "imagePath": "images/fresh-milk-gomgom-1a.webp"
     },
     {
       "id": "fresh-banana-dole",
@@ -6102,9 +6242,9 @@
       "title": "돌 스위티오 바나나, 1kg 내외, 1개",
       "blurb": "달콤한 스위티오 품종 1kg",
       "alt": "돌 스위티오 바나나 1kg",
-      "listPrice": 4910,
+      "originalPrice": 4910,
       "price": 4100,
-      "discount": 16,
+      "discountPct": 16,
       "valueLine": "100g당 410원",
       "unit": {
         "total": 1000,
@@ -6119,7 +6259,6 @@
         "highlights": [],
         "checkedAt": "2026-12-16"
       },
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=218520566&itemId=490814306&vendorItemId=4242007843",
       "priceHistory": [
         {
           "date": "2026-12-15",
@@ -6137,7 +6276,9 @@
           "date": "2026-12-18",
           "price": 4100
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=218520566&itemId=490814306&vendorItemId=4242007843",
+      "imagePath": "images/fresh-banana-dole.webp"
     },
     {
       "id": "fresh-banana-summifru",
@@ -6149,9 +6290,9 @@
       "title": "스미후루 필리핀산 감숙왕 바나나, 1kg 내외, 1개",
       "blurb": "익으면 진한 단맛, 1kg 한 송이",
       "alt": "스미후루 감숙왕 바나나 1kg",
-      "listPrice": 3990,
+      "originalPrice": 3990,
       "price": 3340,
-      "discount": 16,
+      "discountPct": 16,
       "valueLine": "100g당 334원",
       "unit": {
         "total": 1000,
@@ -6166,7 +6307,6 @@
         "highlights": [],
         "checkedAt": "2026-12-16"
       },
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=119171021&itemId=21611528915&vendorItemId=88662755534",
       "priceHistory": [
         {
           "date": "2026-12-15",
@@ -6184,7 +6324,9 @@
           "date": "2026-12-18",
           "price": 3340
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=119171021&itemId=21611528915&vendorItemId=88662755534",
+      "imagePath": "images/fresh-banana-summifru.webp"
     },
     {
       "id": "fresh-pork-handon-500",
@@ -6196,9 +6338,9 @@
       "title": "한돈 삼겹살 구이용 (냉장), 500g, 1개",
       "blurb": "냉장 한돈 구이용, 500g 두 끼",
       "alt": "한돈 삼겹살 구이용 냉장 500g",
-      "listPrice": 17000,
+      "originalPrice": 17000,
       "price": 12950,
-      "discount": 24,
+      "discountPct": 24,
       "valueLine": "100g당 2,590원",
       "unit": {
         "total": 500,
@@ -6213,7 +6355,6 @@
         "highlights": [],
         "checkedAt": "2026-12-16"
       },
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=4399008896&itemId=17891605077&vendorItemId=85054516719",
       "priceHistory": [
         {
           "date": "2026-12-15",
@@ -6231,7 +6372,9 @@
           "date": "2026-12-18",
           "price": 12950
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=4399008896&itemId=17891605077&vendorItemId=85054516719",
+      "imagePath": "images/fresh-pork-handon-500.webp"
     },
     {
       "id": "fresh-pork-gomgom-500",
@@ -6243,9 +6386,9 @@
       "title": "곰곰 한돈 삼겹살 구이용 (냉장), 500g, 1개",
       "blurb": "곰곰 한돈, 냉장으로 바로 굽기",
       "alt": "곰곰 한돈 삼겹살 구이용 냉장 500g",
-      "listPrice": 15590,
+      "originalPrice": 15590,
       "price": 13590,
-      "discount": 13,
+      "discountPct": 13,
       "valueLine": "100g당 2,718원",
       "unit": {
         "total": 500,
@@ -6260,7 +6403,6 @@
         "highlights": [],
         "checkedAt": "2026-12-16"
       },
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=2123555127&itemId=3603503962&vendorItemId=71589185727",
       "priceHistory": [
         {
           "date": "2026-12-15",
@@ -6278,7 +6420,9 @@
           "date": "2026-12-18",
           "price": 13590
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=2123555127&itemId=3603503962&vendorItemId=71589185727",
+      "imagePath": "images/fresh-pork-gomgom-500.webp"
     },
     {
       "id": "fresh-chicken-gomgom",
@@ -6290,9 +6434,9 @@
       "title": "곰곰 무항생제 인증 닭가슴살 (냉장), 400g, 1개",
       "blurb": "무항생제 냉장 닭가슴살 400g",
       "alt": "곰곰 무항생제 닭가슴살 냉장 400g",
-      "listPrice": 7190,
+      "originalPrice": 7190,
       "price": 4900,
-      "discount": 32,
+      "discountPct": 32,
       "valueLine": "100g당 1,225원",
       "unit": {
         "total": 400,
@@ -6307,7 +6451,6 @@
         "highlights": [],
         "checkedAt": "2026-12-16"
       },
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8466648312&itemId=24497232416&vendorItemId=91510370755",
       "priceHistory": [
         {
           "date": "2026-12-15",
@@ -6325,7 +6468,9 @@
           "date": "2026-12-18",
           "price": 4900
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8466648312&itemId=24497232416&vendorItemId=91510370755",
+      "imagePath": "images/fresh-chicken-gomgom.webp"
     },
     {
       "id": "fresh-chicken-harim",
@@ -6337,9 +6482,9 @@
       "title": "하림 맛닭가슴살 바베큐맛, 100g, 5개입, 1개",
       "blurb": "데우기만 하면 한 끼 단백질",
       "alt": "하림 맛닭가슴살 바베큐맛 100g 5개입",
-      "listPrice": 13700,
+      "originalPrice": 13700,
       "price": 11500,
-      "discount": 16,
+      "discountPct": 16,
       "valueLine": "100g당 2,300원",
       "unit": {
         "total": 500,
@@ -6358,7 +6503,6 @@
         "highlightsSource": "쿠팡 파트너스 포털 구매평 요약",
         "highlightsCheckedAt": "2026-12-16"
       },
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8423473880&itemId=24366717527&vendorItemId=91381983612",
       "priceHistory": [
         {
           "date": "2026-12-15",
@@ -6376,7 +6520,9 @@
           "date": "2026-12-18",
           "price": 11500
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8423473880&itemId=24366717527&vendorItemId=91381983612",
+      "imagePath": "images/fresh-chicken-harim.webp"
     },
     {
       "id": "fresh-salad-gomgom",
@@ -6388,9 +6534,9 @@
       "title": "곰곰 원데이 샐러드 채소 3개입, 210g, 1봉",
       "blurb": "씻어 바로 먹는 3개입 샐러드",
       "alt": "곰곰 원데이 샐러드 채소 3개입 210g",
-      "listPrice": 3200,
+      "originalPrice": 3200,
       "price": 3200,
-      "discount": 0,
+      "discountPct": 0,
       "valueLine": "100g당 1,524원",
       "unit": {
         "total": 210,
@@ -6405,7 +6551,6 @@
         "highlights": [],
         "checkedAt": "2026-12-16"
       },
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=6973104297&itemId=17013626656&vendorItemId=84189368869",
       "priceHistory": [
         {
           "date": "2026-12-15",
@@ -6423,7 +6568,9 @@
           "date": "2026-12-18",
           "price": 3200
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=6973104297&itemId=17013626656&vendorItemId=84189368869",
+      "imagePath": "images/fresh-salad-gomgom.webp"
     },
     {
       "id": "fresh-salad-fig",
@@ -6435,9 +6582,9 @@
       "title": "피그인더가든 신선함이 오래가는 데일리믹스, 200g, 1개",
       "blurb": "신선도 오래가는 데일리 채소믹스",
       "alt": "피그인더가든 데일리믹스 200g",
-      "listPrice": 2990,
+      "originalPrice": 2990,
       "price": 2990,
-      "discount": 0,
+      "discountPct": 0,
       "valueLine": "100g당 1,495원",
       "unit": {
         "total": 200,
@@ -6452,7 +6599,6 @@
         "highlights": [],
         "checkedAt": "2026-12-16"
       },
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8439074414&itemId=24409324872&vendorItemId=91423996171",
       "priceHistory": [
         {
           "date": "2026-12-15",
@@ -6470,7 +6616,9 @@
           "date": "2026-12-18",
           "price": 2990
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=8439074414&itemId=24409324872&vendorItemId=91423996171",
+      "imagePath": "images/fresh-salad-fig.webp"
     },
     {
       "id": "fresh-tofu-gomgom",
@@ -6482,9 +6630,9 @@
       "title": "곰곰 만능두부, 300g, 1개",
       "blurb": "찌개·부침 다 되는 만능두부",
       "alt": "곰곰 만능두부 300g",
-      "listPrice": 990,
+      "originalPrice": 990,
       "price": 990,
-      "discount": 0,
+      "discountPct": 0,
       "valueLine": "100g당 330원",
       "unit": {
         "total": 300,
@@ -6505,7 +6653,6 @@
         "highlightsSource": "공개 리뷰(블로그·다나와 등) 요약",
         "highlightsCheckedAt": "2026-12-16"
       },
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7941558764&itemId=21875076986&vendorItemId=88923203912",
       "priceHistory": [
         {
           "date": "2026-12-15",
@@ -6523,7 +6670,9 @@
           "date": "2026-12-18",
           "price": 990
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7941558764&itemId=21875076986&vendorItemId=88923203912",
+      "imagePath": "images/fresh-tofu-gomgom.webp"
     },
     {
       "id": "fresh-tofu-maeunmul",
@@ -6535,9 +6684,9 @@
       "title": "맑은물에 국산콩 100% 촌두부, 550g, 1개",
       "blurb": "국산콩 100%, 550g 넉넉한 한 모",
       "alt": "맑은물에 국산콩 100% 촌두부 550g",
-      "listPrice": 3290,
+      "originalPrice": 3290,
       "price": 3290,
-      "discount": 0,
+      "discountPct": 0,
       "valueLine": "100g당 598원",
       "unit": {
         "total": 550,
@@ -6552,7 +6701,6 @@
         "highlights": [],
         "checkedAt": "2026-12-16"
       },
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=172779871&itemId=493784831&vendorItemId=4252923603",
       "priceHistory": [
         {
           "date": "2026-12-15",
@@ -6570,7 +6718,9 @@
           "date": "2026-12-18",
           "price": 3290
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=172779871&itemId=493784831&vendorItemId=4252923603",
+      "imagePath": "images/fresh-tofu-maeunmul.webp"
     },
     {
       "id": "fresh-kimchi-bibigo",
@@ -6582,9 +6732,9 @@
       "title": "비비고 썰은 배추김치, 1.2kg, 1개",
       "blurb": "썰어 나와 바로 먹는 1.2kg",
       "alt": "비비고 썰은 배추김치 1.2kg",
-      "listPrice": 18900,
+      "originalPrice": 18900,
       "price": 14900,
-      "discount": 21,
+      "discountPct": 21,
       "valueLine": "100g당 1,242원",
       "unit": {
         "total": 1200,
@@ -6605,7 +6755,6 @@
         "highlightsSource": "공개 리뷰(블로그·다나와 등) 요약",
         "highlightsCheckedAt": "2026-12-16"
       },
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=1357034912&itemId=24341584512&vendorItemId=91357072725",
       "priceHistory": [
         {
           "date": "2026-12-15",
@@ -6623,7 +6772,9 @@
           "date": "2026-12-18",
           "price": 14900
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=1357034912&itemId=24341584512&vendorItemId=91357072725",
+      "imagePath": "images/fresh-kimchi-bibigo.webp"
     },
     {
       "id": "fresh-kimchi-jongga",
@@ -6635,9 +6786,9 @@
       "title": "종가 맛김치, 1.2kg, 1개",
       "blurb": "밥에 바로 곁들이는 맛김치",
       "alt": "종가 맛김치 1.2kg",
-      "listPrice": 20790,
+      "originalPrice": 20790,
       "price": 14500,
-      "discount": 30,
+      "discountPct": 30,
       "valueLine": "100g당 1,208원",
       "unit": {
         "total": 1200,
@@ -6652,7 +6803,6 @@
         "highlights": [],
         "checkedAt": "2026-12-16"
       },
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7769994860&itemId=17319879727&vendorItemId=84490613956",
       "priceHistory": [
         {
           "date": "2026-12-15",
@@ -6670,7 +6820,9 @@
           "date": "2026-12-18",
           "price": 14500
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7769994860&itemId=17319879727&vendorItemId=84490613956",
+      "imagePath": "images/fresh-kimchi-jongga.webp"
     },
     {
       "id": "fresh-dumpling-bibigo",
@@ -6682,9 +6834,9 @@
       "title": "비비고 왕교자 (냉동), 1.05kg, 1개",
       "blurb": "구이·찜 다 되는 대용량 만두",
       "alt": "비비고 왕교자 냉동 1.05kg",
-      "listPrice": 11480,
+      "originalPrice": 11480,
       "price": 9970,
-      "discount": 13,
+      "discountPct": 13,
       "valueLine": "100g당 950원",
       "unit": {
         "total": 1050,
@@ -6705,7 +6857,6 @@
         "highlightsSource": "공개 리뷰(블로그·다나와 등) 요약",
         "highlightsCheckedAt": "2026-12-16"
       },
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=158010844&itemId=512566621&vendorItemId=4317597095",
       "priceHistory": [
         {
           "date": "2026-12-15",
@@ -6723,7 +6874,9 @@
           "date": "2026-12-18",
           "price": 9970
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=158010844&itemId=512566621&vendorItemId=4317597095",
+      "imagePath": "images/fresh-dumpling-bibigo.webp"
     },
     {
       "id": "fresh-tangerine-gyultam",
@@ -6735,9 +6888,9 @@
       "title": "귤탐 당도선별 11Brix 감귤, 2kg(로열과), 1개",
       "blurb": "당도선별 11브릭스 로열과 2kg",
       "alt": "귤탐 당도선별 감귤 2kg 로열과",
-      "listPrice": 20900,
+      "originalPrice": 20900,
       "price": 11740,
-      "discount": 44,
+      "discountPct": 44,
       "valueLine": "100g당 587원",
       "unit": {
         "total": 2000,
@@ -6752,7 +6905,6 @@
         "highlights": [],
         "checkedAt": "2026-12-16"
       },
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9225706227&itemId=16349390568&vendorItemId=82703198400",
       "priceHistory": [
         {
           "date": "2026-12-15",
@@ -6770,7 +6922,9 @@
           "date": "2026-12-18",
           "price": 11740
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=9225706227&itemId=16349390568&vendorItemId=82703198400",
+      "imagePath": "images/fresh-tangerine-gyultam.webp"
     },
     {
       "id": "fresh-tangerine-gomgom",
@@ -6782,9 +6936,9 @@
       "title": "곰곰 고당도 12.5brix 감귤, 1kg(로열과), 1개",
       "blurb": "12.5브릭스 고당도 1kg",
       "alt": "곰곰 고당도 12.5brix 감귤 1kg",
-      "listPrice": 7040,
+      "originalPrice": 7040,
       "price": 7040,
-      "discount": 0,
+      "discountPct": 0,
       "valueLine": "100g당 704원",
       "unit": {
         "total": 1000,
@@ -6799,7 +6953,6 @@
         "highlights": [],
         "checkedAt": "2026-12-16"
       },
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7730266199&itemId=20757924247&vendorItemId=87828151329",
       "priceHistory": [
         {
           "date": "2026-12-15",
@@ -6817,7 +6970,9 @@
           "date": "2026-12-18",
           "price": 7040
         }
-      ]
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7699899&pageKey=7730266199&itemId=20757924247&vendorItemId=87828151329",
+      "imagePath": "images/fresh-tangerine-gomgom.webp"
     }
   ]
 }
