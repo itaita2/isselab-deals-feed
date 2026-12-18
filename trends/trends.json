@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-18",
- "updated_at": "2026-12-18T18:13:15+09:00",
- "updated_at_unix": 1797585195,
+ "updated_at": "2026-12-18T18:41:32+09:00",
+ "updated_at_unix": 1797586892,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 9,
+   "ok": 8,
    "total": 10
   },
   "google_suggest": {
@@ -23,26 +23,26 @@
   },
   "google_news_rss": {
    "ok": 9,
-   "total": 447,
+   "total": 350,
    "http": 200
   },
   "bing_news_rss": {
    "ok": 1,
-   "total": 11,
+   "total": 12,
    "http": 200
   },
   "news_provider_last": "google_news",
   "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-18T18:13:15+09:00"
+  "fetched_at": "2026-12-18T18:41:32+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "설날",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "100+",
-   "heat_score": 86,
+   "heat_score": 84,
    "news_count": 93,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -67,11 +67,11 @@
      "from": "news"
     },
     {
-     "label": "음력",
+     "label": "동안",
      "from": "news"
     },
     {
-     "label": "동안",
+     "label": "음력",
      "from": "news"
     },
     {
@@ -133,14 +133,14 @@
   {
    "rank": 2,
    "keyword": "이청아",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "100+",
-   "heat_score": 71,
+   "prev_rank": 2,
+   "rank_change": "-",
+   "traffic": "200+",
+   "heat_score": 73,
    "news_count": 14,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"이청아, 10개월 만에 유튜브 복귀…\"이젠 혼자 잘 걸어요\"\" — entersia.net 등 14건이 함께 보도됐어요.",
+   "summary": "\"이청아, 10개월 만에 유튜브 업로드…\"이젠 혼자 잘 걸어요\"\" — entersia.net 등 14건이 함께 보도됐어요.",
    "related_naver": [
     "이청아 이기우",
     "이청아 나무위키",
@@ -187,7 +187,7 @@
    ],
    "articles": [
     {
-     "title": "이청아, 10개월 만에 유튜브 복귀…\"이젠 혼자 잘 걸어요\"",
+     "title": "이청아, 10개월 만에 유튜브 업로드…\"이젠 혼자 잘 걸어요\"",
      "source": "entersia.net",
      "published_at": "2026-12-18T16:47:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRaV9qdGFyVjY5OFhUeWNXQVpnbjFSNklCWGZhbWRwdGZOazlvLVNxUW94Z1ctNVZPREhXbi0zcHRoeUpaMkFveVdCZGNEQmkwRnhj?oc=5",
@@ -226,15 +226,109 @@
   },
   {
    "rank": 3,
-   "keyword": "여론",
+   "keyword": "방시혁",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "500+",
-   "heat_score": 90,
-   "news_count": 98,
-   "news_new_1h": 2,
+   "traffic": "100+",
+   "heat_score": 65,
+   "news_count": 11,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"[천지일보 여론조사] 국민 65.2% “조희대 탄핵소추안 가결 부적절”… ‘매…\" — 천지일보 등 98건이 함께 보도됐어요.",
+   "summary": "\"공소청, ‘하이브 상장 부정거래’ 방시혁 이달 말 소환\" — 서울신문 등 11건이 함께 보도됐어요.",
+   "related_naver": [
+    "방시혁 물고기",
+    "방시혁 다이어트",
+    "방시혁 나무위키",
+    "방시혁 마운자로",
+    "방시혁 사주",
+    "방시혁 민희진",
+    "하이브 방시혁",
+    "방시혁 근황"
+   ],
+   "related_topics": [
+    {
+     "label": "하이브",
+     "from": "news"
+    },
+    {
+     "label": "공소청",
+     "from": "news"
+    },
+    {
+     "label": "소환",
+     "from": "news"
+    },
+    {
+     "label": "이달",
+     "from": "news"
+    },
+    {
+     "label": "방시혁 과즙세연",
+     "from": "suggest"
+    },
+    {
+     "label": "방시혁 재산",
+     "from": "suggest"
+    },
+    {
+     "label": "방시혁 근황",
+     "from": "suggest"
+    },
+    {
+     "label": "방시혁 여자친구",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "공소청, ‘하이브 상장 부정거래’ 방시혁 이달 말 소환",
+     "source": "서울신문",
+     "published_at": "2026-12-18T17:37:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84V3BxcVMzb3JOejIxcW8xdS0wQUQzUFp2blNSVmVZNGpfX3dLR0haUGVzWm0wNmtuazlrZV9WSnNmeFgyRlFtbll5Y2xPMHd1QzNOYXltQ19icXA1MWs4d2d5UGxHN2w1Nkc4dUVKQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "공소청, ‘사기적 부정거래’ 의혹 하이브 방시혁 연말 소환조사",
+     "source": "서울경제",
+     "published_at": "2026-12-18T16:41:57+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BR2FfQWNLWVkwSEc5a1BEc28yakVBTFU1a1pjNm5HVWZLN3djT1RucTF6WW1kWFRTU1UtUEFWZUFrclVtYjhOZ0dJS2pIbVFDN0HSAVNBVV95cUxPZFhmMGxhZ0M0VjE4MklQRUoxWGNRS25wd0xkQXVZOUEwVkRuV0dwNExKZnpoWG1XNWxFVEdIZEd3Q1ZkTFdGLWNaQnY4Y2Rkd0FScw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "공소청, '하이브 상장 부정거래' 의혹 방시혁 의장 이달 말 소환",
+     "source": "entersia.net",
+     "published_at": "2026-12-18T15:20:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoSHlsNEprSzNoTllqOUZKUC1tbUpjaS1TV084N3NkUjZYTkRob3RjVy1VNXd4OVUxd3IyV0ZWM2hFcmh6S0Y2M2NBVUd0NjVmN0lz?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "공소청, ‘부당이득 의혹’ 방시혁 하이브 의장 이달 말 소환…보완수사 박차",
+     "source": "일간스포츠",
+     "published_at": "2026-12-18T14:06:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHbjllQ1NTSEZGaXlyY1N3WnNEaHNKSXdKbkNwaGRrWGRMeXR3MDNBNzFQc0gwY1hBSnZfTGNfNDdSa3ZfWDhzemg2bGx4ODZ0MUhmX0gyMG8zd3c?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“상장 계획 없다” 속였나… ‘1500억대 부당이득 의혹’ 방시혁 이달 말 소환",
+     "source": "Chosunbiz",
+     "published_at": "2026-12-18T14:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcDFKd3Z1Zk9XVGNIM243TGdGRjRpV3J5bXA1NV8tTk1meE5jTzVVdWk1UXFJa0V4dzItajk0NVVneUZGNGlUTnR3TXk4QTRwMmJZYm1PQjFVeHJ2SWFRUVAyRTZGNkNVdDVkZTB4dkhrcmdGaU9TOVYxMHI1LU9zU0lFa9IBlwFBVV95cUxOSnd1Wlh6bVpzdnY0UHl3dGV4M2dCNHVuWHJkcndQVTNaRmdlNmJFMDhTbzRsVkdsMm1nWmxTQXZXU21aam1BN2ItU2xXM28ySC04ZHkweVItbzQ2OS1pT0V3OE5EYlN1Y043UEJSSHJEc0xvNldXR09yZUMzUWVGYzNKWGRjMmQ1SFhmaHEta2h6X0haV0tv?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-18T17:00:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "여론",
+   "prev_rank": 3,
+   "rank_change": "▼1",
+   "traffic": "500+",
+   "heat_score": 84,
+   "news_count": 98,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"미래 전력수요·원전비중까지 대중여론에 묻는 나라\" — 이투뉴스 등 98건이 함께 보도됐어요.",
    "related_naver": [
     "여론조사",
     "여론조사 지지율",
@@ -267,11 +361,11 @@
      "from": "suggest"
     },
     {
-     "label": "여론 뜻",
+     "label": "여론조사 전화 차단",
      "from": "suggest"
     },
     {
-     "label": "여론조사 전화 차단",
+     "label": "여론 뜻",
      "from": "suggest"
     },
     {
@@ -280,6 +374,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "미래 전력수요·원전비중까지 대중여론에 묻는 나라",
+     "source": "이투뉴스",
+     "published_at": "2026-12-18T18:00:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BNXEzWkhuTXhMa1FLczktQVNUUGxPaE92STFvalhaVm5zcmlXRm5FbGxoN083aGZxZjJIYlZ6RTN4UGk0T1FKYmd5a2pRbXU0M1JtclIxZVpfS19LdDJvSW5yYi1CMmvSAWtBVV95cUxQc29MbWxkbGR1Y0tPbTJVRkRVVTJvMVJiM2JtVW1BMmRtWXhVRXlpU1NFdkdSVjlEZEtnZHBBVXQzZ0cxWldWVnEwMEFCSUd1blZTbFFISS1WZWZ5SG5xaThRdlZWQmdjMzFjbw?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "[천지일보 여론조사] 국민 65.2% “조희대 탄핵소추안 가결 부적절”… ‘매우 부적절’ 59.2%",
      "source": "천지일보",
@@ -307,36 +408,29 @@
      "published_at": "2026-12-18T16:59:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wNnpfNm1KVHgxMHoycU44bUpzT0swZXkxQVc4aUJweDdZRDlLclNsMVVfNm5ycmhJa2NVYjIzNjVZMGY4aUZOWEtmcFdobmFCSkhJcFp0eWIwdVA5Vi1WTUx3?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "장동혁 ‘당게 여론전담팀’ 의혹 제기, “한동훈 가족 외에 3명 더 있다. 한 IP서 8개 ID 작성”",
-     "source": "주간경향",
-     "published_at": "2026-12-18T16:29:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4WWREZ3I2VG5QWVN5TkwwclM0V0FJbkxTS0tlVllFNlVHY1lrd3djdXBBZ211UE9LVVphS2RHVXNOTFQ5TDFFUDRXSTZnVkVQdENtOGtyLWw4S0JkSGc?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-18T17:00:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "세리나 윌리엄스",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 4,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 64,
-   "news_count": 11,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"윌리엄스, 7년 만에 세계 여성 스포츠 스타 수입 1위…코트 밖에서만 4000…\" — 뉴스핌 등 11건이 함께 보도됐어요.",
+   "heat_score": 59,
+   "news_count": 12,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"세리나 윌리엄스 540억원…여자 선수 수입 1위 탈환\" — 재경일보 등 12건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
-     "label": "1위",
+     "label": "수입",
      "from": "news"
     },
     {
-     "label": "수입",
+     "label": "1위",
      "from": "news"
     },
     {
@@ -354,50 +448,50 @@
    ],
    "articles": [
     {
-     "title": "윌리엄스, 7년 만에 세계 여성 스포츠 스타 수입 1위…코트 밖에서만 4000만 달러 벌어",
-     "source": "뉴스핌",
-     "published_at": "2026-12-18T08:00:00+09:00",
-     "url": "https://www.newspim.com/news/view/20261218000659",
-     "provider": "bing_news"
+     "title": "세리나 윌리엄스 540억원…여자 선수 수입 1위 탈환",
+     "source": "재경일보",
+     "published_at": "2026-12-18T18:01:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJMHE5aEdiaFVGZnJhaGVKblpld3hfWGtSLThQbzB2Z21yZjdnVUpRWEU4ckZsQ215dnJ4alFQanRxZFZJMTBPdUdobw?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "체크카드 소득공제율 혜택과 연말정산 환급금 극대화 전략",
-     "source": "재경일보",
-     "published_at": "2026-12-18T05:07:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1176731",
-     "provider": "bing_news"
+     "title": "세리나 윌리엄스, 코트 안팎에서 540억원 수입, 테니스 선수 상위권 장악",
+     "source": "중앙이코노미뉴스",
+     "published_at": "2026-12-18T17:35:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBROXdvckpTejFzWTVnQVZueVBrZWo1NDBldlRvQk1mNVdXdXc0UUVHZ25mVjVkTHQ1ZFZWejhYT3RPWjZreTA2VTVtV0xLdncwUkFnM1JZeU5aZ09iT2dwVXBkb1JXT0QzTkRRS3FFN0JKQQ?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "세리나 윌리엄스 수입 1위…톱10 중 테니스 7명",
      "source": "재경일보",
-     "published_at": "2026-12-18T03:29:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1176521",
-     "provider": "bing_news"
+     "published_at": "2026-12-18T16:29:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE05a29jTkttNXJyVElFLVpXangxOFNIbG5oZkY3aV9NS25lYzBiQkpSZEh1UVViRDhYTjNqSm8wUEkteTM5QTFjQWhZbw?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "‘테니스 여제’ 세리나, 올해만 540억 벌었다 ‘여자 1위’ 7년 만에 탈환",
      "source": "스포츠동아",
-     "published_at": "2026-12-18T03:18:00+09:00",
-     "url": "https://sports.donga.com/sports/article/all/20261218/135226383/1",
-     "provider": "bing_news"
+     "published_at": "2026-12-18T16:18:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zZ1ZKdmM5Yy1aclJjd05ackV0VjJuRERGTVdrNGIzZ2kzRGV0aVJUR1hTdHFTenNFWmt5MWRHVFF6bGJPMGJzeS05ZkR2bk9QX0FvYWtGOVQ4R2NZd0xrQlJSSWZCQmpHLW95eUg2VWVuUQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "알파인 스노보드 조완희, 10년 만에 첫 포디움…카레차 월드컵 銀",
-     "source": "미주중앙일보",
-     "published_at": "2026-12-18T01:24:00+09:00",
-     "url": "https://www.koreadaily.com/section/nomalsports",
-     "provider": "bing_news"
+     "title": "세리나 윌리엄스, 7년 만에 전세계 女 스포츠 선수 수입 1위",
+     "source": "매일경제",
+     "published_at": "2026-12-18T14:14:09+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9jNFBvZ0JjX0pTYlZudDRHeDdieDhOa2ttaHdXM204Zl9rM0xiSlYzWDhDYVFpMmxvX1o1R2ZJeU4zSnZUaHc?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-18T16:50:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "국가장학금",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 5,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 68,
+   "heat_score": 62,
    "news_count": 17,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -486,16 +580,16 @@
    "pub_at": "2026-12-18T16:40:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "골 때리는 그녀들",
-   "prev_rank": 1,
-   "rank_change": "▼5",
-   "traffic": "500+",
-   "heat_score": 63,
-   "news_count": 5,
-   "news_new_1h": 0,
+   "prev_rank": 6,
+   "rank_change": "▼1",
+   "traffic": "1000+",
+   "heat_score": 62,
+   "news_count": 7,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"진도의 두 스타, '골때녀'서 뭉쳤다…최진철 감독·마이진 주장 출격\" — 폴리뉴스 Polinews 등 5건이 함께 보도됐어요.",
+   "summary": "\"마이진, ‘골때녀’ FC히트트롯 합류…7인 팀 출범\" — 재경일보 등 7건이 함께 보도됐어요.",
    "related_naver": [
     "골 때리는 그녀들 결방",
     "골 때리는 그녀들 시간",
@@ -512,15 +606,15 @@
      "from": "news"
     },
     {
+     "label": "FC히트트롯",
+     "from": "news"
+    },
+    {
      "label": "마이진",
      "from": "news"
     },
     {
      "label": "창단",
-     "from": "news"
-    },
-    {
-     "label": "FC히트트롯",
      "from": "news"
     },
     {
@@ -542,6 +636,20 @@
    ],
    "articles": [
     {
+     "title": "마이진, ‘골때녀’ FC히트트롯 합류…7인 팀 출범",
+     "source": "재경일보",
+     "published_at": "2026-12-18T18:02:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJdDBJYnRDQV9sZm85RjFvYzBhWk9UVDFVLTNJSU84eGhua2JxaUZmRVRtbFBxNGZsYU80VkUxemNUOVZYdGhfbldOUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘미스트롯’부터 ‘현역가왕’까지…골때녀 FC히트트롯 선수 공개",
+     "source": "전남일보|진일보",
+     "published_at": "2026-12-18T17:38:35+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NaHFXYkJQNk03SWJnRGlzaHJmMm9WRFNjNkMyWG51MERmX1pyeUpTUmx2MGpzWG9NQzNxQXlKQW56TXJHVWNsQTNITC1MOS1sQVF4XzYycHJJZk1uSG1YUjl5Z2lqSE5VSDZIS1d1WQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "진도의 두 스타, '골때녀'서 뭉쳤다…최진철 감독·마이진 주장 출격",
      "source": "폴리뉴스 Polinews",
      "published_at": "2026-12-18T17:07:24+09:00",
@@ -561,33 +669,19 @@
      "published_at": "2026-12-18T14:50:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1CTTZIV2g2SThVYUdZVGRDVFlkWFdsblhXaS1HbXJrbm5WNUs3aXRLRUpIaXZMTWU4NzdObDVqSnFUazhELXlycmdRVGZmUmRJU3U1TQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "'골때녀' 3년만 新팀 '히트트롯' 창단…마이진·양지은·김태연 합류(공식)",
-     "source": "조이뉴스24",
-     "published_at": "2026-12-18T14:35:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wdWotWTRXQUw5dVltYlB6RDA2X0trRXhGaFlPMjlaTWJkWU40S25iNEd5RXZ1T2RmMmpNX2FZM3V4akE2ZFJub2tMc3VxY0E?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘골때녀’ 3년만 FC히트트롯 창단, 양지은 전유진 마이진 김태연 출격[공식]",
-     "source": "뉴스엔",
-     "published_at": "2026-12-18T14:05:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nS0EzX2xfR2hTdjR0UUMxWVpmSnZCUFNPM2R0bW90MC14dzRWU1hZRWwwLVladGxCLTkzSmtqRTRqNGtVSEp6c3UyWklpZGpBMVVsd2dCMzJYVVB6aXZybnVGVEdsd05j?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-18T16:20:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "논현동빌딩",
-   "prev_rank": 2,
-   "rank_change": "▼5",
+   "prev_rank": 7,
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 66,
+   "heat_score": 59,
    "news_count": 7,
-   "news_new_1h": 2,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"김지원 논현동 빌딩 시세 10억 상승…70억대 평가\" — 재경일보 등 7건이 함께 보도됐어요.",
    "related_naver": [
@@ -651,14 +745,99 @@
    "pub_at": "2026-12-18T16:10:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
+   "keyword": "uganda vs uae",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 47,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"Your chance to meet Real Madrid stars and l…\" — GOAL 등 12건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "Safaricom",
+     "from": "news"
+    },
+    {
+     "label": "payments",
+     "from": "news"
+    },
+    {
+     "label": "Tanzania",
+     "from": "news"
+    },
+    {
+     "label": "Rwanda",
+     "from": "news"
+    },
+    {
+     "label": "uganda vs uae currency",
+     "from": "suggest"
+    },
+    {
+     "label": "uganda vs uae w",
+     "from": "suggest"
+    },
+    {
+     "label": "uganda vs uae today match",
+     "from": "suggest"
+    },
+    {
+     "label": "uganda vs uae women",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "Your chance to meet Real Madrid stars and legends: Get tickets for Dubai’s first-ever Charity Gala Dinner in aid of Real Madrid Foundation",
+     "source": "GOAL",
+     "published_at": "2026-12-18T10:25:00+09:00",
+     "url": "https://www.goal.com/en-ug/lists/your-chance-to-meet-real-madrid-stars-and-legends-get-tickets-for-dubai-s-first-ever-charity-gala-dinner-in-aid-of-real-madrid-foundation/blt72cc514fc8ef0a3b",
+     "provider": "bing_news"
+    },
+    {
+     "title": "RIXOS PREMIUM DUBAI TO WELCOME 2027 WITH ‘UNDER THE STARS’ NEW YEAR’S EVE CELEBRATION FEATURING CLEAN BANDIT",
+     "source": "Hotel & Catering",
+     "published_at": "2026-12-18T10:06:00+09:00",
+     "url": "https://hotelandcatering.com/news/rixos-premium-dubai-to-welcome-2027-with-under-the-stars-new-years-eve-celebration-featuring-clean-bandit",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Safaricom launches Lipa Kama Kawaida for M-Pesa payments across East Africa & the UAE",
+     "source": "HapaKenya",
+     "published_at": "2026-12-18T10:00:00+09:00",
+     "url": "https://hapakenya.com/2026/12/18/safaricom-launches-lipa-kama-kawaida-for-m-pesa-payments-across-east-africa-the-uae/",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Uganda vs United Arab Emirates Live Score",
+     "source": "India Today",
+     "published_at": "2026-12-18T08:24:00+09:00",
+     "url": "https://www.indiatoday.in/live-score/cricket/uganda-united-arab-emirates-live-cricket-scorecard-276110",
+     "provider": "bing_news"
+    },
+    {
+     "title": "UAE's ODI status permutations: What they need to do after crushing Uganda",
+     "source": "The National",
+     "published_at": "2026-12-18T02:09:00+09:00",
+     "url": "https://www.thenationalnews.com/sport/cricket/2026/12/18/uae-cricket-odi-status-permutations/",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-18T16:00:00+09:00"
+  },
+  {
+   "rank": 10,
    "keyword": "허가",
-   "prev_rank": 3,
-   "rank_change": "▼5",
-   "traffic": "1000+",
-   "heat_score": 78,
+   "prev_rank": 8,
+   "rank_change": "▼2",
+   "traffic": "2000+",
+   "heat_score": 73,
    "news_count": 91,
-   "news_new_1h": 3,
+   "news_new_1h": 1,
    "news_provider": "Google News",
    "summary": "\"그래시 마운틴 최종 허가... 파라마운트 골드 네바다(PZG) 주가 15%↑\" — 인포스탁데일리 등 91건이 함께 보도됐어요.",
    "related_naver": [
@@ -743,194 +922,6 @@
     }
    ],
    "pub_at": "2026-12-18T15:50:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "대만",
-   "prev_rank": 4,
-   "rank_change": "▼5",
-   "traffic": "1000+",
-   "heat_score": 76,
-   "news_count": 99,
-   "news_new_1h": 4,
-   "news_provider": "Google News",
-   "summary": "\"경북 한우 김밥·의성 마늘 떡볶이, 대만 대학가서 선보였다\" — 이데일리 등 99건이 함께 보도됐어요.",
-   "related_naver": [
-    "대만 환율",
-    "대만 날씨",
-    "대만 여행",
-    "대만 항공권",
-    "대만 시간",
-    "대만 비행시간",
-    "대만 입국신고서",
-    "대만달러"
-   ],
-   "related_topics": [
-    {
-     "label": "트럼프",
-     "from": "news"
-    },
-    {
-     "label": "일본",
-     "from": "news"
-    },
-    {
-     "label": "중국",
-     "from": "news"
-    },
-    {
-     "label": "지도자",
-     "from": "news"
-    },
-    {
-     "label": "대만 환율",
-     "from": "suggest"
-    },
-    {
-     "label": "대만 날씨",
-     "from": "suggest"
-    },
-    {
-     "label": "대만 여행",
-     "from": "suggest"
-    },
-    {
-     "label": "대만달러",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "경북 한우 김밥·의성 마늘 떡볶이, 대만 대학가서 선보였다",
-     "source": "이데일리",
-     "published_at": "2026-12-18T17:57:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNTV1ZW0wbWVaRzlFbDRGLU5zSEEtR1BRS3JuV1FnMzNjNkl4THhVbjBGQlFNWnVLZ0Q5cVBUemZxMVV4NVYtM084d2VUdUFNdGVIMHJjT01mN2E4UzVrbW9kcVY2bGlrMjlSUXFrRlZoZG5YNWlKWGt1d0t0T1lxMQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "대만 진출 전 일주일 팝업으로 수요를 확인하는 법 - 마케팅 - 정보공유",
-     "source": "아이보스",
-     "published_at": "2026-12-18T17:39:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aRFcwaktzeUxaYXlXbnNfVUx4LXNMTEkyemRKNnpCUHQzLUpVMW9WZVNWemVudktBXzNaaW52M2tYU0trVlBRV1NyT1ZYZmM?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "미, 트럼프 대만 발언 중국 발표에 \"부정확한 인용\"",
-     "source": "스페셜타임스",
-     "published_at": "2026-12-18T17:34:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZUlNuY005bmFNcmVSdHJ2ZlNkejkza1dLVDhfODdwemRfVTlSX0FObVQybm1tWGJnMmV4RjlBVU1IVmJ1LTF5M0F4R0ZtbUUzdVB0T0lsMUEyczRPTXRXUmN1bC1Pa3I5S1NZWGt0RUxRdWs?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "中 \"트럼프, 대만 지도자 지지안해\" 발표에…美 \"부정확한 인용\"(종합)",
-     "source": "연합뉴스 한민족센터",
-     "published_at": "2026-12-18T17:20:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwV0toeDlCVXZTRVFjcC1jei1td2tiOW1oMnZFSG5qblE2am9lemt2THdReUh6dXFOaVVQSEZ5Y3NPWk8yVWVtUVJWTXJQT0RpdFpyU3VzNG9qQTBQandUZEVISjhBTldhb2ZCTXcxc0k1NzIy?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "홈앤쇼핑, 대만·스위스 여행상품 주말 특집 편성",
-     "source": "로이슈",
-     "published_at": "2026-12-18T17:10:14+09:00",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81OGRoMkJKTnJqcjBUUUlIRHhIdHgwX1owNm1xT0piSTJSZDRjc3hBUF82VkRvVGtwVV9fOUw1Szc2M3RmWWZybGdEME9yWFExVjRPd2cxU0JnNFhQOWg0RWgtbFdfNDVqU29sZk9kWGdFOV9DWHVHUg?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-18T15:40:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "강릉아산병원",
-   "prev_rank": 5,
-   "rank_change": "▼5",
-   "traffic": "500+",
-   "heat_score": 60,
-   "news_count": 23,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"영동지역 상급종합병원 병상 감축 철회 촉구 잇따라\" — LG헬로비전 등 23건이 함께 보도됐어요.",
-   "related_naver": [
-    "강릉아산병원 예약",
-    "강릉아산병원 건강검진",
-    "강릉아산병원 채용",
-    "강릉아산병원 응급실",
-    "강릉아산병원 식당",
-    "강릉아산병원 맛집",
-    "강릉아산병원 장례식장",
-    "강릉아산병원 간호사"
-   ],
-   "related_topics": [
-    {
-     "label": "박기열",
-     "from": "news"
-    },
-    {
-     "label": "강릉아산병원에",
-     "from": "news"
-    },
-    {
-     "label": "기부",
-     "from": "news"
-    },
-    {
-     "label": "대표",
-     "from": "news"
-    },
-    {
-     "label": "강릉아산병원 채용",
-     "from": "suggest"
-    },
-    {
-     "label": "강릉아산병원 간호사 연봉",
-     "from": "suggest"
-    },
-    {
-     "label": "강릉아산병원 간호사 스펙",
-     "from": "suggest"
-    },
-    {
-     "label": "강릉아산병원 채용공고",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "영동지역 상급종합병원 병상 감축 철회 촉구 잇따라",
-     "source": "LG헬로비전",
-     "published_at": "2026-12-18T16:19:20+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PWTBLcmd5VHlibnhtaDFyN3UydnVRb0RwZElBNGJVb1FielBNX1lLdjJKN2swVkdIZzJQOEJ2dDFCN01IUWRJM0F0MWJUUVpfT3lJU3FxOE9qbjVtM3EtMVRadVN4YlExbEEwS2ZybG1hS1HSAXZBVV95cUxPUUIxTUtINDE2ZWxEQkpFTzMzd2dVWE9TdGZVbXJIWjBYUnFwY1pHbGh6YTR0Z0Q2MUtPRFByZjVFRF9jX1hXSS11NG9xNkZUclM0dTFuRjFOOXdvdmFZa3JZN1F2U1dibEI2NXp4U1NyaHBpOHVR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "\"강릉아산병원 상급종합병원 탈락 위기\"…강릉시의회, 병상 감축 반발",
-     "source": "뉴스1",
-     "published_at": "2026-12-18T14:13:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mUnhZaWk3M1hjdUdtZHI2QVltYzhzbXM1MWVQM3ZIa2VWYXFhR2hEbmxKWlVyellQZkpSUlBQLTQ3LUVXa0xpd1NJWklPeWhCMWpNOQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "병상 11% 감축…강원대·강릉아산병원 초비상",
-     "source": "데일리메디",
-     "published_at": "2026-12-18T12:57:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UTmJFMG9QSWlpSUxpanlnSTdYeDJHQnZMd1NJZVdFRlhUUW1MdERiUExlWnpZeDh5WnFfQjA0elIyVjNVV0N3aW9zUXlrLWVyYmRZd0hqRDhmbHZ0QlNhSDNqMHFMWm1s?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "강원 영동 상급종합병원 사라질 수도…병상 168개 감축안에 의료노조 반발",
-     "source": "http://www.reporternside.com/",
-     "published_at": "2026-12-18T10:19:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mMFl6Mlp3M1ZfczNZV3d3RUF5U0hMVEk1YWhVXzRQR20xcTR3SDBtV0R4RWs5NTN5SUtmS2JjWVJYWDhKVG5GY01tREJPWUJlZFk5TnRnNkUtNmNENmpSd1VWSlhZQlF3SDhQNTBTTXJmZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "제6기 상급종합병원 발표임박⋯도내 대학병원들 촉각",
-     "source": "강원일보",
-     "published_at": "2026-12-18T06:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41aEdjTEJDNVJQZVU3Qi1hSUNZUlpYdmhxcnlKVVpJcENkTVBIUUZpYWdvLVc1VnlGYmRQdUNILUN0ZGlIeWFqVmR1MEo2T1ZISzFVaDI0WGU2Vmc?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-18T15:40:00+09:00"
   }
  ],
  "daily": [
@@ -1111,5 +1102,5 @@
   "news_count": 49,
   "at": "2026-12-17T23:56:47+09:00"
  },
- "daily_runs": 37
+ "daily_runs": 38
 }
