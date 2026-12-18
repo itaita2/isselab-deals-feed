@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-19",
- "updated_at": "2026-12-19T02:27:25+09:00",
- "updated_at_unix": 1797614845,
+ "updated_at": "2026-12-19T02:59:28+09:00",
+ "updated_at_unix": 1797616768,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 607,
+   "total": 608,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,7 +33,7 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-19T02:27:25+09:00"
+  "fetched_at": "2026-12-19T02:59:28+09:00"
  },
  "realtime": [
   {
@@ -132,10 +132,10 @@
    "rank_change": "-",
    "traffic": "100+",
    "heat_score": 84,
-   "news_count": 68,
-   "news_new_1h": 0,
+   "news_count": 69,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"앤트로픽, 상장 한달만에 나스닥100 입성…JP모건 \"25조원 매수 수요\"\" — 이데일리 등 68건이 함께 보도됐어요.",
+   "summary": "\"​[속보] 앤트로픽 주가, 상장 한 달 만에 사상 최고치 경신…143.6달러…\" — 뉴스21 통신 등 69건이 함께 보도됐어요.",
    "related_naver": [
     "앤트로픽 주가 전망",
     "앤트로픽 주가 예상",
@@ -182,6 +182,13 @@
    ],
    "articles": [
     {
+     "title": "​[속보] 앤트로픽 주가, 상장 한 달 만에 사상 최고치 경신…143.6달러 돌파",
+     "source": "뉴스21 통신",
+     "published_at": "2026-12-19T02:52:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qU3UtdnBUUExTNFp2T3BReFltM3JWd2hlWEdZck9fRFZMLTNkZm44bW95ekhybllhWVI1aW41WEJZd1VCSUJwcHNkaHUwNEVJSHV4Q2tB?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "앤트로픽, 상장 한달만에 나스닥100 입성…JP모건 \"25조원 매수 수요\"",
      "source": "이데일리",
      "published_at": "2026-12-18T23:53:07+09:00",
@@ -208,13 +215,6 @@
      "published_at": "2026-12-18T14:54:38+09:00",
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBYTlNCYkNVRFJMaEhwd3VGSnVPUkMxRWNTOVlQd3lQSmR6bWlHcmJsUE44cGxDQXg3LXEwMk83eTJkUzI0NDNzdGpn?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "[2026 증시 실록] 2월호 해외편 | 엔비디아 최대 매출에도 9%대 급락…AI가 흔든 월가",
-     "source": "https://www.theconnectmoney.com/",
-     "published_at": "2026-12-18T14:37:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qcnlZbS1YVlNabmo4akRBQlZPNTBHdTBoazdYQTNjNm9MR2xWMTJWWUpUby1Vck55c3NKRUpJS01Na213Vzc4MWhQNHZyZTFOZktwWko3QmhNT2JwX2JPcA?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-19T00:40:00+09:00"
@@ -224,8 +224,8 @@
    "keyword": "아들",
    "prev_rank": 3,
    "rank_change": "-",
-   "traffic": "200+",
-   "heat_score": 88,
+   "traffic": "500+",
+   "heat_score": 94,
    "news_count": 100,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -352,10 +352,6 @@
      "from": "news"
     },
     {
-     "label": "김포시 날씨",
-     "from": "suggest"
-    },
-    {
      "label": "김포시청",
      "from": "suggest"
     },
@@ -364,7 +360,11 @@
      "from": "suggest"
     },
     {
-     "label": "김포시청 홈페이지",
+     "label": "김포시 날씨",
+     "from": "suggest"
+    },
+    {
+     "label": "김포시 인구",
      "from": "suggest"
     }
    ],
@@ -415,7 +415,7 @@
    "traffic": "100+",
    "heat_score": 75,
    "news_count": 71,
-   "news_new_1h": 1,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"에픽게임즈 COO “AI로 GTA 6급 게임 몇 달 만에 제작” 주장\" — 재경일보 등 71건이 함께 보도됐어요.",
    "related_naver": [
@@ -588,15 +588,109 @@
   },
   {
    "rank": 7,
-   "keyword": "일본 지진",
-   "prev_rank": 9,
-   "rank_change": "▲2",
-   "traffic": "500+",
-   "heat_score": 71,
-   "news_count": 19,
-   "news_new_1h": 1,
+   "keyword": "이하늬",
+   "prev_rank": 8,
+   "rank_change": "▲1",
+   "traffic": "200+",
+   "heat_score": 72,
+   "news_count": 52,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"日 홋카이도 지진 규모 7.2→7.4 상향…후발지진 주의정보 발령\" — 동아일보 등 19건이 함께 보도됐어요.",
+   "summary": "\"이하늬 촬영 현장 사진 공개…나문희·아역 연기 호흡\" — 재경일보 등 52건이 함께 보도됐어요.",
+   "related_naver": [
+    "이하늬 나무위키",
+    "이하늬 윤계상",
+    "이하늬 둘째",
+    "이하늬 노래",
+    "이하늬 삼촌",
+    "이하늬 드라마",
+    "이하늬 자녀",
+    "이하늬 살"
+   ],
+   "related_topics": [
+    {
+     "label": "강렬하게",
+     "from": "news"
+    },
+    {
+     "label": "천천히",
+     "from": "news"
+    },
+    {
+     "label": "임신",
+     "from": "news"
+    },
+    {
+     "label": "송혜교",
+     "from": "news"
+    },
+    {
+     "label": "이하늬 천천히 강렬 하게",
+     "from": "suggest"
+    },
+    {
+     "label": "이하늬 나이",
+     "from": "suggest"
+    },
+    {
+     "label": "이하늬 임신",
+     "from": "suggest"
+    },
+    {
+     "label": "이하늬 튜이드",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "이하늬 촬영 현장 사진 공개…나문희·아역 연기 호흡",
+     "source": "재경일보",
+     "published_at": "2026-12-19T01:52:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xUExPVUQwelhKZTNKQWxFZVdjSGd0c1BSbFl1MGtXWWp0THlmeXVLWTRoWk84eHN4aUJCcWt0SlpPNUlCajl6bm9Vaw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“아기 감자들과” 이하늬, 임신 중 찍은 ‘천강’ 아역 배우들에 애틋한 진짜 엄마",
+     "source": "뉴스엔",
+     "published_at": "2026-12-18T16:03:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByQ3B3bnZJY29JVXZTRkpZdUNGY0ZqeFU5eWpOcVlabUY0VVdDWWt6b3pCZndhalVkSzBUNWlaekJhTjh1T1B5Ynp0RHpJUUItSDlnQmdyMTJpRnhBR1FvcGNrM2Z2UEto?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'두 딸 엄마' 이하늬, 새벽에 전한 뜻밖의 근황…아이들에 둘러싸여 함박웃음",
+     "source": "OSEN",
+     "published_at": "2026-12-18T10:15:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWS0xOTm9PNXNzR3NsRm9hTVlLU2QtOGJ2VXMwTGVrWEZXbGIyQ2pvSE8xckxKRjNsMjNaaE1pT2E2b2JEZVpuci1ERmtwZzlTdTRBQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "성인 배우 뺨친 '천강' 아역들, 실제 삭발에 추위까지…이하늬 \"겉만 어린 내 친구들\"",
+     "source": "엑스포츠뉴스",
+     "published_at": "2026-12-18T09:33:40+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PZVpheXJFNm55dUhtQ2pSUzJHVHR5RG04M3RGRkdZRmNVTnhPc2J5d0s4UDRKZm02LXBMUnFtcDdESkVQS1BQWVMyOFZjMUF3cnFadw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[넷플릭스] '천천히 강렬하게' 파트1 이끈 이하늬·나문희 등 주역들 비하인드 스틸...파트2 공개 오늘(18일) 공개",
+     "source": "entersia.net",
+     "published_at": "2026-12-18T09:27:43+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DXzlQSm5VTHF6b2tFZkNQTWJMTnVBcEswSkNWTlRsc3BTVGhwZG1RREFVSWM2ZkdGVGlVT2hFWE9QRHBhd0htVGRJNWxLT0hQWFFB?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-18T22:50:00+09:00"
+  },
+  {
+   "rank": 8,
+   "keyword": "일본 지진",
+   "prev_rank": 7,
+   "rank_change": "▼1",
+   "traffic": "500+",
+   "heat_score": 69,
+   "news_count": 20,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"日 홋카이도 지진 규모 7.2→7.4 상향…후발지진 주의정보 발령\" — 동아일보 등 20건이 함께 보도됐어요.",
    "related_naver": [
     "일본 지진 예측",
     "일본 지진 오사카",
@@ -681,104 +775,10 @@
    "pub_at": "2026-12-18T22:50:00+09:00"
   },
   {
-   "rank": 8,
-   "keyword": "이하늬",
-   "prev_rank": 8,
-   "rank_change": "-",
-   "traffic": "200+",
-   "heat_score": 69,
-   "news_count": 53,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"이하늬 촬영 현장 사진 공개…나문희·아역 연기 호흡\" — 재경일보 등 53건이 함께 보도됐어요.",
-   "related_naver": [
-    "이하늬 나무위키",
-    "이하늬 윤계상",
-    "이하늬 둘째",
-    "이하늬 노래",
-    "이하늬 삼촌",
-    "이하늬 드라마",
-    "이하늬 자녀",
-    "이하늬 살"
-   ],
-   "related_topics": [
-    {
-     "label": "강렬하게",
-     "from": "news"
-    },
-    {
-     "label": "천천히",
-     "from": "news"
-    },
-    {
-     "label": "임신",
-     "from": "news"
-    },
-    {
-     "label": "송혜교",
-     "from": "news"
-    },
-    {
-     "label": "이하늬 천천히 강렬 하게",
-     "from": "suggest"
-    },
-    {
-     "label": "이하늬 나이",
-     "from": "suggest"
-    },
-    {
-     "label": "이하늬 임신",
-     "from": "suggest"
-    },
-    {
-     "label": "이하늬 튜이드",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "이하늬 촬영 현장 사진 공개…나문희·아역 연기 호흡",
-     "source": "재경일보",
-     "published_at": "2026-12-19T01:52:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xUExPVUQwelhKZTNKQWxFZVdjSGd0c1BSbFl1MGtXWWp0THlmeXVLWTRoWk84eHN4aUJCcWt0SlpPNUlCajl6bm9Vaw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“아기 감자들과” 이하늬, 임신 중 찍은 ‘천강’ 아역 배우들에 애틋한 진짜 엄마",
-     "source": "뉴스엔",
-     "published_at": "2026-12-18T16:03:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByQ3B3bnZJY29JVXZTRkpZdUNGY0ZqeFU5eWpOcVlabUY0VVdDWWt6b3pCZndhalVkSzBUNWlaekJhTjh1T1B5Ynp0RHpJUUItSDlnQmdyMTJpRnhBR1FvcGNrM2Z2UEto?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'천천히 강렬하게' 파트2, 오늘 공개",
-     "source": "톱스타뉴스",
-     "published_at": "2026-12-18T14:32:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xRHFEYWZ2MG9VRmJrNVFLYnFuYlc3OE9PalYyUWxHcnVDazBwVkdKR0JrLTRCUU03ZlFmUXZicVBIbnNFOGZRT05naDduQy1rdTk0OVlzd3VRcGVrUU13TWp3ZkNNNU1DVGhFNWNYUkFkQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'두 딸 엄마' 이하늬, 새벽에 전한 뜻밖의 근황…아이들에 둘러싸여 함박웃음",
-     "source": "OSEN",
-     "published_at": "2026-12-18T10:15:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWS0xOTm9PNXNzR3NsRm9hTVlLU2QtOGJ2VXMwTGVrWEZXbGIyQ2pvSE8xckxKRjNsMjNaaE1pT2E2b2JEZVpuci1ERmtwZzlTdTRBQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "성인 배우 뺨친 '천강' 아역들, 실제 삭발에 추위까지…이하늬 \"겉만 어린 내 친구들\"",
-     "source": "엑스포츠뉴스",
-     "published_at": "2026-12-18T09:33:40+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PZVpheXJFNm55dUhtQ2pSUzJHVHR5RG04M3RGRkdZRmNVTnhPc2J5d0s4UDRKZm02LXBMUnFtcDdESkVQS1BQWVMyOFZjMUF3cnFadw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-18T22:50:00+09:00"
-  },
-  {
    "rank": 9,
    "keyword": "해병대 교육훈련단",
-   "prev_rank": 7,
-   "rank_change": "▼2",
+   "prev_rank": 9,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 47,
    "news_count": 2,
@@ -801,11 +801,11 @@
      "from": "suggest"
     },
     {
-     "label": "해병대 교육훈련단 사진",
+     "label": "해병대 교육훈련단장",
      "from": "suggest"
     },
     {
-     "label": "해병대 교육훈련단장",
+     "label": "해병대 교육훈련단 사진",
      "from": "suggest"
     },
     {
@@ -847,7 +847,7 @@
    "traffic": "100+",
    "heat_score": 63,
    "news_count": 99,
-   "news_new_1h": 1,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"찬 바람 녹이는 장터의 온기… 겨울의 맛과 연말 이벤트로 채우는 12월 경북…\" — 이트레블뉴스 등 99건이 함께 보도됐어요.",
    "related_naver": [
@@ -882,7 +882,7 @@
      "from": "suggest"
     },
     {
-     "label": "경상북도교육청연수원",
+     "label": "경상북도 지도",
      "from": "suggest"
     },
     {
@@ -890,7 +890,7 @@
      "from": "suggest"
     },
     {
-     "label": "경상북도 지도",
+     "label": "경상북도 체육회",
      "from": "suggest"
     }
    ],
@@ -940,12 +940,12 @@
    "keyword": "이하늬",
    "heat_score": 100,
    "peak_heat": 81,
-   "appearances": 5,
+   "appearances": 6,
    "best_rank": 4,
-   "total_heat": 376.0,
-   "news_count": 53,
+   "total_heat": 448.0,
+   "news_count": 52,
    "traffic": "200+",
-   "summary": "\"이하늬 촬영 현장 사진 공개…나문희·아역 연기 호흡\" — 재경일보 등 53건이 함께 보도됐어요.",
+   "summary": "\"이하늬 촬영 현장 사진 공개…나문희·아역 연기 호흡\" — 재경일보 등 52건이 함께 보도됐어요.",
    "related_naver": [
     "이하늬 나무위키",
     "이하늬 윤계상",
@@ -957,38 +957,17 @@
     "임신"
    ],
    "first_seen": "2026-12-19T00:26:44+09:00",
-   "last_seen": "2026-12-19T02:27:25+09:00",
+   "last_seen": "2026-12-19T02:59:28+09:00",
    "in_realtime": true
   },
   {
    "rank": 2,
-   "keyword": "roblox replay",
-   "heat_score": 89,
-   "peak_heat": 73,
+   "keyword": "gta",
+   "heat_score": 91,
+   "peak_heat": 88,
    "appearances": 5,
    "best_rank": 1,
-   "total_heat": 333.0,
-   "news_count": 7,
-   "traffic": "100+",
-   "summary": "\"로블록스, 성인 이용자 급속히 늘어 1/3 차지\" — 게임메카 등 7건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    "로블록스",
-    "트렌드",
-    "공개"
-   ],
-   "first_seen": "2026-12-19T00:26:44+09:00",
-   "last_seen": "2026-12-19T02:27:25+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 3,
-   "keyword": "gta",
-   "heat_score": 88,
-   "peak_heat": 88,
-   "appearances": 4,
-   "best_rank": 1,
-   "total_heat": 331.0,
+   "total_heat": 406.0,
    "news_count": 71,
    "traffic": "100+",
    "summary": "\"에픽게임즈 COO “AI로 GTA 6급 게임 몇 달 만에 제작” 주장\" — 재경일보 등 71건이 함께 보도됐어요.",
@@ -1003,94 +982,40 @@
     "라디오"
    ],
    "first_seen": "2026-12-19T00:56:34+09:00",
-   "last_seen": "2026-12-19T02:27:25+09:00",
+   "last_seen": "2026-12-19T02:59:28+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 3,
+   "keyword": "roblox replay",
+   "heat_score": 87,
+   "peak_heat": 73,
+   "appearances": 6,
+   "best_rank": 1,
+   "total_heat": 391.0,
+   "news_count": 7,
+   "traffic": "100+",
+   "summary": "\"로블록스, 성인 이용자 급속히 늘어 1/3 차지\" — 게임메카 등 7건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    "로블록스",
+    "트렌드",
+    "공개"
+   ],
+   "first_seen": "2026-12-19T00:26:44+09:00",
+   "last_seen": "2026-12-19T02:59:28+09:00",
    "in_realtime": true
   },
   {
    "rank": 4,
-   "keyword": "해병대 교육훈련단",
-   "heat_score": 81,
-   "peak_heat": 68,
-   "appearances": 5,
-   "best_rank": 2,
-   "total_heat": 304.0,
-   "news_count": 2,
-   "traffic": "200+",
-   "summary": "\"필리핀 해병, 포항 해병대교육훈련단서 4주간 한국형장갑차 교육\" — 뉴스1 등 2건이 함께 보도됐어요.",
-   "related_naver": [
-    "해병대 교육훈련단장",
-    "포항 해병대 교육훈련단",
-    "해병대 교육훈련단 사진"
-   ],
-   "related_topics": [
-    "해병대 교육훈련단 홈페이지",
-    "해병대 교육훈련단 사진",
-    "해병대 교육훈련단장"
-   ],
-   "first_seen": "2026-12-19T00:26:44+09:00",
-   "last_seen": "2026-12-19T02:27:25+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 5,
-   "keyword": "일본 지진",
-   "heat_score": 77,
-   "peak_heat": 79,
-   "appearances": 4,
-   "best_rank": 3,
-   "total_heat": 290.0,
-   "news_count": 19,
-   "traffic": "500+",
-   "summary": "\"日 홋카이도 지진 규모 7.2→7.4 상향…후발지진 주의정보 발령\" — 동아일보 등 19건이 함께 보도됐어요.",
-   "related_naver": [
-    "일본 지진 예측",
-    "일본 지진 오사카",
-    "일본 지진 9.0"
-   ],
-   "related_topics": [
-    "홋카이도",
-    "규모",
-    "동쪽"
-   ],
-   "first_seen": "2026-12-19T00:26:44+09:00",
-   "last_seen": "2026-12-19T02:27:25+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 6,
-   "keyword": "경상북도",
-   "heat_score": 75,
-   "peak_heat": 78,
-   "appearances": 4,
-   "best_rank": 5,
-   "total_heat": 283.0,
-   "news_count": 99,
-   "traffic": "100+",
-   "summary": "\"찬 바람 녹이는 장터의 온기… 겨울의 맛과 연말 이벤트로 채우는 12월 경북…\" — 이트레블뉴스 등 99건이 함께 보도됐어요.",
-   "related_naver": [
-    "경상북도교육청",
-    "경상북도 지도",
-    "경상북도청"
-   ],
-   "related_topics": [
-    "수상",
-    "2026년",
-    "경상북도의회"
-   ],
-   "first_seen": "2026-12-19T00:26:44+09:00",
-   "last_seen": "2026-12-19T02:27:25+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 7,
    "keyword": "아들",
-   "heat_score": 75,
+   "heat_score": 84,
    "peak_heat": 100,
-   "appearances": 3,
+   "appearances": 4,
    "best_rank": 1,
-   "total_heat": 282.0,
+   "total_heat": 376.0,
    "news_count": 100,
-   "traffic": "200+",
+   "traffic": "500+",
    "summary": "\"김민, 10년 전 세상 떠난 아버지 생각…\"아들의 마지막 반항\" 눈물 (나혼산…\" — www.xportsnews.com 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "아들 영어로",
@@ -1103,17 +1028,42 @@
     "아들의"
    ],
    "first_seen": "2026-12-19T01:26:49+09:00",
-   "last_seen": "2026-12-19T02:27:25+09:00",
+   "last_seen": "2026-12-19T02:59:28+09:00",
    "in_realtime": true
   },
   {
-   "rank": 8,
+   "rank": 5,
+   "keyword": "일본 지진",
+   "heat_score": 80,
+   "peak_heat": 79,
+   "appearances": 5,
+   "best_rank": 3,
+   "total_heat": 359.0,
+   "news_count": 20,
+   "traffic": "500+",
+   "summary": "\"日 홋카이도 지진 규모 7.2→7.4 상향…후발지진 주의정보 발령\" — 동아일보 등 20건이 함께 보도됐어요.",
+   "related_naver": [
+    "일본 지진 예측",
+    "일본 지진 오사카",
+    "일본 지진 9.0"
+   ],
+   "related_topics": [
+    "홋카이도",
+    "규모",
+    "동쪽"
+   ],
+   "first_seen": "2026-12-19T00:26:44+09:00",
+   "last_seen": "2026-12-19T02:59:28+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 6,
    "keyword": "김포시",
-   "heat_score": 73,
+   "heat_score": 80,
    "peak_heat": 97,
-   "appearances": 3,
+   "appearances": 4,
    "best_rank": 2,
-   "total_heat": 273.0,
+   "total_heat": 358.0,
    "news_count": 100,
    "traffic": "200+",
    "summary": "\"정영혜 김포시의원, 현장 민원 해결… 마산동 버스정류장 온기텐트 12월 말 설치\" — 뉴스프리존 등 100건이 함께 보도됐어요.",
@@ -1128,42 +1078,108 @@
     "블로그"
    ],
    "first_seen": "2026-12-19T01:26:49+09:00",
-   "last_seen": "2026-12-19T02:27:25+09:00",
+   "last_seen": "2026-12-19T02:59:28+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 7,
+   "keyword": "해병대 교육훈련단",
+   "heat_score": 78,
+   "peak_heat": 68,
+   "appearances": 6,
+   "best_rank": 2,
+   "total_heat": 351.0,
+   "news_count": 2,
+   "traffic": "200+",
+   "summary": "\"필리핀 해병, 포항 해병대교육훈련단서 4주간 한국형장갑차 교육\" — 뉴스1 등 2건이 함께 보도됐어요.",
+   "related_naver": [
+    "해병대 교육훈련단장",
+    "포항 해병대 교육훈련단",
+    "해병대 교육훈련단 사진"
+   ],
+   "related_topics": [
+    "해병대 교육훈련단 홈페이지",
+    "해병대 교육훈련단장",
+    "해병대 교육훈련단 사진"
+   ],
+   "first_seen": "2026-12-19T00:26:44+09:00",
+   "last_seen": "2026-12-19T02:59:28+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 8,
+   "keyword": "경상북도",
+   "heat_score": 77,
+   "peak_heat": 78,
+   "appearances": 5,
+   "best_rank": 5,
+   "total_heat": 346.0,
+   "news_count": 99,
+   "traffic": "100+",
+   "summary": "\"찬 바람 녹이는 장터의 온기… 겨울의 맛과 연말 이벤트로 채우는 12월 경북…\" — 이트레블뉴스 등 99건이 함께 보도됐어요.",
+   "related_naver": [
+    "경상북도교육청",
+    "경상북도 지도",
+    "경상북도청"
+   ],
+   "related_topics": [
+    "수상",
+    "2026년",
+    "경상북도의회"
+   ],
+   "first_seen": "2026-12-19T00:26:44+09:00",
+   "last_seen": "2026-12-19T02:59:28+09:00",
    "in_realtime": true
   },
   {
    "rank": 9,
-   "keyword": "보그",
-   "heat_score": 56,
-   "peak_heat": 71,
+   "keyword": "황인범",
+   "heat_score": 61,
+   "peak_heat": 94,
    "appearances": 3,
-   "best_rank": 6,
-   "total_heat": 209.0,
-   "news_count": 55,
+   "best_rank": 1,
+   "total_heat": 272.0,
+   "news_count": 88,
    "traffic": "100+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-19T00:26:44+09:00",
-   "last_seen": "2026-12-19T01:26:49+09:00",
-   "in_realtime": false
+   "summary": "\"‘50일 만의 선발’ 황인범, 머리·발로 멀티 도움…포르투, 포르투갈컵 8강\" — 제민일보 등 88건이 함께 보도됐어요.",
+   "related_naver": [
+    "황인범 나무위키",
+    "황인범 포르투",
+    "황인범 연봉"
+   ],
+   "related_topics": [
+    "포르투",
+    "2도움",
+    "8강"
+   ],
+   "first_seen": "2026-12-19T01:57:01+09:00",
+   "last_seen": "2026-12-19T02:59:28+09:00",
+   "in_realtime": true
   },
   {
    "rank": 10,
-   "keyword": "나영희",
-   "heat_score": 54,
-   "peak_heat": 69,
+   "keyword": "앤트로픽 주가",
+   "heat_score": 57,
+   "peak_heat": 89,
    "appearances": 3,
-   "best_rank": 7,
-   "total_heat": 203.0,
-   "news_count": 61,
+   "best_rank": 2,
+   "total_heat": 257.0,
+   "news_count": 69,
    "traffic": "100+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-19T00:26:44+09:00",
-   "last_seen": "2026-12-19T01:26:49+09:00",
-   "in_realtime": false
+   "summary": "\"​[속보] 앤트로픽 주가, 상장 한 달 만에 사상 최고치 경신…143.6달러…\" — 뉴스21 통신 등 69건이 함께 보도됐어요.",
+   "related_naver": [
+    "앤트로픽 주가 전망",
+    "앤트로픽 주가 예상",
+    "앤트로픽 주가 공모가"
+   ],
+   "related_topics": [
+    "월가",
+    "매수",
+    "편입"
+   ],
+   "first_seen": "2026-12-19T01:57:01+09:00",
+   "last_seen": "2026-12-19T02:59:28+09:00",
+   "in_realtime": true
   }
  ],
  "yesterday": {
@@ -1172,5 +1188,5 @@
   "news_count": 18,
   "at": "2026-12-18T23:57:30+09:00"
  },
- "daily_runs": 5
+ "daily_runs": 6
 }
