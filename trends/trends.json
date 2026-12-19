@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-20",
- "updated_at": "2026-12-20T03:38:27+09:00",
- "updated_at_unix": 1797705507,
+ "updated_at": "2026-12-20T04:50:06+09:00",
+ "updated_at_unix": 1797709806,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -18,35 +18,381 @@
    "total": 10
   },
   "google_suggest": {
-   "ok": 9,
+   "ok": 10,
    "total": 10
   },
   "google_news_rss": {
-   "ok": 10,
-   "total": 370,
+   "ok": 9,
+   "total": 325,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": null
+   "ok": 1,
+   "total": 12,
+   "http": 200
   },
   "news_provider_last": "google_news",
-  "news_provider": "Google News",
-  "fetched_at": "2026-12-20T03:38:27+09:00"
+  "news_provider": "Bing News · Google News",
+  "fetched_at": "2026-12-20T04:50:06+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "티비",
+   "keyword": "토트넘",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "100+",
-   "heat_score": 79,
-   "news_count": 83,
+   "traffic": "500+",
+   "heat_score": 84,
+   "news_count": 75,
+   "news_new_1h": 6,
+   "news_provider": "Google News",
+   "summary": "\"'이럴 수가' 토트넘 또 졌다! 솔랑키 처참한 골 결정력→매디슨 동점골에도 리…\" — MHN스포츠 등 75건이 함께 보도됐어요.",
+   "related_naver": [
+    "토트넘 경기일정",
+    "토트넘 순위",
+    "토트넘 선수",
+    "토트넘 아스날",
+    "토트넘 유니폼",
+    "토트넘 갤러리",
+    "토트넘갤",
+    "토트넘 헐시티"
+   ],
+   "related_topics": [
+    {
+     "label": "리버풀",
+     "from": "news"
+    },
+    {
+     "label": "손흥민",
+     "from": "news"
+    },
+    {
+     "label": "영입",
+     "from": "news"
+    },
+    {
+     "label": "리그",
+     "from": "news"
+    },
+    {
+     "label": "토트넘 리버풀",
+     "from": "suggest"
+    },
+    {
+     "label": "토트넘 홋스퍼 fc 순위",
+     "from": "suggest"
+    },
+    {
+     "label": "토트넘 홋스퍼 fc",
+     "from": "suggest"
+    },
+    {
+     "label": "토트넘 홋스퍼 fc 경기",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "'이럴 수가' 토트넘 또 졌다! 솔랑키 처참한 골 결정력→매디슨 동점골에도 리버풀 원정서 1-2 패배...리그 4경기 연속 무승·12위 유지",
+     "source": "MHN스포츠",
+     "published_at": "2026-12-20T04:46:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OWmw1cEhsYWhNdTlHS3FQajNrOHIxUktwRldlQmw1ejdHSTE5aFZRX3Bva3NyQXZkbjlPeFMtNDMyZXl1MGE1SUNvTXNSWEtnb3ZkcGlKTDRScDJWRjVCQUVOSQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "리버풀, 토트넘 2-1 제압…코디 각포 멀티골 활약",
+     "source": "재경일보",
+     "published_at": "2026-12-20T04:40:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFByWW5vUlhlYTA5OVJFSkNLTGJ0OU9VN0UxT2Q2OGZpVmRQRkFYRmFkVTNERmd4NFZlb2hYT2lJUWs4Rk5DYTNpaFFlaw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "리버풀, 토트넘에 2-1 승리…뉴캐슬 4-1 대승",
+     "source": "재경일보",
+     "published_at": "2026-12-20T04:40:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tMzdMRWM5WlowTzR6bE1NYUE3VWlkRGJyMFVLbWhIeGVWdDE4UFhNMXYyOXZKQUc5U3VYMEM5NmN1b1ZEcnVtT0tLYw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "토트넘, 벤피카 파블리디스 영입에 적극적",
+     "source": "재경일보",
+     "published_at": "2026-12-20T04:33:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9CQmJoMmlDd0FFeDFDeTdNYkRuQzY0QnpIWHVZcEtZSmpOQ3BMVi1HRW5ucVRENmNyT2djS3dieW5yeDA0Mk1LOUZYaw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[pl.review] ‘학포 멀티골’ 리버풀, 결정력 부재에 신음하는 토트넘 2-1로 제압→리그 3위 도약!",
+     "source": "포포투",
+     "published_at": "2026-12-20T04:24:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rWDRUVkdFOGg5OFM0UXJRLW52U25mRV9xeEtDOEdxR3lCdkdZRzQxalBKQWRVRjF3eXh0WnplU0RwdENQWFktWTAzQThkRVp2QXBUSktxQVN5bUwzaDI1TDFLUWpIM1haa0pNNmU3LXRpQQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-20T03:10:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "ลิเวอร์พูล พบ สเปอร์ส",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 66,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"LIVE : ดูบอลสด ลิเวอร์พูล พบ สเปอร์ส พรีเมี…\" — SIAMSPORT 등 12건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "LIVE",
+     "from": "news"
+    },
+    {
+     "label": "ลิเวอร์พูล พบ สเปอร์ส รายชื่อผู้เล่น",
+     "from": "suggest"
+    },
+    {
+     "label": "ลิเวอร์พูล พบ สเปอร์ส ไทม์ไลน์",
+     "from": "suggest"
+    },
+    {
+     "label": "ลิเวอร์พูล พบ สเปอร์ส คะแนนผู้เล่น",
+     "from": "suggest"
+    },
+    {
+     "label": "ลิเวอร์พูล พบ สเปอร์สตารางคะแนน",
+     "from": "suggest"
+    },
+    {
+     "label": "ลิเวอร์พูล พบ สเปอร์ส ไฮไลท์",
+     "from": "suggest"
+    },
+    {
+     "label": "ลิเวอร์พูล พบ สเปอร์ส เรตติ้ง",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "LIVE : ดูบอลสด ลิเวอร์พูล พบ สเปอร์ส พรีเมียร์ลีก 19 ธ.ค. 69 พร้อมช่อง ...",
+     "source": "SIAMSPORT",
+     "published_at": "2026-12-19T20:29:00+09:00",
+     "url": "https://www.siamsport.co.th/football-international/premierleague/113498/",
+     "provider": "bing_news"
+    },
+    {
+     "title": "ดูบอลสด ลิเวอร์พูล พบ ท็อตแนม ฮ็อตสเปอร์ พรีเมียร์ลีก นัดที่ 16 ...",
+     "source": "The Thaiger",
+     "published_at": "2026-12-19T16:30:00+09:00",
+     "url": "https://thethaiger.com/th/news/1644384/",
+     "provider": "bing_news"
+    },
+    {
+     "title": "\"ดูบอลสด\" ลิเวอร์พูล vs สเปอร์ส ลิเวอร์พูล พบ สเปอร์ส ถ่ายทอดสด ...",
+     "source": "ทีนิวส์",
+     "published_at": "2026-12-19T15:54:00+09:00",
+     "url": "https://www.tnews.co.th/sport/european-football/666019",
+     "provider": "bing_news"
+    },
+    {
+     "title": "ดูบอลสด ลิเวอร์พูล พบ สเปอร์ส ฟุตบอลพรีเมียร์ลีก อังกฤษ คืนนี้ ...",
+     "source": "Sanook.com",
+     "published_at": "2026-12-19T15:00:00+09:00",
+     "url": "https://www.sanook.com/sport/1674397/",
+     "provider": "bing_news"
+    },
+    {
+     "title": "LIVE ดูบอลสด ลิเวอร์พูล พบ สเปอร์ส บอลคืนนี้ (20 ธ.ค. 69) 00.30 น. พรีเมียร์ ...",
+     "source": "ไทยรัฐ",
+     "published_at": "2026-12-19T11:30:00+09:00",
+     "url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2976954",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-20T03:10:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "liverpool vs spurs",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 56,
+   "news_count": 4,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"헤일로 영화·워크래프트 TV 시리즈 발표, Xbox와 Skydance 협업\" — games.gg 등 83건이 함께 보도됐어요.",
+   "summary": "\"프리미어 리그 리버풀 대 토트넘 생중계 링크\" — Laodong.vn 등 4건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "리버풀",
+     "from": "news"
+    },
+    {
+     "label": "경기",
+     "from": "news"
+    },
+    {
+     "label": "Football",
+     "from": "news"
+    },
+    {
+     "label": "유나이티드",
+     "from": "news"
+    },
+    {
+     "label": "liverpool vs spurs full match",
+     "from": "suggest"
+    },
+    {
+     "label": "liverpool vs spurs champions league final",
+     "from": "suggest"
+    },
+    {
+     "label": "liverpool vs spurs prediction",
+     "from": "suggest"
+    },
+    {
+     "label": "liverpool vs spurs tickets",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "프리미어 리그 리버풀 대 토트넘 생중계 링크",
+     "source": "Laodong.vn",
+     "published_at": "2026-12-20T00:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUXpObXFDcHh2LWdHN3RzVzFlLUpoeXJHWm5KazdnWGNJbWpQWWYzTDk2R2Q4dVV3ZkZaVV93UjF3X1plN3Q5cDdGT3daRUU5Ui05ZXJZeHlzdEI3YmljUkY1SVdDc3FPaG1EUjVLTFRtdGt0dzA2Rktha1R4UkE1aDFoSlpUeEVwSHFtVHpXQW5yLUlMM243WVhzbWdlTmt1WElSY21uaXVZQ2xuOFc4?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "리버풀 vs 토트넘 예측: 리버풀 팬들은 4위 자리를 지키기 위해 필사적으로 노력할 것이다.",
+     "source": "Vietnam.vn",
+     "published_at": "2026-12-19T13:40:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX1cyYWloZUJTMGdjLXlLaHBJcThsVmxRQzEzS2liU2stdVBMV1I0OTFYa3hPeV9KT2lKVTZHVWVheFVucVNIWi1wQVJOR3NnQ1pwZ29ldFN4TDZ6dmhZVlpBZDdpYklqTUZwOGtmNjBrOVBhWWkxc2h1ZEtMN2lOSFZjTjduWm9Rdk1vb2o2S0owaDA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "리버풀 대 리즈 유나이티드 (0-0) 경기 결과, 통계, H2H & 다음 경기 | All Football",
+     "source": "懂球帝",
+     "published_at": "2026-12-13T17:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMndOQTRxbll3X28zT2o1UVNPa3IyUzBPdUlYWE8xdVI4Y2JCSHlwRVEyaU93SFhVNXplWGlPYjlhRFVtc0VmRDNFVUFtMlFtRkY0dHREUkR5YnVNdjI3V19RempQd09VU2RjQlRSa3p4VWgzNFMzOHRsMF8wQndMaw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "리버풀 대 리즈 유나이티드 (0-0) 경기 결과·하이라이트·골 기록 (프리미어리그) | All Football",
+     "source": "懂球帝",
+     "published_at": "2026-12-13T17:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaaTdXbFdPR3ViSnNxeWp4SVlDaklBdHJFUFY4OV9hTFEyOVlhUkZGeGwwVXZkRDJNRFl1T1ZWcjlBN1lUaUNZWWFYOGMxWl9p?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-20T02:40:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "리버풀 토트넘",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 66,
+   "news_count": 34,
+   "news_new_1h": 4,
+   "news_provider": "Google News",
+   "summary": "\"'이럴 수가' 토트넘 또 졌다! 솔랑키 처참한 골 결정력→매디슨 동점골에도 리…\" — MHN스포츠 등 34건이 함께 보도됐어요.",
+   "related_naver": [
+    "리버풀 토트넘 챔스 결승",
+    "리버풀 토트넘 더비",
+    "리버풀 토트넘 상대전적",
+    "리버풀 토트넘 분석",
+    "리버풀 토트넘 이적",
+    "리버풀 토트넘 시간",
+    "리버풀 토트넘 경기"
+   ],
+   "related_topics": [
+    {
+     "label": "경기",
+     "from": "news"
+    },
+    {
+     "label": "리그",
+     "from": "news"
+    },
+    {
+     "label": "예측",
+     "from": "news"
+    },
+    {
+     "label": "프리미어",
+     "from": "news"
+    },
+    {
+     "label": "리버풀 토트넘 예측",
+     "from": "suggest"
+    },
+    {
+     "label": "리버풀 토트넘 분석",
+     "from": "suggest"
+    },
+    {
+     "label": "리버풀 토트넘 경기",
+     "from": "suggest"
+    },
+    {
+     "label": "리버풀 토트넘 챔스 결승",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "'이럴 수가' 토트넘 또 졌다! 솔랑키 처참한 골 결정력→매디슨 동점골에도 리버풀 원정서 1-2 패배...리그 4경기 연속 무승·12위 유지",
+     "source": "MHN스포츠",
+     "published_at": "2026-12-20T04:46:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OWmw1cEhsYWhNdTlHS3FQajNrOHIxUktwRldlQmw1ejdHSTE5aFZRX3Bva3NyQXZkbjlPeFMtNDMyZXl1MGE1SUNvTXNSWEtnb3ZkcGlKTDRScDJWRjVCQUVOSQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "리버풀, 토트넘 2-1 제압…코디 각포 멀티골 활약",
+     "source": "재경일보",
+     "published_at": "2026-12-20T04:40:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFByWW5vUlhlYTA5OVJFSkNLTGJ0OU9VN0UxT2Q2OGZpVmRQRkFYRmFkVTNERmd4NFZlb2hYT2lJUWs4Rk5DYTNpaFFlaw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "리버풀, 토트넘에 2-1 승리…뉴캐슬 4-1 대승",
+     "source": "재경일보",
+     "published_at": "2026-12-20T04:40:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tMzdMRWM5WlowTzR6bE1NYUE3VWlkRGJyMFVLbWhIeGVWdDE4UFhNMXYyOXZKQUc5U3VYMEM5NmN1b1ZEcnVtT0tLYw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[pl.review] ‘학포 멀티골’ 리버풀, 결정력 부재에 신음하는 토트넘 2-1로 제압→리그 3위 도약!",
+     "source": "포포투",
+     "published_at": "2026-12-20T04:24:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rWDRUVkdFOGg5OFM0UXJRLW52U25mRV9xeEtDOEdxR3lCdkdZRzQxalBKQWRVRjF3eXh0WnplU0RwdENQWFktWTAzQThkRVp2QXBUSktxQVN5bUwzaDI1TDFLUWpIM1haa0pNNmU3LXRpQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "학포 멀티골…리버풀, 토트넘 2-1 꺾고 리그 무승 끊어",
+     "source": "재경일보",
+     "published_at": "2026-12-20T02:47:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBMNFcyb1BNY3VMOWc0RnRJWThSQU5jcWhkc1ZXU2hCRUdpelhEdFpiVnVWOXFqa0pYbWhkWTlkSkhQVWdOYndrVzhjMA?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-20T02:40:00+09:00"
+  },
+  {
+   "rank": 5,
+   "keyword": "티비",
+   "prev_rank": 1,
+   "rank_change": "▼4",
+   "traffic": "100+",
+   "heat_score": 67,
+   "news_count": 83,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"LG유플러스 이동형 TV 출시…무선 IPTV 시청\" — 재경일보 등 83건이 함께 보도됐어요.",
    "related_naver": [
     "티비편성표",
     "티빙",
@@ -63,11 +409,11 @@
      "from": "news"
     },
     {
-     "label": "스탠드",
+     "label": "LG유플러스",
      "from": "news"
     },
     {
-     "label": "LG유플러스",
+     "label": "스탠드",
      "from": "news"
     },
     {
@@ -93,6 +439,13 @@
    ],
    "articles": [
     {
+     "title": "LG유플러스 이동형 TV 출시…무선 IPTV 시청",
+     "source": "재경일보",
+     "published_at": "2026-12-20T03:51:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5nbmljVUYwQlg0ek1pU1RHZXFEQ1RwbzJ6UlZ1QW5FN3ZnaFpmbndCeWo4aWI0OVpSX0dsWU5oRDY5bGxyQ3UxQ1B2MA?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "헤일로 영화·워크래프트 TV 시리즈 발표, Xbox와 Skydance 협업",
      "source": "games.gg",
      "published_at": "2026-12-20T02:02:18+09:00",
@@ -104,13 +457,6 @@
      "source": "재경일보",
      "published_at": "2026-12-19T22:00:24+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44cmVUSng3WHdJNmQzTWMxU1R4WTBIT2ZFN1A3cm5NYjZ2TGpGSTN2RldRZW01TE44R0tRVUl4TlR4bXJNcFV1Nm90SQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "TBC 티비씨",
-     "source": "Tbc.co.kr",
-     "published_at": "2026-12-18T21:09:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05WDRwbEswTmdiTkhaYTQtbllmLTdWX0hvYnFVQVhfbFhabmlDdGJqRVdPeUxBNTVPbWtMa1U3dE5PRm51ZjFDVVA4bzdTcndtMHctSEVuMHBuNmFtelhsZGxB?oc=5",
      "provider": "google_news"
     },
     {
@@ -131,16 +477,16 @@
    "pub_at": "2026-12-20T02:10:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 6,
    "keyword": "리버풀 대 토트넘",
-   "prev_rank": 1,
-   "rank_change": "▼1",
-   "traffic": "10000+",
-   "heat_score": 88,
-   "news_count": 23,
-   "news_new_1h": 0,
+   "prev_rank": 2,
+   "rank_change": "▼4",
+   "traffic": "20000+",
+   "heat_score": 78,
+   "news_count": 27,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"실시간 축구 경기: 리버풀 vs 토트넘: 프리미어 리그 16라운드\" — Vietnam.vn 등 23건이 함께 보도됐어요.",
+   "summary": "\"'이럴 수가' 토트넘 또 졌다! 솔랑키 처참한 골 결정력→매디슨 동점골에도 리…\" — MHN스포츠 등 27건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -152,11 +498,11 @@
      "from": "news"
     },
     {
-     "label": "20일",
+     "label": "리그",
      "from": "news"
     },
     {
-     "label": "아스널",
+     "label": "20일",
      "from": "news"
     },
     {
@@ -168,60 +514,145 @@
      "from": "suggest"
     },
     {
-     "label": "리버풀 대 토트넘 홋스퍼 fc 통계",
+     "label": "리버풀 대 토트넘 홋스퍼 fc 순위",
      "from": "suggest"
     },
     {
-     "label": "리버풀 대 토트넘 홋스퍼 fc 순위",
+     "label": "리버풀 대 토트넘 홋스퍼 fc 통계",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "'이럴 수가' 토트넘 또 졌다! 솔랑키 처참한 골 결정력→매디슨 동점골에도 리버풀 원정서 1-2 패배...리그 4경기 연속 무승·12위 유지",
+     "source": "MHN스포츠",
+     "published_at": "2026-12-20T04:46:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OWmw1cEhsYWhNdTlHS3FQajNrOHIxUktwRldlQmw1ejdHSTE5aFZRX3Bva3NyQXZkbjlPeFMtNDMyZXl1MGE1SUNvTXNSWEtnb3ZkcGlKTDRScDJWRjVCQUVOSQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "리버풀, 토트넘 2-1 제압…코디 각포 멀티골 활약",
+     "source": "재경일보",
+     "published_at": "2026-12-20T04:40:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFByWW5vUlhlYTA5OVJFSkNLTGJ0OU9VN0UxT2Q2OGZpVmRQRkFYRmFkVTNERmd4NFZlb2hYT2lJUWs4Rk5DYTNpaFFlaw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "리버풀, 토트넘에 2-1 승리…뉴캐슬 4-1 대승",
+     "source": "재경일보",
+     "published_at": "2026-12-20T04:40:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tMzdMRWM5WlowTzR6bE1NYUE3VWlkRGJyMFVLbWhIeGVWdDE4UFhNMXYyOXZKQUc5U3VYMEM5NmN1b1ZEcnVtT0tLYw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "학포 멀티골…리버풀, 토트넘 2-1 꺾고 리그 무승 끊어",
+     "source": "재경일보",
+     "published_at": "2026-12-20T02:47:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBMNFcyb1BNY3VMOWc0RnRJWThSQU5jcWhkc1ZXU2hCRUdpelhEdFpiVnVWOXFqa0pYbWhkWTlkSkhQVWdOYndrVzhjMA?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "실시간 축구 경기: 리버풀 vs 토트넘: 프리미어 리그 16라운드",
      "source": "Vietnam.vn",
      "published_at": "2026-12-20T01:40:22+09:00",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY2Q3Y19WQkxKalhMaDgtQ1poMzRBbklfQXRpZFNvU19SM3ItNzlzR1c3N2Q5cXBNaGl0bW9SNllON2JRQW1mbTM3OVJ1SnNWd2Q4TEptZkZSTXZibXAycHNZZnV4TjJBN1JxblJ3TGJId1lRcG4yYXQ5YUdsZUdlVldka3VoczRuaHgwd0gyZFBUcW8?oc=5",
      "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-20T01:30:00+09:00"
+  },
+  {
+   "rank": 7,
+   "keyword": "밀란 대 코모",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 54,
+   "news_count": 11,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"AC밀란, 코모와 1-1 무승부…풀리식 선제골 지켜내지 못해\" — 재경일보 등 11건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "경기",
+     "from": "news"
     },
     {
-     "title": "리버풀·토트넘 20일 오전 2시 30분…판데이크는 마지막 점검, 토날리 출전 가능",
-     "source": "제민일보",
-     "published_at": "2026-12-20T00:04:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DZVBoTXM2dGtmZTNnMVFhLXNJSFpuX1ZlM3ozandhWk05ZTNPNUsyb0Z3amhLMTJxWHJpci1IV1RwOWs3cERNVnhqaDd5TjlHaFJpYkxjSkZEc1JHZVcxY2RXVEZ1Vzg?oc=5",
-     "provider": "google_news"
+     "label": "세리에A",
+     "from": "news"
     },
     {
-     "title": "프리미어 리그 리버풀 대 토트넘 생중계 링크",
-     "source": "Laodong.vn",
-     "published_at": "2026-12-20T00:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUXpObXFDcHh2LWdHN3RzVzFlLUpoeXJHWm5KazdnWGNJbWpQWWYzTDk2R2Q4dVV3ZkZaVV93UjF3X1plN3Q5cDdGT3daRUU5Ui05ZXJZeHlzdEI3YmljUkY1SVdDc3FPaG1EUjVLTFRtdGt0dzA2Rktha1R4UkE1aDFoSlpUeEVwSHFtVHpXQW5yLUlMM243WVhzbWdlTmt1WElSY21uaXVZQ2xuOFc4?oc=5",
-     "provider": "google_news"
+     "label": "AC",
+     "from": "news"
     },
     {
-     "title": "리버풀 vs 토트넘 예측: 상대 전적 우위.",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-19T22:40:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNlRVOU1QRlNhdUd6QzhMeS0ySXkxaTZIa3NXWDdfdXVFaXRjR285bzJ5Y2pRdVhiQXVhbXVyRm5PWk9OWVpTbUNWUGdJUXNscWZMNTlBZlZTRi13TWpBZ2tCa3ItRFUxdTNhWUVOZmhmcFkwaFRUck1DaVc4ZGZFNG1sN1hxWFVmQzR2NjlSR2lKNHM?oc=5",
-     "provider": "google_news"
+     "label": "축구토토",
+     "from": "news"
     },
     {
-     "title": "리버풀·토트넘 20일 격돌…양 팀 득점 리더 활약 예고",
+     "label": "밀란 대 코모 경기 티켓",
+     "from": "suggest"
+    },
+    {
+     "label": "ac 밀란 대 코모 1907 라인업",
+     "from": "suggest"
+    },
+    {
+     "label": "ac 밀란 대 코모 1907 통계",
+     "from": "suggest"
+    },
+    {
+     "label": "ac 밀란 대 코모 1907 순위",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "AC밀란, 코모와 1-1 무승부…풀리식 선제골 지켜내지 못해",
      "source": "재경일보",
-     "published_at": "2026-12-19T16:50:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xaHRhMm5UdU1IUmdrQ0JkZmFZVExqUi1WeUpFa3NRVmc3NndjRmlhWFNldGRwQklFSlAzQWNGbExPYmtDeWRuV3B5aw?oc=5",
+     "published_at": "2026-12-20T04:17:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBRSFFTOHIxVUJuUV9QQzdnT0g4ZDRadEdUM3lKckJvVTVmVjRrRElweXhqdnNVU0dhTExOTGhwZ1RMd2xxcC1ZUEhMaw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "세리에 A 로마 대 유벤투스 경기 예측",
+     "source": "Laodong.vn",
+     "published_at": "2026-12-19T20:52:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTFVUQ1FFT3ZwQ29KTXE4a2FqazkxaTBjakl0UXFoUVpibjh1V3hFd3lhbHpBc29nVkY4SjFDX1J5VHRiTWRNYWlmVUpHMFBBMUwyd1ZPSHd1cUZfYk9ndEl2NDV3VV9GRl9nRU5TSlZBRk1oVVJUS3JJaDNHNHVEOTFiZ29BMERqTEEzRFA3dnZoWjNOQ1h3YQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "세리에 A AC 밀란 대 코모 경기 예측",
+     "source": "Laodong.vn",
+     "published_at": "2026-12-19T15:07:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcUxiUnB1OGdNTU9heDVnWFcyWGNfTlhZN05BU1N5U2dnOHpLN3J4Z0tYQ0dyTFVnVFRhekZSQVVRMERMaElEbXpsMHpaa05TMGt2dGhZTjJOeWZEa254VzJRTmc5cGZfVXBoakYxMWNGOGczZkhCVzFsRXpWYVpBdDJOMHpTMVl4c0I4bEIwSHBVUTZjWG9Sbg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "세리에A: 아나스타시오스 두비카스, 올 시즌 22경기 13골…밀란 상대로는 3경기 무득점",
+     "source": "懂球帝",
+     "published_at": "2026-12-19T01:48:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9zNkdrbWZrZDBWOGZ4eFBxcmlGZ1Fjam5Sd2RBX3lKcGdhcVhhbGZDWUkyR1Z6SVRmdmxybkN2dUR3LXVTbzJfVHV5aFVsSm1Iclk0TXlHUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "축구토토 승무패 76회차 이월금 4억7723만원 안고 출항…주말 EPL·세리에A 빅매치 총출동",
+     "source": "매일경제",
+     "published_at": "2026-12-17T11:50:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KMmoyRm55ZnVwVWlrTVR2R285eTRKNnlPVElSeU5NV2k4OVNmN3U5SmhtWEVrWGJxeWJQeS1FY1ZFaHVocElFVmxKSGtMaXFCNFNF?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-20T01:30:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 8,
    "keyword": "레버쿠젠 대 아인트라흐트",
-   "prev_rank": 2,
-   "rank_change": "▼1",
+   "prev_rank": 3,
+   "rank_change": "▼5",
    "traffic": "200+",
-   "heat_score": 56,
+   "heat_score": 40,
    "news_count": 3,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -245,11 +676,11 @@
      "from": "news"
     },
     {
-     "label": "레버쿠젠 대 아인트라흐트 프랑크푸르트 라인업",
+     "label": "레버쿠젠 대 아인트라흐트 프랑크푸르트 통계",
      "from": "suggest"
     },
     {
-     "label": "레버쿠젠 대 아인트라흐트 프랑크푸르트 통계",
+     "label": "레버쿠젠 대 아인트라흐트 프랑크푸르트 라인업",
      "from": "suggest"
     },
     {
@@ -287,16 +718,16 @@
    "pub_at": "2026-12-20T00:10:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 9,
    "keyword": "남현희",
-   "prev_rank": 3,
-   "rank_change": "▼1",
+   "prev_rank": 4,
+   "rank_change": "▼5",
    "traffic": "200+",
-   "heat_score": 68,
-   "news_count": 40,
+   "heat_score": 49,
+   "news_count": 23,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"전청조 악몽 3년, 남현희 웃었다···딸 공하이 우승 트로피\" — 스포츠경향 등 40건이 함께 보도됐어요.",
+   "summary": "\"전청조 악몽 3년, 남현희 웃었다···딸 공하이 우승 트로피\" — 스포츠경향 등 23건이 함께 보도됐어요.",
    "related_naver": [
     "전청조 남현희",
     "남현희 근황",
@@ -313,15 +744,15 @@
      "from": "news"
     },
     {
-     "label": "악인취재기",
-     "from": "news"
-    },
-    {
      "label": "임신",
      "from": "news"
     },
     {
-     "label": "체포",
+     "label": "악인취재기",
+     "from": "news"
+    },
+    {
+     "label": "번만",
      "from": "news"
     },
     {
@@ -337,7 +768,7 @@
      "from": "suggest"
     },
     {
-     "label": "남현희 감독",
+     "label": "남현희 지능",
      "from": "suggest"
     }
    ],
@@ -350,17 +781,17 @@
      "provider": "google_news"
     },
     {
+     "title": "임신인 줄 알았던 남현희...산부인과 갔다가 생긴 일 [이슈톺]",
+     "source": "YTN",
+     "published_at": "2026-12-18T14:03:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zeUFDTXpEMG1qVnVNM2VwUjJpSFlZTEFROEZEQ2lDTUJMZTZCTVF2M3VfTFJRLWc0dC1UVm9xanc5UDVGQ1M3dUNJWm1MTmtlOU1sNTFwV0ZVR3VrWVE?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "전청조 사기극 뒷이야기 공개...남현희 모친 울린 가짜 임신 거짓말의 전말은?",
      "source": "재경일보",
      "published_at": "2026-12-18T06:43:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0zV2RWdjZEQnd4MllGS1VOWEg5WU9UaVd4MFlwTGVOZ21SMC1STGVYVnpPOVdfTzR3eVByNkFOWHl2bGhrc2lnbWludw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "전청조, JTBC 다큐 속 남현희 산부인과 방문",
-     "source": "톱스타뉴스",
-     "published_at": "2026-12-17T20:32:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBiNkx2cWlLQ19ZUWJnajZwTUdwaDNGb1h1NjVFcDM2LUZDZmpGWVAyZ29QTi1paDVPOUNaSEJvNTJYMk85cU9rRjBMQTZaS2NyREI4bk1WLWJVY19GWHEzVGF0RFU5ZXVQdEc0UzlwMnFYdw?oc=5",
      "provider": "google_news"
     },
     {
@@ -381,16 +812,16 @@
    "pub_at": "2026-12-19T23:30:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 10,
    "keyword": "엄지성",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "prev_rank": 5,
+   "rank_change": "▼5",
    "traffic": "200+",
-   "heat_score": 69,
-   "news_count": 66,
+   "heat_score": 53,
+   "news_count": 65,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"엄지성 시즌 6호골 폭발…스완지 1-1 무승부\" — 재경일보 등 66건이 함께 보도됐어요.",
+   "summary": "\"엄지성 시즌 6호골 폭발…스완지 1-1 무승부\" — 재경일보 등 65건이 함께 보도됐어요.",
    "related_naver": [
     "엄지성 나무위키",
     "엄지성선수",
@@ -401,11 +832,11 @@
    ],
    "related_topics": [
     {
-     "label": "스완지",
+     "label": "5호골",
      "from": "news"
     },
     {
-     "label": "5호골",
+     "label": "스완지",
      "from": "news"
     },
     {
@@ -417,11 +848,11 @@
      "from": "news"
     },
     {
-     "label": "엄지성 통계",
+     "label": "엄지성 축구선수",
      "from": "suggest"
     },
     {
-     "label": "엄지성 축구선수",
+     "label": "엄지성 통계",
      "from": "suggest"
     },
     {
@@ -471,388 +902,6 @@
     }
    ],
    "pub_at": "2026-12-19T23:30:00+09:00"
-  },
-  {
-   "rank": 6,
-   "keyword": "리즈 유나이티드 대 풀럼",
-   "prev_rank": 5,
-   "rank_change": "▼1",
-   "traffic": "1000+",
-   "heat_score": 60,
-   "news_count": 9,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"리즈 유나이티드, 풀럼 3-0 완파…홈 강세 이어가\" — 재경일보 등 9건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "경기",
-     "from": "news"
-    },
-    {
-     "label": "Football",
-     "from": "news"
-    },
-    {
-     "label": "프리미어리그",
-     "from": "news"
-    },
-    {
-     "label": "All",
-     "from": "news"
-    },
-    {
-     "label": "리즈 유나이티드 대 풀럼 라인업",
-     "from": "suggest"
-    },
-    {
-     "label": "리즈 유나이티드 대 풀럼 순위",
-     "from": "suggest"
-    },
-    {
-     "label": "리즈 유나이티드 대 풀럼 통계",
-     "from": "suggest"
-    },
-    {
-     "label": "리즈 유나이티드 대 풀럼 경기",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "리즈 유나이티드, 풀럼 3-0 완파…홈 강세 이어가",
-     "source": "재경일보",
-     "published_at": "2026-12-20T02:17:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE84S2F6TWU0WnRGRTQwZHlEVVg1U1VDT3hWb2lMSGtxRzloNlp3RFZjVy1HOTYyYjVOT3gtRXdVUXVRVUxPV1VDeWllRQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "경기 프리뷰: 리즈 vs 풀럼, 12월 19일 22시: 엘런드 로드 홈 이점.",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-19T15:51:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd1I3ZEpXRVRVNnVubzB3bUFyMWZXcUtsRFZ6Q2Z4NnVwdklrcXdhSlB6SzJrcE5LdkRNVVp2a19XSWhBWEpRQ0ZDU1ZDcTlzNUt4NFlyNVhaWDF1SmtlLXZvU2pEWnp5eGRkLUFuRkZZMDZIZWRITlBzTnVNWlYxY0xKckRSMUtBV3I4aXpBazNGdERMUmZRVEJuNDdhV00?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "본머스 대 코번트리 시티 중계 – 프리미어리그 실시간 무료 생중계 | All Football",
-     "source": "懂球帝",
-     "published_at": "2026-12-19T14:28:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52ODJLZmFLX2d4SXdVN1hJY0FfanUyVVlxandvUFMtN053M0xPaF9aQUZjcmxrM1RpM2lPbkF4X1kyZFBBQS0zUEhILXFnR01E?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "축구토토 승무패 76회차 이월금 4억7723만원 안고 출항…주말 EPL·세리에A 빅매치 총출동",
-     "source": "매일경제",
-     "published_at": "2026-12-17T11:50:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KMmoyRm55ZnVwVWlrTVR2R285eTRKNnlPVElSeU5NV2k4OVNmN3U5SmhtWEVrWGJxeWJQeS1FY1ZFaHVocElFVmxKSGtMaXFCNFNF?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "프리미어리그 경기 결과 (12월 15일): 최신 스코어·일정·기록 | All Football",
-     "source": "懂球帝",
-     "published_at": "2026-12-16T01:12:34+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ydkppNjdoXzBwdFJLazRYUFRBOG5YeWtxSTlvdlNYTzUyOF9TQUtZUU1DM2F5d2Z0M2NtSXdSWGtYaWZrS2VWMlpYOTlOeERyd1E?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-19T23:20:00+09:00"
-  },
-  {
-   "rank": 7,
-   "keyword": "이영애",
-   "prev_rank": 7,
-   "rank_change": "-",
-   "traffic": "2000+",
-   "heat_score": 68,
-   "news_count": 33,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"구찌, 새 브랜드 앰버서더에 이영애 선정\" — 아시아뉴스통신 등 33건이 함께 보도됐어요.",
-   "related_naver": [
-    "이영애 효소",
-    "이영애 정호영",
-    "이영애 나무위키",
-    "이영애신랑",
-    "이영애 리즈",
-    "이영애 화장품",
-    "이영애 에스파",
-    "이영애 자녀"
-   ],
-   "related_topics": [
-    {
-     "label": "구찌",
-     "from": "news"
-    },
-    {
-     "label": "55세",
-     "from": "news"
-    },
-    {
-     "label": "선정",
-     "from": "news"
-    },
-    {
-     "label": "앰버서더",
-     "from": "news"
-    },
-    {
-     "label": "이영애 남편",
-     "from": "suggest"
-    },
-    {
-     "label": "이영애 나이",
-     "from": "suggest"
-    },
-    {
-     "label": "이영애 리즈",
-     "from": "suggest"
-    },
-    {
-     "label": "이영애 남편 전부인",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "구찌, 새 브랜드 앰버서더에 이영애 선정",
-     "source": "아시아뉴스통신",
-     "published_at": "2026-12-20T00:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Tc0swa181OHBIb3dKT2R2NGhnR3dCRGh4SnBKU3R6cWVub2puTlZJVFNtbTBJLWtZa2xFSW1nTGQyb0ZDQW5QMW5lQ2E2QmwtUGZURjFZUVI3TlNHTjNmYlFqc3Q1aW1raVQzV0NYdEl6b3Rt?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "역시 이영애, 가죽 미니스커트 각선미 '깜짝'..55세 애둘맘 맞아?",
-     "source": "SPOTV NEWS",
-     "published_at": "2026-12-19T19:40:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xdHdRdlZMdWMxemo3VVlNS2o5VTF1MUxxSjIzR3ZOZXFNWHFFM3NnMU1NZVNHQ2Z2cE5UaXNCLWlqbHNmdy1XcWV1ZnUzaG4zV1dqYnkyZ0hUZGNicnp4NXVpMGt5YU01VnZiQlB3Qng?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "55세 이영애, 가죽 미니스커트로 뽐낸 각선미…조깅 통한 관리도 주목",
-     "source": "뉴시스",
-     "published_at": "2026-12-19T19:22:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jWFV2Sk1mRVBTdEFDWWlidU8wdUd5aDFQbnFVVE12d3VqZjB6TWZLWlMxTUhTa0hTV2tVdVR4S29ncFhZYzduWFQyaFhSejhndU9LajBXdmUyRk4yU2JaTdIBeEFVX3lxTFBndmJHZ0xHMXowTXYzYlFHbHNnb0NyYjU5ZlNlQ1pxWWIzd1ZQNDd3MkZCRDhZRkcxVG9ia1kzUXFjay11eHFYMXdMNllHeU1mSXp2M0Z4MFBTc2tOM2l0ZnFYRW1PWXVGdWpmcDhFUi0tcXlZM2RQdg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "구찌, 이영애 새 브랜드 앰버서더 발탁",
-     "source": "전남일보|진일보",
-     "published_at": "2026-12-19T18:29:10+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6enVXRHlxQzV1OEg2ZnVZN0ZKU09rNTc1cjF2czdWYVNuek9WOUx1V3pPdXgyVklEYzB4eGhnTkhFdWdBakI2ZVk5V0VSdEFVanFIOXpKdGJURXBUaTMyU3VicFB0ZWtJVmVObU5QSQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "\"55세 맞아?\" 이영애, 각선미 뽐낸 근황… 구찌 앰버서더 발탁",
-     "source": "MHN스포츠",
-     "published_at": "2026-12-19T13:17:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FUHBSVWh2UG90em01T1l6T29HUUpqeEdPbkdGY0dMMTRxeWhTN3BBT1BtT29DVTNBTGRxcHFRNjhORmItYm11Vl9pTWxHVWJGeFNCTW5LOUpPc3h4XzgtcE42VQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-19T23:20:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "노리치 시티 대 울브스",
-   "prev_rank": 6,
-   "rank_change": "▼2",
-   "traffic": "1000+",
-   "heat_score": 44,
-   "news_count": 1,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"노리치, 두 명 퇴장에도 울브스에 3-1 역전승\" — 재경일보 보도로 순위에 올랐어요.",
-   "related_naver": [],
-   "related_topics": [],
-   "articles": [
-    {
-     "title": "노리치, 두 명 퇴장에도 울브스에 3-1 역전승",
-     "source": "재경일보",
-     "published_at": "2026-12-20T00:32:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1mak15bUo2Rk0zWW9FTkFDeDlnTGZIbThNYjFqNFVmMENlOE5ZdDlBZEJqTWtFaGs1Yk5USHhxb2FGWVFManVzNUVaMA?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-19T23:20:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "man city vs hull",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "500+",
-   "heat_score": 51,
-   "news_count": 15,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"홀란드가 두 골을 터뜨리며 맨시티가 헐 시티의 신성 홀란드를 완파했다.\" — Vietnam.vn 등 15건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "경기",
-     "from": "news"
-    },
-    {
-     "label": "시티",
-     "from": "news"
-    },
-    {
-     "label": "맨시티",
-     "from": "news"
-    },
-    {
-     "label": "예측",
-     "from": "news"
-    },
-    {
-     "label": "man city vs hull city",
-     "from": "suggest"
-    },
-    {
-     "label": "man city vs hull city tickets",
-     "from": "suggest"
-    },
-    {
-     "label": "man city vs hull city standings",
-     "from": "suggest"
-    },
-    {
-     "label": "man city vs hull city stats",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "홀란드가 두 골을 터뜨리며 맨시티가 헐 시티의 신성 홀란드를 완파했다.",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-20T02:41:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOXllRzNwcGNvMHRUSXJ3Zzc4TzdFV3BLa2VFaXVkaE9VTjZ4VXBtbllOOUNuVWtGUV9IZ3VDemRKQ1Fva1ZuRmtkamdUTWJJS2dMaS0ycDA2RE1DSVZNUlI3aGlMMXpIS19mT2ZVRlZTTk8xTnlMNkZLbHYxZVpiUnhObw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Manchester City 2-1 Hull City: Donnarumma gets away with blunder as Haaland equals Premier League record",
-     "source": "FotMob",
-     "published_at": "2026-12-20T02:31:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPczgxaXdjRkxPbkU5MjNmYktxclphNnQtb0FoeVVrZDl1dnFJa05oSUFoVld1czN1bkRmYXE5ejR0emMzbURuLXltOHpQMW9BUGlfYW82aUVBdVh0S0cxOS1UNWxzbDRSRWJ3N0dUVHg2aHZuLVd1bHo0STV5bDFSN3JiZ1NmeFFmdFZLcnRhc19UUERuS3J6VkF2LVFHQ0ltbU0tTXNLeFowaTBXbjZIYWdWTVZqLUxwcF9TVHA5ajhfSFhxSWF0NnNyUmRHSW5mcVNIMTMxalFTNkQyMHdfQkd2N1l1c1pu?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "실시간 축구 경기: 맨체스터 시티 vs 헐 시티: 프리미어 리그 16라운드",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-19T22:48:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY1cyTWU5S3Noa290ejc2WmJyWUhaRkVzY0NtdUlUWlBQZXdEZnI0NmdjRTB5bWJhT3BmOW44UUx0ZUdnOXlFVDlxMkR1aUd1TDlPaWpSeEhDVTU4bjVRSHpMd25oajN1NHVMMVd4dUpLbzNEbm5FZVEzQ0xUcnhXT0d6d0lMSGdvWU9N?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "맨체스터 시티 vs 헐 시티 경기 예측: 우승 경쟁의 뜨거운 관전 포인트",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-19T19:26:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRGxRODF3T0N0R0FkNURIcmV3bm1fSzhGZWloYTNsalFRa3RUX2NkZjFMSjNaTnplVnJMVVplRWVsdXZPZnBXRGlhQ2U5c3NaTlF3WjdWV25haElPNEdQMWNnQ1VPQkQtVllBejRNcVZsaUcyd0VIbVV4U09hRlRaczVGYW81TldlUzBPQ3k1cFdIZE5TdXc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "경기 프리뷰: 맨시티 vs 헐시티, 12월 19일 22시: 떠오르는 \"현상\"의 미스터리를 풀어낼 수 있을까?",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-19T15:49:16+09:00",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR3N5a2VoYzhLYWVELXhzTEJZaUdXLVRVaHFXVnN3NlFOTWRXRDF3Z3hJbnJ1ajIwUzJud3JUekdMQ3hQTFdqOVE5cElJVVUzQ3FkeFFCdWEwMmQzRHp3VnhxYkNEYXpNdTZ0TTVhQzFHZUs5UXE4d3lEdzJiUVRucFVYZXpSRnotN3FJa0tibko5R1M1UzJKSG0yWHJRWTBtQnc5QnkwY3RsaHUtcDhPS25n?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-19T23:20:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "듄: 파트 3",
-   "prev_rank": 8,
-   "rank_change": "▼2",
-   "traffic": "100+",
-   "heat_score": 53,
-   "news_count": 97,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"듄 파트 3, 신이 되어버린 인간의 비극\" — 브런치 등 97건이 함께 보도됐어요.",
-   "related_naver": [
-    "듄: 파트 3 나무위키",
-    "듄: 파트 3 개봉일",
-    "듄: 파트 3 예매",
-    "듄: 파트 3 결말",
-    "듄: 파트 3 관람객수",
-    "듄: 파트 3 러닝타임",
-    "듄: 파트 3 내용",
-    "듄: 파트 3 상영관 차이"
-   ],
-   "related_topics": [
-    {
-     "label": "개봉",
-     "from": "news"
-    },
-    {
-     "label": "둠스데이",
-     "from": "news"
-    },
-    {
-     "label": "어벤져스",
-     "from": "news"
-    },
-    {
-     "label": "파트3",
-     "from": "news"
-    },
-    {
-     "label": "듄 파트 3",
-     "from": "suggest"
-    },
-    {
-     "label": "듄 파트 3 출연진",
-     "from": "suggest"
-    },
-    {
-     "label": "듄 파트 3 평점",
-     "from": "suggest"
-    },
-    {
-     "label": "듄 파트 3 디시",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "듄 파트 3, 신이 되어버린 인간의 비극",
-     "source": "브런치",
-     "published_at": "2026-12-20T03:29:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1c3RybVF3emxTb0FmMjJSbVBUV0NaUy0ybm5vQlI0VE9kYl92SjE4UnJuZjVrMVZLNkFUdXJhOThpckxiZjZxcHJ6aXEzdw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘듄: 파트 3’ 中 시사회 취소…개봉 불투명",
-     "source": "재경일보",
-     "published_at": "2026-12-20T01:57:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ONzBvSjNoNUFJa0laZDFfVFozbG80RGhfRHNvbDBsYzVsOXBIS19aSjdUdklsLWRwaTl6RlZtb1NmVzl2SVZsX3Z2WQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'둠스데이' 20일(일) 올해 흥행 11위 진입 유력…'듄 3' 55만명 전망",
-     "source": "ER 이코노믹리뷰",
-     "published_at": "2026-12-20T00:45:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DR2I5OXJNdDI1UWIyM21KNTFIUFktQnNuN2VTUzIxMkpXaWhpa2JwSUlOb3YtQWlIc09FWGM4X2JxMWhmd21qU3pqcUI4UEpxWU5xUmdVbkJRVGZESjI5NWx0Y0xNMTRteFk0Rg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'듄: 파트 3' 첫 토요일 좌석판매율 38.4%로 시리즈 최고",
-     "source": "ER 이코노믹리뷰",
-     "published_at": "2026-12-20T00:34:12+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QR0s4Z1NhdWM4bEtpYUNYZ0VrRTU2YTFYMFowRnd3WVRTc3cxUHg0bWZnazhYSkhPcGJwNFNiTG83cGdMaU4yWWpNeV9jb2FERHozRTJiWkNyUGdTOTFlVVc0UUgtblZ5eUhxMA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "\"달라이 라마 옷에서 영감\"…말 한마디에 '듄3' 中시사회 줄취소",
-     "source": "뉴스피릿",
-     "published_at": "2026-12-20T00:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfcXJpaGRGcDNVUEpWbW81RGE3angzTWVQcTFGdWR1ZWdTbmttZFp5aDIyOTJYZGU1TGU4TUJDd1dzX2JRVjlkZ2NNbzFhUy1pVnNZdGhSZk9jQjFaTHRTa214TWhKaUNFZVdN?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-19T23:20:00+09:00"
   }
  ],
  "daily": [
@@ -861,87 +910,54 @@
    "keyword": "엄지성",
    "heat_score": 100,
    "peak_heat": 80,
-   "appearances": 4,
+   "appearances": 5,
    "best_rank": 1,
-   "total_heat": 301.0,
-   "news_count": 66,
+   "total_heat": 354.0,
+   "news_count": 65,
    "traffic": "200+",
-   "summary": "\"엄지성 시즌 6호골 폭발…스완지 1-1 무승부\" — 재경일보 등 66건이 함께 보도됐어요.",
+   "summary": "\"엄지성 시즌 6호골 폭발…스완지 1-1 무승부\" — 재경일보 등 65건이 함께 보도됐어요.",
    "related_naver": [
     "엄지성 나무위키",
     "엄지성선수",
     "엄지성 군대"
    ],
    "related_topics": [
-    "스완지",
     "5호골",
+    "스완지",
     "폭발"
    ],
    "first_seen": "2026-12-20T00:35:22+09:00",
-   "last_seen": "2026-12-20T03:38:27+09:00",
+   "last_seen": "2026-12-20T04:50:06+09:00",
    "in_realtime": true
   },
   {
    "rank": 2,
    "keyword": "이영애",
-   "heat_score": 98,
+   "heat_score": 83,
    "peak_heat": 83,
    "appearances": 4,
    "best_rank": 2,
    "total_heat": 295.0,
    "news_count": 33,
    "traffic": "2000+",
-   "summary": "\"구찌, 새 브랜드 앰버서더에 이영애 선정\" — 아시아뉴스통신 등 33건이 함께 보도됐어요.",
-   "related_naver": [
-    "이영애 효소",
-    "이영애 정호영",
-    "이영애 나무위키"
-   ],
-   "related_topics": [
-    "구찌",
-    "55세",
-    "선정"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2026-12-20T00:35:22+09:00",
    "last_seen": "2026-12-20T03:38:27+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
    "rank": 3,
-   "keyword": "듄: 파트 3",
-   "heat_score": 84,
-   "peak_heat": 73,
-   "appearances": 4,
-   "best_rank": 4,
-   "total_heat": 252.0,
-   "news_count": 97,
-   "traffic": "100+",
-   "summary": "\"듄 파트 3, 신이 되어버린 인간의 비극\" — 브런치 등 97건이 함께 보도됐어요.",
-   "related_naver": [
-    "듄: 파트 3 나무위키",
-    "듄: 파트 3 개봉일",
-    "듄: 파트 3 예매"
-   ],
-   "related_topics": [
-    "개봉",
-    "둠스데이",
-    "어벤져스"
-   ],
-   "first_seen": "2026-12-20T00:35:22+09:00",
-   "last_seen": "2026-12-20T03:38:27+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 4,
    "keyword": "남현희",
-   "heat_score": 69,
+   "heat_score": 73,
    "peak_heat": 71,
-   "appearances": 3,
+   "appearances": 4,
    "best_rank": 3,
-   "total_heat": 209.0,
-   "news_count": 40,
+   "total_heat": 258.0,
+   "news_count": 23,
    "traffic": "200+",
-   "summary": "\"전청조 악몽 3년, 남현희 웃었다···딸 공하이 우승 트로피\" — 스포츠경향 등 40건이 함께 보도됐어요.",
+   "summary": "\"전청조 악몽 3년, 남현희 웃었다···딸 공하이 우승 트로피\" — 스포츠경향 등 23건이 함께 보도됐어요.",
    "related_naver": [
     "전청조 남현희",
     "남현희 근황",
@@ -949,34 +965,93 @@
    ],
    "related_topics": [
     "전청조",
-    "악인취재기",
-    "임신"
+    "임신",
+    "악인취재기"
    ],
    "first_seen": "2026-12-20T01:50:19+09:00",
-   "last_seen": "2026-12-20T03:38:27+09:00",
+   "last_seen": "2026-12-20T04:50:06+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 4,
+   "keyword": "리버풀 대 토트넘",
+   "heat_score": 73,
+   "peak_heat": 91,
+   "appearances": 3,
+   "best_rank": 1,
+   "total_heat": 257.0,
+   "news_count": 27,
+   "traffic": "20000+",
+   "summary": "\"'이럴 수가' 토트넘 또 졌다! 솔랑키 처참한 골 결정력→매디슨 동점골에도 리…\" — MHN스포츠 등 27건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    "경기",
+    "예측",
+    "리그"
+   ],
+   "first_seen": "2026-12-20T03:05:15+09:00",
+   "last_seen": "2026-12-20T04:50:06+09:00",
    "in_realtime": true
   },
   {
    "rank": 5,
+   "keyword": "듄: 파트 3",
+   "heat_score": 71,
+   "peak_heat": 73,
+   "appearances": 4,
+   "best_rank": 4,
+   "total_heat": 252.0,
+   "news_count": 97,
+   "traffic": "100+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-20T00:35:22+09:00",
+   "last_seen": "2026-12-20T03:38:27+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 6,
+   "keyword": "레버쿠젠 대 아인트라흐트",
+   "heat_score": 62,
+   "peak_heat": 64,
+   "appearances": 4,
+   "best_rank": 1,
+   "total_heat": 219.0,
+   "news_count": 3,
+   "traffic": "200+",
+   "summary": "\"바이어 레버쿠젠 vs 아인트라흐트 프랑크푸르트 예측: 선두 자리를 노릴 기회\" — Vietnam.vn 등 3건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    "바이어",
+    "자리를",
+    "예측"
+   ],
+   "first_seen": "2026-12-20T01:50:19+09:00",
+   "last_seen": "2026-12-20T04:50:06+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 7,
    "keyword": "노리치 시티 대 울브스",
-   "heat_score": 66,
+   "heat_score": 56,
    "peak_heat": 53,
    "appearances": 4,
    "best_rank": 3,
    "total_heat": 200.0,
    "news_count": 1,
    "traffic": "1000+",
-   "summary": "\"노리치, 두 명 퇴장에도 울브스에 3-1 역전승\" — 재경일보 보도로 순위에 올랐어요.",
+   "summary": "",
    "related_naver": [],
    "related_topics": [],
    "first_seen": "2026-12-20T00:35:22+09:00",
    "last_seen": "2026-12-20T03:38:27+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
-   "rank": 6,
+   "rank": 8,
    "keyword": "맨 시티 대 헐 시티",
-   "heat_score": 65,
+   "heat_score": 55,
    "peak_heat": 72,
    "appearances": 3,
    "best_rank": 5,
@@ -991,51 +1066,9 @@
    "in_realtime": false
   },
   {
-   "rank": 7,
-   "keyword": "레버쿠젠 대 아인트라흐트",
-   "heat_score": 59,
-   "peak_heat": 64,
-   "appearances": 3,
-   "best_rank": 1,
-   "total_heat": 179.0,
-   "news_count": 3,
-   "traffic": "200+",
-   "summary": "\"바이어 레버쿠젠 vs 아인트라흐트 프랑크푸르트 예측: 선두 자리를 노릴 기회\" — Vietnam.vn 등 3건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    "바이어",
-    "자리를",
-    "예측"
-   ],
-   "first_seen": "2026-12-20T01:50:19+09:00",
-   "last_seen": "2026-12-20T03:38:27+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 8,
-   "keyword": "리버풀 대 토트넘",
-   "heat_score": 59,
-   "peak_heat": 91,
-   "appearances": 2,
-   "best_rank": 1,
-   "total_heat": 179.0,
-   "news_count": 23,
-   "traffic": "10000+",
-   "summary": "\"실시간 축구 경기: 리버풀 vs 토트넘: 프리미어 리그 16라운드\" — Vietnam.vn 등 23건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    "경기",
-    "예측",
-    "20일"
-   ],
-   "first_seen": "2026-12-20T03:05:15+09:00",
-   "last_seen": "2026-12-20T03:38:27+09:00",
-   "in_realtime": true
-  },
-  {
    "rank": 9,
    "keyword": "아우크스부르크 대 파더보른",
-   "heat_score": 49,
+   "heat_score": 42,
    "peak_heat": 56,
    "appearances": 3,
    "best_rank": 6,
@@ -1051,20 +1084,28 @@
   },
   {
    "rank": 10,
-   "keyword": "국가교육위원회",
+   "keyword": "티비",
    "heat_score": 41,
-   "peak_heat": 65,
+   "peak_heat": 79,
    "appearances": 2,
-   "best_rank": 7,
-   "total_heat": 124.0,
-   "news_count": 71,
-   "traffic": "200+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-20T00:35:22+09:00",
-   "last_seen": "2026-12-20T01:50:19+09:00",
-   "in_realtime": false
+   "best_rank": 1,
+   "total_heat": 146.0,
+   "news_count": 83,
+   "traffic": "100+",
+   "summary": "\"LG유플러스 이동형 TV 출시…무선 IPTV 시청\" — 재경일보 등 83건이 함께 보도됐어요.",
+   "related_naver": [
+    "티비편성표",
+    "티빙",
+    "삼성티비 85인치"
+   ],
+   "related_topics": [
+    "출시",
+    "LG유플러스",
+    "스탠드"
+   ],
+   "first_seen": "2026-12-20T03:38:27+09:00",
+   "last_seen": "2026-12-20T04:50:06+09:00",
+   "in_realtime": true
   }
  ],
  "yesterday": {
@@ -1073,5 +1114,5 @@
   "news_count": 1,
   "at": "2026-12-19T23:21:47+09:00"
  },
- "daily_runs": 4
+ "daily_runs": 5
 }
