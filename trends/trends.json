@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-19",
- "updated_at": "2026-12-19T23:20:34+09:00",
- "updated_at_unix": 1797690034,
+ "updated_at": "2026-12-19T23:21:47+09:00",
+ "updated_at_unix": 1797690107,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,27 +22,27 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 9,
-   "total": 290,
-   "http": 200
+   "ok": 0,
+   "total": 0,
+   "http": 503
   },
   "bing_news_rss": {
-   "ok": 1,
-   "total": 1,
+   "ok": 9,
+   "total": 89,
    "http": 200
   },
-  "news_provider_last": "google_news",
-  "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-19T23:20:34+09:00"
+  "news_provider_last": "bing_news",
+  "news_provider": "Bing News",
+  "fetched_at": "2026-12-19T23:21:47+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "เบรนต์ฟอร์ด พบ นิวคาสเซิล",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "100+",
-   "heat_score": 61,
+   "heat_score": 65,
    "news_count": 1,
    "news_new_1h": 0,
    "news_provider": "Bing News",
@@ -63,14 +63,14 @@
   {
    "rank": 2,
    "keyword": "원빈",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 77,
-   "news_count": 8,
+   "heat_score": 93,
+   "news_count": 12,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"원빈, 16년째 작품 활동 없는 이유가 혹시?…\"145억 청담동 건물 3배 뛰…\" — 엑스포츠뉴스 등 8건이 함께 보도됐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"'16년째 연기 안 한 이유' 원빈, 청담 빌딩 시세차익만 287억\" — indinews 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "원빈 라이즈",
     "원빈 이나영",
@@ -83,19 +83,19 @@
    ],
    "related_topics": [
     {
+     "label": "16년째",
+     "from": "news"
+    },
+    {
      "label": "이나영",
      "from": "news"
     },
     {
-     "label": "8년",
+     "label": "빌딩",
      "from": "news"
     },
     {
-     "label": "청담동",
-     "from": "news"
-    },
-    {
-     "label": "시세",
+     "label": "3배",
      "from": "news"
     },
     {
@@ -117,39 +117,39 @@
    ],
    "articles": [
     {
-     "title": "원빈, 16년째 작품 활동 없는 이유가 혹시?…\"145억 청담동 건물 3배 뛰었다\"",
-     "source": "엑스포츠뉴스",
-     "published_at": "2026-12-19T15:41:10+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81VFc0d0pzOUF2ZC13azBkQzdNUmZuaUhBSkd6bDB6TnRhNHJiRkd6RTJ0NG5BbkhrdlFhV3N2RnJfT0FVMnlWOGotWDBLT2lQb0hhWQ?oc=5",
-     "provider": "google_news"
+     "title": "'16년째 연기 안 한 이유' 원빈, 청담 빌딩 시세차익만 287억",
+     "source": "indinews",
+     "published_at": "2026-12-19T14:42:00+09:00",
+     "url": "https://www.indinews.co.kr/news/articleView.html?idxno=14028",
+     "provider": "bing_news"
+    },
+    {
+     "title": "‘이나영♥’ 원빈, 작품 활동 뜸해도 재산은 불었다..145억 청담동 빌딩 432억 됐다",
+     "source": "스포츠조선",
+     "published_at": "2026-12-19T14:24:00+09:00",
+     "url": "https://www.sportschosun.com/entertainment/2026-12-19/202612190100111170008546",
+     "provider": "bing_news"
+    },
+    {
+     "title": "최산의 'BAD'→미나미의 '백화요란', 올해의 킬링파트 주인공은?",
+     "source": "financialpost",
+     "published_at": "2026-12-19T13:10:00+09:00",
+     "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307751",
+     "provider": "bing_news"
     },
     {
      "title": "'이나영♥' 원빈 '16년 공백' 미스터리 풀렸다..\"8년 사이 3배 시세 차익\" [Oh!쎈 이슈]",
-     "source": "Chosunbiz",
-     "published_at": "2026-12-19T10:05:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNTcwTXM3cDVRQjgzaU14c2Jwajl2dlAyMGlYeGQxVU1fNXV0VU1LeTY0U0lDY21oVFhnc3JZWlZRcHlYSGdkSmkwT3pPS25xVnRSUjBVX0pJOXRERVd0Y3dLWGpnVWFOdWJoRDNtRWtRLVg1OVViRnoxNDBLTjVkVUQxcHFHV0g5QklNeWFzenZDUTjSAacBQVVfeXFMUHg5NXVaWGlfWnVfOTZqcVJRRlF6SFB0THRJS1V1UjhUMGRVTmZYZm54TDhSR0REYzVnWUx2UXNmQWJHdERHMm5SNV95SF9HcEZ2SzJ5cWdNNjZHLS1kbUVKR1BVeDhmSi11WUNMMlQ2R0R1LWo0QlhLLTNDRFlJc04xenBxdm9ZcWRzMURfdFg4el94d0U1SmJaa2YzOE1feHZFU1Rtblk?oc=5",
-     "provider": "google_news"
+     "source": "조선비즈",
+     "published_at": "2026-12-19T11:07:00+09:00",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/19/HAZTMMJXGUZDMMZTMQ4TCZBUGI/",
+     "provider": "bing_news"
     },
     {
-     "title": "'이나영♥' 원빈 '16년 공백' 미스터리 풀렸다..\"8년 사이 3배 시세 차익\" [Oh!쎈 이슈]",
-     "source": "Chosunbiz",
-     "published_at": "2026-12-19T10:05:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeDk1dVpYaV9adV85NmpxUlFGUXpIUHRMdElLVXVSOFQwZFVOZlhmbnhMOFJHRERjNWdZTHZRc2ZBYkd0REcyblI1X3lIX0dwRnZLMnlxZ002NkctLWRtRUpHUFV4OGZKLXVZQ0wyVDZHRHUtajRCWEstM0NEWUlzTjF6cHF2b1lxZHMxRF90WDh6X3h3RTVKYlprZjM4TV94dkVTVG1uWdIBpwFBVV95cUxQeDk1dVpYaV9adV85NmpxUlFGUXpIUHRMdElLVXVSOFQwZFVOZlhmbnhMOFJHRERjNWdZTHZRc2ZBYkd0REcyblI1X3lIX0dwRnZLMnlxZ002NkctLWRtRUpHUFV4OGZKLXVZQ0wyVDZHRHUtajRCWEstM0NEWUlzTjF6cHF2b1lxZHMxRF90WDh6X3h3RTVKYlprZjM4TV94dkVTVG1uWQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "원빈·이나영 부부, 청담동 빌딩 8년 만에 287억 시세 차익 추산",
-     "source": "일간스포츠",
-     "published_at": "2026-12-18T19:17:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xWHJMWjFTVlRGMmlHTGZOZUpqVjItc1ViOVVZMFZzRUVxbkZxcE1vMnAwbURmQkZLeWRPRnhtWFdzNnA4UkxKYWl1Zk9MOUtMVHlfOGc4MmJIcEE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "\"원빈♥이나영, 청담동 건물 145억→432억 시세차익 대박\" 비하인드[스타이슈]",
-     "source": "스타뉴스",
-     "published_at": "2026-12-18T17:32:31+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwS1J5a05CZk4xLXVXeHc3Vy1sWTB0dUZmSUl3dGpDQ3pEYmlMVzluZlE2d1VjaTNTblE4dDJqaUtqOWFDOHlPV0VZT2pmci14T040V2QwU2UzVzJKVHVXUnJkdUMzcnVHM1JVNGp3eExpdzQ?oc=5",
-     "provider": "google_news"
+     "title": "보이그룹 개인 브랜드평판, 방탄소년단 지민 1위…갓세븐 진영·에이티즈 우영 뒤이어",
+     "source": "지피코리아",
+     "published_at": "2026-12-19T09:10:00+09:00",
+     "url": "https://www.gpkorea.com/news/articleView.html?idxno=149798",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-19T22:00:00+09:00"
@@ -157,14 +157,14 @@
   {
    "rank": 3,
    "keyword": "그랜드 테프트 오토 vi",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 83,
-   "news_count": 32,
+   "heat_score": 89,
+   "news_count": 11,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"issue｜AI가 뚫은 GTA VI…게임산업의 저작권 방어선 흔들\" — OBC 뉴스 등 32건이 함께 보도됐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"[해외 캠페인] \"GTA 6 주인공 피규어로 만난다\"···락스타·사이드쇼 공식…\" — campaigninsight 등 11건이 함께 보도됐어요.",
    "related_naver": [
     "그랜드 테프트 오토 VI"
    ],
@@ -174,15 +174,15 @@
      "from": "news"
     },
     {
-     "label": "Grand",
+     "label": "게임",
      "from": "news"
     },
     {
-     "label": "Theft",
+     "label": "해외",
      "from": "news"
     },
     {
-     "label": "Auto",
+     "label": "삼성",
      "from": "news"
     },
     {
@@ -204,39 +204,39 @@
    ],
    "articles": [
     {
-     "title": "issue｜AI가 뚫은 GTA VI…게임산업의 저작권 방어선 흔들",
-     "source": "OBC 뉴스",
-     "published_at": "2026-12-19T21:25:59+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ONFhqLS05bmtZaldMc1FZUER2N3BJVUwwSEZwSXRYMWlrNWNEaWstYnJlZkI3b1FFNlowT1hsdjZrRG1ZLS00c05xWWNGT1F1SjFOaXpJQWVNUWhGNlp6ODNqM09KRzNqUHc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "네트워크 테스트 결과 GTA 6에서 Ryzen 7 5800X3D는 60 FPS, Ryzen 5 5500은 12 FPS를 기록했습니다.",
-     "source": "GameGPU",
-     "published_at": "2026-12-19T14:27:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaFlIY3JFbVMwcDZDcGhOQVF0RUV5WkxDX05DRkg0SnJFelRsNm04NXFZUE1pUlg3Z1pHUXF1aW9pTHRMRTFtQnM4Z3h6X2hNbmNRd3RTSFdUb3dRbkZfdU9XdU9BR0RHVTRhZmdpRERGakc4ZDhIVUFaT0xPQUxOalNPY3VrRS1Rdkgxem5ncTlnTkhHZWtXaDBNWl95YTBTT2F1RUVIdDF1U2pEZm96aHBR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "삼성 TV에서 GTA VI 클라우드로 즐기기, 엑스박스 앱",
-     "source": "디지털포커스",
-     "published_at": "2026-12-19T08:44:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tQ3l1MVBqaUxVcW5YUXVSYmVfZ3U3RnpyYWVYQkFpRlZYLXRTMGE4M3gtdk5XQnFhdWFHd0dBLVN2S0tneDdDZzVVTk9EN2ozNjMxcVhIYkRJTnMydG9uMXhWLVFBTXNGU2lRQ19hTno?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "[해외 캠페인] \"GTA 6 주인공 피규어로 만난다\"···락스타·사이드쇼 공식 협업",
-     "source": "캠페인 인사이트",
-     "published_at": "2026-12-19T07:50:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZcUF1dF9BWXYzdXMyMUpxZS03RUZWT093NGdYZ2o1LWIxV01kVlZEUG96MjRMSFVmVHFSY2JfRVJOSkhqZUtGNzc3TnZ4eFlBR2ppTXZLWExrVnpFNUNrY1ZoMlVTTDR3enNDYTF0LUI0NjFs?oc=5",
-     "provider": "google_news"
+     "source": "campaigninsight",
+     "published_at": "2026-12-19T08:50:00+09:00",
+     "url": "https://www.campaigninsight.co.kr/news/articleView.html?idxno=7987",
+     "provider": "bing_news"
     },
     {
-     "title": "Radeon RX 9070 XT FSR 4 및 레이 트레이싱을 적용하여 Grand Theft Auto VI에서 91 FPS까지 오버클럭했습니다.",
-     "source": "GameGPU",
-     "published_at": "2026-12-19T06:43:29+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNmluNnpfRWdkZ2xTU3lqN3JhWVRnRHJpckNzeDVTMDNzZ0t4YzZwNEhQZVVkNlRoVktCNlduaF9SZGtQRGdKV1ZXNjFUemU0RkFIa2lOelcyYWlNSlFuLXFFLUFkV3RTVy1iTnU0ZHNuMXF0VTdqUEFPOU1QYVNZT0xtLXNxRGZTREp1Tk5yZmhmT19nbVdJbGkwMFRPeWk4ZmtFSERTeTFZOXdhWGhHVFNZN1hMdXdJRUZBekk1V3E?oc=5",
-     "provider": "google_news"
+     "title": "조명 5개에 심도 조절까지…'GTA 6' 속 사진관 '포토 스튜디오' 눈길",
+     "source": "디지털투데이",
+     "published_at": "2026-12-18T20:40:00+09:00",
+     "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723772",
+     "provider": "bing_news"
+    },
+    {
+     "title": "삼성전자, 삼성 게이밍 허브서 ‘그랜드 테프트 오토 VI’ 제공",
+     "source": "글로벌뉴스통신GNA",
+     "published_at": "2026-12-18T13:27:00+09:00",
+     "url": "https://www.globalnewsagency.kr/news/articleView.html?idxno=511965",
+     "provider": "bing_news"
+    },
+    {
+     "title": "'매출 5조 신화' GTA6, 이제 삼성 TV에서",
+     "source": "financialpost",
+     "published_at": "2026-12-18T11:11:00+09:00",
+     "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307571",
+     "provider": "bing_news"
+    },
+    {
+     "title": "'그랜드 테프트 오토 6' 게임 내 WAiNK 앱, 실제 자동차 스캔 웹사이트로 구현되다",
+     "source": "하입비스트",
+     "published_at": "2026-12-17T01:00:00+09:00",
+     "url": "https://hypebeast.kr/2026/12/grand-theft-auto-6-in-game-waink-app-comes-to-life-with-new-car-scanning-website",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-19T21:50:00+09:00"
@@ -244,14 +244,14 @@
   {
    "rank": 4,
    "keyword": "리사",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 81,
-   "news_count": 39,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"블랙핑크 리사 페라리 3대 보유…한국·미국·태국 집 공개\" — 재경일보 등 39건이 함께 보도됐어요.",
+   "heat_score": 86,
+   "news_count": 11,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"블랙핑크 리사, 재력도 월드클래스…美·韓·태국에 집, 페라리만 3대 (비서진)\" — 스포츠경향 등 11건이 함께 보도됐어요.",
    "related_naver": [
     "블랙핑크 리사",
     "리사수",
@@ -264,19 +264,19 @@
    ],
    "related_topics": [
     {
+     "label": "3대",
+     "from": "news"
+    },
+    {
      "label": "블랙핑크",
      "from": "news"
     },
     {
-     "label": "법적",
+     "label": "페라리만",
      "from": "news"
     },
     {
-     "label": "대응",
-     "from": "news"
-    },
-    {
-     "label": "가족",
+     "label": "이서진도",
      "from": "news"
     },
     {
@@ -298,39 +298,39 @@
    ],
    "articles": [
     {
-     "title": "블랙핑크 리사 페라리 3대 보유…한국·미국·태국 집 공개",
-     "source": "재경일보",
-     "published_at": "2026-12-19T22:51:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9RVmZPMm9DLWw3ZE1MaXVFNGczUERFdzl0SEpOSkRiUFI2OWlIQzk4US1lWGU0VFZDeUFlUGhIS19OYWNNNWlHVGx1Zw?oc=5",
-     "provider": "google_news"
+     "title": "블랙핑크 리사, 재력도 월드클래스…美·韓·태국에 집, 페라리만 3대 (비서진)",
+     "source": "스포츠경향",
+     "published_at": "2026-12-19T11:09:00+09:00",
+     "url": "https://sports.khan.co.kr/article/202612191009003/",
+     "provider": "bing_news"
     },
     {
-     "title": "장윤주 딸 리사, 피는 못 속여 \"명품 브랜드 컬렉션 구상\"('윤주르')",
-     "source": "Chosunbiz",
-     "published_at": "2026-12-19T22:35:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeV9BZ2cteXNYcUVaS3VnRUdTcjJXWlIwOUJBeTM4TnRiVEp2eXVpY0d5S3dPUTJKQlNnZFJZQkFGSklxNnVFS2FqRGRfbU9CVnh1UXhxT0JoTU1BQTZDQkZXdXNhckIwR3NMakdrN2EySnFoUkRfeUtYaUx4dzFGVkNhbm5kcWdZTGRIbFlxTE5QVHPSAacBQVVfeXFMUF9wVGNlYm10QjNMNjRqUXBpZVhWVDNZTkJqS2lnZ0JZSmVJQmxoeVVfSVJ6Tlk2YlNxREVsN0c1M0p0RlQ5T1dnYWRvQjJkMjAyMGZKUWJWOXA0ejVJZW9oYnhyNnduLTFXQmgteEdlU0phSm53MUdOZU5uOF9LU0JZSkY4cG9NTmp6VHpCV01UMkpnQTM5M1FQLVZZOWtROXE2U211M0U?oc=5",
-     "provider": "google_news"
+     "title": "트럼프 \"리사 쿡 연준 이사, 무능하고 부정직…해임하고 싶어\"",
+     "source": "머니투데이",
+     "published_at": "2026-12-19T10:15:00+09:00",
+     "url": "https://www.mt.co.kr/world/2026/12/19/2026121908351527703",
+     "provider": "bing_news"
     },
     {
-     "title": "[저녁 뉴스브리핑] 트럼프, 리사 쿡 해임 의사 재확인 外",
-     "source": "토큰포스트",
-     "published_at": "2026-12-19T16:02:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBaOXY2UkF0ejViU1BJSkVYU0FDMERsdURUVzdPWmZ3Q0xwckFWOXU3ZmxZMUJpd2lSRHRicTZfbWFHM2VDUW5uTXlucFJ2Rkk4SmhDWlAwUGnSAV5BVV95cUxOMVYzLURkV1JGYVFpZkRRVmh6QnEtNU83XzNRWHctRE1icUh1MGJoYno3Z3M3dWpvdllaMkphLXhsVDZKbUtuLTJoOEJqQkw5QVQtZVJ1Qk8wZkptZll3?oc=5",
-     "provider": "google_news"
+     "title": "블랙핑크 리사 \"한국·미국·태국에 집, 페라리만 3대\"…이서진도 감탄",
+     "source": "머니투데이",
+     "published_at": "2026-12-19T10:06:00+09:00",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/19/2026121908242757189",
+     "provider": "bing_news"
     },
     {
-     "title": "블랙핑크 리사, 이서진도 놀란 재력…“韓·美·泰 자가 보유, 페라리만 3대” (비서진)",
-     "source": "일간스포츠",
-     "published_at": "2026-12-19T13:17:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4dFByaDh3VUxyRzF3eU92aWh1bUpXc0lVV1lJa1hleGxfTUYzd1ZpX0dGa0ViSHhxSV9BQmxiMDA4a1BDcEtTeWNkNFFHYjd1X0E3dW1tNm5maE0?oc=5",
-     "provider": "google_news"
+     "title": "블랙핑크 리사, 페라리만 3대 \"韓 2대·美 1대 보유\"",
+     "source": "뉴시스",
+     "published_at": "2026-12-19T09:57:00+09:00",
+     "url": "https://www.newsis.com/view/NISX20261219_0003915850",
+     "provider": "bing_news"
     },
     {
-     "title": "트럼프 “리사 쿡 해임 원한다”…해싯 조사 보고서 준비",
-     "source": "토큰포스트",
-     "published_at": "2026-12-19T12:58:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81aC11SG1UMW1kM3hPbnRxcU9JVEw5bkZiczZReFlDXzNTaGRpaF9PQ0hfUFlBMU0wZTRNajJYbXpjSWpSbVhpTDVlcTZKajhNclI2dzdSQU7SAV5BVV95cUxQMTRlVkFORmxfRzRVUmlQWXYwUDlCMjgwMzZndmhKTGI1ZXFjOVZMa3pQYnBZZGxPcG1odHUyOGxFZ09RdUVFdVNUb1BmQW9xOWNxUGg5c1U1UnB0QnZR?oc=5",
-     "provider": "google_news"
+     "title": "'비서진' 블랙핑크 리사 등장…이서진도 놀란 재력 \"집 3채, 외제차도 3대\"",
+     "source": "tenasia.co.kr",
+     "published_at": "2026-12-19T09:00:00+09:00",
+     "url": "https://www.tenasia.co.kr/article/2026121897054",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-19T21:40:00+09:00"
@@ -338,14 +338,14 @@
   {
    "rank": 5,
    "keyword": "테니스",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 83,
-   "news_count": 83,
+   "heat_score": 84,
+   "news_count": 12,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"즈베레프 '생애 첫 연말 1위'·시너 '4년 연속 인기상'… 2026 ATP…\" — 테니스코리아 등 83건이 함께 보도됐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"\"여자는 주방에\" 조롱에 3대 0으로 답했다… '여성 승리' 위해 뛴 테니스…\" — 한국일보 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "테니스팔찌",
     "테니스 라켓",
@@ -362,15 +362,15 @@
      "from": "news"
     },
     {
-     "label": "공개",
+     "label": "윌리엄스",
      "from": "news"
     },
     {
-     "label": "아이유",
+     "label": "전설",
      "from": "news"
     },
     {
-     "label": "티저",
+     "label": "1위",
      "from": "news"
     },
     {
@@ -386,45 +386,45 @@
      "from": "suggest"
     },
     {
-     "label": "테니스메트로",
+     "label": "테니스공",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "즈베레프 '생애 첫 연말 1위'·시너 '4년 연속 인기상'… 2026 ATP 어워즈 수상자 발표",
-     "source": "테니스코리아",
-     "published_at": "2026-12-19T20:03:37+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kY3YteExteGhScUd6aHhyWWpqczdIUmIwRjQ1M1AzSWpQXy0xMnJQMFFLSnRnVWhMcXpteEpib0xNSFV0clJZSnZJT0Z6Vk1PWHFGZkwxZHpYN0dpc0c4UnktRHlRenJCZHc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "엘레나 리바키나가 첫 WTA 상을 수상했습니다.",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-19T18:45:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kUF9WYlpMNTIweEhSZFRXMEhraVBHTFlfMG83T1JuZFFfS3FhUVlKQUJtV1UwRFJOTjlFOHF2QjRfR0kwTXpWTnpCbzduUnpNS3pncDVwYmVQX1dha1hQazZNMTI0NVROVEJROTFldVVfMksxNUE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "군산시 공공 실내테니스장 전무…시민 수요 반영한 조성 시급",
-     "source": "전민일보",
-     "published_at": "2026-12-19T15:00:15+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGSHNrRXZiOHN1ZU9YdWFHaHJZaFUwbXBJbXBVaWJqc05pQXRXNHljM1c4UWFxR0VNOHdmZzZLUENCeUlwaTUxSmFBdjRRZTliT1ZDZ01mYS1rVWd3UmltakJYVTg1QQ?oc=5",
-     "provider": "google_news"
+     "title": "\"여자는 주방에\" 조롱에 3대 0으로 답했다… '여성 승리' 위해 뛴 테니스 전설",
+     "source": "한국일보",
+     "published_at": "2026-12-19T05:30:00+09:00",
+     "url": "https://www.hankookilbo.com/news/article/A2026121617500005259",
+     "provider": "bing_news"
     },
     {
      "title": "'승부조작' 테니스 선수에 18년 자격 정지…2043년까지 대회 관람도 불",
-     "source": "이데일리",
-     "published_at": "2026-12-19T12:49:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNXzQtanZvMmVQTXpiQno1V2xsNUExMU5kT1ZzVnMzY3F3a1lsRUQ4XzJJZjY0azFaZGl4VGxhTU5pUWdrVmVrd0tDLWtsQUtuSlVLTWUxb1U4QjNwblFhWTE4eUc4eFRNRVlkTWQwOWtFVUQ3cXg5RjhHSGhNYTdpdQ?oc=5",
-     "provider": "google_news"
+     "source": "이데일리 on MSN",
+     "published_at": "2026-12-19T04:49:06+09:00",
+     "url": "https://www.msn.com/ko-kr/news/other/%EC%8A%B9%EB%B6%80%EC%A1%B0%EC%9E%91-%ED%85%8C%EB%8B%88%EC%8A%A4-%EC%84%A0%EC%88%98%EC%97%90-18%EB%85%84-%EC%9E%90%EA%B2%A9-%EC%A0%95%EC%A7%80-2043%EB%85%84%EA%B9%8C%EC%A7%80-%EB%8C%80%ED%9A%8C-%EA%B4%80%EB%9E%8C%EB%8F%84-%EB%B6%88/ar-AA2jUAgB",
+     "provider": "bing_news"
     },
     {
-     "title": "아이유, 릴스로 주고받는 설렘…‘릴스 테니스’ 티저 공개",
-     "source": "미디어펜",
-     "published_at": "2026-12-19T10:46:14+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WTzFUc1psUENpeGxyejNrUGpsNnJBdkxBaUtiQnFPZXdUV2dqTHNxZTlkMGh4SXRMbEJKWGVBcVFWSHNLbGNEaXBEbkVjbUJNeXpMZdIBWEFVX3lxTE9xd1EwakRfdHFLTHhxVDdPWF95bHo2QUhzeEtUSm9QdDNzZmdMV0R5eGZkdDdJRmdWMHhqUElkUjVPTDZpcHRYWU5MTWJoYVdTVms2ODFpLVI?oc=5",
-     "provider": "google_news"
+     "title": "아이유, '유애나'와 채팅 랠리…'릴스 테니스' 티저 공개",
+     "source": "nc",
+     "published_at": "2026-12-18T23:49:00+09:00",
+     "url": "https://www.nc.press/news/articleView.html?idxno=633621",
+     "provider": "bing_news"
+    },
+    {
+     "title": "정병용 하남시의회 의장, 생활체육 동호인 불편 살펴… 테니스·탁구·배드민턴협회와 개선 방안 논의",
+     "source": "twig24",
+     "published_at": "2026-12-18T19:45:00+09:00",
+     "url": "https://www.twig24.com/news/2026/12/18/20261218500326",
+     "provider": "bing_news"
+    },
+    {
+     "title": "세계 1위 신유빈-임종훈, 탁구 종합선수권 출격…23일 개막",
+     "source": "뉴시스",
+     "published_at": "2026-12-18T18:17:00+09:00",
+     "url": "https://www.newsis.com/view/NISX20261218_0003915425",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-19T21:40:00+09:00"
@@ -432,14 +432,14 @@
   {
    "rank": 6,
    "keyword": "한고은",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 64,
-   "news_count": 16,
+   "heat_score": 76,
+   "news_count": 12,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"한고은 남편, 구운계란 200개 머리에 이고 촬영장 등장\" — 동아일보 등 16건이 함께 보도됐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"“3kg은 그냥 빠진다” 한고은 먹은 도시락… 메뉴 봤더니?\" — 헬스조선 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "한고은 나무위키",
     "한고은 신영수",
@@ -456,15 +456,15 @@
      "from": "news"
     },
     {
-     "label": "가족관계증명서",
-     "from": "news"
-    },
-    {
      "label": "도시락",
      "from": "news"
     },
     {
      "label": "외조",
+     "from": "news"
+    },
+    {
+     "label": "6개월째",
      "from": "news"
     },
     {
@@ -486,39 +486,39 @@
    ],
    "articles": [
     {
-     "title": "한고은 남편, 구운계란 200개 머리에 이고 촬영장 등장",
-     "source": "동아일보",
-     "published_at": "2026-12-19T00:04:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFWVgxY2RKZTRRemQ1YjhkWTBES3lXNUo4MTZCdTQ3dkRsbEFnOUYtWnBPbjd1N3Zvd0ZpVHRIcm96YkJBYmhCNGRLMnA3Y1R5Zy02MS1oaTdmM05fQTIxU2ZzUlZoNWpZN1AzRjgyUG5NZk5CTUHSAWZBVV95cUxOemppMXQtRndseXJQcEVjcmlZRnNqanNfN2YxWlZKRWZTMmxPdXhhTlRXS09ZNkN5c3pvdTJjdm1RalEwN2gyQ25aMlNtcE9rWEtOT0FSRE9KQVFjTW9CWHdvZ0oyNmc?oc=5",
-     "provider": "google_news"
+     "title": "“3kg은 그냥 빠진다” 한고은 먹은 도시락… 메뉴 봤더니?",
+     "source": "헬스조선",
+     "published_at": "2026-12-19T09:00:00+09:00",
+     "url": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801942.html",
+     "provider": "bing_news"
     },
     {
-     "title": "‘가족관계증명서’ 차도진 등장…“내 첫사랑 누나” 정기석, 아내 얘기엔 말 돌렸다",
-     "source": "위키트리",
-     "published_at": "2026-12-18T23:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vOWw5blRQOEpyR05YU05sMmg3QVdVUm1JZXJSZ19sY3dHd0ZHcnBjbDVmMy01ajREWnZ4Yk4xb0QxNkFIWUkxLUp6ZzNwSldZdko4Y1FR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "한고은 남편 도시락 외조 화제...4시간 구운 달걀 200알까지",
-     "source": "내외일보",
-     "published_at": "2026-12-18T19:59:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tU2ltRUlPMm1YSEgxMlY5VW1hbFRFUDJwZEZkalc0UmJYTDNFM3pwYWNwSlFuN2N5TmFfS3J3aWdwNVYyUkd3U09sSmxkZUJWTGMtSk5RZjdqdWYxQnoxWG9ZVE5RM09KNDJWbmJ4aw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "한고은 남편, 구운계란 200개 머리에 이고 촬영장 등장",
+     "title": "한고은 6개월째 먹는 '-3㎏' 식단…오이·파프리카의 다이어트 효과는",
      "source": "뉴시스",
-     "published_at": "2026-12-18T18:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mRE9LX2YwdjFKeElkck9sbWc2WWRjUGd4dk91MENaa1FTaTVOdE9DWllvRE9odzJ1MVY2NXVpRWtid3Z6aUd3RHhyVENERWEtU3RhSm11eWxWRUZ4U2hwb1B3?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-19T05:49:00+09:00",
+     "url": "https://www.newsis.com/view/NISX20261219_0003916005",
+     "provider": "bing_news"
     },
     {
-     "title": "한고은, ♥남편 특급 외조…새벽 도시락 6개월째에 ‘구운 달걀 200알’ 새참까지",
-     "source": "스포츠서울",
-     "published_at": "2026-12-18T14:49:24+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ieXM3NTRlR2R1dDdnRXh6bmp4Q09FTHl2SUJvcndqX20yQkxVQTVKMmdtazRuUjlkRHpoLXJUS3VHSG5mRHB5YTRNZVFhdGdPYmkxZEhzYXk?oc=5",
-     "provider": "google_news"
+     "title": "한고은, '7년째 무직' 남편의 역대급 외조..계란 200개 배달 조공에 ♥입맞춤 [고은언니]",
+     "source": "스포탈코리아",
+     "published_at": "2026-12-18T21:32:00+09:00",
+     "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553797886",
+     "provider": "bing_news"
+    },
+    {
+     "title": "한고은 남편, 구운계란 200개 머리에 이고 촬영장 등장",
+     "source": "파이낸셜뉴스",
+     "published_at": "2026-12-18T19:00:00+09:00",
+     "url": "https://www.fnnews.com/news/202612181800400601",
+     "provider": "bing_news"
+    },
+    {
+     "title": "한고은, ♥신영수 6개월째 특급 외조... \"남편 도시락 질리지 않아\"",
+     "source": "인사이트",
+     "published_at": "2026-12-18T18:25:00+09:00",
+     "url": "https://www.insight.co.kr/news/586749",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-19T21:30:00+09:00"
@@ -526,28 +526,16 @@
   {
    "rank": 7,
    "keyword": "스완지 시티 대 프레스턴 노스 엔드",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 55,
-   "news_count": 2,
+   "heat_score": 48,
+   "news_count": 0,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"스완지 시티 대 프레스턴 노스 엔드 경기 예측·스코어 예측·승리 확률 | 챔피…\" — 懂球帝 등 2건이 함께 보도됐어요.",
+   "news_provider": "",
+   "summary": "아직 잡힌 기사가 없어요. 검색량 500+으로 TOP 10에 올랐어요.",
    "related_naver": [],
    "related_topics": [
-    {
-     "label": "챔피언십",
-     "from": "news"
-    },
-    {
-     "label": "경기",
-     "from": "news"
-    },
-    {
-     "label": "예측",
-     "from": "news"
-    },
     {
      "label": "스완지 시티 대 프레스턴 노스 엔드 fc 라인업",
      "from": "suggest"
@@ -569,51 +557,36 @@
      "from": "suggest"
     }
    ],
-   "articles": [
-    {
-     "title": "스완지 시티 대 프레스턴 노스 엔드 경기 예측·스코어 예측·승리 확률 | 챔피언십",
-     "source": "懂球帝",
-     "published_at": "2026-12-14T05:35:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IWGNqMVNWc3dWbV8tb1ZDSjluZGRYcExjaGxQSUtlQVJCeHdIczgyVXVzalJfNkJoRzFwemlsUVlXekxjaVJ5eW8za3p4R1dLckFLeEhVUlRMdw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "스완지 시티 대 프레스턴 노스 엔드 순위·통계·라인업 (12월 19일): 승률 61%/23%/16% 경기 전 분석 및 해설 | 챔피언십",
-     "source": "懂球帝",
-     "published_at": "2026-12-14T00:14:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hWEFlVHhaaWxnNjJ0UGNXZkR6ZnhpSG5zdmF6bmZEdWVrLVJXYjc5R2Z5M1V3X0JNMUdBdTdhWWlZN2d0a3ZqQlcwRi14a1U4amszVGV3?oc=5",
-     "provider": "google_news"
-    }
-   ],
+   "articles": [],
    "pub_at": "2026-12-19T21:20:00+09:00"
   },
   {
    "rank": 8,
    "keyword": "brentford vs newcastle",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 63,
-   "news_count": 15,
+   "heat_score": 75,
+   "news_count": 12,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"프리미어 리그 브렌트포드 대 뉴캐슬 경기 예측\" — Laodong.vn 등 15건이 함께 보도됐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"Manchester City vs Hull - Premier League: E…\" — Daily Mail 등 12건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
-     "label": "브렌트포드",
+     "label": "Premier",
      "from": "news"
     },
     {
-     "label": "뉴캐슬",
+     "label": "League",
      "from": "news"
     },
     {
-     "label": "예측",
+     "label": "predictions",
      "from": "news"
     },
     {
-     "label": "K리그",
+     "label": "updates",
      "from": "news"
     },
     {
@@ -635,39 +608,39 @@
    ],
    "articles": [
     {
-     "title": "프리미어 리그 브렌트포드 대 뉴캐슬 경기 예측",
-     "source": "Laodong.vn",
-     "published_at": "2026-12-19T18:26:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeFBBSUQ2Q0dsMkJOWXk4OTc2WG1NRnRVVlhpN0RyTkdFOTRiQ29CU3p3eDFDU2pzODBEc3lOOVhaNU43RHVMUXpITXloWXg5ZEQtWklJdlk4eC02YThoSTMzX2piUXRrVEtXZkdHOEhwY05DNjBaQ01Tc2ktNUdlakQ1NWxSbDEzb0pBZzU4Q2pPdl82aW9HSGg2ZlNiYWs5dTA0WjF6clRVZw?oc=5",
-     "provider": "google_news"
+     "title": "Manchester City vs Hull - Premier League: Enzo Maresca's side look to close the gap to Arsenal at the top as Newcastle lead Brentford 4-1, plus updates from all other 3pm games",
+     "source": "Daily Mail",
+     "published_at": "2026-12-19T15:06:00+09:00",
+     "url": "https://www.dailymail.com/sport/football/article-16379433/Manchester-City-vs-Hull-Premier-League-LIVE.html",
+     "provider": "bing_news"
     },
     {
-     "title": "브렌트포드 대 뉴캐슬 예측: 좋은 컨디션을 유지하고 있는 두 팀의 맞대결.",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-19T17:46:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOelpPUXdsdTdFMkJ1Y201R0l0N0J1NHZxRDRUazZKM2NXRnJzcmsyY1g0Q0FNWjgtSnZ2dy1rWk9Vc0sxdDlCRkpzaW9uOXQ2OFFLZFV1cTkyOVBIaTdyM3h3UElDRDAxbGZMMFJkUXo1S0lycHJTYkVldjJ4aGFMcUEwSTJHNlNkMDVHN01UQmRKdmZx?oc=5",
-     "provider": "google_news"
+     "title": "Brentford x Newcastle",
+     "source": "playmakerstats.com on MSN",
+     "published_at": "2026-12-19T14:43:02+09:00",
+     "url": "https://www.msn.com/en-gb/sport/football/brentford-x-newcastle-highlights-summary-and-match-report/ar-AA2jVH6H",
+     "provider": "bing_news"
     },
     {
-     "title": "브렌트포드 대 뉴캐슬 경기 프리뷰 및 예측: 예측 불가능한 대결.",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-19T16:48:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUFJCbVIwRUJZeUFUZHk4di1HVExPR25wSlRjTnI1Nk5MMWktU1ZwY2pSa05UZDk2ZGxJZ1JPcTh2bHNpbG9pcUxnUkVlbmJjRWpuMnZCdHk0eWtHa0Y5bTdfT01wenBvVXFjdlFmdUpoWndWZEZxbmdFbEM2dVQ4ZTY3WV9ZeUNXUUliZWM2Q1prYXZGVzFhWmZWSjdPUQ?oc=5",
-     "provider": "google_news"
+     "title": "Caoimhín Kelleher Could Have No Complaints With Disastrous Brentford Red Card",
+     "source": "Balls.ie",
+     "published_at": "2026-12-19T14:38:00+09:00",
+     "url": "https://www.balls.ie/football/caoimhin-kelleher-brentford-newcastle-red-card-669930",
+     "provider": "bing_news"
     },
     {
-     "title": "경기 프리뷰: 브렌트포드 vs 뉴캐슬, 12월 19일 오후 7시 30분: \"브렌트포드\"의 비상.",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-19T15:53:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSGd6aGozQl9fc3RQYVRGWEFqSTN2OUowcHNZLXUweHVKeDNWTk1BRGNZaTR4NVlzdExLXzhTZVE3ckdwdGVhcEYyeFJrUFJkOGlGTmVRQXlnT1JQdk82ZFJBbWI0R2doNEtHWm56QzBjaFZTYm9WV0xGMF9xU0l1T3hWaDFEX1cyeFNsaWxIN0pBUlBfZldJMjcwdmZDT09vaHc?oc=5",
-     "provider": "google_news"
+     "title": "Newcastle attacker climbs PL top scorer charts with excellent free-kick | OneFootball",
+     "source": "OneFootball",
+     "published_at": "2026-12-19T14:32:00+09:00",
+     "url": "https://onefootball.com/en/news/newcastle-attacker-climbs-pl-top-scorer-charts-with-excellent-free-kick-43991050",
+     "provider": "bing_news"
     },
     {
-     "title": "브렌트포드 대 뉴캐슬 중계 – 프리미어리그 실시간 무료 생중계 | All Football",
-     "source": "懂球帝",
-     "published_at": "2026-12-19T14:27:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mNlRYbzRhUWVpMHFsUlNKVlVLeVh6MmFwSV9UUm9xVDZtN2w0WlZLaUxlZkl5ektKWXNKZkZuVng1VFE5MzRDeWZzbUhjOG9w?oc=5",
-     "provider": "google_news"
+     "title": "Newcastle United perspective on Premier League fixtures to play out today (19 December 2026)",
+     "source": "The Mag",
+     "published_at": "2026-12-19T13:32:00+09:00",
+     "url": "https://www.themag.co.uk/2026/12/newcastle-united-perspective-premier-league-fixtures/",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-19T21:20:00+09:00"
@@ -675,16 +648,28 @@
   {
    "rank": 9,
    "keyword": "lotto result 6/45",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 9,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 41,
-   "news_count": 1,
+   "heat_score": 59,
+   "news_count": 6,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"Toto result Korea today 애니메이션 설정 안내\" — belpostel.com 보도로 순위에 올랐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"Ultra Lotto jackpot hits P750.63M on Dec. 1…\" — Cebu Daily News 등 6건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
+    {
+     "label": "December",
+     "from": "news"
+    },
+    {
+     "label": "results",
+     "from": "news"
+    },
+    {
+     "label": "Dec",
+     "from": "news"
+    },
     {
      "label": "lotto result 6/45 korea today",
      "from": "suggest"
@@ -704,19 +689,43 @@
     {
      "label": "lotto result 6/45 korea today winner",
      "from": "suggest"
-    },
-    {
-     "label": "lotto result 6/45 philippines",
-     "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "Toto result Korea today 애니메이션 설정 안내",
-     "source": "belpostel.com",
-     "published_at": "2026-12-16T12:05:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Wa0dzUkVPcXNJRVpGVXpWZ05wamlaWTBOek5Ubnl3MEZEdmRQVjJWbzlfZzA1SlNENmNTd05VM3dXOElsaFRqSjRaeEY2NDh5dHlZSW1yalVYc2RiQ05UakJLaEdjeHNNTlRZOURBZGYwaDA?oc=5",
-     "provider": "google_news"
+     "title": "Ultra Lotto jackpot hits P750.63M on Dec. 18; still no winner",
+     "source": "Cebu Daily News",
+     "published_at": "2026-12-19T05:38:00+09:00",
+     "url": "https://cebudailynews.inquirer.net/795522/ultra-lotto-jackpot-hits-a%c2%b1750-63m-on-dec-18-still-no-winner",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Lotto results for Dec. 18",
+     "source": "Cebu Daily News",
+     "published_at": "2026-12-19T01:00:00+09:00",
+     "url": "https://cebudailynews.inquirer.net/795540/lotto-results-for-dec-18",
+     "provider": "bing_news"
+    },
+    {
+     "title": "PCSO Lotto Results Today, December 19 2026",
+     "source": "The Daily Tribune",
+     "published_at": "2026-12-19T01:00:00+09:00",
+     "url": "https://tribune.net.ph/lotto-results",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Lotto draw results, December 16, 2026 | Grand Lotto 6/55, Mega Lotto 6/45, 4D, 3D, 2D",
+     "source": "Dailymotion on MSN",
+     "published_at": "2026-12-17T02:09:49+09:00",
+     "url": "https://www.msn.com/en-ph/news/other/lotto-draw-results-december-16-2026-grand-lotto-655-mega-lotto-645-4d-3d-2d/vi-AA2jJdAe",
+     "provider": "bing_news"
+    },
+    {
+     "title": "제1254회 로또 당첨번호조회…1등 '24·33·36·39·41·43' 보너스 '23'",
+     "source": "CBC뉴스",
+     "published_at": "2026-12-13T00:12:00+09:00",
+     "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635799",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-19T21:20:00+09:00"
@@ -724,14 +733,14 @@
   {
    "rank": 10,
    "keyword": "정청래",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 73,
-   "news_count": 94,
+   "news_count": 12,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"“많이 야위었네” 김민석 입에 꽈배기·호떡 넣어준 전남광주 상인들···각 세우…\" — 경향신문 등 94건이 함께 보도됐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"정청래 ‘탄핵소추, 내부결집 도움’ 발언에 경향신문 “민주당 당혹”\" — 미디어오늘 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "정청래 기자회견",
     "정청래 주식",
@@ -748,7 +757,7 @@
      "from": "news"
     },
     {
-     "label": "분위기",
+     "label": "민주당",
      "from": "news"
     },
     {
@@ -756,7 +765,7 @@
      "from": "news"
     },
     {
-     "label": "조희대",
+     "label": "발언에",
      "from": "news"
     },
     {
@@ -778,39 +787,39 @@
    ],
    "articles": [
     {
-     "title": "“많이 야위었네” 김민석 입에 꽈배기·호떡 넣어준 전남광주 상인들···각 세우는 정청래엔 “혼내줘라” “챙겨달라” 엇갈려",
-     "source": "경향신문",
-     "published_at": "2026-12-19T17:56:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Wc2JENTkta1hEU3BHYkVqbkx6cFFKd2szU09ubDIyVHlSd2RhLUxfSVBuUVdPMU1waF8xellpMVllc1JhU1JYbWdsY1J0dFBqS19ZY0dkNS1QQdIBX0FVX3lxTE5YZkZXby1jR0cyZmxUUk01c0stVVUySnpMOHFfd3FZYl9qb1B2U250Y1YxRzR6UHNxMk1vZDZKSmZuTzFKUUEtODh3VG1kZGdoTnhLQUN6ZXBVX0JjVWtz?oc=5",
-     "provider": "google_news"
+     "title": "정청래 ‘탄핵소추, 내부결집 도움’ 발언에 경향신문 “민주당 당혹”",
+     "source": "미디어오늘",
+     "published_at": "2026-12-19T07:55:00+09:00",
+     "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339194",
+     "provider": "bing_news"
     },
     {
      "title": "정청래 ‘당 분위기 일신’ 발언에 진보언론도 “탄핵이 정치수단인가”",
      "source": "미디어오늘",
-     "published_at": "2026-12-19T17:27:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82NHczS3VZYlBfY2c3VEVHSTNBUFFsNE1SY0ZIaURHaWE5eXlTZWx6X0E2NDFGZVhmMnk0OTcwMzBTUTZjNS1oNGdVMFAwYXIxQk5pSXEtR2UtRXBEU21lbl9ucGpKSGtzSi1FcW9fSC0?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "광주 찾은 김민석에 “정청래 챙겨달라”…金 “DJ의 지혜로 어려움 헤쳐 나가야”",
-     "source": "서울경제",
-     "published_at": "2026-12-19T16:47:07+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VVEVmYmJTOGRRSHplRVBaYTdwbXNsUk9QVkRsWHFDQU8wU25VTmRQMUc4RFBVbV85ZmZ1OUl5eVZvMEFEZk1lMnhRUUtkZmFxa2fSAVNBVV95cUxNWVZTNVkyaG9VVUxnYy0tY19RNUlpdTIteWUyOEJIMkVwZzRTUWlTbnd6RFNqQVNZcXdtX0dwRnlYNFBENjhjVkxrVGZad09abWdhOA?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-19T06:30:00+09:00",
+     "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339193",
+     "provider": "bing_news"
     },
     {
      "title": "“정청래·조국 ‘조희대 탄핵’ 안 되는 거 알면서 주장···김민석 끌어내리려”",
      "source": "주간경향",
-     "published_at": "2026-12-19T16:07:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6SWlnTGNvWmE4NDE5WGhLcU5UTnVvUnVZZHJUR0w1b0xCWEJuaHIyZ090X3pZMG9ZNWIyRkxva2s0WTl2YlA3bzhwbUhDa1lveDJTNmg2ZlU2OS1QRFE?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-19T03:07:00+09:00",
+     "url": "https://weekly.khan.co.kr/article/202612191607001",
+     "provider": "bing_news"
     },
     {
-     "title": "서정욱 \"김민석 바보잖나. 조국·정청래에 말렸으니…'김민석 체제' 내년 4월 못 넘길 것\"",
+     "title": "\"정청래 확실하게 혼내달라\"는 외침에 김민석 '함박 웃음'",
      "source": "프레시안",
-     "published_at": "2026-12-19T15:34:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fU0E4Znl2Z1NXeWpuWm9pYjIyWmhwZm5wRE9ESjNpUC0xMzYwV290d2VXbmdrbTJ6dVhUR2NmYmlWNHBoMkNDRFNhN2hhYV8tVHBMb0YyajRRSGJwTnNLNl9Da3hlUHpJR0pJ?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-19T02:18:00+09:00",
+     "url": "https://www.pressian.com/pages/articles/2026121914562859605",
+     "provider": "bing_news"
+    },
+    {
+     "title": "정청래 쳐내면 민주당 지지율 10% 오른다?…‘뉴이재명’의 딜레마",
+     "source": "주간경향",
+     "published_at": "2026-12-18T23:30:00+09:00",
+     "url": "https://weekly.khan.co.kr/article/202612182230001",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-19T21:10:00+09:00"
@@ -994,5 +1003,5 @@
   "news_count": 18,
   "at": "2026-12-18T23:57:30+09:00"
  },
- "daily_runs": 33
+ "daily_runs": 34
 }
