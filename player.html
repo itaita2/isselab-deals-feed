@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>쿠팡 특가 영상</title>
+  <style>
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: transparent; overflow: hidden; }
+    body { display: flex; align-items: center; justify-content: center; }
+    #wrap { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; }
+    video {
+      display: block;
+      width: auto;
+      height: auto;
+      max-width: 100%;
+      max-height: 100%;
+      aspect-ratio: 9 / 16;
+      background: #000;
+      border-radius: 12px;
+      outline: none;
+    }
+    #err {
+      display: none;
+      font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+      font-size: 14px;
+      text-align: center;
+      padding: 16px;
+      color: #333;
+    }
+    #err a { color: #1b64da; }
+  </style>
+</head>
+<body>
+  <div id="wrap">
+    <video id="v" controls playsinline webkit-playsinline preload="metadata" controlslist="nodownload"></video>
+    <div id="err">영상을 불러오지 못했어요. <a id="dl" href="#" target="_blank" rel="noopener">영상 열기</a></div>
+  </div>
+  <script>
+    (function () {
+      var REPO = 'itaita2/isselab-deals-feed';
+      var DEFAULT_TAG = 'coupang-videos-2026-12-20';
+      var MAP = {
+        '1': '1-bibigo-gomtang.mp4',
+        '2': '2-mindbridge-knit.mp4',
+        '3': '3-jeju-radish.mp4',
+        '4': '4-jeju-kohlrabi.mp4',
+        '5': '5-bamboo-chopsticks.mp4',
+        '6': '6-dog-bath-holder.mp4'
+      };
+      var p = new URLSearchParams(location.search);
+      var clean = function (s) { return String(s || '').replace(/[^A-Za-z0-9._-]/g, ''); };
+      var tag = clean(p.get('tag')) || DEFAULT_TAG;
+      var file = p.get('f') ? clean(p.get('f')) : MAP[clean(p.get('v')) || '1'];
+      if (!file) { file = MAP['1']; }
+      var url = 'https://github.com/' + REPO + '/releases/download/' + tag + '/' + encodeURIComponent(file);
+      var v = document.getElementById('v');
+      var err = document.getElementById('err');
+      document.getElementById('dl').href = url;
+      v.src = url;
+      v.addEventListener('error', function () {
+        v.style.display = 'none';
+        err.style.display = 'block';
+      });
+      document.title = file.replace(/^\d+-/, '').replace(/\.mp4$/, '') + ' 영상';
+    })();
+  </script>
+</body>
+</html>
