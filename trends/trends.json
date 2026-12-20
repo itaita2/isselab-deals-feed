@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-20",
- "updated_at": "2026-12-20T15:20:51+09:00",
- "updated_at_unix": 1797747651,
+ "updated_at": "2026-12-20T16:35:21+09:00",
+ "updated_at_unix": 1797752121,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 6,
+   "ok": 8,
    "total": 10
   },
   "google_suggest": {
@@ -22,31 +22,732 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 7,
-   "total": 408,
+   "ok": 10,
+   "total": 453,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 2,
-   "total": 23,
-   "http": 200
+   "ok": 0,
+   "total": 0,
+   "http": null
   },
   "news_provider_last": "google_news",
-  "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-20T15:20:51+09:00"
+  "news_provider": "Google News",
+  "fetched_at": "2026-12-20T16:35:21+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "파산",
+   "keyword": "포항시",
    "prev_rank": null,
    "rank_change": "NEW",
    "traffic": "200+",
+   "heat_score": 88,
+   "news_count": 100,
+   "news_new_1h": 8,
+   "news_provider": "Google News",
+   "summary": "\"포항시합기도협회 박주영 사범, 경찰 무도특채 최종 합격…협회 최초\" — 웹플러스뉴스 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "포항시청",
+    "포항시설관리공단",
+    "포항시 인구",
+    "포항시립도서관",
+    "포항 시내",
+    "포항식당",
+    "포항시장",
+    "포항시립미술관"
+   ],
+   "related_topics": [
+    {
+     "label": "부문",
+     "from": "news"
+    },
+    {
+     "label": "도시숲",
+     "from": "news"
+    },
+    {
+     "label": "경북도",
+     "from": "news"
+    },
+    {
+     "label": "투자유치대상",
+     "from": "news"
+    },
+    {
+     "label": "포항시청",
+     "from": "suggest"
+    },
+    {
+     "label": "포항시 날씨",
+     "from": "suggest"
+    },
+    {
+     "label": "포항시의회",
+     "from": "suggest"
+    },
+    {
+     "label": "포항시립도서관",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "포항시합기도협회 박주영 사범, 경찰 무도특채 최종 합격…협회 최초",
+     "source": "웹플러스뉴스",
+     "published_at": "2026-12-20T16:21:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56YkpvX3NYMkhndEVJY2dGcV9HQnUxX1M0UHd6RHpRVXlydjllWTlKZlFRSXFEc1VOc3B0NlpWdFpCYXNReGJzaTlQaFBDX25YNUFlZEd1WmRDYlVNbTBGYXNkczI4X1dHbEpn?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "포항 도시숲 7곳 탄소배출권 외부사업 승인…연간 온실가스 96톤 흡수",
+     "source": "웹플러스뉴스",
+     "published_at": "2026-12-20T16:15:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iZFhEN1VFT0hEYjBMcUY3clo2SU5kWnFpUS1XaEl5alhLQWdic3NvTUx6VDdfbVZLazNzcUhNY3FsdkhwbVVyZ3dsb0x5OEV3V3ludnZDNUItMVNFbWZKUnZ1WVBPYnI3cjE4?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "포항 남구 지적재조사 32.4% 완료…내년 대동배·신창·도구리 추진",
+     "source": "경북매일",
+     "published_at": "2026-12-20T16:15:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZTzd2OVN1SU15akU4bExSdGYxRVZrelByYkw3Z0dEX08ycVZ1R0FwOEtRVV8zZFEyTW9saXY0YVZBamp1SmpGVjh2TU1oTmM2eFhNeXNLS3JfUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "포항시, 경북도 투자유치대상 시·군 부문 대상…3개 부문 수상 쾌거",
+     "source": "웹이코노미",
+     "published_at": "2026-12-20T16:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMWFd1MjFwRHJ2SWJXUFV4NGxtMVFlcl9sYnUyLWY4bllyZmVURHdGNE1wcml1RXZmbjJTdUJOVFJ1UjJwS3pEZjJadUg1U29MS3RDaC1jX0lPWHRTNEVBQ01odko1elhFRFphYjFwckZHdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "포항시 북구보건소, 모바일보건소시스템 활용 성과대회 우수상 수상",
+     "source": "웹이코노미",
+     "published_at": "2026-12-20T15:58:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfbm1MMnZrNUgwZHZodnZKakxPQ0xaN3ZDclBZSnA1VkVQRTNSdXY3bEhPQkdBX3BfbEYzcUJWbXNwa3NpNEtIcHktSkhQVThCclQwdGRCNzdsNVlGSnUzMjVwQVRxRFRjeEp2OEhxYW1rUQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-20T15:20:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "강원 fc",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 77,
+   "news_count": 30,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"강원FC, 2027시즌 코치진 구성 완료…최효진 수석코치 승격\" — 재경일보 등 30건이 함께 보도됐어요.",
+   "related_naver": [
+    "강원 fc서울",
+    "강원 fc 등",
+    "강원 fc 내년 홈구장",
+    "강원 fc 우승년도",
+    "강원fc",
+    "강원fc 선수",
+    "강원fc 일정",
+    "강원fc 유니폼"
+   ],
+   "related_topics": [
+    {
+     "label": "강원FC",
+     "from": "news"
+    },
+    {
+     "label": "최효진",
+     "from": "news"
+    },
+    {
+     "label": "연탄",
+     "from": "news"
+    },
+    {
+     "label": "FC서울",
+     "from": "news"
+    },
+    {
+     "label": "강원 fc 순위",
+     "from": "suggest"
+    },
+    {
+     "label": "강원 fc 경기",
+     "from": "suggest"
+    },
+    {
+     "label": "강원 fc 선수",
+     "from": "suggest"
+    },
+    {
+     "label": "강원 fc 대 전북 현대 라인업",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "강원FC, 2027시즌 코치진 구성 완료…최효진 수석코치 승격",
+     "source": "재경일보",
+     "published_at": "2026-12-20T16:21:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBaUC1ONDJldjM1ZlluLWZqZldWS1lQeHBJR2ZqalhVNDNWXzV6VllKTUVRbm1fT0VScWhmNHBQWENuR2dKZzU4OFl2NA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "최효진 수석코치 승격, '월드컵 국대' 오범석에 김경중까지 돌아왔다... 강원FC 정경호호 3년차 코치진 구성 완료",
+     "source": "머니투데이",
+     "published_at": "2026-12-20T15:29:49+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FS0RLeDkxUHM4OWg1TnFjQnNycjlCem1FRmU5dnZSd0ZDaHJBR0FWQmhIVGNLWjhIQXFUa2JDZXlaYkVXeUdjT0gwQ1lfNUEzbEQxM1psUXg4NzkwdGpiaG5DelhockVpTFHSAW9BVV95cUxNWDdwRC0tWDFWSmJtaXF5RVVkQ3NJN210SkxvQjJrRXhaUlZfNUtXaDRlOFlzMlQ3YW51MHJITEpwZ2dtX0Z4MGVHb1NIeEg5aWdUVW5NV1FHQzZPWmNLa1dUSjJJcjh3MmpRLVdOaEU?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "최효진 수석코치 승격, '월드컵 국대' 오범석에 김경중까지 돌아왔다... 강원FC 정경호호 3년차 코치진 구성 완료",
+     "source": "스타뉴스",
+     "published_at": "2026-12-20T15:29:49+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tQWcyR09xYVplMWdXeEhlMFExVFNQRGJvRVpDbVdhN2U2aUpQYmhMenFWanJReVZkVEY3RHlScXZfdUh4ZXRIWUpiR3pnTjUwekNlV3JnaHBLWUJyMXJWaGhsVHpLQ0drYUdLYnFCcVNLbkt3N1E?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "정경호호 3년차 출항 준비…강원FC, 새 시즌 코치진 구성 완료",
+     "source": "강원일보",
+     "published_at": "2026-12-20T13:31:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UcDBXQk9fVW5sQ21fR25UMTdMaUJrS2Z2SmtScjczTy1Wdk1uUVQyNFQydG5mdkpraTVydko0T0h2dVBjSmpWUWQ0dG52MkhOMFQ4cTUtbEJaZDg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "강원FC, 하이원리조트와 사랑의 연탄 5,000장 기부",
+     "source": "강원일보",
+     "published_at": "2026-12-20T13:31:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JRTNwbnNhSDNjelVPcmZ6M0JJSHRzMEEzUUlCS0tVMVFaQW53bzYyaVlITDhUblhCcjZBalZNYzFGLTdOUlVhaTJvXzNZcUtUWmxpMVZEdmNLek0?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-20T15:00:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "황우여",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "2000+",
    "heat_score": 81,
-   "news_count": 73,
+   "news_count": 12,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"국민의힘 원로들 만난 정점식…황우여 '일치단결' 당부\" — 재경일보 등 12건이 함께 보도됐어요.",
+   "related_naver": [
+    "황우연",
+    "황우영"
+   ],
+   "related_topics": [
+    {
+     "label": "전직",
+     "from": "news"
+    },
+    {
+     "label": "정점식",
+     "from": "news"
+    },
+    {
+     "label": "국민의힘",
+     "from": "news"
+    },
+    {
+     "label": "대표들",
+     "from": "news"
+    },
+    {
+     "label": "황우연",
+     "from": "suggest"
+    },
+    {
+     "label": "황우영",
+     "from": "suggest"
+    },
+    {
+     "label": "황우연 배우",
+     "from": "suggest"
+    },
+    {
+     "label": "황우영 야구",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "국민의힘 원로들 만난 정점식…황우여 '일치단결' 당부",
+     "source": "재경일보",
+     "published_at": "2026-12-20T16:00:53+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE15ejFiZEtNa0xuMnR3WWFPVmlkdGpZczBvVElhWlZyRzdKNWRyQmYxY3FlMmhLd1czSFo1R3llYmlBQkdvLWZMTnprYw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "국힘 전직 대표들 “분열로는 李 정권 폭주 못 막아”",
+     "source": "이투데이",
+     "published_at": "2026-12-20T15:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zVzlQUHQ3aExYaTNZVUJ4NmFpbUM1eVBUVGVLd0hwc0UwUE5NejFHMmFidFVJc1dXVXBOS3VjVHRSLU5TVHpuT3J5WVJNQU9fUk0yNg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "국힘 전직 대표들, 정점식 만나 '당내 단합·통합' 촉구",
+     "source": "신아일보",
+     "published_at": "2026-12-20T15:19:43+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kTzVFejNZdi02Q2dMTXlwVm5JQnNXZWk2dmNtZm1SdnFzaG1FZWtCSWdvR1Q5VlZneFlhVXZfdnYzSXhnQ2pfTnUtOVRXeHRGR0s3aE16NUJPZHNjZVVtamY2a0VDZm4zWUJvSWEwZFM?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "국민의힘 전직 대표들 “조희대 탄핵 저지 위해 대통합해야”",
+     "source": "재경일보",
+     "published_at": "2026-12-20T14:57:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzZS0zZmU2ZEhicC1LWFRrS3JKbG0wTUZDcW1ENWJ2aGV6YTNDcVVaY3Rfem5kLVRUVldIMzhuTms1Q1Z5Q19oeWJrYw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "정점식 만난 前당대표들 \"曺 탄핵 막으려면 분열 말고 화합해야\"(종합)",
+     "source": "연합뉴스",
+     "published_at": "2026-12-20T14:42:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ycnBpM3E3TU5UOTZYbFJfTjFrbUNPdHdnRGxiMnJvbnIweGR6QnNqd3RqeURGUlJSYUJ0cmh4VjVjRy1YTzdHYlZqcXY2Y1JTaHFMMmk3bDZuQXPSAWBBVV95cUxPd2hoY242cXNwaWVYU25SWDNPZndOLVQ0RjdfNUlJdmk4emxRQ1UtVFZCcDZOVHpTbThEUjUzaXg4Y09KWWNmVXBDbnU5ZU4tQzNRczkzR0NNbWJ2aWg0M0k?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-20T14:50:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "규제 완화",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 77,
+   "news_count": 69,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"장기렌터카 규제 완화…여전사 사업 확대 나선다\" — 재경일보 등 69건이 함께 보도됐어요.",
+   "related_naver": [
+    "대출규제 완화",
+    "2027년 대출 규제 완화",
+    "부동산 규제 완화",
+    "규제완화뜻",
+    "오피스텔 규제완화",
+    "규제완화위원회",
+    "규제완화법뜻",
+    "규제완화위원장"
+   ],
+   "related_topics": [
+    {
+     "label": "G20",
+     "from": "news"
+    },
+    {
+     "label": "규제완화",
+     "from": "news"
+    },
+    {
+     "label": "바이오시밀러",
+     "from": "news"
+    },
+    {
+     "label": "시사",
+     "from": "news"
+    },
+    {
+     "label": "규제 완화 뜻",
+     "from": "suggest"
+    },
+    {
+     "label": "규제 완화 영어로",
+     "from": "suggest"
+    },
+    {
+     "label": "규제 완화 필요",
+     "from": "suggest"
+    },
+    {
+     "label": "규제 완화 발의",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "장기렌터카 규제 완화…여전사 사업 확대 나선다",
+     "source": "재경일보",
+     "published_at": "2026-12-20T16:05:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE56eWhsUEUxWS13WS00dGlxNHgwOWtzVC1kWDVNc0lsTTYwUnpNRm5OaHVMY2RmOWw2MHIwZHNObTFBdC1zc3NiQnRQZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "美 규제 완화에… K바이오시밀러 제품 확대 경쟁도 본격화",
+     "source": "아주경제",
+     "published_at": "2026-12-20T15:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FZTR6WFpJZWlKaE1IeUpRUFpZUkMzMFk3X3N6Q1lSUC1IX3ZsX0t2bEpQQUY3bUo4bEpqdDBZRi1iSk4zTTdKRVFaZi1rbUhKVzZEQ0J5N0pvd9IBWEFVX3lxTE1xZlBjT2tsdU0zWnZGekxxUW5WajlJMjhiMXNTNk43MGZXYkNMdG1GbFlfa3BuN28wV2U4UnhTN0dhQnk1RXE5dzgtY1Z4OFh3RGhxbDJsTF8?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "미국 하원, 바이오시밀러 규제 완화 3법 통과",
+     "source": "바이오북미디어",
+     "published_at": "2026-12-20T14:42:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sejFVeFUxalNVeWFuM1g1MkozNkJkamhWWTFyV2tVeHZfUWZkajI0dERGUFd1MllCdHlSOUtKV190TEVLU3lnREY3amYwNFhsRGRNNW9n?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "장기렌터카 규제 완화…금융사, 시장 판 흔든다",
+     "source": "매일경제 마켓",
+     "published_at": "2026-12-20T14:40:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PMjNiMGJrc3dWZWUzdE1RV1FROU9mZ3AybnlnVHE4djYyUFk1Xzd5YXQ3UmFHT1FhNWFicGtnNWNpUHZDd3owdHcyazNqeW1rM1E?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "집값 하락·대출 수요 둔화…내년 가계대출 규제 완화되나",
+     "source": "산경투데이",
+     "published_at": "2026-12-20T14:03:27+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FcmtQcFdlMlpSTzJuVFA1N1laaFFxNm5iVUZJZ2RCc0xib2FkRnA0QWczbTdWcFFRQjYwQmo5OEMyQ0NFQ1lZTTNkZ2hpNlJkS2wySFJ5c012aW01Wm5fOXJmR1V1N2NELWF3ZEk0elPSAXRBVV95cUxPLUtrRE94RjdZXzZ2REtGOEVHX0FIR0piVVFEVXVJeTRDTXhvUGlyTklENjBQazEyRVJsbUVoMm1WMkY4NnI4YmQzS3Q3NnNqak5mQ3VXbXpjYmpSLWxlYV9iY0RObnlWV2RXdmtiVFY3WFJnNA?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-20T14:50:00+09:00"
+  },
+  {
+   "rank": 5,
+   "keyword": "jersey vs italy",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 47,
+   "news_count": 1,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"2030년 월드컵 48개국 체제 유지…亞 8.5장 유지→6개 개최국 모두 자동…\" — 스포츠조선 보도로 순위에 올랐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "유지",
+     "from": "news"
+    },
+    {
+     "label": "jersey vs italy cricket",
+     "from": "suggest"
+    },
+    {
+     "label": "new jersey vs italy",
+     "from": "suggest"
+    },
+    {
+     "label": "new jersey vs italy size",
+     "from": "suggest"
+    },
+    {
+     "label": "bosnia vs italy jersey",
+     "from": "suggest"
+    },
+    {
+     "label": "italy vs france jersey",
+     "from": "suggest"
+    },
+    {
+     "label": "italy jersey replica vs authentic",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "2030년 월드컵 48개국 체제 유지…亞 8.5장 유지→6개 개최국 모두 자동 출전",
+     "source": "스포츠조선",
+     "published_at": "2026-12-17T21:19:46+09:00",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zVEh2V0t5U3ktT0JMSDJkajlKN0lNQjlkdkJ5bUVMRWdINmRfRDJLbzA2NmstRlN3ZVhsMnFwc3I5YXhpdDNYdWROTU5IMnJCbk9xdnZaQWN0UkZOeFRQUS1FYnd0TkFjU21NMjVWaDgtcVVFNUh4amFRcUhTUQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-20T14:50:00+09:00"
+  },
+  {
+   "rank": 6,
+   "keyword": "경북매일신문",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "2000+",
+   "heat_score": 79,
+   "news_count": 37,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"AI 고속도로는 놓이는데, 우리 가게 앞 나들목은 어디인가\" — 경북매일 등 37건이 함께 보도됐어요.",
+   "related_naver": [
+    "경북매일신문 인사",
+    "경북매일신문 홈페이지",
+    "경북매일신문 울릉",
+    "경북매일신문 채용",
+    "경북매일신문 대표",
+    "경북매일신문 뉴스",
+    "경북매일신문 포항",
+    "경북매일신문 지면"
+   ],
+   "related_topics": [
+    {
+     "label": "AI",
+     "from": "news"
+    },
+    {
+     "label": "황성호",
+     "from": "news"
+    },
+    {
+     "label": "모친상",
+     "from": "news"
+    },
+    {
+     "label": "EU",
+     "from": "news"
+    },
+    {
+     "label": "경북매일신문 지면",
+     "from": "suggest"
+    },
+    {
+     "label": "경북매일신문 사장",
+     "from": "suggest"
+    },
+    {
+     "label": "경북매일신문 포항",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "AI 고속도로는 놓이는데, 우리 가게 앞 나들목은 어디인가",
+     "source": "경북매일",
+     "published_at": "2026-12-20T15:47:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mZ1ZIR1NiWWc1QW9yTGRSVWQwT291eE5fS3R5RTVHRWd3VHJmcER6LUpaRFVhLUVTTGtGZ1MxQnU0anpXVi1STHJ0UEZoeDgtM1h3aHliREFfdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "대구경북기자협회 2026년 올해의 기자상 시상식",
+     "source": "경북매일",
+     "published_at": "2026-12-20T15:08:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pQXJUTmhWempjZU92X0hCaFJkN1l0UGQ2QVN3aVZfQjU2ei0yOE1XM3Y3SGhndmk3bDlYREgxVmZ2Vm1pNy0xU21MWE9SUThzMFBJMEpNUFNkUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[인사] 상주시 인사",
+     "source": "경북매일",
+     "published_at": "2026-12-20T10:32:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Lay15Uy1nQVh3eERwX1Q1SFRMZkxrRjBncExpT0dNVjY0aU9KZ1JTa2ppVTY0MFFZVlR2dW9YMDFwMmgtb2tfdjR5eDR2czhTQjRPS2ZudFlTdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "앤트로픽, ‘클로드’ 활용한 경쟁사 AI 개발 제한",
+     "source": "경북매일",
+     "published_at": "2026-12-19T17:15:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjVU5EMzhxaUJFTVczZjVfZGtVUHotUnFZY3ZGVUh4TFVKV29xMllveS1fbnFCVi1lckRrMzFsT29mUTFjY2lzQTNlZEFiUmszYzhLLUFHWXhIdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "EU 철강 쿼터 개편…한국산 유지·포스코 베트남 법인 청신호",
+     "source": "경북매일",
+     "published_at": "2026-12-19T14:40:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HTElBaVZXZ2IzeWJVbllPSTdVcEM4b2xkeTNselhsWmd0SmFVeGFLM3FFTHoyeDhkN0V1OWRuMlRqTG8xb2JPdDFOTjNIaXF0RFRUc2F1cVI2QQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-20T14:40:00+09:00"
+  },
+  {
+   "rank": 7,
+   "keyword": "정호연",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 59,
+   "news_count": 33,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"메디필 신입사원 된 산부터 아웃백 얼굴 된 정호연까지[유통가 새 얼굴]\" — 뉴시스 등 33건이 함께 보도됐어요.",
+   "related_naver": [
+    "정호연 이동휘",
+    "정호연 오징어게임",
+    "정호연 나무위키",
+    "정호연 축구선수",
+    "호프 정호연 연기",
+    "이동휘 정호연",
+    "호프 정호연",
+    "정호연 연기"
+   ],
+   "related_topics": [
+    {
+     "label": "최수영",
+     "from": "news"
+    },
+    {
+     "label": "염혜란",
+     "from": "news"
+    },
+    {
+     "label": "신인배우상",
+     "from": "news"
+    },
+    {
+     "label": "수상",
+     "from": "news"
+    },
+    {
+     "label": "정호연 이동휘",
+     "from": "suggest"
+    },
+    {
+     "label": "정호연 축구",
+     "from": "suggest"
+    },
+    {
+     "label": "정호연 이동휘 결별",
+     "from": "suggest"
+    },
+    {
+     "label": "정호연 키",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "메디필 신입사원 된 산부터 아웃백 얼굴 된 정호연까지[유통가 새 얼굴]",
+     "source": "뉴시스",
+     "published_at": "2026-12-20T09:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5VWViQkdGdm9yaFVXcnE1VnN4R0d3SWdSY1UzOGdNRHMyeWpkTWJSUFpPWGlLdU1VLUxvNGdHVkk1MDFHeXhYRFJvTklxMmxOajJieW5aTEF2TGpyN1BWONIBeEFVX3lxTFBPV3UwZHVzLVNSTFFfZ0JwNUdCQk5aX0M2QlpTSzZhS0VkUjQxUE9mT0RfNTFYUXYtZ0V6SU5Ub2ZnQm1BMllwZkZUckJHRFlRaGMxRkdFYS1OZGs5OGtQU2RRRy16U2h3UFFLNFRGenltbHVDN1ZTaQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[이슈] ‘호프’ 무대인사 왜 없나 했더니…정호연, 美월드컵 결승전 깜짝 등장",
+     "source": "JTBC",
+     "published_at": "2026-12-20T01:21:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9yR0hHREI3WGF2R09NdGM5TC1uWXpnQ2FHekw1ZmxfSTk3TGdRNWpudGdlejQ1bmFFRkpPemVaN3N5TWVPQmt1cGhaMmVrVmxTQUc0YmhWVEY4MF9obkx0NzRPdUhKcVVSNUE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“여기가 오스카”…한효주·정호연→주지훈·구교환, 제4회 ‘핑계고 시상식’ 총출동",
+     "source": "일간스포츠",
+     "published_at": "2026-12-19T16:18:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uSUF6dXY2eVJGdU9la0VlNjB1Z1VxNzhOeWZUbEh0aDJFcDRlTkxoLTJZX3JubS14N1V5dDl6cTNJRjhVb0xkUUpqTng0LW43YkpqRGlTaUV0NEU?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "염혜란·최수영·정호연, 한국영화제작가협회상 수상",
+     "source": "bnt뉴스",
+     "published_at": "2026-12-19T09:09:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkUjFwdzRzU1lJOEg3d1lzb21VaWdqek1xVDVTeTJ6bmpwaGpxeVVNVHZxMVVCWnRPRHJpM241aXZ5dmRNXzZVM21lMGxsWW44QVlKREVoT2M1ZFJmNk41ZzZpc3E?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "염혜란·최수영·정호연, 한국영화제작가협회상 빛낸 '쓰리샷'",
+     "source": "조이뉴스24",
+     "published_at": "2026-12-18T16:22:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81bV94SU5USVdMamdQLXg5bmdJWW9VeWZpZ2cxVkotaF9uTURmb2E0WjNEcEgyMG5vSWkwM2gxVjBPR1hFUTVLWl9SQmxiQkE?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-20T14:30:00+09:00"
+  },
+  {
+   "rank": 8,
+   "keyword": "강주은",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 58,
+   "news_count": 45,
    "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"개인회생·파산 부채증명서 한 번에 발급…비용 5000원\" — 아주경제 등 73건이 함께 보도됐어요.",
+   "summary": "\"강주은 쇼호스트 일상 공개…홈쇼핑 생방송 준비\" — 재경일보 등 45건이 함께 보도됐어요.",
+   "related_naver": [
+    "강주은 나무위키",
+    "강주은 리즈",
+    "강주은 미스코리아",
+    "강주은 가위",
+    "강주은 홈쇼핑",
+    "최민수 강주은",
+    "강주은 치즈",
+    "강주은 사주"
+   ],
+   "related_topics": [
+    {
+     "label": "전참시",
+     "from": "news"
+    },
+    {
+     "label": "최민수",
+     "from": "news"
+    },
+    {
+     "label": "공개",
+     "from": "news"
+    },
+    {
+     "label": "600억",
+     "from": "news"
+    },
+    {
+     "label": "강주은 빵",
+     "from": "suggest"
+    },
+    {
+     "label": "강주은 나이",
+     "from": "suggest"
+    },
+    {
+     "label": "강주은 홈쇼핑",
+     "from": "suggest"
+    },
+    {
+     "label": "강주은 추천 빵",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "강주은 쇼호스트 일상 공개…홈쇼핑 생방송 준비",
+     "source": "재경일보",
+     "published_at": "2026-12-20T16:21:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9IRjl4X0YwMUdHY3V2eXRBOXhMTnlVN0xFYXdqS1E4d3F0NnROeG01UzhZWjRvLWwxMFJxUlNmR3FQSHlXcTRTbmw2WQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "강주은 연 매출 600억 원 달성…가족 일상 공개",
+     "source": "재경일보",
+     "published_at": "2026-12-20T15:41:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVRGFpU044dXBWN01OTVd6TGVLaW93emd5TlNEOFRZUno1azVaRGVMTzZkSk5EMWh2blVFVm03eG1QemVHMWFYazgtcw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "전참시, 강주은 연 매출 600억 홈쇼핑 비결 공개",
+     "source": "톱스타뉴스",
+     "published_at": "2026-12-20T15:00:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yRFBfM3dpMFAyYzNsdGVnR1o4OTNvOWh4NGcyRjFUako4ODg2UFR3Y3U1NUVneVl0aVRpM2E2T251Rm0zZG5YZkpiWHVjWTM2N3pOSHU1TDNYLW1mZ2hsYmZBaWRoZklaamdFakY0SzhiQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "전참시 최민수 합가 후 처가살이 비화, \"30년 납치한 아내 돌려줄 차례\"",
+     "source": "내외일보",
+     "published_at": "2026-12-20T14:57:42+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBabldNb2xYcG5QS0JZMlY1ZEZOMXdFSmRtUVZ6SGRIQ1FLVTZNSVAwWWJzVTBrRXJCdDU4Mkd1LXlpMTdNS29YbUdsOVZiUTctQnpoRGUtTVJBTFB3ZW9XN0JzbHNUeHR2MFNsTm9SQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'전참시' 솔비 \"'오만추3' 최종 선택 후 이규한이 각종 사과 선물\"",
+     "source": "iMBC 연예",
+     "published_at": "2026-12-20T12:56:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wb0dPb3JLMlBKM0xFSXhCS3U3ZzBEdHFDTGN5UXBEdjFobGZtMG0zUGVEYzlSeDBTQnJabE5iNlZJeXFpZnhjc0tnWk5lanpCTkw4XzdUM2tnRVFjY1pZWg?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-20T14:30:00+09:00"
+  },
+  {
+   "rank": 9,
+   "keyword": "파산",
+   "prev_rank": 1,
+   "rank_change": "▼8",
+   "traffic": "500+",
+   "heat_score": 67,
+   "news_count": 74,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"개인회생·파산 부채증명서, 이제 한 번에 뗀다…21일부터 통합 발급\" — 세계비즈 등 74건이 함께 보도됐어요.",
    "related_naver": [
     "개인파산",
     "파산신청",
@@ -57,11 +758,11 @@
    ],
    "related_topics": [
     {
-     "label": "부채증명서",
+     "label": "개인회생",
      "from": "news"
     },
     {
-     "label": "개인회생",
+     "label": "부채증명서",
      "from": "news"
     },
     {
@@ -91,6 +792,27 @@
    ],
    "articles": [
     {
+     "title": "개인회생·파산 부채증명서, 이제 한 번에 뗀다…21일부터 통합 발급",
+     "source": "세계비즈",
+     "published_at": "2026-12-20T15:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtOE93dG1HZnZUczBXYnBUSHF5c1VQejN5Q0xzT2JIRDY5VGI0TFV4TnE0ZmxOSmV4LXpWNU1tMnlrXzJfZnlqR21LSTZIT2pXSG5WSE14UTR1UDZU?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'1조 6000억 벌었는데 파산 위기!'…그런데 스포츠 도박이라니→메이웨더, '유튜버 복서' 제이크 폴 패배에 무려 13억 베팅",
+     "source": "www.xportsnews.com",
+     "published_at": "2026-12-20T15:26:13+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnMm9sdjJxRGw0dUV3eVlUMDAwdFh6Wlgxblg4ZUg3MTZkQTFyNFg4bTFyOU5TYjA0czBfZlFpVTlYTkU3RHN0ZkpFTUZEUlBuRmd5Sg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "개인회생 파산증명서 발급비용 96% 낮춘다",
+     "source": "서울경제",
+     "published_at": "2026-12-20T14:55:54+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GMFpkT2VnRGxlQjVhSE5GcWY5c2p1LXBrVXN6ejBJYkQzU0ZEeTR2OFJrbTFMRlVtV0RLZkcyZG0zUjJSV0hNSVVvZE1EdmhmWXfSAVNBVV95cUxNQksySmdSV1Z5T0cyWVdTeXhUc2E5cVpRbHBDN295bzhiT1hUSUhUYW5HRU9FVzBLUEJEN1ZvV0s1MFNPSTVjcU0wa2c1UnNxZGlJaw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "개인회생·파산 부채증명서 한 번에 발급…비용 5000원",
      "source": "아주경제",
      "published_at": "2026-12-20T14:29:11+09:00",
@@ -103,42 +825,21 @@
      "published_at": "2026-12-20T14:27:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYaXZ2Ui00ZnBHYmxnNVhZdlJRclFhTFNlOXpRMDFLcUhvX1pXWnNwWHVuRm5RRWtGMno0WUdDc09JSW43bXZJZXZON2x3OGZNMk5OTHVxbmtFRnVZbE14TlBpTWdRTEFZdWJsa2czSUEzSFpETjZGanJZONIBgAFBVV95cUxPdlhvZmdoWXhZRTE2Rm9rX0lGWmJRY21Uc3h1a1FKQlBzWl9wbmtBa056TmttZDJlWlBqNF9TRUhOM3VONXE2NHFISGZEVHgtNXFnVWc2c0pXZllMUVBpQUp4Mk9TZGhzdm40RXdWTmNHZ2p0S2FvYTQza0dWNjl1TA?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "美케이블TV 3위 옵티멈, 파산보호 신청",
-     "source": "지디넷코리아",
-     "published_at": "2026-12-20T13:30:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZSUx2ZmRCQzN6V0xoTlFpNmQ3ZjFuSHpnNzZ4S0FuS2JhS3RlMDdWcS1uTF9rTWtWZ0xVcmhCX1BwT2J3eDJxNXlUSGhDR3ZaQUJjY3J3?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "하하의 식당은 닭고기 덮밥 덕분에 파산을 면했다.",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-20T13:16:10+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wMnh1TUdUX0ozT1ZELTFDM3NvVWJmRkEyX1Fzd3hBZHJyRW5ESlN6UWpxN3VtZ1B6QnBkNjg2bWh4b3VNRnNGMDJOV3NDSko3RVJBXzhwQWR3Uk45LW1zaVF4SFQ0MXdoa09UR2hnaw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "개인회생·파산 부채증명서 5000원에 한 번에 발급",
-     "source": "경북매일",
-     "published_at": "2026-12-20T13:09:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yNUNiNmJWZmd6S09NNUJrd1pVR0JmRGR1a2dOb05NekgwSG9BdkpPZl83QmJXYmljLXhhMVZtbXdrZG52aFVGWTJtNkprcmhLVC1YS294N1NiQQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-20T14:10:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 10,
    "keyword": "안양 정관장 대 대구 한국가스공사",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "500+",
-   "heat_score": 77,
-   "news_count": 33,
-   "news_new_1h": 21,
+   "prev_rank": 2,
+   "rank_change": "▼8",
+   "traffic": "1000+",
+   "heat_score": 65,
+   "news_count": 52,
+   "news_new_1h": 16,
    "news_provider": "Google News",
-   "summary": "\"[포토] 토마스 '돌파는 나의 힘'\" — 스타뉴스 등 33건이 함께 보도됐어요.",
+   "summary": "\"김민규 22점 폭발…대구 한국가스공사, 안양 정관장 꺾고 5연승 질주\" — 톱스타뉴스 등 52건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -146,7 +847,7 @@
      "from": "news"
     },
     {
-     "label": "이대헌",
+     "label": "이주영",
      "from": "news"
     },
     {
@@ -154,7 +855,7 @@
      "from": "news"
     },
     {
-     "label": "돌파",
+     "label": "5연승",
      "from": "news"
     },
     {
@@ -176,721 +877,42 @@
    ],
    "articles": [
     {
-     "title": "[포토] 토마스 '돌파는 나의 힘'",
-     "source": "스타뉴스",
-     "published_at": "2026-12-20T15:18:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1QnNlZTdCY1RhZE1uVlNaRUZzZ3htbHhmSXBiNmROTXQ0M090T0RqR2xTUXY2WXB1QXNmYWhMcU85aVB2Z3RHZVlPZTliQ0l2ZzdYbjhCd0hQUDJySmVabGtPb2VMQno2UnZNZ0I5VXo1STlyaHc?oc=5",
+     "title": "김민규 22점 폭발…대구 한국가스공사, 안양 정관장 꺾고 5연승 질주",
+     "source": "톱스타뉴스",
+     "published_at": "2026-12-20T16:29:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jTGpfdGVQLVI4Vmk4ajdsMjNOdkNmX1ZlOXRqelA4UzJrWk81RG52ZThpNEN0Q1FFckc0dTN0RGlkaHlIUDM4bHFab1VwOHR5SGhyQkYtaHBKSElWUlI1WjJzVzZqd0FXRjVYRUp1TmVoQQ?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "[포토] 박지훈 '드디어 역전이다'",
-     "source": "머니투데이",
-     "published_at": "2026-12-20T15:14:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaZHUwSDJsSGZ3RlVYc1MzT3pxOUxZMmFNWXg3Z1I2U3pNRVZYOUlLNGQtUkV5allMWENvRzdIOFpfZ1ItbUdUVHpUa1daMUJaVzBkYXdudlRrc0ZPTUc5Ykprd05yZk55ZUHSAW9BVV95cUxOTjVwNV9SYXd3bTFONG9kZUNfZlVtMzZHbHRwbjlTMlFiOG5MTG12WHY2WWl6b0pwX2pOTWd4cTBjaHR2VUFZWTM2a1pMRFpxODlqcU85eFhJYU0xOGRqN0JFdTRtLUZ2QVNvem02a0k?oc=5",
+     "title": "젊은 피들이 이뤄낸 5연승…가스공사, 정관장에 승리",
+     "source": "매일신문",
+     "published_at": "2026-12-20T16:26:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00NTk4alRqUzFIUGRGMGlvUnB2aGtuV0tjeWpGQjhFcVVRVlJVR05vclJVYWpfMFlIZmFRcC1sOXJkR0h4WFFhTjBjTmR3MU93dlFEazF5N013TTJZNkRrVG5B?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "[포토] 박지훈 빠름에 정성우 속수무책",
-     "source": "스타뉴스",
-     "published_at": "2026-12-20T15:13:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3VEhfLXVpZ04zWTdMcjJ3YnlGdFZ0SHZlZmZMVUJtTmgzbkM3TmtMRE9sMVdUUHhwSVoyTmZaZXViSF9NNkFJcHIydDM2S0Jsc1dGTW10dlc3YkRSclA1bEJEUnNVc2VmRzBkaGxtUXdWdWo0NUE?oc=5",
+     "title": "'김민규 22점' 가스공사, 정관장 꺾고 5연승 질주…공동 3위 도약",
+     "source": "뉴시스",
+     "published_at": "2026-12-20T16:14:10+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJV0c1UXVpTG5tRzVLS1E5a2lUTEVYNG9IWmV1cjd5YXF4bTRJLV9aZkU5WmdNZ3U4N3MtNU5HaU1KZFlJQW9vbmM2dkxvdXdlajlRRzU3UkkyaTZhOUFFN9IBeEFVX3lxTE9mdXdLYndKLXpCdTJocXFzX2JxZzdjNElEOXYyTkx5WE4wTHNjZ3BOOGtnMUdyRzdZZWhvV3RmdE9LUmtZV2laVFpxRUJ5bFYtZEZjaWpTdFRiWnlEQjF3dnNEYllCNTcxUFJ1Z2R5ckdIanNycFI5eQ?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "[포토] 토마스, 벼락 돌파로 라건아 멘붕",
-     "source": "스타뉴스",
-     "published_at": "2026-12-20T15:09:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HX2NVSXRkdmozY3BYZ1BCWFpUU0tlUjdQcDBXamFYWlVrd0w4QzFUb0xUcFhVVjZORkswbi1oX0M5UVRYZ0ZYZEU5aExFQXZsOUtrS3YtQW5ocDZaQmpfbFpON0dQMEJleGd1bWxqbFo4dld2akE?oc=5",
+     "title": "[KBL리뷰]'대어 잡았다' 가스공사, 선두 정관장 잡고 5연승 질주…3쿼터 짜릿 역전 이후 4쿼터 장악, 정관장 '부상악재'에 3연패",
+     "source": "스포츠조선",
+     "published_at": "2026-12-20T16:09:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM0FnTkU1Y3BuZ3FpQ1J0alhtS2l5cWxab1hUM3hNS1VsYnFKLVc1ZkJnb1Rtdy1aY2RyMW5WaUhQTy0xMHQxUnhpbjVxMGdGQ09mTWQzazYzTlRTREVqZ1RPWW1fTTNDYmo4VUV4WVlwakUxcnJMdFVFbVJicTNmZA?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "[포토] 토마스 '라건아보다 빨랐다'",
+     "title": "[포토] 알루마, 덩크슛 날리다 큰코 다칠라",
      "source": "스타뉴스",
-     "published_at": "2026-12-20T15:07:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mRldQN0VTby16d2wtSFVkZUxaLXNNUmw5Wm96TkV2eEVHam9jRUpzTW1USy00Tk42OVlVSVkxY3d0azFaYUl4Z3V6SmNhelZVSTlfemxpNC01cHczYTc3MWU3dzNTbzJuMDBtUkJDQzRxZkpqdXc?oc=5",
+     "published_at": "2026-12-20T15:55:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NSTl4NEo2ZWlESjFISlZtRXdwM2FEVUZkdmdwSTh6Q0xTQnZWQnB1cFo3LVZOR1didnRwZ2toZXpwZjZsWHJnSTA0SUFfNDU1cmlmRXJvWWN5amFSaG9UWU41QlZiLTBYZUthZVFYT0xXWXRyTFE?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-20T13:50:00+09:00"
-  },
-  {
-   "rank": 3,
-   "keyword": "경기도교육감",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "100+",
-   "heat_score": 71,
-   "news_count": 62,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"경기교육청, 교권 침해 초기 대응 강화…학교·교육청 협업체계 구축\" — 아시아투데이 등 62건이 함께 보도됐어요.",
-   "related_naver": [
-    "경기도교육감배",
-    "경기도 교육감배 농구",
-    "경기도 교육감 선거",
-    "경기도교육감 부정선거",
-    "경기도 교육감배 배드민턴",
-    "경기도 교육감 정당",
-    "경기도교육감후보",
-    "경기도 교육감 개표"
-   ],
-   "related_topics": [
-    {
-     "label": "안민석",
-     "from": "news"
-    },
-    {
-     "label": "경기도교육청",
-     "from": "news"
-    },
-    {
-     "label": "벽깨기협력관",
-     "from": "news"
-    },
-    {
-     "label": "전국",
-     "from": "news"
-    },
-    {
-     "label": "경기도교육감 안민석",
-     "from": "suggest"
-    },
-    {
-     "label": "경기도교육감 소속 지방공무원 복무 조례",
-     "from": "suggest"
-    },
-    {
-     "label": "경기도교육감 당선자",
-     "from": "suggest"
-    },
-    {
-     "label": "경기도교육감기 태권도대회",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "경기교육청, 교권 침해 초기 대응 강화…학교·교육청 협업체계 구축",
-     "source": "아시아투데이",
-     "published_at": "2026-12-20T14:40:24+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YWldaNmtzMnVDUkdsZDFlNmUwRXhmekJRR0oyM1ZNZFc1SzR3OTlSd3lQbzZoZ0thdUEzTVRGNkhvT0hET01pRTdSd19QeGVYejQ5Z2lMeDBqMExQYml2UU5wSURuMDZWZWdhWWVB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "안민석 경기도교육감, 교육활동 보호 의지 다져",
-     "source": "산경일보",
-     "published_at": "2026-12-20T14:27:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PTXI3Y1hNckdORWdiVklMck82UzRpd09ITkNucmZlMWo2Q3RxeWVVWk1XX05WMzF3UC1Lajl4Umg1eHBJdTBsRmVOQk1YY3FlTmdtZG9oSnpmRWF6b3BaQzk4c2MwU3BGRWJuY0NpWk0?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "안민석 경기도교육감, 교권보호단과 3km 달리며 교육활동 보호 의지 다져",
-     "source": "퍼블릭뉴스통신",
-     "published_at": "2026-12-20T14:11:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kWUUwcUx5WjhXZ21pVEpTemNnSVRHc0pzMmxpdGRFRTF6dnVWcWluYVdtZTZfYnVlZHRLZWs5enh1UlVzeWs3UW93Q0hjZktMZ1ZHZUpaNl9mWUg5V2FOLXZUaUtNUEFhYTV3?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "경기도 안민석 교육감, 교권보호단과 동행…교권 회복 의지 다져",
-     "source": "메트로신문",
-     "published_at": "2026-12-20T12:58:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uYVhkTENTeVhUbC1sZjA5TVpna0NocDVydXhJUGhFRUdQRHE2MDdWazV2eUFpSjB1THNJbFduOFdCWGh5TWp4V3V1aTJYN0R5RHMxNmQ3Ukw2VGtSRmQ4Zg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[주간 경기도교육청] 안민석 교육감, 교권 보호·과학고 입시 개혁·교육복지 강화",
-     "source": "전국시민의소리",
-     "published_at": "2026-12-20T10:34:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBILVBfM1JKNTZBdm45OEVFXy13a2JfVFNkMGZnSlE5UkxMY0tJRXBOSzBMbmlJcUxoSXVuZEhvMnhDdUNtSk9kZFlBWW1RUTFRRVY5SXBUQWRjVXdlREJPVnlpcndDWHhrZnZRYg?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-20T13:40:00+09:00"
-  },
-  {
-   "rank": 4,
-   "keyword": "nuggets vs lakers",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "100+",
-   "heat_score": 53,
-   "news_count": 5,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"프리미어리그: 루벤 아모림 \"맨유 시절이 도움 됐다, 지금은 훨씬 겸손해졌다\"\" — 懂球帝 등 5건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "NBA",
-     "from": "news"
-    },
-    {
-     "label": "Football",
-     "from": "news"
-    },
-    {
-     "label": "All",
-     "from": "news"
-    },
-    {
-     "label": "Angeles",
-     "from": "news"
-    },
-    {
-     "label": "nuggets vs lakers 2026",
-     "from": "suggest"
-    },
-    {
-     "label": "nuggets vs lakers tickets",
-     "from": "suggest"
-    },
-    {
-     "label": "nuggets vs lakers playoffs 2023",
-     "from": "suggest"
-    },
-    {
-     "label": "nuggets vs lakers 2023",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "프리미어리그: 루벤 아모림 \"맨유 시절이 도움 됐다, 지금은 훨씬 겸손해졌다\"",
-     "source": "懂球帝",
-     "published_at": "2026-12-20T09:07:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40U0NtN1lNNXR6b21tUkFBRUlHaFFOYUg2eEgyVDktbjVWWnpTdFNWY0xJMUVXYURJUHNWaUplUl9XdXRTQ0puTGp0RV92MWRCNjVuTGVKOA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "NBA 백투백(B2B) 일정 및 팀별 휴식일 유불리 레이더 2026-27",
-     "source": "懂球帝",
-     "published_at": "2026-12-19T14:30:16+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91LWlGc0llVTdmQVplOE43ZFNmV3hjdktBMG1kU2hYSk91RWJfUnhaSjlfTjZtN0NNYVp0cm1taHd4S1JXVmJUS0FqaVFvVFlFZ1JyWnJkZnU?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "NBA 경기 결과, 일정, 승부 예측 & 순위 2026/27 | All Football",
-     "source": "懂球帝",
-     "published_at": "2026-12-17T05:23:57+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBJUGVyc1Jpa19SaFFLcVNBU05WRDFBbkxZUGk0bEw5ZFVUU1E2ZHVTMGl4WlQwOFppdXhrdHJQNGcyallu?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Los Angeles Lakers vs Golden State Warriors NBA H2H: 전적 21-21, 평균 112.8-114.0점 | All Football",
-     "source": "懂球帝",
-     "published_at": "2026-12-16T03:56:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tRzYwYjl3Um5wbmpEQ21NUE1tQXpxdFdsdTBURmExcEFNVHFuU2N4SlR5cmVmNmJBckpsS2dIUEdVNm9WQ2FkcW9FMjFobGhHTTdGS3NpSVNMUEYxVmluSkdB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Los Angeles Lakers vs Denver Nuggets (118-129) NBA 최종 결과 및 쿼터별 스코어 | All Football",
-     "source": "懂球帝",
-     "published_at": "2026-12-15T05:02:57+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Yd3NZeU0zY1diQkxzUjg0UkdwUXNldnBDUDh3X0RpcEZwWlF2Mmc3VFFSbFZRLXNQYTV1VXNYazJVWWJvZkdKUlRYR2NOV1NsNzNQNVZWWQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-20T13:40:00+09:00"
-  },
-  {
-   "rank": 5,
-   "keyword": "박정훈",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "100+",
-   "heat_score": 38,
-   "news_count": 0,
-   "news_new_1h": 0,
-   "news_provider": "",
-   "summary": "아직 잡힌 기사가 없어요. 검색량 100+으로 TOP 10에 올랐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "박정훈 의원",
-     "from": "suggest"
-    },
-    {
-     "label": "박정훈 대령",
-     "from": "suggest"
-    },
-    {
-     "label": "박정훈 준장",
-     "from": "suggest"
-    },
-    {
-     "label": "박정훈 국회의원",
-     "from": "suggest"
-    },
-    {
-     "label": "박정훈 의원 프로필",
-     "from": "suggest"
-    },
-    {
-     "label": "박정훈 의원 부인",
-     "from": "suggest"
-    }
-   ],
-   "articles": [],
-   "pub_at": "2026-12-20T13:30:00+09:00"
-  },
-  {
-   "rank": 6,
-   "keyword": "경기장",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "200+",
-   "heat_score": 68,
-   "news_count": 92,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"인천 동춘 인라인하키경기장 현대화 추진…전국·국제대회 유치 기반 마련\" — 기호일보 등 92건이 함께 보도됐어요.",
-   "related_naver": [
-    "체조경기장",
-    "올림픽체조경기장",
-    "핸드볼경기장",
-    "열우물경기장",
-    "월드컵경기장",
-    "문학경기장",
-    "전주 빙상경기장",
-    "광주월드컵경기장"
-   ],
-   "related_topics": [
-    {
-     "label": "문학경기장",
-     "from": "news"
-    },
-    {
-     "label": "인천",
-     "from": "news"
-    },
-    {
-     "label": "통과",
-     "from": "news"
-    },
-    {
-     "label": "공모",
-     "from": "news"
-    },
-    {
-     "label": "경기장 영어로",
-     "from": "suggest"
-    },
-    {
-     "label": "경기장의 지배자",
-     "from": "suggest"
-    },
-    {
-     "label": "경기장애인부모연대",
-     "from": "suggest"
-    },
-    {
-     "label": "경기장 시야",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "인천 동춘 인라인하키경기장 현대화 추진…전국·국제대회 유치 기반 마련",
-     "source": "기호일보",
-     "published_at": "2026-12-20T14:17:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YbHNSOVhBYUxNWURsTnNrT2tBZ3FpMTZWdF9UbEFOWFB1MkZHempZTmNhYnM1Q0tNWUs2eFcybWRoenhpb25DRUEzbjBjVTRKYzZyVVhkY1NIM19YSzdsbWNxQlJ1a0IyMUFnX3p4dw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "퉁즈엉은 섭씨 12도의 추운 겨울밤에 미딘 경기장을 뜨겁게 달궜다.",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-20T13:55:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMUhwUUstQXhmYUtWdzJ4cFVLWTMtcy1DeHVfaXhoMkJrNjRlZDA1dGJlU0VCaUxjNm93QVZYaG4xak1nbGRBdDM4cnJCcTczd3J4VlZ6R2Itbnp6RnVFNlZteDE3WkJncXZ1M2RKM3B5ZFR0c2xUU1ZiTi1QTjRLQUkyRlE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "김민재 이적으로 3억원 번 한수원…경기장 누비는 에너지 공기업[세종백블]",
-     "source": "헤럴드경제",
-     "published_at": "2026-12-20T13:45:40+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rZWEzVEhtV1lleV9iajRZd3FIaE5GWDBCRlNISC00dmhCTVgtcFFwUXV6RDZjc2ZpeXFNXzFaVlI4NmxqUGt6TFZXMGhaM21TN2M3UndR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "퉁즈엉과 그의 초청 공연자들은 섭씨 13도의 쌀쌀한 밤에 미딘 경기장을 활기 넘치게 만들었다.",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-20T12:53:12+09:00",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQzVzWHdDcUxud3JXOUlPTkVVVmJ0QzlDTU84dmdsR3k3cGZtRHN1aHdMYm9MZzQtY3hVRmJPVFRGYm55SV9wZXc3OWpoZmZEeGVSQUlaQUEwaU5wcWtWbFVnN0JqUVB0OEpCdlBEN2ZwU0FTa1ZramRBNDlXUjhVWEM1NFVESDdOUExqb1FZN0stM2U1MFVwTm1JZ2c?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘경기도 볼링 유망주 찾아라’ 2026 유·청소년 볼링왕 선발대회 성료",
-     "source": "기호일보",
-     "published_at": "2026-12-20T11:44:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wVzd1LVhRdEh4Z3RkT3FRSVlPeGdrV3Z3WDhsbU9mNmhqenlJWEUtYlJUSGFjMUtlM05Yc3dEV3ZvenNXQTkzWUUzZE9vSElsLW44RGRrSzVGVVFWZm5ab1RvMzVMa0lTV19UcjVoQQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-20T13:20:00+09:00"
-  },
-  {
-   "rank": 7,
-   "keyword": "도널드 j. 트럼프",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "100+",
-   "heat_score": 49,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"한미정상회담서 코오롱 골프채가? 트럼프 위한 깜짝 선물 뭐길래\" — 세계일보 on MSN 등 12건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "코오롱",
-     "from": "news"
-    },
-    {
-     "label": "대통령",
-     "from": "news"
-    },
-    {
-     "label": "위한",
-     "from": "news"
-    },
-    {
-     "label": "골프",
-     "from": "news"
-    },
-    {
-     "label": "도널드 j. 트럼프 나이",
-     "from": "suggest"
-    },
-    {
-     "label": "도널드 j. 트럼프 키",
-     "from": "suggest"
-    },
-    {
-     "label": "도널드 j. 트럼프 임기",
-     "from": "suggest"
-    },
-    {
-     "label": "도널드 j. 트럼프 도서",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "한미정상회담서 코오롱 골프채가? 트럼프 위한 깜짝 선물 뭐길래",
-     "source": "세계일보 on MSN",
-     "published_at": "2026-12-20T06:19:40+09:00",
-     "url": "https://www.msn.com/ko-kr/sports/golf/%ED%95%9C%EB%AF%B8%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4%EC%84%9C-%EC%BD%94%EC%98%A4%EB%A1%B1-%EA%B3%A8%ED%94%84%EC%B1%84%EA%B0%80-%ED%8A%B8%EB%9F%BC%ED%94%84-%EC%9C%84%ED%95%9C-%EA%B9%9C%EC%A7%9D-%EC%84%A0%EB%AC%BC-%EB%AD%90%EA%B8%B8%EB%9E%98/ar-AA2jXxEQ",
-     "provider": "bing_news"
-    },
-    {
-     "title": "코오롱, 트럼프 대통령에게 한미 정상회담 골프 기념품 더 골든 얼라이언스 전달",
-     "source": "브릿지경제 on MSN",
-     "published_at": "2026-12-20T05:59:28+09:00",
-     "url": "https://www.msn.com/ko-kr/sports/golf/%EC%BD%94%EC%98%A4%EB%A1%B1-%ED%8A%B8%EB%9F%BC%ED%94%84-%EB%8C%80%ED%86%B5%EB%A0%B9%EC%97%90%EA%B2%8C-%ED%95%9C%EB%AF%B8-%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4-%EA%B3%A8%ED%94%84-%EA%B8%B0%EB%85%90%ED%92%88-%EB%8D%94-%EA%B3%A8%EB%93%A0-%EC%96%BC%EB%9D%BC%EC%9D%B4%EC%96%B8%EC%8A%A4-%EC%A0%84%EB%8B%AC/ar-AA2jXZAn",
-     "provider": "bing_news"
-    },
-    {
-     "title": "李대통령, 핵잠·전작권 진전 속…날아든 트럼프 '통상·투자 청구서'",
-     "source": "머니투데이",
-     "published_at": "2026-12-20T01:42:00+09:00",
-     "url": "https://www.mt.co.kr/politics/2026/12/20/2026122014045965724",
-     "provider": "bing_news"
-    },
-    {
-     "title": "밴스·루비오 대선가도 본격화..트럼프와 거리두기",
-     "source": "한국경제",
-     "published_at": "2026-12-20T00:47:00+09:00",
-     "url": "https://www.hankyung.com/article/202612201009i",
-     "provider": "bing_news"
-    },
-    {
-     "title": "트럼프, 마러라고서 이 대통령 맞이…골프 질문에 비즈니스 회담",
-     "source": "스페셜타임스",
-     "published_at": "2026-12-19T22:50:00+09:00",
-     "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=500277",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-20T13:20:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "북한이탈주민",
-   "prev_rank": 1,
-   "rank_change": "▼7",
-   "traffic": "2000+",
-   "heat_score": 58,
-   "news_count": 11,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"한정애, 민주당 국감 우수의원…북한이탈주민 대안교육 비위 등 지적\" — 재경일보 등 11건이 함께 보도됐어요.",
-   "related_naver": [
-    "북한이탈주민지원재단",
-    "북한이탈주민의 날",
-    "북한이탈주민법",
-    "북한이탈주민센터",
-    "북한이탈주민재단",
-    "북한이탈주민 뜻",
-    "북한이탈주민확인서",
-    "북한이탈주민 수"
-   ],
-   "related_topics": [
-    {
-     "label": "의정부시",
-     "from": "news"
-    },
-    {
-     "label": "위한",
-     "from": "news"
-    },
-    {
-     "label": "지역협의회",
-     "from": "news"
-    },
-    {
-     "label": "개최",
-     "from": "news"
-    },
-    {
-     "label": "북한이탈주민지원재단",
-     "from": "suggest"
-    },
-    {
-     "label": "북한이탈주민이 겪는 어려움",
-     "from": "suggest"
-    },
-    {
-     "label": "북한이탈주민의 보호 및 정착지원에 관한 법률",
-     "from": "suggest"
-    },
-    {
-     "label": "북한이탈주민 현황",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "한정애, 민주당 국감 우수의원…북한이탈주민 대안교육 비위 등 지적",
-     "source": "재경일보",
-     "published_at": "2026-12-20T01:11:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1180604",
-     "provider": "bing_news"
-    },
-    {
-     "title": "고양경찰서, 북한이탈주민 200여 명과 함께 ‘송년의 밤’ 개최",
-     "source": "메트로신문",
-     "published_at": "2026-12-19T15:10:00+09:00",
-     "url": "https://www.metroseoul.co.kr/article/20261219500072",
-     "provider": "bing_news"
-    },
-    {
-     "title": "[금주의 의정부시] 자립 지원부터 이웃 간 화합까지…북한이탈주민 정착 돕는다 外",
-     "source": "중부일보",
-     "published_at": "2026-12-19T01:21:00+09:00",
-     "url": "https://www.joongboo.com/news/articleView.html?idxno=363745680",
-     "provider": "bing_news"
-    },
-    {
-     "title": "태백경찰서 안보자문협의회, 북한이탈주민 자녀 등 5명에게 장학금 전달",
-     "source": "강원일보",
-     "published_at": "2026-12-18T01:04:00+09:00",
-     "url": "https://kwnews.co.kr/article/20261217500361",
-     "provider": "bing_news"
-    },
-    {
-     "title": "의정부시, 하반기 북한이탈주민지원 지역협의회 개최…취업 지원 논의",
-     "source": "국제뉴스",
-     "published_at": "2026-12-17T22:58:00+09:00",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3785509",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-20T13:00:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "psg",
-   "prev_rank": 2,
-   "rank_change": "▼7",
-   "traffic": "100+",
-   "heat_score": 51,
-   "news_count": 45,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"스포츠 뉴스 (12월 20일): 바르셀로나와 파리 생제르맹 모두 압도적인 승리…\" — Vietnam.vn 등 45건이 함께 보도됐어요.",
-   "related_naver": [
-    "psg 일정",
-    "psg 마멜로디",
-    "psg 선수",
-    "psgg",
-    "psg 유니폼",
-    "D264PSG347",
-    "Z264PSG186",
-    "V264PSG991"
-   ],
-   "related_topics": [
-    {
-     "label": "이강인",
-     "from": "news"
-    },
-    {
-     "label": "2연패",
-     "from": "news"
-    },
-    {
-     "label": "인터콘티넨털컵",
-     "from": "news"
-    },
-    {
-     "label": "아틀레티코",
-     "from": "news"
-    },
-    {
-     "label": "psgg",
-     "from": "suggest"
-    },
-    {
-     "label": "psg 순위",
-     "from": "suggest"
-    },
-    {
-     "label": "psg 경기",
-     "from": "suggest"
-    },
-    {
-     "label": "psg 선수",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "스포츠 뉴스 (12월 20일): 바르셀로나와 파리 생제르맹 모두 압도적인 승리를 거뒀고, 호날두는 더 많은 골을 넣을 수도 있었다.",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-20T14:40:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORURLZ3JUalFfSWdwUnl0SUQ5TVY3ZGZRdENkeDZST3oyTDRncGw0ckdRa1J5UVRFZU5YVjJSTTZhYlJYXzFkVXRZOFZEbE1ab1FLZC1DV2oxb0lPRlFNQW9kazFPVjhZTVJmRzZzYUU4THFwUnctZmZzckttUHpabDJ3RF9pSXRmRzd4aVFZNkJhZHoyU0MxbUdOUk9YUVVsM2J5V0dQWEFrMFE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "PSG가 테니스 경기처럼 극적인 승리를 거두며 프랑스컵 다음 라운드에 진출했습니다.",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-20T08:38:10+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQd0R5YUhPWEptenYzVHh5bWFBVHlJbmhnOWZELXRvWk9kZ0FuNHVvc2huM0prY2syUmhITEx1RVliVl9LVXJleVJ1Y3hMN01lUG5JQ05WbmdwS0NlNXBhMWJlVlBadU5DdDYtT1dEQnpDQ2FoMHhIcElBSUgxR04yRQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "PSG, 5부리그 생피에르 밀리자크에 6골…쿠프 드 프랑스 32강행",
-     "source": "재경일보",
-     "published_at": "2026-12-20T07:28:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rbkswUjN4Rkg5S1cxREdJaHpkazUwazBHVmlaaFczRDVIVTFicDFBUF9wQU91cUs3Q3dnZjFIZjdBbWdXNzZBT2RsRQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "PSG, 생피에르 밀리작 6-0 완파…‘쿠프 드 프랑스’ 32강 진출",
-     "source": "제민일보",
-     "published_at": "2026-12-20T07:26:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9halJVMXlmWmhLWG13bDUyNGlLTjc4aVhEWkdMRmFPNXN3ZWRiQVREQ3kyY0M5RGo1TWRiOXB4VlFQcFoxSXg3Ulg4eWotTTlWay0yRXZGNDI3X25Wak4yaXZpdVZXTkU?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "파리 생제르맹, 생피에르 밀리자크 6-0 완파하고 16강행",
-     "source": "재경일보",
-     "published_at": "2026-12-20T07:02:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90ZGR5bzY1MmcyLUhLNzd3MHhURjhQSEs5RkNwU1FtdzZoWnlvZzZPQ2VyUXVUQ2hBTWJ6UTdWUTc1d1JMeFVxcTViWQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-20T13:00:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "주식",
-   "prev_rank": 3,
-   "rank_change": "▼7",
-   "traffic": "10000+",
-   "heat_score": 73,
-   "news_count": 98,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"인터랙티브 브로커스, 주말 거래 출시... 미국 주식 거래 주 7일 24시간으…\" — SNS 타임즈 등 98건이 함께 보도됐어요.",
-   "related_naver": [
-    "주식시세",
-    "주식사는법",
-    "주식분석",
-    "국내주식",
-    "주식시장",
-    "철도주식"
-   ],
-   "related_topics": [
-    {
-     "label": "외국인",
-     "from": "news"
-    },
-    {
-     "label": "순매도",
-     "from": "news"
-    },
-    {
-     "label": "엔비디아",
-     "from": "news"
-    },
-    {
-     "label": "국내",
-     "from": "news"
-    },
-    {
-     "label": "주식시장",
-     "from": "suggest"
-    },
-    {
-     "label": "주식매수청구권",
-     "from": "suggest"
-    },
-    {
-     "label": "주식갤러리",
-     "from": "suggest"
-    },
-    {
-     "label": "주식시세",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "인터랙티브 브로커스, 주말 거래 출시... 미국 주식 거래 주 7일 24시간으로 확대",
-     "source": "SNS 타임즈",
-     "published_at": "2026-12-20T14:55:15+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUjlxMXRvSFlOYU5sY1l6MDJyVmJSTXhMSk80UFdyaktzYWtmeEFUZmNJa0FmeXVoeU1yNWRtc0pkS1IwajV1NGFWYXRKTVh4Z0ZkN1dLZ0dlNTZUR09NdlJoak40dkdpdjl6T1FyZ0VBOHhtaWYzSjlld1ZjdWtzRFliX0JQWEJXQXpEWGthYlE2OEc4OHNrUThsU0xwVXVyUUhZbjNSa0prOXk0TFJ1dEFOZFU2N0dIdEhr?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "CEO가 주식 팔면 따라 팔아야 할까? … ‘내부자 거래’ 기사 톺아보기 [매플 인뎁스]",
-     "source": "매일경제",
-     "published_at": "2026-12-20T14:18:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrQWt3amc4TEk5YTQxLU9zemVxRDhhbHRqNnBNckl5TkQyeVYwempyY3oyTXVWMWh1VU9XMl9mYW1JY2VQNkNPVUJEb1R5SDVNa1E?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "서학개미, 12월에도 美 주식 순매수 '3조 돌파'…'속슬' 꺾이고 엔비디아 '1위 탈환'",
-     "source": "프라임경제",
-     "published_at": "2026-12-20T14:17:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Qamxsb1N6Sk90Q0hhbTRfVS1rRnEyY012TlVYdENNSkJFb2FFbHJNLWs4WFRjbGZkUWQ1cEdjaXhZY3J1QWtKMGNYWEdlNERkZy1WY2N3LVhGRVB2Nm4yMDFRR05IaXRwTDBzUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'주식 고수 따라 사기' 막는다…금감원, 증권사 MTS 실시간 매매 공개 '제동'",
-     "source": "프라임경제",
-     "published_at": "2026-12-20T14:16:37+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13LWdyOG1OMWtmbFdicGpCb21nRUNTOXlVNENRTzh3SDNlTXlPd2RhcE5aYmw5OTM2b3BCWHBvVVh3LWtpeU55c0FEbTNXMGR2ZkxlNzd1YVc2YkFvbTNoclZYcFVielo5YXFqdg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "현대모비스, 주식매수청구 1조6000억 넘어도 램프 분할 예정대로… 하나증권은 BUY·목표가 55만원 유지",
-     "source": "한국면세뉴스",
-     "published_at": "2026-12-20T13:16:31+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55WkNWNGwtR2xBNmlNSVBJX240akhma0lUSmtnMzFSR2M3ejQ1Q0E0TEhmT2VrbXR5R2FkdjdZeWVYQUpxaF9tMGlmanFubkZaQVVkaUxRUFV2TlMzVjdiQThZTzN6ZDRjSGc?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-20T12:50:00+09:00"
   }
  ],
  "daily": [
@@ -955,20 +977,12 @@
    "total_heat": 261.0,
    "news_count": 98,
    "traffic": "10000+",
-   "summary": "\"인터랙티브 브로커스, 주말 거래 출시... 미국 주식 거래 주 7일 24시간으…\" — SNS 타임즈 등 98건이 함께 보도됐어요.",
-   "related_naver": [
-    "주식시세",
-    "주식사는법",
-    "주식분석"
-   ],
-   "related_topics": [
-    "외국인",
-    "순매도",
-    "엔비디아"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2026-12-20T14:05:18+09:00",
    "last_seen": "2026-12-20T15:20:51+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
    "rank": 5,
@@ -1031,20 +1045,12 @@
    "total_heat": 231.0,
    "news_count": 11,
    "traffic": "2000+",
-   "summary": "\"한정애, 민주당 국감 우수의원…북한이탈주민 대안교육 비위 등 지적\" — 재경일보 등 11건이 함께 보도됐어요.",
-   "related_naver": [
-    "북한이탈주민지원재단",
-    "북한이탈주민의 날",
-    "북한이탈주민법"
-   ],
-   "related_topics": [
-    "의정부시",
-    "위한",
-    "지역협의회"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2026-12-20T14:05:18+09:00",
    "last_seen": "2026-12-20T15:20:51+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
    "rank": 9,
@@ -1087,5 +1093,5 @@
   "news_count": 1,
   "at": "2026-12-19T23:21:47+09:00"
  },
- "daily_runs": 16
+ "daily_runs": 17
 }
