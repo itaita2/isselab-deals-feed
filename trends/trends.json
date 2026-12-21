@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-21",
- "updated_at": "2026-12-21T23:10:24+09:00",
- "updated_at_unix": 1797862224,
+ "updated_at": "2026-12-21T23:25:24+09:00",
+ "updated_at_unix": 1797863124,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,39 +14,133 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 8,
-   "total": 10
-  },
-  "google_suggest": {
    "ok": 9,
    "total": 10
   },
-  "google_news_rss": {
+  "google_suggest": {
    "ok": 10,
-   "total": 816,
+   "total": 10
+  },
+  "google_news_rss": {
+   "ok": 8,
+   "total": 611,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": null
+   "ok": 2,
+   "total": 23,
+   "http": 200
   },
   "news_provider_last": "google_news",
-  "news_provider": "Google News",
-  "fetched_at": "2026-12-21T23:10:24+09:00"
+  "news_provider": "Bing News · Google News",
+  "fetched_at": "2026-12-21T23:25:24+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "술",
-   "prev_rank": 1,
-   "rank_change": "-",
+   "keyword": "말자쇼",
+   "prev_rank": null,
+   "rank_change": "NEW",
    "traffic": "200+",
-   "heat_score": 84,
-   "news_count": 89,
+   "heat_score": 80,
+   "news_count": 31,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"음주운전 경찰관은 중징계, 함께 술 마신 동료들은 경징계\" — 재경일보 등 89건이 함께 보도됐어요.",
+   "summary": "\"말자쇼 결방…KBS 팬덤 방송\" — bnt뉴스 등 31건이 함께 보도됐어요.",
+   "related_naver": [
+    "말자쇼 방청신청",
+    "말자쇼 예매",
+    "말자쇼 재방송",
+    "말자쇼 부산",
+    "말자쇼 하남",
+    "말자쇼 창원",
+    "말자쇼 시청률",
+    "말자쇼 ott"
+   ],
+   "related_topics": [
+    {
+     "label": "김영희",
+     "from": "news"
+    },
+    {
+     "label": "1주년",
+     "from": "news"
+    },
+    {
+     "label": "KBS2",
+     "from": "news"
+    },
+    {
+     "label": "KBS",
+     "from": "news"
+    },
+    {
+     "label": "말자쇼 예매",
+     "from": "suggest"
+    },
+    {
+     "label": "말자쇼 방청",
+     "from": "suggest"
+    },
+    {
+     "label": "말자쇼 방청신청",
+     "from": "suggest"
+    },
+    {
+     "label": "말자쇼 김영희",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "말자쇼 결방…KBS 팬덤 방송",
+     "source": "bnt뉴스",
+     "published_at": "2026-12-21T21:27:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YLWJJWVFaOVgzUEdMRGhhbUVXQUJRODRLelozdURPWnA4dnJmZE9XSWlDN29oczBvOUR5LUpuemUxRGZYNHZOUVNadlpHLWwxbXFUck5sRWVOVzdyb2lxM19OVjc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'말자쇼' 결방, KBS 다큐 '팬덤' 편성",
+     "source": "비즈엔터",
+     "published_at": "2026-12-21T21:25:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00TUJ1M2xuX1RQZkNoZzYtemlSbU1GeDBVTnpZZXE4M2wxVDJPaWRrUHp6RVIxa09xeVJLYjNyTkVJY3ZGdDVGUVFoVUpxMDVtN0lFaWZ3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "사진=KBS2 '말자쇼' 제공",
+     "source": "전자신문",
+     "published_at": "2026-12-21T13:54:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigARBVV95cUxQWGc1ajVtVDZqNUozTEc4VWlZbUZxdWl1bHJDN0lwcDd1VW15Q1padTB4ZkxUM01oQVBVOS1QYmdscTlyZEk5UTRHT196MERiNUJPUWN2N3NFZk9HR21tT0JsdUNYYk02WVFpb1RMcWVlMVJNTG1uSGpIUXlCZ282TzY5UFZvdnU2bzZLcUJtWTJJcHZKVEZ0OV9RbW51Y2FEYXB2bDRkX2FZM0hYMFEwNEZxVk9BLTBSejJUZ3pPMm5ZZkpiSFRkVlJDZE4xR3RhV3ByNDFOUWZhb1lGQ25XUmlFZ2VrbjFPenI0VmV1aWNSUERwTktGRVA2eVEwNmZrLXZyMW1aVDFEMTd0cWtRY29rRHdhdXppNURoclFIRFZkYTdnZmRWU19YMkdqRktCU2VVV1RFTlpQZ19iUkZiZTMzaGZ2dEtuTlpUeDU4ckw3YkdGaDF6WjBCLUtVWVhHRnpCYkZreGNhREpOR2xneXpFMHlTUmFiTUktOU9JdzBkOFBEQWlmbENZUFBkZHN2MEhUejBsMVJ2OS1yaERrNndFbFFzbjQ5d3FvT05GRGVhVUE3NWpCWkQ1dUpfUTVrMHNLZU5HaHFKWkVnT3VuQmJsYTNCUnBRUXdxNVZwSFhIdzl1OG96UjREcVdYZU10cXF2ZEk1NE5EQU13R0lfWQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "사진=KBS2 '말자쇼'",
+     "source": "전자신문",
+     "published_at": "2026-12-21T11:35:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxOWEVQOFlUTDRLQ2JWdGJiZVloRll6UEVHRDVqNHY5eGNIRGlJTmxzckl4VGJ1VGVxRk5VUVFHdm5meVhpS0JXdERSbllHOG1QRWhGYW03alh4ZzlCX2NUcXN5WDYzak1zY0xZR3JJV3BscDI4Rmg4ZUZVaHNMT3JHT1FCdHdXbTNIWDZhcmxlSy1JQk1TdVRXQnNSN0lGaXVvVG5PVUVONnBSeVZpRFhNSkJZVktzM0xoZkVaYnh1dXJfdmtsUVZndDdWZ2llQVFVa0xjeWZHZ2VRU1ItbF85RGR6QVlUeERVYzhjVjluOVpuUzdlM0p1T2hYa1pDdWkzWWp0WUxEd25nVU1tQU85RzJYVVpCMm4yMy03WlRTZ0ZiMm51VEdLaTJyYzBOSTIxNlR5TlRMa055NmxOVU9zZnFvNDdibWFYR0ptOU9RcG5OSG81UUllQ0JweDBsMUQ5a2JiZXRFRlktdjVGeDYzWlA2cTBCS0JBa2lqanV2LURLeEFLZkI5WXlEc1puaTZwcGplbklWeUF2MDNObjh6MC1hQVVib3JuZ0NwSWYyb2tNWTVYZTVpSWtCYlVJUF82Njg3X3FURHU0MmtuV3pGbDNMWFZtMF9URHpLOQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "사진=KBS2 '말자쇼'",
+     "source": "전자신문",
+     "published_at": "2026-12-21T07:03:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxPYmkxZFM1dHA1NmpOdzR5NnNWTXNBazlDeE5pOW9ocmkxZENndERkS3p1MTRSNEVZZFpnTi1tODF4eFBOWVJmeUhKTkhJWElON2dIc2JZVU5pcEV5NW9EM2xjQkV0Ry16eS1GLTRNZkN4RGxWRE10aVZmeERJM0h6aXBFcC1PbUIwUGdROG85WFRiVFY2Um1ubGRnLWFPSlNfVy1hUmFGZ05sSUZZMWN5cWlORUlOd2VUVTJ1S0tpcXpaVEN2MEJLYmhfcmJEY3k3Y1YwdllPTF9iTkNSM0tWMUU1c2JGX0tjemM0ZXpVWFpLaE82MjJ5LVZNWHA0LXJkTjljTzVHWnI5eGZscjdkOWF0X1FnUGY2LTF6UXIyLS1MTzRxXzRKY215REYteURrV0R5Z1Q0RHMwNnh0S0NjSkNQa2g0Z2hfZVFEdmlCT3BSTFQzZVBRY0x4Tld2bXRQOGRwcnJfM2JHWldSdHdKaEdOZlRHcHdUQjZRZFhmeWJKLTVLcHQ4Q0JVQUNhQjlCUVVXdlRBVnltZm9fYU15eHVxWXR3OE5sWWZwMGtZSHdlRFpfcXd3S0tHbVBuOEQ0TmFkdW1QRTBPckdmcVRmTmJrbjlOWjBMdHlmOA?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-21T22:10:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "술",
+   "prev_rank": 1,
+   "rank_change": "▼1",
+   "traffic": "500+",
+   "heat_score": 76,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"[현장] “가글했어요” 했지만 ‘면허정지’…술 덜 깬 제주 출근길\" — 제주의소리 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "술 빨리 깨는법",
     "근처 술집",
@@ -59,19 +153,15 @@
    ],
    "related_topics": [
     {
-     "label": "취해",
+     "label": "출근길",
      "from": "news"
     },
     {
-     "label": "새로",
+     "label": "소비",
      "from": "news"
     },
     {
-     "label": "공개",
-     "from": "news"
-    },
-    {
-     "label": "롯데칠성음료",
+     "label": "경찰",
      "from": "news"
     },
     {
@@ -89,52 +179,56 @@
     {
      "label": "수리부엉이",
      "from": "suggest"
+    },
+    {
+     "label": "술탄 오브 더 디스코",
+     "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "음주운전 경찰관은 중징계, 함께 술 마신 동료들은 경징계",
-     "source": "재경일보",
-     "published_at": "2026-12-21T21:13:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QUG1qMEF4ZURoa2JTcWRhVklnU0NEZ2pVUC1nY2NvT3g5bnl5VnFtcmNuOXVnMFBxU1lXRVhGbTh1SWV3bkswODRPRQ?oc=5",
-     "provider": "google_news"
+     "title": "[현장] “가글했어요” 했지만 ‘면허정지’…술 덜 깬 제주 출근길",
+     "source": "제주의소리",
+     "published_at": "2026-12-21T12:15:00+09:00",
+     "url": "https://www.jejusori.net/news/articleView.html?idxno=509491",
+     "provider": "bing_news"
     },
     {
-     "title": "김진경 출산 5개월차, 모유 수유 중 ‘짠한형’ 출연‥술 입에도 안 댔다",
-     "source": "뉴스엔",
-     "published_at": "2026-12-21T20:02:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHRkh2ZWdmMnBWN2ZhX2tGQWpxU3p2Z1E4d21oRzFTQ1NycU5fRndvYmw2SUpXeXBJYnJsTFVuRFZYcWlOZElRZnBrUURqN1pSV01qQm1qamNzX3ZrMkxIRVVEMVZ4YXNKc19fSDBXdmY1T1VhcXN3YWN5dw?oc=5",
-     "provider": "google_news"
+     "title": "김진경 출산 5개월차, 모유 수유 중 짠한형 출연‥술 입에도 안 댔다",
+     "source": "뉴스엔 on MSN",
+     "published_at": "2026-12-21T12:02:51+09:00",
+     "url": "https://www.msn.com/ko-kr/entertainment/%EC%9C%A0%EB%AA%85-%EC%9D%B8%EC%82%AC/%EA%B9%80%EC%A7%84%EA%B2%BD-%EC%B6%9C%EC%82%B0-5%EA%B0%9C%EC%9B%94%EC%B0%A8-%EB%AA%A8%EC%9C%A0-%EC%88%98%EC%9C%A0-%EC%A4%91-%EC%A7%A0%ED%95%9C%ED%98%95-%EC%B6%9C%EC%97%B0-%EC%88%A0-%EC%9E%85%EC%97%90%EB%8F%84-%EC%95%88-%EB%8C%94%EB%8B%A4/ar-AA2k2sq3",
+     "provider": "bing_news"
     },
     {
-     "title": "‘37kg 감량’ 풍자, 잇몸 치료 끝났다..바로 술 먹방 “혈당스파이크로 쓰러져” (풍자테레비)",
-     "source": "Chosunbiz",
-     "published_at": "2026-12-21T19:48:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRk1oVE5iaG9EcVlqMU5rTGhMS3JoRWtoVW1aSjRoeGx2cTZQY3NObU5XcE5rOUpQMGFmT1hEZDF0QlRoTXdPVGl4MGRweGFXTTB2bEptb1hWS0R0VzFPcnVLVjgzQk85d3JGeEF2bnNwajh3MWNvU3Z3S1pDLTNRbk55MHowWGw2WENQV1gxZm95cGvSAacBQVVfeXFMTlFqMU9KXzRBLWxBNWh5aUQ2TkxaWUhYOU1BSV9MUExkaFlNMkRSdlFyTjQ2QzFISzMwd3ZCckNWRWVndjVIdTREX3VrQTZzYnI4VXU2THRBVFRJWFo3UDZoUWhVQm82N3Y2VjVuN1lrbldGV0NoUGE2dWlxLTdJODA5NTdUZW9FbWFlckRCRF9EUjdMZkhpSGRJWTlJMmFvbmhWSUxfaGc?oc=5",
-     "provider": "google_news"
+     "title": "\"술 깬 줄 알았는데…\" 제주서 출근길 음주운전자 잇따라 적발",
+     "source": "연합뉴스",
+     "published_at": "2026-12-21T11:41:00+09:00",
+     "url": "https://www.yna.co.kr/view/AKR20261221057100056",
+     "provider": "bing_news"
     },
     {
-     "title": "‘37kg 감량’ 풍자, 잇몸 치료 끝났다..바로 술 먹방 “혈당스파이크로 쓰러져” (풍자테레비)",
-     "source": "OSEN",
-     "published_at": "2026-12-21T19:47:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UN2RPeDk4cGRIdndmdHpvWmFXN1B3a0F1VW1HUWZjS0hMQUl3M0VNaGVMUUFyWi1kNnhOTUtWd1E0RkU4amdrWlZKTTNPdEctLWV1bg?oc=5",
-     "provider": "google_news"
+     "title": "비만치료제에 술·디저트 덜 사는 英…크리스마스 특수 ‘흔들’",
+     "source": "지디넷코리아",
+     "published_at": "2026-12-21T09:53:00+09:00",
+     "url": "https://zdnet.co.kr/view/?no=20261221084147",
+     "provider": "bing_news"
     },
     {
-     "title": "롯데칠성음료, 새로 신규 광고 '술,고래를 찾아서' 공개",
-     "source": "마일드경제",
-     "published_at": "2026-12-21T19:07:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qd01yQ05kd2Y1aUZXTTcxV215bjRJemRJb29kMkhqUVljUjlBSUdJX1F0QzUxLW9fOG1ISzF3VmNMVXdYQ2RmRVhKUnc0WXU2ZUVESzJWZmFGbFRpQzM1R3lmbGhRREg1aldR?oc=5",
-     "provider": "google_news"
+     "title": "술 소비 줄어도 무알코올은 성장세... 유통·주류업계 판매 전략 재편",
+     "source": "월요신문 on MSN",
+     "published_at": "2026-12-21T09:22:40+09:00",
+     "url": "https://www.msn.com/ko-kr/news/other/%EC%88%A0-%EC%86%8C%EB%B9%84-%EC%A4%84%EC%96%B4%EB%8F%84-%EB%AC%B4%EC%95%8C%EC%BD%94%EC%98%AC%EC%9D%80-%EC%84%B1%EC%9E%A5%EC%84%B8-%EC%9C%A0%ED%86%B5-%EC%A3%BC%EB%A5%98%EC%97%85%EA%B3%84-%ED%8C%90%EB%A7%A4-%EC%A0%84%EB%9E%B5-%EC%9E%AC%ED%8E%B8/ar-AA2k2lHf",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-21T21:40:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "셀트리온",
    "prev_rank": 2,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "200+",
    "heat_score": 79,
    "news_count": 60,
@@ -225,16 +319,16 @@
    "pub_at": "2026-12-21T21:30:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "대한민국 과학기술정보통신부",
    "prev_rank": 3,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 72,
-   "news_count": 56,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"한국인공지능법학회, 엄열 과기정통부 실장에 공로상 수여\" — 지디넷코리아 등 56건이 함께 보도됐어요.",
+   "heat_score": 61,
+   "news_count": 11,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"한국인공지능법학회, 엄열 과기정통부 실장에 공로상 수여\" — 지디넷코리아 on MSN 등 11건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -242,15 +336,15 @@
      "from": "news"
     },
     {
-     "label": "심흥선",
-     "from": "news"
-    },
-    {
      "label": "AI",
      "from": "news"
     },
     {
-     "label": "우수과학자",
+     "label": "한국",
+     "from": "news"
+    },
+    {
+     "label": "배경훈",
      "from": "news"
     },
     {
@@ -265,53 +359,53 @@
    "articles": [
     {
      "title": "한국인공지능법학회, 엄열 과기정통부 실장에 공로상 수여",
-     "source": "지디넷코리아",
-     "published_at": "2026-12-21T22:43:24+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlMWxjakR5MzNzazVOZHRVRHUtODBRTUEyVDI4Yi00RmRVcmJlVkkwZE9DWXUteTNHUWNLUFhBbDNOdnlhTjRlNk9qbkVHVDhVWWNLMW1B?oc=5",
-     "provider": "google_news"
+     "source": "지디넷코리아 on MSN",
+     "published_at": "2026-12-21T14:43:24+09:00",
+     "url": "https://www.msn.com/ko-kr/news/other/%ED%95%9C%EA%B5%AD%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EB%B2%95%ED%95%99%ED%9A%8C-%EC%97%84%EC%97%B4-%EA%B3%BC%EA%B8%B0%EC%A0%95%ED%86%B5%EB%B6%80-%EC%8B%A4%EC%9E%A5%EC%97%90-%EA%B3%B5%EB%A1%9C%EC%83%81-%EC%88%98%EC%97%AC/ar-AA2k3zqf",
+     "provider": "bing_news"
     },
     {
-     "title": "내년 집단기초연구에 4693억 투입…505개 과제 지원",
-     "source": "한국방송뉴스",
-     "published_at": "2026-12-21T18:35:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4zSkFUTmR2clhsU085V0JzcFpieGlITVRKY1E3RGw4bC1aeU9LajFYaEJydTB3dFBLMzlOaEo4blRWZ21KdEdSX3pCV2tfMEJ4azZyNkpDTkNWSTdyR1E?oc=5",
-     "provider": "google_news"
+     "title": "배경훈 부총리 \"피지컬 AI 1강, 전 세계가 중국 아닌 한국 찾게 해야\"",
+     "source": "머니투데이",
+     "published_at": "2026-12-21T13:17:00+09:00",
+     "url": "https://www.mt.co.kr/tech/2026/12/21/2026122112150319188",
+     "provider": "bing_news"
     },
     {
-     "title": "과기정통부, 집단 기초연구에 4천693억 투입…선도연구센터는 ‘미래연구센터’로 개편",
-     "source": "교수신문",
-     "published_at": "2026-12-21T18:05:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CckZmUzhVVEVkOFBOQXF4aW4xeGNfQ3ZtUnMzQXNQYi1QVU1FbHpFMG14SDVSa3ZTWWFBcWI2OU5IVWpqOWlGd1M3QVF3UllZbFk4T2hrSHVPSUdTWnZPbk11QTBPZzQ?oc=5",
-     "provider": "google_news"
+     "title": "과기부, 우수 과학기술인 17명 시상",
+     "source": "세계일보",
+     "published_at": "2026-12-21T08:30:00+09:00",
+     "url": "https://www.segye.com/newsView/20261221514961",
+     "provider": "bing_news"
     },
     {
      "title": "대한민국 '우수과학자 포상' 통합시상식",
      "source": "대전일보",
-     "published_at": "2026-12-21T17:15:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuNnY2UGp2Uk1RWkp4a2cyd094Z0pqcFRrcXJxcFZ4SnpyazNIZEdWOWt1QXRGQ0tQR0FPbTJJeXBDMEtEalhzY1ZCYWhzcUgtdnJvZmhUZ2wwZU5KMEZ1UTZOT1N1R0xZRUhTLWJXNNIBc0FVX3lxTE1EaG1kbDh3Z0wzQXJQQzdBczFGVHE3OUNLM05Wem5DQjRTMkp1WGdIbzJjSGhYWXVXTnBDZkwyR09SUXdzdGRFWGVHd09MYlNob3dnUWtGVE9BbEN5a2FZX01qb1ctVlMwY1NKU2YyY20yNVE?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-21T05:20:00+09:00",
+     "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2322270",
+     "provider": "bing_news"
     },
     {
-     "title": "심흥선 등 우수과학자 17인, '세계적 연구성과'로 한 해 빛냈다",
-     "source": "www.cwn.kr",
-     "published_at": "2026-12-21T17:06:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGSGFkemZ1M0hWYzFaZEg4QnJvZ2dVb2N6OFpaWGZjUVZkenlmZmZ1QlgxUktTVUo3dDRIbWU5akozb3NWalNtc0tfbl9sTGFONXpqSWNiQzdaeElBMjZaenh3?oc=5",
-     "provider": "google_news"
+     "title": "한국 과학기술정보통신부, 피지컬 AI 현장 적용 우선 추진",
+     "source": "Unite.AI",
+     "published_at": "2026-12-21T03:54:00+09:00",
+     "url": "https://www.unite.ai/ko/south-koreas-science-ministry-prioritizes-physical-ai-field-deployment/",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-21T21:30:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "전지",
    "prev_rank": 4,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 79,
-   "news_count": 84,
+   "heat_score": 80,
+   "news_count": 83,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"엔켐 이어 하나기술도 회생 신청…2차전지 업계 유동성 경고\" — 재경일보 등 84건이 함께 보도됐어요.",
+   "summary": "\"엔켐 이어 하나기술도 회생 신청…2차전지 업계 유동성 경고\" — 재경일보 등 83건이 함께 보도됐어요.",
    "related_naver": [
     "전지적 참견 시점",
     "전지현",
@@ -336,7 +430,7 @@
      "from": "news"
     },
     {
-     "label": "전고체전지",
+     "label": "보령시",
      "from": "news"
     },
     {
@@ -396,16 +490,16 @@
    "pub_at": "2026-12-21T21:10:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "농구",
    "prev_rank": 5,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "200+",
    "heat_score": 73,
-   "news_count": 99,
+   "news_count": 100,
    "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"아산시장애인복지관, ‘제6회 충청남도 장애농구인 가족 한마당’ 성료\" — 아산포커스 등 99건이 함께 보도됐어요.",
+   "summary": "\"아산시장애인복지관, ‘제6회 충청남도 장애농구인 가족 한마당’ 성료\" — 아산포커스 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "프로농구 순위",
     "농구 일정",
@@ -430,15 +524,15 @@
      "from": "news"
     },
     {
-     "label": "여자농구",
+     "label": "발달장애인",
      "from": "news"
     },
     {
-     "label": "농구 아시안게임",
+     "label": "농구공",
      "from": "suggest"
     },
     {
-     "label": "농구공",
+     "label": "농구 아시안게임",
      "from": "suggest"
     },
     {
@@ -473,29 +567,29 @@
      "provider": "google_news"
     },
     {
+     "title": "프로농구 LG, KCC 꺾고 5연승·4위 도약…마레이 트리플더블",
+     "source": "조선일보",
+     "published_at": "2026-12-21T21:48:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NT21HX0JWZ05EV1pORUhGaUNmNkpXUWY0dVMycW1td1hTNkpRUzV0VjdXeThEck1ROTI0Z1FuWTFNZGlTblBEcjJicElNYV9QRjYtZDNUb3JWdmZWVWJrM2pWZDdsXzdJajkyVTBFS0JXYmFhWTRF?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "프로농구 LG, KCC 꺾고 5연승 질주…마레이 2경기 연속 ’트리플 더블’",
      "source": "연합뉴스TV",
      "published_at": "2026-12-21T21:46:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VSU9mMGZrY3lpbzVKbHRWYmNnQ2xXZ2pwT3FwWXJOUFM0NW82RGdiS2pCaDN0ekRwRFBQM2FJdk1JeXJTM05MSGFRM0V6RTVXcGNvbnB6VE1qeUJVRUNxX1B6cG1Kbjg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'델라로사 데뷔' 여자농구 신한은행, 최하위 하나은행 대파…단독 선두",
-     "source": "뉴스1",
-     "published_at": "2026-12-21T21:45:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fV2lWZExHQkdfRUxSRGZLRkNaSGJFcmFwNlF1a3FLdnFvbWFhNzRTVnZLRkFyQnAxYzd4eUJVUVl2a0h4aVgxR2FRZE81Rjh0T2tyYWRFOXpxUQ?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-21T21:10:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "병사",
    "prev_rank": 6,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "2000+",
-   "heat_score": 79,
+   "heat_score": 80,
    "news_count": 75,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -584,81 +678,12 @@
    "pub_at": "2026-12-21T21:00:00+09:00"
   },
   {
-   "rank": 7,
-   "keyword": "중앙대 학생총회",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "5000+",
-   "heat_score": 81,
-   "news_count": 91,
-   "news_new_1h": 3,
-   "news_provider": "Google News",
-   "summary": "\"중앙대, '대법원장 탄핵 규탄' 학생총회 개의…2013년 이후 처음\" — 뉴시스 등 91건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "모교",
-     "from": "news"
-    },
-    {
-     "label": "개의",
-     "from": "news"
-    },
-    {
-     "label": "탄핵",
-     "from": "news"
-    },
-    {
-     "label": "규탄",
-     "from": "news"
-    }
-   ],
-   "articles": [
-    {
-     "title": "중앙대, '대법원장 탄핵 규탄' 학생총회 개의…2013년 이후 처음",
-     "source": "뉴시스",
-     "published_at": "2026-12-21T22:22:12+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPZDhWYS16TWxGakF1ODZ1SldON2Qwc09KNlVuUFpTZnlwZzNXUGttcVV3Y3NNRUp5SkxROU1OUm1QMWhaSTM4UXRlUkx3VnBKLVJOVkM1QUhoeFVVRVhoZtIBeEFVX3lxTE5TbXgydnVEdHRkamtNY1NaMDBTTDVvWXhjb1R1d0dLRzJ5dnpZWEZQdE1kVW9pLWRTZVFZMEJWRWRKOXZwWjZlVGp4TnktWGRMaW1FRGJ5M19KaHVvV0RsZmhtT3c1UE5lU2lWb0lrWWNxcGZfQjRhcg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“대통령이 동문이지만”…2384명 채운 중앙대 학생총회 열었다",
-     "source": "미주중앙일보",
-     "published_at": "2026-12-21T22:12:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXMzdKcnBuQzNkSFlpOWZ6MFdOel9tX2p0VWxadFp1UjZHYUE2eXIzWkVtVWF4OG5LSG1mZGd4Ti00ZWVIaEdLb3d2SzhjN2xyTzFLMGhCTmpYTHZSTnhSZ2pB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'이재명 대통령 모교' 중앙대 학생총회 개의…13년만",
-     "source": "m.news.sbs.co.kr",
-     "published_at": "2026-12-21T22:10:29+09:00",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWHplYzhCQWk0Q25tN0d6ZG1JVG05T1BycWtNMWtRYnVUaHdidENxRS1ONXdVeElJSlRZdEdCMnFiRkNOS1pkVl9uRGw2VjZGVFZuUXpDR01iMEtBOXk1YUJLaVBKQllCQ3d0RzNQSnYwbW13WnZOU0RuTmpOcmg2YmVqdklydElqWFZDem1MekVnNU9WVE1oUGJoOUFMZEpreE5ITzNyU2NMNFE2SGc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[속보] ‘이 대통령 모교’ 중앙대 학생총회 개의…조희대 탄핵 논의",
-     "source": "한겨레",
-     "published_at": "2026-12-21T22:10:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hZFBCYWZSb3RCZ1VJZG9ncEg3Z0U3YU5CMGt3WnNPYkFEMUNGdEFFYkFmcF9GREFlZlRIY2dsYUFaOU43SERxQ1Z3Y000QWx6TjJkeGFMMnNYVUk5Njg1bHFlVTExT0hvSXR6UzNiTVZHdw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "`이 대통령 모교` 중앙대 13년 만에 학생총회 개의…연세대도 집결 시작",
-     "source": "부산일보",
-     "published_at": "2026-12-21T22:05:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Pcmkya0VpYmFqRXZKTm1GdnBLZUVnQXNsbmxOOFhPb0o1a05FdEpVWUtRcW9MclJsVFlXQzNWZ1hVTVFRQWNzbUVPTUlPWW05ekhTdFZyeG55Q193REVId1dEUmdyZ1lZLUZoc0dkQ19QTkhQVTFCSw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-21T20:50:00+09:00"
-  },
-  {
    "rank": 8,
    "keyword": "의정부",
-   "prev_rank": 7,
-   "rank_change": "▼1",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "100+",
-   "heat_score": 61,
+   "heat_score": 63,
    "news_count": 100,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -695,11 +720,11 @@
      "from": "suggest"
     },
     {
-     "label": "의정부시청",
+     "label": "의정부성모병원",
      "from": "suggest"
     },
     {
-     "label": "의정부성모병원",
+     "label": "의정부시청",
      "from": "suggest"
     },
     {
@@ -749,14 +774,14 @@
   {
    "rank": 9,
    "keyword": "선택적 모병제",
-   "prev_rank": 8,
-   "rank_change": "▼1",
+   "prev_rank": 9,
+   "rank_change": "-",
    "traffic": "100+",
-   "heat_score": 57,
+   "heat_score": 60,
    "news_count": 92,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"“선택적 모병제 내년 시행” 발표했지만…핵심은 ‘청년 선택권’보다 병력 부족…\" — 농어업경제귀농신문 등 92건이 함께 보도됐어요.",
+   "summary": "\"선택적 모병제 ‘기술집약 부사관’ 만든다…“전역 땐 최대 1억 저축 가능”\" — 한겨레 등 92건이 함께 보도됐어요.",
    "related_naver": [
     "선택적 모병제 시행",
     "선택적 모병제 나이",
@@ -766,11 +791,11 @@
    ],
    "related_topics": [
     {
-     "label": "당정",
+     "label": "부사관",
      "from": "news"
     },
     {
-     "label": "부사관",
+     "label": "당정",
      "from": "news"
     },
     {
@@ -800,6 +825,13 @@
    ],
    "articles": [
     {
+     "title": "선택적 모병제 ‘기술집약 부사관’ 만든다…“전역 땐 최대 1억 저축 가능”",
+     "source": "한겨레",
+     "published_at": "2026-12-21T22:09:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lM2I3V2dBaGZuQmU2S2J0bEtrdjhPaGs0Tm9OMWlNVXdlZWRqRUVIUmVOM0hQU1R4a1J3WWdCb3cxdXVZcE9VbUlISk1sdkdmak9renhnMzkyeFdwdm5qRnZjZm5JY1lB?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "“선택적 모병제 내년 시행” 발표했지만…핵심은 ‘청년 선택권’보다 병력 부족 대응",
      "source": "농어업경제귀농신문",
      "published_at": "2026-12-21T21:35:43+09:00",
@@ -826,13 +858,6 @@
      "published_at": "2026-12-21T21:15:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oaFdDQ0Q5SlpuUkpaQkxieERvOXQzall4VlF4UUFvaWVtZU9mWmlGeWhBeXFfN2hNTmlmWWNmSXNqZWMydTFvc2Ixc0ZGb1d0d1pYczVNMTJlM0NEa0VF0gFfQVVfeXFMT2hoV0NDRDlKWm5SSlpCTGJ4RG85dDNqWXhWUXhRQW9pZW1lT2ZaaUZ5aEF5cV83aE1OaWZZY2ZJc2plYzJ1MW9zYjFzRkZvV3R3WlhzNU0xMmUzQ0RrRUU?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "선택적 모병제 내년 시행… 기술집약 부사관 3년 복무, 월 평균 소득 400만 원",
-     "source": "www.newscenterkorea.com",
-     "published_at": "2026-12-21T21:14:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CalJuVTl2bkdpeXpscEtncEQwbEk0SjJmVE4tanlKZ0JhVW96ZDVpUzdid00xNDNYODI4UDBsOVBTVGFTYVVWZFdKRVNnYU5ELW56VFlQcG1vMjl0TEZjN0ZRelh5YVJIVHE4QVJDcnk3Zw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-21T20:20:00+09:00"
@@ -840,10 +865,10 @@
   {
    "rank": 10,
    "keyword": "노희경",
-   "prev_rank": 9,
-   "rank_change": "▼1",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "1000+",
-   "heat_score": 63,
+   "heat_score": 67,
    "news_count": 70,
    "news_new_1h": 0,
    "news_provider": "Google News",
