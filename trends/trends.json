@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-21",
- "updated_at": "2026-12-21T18:36:52+09:00",
- "updated_at_unix": 1797845812,
+ "updated_at": "2026-12-21T18:40:24+09:00",
+ "updated_at_unix": 1797846024,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,31 +22,31 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 9,
-   "total": 563,
+   "ok": 10,
+   "total": 620,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 1,
-   "total": 12,
-   "http": 200
+   "ok": 0,
+   "total": 0,
+   "http": null
   },
   "news_provider_last": "google_news",
-  "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-21T18:36:52+09:00"
+  "news_provider": "Google News",
+  "fetched_at": "2026-12-21T18:40:24+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "이종섭",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 77,
-   "news_count": 31,
-   "news_new_1h": 0,
+   "news_count": 32,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"[속보] 檢 \"윤석열 징역 5년 구형\"…무죄 받은 尹 '런종섭 지시' 항소심선…\" — 프레시안 등 31건이 함께 보도됐어요.",
+   "summary": "\"尹 '이종섭 도피' 2심도 징역 5년 구형…내년 1월19일 선고(종합)\" — 뉴시스 등 32건이 함께 보도됐어요.",
    "related_naver": [
     "이종섭 교수"
    ],
@@ -68,23 +68,30 @@
      "from": "news"
     },
     {
-     "label": "이종섭 교수",
-     "from": "suggest"
-    },
-    {
      "label": "이종섭 장관",
      "from": "suggest"
     },
     {
-     "label": "이종섭 교수 서울대",
+     "label": "이종섭 교수",
      "from": "suggest"
     },
     {
      "label": "이종섭 재판",
      "from": "suggest"
+    },
+    {
+     "label": "이종섭 근황",
+     "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "尹 '이종섭 도피' 2심도 징역 5년 구형…내년 1월19일 선고(종합)",
+     "source": "뉴시스",
+     "published_at": "2026-12-21T17:58:42+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGczFEdHB1UkNfRGw5T2U3elhuaTRWWTJSejJXTjVYVHNrdTZENWd6X3h4T094aFVBY2NZRGZxVnFZajJyQkNVcHdOdlE3cE50bFlvMml5U2dUM1hwZFI3RNIBeEFVX3lxTE1kZlRDdlF0akd0b095MkFScXlYeW0tcU9GZk1ma1V0bkpxYm9mUExJTlJRMTVwRHhLQmx0Q0lCbnVLVlRiajZmUklVeGFocHhiTVQwNS14ck1Sei1fQ0xaM3hCYUJEVHdpLWpYelhJWW5MbkRCcjdaSw?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "[속보] 檢 \"윤석열 징역 5년 구형\"…무죄 받은 尹 '런종섭 지시' 항소심선 바뀔까",
      "source": "프레시안",
@@ -112,13 +119,6 @@
      "published_at": "2026-12-21T16:20:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oNm9tQllYdmcxOU85YmpSQkJocXZBZF9xTUE3Uy1qbFdFY1B2Y2JVRUJ6QkszQ01zbGFnWEl5STR4ajJ1c2ZhREtnaHVfTk84T3BYNUJuTlY1cnFoSC1yT3BXa3lQcjlDRENzSUtjNNIBc0FVX3lxTFA4eTFXbGI5amZydkc2R2kxLW1reFI1S0cxR0Nyd3ljdDJ3NDIzU3VfTlVweHJnWW5ad2ZfSTJYSENGZENCMG5DeTAtdVZFTmxwTEY5QkdLaWdpU2dfcG0yVEVkZ0JFOG9hYXJOVEEtV3A3OWs?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "특검, '이종섭 전 장관 도피' 윤석열 2심서 징역 5년 구형",
-     "source": "대구MBC",
-     "published_at": "2026-12-21T16:03:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB6VjBoeEgyY1R3SUNiMlp1ajhiU2ZJUUdOZHdJM1FQNEtaZERMWU1XU0hYY196Q1lveHEyY1g1UTdSOTVIamtxRXByOFM?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-21T17:30:00+09:00"
@@ -126,14 +126,14 @@
   {
    "rank": 2,
    "keyword": "최민희",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 84,
    "news_count": 92,
-   "news_new_1h": 22,
+   "news_new_1h": 21,
    "news_provider": "Google News",
-   "summary": "\"[속보] 최민희 재심신청 기각…당원권 정지 2년 확정\" — 연합뉴스TV 등 92건이 함께 보도됐어요.",
+   "summary": "\"[속보] 최민희 당원권 정지 2년 확정…與윤리심판원, 재심신청 기각\" — 시사저널 등 92건이 함께 보도됐어요.",
    "related_naver": [
     "최민희 의원",
     "최민희 징계"
@@ -144,15 +144,15 @@
      "from": "news"
     },
     {
-     "label": "당원권",
-     "from": "news"
-    },
-    {
-     "label": "정지",
-     "from": "news"
-    },
-    {
      "label": "2년",
+     "from": "news"
+    },
+    {
+     "label": "윤리심판원",
+     "from": "news"
+    },
+    {
+     "label": "당원권",
      "from": "news"
     },
     {
@@ -173,6 +173,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "[속보] 최민희 당원권 정지 2년 확정…與윤리심판원, 재심신청 기각",
+     "source": "시사저널",
+     "published_at": "2026-12-21T18:34:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ydTBZOWJweWdNYTBpRjkxSDdjOG9xczNqSnVqYm8tZE8zaUcySkl6ZVBORzhPaFlnNTBfMTRYc2lEeUNHVzN0cVI0MWYxMVE4SDcwa0g1V25MU1dpbkxPc20ySVRSXzFmVENWeS1Xd9IBc0FVX3lxTE5BZ1BPcFQ1dlNQY3BfSVRMcmltRVplWFBXNTIxN2VaS1JvRG1ZV2FHaHZjaVJQaGJ3eWphb0NSWnZLOF9oSzBIT2dMQ3Q3VVpYZHJBei1FSHZrVVNZY1B6MTlaV2ZPYXo2WWI3VFhRWFNZS2s?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "[속보] 최민희 재심신청 기각…당원권 정지 2년 확정",
      "source": "연합뉴스TV",
@@ -200,13 +207,6 @@
      "published_at": "2026-12-21T18:31:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVaXo3bjAzUE5pTjdfQ3plU3lWQXF5MWZac1JkbDNPSloyQnRDTnhtNG02eXBDOUhMMGNyM3gtLTc2aVFzZ25ibEVJWl9Hdnk3bERQTW5FMF9XRlRSZUE?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "[속보] 與윤리심판원, 최민희 당원권 정지 2년 확정…재심신청 기각",
-     "source": "한국경제",
-     "published_at": "2026-12-21T18:29:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DMDZZZHpySDdMcEVSRUlHbGFBNFM0bS1nQTZ3NkdHaFRxRzVtQnpiVndFbjRsaGYxSmtsakJPWWd2OTcyZHlWMzRKc0NpQzdxWnphaTlGLWY4Zw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-21T17:20:00+09:00"
@@ -214,32 +214,16 @@
   {
    "rank": 3,
    "keyword": "new zealand vs australia",
-   "prev_rank": 1,
-   "rank_change": "▼2",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "100+",
-   "heat_score": 62,
-   "news_count": 7,
+   "heat_score": 61,
+   "news_count": 6,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"Australia vs New Zealand 라이브 스코어, 크리켓 경기 스코…\" — Footboom 등 7건이 함께 보도됐어요.",
+   "summary": "\"Australia vs New Zealand 라이브 스코어, 크리켓 경기 스코…\" — Footboom 등 6건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
-    {
-     "label": "Qualifier",
-     "from": "news"
-    },
-    {
-     "label": "Esports",
-     "from": "news"
-    },
-    {
-     "label": "Nations",
-     "from": "news"
-    },
-    {
-     "label": "Round",
-     "from": "news"
-    },
     {
      "label": "new zealand vs australia flag",
      "from": "suggest"
@@ -254,6 +238,14 @@
     },
     {
      "label": "new zealand vs australia rugby results",
+     "from": "suggest"
+    },
+    {
+     "label": "new zealand vs australia today match",
+     "from": "suggest"
+    },
+    {
+     "label": "new zealand vs australia test series live telecast in india",
      "from": "suggest"
     }
    ],
@@ -287,10 +279,10 @@
      "provider": "google_news"
     },
     {
-     "title": "Australia vs New Zealand 0–1 | Esports Nations Cup 2026 SEA & OCE Qualifier Round 2",
-     "source": "Sheep Esports",
-     "published_at": "2026-12-16T16:03:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcHFQdWxzSVllOTR3eTl1MFJhSmZLZjQwTzFveHhaUmFLaG9mRW9QQk40QVF2MTBGV1hrSi1Ec29halBjZEthcXFmekFUQlJlNFdzZmhhQUpyTTBrcXdYOGlsNHd0ZjhCUUpLVFY1RTdtNUdDOXRIb05VakRYSkVsOFFVUjIwSy1JUFRzOG1OaW1TcjRNQWNINjQ4SmVPcUlkZHdOamhUVmpfbFY3ZmRyWUdMTHBTeFRyOWdXWFVELVl2Zm10MWg0eURTSFFnQndaUXM4OVgzdG9idFk?oc=5",
+     "title": "OliX Wins New Zealand Approval for Macular Degeneration Drug's Phase 2a Trial, Global Study Advances",
+     "source": "뉴스1",
+     "published_at": "2026-12-16T09:15:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhSmFmYlZ6MXdnTlZQY1dhSTR6bHkwWlFYeFhtSm9NaHpxNVlkbHVyR1ByakRkWjlvZzRyTFNGWDg1WEFJNl9QU0E2Q19uUmxGc3VzenBxd3NFeUVtdzNjbA?oc=5",
      "provider": "google_news"
     }
    ],
@@ -299,8 +291,8 @@
   {
    "rank": 4,
    "keyword": "kt wiz",
-   "prev_rank": 2,
-   "rank_change": "▼2",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 78,
    "news_count": 87,
@@ -393,14 +385,14 @@
   {
    "rank": 5,
    "keyword": "신용카드",
-   "prev_rank": 3,
-   "rank_change": "▼2",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "2000+",
-   "heat_score": 75,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"내년 ‘복합지원’ 전방위 확대…소액카드·무료보험 출시\" — 메트로신문 등 12건이 함께 보도됐어요.",
+   "heat_score": 85,
+   "news_count": 58,
+   "news_new_1h": 2,
+   "news_provider": "Google News",
+   "summary": "\"11월 카드 결제액 1년 새 4.5% 증가…증가분 59% ‘법인 구매전용카드’\" — 핀포인트뉴스 등 58건이 함께 보도됐어요.",
    "related_naver": [
     "신용카드연말정산",
     "20대신용카드",
@@ -415,15 +407,15 @@
      "from": "news"
     },
     {
-     "label": "취약계층에",
+     "label": "추진",
      "from": "news"
     },
     {
-     "label": "나온다",
+     "label": "확대",
      "from": "news"
     },
     {
-     "label": "한도",
+     "label": "서민금융",
      "from": "news"
     },
     {
@@ -445,39 +437,39 @@
    ],
    "articles": [
     {
-     "title": "내년 ‘복합지원’ 전방위 확대…소액카드·무료보험 출시",
-     "source": "메트로신문",
-     "published_at": "2026-12-21T10:37:00+09:00",
-     "url": "https://www.metroseoul.co.kr/article/20261221500121",
-     "provider": "bing_news"
+     "title": "11월 카드 결제액 1년 새 4.5% 증가…증가분 59% ‘법인 구매전용카드’",
+     "source": "핀포인트뉴스",
+     "published_at": "2026-12-21T18:30:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MNnNkZHZjQy1nY01aSTVNelF1VjVFSHBYLUdjb1Q0WlYwR3JPSTlkSFA1Tk1TcDVUUV9hZF9HYVB2TTktZGFWNk9BRC1IYzhFMWxPU3hIMXZ4WXVxZGRWRGdYTUdkbTE1S2hUVHRUazVYdXPSAXdBVV95cUxNUWExdkVDS0lGWDRhRV9RVHJfTDcwbUFhUEJDNWxOY3FST1B0VEhRbmI4NklqOXdnZkF1NmVKaDYtMGlIQlI5T25Vd2UxYk5faWpvSFViaVBvNzUxekNjT0VReFltNFNtQ3ZEZ0E5VXZoZktMZ0dJNA?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "취약계층에 ‘月 50만원’ 신용카드 나온다…6개월 후 한도 증액 가능",
-     "source": "동아일보 on MSN",
-     "published_at": "2026-12-21T08:14:00+09:00",
-     "url": "https://www.msn.com/ko-kr/money/other/%EC%B7%A8%EC%95%BD%EA%B3%84%EC%B8%B5%EC%97%90-%EC%9B%94-50%EB%A7%8C%EC%9B%90-%ED%95%9C%EB%8F%84-%EC%8B%A0%EC%9A%A9%EC%B9%B4%EB%93%9C-%EB%82%98%EC%98%A8%EB%8B%A4-%EC%A3%BC%EA%B1%B0%EB%B3%B5%EC%A7%80%EB%8F%84-%EC%97%B0%EA%B3%84/ar-AA2k2aGk",
-     "provider": "bing_news"
+     "title": "카드론 잔액 42조8천억원...연말 자금 수요에 두 달 연속 증가",
+     "source": "M이코노미뉴스",
+     "published_at": "2026-12-21T17:45:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GTFlXNnNvQ3lGTFo1UnI1dG1FRk50ekt4eVIwcnJOMUdDeUxxZlBwM2daU2tqMVFaUnlXcjhnNTFXNGpvc0ptZlpQZGZTaXRYREh1bXpyWkt1cmlOeER0OXBwS3B5b2M?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "서민금융 복합지원 주거까지 확대…월 50만원 한도 신용카드 추진",
-     "source": "이데일리 on MSN",
-     "published_at": "2026-12-21T04:58:00+09:00",
-     "url": "https://www.msn.com/ko-kr/news/other/%EC%84%9C%EB%AF%BC%EA%B8%88%EC%9C%B5-%EB%B3%B5%ED%95%A9%EC%A7%80%EC%9B%90-%EC%A3%BC%EA%B1%B0%EA%B9%8C%EC%A7%80-%ED%99%95%EB%8C%80-%EC%9B%94-50%EB%A7%8C%EC%9B%90-%ED%95%9C%EB%8F%84-%EC%8B%A0%EC%9A%A9%EC%B9%B4%EB%93%9C-%EC%B6%94%EC%A7%84/ar-AA2k0HvU",
-     "provider": "bing_news"
+     "title": "다음 달로 미룬 카드값 7조2256억 원…리볼빙 잔액 8개월째 증가",
+     "source": "포커스타임즈",
+     "published_at": "2026-12-21T17:40:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tMkcxNGluNjJDd0JEbDBuWWVNOGFXTUhWTjBwNkhyNzdzNHVLREwzMlZRdzI4ZDBEb1F6WjJIeFVnUEE3RVdOTEZjcGJYeUdkTW1SZHdDUUQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "신용카드 못만드는 취약층에 ‘월 50만원 카드’ 발급해준다…‘모두의 AI’ 채무상담도 가능해져",
-     "source": "경향신문",
-     "published_at": "2026-12-21T03:02:00+09:00",
-     "url": "https://www.khan.co.kr/article/202612211602001",
-     "provider": "bing_news"
+     "title": "카드론 한 달 새 2000억 늘어…서민 금융부담 확대",
+     "source": "산경투데이",
+     "published_at": "2026-12-21T17:23:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jUVZaTmI0RkIta2x2dk5IWVNxTVFxYnhJd0I2Y1oyR1J5ME9NZmlmdEdhak84OWE5UlRvRENzLXFaV1I5Yy1JcTJSZ2JPRXNIZjhQMnlpY2d6MzR6TWJuLTVJS1FWNEZteFhEM1Q0MXbSAXRBVV95cUxNNlpWMlVFYjM1dkY2OTNrTnMxR0l0RVBwYnh3aXNDV1lZMjdpUUlRQmxKZU1NNTZUdmM1MzdOZTdxTDRiQ2twTVRieUxoQWh1OTlyX1U3TDFDZDJPakY3LWpuOUx4SW00TXJMdk9JZ3ZiSkVMXw?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "자본 47억 인니 법인에 510억 쏜 KB국민카드, 지분 93.77%",
-     "source": "creditnews",
-     "published_at": "2026-12-21T02:29:00+09:00",
-     "url": "https://www.creditnews.kr/news/articleView.html?idxno=34047",
-     "provider": "bing_news"
+     "title": "연말 자금 수요 확대…카드론 잔액 두 달 연속 증가",
+     "source": "뉴시스",
+     "published_at": "2026-12-21T17:14:53+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03M1hLb2Q4T0VBUVN1WTdlYV8tcTBGMHhZeWJzVjVHN0l2OWJhdW5WM0pEem45a3dadDktTEJ1bzdfWE5aTGNUYWJXUUQxeHJzTWExM2RnTkVVNWZCYkNDZtIBeEFVX3lxTE1GcDJqWUtodjBDUjBFQTdRRDNiX3lTVUthY3hOelVQVy15YkdnRy1RUXYzUDNxMHpsNjJTYklsWWNiaTR1aW5xbG14NG9rc21ELXRVLW1TZndJVGtjTEdjVnVJZnhnNjdHNHR4OWlEcFNtU2pNelgycQ?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-21T17:00:00+09:00"
@@ -485,8 +477,8 @@
   {
    "rank": 6,
    "keyword": "일산신도시",
-   "prev_rank": 4,
-   "rank_change": "▼2",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 67,
    "news_count": 37,
@@ -579,8 +571,8 @@
   {
    "rank": 7,
    "keyword": "파주시",
-   "prev_rank": 5,
-   "rank_change": "▼2",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 70,
    "news_count": 100,
@@ -611,15 +603,15 @@
      "from": "news"
     },
     {
-     "label": "공개",
+     "label": "동계",
      "from": "news"
     },
     {
-     "label": "파주시 날씨",
+     "label": "파주시청",
      "from": "suggest"
     },
     {
-     "label": "파주시청",
+     "label": "파주시 날씨",
      "from": "suggest"
     },
     {
@@ -673,12 +665,12 @@
   {
    "rank": 8,
    "keyword": "가수",
-   "prev_rank": 6,
-   "rank_change": "▼2",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 67,
    "news_count": 100,
-   "news_new_1h": 10,
+   "news_new_1h": 9,
    "news_provider": "Google News",
    "summary": "\"대구 남구, 트로트 가수 강태풍 홍보대사 위촉\" — 웹이코노미 등 100건이 함께 보도됐어요.",
    "related_naver": [
@@ -767,12 +759,12 @@
   {
    "rank": 9,
    "keyword": "장동주",
-   "prev_rank": 7,
-   "rank_change": "▼2",
+   "prev_rank": 9,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 57,
    "news_count": 9,
-   "news_new_1h": 3,
+   "news_new_1h": 2,
    "news_provider": "Google News",
    "summary": "\"[엔터, 지금 뉴시스] 허경환은 아빠 될 준비, 리센느는 유튜브 지킬 준비\" — 뉴시스 등 9건이 함께 보도됐어요.",
    "related_naver": [
@@ -859,14 +851,14 @@
   {
    "rank": 10,
    "keyword": "수사",
-   "prev_rank": 8,
-   "rank_change": "▼2",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 61,
-   "news_count": 100,
-   "news_new_1h": 5,
+   "news_count": 99,
+   "news_new_1h": 6,
    "news_provider": "Google News",
-   "summary": "\"조작기소특검, 파견검사 0명으로 출범…인력난 속 수사 착수\" — 조세일보 등 100건이 함께 보도됐어요.",
+   "summary": "\"조작기소특검, 파견검사 0명으로 출범…인력난 속 수사 착수\" — 조세일보 등 99건이 함께 보도됐어요.",
    "related_naver": [
     "수사 뜻",
     "수사반장",
@@ -891,7 +883,7 @@
      "from": "news"
     },
     {
-     "label": "권한남용",
+     "label": "한준호",
      "from": "news"
     },
     {
@@ -920,6 +912,13 @@
      "provider": "google_news"
     },
     {
+     "title": "조작기소 특검, 파견 검사 지원자 0명…“특별수사관 중심으로 운용”",
+     "source": "한겨레",
+     "published_at": "2026-12-21T18:14:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE96ejRCanlrR0NVamlvakxRR3RqX2JqQmhPZlZkSmJ1aW14SWhlV29XTU5JTlVvN1N1d21fY1lYOFFkVWNyV3VGRVlXS1FXTWlTcmhqajNQTkxXbFFXbTZKazlqV29kVi1WUkJhRjltU1BzQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "'이종섭 해외도피' 윤석열 \"전형적인 정치 수사·소추권 남용\"(종합)",
      "source": "뉴스1",
      "published_at": "2026-12-21T18:12:38+09:00",
@@ -938,13 +937,6 @@
      "source": "한겨레",
      "published_at": "2026-12-21T17:44:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFaDBIRTRxRmFMUzVnV3cxcjRDWFpuejlfZlpUTkhGNDhkeEd0emZpaG13dGlaNkFxRXUtbm9sRGVQOWF0dUVRdl9DazExbzVPVmw2QklWdFRiZ0FzclV6X1AybVVZQmV4Tm5ORzNwbFRSZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'절차' 강조한 조작기소 특검…'위법 수사' 규명 시험대",
-     "source": "뉴스토마토",
-     "published_at": "2026-12-21T17:40:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJcmoybkRNVmh6c1dmZ2pYQ1BLRlJReXN0RU9TNmlZc3BBQjluM2FyQmVKR2hNWHRuaXFzQlNoWGNZLUZ6NlJMRnJ3OVlrZThBX05zUl9tZXJDZ3RMSWV4MQ?oc=5",
      "provider": "google_news"
     }
    ],
@@ -1107,20 +1099,28 @@
   },
   {
    "rank": 10,
-   "keyword": "핵연료",
-   "heat_score": 77,
-   "peak_heat": 84,
+   "keyword": "수사",
+   "heat_score": 78,
+   "peak_heat": 80,
    "appearances": 7,
-   "best_rank": 1,
-   "total_heat": 493.0,
-   "news_count": 38,
-   "traffic": "2000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-21T16:10:21+09:00",
-   "last_seen": "2026-12-21T17:40:23+09:00",
-   "in_realtime": false
+   "best_rank": 2,
+   "total_heat": 498.0,
+   "news_count": 99,
+   "traffic": "200+",
+   "summary": "\"조작기소특검, 파견검사 0명으로 출범…인력난 속 수사 착수\" — 조세일보 등 99건이 함께 보도됐어요.",
+   "related_naver": [
+    "수사 뜻",
+    "수사반장",
+    "노량진수산시장"
+   ],
+   "related_topics": [
+    "경찰",
+    "특검",
+    "조작기소"
+   ],
+   "first_seen": "2026-12-21T17:25:24+09:00",
+   "last_seen": "2026-12-21T18:40:24+09:00",
+   "in_realtime": true
   }
  ],
  "yesterday": {
