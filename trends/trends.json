@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-22",
- "updated_at": "2026-12-22T05:25:35+09:00",
- "updated_at_unix": 1797884735,
+ "updated_at": "2026-12-22T05:40:24+09:00",
+ "updated_at_unix": 1797885624,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 9,
-   "total": 428,
+   "total": 448,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,20 +33,20 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-22T05:25:35+09:00"
+  "fetched_at": "2026-12-22T05:40:24+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "opus 5.6",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "100+",
-   "heat_score": 66,
-   "news_count": 3,
-   "news_new_1h": 2,
+   "heat_score": 65,
+   "news_count": 4,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"Anthropic, AI 연구 차단 기능을 적용한 Opus 및 Sonnet 5…\" — Unite.AI 등 3건이 함께 보도됐어요.",
+   "summary": "\"AWS, Claude Opus 5.6·Sonnet 5.6 Bedrock 출시\" — AMEET MEDIA 등 4건이 함께 보도됐어요.",
    "related_naver": [
     "opus 5.6 출시일",
     "opus 5.6 확인방법",
@@ -62,11 +62,11 @@
      "from": "news"
     },
     {
-     "label": "3D",
+     "label": "Claude",
      "from": "news"
     },
     {
-     "label": "모델",
+     "label": "Sonnet",
      "from": "news"
     },
     {
@@ -82,11 +82,18 @@
      "from": "suggest"
     },
     {
-     "label": "opus 5.6 release",
+     "label": "opus 5.6 라우팅 테스트",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "AWS, Claude Opus 5.6·Sonnet 5.6 Bedrock 출시",
+     "source": "AMEET MEDIA",
+     "published_at": "2026-12-22T04:58:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vemZMUU04ei10ZHRoaGdZTXN2elhWSzRuVUZXSzhINDYtMHEzWnQ4M0NteTdhLUlSOS01TFZCekJFay1NcmZZOTY3cnBXb2RtMl91OXBidUh4TXdrQ2l5TlpJYWJyR09aQy15TnowUFRTdnY5cUp2cg?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "Anthropic, AI 연구 차단 기능을 적용한 Opus 및 Sonnet 5.6 출시",
      "source": "Unite.AI",
@@ -114,9 +121,9 @@
   {
    "rank": 2,
    "keyword": "첼시 대 애스턴 빌라",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "1000+",
+   "prev_rank": 2,
+   "rank_change": "-",
+   "traffic": "2000+",
    "heat_score": 80,
    "news_count": 6,
    "news_new_1h": 0,
@@ -198,11 +205,105 @@
   },
   {
    "rank": 3,
+   "keyword": "광화문 마켓",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 72,
+   "news_count": 40,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"[거기 가봤어] 연말 분위기 사라진 줄 알았다, 광화문에 가기 전까지는…\" — 비즈한국 등 40건이 함께 보도됐어요.",
+   "related_naver": [
+    "광화문 마켓 2026",
+    "크리스마스 광화문 마켓",
+    "2026 광화문 마켓",
+    "광화문 마켓 주차",
+    "광화문 마켓 예약",
+    "광화문 마켓 시간",
+    "광화문 마켓 위치",
+    "광화문 마켓 먹거리"
+   ],
+   "related_topics": [
+    {
+     "label": "청계천",
+     "from": "news"
+    },
+    {
+     "label": "서울윈터페스티벌",
+     "from": "news"
+    },
+    {
+     "label": "크리스마스",
+     "from": "news"
+    },
+    {
+     "label": "물든",
+     "from": "news"
+    },
+    {
+     "label": "광화문 마켓 2026",
+     "from": "suggest"
+    },
+    {
+     "label": "광화문 마켓 후기",
+     "from": "suggest"
+    },
+    {
+     "label": "광화문 마켓 크리스마스",
+     "from": "suggest"
+    },
+    {
+     "label": "광화문 마켓 신청",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "[거기 가봤어] 연말 분위기 사라진 줄 알았다, 광화문에 가기 전까지는…",
+     "source": "비즈한국",
+     "published_at": "2026-12-21T15:51:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82bGRiZlZsTjI1UDVscktPaGFoSkM0bWdVcjFzZFZxb3ZtdWgwcmpPSUh3UDNMSFd5OFFpRWJxN0w2WldNYmczWTFXaDM2bUd1NmhPVkVvaUZIRWZaR3lRa0IyNC11Mi03MW5BVkZZZzNXOVk0S0tr?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "퇴근했더니 회사 앞이 산타마을…외국인 직장인 둘의 광화문 크리스마스",
+     "source": "위키트리",
+     "published_at": "2026-12-21T15:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zY0h4QTR1cmJBMi1zS3A1dU1fekJZQVhBbk0wR0NBZVFTZHYtZHYzT1Q0QzNiYnRHeGhmdzQ3MkNjRUpBYmMtbXNrdlZfMlpyWHhqdVVn?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "광화문 마켓에 ‘남대문시장’ 열린다… ‘축제 주인공’ 된 시장",
+     "source": "Chosunbiz",
+     "published_at": "2026-12-21T14:32:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUGsydzg5Mnd4VmNpcXBZUWt4bERGNW9kTEZZTkRleUkyT0k2Y2Rwbk9iSkhQaXpkTG1IalltR19XenhiRUxXWXBhdE85SVU5czdnWk8yZnN5WVByZ3VEd1lJbllidno0ZWZoMk5ocGN6Y2oxZE9JWlhTc0lOVjEyT2MzdmZreFZyVlHSAZ4BQVVfeXFMT2R4ek5yZ1YtSENteTRJZ1ZGMXk5X0cwMGRuQjlhTXl2d1pzM1ZUY0sxZmpHMHJxQjI0WDBRQlRMWXN2RkNQWXFNQW10YzBzbWZtOUdTUktJQW5MQ1B3bnRiblpWN0U2RVR0N3hCOUJoc3BGQWtaMzhxS2E1TWt4OFVxR080bHlBTl9XRG95N092dHdKWTRaWURWc29jOWc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "지역 농가와 따뜻한 연말을! 온기마켓·서로장터 겨울 나들이",
+     "source": "서울특별시",
+     "published_at": "2026-12-21T09:45:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKaW9yaFVhRHMzM05aMElURUhMZHNFQVBIb0hGRktmTldYT3RfREFBeDdiTlNVWG02TDZRREkzaFJWazYtZlhFZlU1OXFITkh3X2VhNG1xQW4?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "서울 광화문 서로장터, 21일부터 공주 군밤·골드키위…온기마켓은 성탄절 재개",
+     "source": "제민일보",
+     "published_at": "2026-12-20T20:36:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wTzlxUHBGMm1TWlZlWVp4blRQeTd2VVl1ZzBZanNTcmowa0NJdjA0SVFoS1BNMW8zdlBlcTJqY2lPVjQxZnJGOGpyaVdHdUhwejllNXJLd1gtQkdIRHhYaGVib18tdjg?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-22T02:10:00+09:00"
+  },
+  {
+   "rank": 4,
    "keyword": "대진연",
-   "prev_rank": 1,
-   "rank_change": "▼2",
+   "prev_rank": 3,
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 80,
+   "heat_score": 74,
    "news_count": 20,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -277,7 +378,7 @@
      "title": "대진연 '조희대 대법원장 파면 촉구'",
      "source": "뉴시스",
      "published_at": "2026-12-19T15:31:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80Nk5nRDBZQ0JvbnJsQ0Rzc182OVhTc20tdlF1X2kyNWFfTWxXLXAxcC1tdUduSno4VXRtb0FieWtTV3dyZmg0MDJQMjBpTTFzU0R2WGRIZTE1ZGY0V2xZQlNOVXZrLUplYUk0SXdiZ3lkU1g4eEx3UtIBeEFVX3lxTE80Nk5nRDBZQ0JvbnJsQ0Rzc182OVhTc20tdlF1X2kyNWFfTWxXLXAxcC1tdUduSno4VXRtb0FieWtTV3dyZmg0MDJQMjBpTTFzU0R2WGRIZTE1ZGY0V2xZQlNOVXZrLUplYUk0SXdiZ3lkU1g4eEx3Ug?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9fSkIyWC1nOGkzVHJsVWhEZnFGUUk0XzV6UG5HbFQtR1lPdk5GSzlPOHFZaU9zd3JxUEFMelBKUllLbjc3TER2V0RNQWVnYWRhU0pvMkpYbWtmWTA4ZGhWZTRjbXQ5RlJpSU5WaktKdzNhRTJjSlV0WNIBeEFVX3lxTE9fSkIyWC1nOGkzVHJsVWhEZnFGUUk0XzV6UG5HbFQtR1lPdk5GSzlPOHFZaU9zd3JxUEFMelBKUllLbjc3TER2V0RNQWVnYWRhU0pvMkpYbWtmWTA4ZGhWZTRjbXQ5RlJpSU5WaktKdzNhRTJjSlV0WA?oc=5",
      "provider": "google_news"
     },
     {
@@ -291,16 +392,16 @@
    "pub_at": "2026-12-22T00:50:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "시장",
-   "prev_rank": 2,
-   "rank_change": "▼2",
+   "prev_rank": 4,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 78,
+   "heat_score": 72,
    "news_count": 100,
-   "news_new_1h": 3,
+   "news_new_1h": 4,
    "news_provider": "Google News",
-   "summary": "\"허태정 대전시장, 2차 공공기관 이전 대비 종합 지원체계 마련 주문\" — 경충일보 등 100건이 함께 보도됐어요.",
+   "summary": "\"북미 건설기계 수출 30% 뛰었다…신흥시장도 회복 조짐\" — 머니투데이 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "광장시장",
     "국제시장2",
@@ -347,6 +448,13 @@
    ],
    "articles": [
     {
+     "title": "북미 건설기계 수출 30% 뛰었다…신흥시장도 회복 조짐",
+     "source": "머니투데이",
+     "published_at": "2026-12-22T05:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2b2lGcjd0VkJwdWpzam9fVU52MjlWM0FKSjRISFA1S0duTGJzWTNzVU00QjdrNkIxUFRMenE5UTN0NmZ4eERIOG4wVUxuQTdscmFzczUyNkNfd1FSSDhOU0p6dGdvRmVzVmxuaNIBckFVX3lxTE9zSWtEZmticzA2N1BqSHJ1ckJaVVViSkNSUkY3dERrOURjb2haeU5NbGE0VlVId1FpR294c2dGUHJGYjV4dmxNNjhiSGJoN1BmWWJjMUlKQV9VVURqOUZJTjBHQTlldXNpN0Q0aG43c2NQUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "허태정 대전시장, 2차 공공기관 이전 대비 종합 지원체계 마련 주문",
      "source": "경충일보",
      "published_at": "2026-12-22T05:14:26+09:00",
@@ -354,10 +462,10 @@
      "provider": "google_news"
     },
     {
-     "title": "오세현 아산시장, \"올 한 해 최선 다해준 직원 여러분, 감사합니다\"",
-     "source": "로컬투데이",
-     "published_at": "2026-12-22T05:10:30+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IVksxZ2FGUFpTbDdfYnJOdDVLLS0tNWpEdTVhODg2dWxzYS1vbmRSNU1FMTdqWDk5VUFOM0ZIQW1yVTJRaTZLWjRicDhSbVBEMmFkM2o2OFU3SWlZLV9wdUhfVGhuQmZSMWM1Mm42YTI?oc=5",
+     "title": "재초환 폐지 ‘삭발’ 조합장들, 吳 시장 만난다",
+     "source": "대한경제",
+     "published_at": "2026-12-22T05:00:23+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kT3RXeXcwMHg3V3RlRjBYLTN2dVpnWHhjSUZfMm9Xdms3U3NQcDEzQlhNaXRFVkFscEhrdXllUkNLN1pDZ3oxQ0JKQ21tV2RsQXFzUGJYcGdmUi01QzMxVDNoSE9jOV9OQnRVYXQwOVVpY21S?oc=5",
      "provider": "google_news"
     },
     {
@@ -373,28 +481,21 @@
      "published_at": "2026-12-22T02:59:52+09:00",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdHJvano3Yk44eHp0VUhXdmhWYlhKLUR0cHlpM2FlUHk4UkVTMDd2MXVoUlpZUmR3Vm9VSl9TTDczTEpRclotMjkyQ2d3VGFZMXlyelpLLVpxOHJ1YVhxMFl0RTRBM1pjTk41bXJfZEZDRXhobWxxTWI2VUtMSGVtdXc0MDRqNGZ2SU9KSE5abjMzYVNvMExuMnQwcllNVXJzcm9Uazk5WnNyYWt5SE5fMlc0TlRLWHNBZndxODd1dm9QbEpaTG1RYkxyN3BJWE0?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "[포커스] 추경호 대구시장 \"돔구장 유치, 마지막까지 총력 다해야\"",
-     "source": "포커스데일리",
-     "published_at": "2026-12-22T02:53:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GZEZGSXBGZkpGb29KenM5Z0xleHVMa2dNZE5kcjZNbllycG02S1lPUmM5SVNIQzhkM0dhdWZ0emlqM3AzMDcxQVRHbFZjbFl2bVpZSVBCWkV5QzJjUXZvVE00UDhtZw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-21T23:40:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "대한민국",
-   "prev_rank": 3,
-   "rank_change": "▼2",
-   "traffic": "200+",
-   "heat_score": 79,
+   "prev_rank": 5,
+   "rank_change": "▼1",
+   "traffic": "500+",
+   "heat_score": 78,
    "news_count": 100,
-   "news_new_1h": 0,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"시리아 플래그십 사업 추진 현황 점검 상세보기|공관장 활동사항 | 주레바논 대…\" — Mofa.go.kr 등 100건이 함께 보도됐어요.",
+   "summary": "\"주호놀룰루 대한민국 총영사관\" — Mofa.go.kr 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "대한민국 지도",
     "교육대기획 대한민국, 교육이 희망이다 - 클래스 UP! 교실을 깨워라 시즌4",
@@ -441,6 +542,13 @@
    ],
    "articles": [
     {
+     "title": "주호놀룰루 대한민국 총영사관",
+     "source": "Mofa.go.kr",
+     "published_at": "2026-12-22T05:33:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZeGFsMlhsNXBDdF9XQ0hVTDI1WThuR2lRTDlqZGpDVnE5TTRybld4Mmp5VDFPa3JEWDBwWV85VVQ3MWxNbGRzRUEwWElZR0owbGZuX3pjOENUZnBJRjVhbDNDS3FxRk04Z1lDeXRad1Yxa3lyLVBDZA?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "시리아 플래그십 사업 추진 현황 점검 상세보기|공관장 활동사항 | 주레바논 대한민국 대사관",
      "source": "Mofa.go.kr",
      "published_at": "2026-12-22T03:24:29+09:00",
@@ -467,24 +575,17 @@
      "published_at": "2026-12-22T01:01:15+09:00",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aY2hkVkhuVE9BT0JNMk9OM2hPLWkwUnk0dVJLdmVKdTE3UFNZVHBRV0hJUi1MTG1OTFpySUlfdEtsZjFvbDUxaTZiMDI5QjdieXlwdTJ0dDBpdXRsZHBURjZQTlhHMTFzbHBsZzZfWQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "횡성서 ‘대한민국 올해의 차’ 평가 무대 열려",
-     "source": "강원도민일보",
-     "published_at": "2026-12-22T00:02:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hRTh1VGNpZXhIVXZpWXRYV0d0cFVQbHdFSjBWaW5iRzgyWnhUemNGVmJYNmtrV3dRVFZRY2k3dFlMWmQ2OWNyTTd2S2h2U3htVVFuc0h4X1pfU3pRaWJqckxOb05pb2M?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-21T23:20:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "버거킹",
-   "prev_rank": 4,
-   "rank_change": "▼2",
+   "prev_rank": 6,
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 78,
+   "heat_score": 71,
    "news_count": 32,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -573,12 +674,12 @@
    "pub_at": "2026-12-21T23:10:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "엘리자베스 올슨",
-   "prev_rank": 5,
-   "rank_change": "▼2",
+   "prev_rank": 7,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 47,
+   "heat_score": 41,
    "news_count": 1,
    "news_new_1h": 0,
    "news_provider": "Bing News",
@@ -627,12 +728,12 @@
    "pub_at": "2026-12-21T23:10:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "해커",
-   "prev_rank": 6,
-   "rank_change": "▼2",
+   "prev_rank": 8,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 65,
+   "heat_score": 60,
    "news_count": 95,
    "news_new_1h": 2,
    "news_provider": "Google News",
@@ -677,7 +778,7 @@
      "from": "suggest"
     },
     {
-     "label": "해커스평생교육원",
+     "label": "해커스인강",
      "from": "suggest"
     }
    ],
@@ -721,16 +822,16 @@
    "pub_at": "2026-12-21T23:10:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "골드만삭스",
-   "prev_rank": 7,
-   "rank_change": "▼2",
+   "prev_rank": 9,
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 72,
-   "news_count": 52,
+   "heat_score": 65,
+   "news_count": 51,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"골드만삭스 2027년 투자…위험 보상·AI 중복 점검\" — 재경일보 등 52건이 함께 보도됐어요.",
+   "summary": "\"골드만삭스 2027년 투자…위험 보상·AI 중복 점검\" — 재경일보 등 51건이 함께 보도됐어요.",
    "related_naver": [
     "골드만삭스 주가",
     "골드만삭스 한국",
@@ -767,11 +868,11 @@
      "from": "suggest"
     },
     {
-     "label": "골드만삭스 한국인",
+     "label": "골드만삭스 뜻",
      "from": "suggest"
     },
     {
-     "label": "골드만삭스 뜻",
+     "label": "골드만삭스 코리아",
      "from": "suggest"
     }
    ],
@@ -813,100 +914,6 @@
     }
    ],
    "pub_at": "2026-12-21T22:50:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "김연아",
-   "prev_rank": 8,
-   "rank_change": "▼2",
-   "traffic": "100+",
-   "heat_score": 50,
-   "news_count": 20,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"고우림 ‘불후’서 댄스 후기…김연아 애잔한 눈빛\" — 재경일보 등 20건이 함께 보도됐어요.",
-   "related_naver": [
-    "김연아 고우림",
-    "김연아 나무위키",
-    "김연아 자녀",
-    "김연아 결혼식",
-    "김연아 근황",
-    "김연아 드레스",
-    "고우림 김연아",
-    "김연아 밥솥"
-   ],
-   "related_topics": [
-    {
-     "label": "고우림",
-     "from": "news"
-    },
-    {
-     "label": "애잔한",
-     "from": "news"
-    },
-    {
-     "label": "불후",
-     "from": "news"
-    },
-    {
-     "label": "눈빛",
-     "from": "news"
-    },
-    {
-     "label": "김연아 나이",
-     "from": "suggest"
-    },
-    {
-     "label": "김연아 고우림",
-     "from": "suggest"
-    },
-    {
-     "label": "김연아 결혼",
-     "from": "suggest"
-    },
-    {
-     "label": "김연아 재산",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "고우림 ‘불후’서 댄스 후기…김연아 애잔한 눈빛",
-     "source": "재경일보",
-     "published_at": "2026-12-22T02:09:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JYTZjNzBRUzFfNTVvQU44dm5NRTlnLTRlT0lmTEc5WWp2UDJhajN4ZTIxNVJHd0V6MDlYei1rNWdWa2EzV3F5UWU0aw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "보기 드문 족상 가진 김연아, 잘되는 이유가 있다",
-     "source": "JTBC",
-     "published_at": "2026-12-21T08:24:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9NNmhpWHM2b25CR1lvYkhwTUZud3pUX3A2azVzMnlzSlhvVEdsQ1Y3d0hiMXJFTWphQTFwUGJSWjZodkIzRGpmdWptdHl1eDJpUVhWbw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "김연아 새 프로그램 공개 ‘어릿광대’ 그리고 ‘탱고’",
-     "source": "JTBC",
-     "published_at": "2026-12-21T07:24:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPMmJob3pUSEtvTVV6TWpGUnhjZGVpU3hsNmQtcGxRdzJtUkJOWGV2bTJjbUNJcng2d09rdURHampkOS1sTlRtN2dvTnJIblNQSDlkUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "\"잘 살겠다\" ‘결혼’ 김연아·고우림, 꿀 떨어지는 본식 공개",
-     "source": "JTBC",
-     "published_at": "2026-12-20T21:47:15+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BVHdVNVUxTER6MTB4YWtLSFh0SlNoT2ZQSDVuWDY4YTBWSzl2NzZ0YktSMi0ySUFycUFMMHVKV2pmMEplRDMxdmNLeWRudnIwUUwwRQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "비 ‘레이니즘’ 커버 ♥고우림 본 김연아 반응…“애잔한 표정으로 봐” (불후)",
-     "source": "일간스포츠",
-     "published_at": "2026-12-20T15:27:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YbTY3V3U1QmN6cDhHLXhDZnAxcjQwMEs4QmljUDQ0WGtXaHdia3JINGctYVVIM3FiM2RITnhFWDJJQzhmSXp2UFplT0NSLTlGcEV1ckQ0b0ltTEk?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-21T22:50:00+09:00"
   }
  ],
  "daily": [
@@ -915,12 +922,12 @@
    "keyword": "골드만삭스",
    "heat_score": 100,
    "peak_heat": 97,
-   "appearances": 23,
+   "appearances": 24,
    "best_rank": 1,
-   "total_heat": 1882.0,
-   "news_count": 52,
+   "total_heat": 1947.0,
+   "news_count": 51,
    "traffic": "1000+",
-   "summary": "\"골드만삭스 2027년 투자…위험 보상·AI 중복 점검\" — 재경일보 등 52건이 함께 보도됐어요.",
+   "summary": "\"골드만삭스 2027년 투자…위험 보상·AI 중복 점검\" — 재경일보 등 51건이 함께 보도됐어요.",
    "related_naver": [
     "골드만삭스 주가",
     "골드만삭스 한국",
@@ -932,17 +939,17 @@
     "내년"
    ],
    "first_seen": "2026-12-22T00:10:27+09:00",
-   "last_seen": "2026-12-22T05:25:35+09:00",
+   "last_seen": "2026-12-22T05:40:24+09:00",
    "in_realtime": true
   },
   {
    "rank": 2,
    "keyword": "버거킹",
-   "heat_score": 98,
+   "heat_score": 99,
    "peak_heat": 94,
-   "appearances": 22,
+   "appearances": 23,
    "best_rank": 1,
-   "total_heat": 1851.0,
+   "total_heat": 1922.0,
    "news_count": 32,
    "traffic": "1000+",
    "summary": "\"버거킹, 와퍼주니어 등 2개 6000원·7000원 행사\" — 재경일보 등 32건이 함께 보도됐어요.",
@@ -957,20 +964,20 @@
     "어워즈"
    ],
    "first_seen": "2026-12-22T00:25:25+09:00",
-   "last_seen": "2026-12-22T05:25:35+09:00",
+   "last_seen": "2026-12-22T05:40:24+09:00",
    "in_realtime": true
   },
   {
    "rank": 3,
    "keyword": "시장",
-   "heat_score": 89,
+   "heat_score": 90,
    "peak_heat": 87,
-   "appearances": 20,
+   "appearances": 21,
    "best_rank": 1,
-   "total_heat": 1683.0,
+   "total_heat": 1755.0,
    "news_count": 100,
    "traffic": "100+",
-   "summary": "\"허태정 대전시장, 2차 공공기관 이전 대비 종합 지원체계 마련 주문\" — 경충일보 등 100건이 함께 보도됐어요.",
+   "summary": "\"북미 건설기계 수출 30% 뛰었다…신흥시장도 회복 조짐\" — 머니투데이 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "광장시장",
     "국제시장2",
@@ -982,7 +989,7 @@
     "공략"
    ],
    "first_seen": "2026-12-22T00:55:23+09:00",
-   "last_seen": "2026-12-22T05:25:35+09:00",
+   "last_seen": "2026-12-22T05:40:24+09:00",
    "in_realtime": true
   },
   {
@@ -990,9 +997,9 @@
    "keyword": "해커",
    "heat_score": 87,
    "peak_heat": 87,
-   "appearances": 22,
+   "appearances": 23,
    "best_rank": 2,
-   "total_heat": 1633.0,
+   "total_heat": 1693.0,
    "news_count": 95,
    "traffic": "100+",
    "summary": "\"AI로 무장한 해커들…각국, 사이버 안보 전략 다시 짠다\" — 글로벌이코노믹 등 95건이 함께 보도됐어요.",
@@ -1007,13 +1014,38 @@
     "협의체"
    ],
    "first_seen": "2026-12-22T00:25:25+09:00",
-   "last_seen": "2026-12-22T05:25:35+09:00",
+   "last_seen": "2026-12-22T05:40:24+09:00",
    "in_realtime": true
   },
   {
    "rank": 5,
-   "keyword": "오영준",
+   "keyword": "대한민국",
    "heat_score": 74,
+   "peak_heat": 94,
+   "appearances": 17,
+   "best_rank": 1,
+   "total_heat": 1447.0,
+   "news_count": 100,
+   "traffic": "500+",
+   "summary": "\"주호놀룰루 대한민국 총영사관\" — Mofa.go.kr 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "대한민국 지도",
+    "교육대기획 대한민국, 교육이 희망이다 - 클래스 UP! 교실을 깨워라 시즌4",
+    "대한민국 인구수"
+   ],
+   "related_topics": [
+    "수상",
+    "멀티미디어",
+    "대상"
+   ],
+   "first_seen": "2026-12-22T00:40:25+09:00",
+   "last_seen": "2026-12-22T05:40:24+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 6,
+   "keyword": "오영준",
+   "heat_score": 72,
    "peak_heat": 73,
    "appearances": 22,
    "best_rank": 4,
@@ -1028,63 +1060,13 @@
    "in_realtime": false
   },
   {
-   "rank": 6,
-   "keyword": "대한민국",
-   "heat_score": 73,
-   "peak_heat": 94,
-   "appearances": 16,
-   "best_rank": 1,
-   "total_heat": 1369.0,
-   "news_count": 100,
-   "traffic": "200+",
-   "summary": "\"시리아 플래그십 사업 추진 현황 점검 상세보기|공관장 활동사항 | 주레바논 대…\" — Mofa.go.kr 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "대한민국 지도",
-    "교육대기획 대한민국, 교육이 희망이다 - 클래스 UP! 교실을 깨워라 시즌4",
-    "대한민국 인구수"
-   ],
-   "related_topics": [
-    "수상",
-    "멀티미디어",
-    "대상"
-   ],
-   "first_seen": "2026-12-22T00:40:25+09:00",
-   "last_seen": "2026-12-22T05:25:35+09:00",
-   "in_realtime": true
-  },
-  {
    "rank": 7,
-   "keyword": "김연아",
-   "heat_score": 73,
-   "peak_heat": 76,
-   "appearances": 23,
-   "best_rank": 2,
-   "total_heat": 1365.0,
-   "news_count": 20,
-   "traffic": "100+",
-   "summary": "\"고우림 ‘불후’서 댄스 후기…김연아 애잔한 눈빛\" — 재경일보 등 20건이 함께 보도됐어요.",
-   "related_naver": [
-    "김연아 고우림",
-    "김연아 나무위키",
-    "김연아 자녀"
-   ],
-   "related_topics": [
-    "고우림",
-    "애잔한",
-    "불후"
-   ],
-   "first_seen": "2026-12-22T00:10:27+09:00",
-   "last_seen": "2026-12-22T05:25:35+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 8,
    "keyword": "대진연",
-   "heat_score": 69,
+   "heat_score": 71,
    "peak_heat": 85,
-   "appearances": 16,
+   "appearances": 17,
    "best_rank": 1,
-   "total_heat": 1306.0,
+   "total_heat": 1380.0,
    "news_count": 20,
    "traffic": "500+",
    "summary": "\"공언련 \"MBC뉴스, 대진연은 일반 학생으로 일반 학생은 극우로 소개\"\" — 프리진뉴스 등 20건이 함께 보도됐어요.",
@@ -1099,13 +1081,30 @@
     "탄핵"
    ],
    "first_seen": "2026-12-22T01:55:23+09:00",
-   "last_seen": "2026-12-22T05:25:35+09:00",
+   "last_seen": "2026-12-22T05:40:24+09:00",
    "in_realtime": true
+  },
+  {
+   "rank": 8,
+   "keyword": "김연아",
+   "heat_score": 70,
+   "peak_heat": 76,
+   "appearances": 23,
+   "best_rank": 2,
+   "total_heat": 1365.0,
+   "news_count": 20,
+   "traffic": "100+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-22T00:10:27+09:00",
+   "last_seen": "2026-12-22T05:25:35+09:00",
+   "in_realtime": false
   },
   {
    "rank": 9,
    "keyword": "이시아",
-   "heat_score": 41,
+   "heat_score": 40,
    "peak_heat": 75,
    "appearances": 13,
    "best_rank": 3,
@@ -1122,7 +1121,7 @@
   {
    "rank": 10,
    "keyword": "말자쇼",
-   "heat_score": 38,
+   "heat_score": 37,
    "peak_heat": 74,
    "appearances": 12,
    "best_rank": 5,
@@ -1143,5 +1142,5 @@
   "news_count": 61,
   "at": "2026-12-21T23:55:24+09:00"
  },
- "daily_runs": 23
+ "daily_runs": 24
 }
