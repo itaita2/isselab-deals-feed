@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-22",
- "updated_at": "2026-12-22T04:36:42+09:00",
- "updated_at_unix": 1797881802,
+ "updated_at": "2026-12-22T04:40:38+09:00",
+ "updated_at_unix": 1797882038,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,18 +22,18 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 8,
-   "total": 445,
-   "http": 429
-  },
-  "bing_news_rss": {
-   "ok": 2,
-   "total": 11,
+   "ok": 9,
+   "total": 476,
    "http": 200
   },
-  "news_provider_last": "bing_news",
+  "bing_news_rss": {
+   "ok": 1,
+   "total": 1,
+   "http": 200
+  },
+  "news_provider_last": "google_news",
   "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-22T04:36:42+09:00"
+  "fetched_at": "2026-12-22T04:40:38+09:00"
  },
  "realtime": [
   {
@@ -83,11 +83,11 @@
      "from": "suggest"
     },
     {
-     "label": "대진연 동아리 목록",
+     "label": "대진연 쿠마",
      "from": "suggest"
     },
     {
-     "label": "대진연 쿠마",
+     "label": "대진연 김정은",
      "from": "suggest"
     }
    ],
@@ -161,11 +161,11 @@
      "from": "news"
     },
     {
-     "label": "공략",
+     "label": "내년",
      "from": "news"
     },
     {
-     "label": "내년",
+     "label": "공략",
      "from": "news"
     },
     {
@@ -201,10 +201,10 @@
      "provider": "google_news"
     },
     {
-     "title": "마이크로소프트, AI발 사이버보안 시장 확대 기대 속 주가 3%↑",
-     "source": "마켓인",
-     "published_at": "2026-12-22T02:33:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WZEFPWXdMUFktTEx4dGVqWXAxQkV1bDRQdms0WmpPcHhTVVlRQ09oVFVEV1pWNGF6TVlfN0VxUTJ1UGw1bVk3amhmTk9HeUFfcmQ5aGVGSEFvcHFMN2FuTkRvalU2bGNoNVhXX1BNaGZqaEE?oc=5",
+     "title": "240만 대구시민의 염원 이룬다…추경호 대구시장, 복합형 돔구장 유치에 사활 걸어",
+     "source": "아주경제",
+     "published_at": "2026-12-22T01:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FYlVRTEhEOTctZUxjUFVLdE9UaGlaeGZ2OE9CSnp1NVBlT09QRFJjenpfYmRwbXZSOTNTZ1g4ZE1uNy04UzhTNWtFSFRoVnhPZHNFVWFjcUlNZ9IBWEFVX3lxTE1TcEVid3FNREFoS3o0WVh4SDgyZF9MeWpjYlludFpWaWVSTUUwZ0Q1Sk44YjZyRXdkREh2dDVVaE5uNDRDYlNrYjZCRjJzYlpHbGpvVWZ6bi0?oc=5",
      "provider": "google_news"
     },
     {
@@ -799,7 +799,7 @@
      "from": "suggest"
     },
     {
-     "label": "이시아 미드",
+     "label": "이시안 키",
      "from": "suggest"
     }
    ],
@@ -848,30 +848,30 @@
    "prev_rank": 10,
    "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 55,
-   "news_count": 10,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"헌재, 조희대 대법원장 탄핵심판 속도 낸다…\"재판관 회피 여부도 논의\"\" — 머니투데이 등 10건이 함께 보도됐어요.",
+   "heat_score": 62,
+   "news_count": 31,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"조희대측 “직무정지 목적 정치 탄핵 효력정지를” 132쪽 답변 제출\" — 동아일보 등 31건이 함께 보도됐어요.",
    "related_naver": [
     "오영준재판관",
     "오영주 나무위키"
    ],
    "related_topics": [
     {
-     "label": "조희대",
-     "from": "news"
-    },
-    {
-     "label": "기피",
-     "from": "news"
-    },
-    {
      "label": "김상환",
      "from": "news"
     },
     {
-     "label": "논의",
+     "label": "조희대",
+     "from": "news"
+    },
+    {
+     "label": "재판관",
+     "from": "news"
+    },
+    {
+     "label": "기피",
      "from": "news"
     },
     {
@@ -893,39 +893,39 @@
    ],
    "articles": [
     {
-     "title": "헌재, 조희대 대법원장 탄핵심판 속도 낸다…\"재판관 회피 여부도 논의\"",
-     "source": "머니투데이",
-     "published_at": "2026-12-21T19:41:00+09:00",
-     "url": "https://www.mt.co.kr/society/2026/12/21/2026122118182313355",
-     "provider": "bing_news"
-    },
-    {
-     "title": "조희대 측, '이해충돌 우려' 헌법재판관 2명 기피 검토…헌재도 논의",
-     "source": "매일신문",
-     "published_at": "2026-12-21T19:30:00+09:00",
-     "url": "https://www.imaeil.com/page/view/2026122117144361411",
-     "provider": "bing_news"
-    },
-    {
-     "title": "헌재, 曺 측 '소추권 남용' 주장 논의 … '이해충돌 논란' 김상환·오영준 기피·회피 문제도 검토",
-     "source": "뉴데일리",
-     "published_at": "2026-12-21T19:29:00+09:00",
-     "url": "https://www.newdaily.co.kr/site/data/html/2026/12/21/2026122150400.html",
-     "provider": "bing_news"
-    },
-    {
-     "title": "조희대 측 “소추권 남용, 효력정지·각하” 촉구…‘탄핵사유 연관’ 김상환·오영준 기피 검토",
-     "source": "디지털타임스",
-     "published_at": "2026-12-21T19:07:00+09:00",
-     "url": "https://www.dt.co.kr/article/12101716",
-     "provider": "bing_news"
+     "title": "조희대측 “직무정지 목적 정치 탄핵 효력정지를” 132쪽 답변 제출",
+     "source": "동아일보",
+     "published_at": "2026-12-22T04:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAyY202VE9fN09Hd19WSThGcFF2bUR4YmdzWFhOY29VZ3ZRU0FBMUlDc2Naam1INGs0ckpSSk05TVhWSUlnY0hZR2swQmNMTG95a1JLdUs0TmxDMkJDMDkxNVlSZ2J4VWVSQjJ6QlhYZmxJcVRF0gFmQVVfeXFMUFJwUG8wNjdDVHU5dThMa25Ka3ltTXdjRkpvSzJsOUxxZ0pHSUs4TGk1Y2NhM3I3UEhuWTg0REVaVllPOFdTZW5TNXRnSmh2VmtEdnRYOVBCaGRQcGI0cWNIbDF5RTJn?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "오영준 헌법재판관 기피 검토…조희대 측 이번 주 결론",
      "source": "재경일보",
-     "published_at": "2026-12-21T19:02:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1184304",
-     "provider": "bing_news"
+     "published_at": "2026-12-22T03:03:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE52REdqbW5WYnNsNUprQlQ1WHRyYzh3aDZTdEYwOXBDWDBhWEpuMzZCdjU2SFBrMHBuMTV2bWJEektkWUdTZlNOc0pnbw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "헌재, 曺 측 '소추권 남용' 주장 논의 … '이해충돌 논란' 김상환·오영준 기피·회피 문제도 검토",
+     "source": "뉴데일리",
+     "published_at": "2026-12-21T18:29:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JU2loY2R0U29PWS1YcFBiV3VOMGZsQUV4eDR2TWJGQkdkeFB5aVlBWkRPVF91d2M5ODUyeUc5azVMOTZleW5FVFJ6MXVBRXJxeHAtQ3JQaDdRSGJVSW5mS01aeTJBdE5Jdk1KWDNFMUZTVUxNVldmWllXUdIBgAFBVV95cUxPUHg4RDFHY0dOZmEtTkQwLXJobUY3enhXWDFueE16bmFKWDJwYXNtbXREbGpiZ1czMkZJNjVLLXlFMDJ1N3hPcWMwem4wWDZvbEo0Zzh6bFN5S3Bhb1lISGduSDhLdldRZzZzUGw2aW9YeGNIVHplVFhNQlJNb1NwVw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "조희대 측 \"일부 헌법재판관 기피 검토…직무정지도 풀어야\"",
+     "source": "뉴스웍스",
+     "published_at": "2026-12-21T18:04:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9EOVpuVElScURScnpHU2gwQlBhcXNlcEhMc2tTOEZRSXFsam50RDIzeEhFNTc4WnBXNEJHQzRickI5N2NMWTQ3djl0Z0twUTB5ZTN1d0I4bE83NUpXRHBKVVlnVmMxaVdEVENUM0ZUQdIBc0FVX3lxTE5PZzFOSDZBLVFQV29XQUZQcUV1a0oyeERjS2FQdUhhc011eU5FejhPN0RYa2wyNU1PblZpRTR5ZXRQOVBmNnJUemxzdXhqblk4d0dieUUtNTZBaXVhSjlxNnVvUUhCdDlLb25paWgxcVlTR2s?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "조희대 측, 재판관 기피신청 이르면 이번 주 결정…\"고민할 지점 많다\"",
+     "source": "뉴스핌",
+     "published_at": "2026-12-21T17:52:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2dG1oekdTU0tzeHRKSE12eTN2MmNGVy1LcW9jTkNfZ0tTZkJCRkxSM2NUTFBjWWx5akZ6V1FmZXIxSkIzZHdXdHFHNG1ObWNPTjZOMkVOSFU4d19z?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-21T22:40:00+09:00"
@@ -937,9 +937,9 @@
    "keyword": "골드만삭스",
    "heat_score": 100,
    "peak_heat": 97,
-   "appearances": 19,
+   "appearances": 20,
    "best_rank": 1,
-   "total_heat": 1576.0,
+   "total_heat": 1654.0,
    "news_count": 52,
    "traffic": "1000+",
    "summary": "\"골드만삭스 2027년 투자…위험 보상·AI 중복 점검\" — 재경일보 등 52건이 함께 보도됐어요.",
@@ -954,7 +954,7 @@
     "내년"
    ],
    "first_seen": "2026-12-22T00:10:27+09:00",
-   "last_seen": "2026-12-22T04:36:42+09:00",
+   "last_seen": "2026-12-22T04:40:38+09:00",
    "in_realtime": true
   },
   {
@@ -962,9 +962,9 @@
    "keyword": "버거킹",
    "heat_score": 97,
    "peak_heat": 94,
-   "appearances": 18,
+   "appearances": 19,
    "best_rank": 1,
-   "total_heat": 1521.0,
+   "total_heat": 1605.0,
    "news_count": 32,
    "traffic": "1000+",
    "summary": "\"버거킹, 와퍼주니어 등 2개 6000원·7000원 행사\" — 재경일보 등 32건이 함께 보도됐어요.",
@@ -979,17 +979,42 @@
     "어워즈"
    ],
    "first_seen": "2026-12-22T00:25:25+09:00",
-   "last_seen": "2026-12-22T04:36:42+09:00",
+   "last_seen": "2026-12-22T04:40:38+09:00",
    "in_realtime": true
   },
   {
    "rank": 3,
+   "keyword": "시장",
+   "heat_score": 87,
+   "peak_heat": 87,
+   "appearances": 17,
+   "best_rank": 1,
+   "total_heat": 1437.0,
+   "news_count": 100,
+   "traffic": "100+",
+   "summary": "\"[포커스] 추경호 대구시장 \"돔구장 유치, 마지막까지 총력 다해야\"\" — 포커스데일리 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "광장시장",
+    "국제시장2",
+    "남대문시장"
+   ],
+   "related_topics": [
+    "전력시장",
+    "추경호",
+    "내년"
+   ],
+   "first_seen": "2026-12-22T00:55:23+09:00",
+   "last_seen": "2026-12-22T04:40:38+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 4,
    "keyword": "해커",
    "heat_score": 86,
    "peak_heat": 87,
-   "appearances": 18,
+   "appearances": 19,
    "best_rank": 2,
-   "total_heat": 1355.0,
+   "total_heat": 1426.0,
    "news_count": 95,
    "traffic": "100+",
    "summary": "\"해커, 투자자 노트북 장악해 가상자산 매도…OKX, 출금 차단\" — 블루밍비트 등 95건이 함께 보도됐어요.",
@@ -1004,32 +1029,7 @@
     "협의체"
    ],
    "first_seen": "2026-12-22T00:25:25+09:00",
-   "last_seen": "2026-12-22T04:36:42+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 4,
-   "keyword": "시장",
-   "heat_score": 86,
-   "peak_heat": 87,
-   "appearances": 16,
-   "best_rank": 1,
-   "total_heat": 1353.0,
-   "news_count": 100,
-   "traffic": "100+",
-   "summary": "\"[포커스] 추경호 대구시장 \"돔구장 유치, 마지막까지 총력 다해야\"\" — 포커스데일리 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "광장시장",
-    "국제시장2",
-    "남대문시장"
-   ],
-   "related_topics": [
-    "전력시장",
-    "추경호",
-    "공략"
-   ],
-   "first_seen": "2026-12-22T00:55:23+09:00",
-   "last_seen": "2026-12-22T04:36:42+09:00",
+   "last_seen": "2026-12-22T04:40:38+09:00",
    "in_realtime": true
   },
   {
@@ -1037,23 +1037,23 @@
    "keyword": "오영준",
    "heat_score": 77,
    "peak_heat": 73,
-   "appearances": 19,
+   "appearances": 20,
    "best_rank": 4,
-   "total_heat": 1214.0,
-   "news_count": 10,
+   "total_heat": 1276.0,
+   "news_count": 31,
    "traffic": "500+",
-   "summary": "\"헌재, 조희대 대법원장 탄핵심판 속도 낸다…\"재판관 회피 여부도 논의\"\" — 머니투데이 등 10건이 함께 보도됐어요.",
+   "summary": "\"조희대측 “직무정지 목적 정치 탄핵 효력정지를” 132쪽 답변 제출\" — 동아일보 등 31건이 함께 보도됐어요.",
    "related_naver": [
     "오영준재판관",
     "오영주 나무위키"
    ],
    "related_topics": [
+    "김상환",
     "조희대",
-    "기피",
-    "김상환"
+    "재판관"
    ],
    "first_seen": "2026-12-22T00:10:27+09:00",
-   "last_seen": "2026-12-22T04:36:42+09:00",
+   "last_seen": "2026-12-22T04:40:38+09:00",
    "in_realtime": true
   },
   {
@@ -1061,9 +1061,9 @@
    "keyword": "김연아",
    "heat_score": 73,
    "peak_heat": 76,
-   "appearances": 19,
+   "appearances": 20,
    "best_rank": 2,
-   "total_heat": 1148.0,
+   "total_heat": 1204.0,
    "news_count": 20,
    "traffic": "100+",
    "summary": "\"고우림 ‘불후’서 댄스 후기…김연아 애잔한 눈빛\" — 재경일보 등 20건이 함께 보도됐어요.",
@@ -1078,17 +1078,17 @@
     "불후"
    ],
    "first_seen": "2026-12-22T00:10:27+09:00",
-   "last_seen": "2026-12-22T04:36:42+09:00",
+   "last_seen": "2026-12-22T04:40:38+09:00",
    "in_realtime": true
   },
   {
    "rank": 7,
    "keyword": "대한민국",
-   "heat_score": 66,
+   "heat_score": 68,
    "peak_heat": 94,
-   "appearances": 12,
+   "appearances": 13,
    "best_rank": 1,
-   "total_heat": 1035.0,
+   "total_heat": 1120.0,
    "news_count": 100,
    "traffic": "200+",
    "summary": "\"시리아 플래그십 사업 추진 현황 점검 상세보기|공관장 활동사항 | 주레바논 대…\" — Mofa.go.kr 등 100건이 함께 보도됐어요.",
@@ -1103,17 +1103,17 @@
     "대상"
    ],
    "first_seen": "2026-12-22T00:40:25+09:00",
-   "last_seen": "2026-12-22T04:36:42+09:00",
+   "last_seen": "2026-12-22T04:40:38+09:00",
    "in_realtime": true
   },
   {
    "rank": 8,
    "keyword": "대진연",
-   "heat_score": 62,
+   "heat_score": 64,
    "peak_heat": 85,
-   "appearances": 12,
+   "appearances": 13,
    "best_rank": 1,
-   "total_heat": 971.0,
+   "total_heat": 1056.0,
    "news_count": 19,
    "traffic": "500+",
    "summary": "\"공언련 \"MBC뉴스, 대진연은 일반 학생으로 일반 학생은 극우로 소개\"\" — 프리진뉴스 등 19건이 함께 보도됐어요.",
@@ -1128,13 +1128,13 @@
     "탄핵"
    ],
    "first_seen": "2026-12-22T01:55:23+09:00",
-   "last_seen": "2026-12-22T04:36:42+09:00",
+   "last_seen": "2026-12-22T04:40:38+09:00",
    "in_realtime": true
   },
   {
    "rank": 9,
    "keyword": "말자쇼",
-   "heat_score": 45,
+   "heat_score": 43,
    "peak_heat": 74,
    "appearances": 12,
    "best_rank": 5,
@@ -1150,20 +1150,28 @@
   },
   {
    "rank": 10,
-   "keyword": "홍원식",
+   "keyword": "이시아",
    "heat_score": 40,
-   "peak_heat": 63,
+   "peak_heat": 75,
    "appearances": 11,
-   "best_rank": 7,
-   "total_heat": 637.0,
-   "news_count": 42,
+   "best_rank": 3,
+   "total_heat": 663.0,
+   "news_count": 27,
    "traffic": "100+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-22T00:55:23+09:00",
-   "last_seen": "2026-12-22T03:40:25+09:00",
-   "in_realtime": false
+   "summary": "\"이시아 황토 세안 일상 공개…‘솔로라서2’ 반전 매력\" — 재경일보 등 27건이 함께 보도됐어요.",
+   "related_naver": [
+    "이시아폴리스 대구",
+    "이시아 배우",
+    "이시아 롯데아울렛"
+   ],
+   "related_topics": [
+    "솔로라서2",
+    "게임",
+    "일상"
+   ],
+   "first_seen": "2026-12-22T00:10:27+09:00",
+   "last_seen": "2026-12-22T04:40:38+09:00",
+   "in_realtime": true
   }
  ],
  "yesterday": {
@@ -1172,5 +1180,5 @@
   "news_count": 61,
   "at": "2026-12-21T23:55:24+09:00"
  },
- "daily_runs": 19
+ "daily_runs": 20
 }
