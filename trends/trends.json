@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-21",
- "updated_at": "2026-12-21T15:40:25+09:00",
- "updated_at_unix": 1797835225,
+ "updated_at": "2026-12-21T15:55:22+09:00",
+ "updated_at_unix": 1797836122,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 805,
+   "total": 782,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,18 +33,206 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-21T15:40:25+09:00"
+  "fetched_at": "2026-12-21T15:55:22+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "연금",
+   "keyword": "스토킹",
    "prev_rank": null,
    "rank_change": "NEW",
+   "traffic": "5000+",
+   "heat_score": 94,
+   "news_count": 60,
+   "news_new_1h": 4,
+   "news_provider": "Google News",
+   "summary": "\"유명 트로트 가수 스토킹하고 경찰관 차로 친 혐의 50대 여성 체포\" — 한국일보 등 60건이 함께 보도됐어요.",
+   "related_naver": [
+    "스토킹처벌법",
+    "스토킹 기준",
+    "스토킹 뜻",
+    "스토킹 처벌",
+    "스토킹 당하는 꿈",
+    "조직스토킹",
+    "세종 스토킹",
+    "킬링스토킹"
+   ],
+   "related_topics": [
+    {
+     "label": "연인",
+     "from": "news"
+    },
+    {
+     "label": "경찰",
+     "from": "news"
+    },
+    {
+     "label": "감찰",
+     "from": "news"
+    },
+    {
+     "label": "50대",
+     "from": "news"
+    },
+    {
+     "label": "스토킹처벌법",
+     "from": "suggest"
+    },
+    {
+     "label": "스토킹 뜻",
+     "from": "suggest"
+    },
+    {
+     "label": "스토킹 신고",
+     "from": "suggest"
+    },
+    {
+     "label": "스토킹 성립요건",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "유명 트로트 가수 스토킹하고 경찰관 차로 친 혐의 50대 여성 체포",
+     "source": "한국일보",
+     "published_at": "2026-12-21T15:43:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JbDNzelgtUkNGYUkzLTZaR3Nla0JzSktBMFVQcHYxZ3YteV9YMWJXNm9NeTFaM0NuV1IzVW5NSDBGbDRDY0ZvYXZuc1k2SWsyMDU3aFAwSWNkWDZJczE1Nkc4VWh5TUF1NzF2YzNR0gFzQVVfeXFMUFdOTmN2b0ZTQnZJWUd3LXFyVks1MDh3RDA0RlYwcG0zcmZ1QUdLZjdPLWR5OC1HeFRNTzlubVZ5M2hJV3AzUzBmLWtORGZEM1hERnN2UW1YX0R0bEl4QjJCUDZ6MHVBaVRXYWFxY3duMVRUaw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "유명 트로트 가수 스토킹한 50대 여성 검거…출동 경찰관 차량으로 충격",
+     "source": "폴리스TV",
+     "published_at": "2026-12-21T15:25:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VSDZLQkpvaDk1WXRjTF9NNXUwaUowcV95U1VNNFgtMUhCZVhLZks3YU03Zk1yRHdWMUpMdFYxTnVSQTE3N1kwVjZLbDk1V2dmWl8yQmRXWW00TDg0QjFZbGNzVHo0cTlVa1Ew?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "전 연인 살해 60대 스토킹 사건 불송치… 인천경찰청, 수사팀 감찰",
+     "source": "뉴스핌",
+     "published_at": "2026-12-21T15:18:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FVlJ6NGZaRnNUS1RITkgwdnR1dlZ2ZGtKOUZGOENCUVl2TlhWRE1xVkM3OWlvRVRXQUhSLVhrNHVkZ05QeFNyUGprNXV5bkYyOWZ4RkNTQ25QX0I3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "경찰이 ‘불송치’한 60대 스토킹 남성…전 연인 보복살해했다",
+     "source": "한겨레",
+     "published_at": "2026-12-21T14:56:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jd2VkcWFiSHRuN1BqLUp4RFhTellHc01ZSjRiaHRyNXNwc3hoYXVfM013eUJTUG5qNjd4al9sbmR5OVFMY1VySTJ1ZkRGTVdvWlM3N0pzUGpKNXd1dDdLdm5yWQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "공연 마친 트로트 가수 스토킹…경찰관까지 부상 입힌 50대, 결국",
+     "source": "연합뉴스TV",
+     "published_at": "2026-12-21T14:53:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWSndFMFRTcm5PQXNvdllFNVpFdE1VXzNZYjd5b0NkX082YkxRWl9aXzM0U2didXNYYVVXd2pUejBaQ09PR2hUWmcxRGtHclBPMmxzUjctRVZOTU5VdEJwckwxcG0zTlE?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-21T14:50:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "lck 어워드",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 79,
+   "news_count": 87,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"2026 LCK 어워드 쵸비 정지훈, 데뷔 첫 올해의 선수 수상 : e스포츠\" — 헝그리앱 등 87건이 함께 보도됐어요.",
+   "related_naver": [
+    "lck 어워드 2026",
+    "lck 어워드 나무위키",
+    "lck 어워드 티켓",
+    "lck 어워드 시간",
+    "lck 어워드 2025",
+    "lck 어워드 중계",
+    "lck 어워드 2027",
+    "lck 어워드 가는법"
+   ],
+   "related_topics": [
+    {
+     "label": "쵸비",
+     "from": "news"
+    },
+    {
+     "label": "올해의",
+     "from": "news"
+    },
+    {
+     "label": "정지훈",
+     "from": "news"
+    },
+    {
+     "label": "선수",
+     "from": "news"
+    },
+    {
+     "label": "lck 어워드 티켓",
+     "from": "suggest"
+    },
+    {
+     "label": "lck 어워드 2025",
+     "from": "suggest"
+    },
+    {
+     "label": "lck 어워드 2026",
+     "from": "suggest"
+    },
+    {
+     "label": "lck 어워드 불참",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "2026 LCK 어워드 쵸비 정지훈, 데뷔 첫 올해의 선수 수상 : e스포츠",
+     "source": "헝그리앱",
+     "published_at": "2026-12-21T15:05:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQXNsaUljcTVHdlJfckJEV2dKaFp3UWVRYndJalU4YkNJQXAtMEhFNGt0aTVKWU5tdkloZVRJSEx5eXdLVU9jWTBWYVYxQmowbG1SWGJaZERDLU01S1daT00xUVd5SEljQ2R3LV9VdWo1amJQWjNRSzFHSXBPV1JOQ3dWOHpvZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[롤짤] \"납득할 만한 결과\" 작년과 달라진 LCK 어워드",
+     "source": "게임메카",
+     "published_at": "2026-12-21T11:34:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CLXVERFMwUnlPNkhDQ0NxckluR1dUd1NETUpnWHNxd2tlR01nZ0dWdk4xcUdSeVYwUzJYbjBnM3RTV2FRaXVMbi13M3d4S0VEWndpYWhWanPSAVtBVV95cUxPSC1kUGFVZFFQT2hueDVsdHRiTWlqUU9fRDlpOTZINFRuMDBtZmNVMjZjZXdCRHFUd2wxYlNkSm1TbVRaWWJpalpCaEhwUkROLTRpcXRwY0Jad0Nn?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[e스포츠 만평] 2026 LCK 어워드, 젠지 ‘쵸비’ 생애 첫 POTY 포함 5관왕",
+     "source": "뉴스투온",
+     "published_at": "2026-12-21T09:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuZVdtdy1HbWdKZE52QmRBMWxHNVY5ZEF3WUhhakZXZlgzdlNnc0M0VTl6aVNiMGR3bjFodW1ab1AzS1QwaE1jQjZDa0laNHVZUHpoeFZRTW5NQ2d3ZEJ1bkFjY3FCX0dwenpFRA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "젠지 쵸비, LCK 5관왕…연봉은?",
+     "source": "톱스타뉴스",
+     "published_at": "2026-12-18T12:52:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBENFBzMy1jRl83RE9xbzBfcnFtYllic2FEaHJFSm9CQjlkU0lMQjgzWW15b1hZR0xrYUNGZDlnNk1vUTB0cER3eHJKVkxKbV9lUW9SQjJqamdFZG9NR0FaQnhxMDg5aHZMa1R3bmx3MTBXdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "젠지 ‘쵸비’ 정지훈, ‘2026 LCK 어워드’ 올해의 선수상 등 5관왕",
+     "source": "워크투데이",
+     "published_at": "2026-12-18T08:30:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nM01LSWlBbWgzcWRJeTVRbnF3bTRoajVsTFV0YzJVSmdqdHdLVS1ERl9QdzhsTll4cE1ybDZCckpmczI2eUlzaWEwVDdsQ2xqcENSQVJURXhiSjkxeVJXNHBYY1hvZmYwRHpOdw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-21T14:50:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "연금",
+   "prev_rank": 1,
+   "rank_change": "▼2",
    "traffic": "10000+",
-   "heat_score": 100,
+   "heat_score": 94,
    "news_count": 100,
-   "news_new_1h": 11,
+   "news_new_1h": 9,
    "news_provider": "Google News",
    "summary": "\"연금 구조개혁 지지부진…與 “원칙론 넘어 구체적 입법 성과 내야”\" — 브릿지경제 등 100건이 함께 보도됐어요.",
    "related_naver": [
@@ -66,15 +254,19 @@
      "from": "news"
     },
     {
-     "label": "MP랩",
-     "from": "news"
-    },
-    {
      "label": "퇴직연금",
      "from": "news"
     },
     {
+     "label": "MP랩",
+     "from": "news"
+    },
+    {
      "label": "연금복권",
+     "from": "suggest"
+    },
+    {
+     "label": "연금복권720+ 당첨번호",
      "from": "suggest"
     },
     {
@@ -83,10 +275,6 @@
     },
     {
      "label": "연금저축계좌",
-     "from": "suggest"
-    },
-    {
-     "label": "연금술 명장",
      "from": "suggest"
     }
    ],
@@ -130,12 +318,12 @@
    "pub_at": "2026-12-21T14:30:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 4,
    "keyword": "냉장고를 부탁해",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "▼2",
    "traffic": "100+",
-   "heat_score": 73,
+   "heat_score": 67,
    "news_count": 55,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -224,12 +412,106 @@
    "pub_at": "2026-12-21T14:30:00+09:00"
   },
   {
-   "rank": 3,
-   "keyword": "이삭토스트",
-   "prev_rank": 2,
+   "rank": 5,
+   "keyword": "이찬원",
+   "prev_rank": 4,
    "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 76,
+   "heat_score": 69,
+   "news_count": 73,
+   "news_new_1h": 3,
+   "news_provider": "Google News",
+   "summary": "\"이찬원, 민요부터 팝까지 230분…연말 콘서트 매진\" — 아시아경제 등 73건이 함께 보도됐어요.",
+   "related_naver": [
+    "이찬원 콘서트",
+    "이찬원예비신부",
+    "이찬원 갤러리",
+    "이찬원 팬카페",
+    "이찬원 나무위키",
+    "이찬원 간장계란밥",
+    "이찬원 노래",
+    "이찬원동생"
+   ],
+   "related_topics": [
+    {
+     "label": "감사제",
+     "from": "news"
+    },
+    {
+     "label": "찬스",
+     "from": "news"
+    },
+    {
+     "label": "트로트",
+     "from": "news"
+    },
+    {
+     "label": "연말",
+     "from": "news"
+    },
+    {
+     "label": "이찬원 콘서트",
+     "from": "suggest"
+    },
+    {
+     "label": "이찬원 결혼",
+     "from": "suggest"
+    },
+    {
+     "label": "이찬원 나이",
+     "from": "suggest"
+    },
+    {
+     "label": "이찬원 재산",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "이찬원, 민요부터 팝까지 230분…연말 콘서트 매진",
+     "source": "아시아경제",
+     "published_at": "2026-12-21T15:48:41+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKaHd6YXJ5WDNrVjVIUHBadWU5V1RtTnBQU1VQWDZqbGdkQjBCX01zblVfU05nUzlUV2dCeTg3QUdqNEx5RXRwTmRTVUpSYUJZZTVmUnVjNTV0aG9Bd0VzUjNjS0gwQ0R3YlRfZ21pVGI4U3BBTzZKWkh3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이찬원 연말 콘서트 성료…킨텍스서 230분 무대",
+     "source": "재경일보",
+     "published_at": "2026-12-21T15:30:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0cE1UTFpZbGlFaGVfeHJMTjNNcEg4YXVwNDVQQ2xKWEEyZVhXdk5yM3VuWDlDSWxKWWQ5enFfZndZOXRpaDNESW5iYw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이찬원 25주 연속 1위…임영웅 482회 차 추격 (독자추천 순위)",
+     "source": "톱스타뉴스",
+     "published_at": "2026-12-21T15:07:13+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JTjF1cm1FdjZIbXpSdVl3Q1dCVHFfZnZXWnR6b0tQalJoUGdhRXFhMGpsSXpRZ2dYaGs4d0loYkxMcHowTjJUaFlrWFg5VEIxVmhoVGNxN2EyMHFuNmdub2U1WjZnbmlTeUdLZ0tuX1o4QQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이찬원, 단독 콘서트 ‘찬스감사제’ 성료",
+     "source": "톱스타뉴스",
+     "published_at": "2026-12-21T14:23:49+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwM0g2bF9TZ3BxcF81YzNJVzF6ODBpT0xXdEE3ampsa2lHYWQ0TUZlaEtWcmdQVWxqODV5ZG9UY1dFLWtZbjZndEVQRDF2RHdzY2t2bjV6SUc2WFB1Y0NOeTloQkF4eVd5TTFWQlVDel9TZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이찬원, 230분 꽉 채운 연말 무대…'찬스 감사제' 성료",
+     "source": "대구신문",
+     "published_at": "2026-12-21T13:52:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MaE5GZ2dFc2lnMWJlT05leHFjV1JMV0RXZ19HOHZNSHY4YjY0UFluUnhUQVpGR21BQW1qSW90ejlSMzFJc1h4WDBqV1o1eThsVnc0TFZGcC1zLWl4b3RkNThmdDNGVE9Fcm1z?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-21T14:20:00+09:00"
+  },
+  {
+   "rank": 6,
+   "keyword": "이삭토스트",
+   "prev_rank": 3,
+   "rank_change": "▼3",
+   "traffic": "200+",
+   "heat_score": 67,
    "news_count": 81,
    "news_new_1h": 1,
    "news_provider": "Google News",
@@ -318,110 +600,16 @@
    "pub_at": "2026-12-21T14:20:00+09:00"
   },
   {
-   "rank": 4,
-   "keyword": "이찬원",
-   "prev_rank": 1,
-   "rank_change": "▼3",
-   "traffic": "200+",
-   "heat_score": 72,
-   "news_count": 72,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"이찬원 연말 콘서트 성료…킨텍스서 230분 무대\" — 재경일보 등 72건이 함께 보도됐어요.",
-   "related_naver": [
-    "이찬원 콘서트",
-    "이찬원예비신부",
-    "이찬원 갤러리",
-    "이찬원 팬카페",
-    "이찬원 나무위키",
-    "이찬원 간장계란밥",
-    "이찬원 노래",
-    "이찬원동생"
-   ],
-   "related_topics": [
-    {
-     "label": "감사제",
-     "from": "news"
-    },
-    {
-     "label": "찬스",
-     "from": "news"
-    },
-    {
-     "label": "트로트",
-     "from": "news"
-    },
-    {
-     "label": "연말",
-     "from": "news"
-    },
-    {
-     "label": "이찬원 콘서트",
-     "from": "suggest"
-    },
-    {
-     "label": "이찬원 결혼",
-     "from": "suggest"
-    },
-    {
-     "label": "이찬원 재산",
-     "from": "suggest"
-    },
-    {
-     "label": "이찬원 나이",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "이찬원 연말 콘서트 성료…킨텍스서 230분 무대",
-     "source": "재경일보",
-     "published_at": "2026-12-21T15:30:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0cE1UTFpZbGlFaGVfeHJMTjNNcEg4YXVwNDVQQ2xKWEEyZVhXdk5yM3VuWDlDSWxKWWQ5enFfZndZOXRpaDNESW5iYw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이찬원 25주 연속 1위…임영웅 482회 차 추격 (독자추천 순위)",
-     "source": "톱스타뉴스",
-     "published_at": "2026-12-21T15:07:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JTjF1cm1FdjZIbXpSdVl3Q1dCVHFfZnZXWnR6b0tQalJoUGdhRXFhMGpsSXpRZ2dYaGs4d0loYkxMcHowTjJUaFlrWFg5VEIxVmhoVGNxN2EyMHFuNmdub2U1WjZnbmlTeUdLZ0tuX1o4QQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이찬원, 단독 콘서트 ‘찬스감사제’ 성료",
-     "source": "톱스타뉴스",
-     "published_at": "2026-12-21T14:23:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwM0g2bF9TZ3BxcF81YzNJVzF6ODBpT0xXdEE3ampsa2lHYWQ0TUZlaEtWcmdQVWxqODV5ZG9UY1dFLWtZbjZndEVQRDF2RHdzY2t2bjV6SUc2WFB1Y0NOeTloQkF4eVd5TTFWQlVDel9TZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이찬원, 230분 꽉 채운 연말 무대…'찬스 감사제' 성료",
-     "source": "대구신문",
-     "published_at": "2026-12-21T13:52:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MaE5GZ2dFc2lnMWJlT05leHFjV1JMV0RXZ19HOHZNSHY4YjY0UFluUnhUQVpGR21BQW1qSW90ejlSMzFJc1h4WDBqV1o1eThsVnc0TFZGcC1zLWl4b3RkNThmdDNGVE9Fcm1z?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“7년을 함께한 팬들 위해” 이찬원, 230분 꽉 채운 ‘찬스 감사제’ 성료",
-     "source": "매일경제",
-     "published_at": "2026-12-21T13:45:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5URHdVbTNlOW10VllwUVNwMUxiYi1MVkNjMGkwUTE4SmpvNEJwSGxCc3NOSFRUblJqcHBWSFg1aFY5UWc0WHdzd1o1eHFOeERsY05r?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-21T14:20:00+09:00"
-  },
-  {
-   "rank": 5,
+   "rank": 7,
    "keyword": "허경환",
-   "prev_rank": 3,
+   "prev_rank": 5,
    "rank_change": "▼2",
-   "traffic": "1000+",
-   "heat_score": 77,
+   "traffic": "2000+",
+   "heat_score": 74,
    "news_count": 92,
-   "news_new_1h": 59,
+   "news_new_1h": 37,
    "news_provider": "Google News",
-   "summary": "\"허경환, 결혼·혼전임신 동시 발표…상대는 일반인 여성\" — 아시아경제 등 92건이 함께 보도됐어요.",
+   "summary": "\"허경환 결혼·2세 발표…4개월 전 “축가 부르겠다” 깜짝 제안한 여배우\" — 위키트리 등 92건이 함께 보도됐어요.",
    "related_naver": [
     "허경환 나무위키",
     "허경환 닭가슴살",
@@ -450,15 +638,15 @@
      "from": "news"
     },
     {
+     "label": "허경환 결혼",
+     "from": "suggest"
+    },
+    {
      "label": "허경환 키",
      "from": "suggest"
     },
     {
      "label": "허경환 재산",
-     "from": "suggest"
-    },
-    {
-     "label": "허경환 결혼",
      "from": "suggest"
     },
     {
@@ -468,54 +656,54 @@
    ],
    "articles": [
     {
-     "title": "허경환, 결혼·혼전임신 동시 발표…상대는 일반인 여성",
-     "source": "아시아경제",
-     "published_at": "2026-12-21T15:32:31+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44MGl4alVnTWFYcnFBTklqcDZHc1hSa2tvdEt4am8xRzlYbzN3UHRjNXVYUjFWdG9HWk8zR24zd25WeEpXZzNmNUtyUlVtZHdDdE01R2pQU1NPTW1XNDV3Qw?oc=5",
+     "title": "허경환 결혼·2세 발표…4개월 전 “축가 부르겠다” 깜짝 제안한 여배우",
+     "source": "위키트리",
+     "published_at": "2026-12-21T15:48:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNnRBUE1obUtORW1oZ2xvLWRYNUNfZE9oT2lCOHp2NmY0QnlEWnMyME5ZS1hXYllUdngwdmEyUjdPcXBUb1BjVjdScUhwSnJoTk1uc2QxU2pVMEFkSTduRHFkZnVrcERaQl9XS012MjN0S2kzT0ZPZ3kzZWtycTVjQndVLVlaU2dIck5tQS1ZTER0Zi1OdUFSUll0QU1UWFB4Q3l2eHF3?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "4개월 전 예고가 현실로…허경환, 결혼·임신 동시 발표",
-     "source": "아주경제",
-     "published_at": "2026-12-21T15:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91endQdEFGWDVaNTlxa0taTUZhc2Z6SE9yY3BFX0xSdWE5dUI1eVRNMXNOakctNnNvdzVndk1lNDhDZzhqbU15enUwN1I4V3Z1djN3OTduVlhDZ9IBWEFVX3lxTE1rVk1vaUhLN1hnX2JtMU9sMVpRVmI5bVE5ZXcyVU5SVkQ4clhzOElJbE5vV1FrdjhMcjQwZWQtOXAydllyRE9DRDlRN3htYVk0M19adDQ0TGc?oc=5",
+     "title": "허경환, 비연예인 연인과 결혼 발표…예비 아빠 됐다",
+     "source": "한국연예스포츠신문",
+     "published_at": "2026-12-21T15:47:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NUV9MTmdHRl9Xc1E2ZjJvZktNOE5zcHZuYmx3aU9mb2FYejlSa21LX1RMWHJBc2FwQ2ppRmVRUGdBV1ZJaHV1eWhrTmRXTUJWTXFXYVJReW04Nmlwd1ZLUU03WWQwUlp6OXc?oc=5",
      "provider": "google_news"
     },
     {
      "title": "‘혼전임신’ 허경환, ‘결혼계획’ 두 번 무산됐다더니…”할 사람 생기면 녹화도 접어” [MHN:픽]",
-     "source": "mhnse.com",
-     "published_at": "2026-12-21T15:27:08+09:00",
+     "source": "MHN스포츠",
+     "published_at": "2026-12-21T15:45:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qVWZnWHlvRlFJYVNmb1docXFsWWNleDdHeGNaUWQ4VmNIaVBZUFZFN2szUFZkLUh6NDlQSHNobnJlRnZkTmh0Y3hmR29ncUtqQVI5MG1kWkdkT3kyT01PbDJqOA?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "‘45세’ 허경환, 결혼·임신 겹경사…“더욱 성숙하고 예쁘게 살겠다”",
-     "source": "경기일보",
-     "published_at": "2026-12-21T15:26:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzTVF3NkUwSEoxRTJJekhMNXZjZzhPVU1Pc0xuM19URERLd29GcF9zUDZON0gySDVCNm1xM3ZhQ1ROQ1JpY0Jwb3BvemprT3lxZjF1OFRMRXJJNzQ?oc=5",
+     "title": "허경환 결혼·2세 발표…4개월 전 “축가 부르겠다” 깜짝 제안한 여배우",
+     "source": "위키트리",
+     "published_at": "2026-12-21T15:43:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTVUxRQ2dwSWpoUE9ZdXJtZGVQT2d5Wm1DZXhkaXFGQTlyMHB4YnVMU1NuUUFPeG5KMVdtNHNDMll5WmxTNXRlTkNNTDFoUmdwRjdtYi1n?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "허경환 측 \"결혼·출산 모두 내년…구체적 시점 미정\"[공식입장]",
-     "source": "SPOTV NEWS",
-     "published_at": "2026-12-21T15:25:57+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SNXhyVXBsUUFYM0NPdGtrRlJzZEdkbDZIX2VQb2NFZ1lEbUFTbGtWaGswZmFzMDJuY3pEX3RVMlRoOTQ0cURPX1RkTWVXS2ZoaTAxampFMm04WVZvbExjdklKQVpCbkNvb21Ka2dBblQ?oc=5",
+     "title": "'결혼 발표' 허경환, 한 달 전 \"여자 있잖아\"에 얼굴만 빨개지더니…설운도 알고 말했나 [엑's 이슈]",
+     "source": "엑스포츠뉴스",
+     "published_at": "2026-12-21T15:40:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KMHJZQTlHbEREVXI4Y2xTRnVqWHFjR3hUSFNRRzFnTEZkSTZjb2tpZlF1Rjl1R0NzRWNsby1pYkRrXzVtbms1OENucjh5LVFPRWRZSA?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-21T14:10:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 8,
    "keyword": "ces",
-   "prev_rank": 4,
+   "prev_rank": 6,
    "rank_change": "▼2",
-   "traffic": "200+",
-   "heat_score": 68,
+   "traffic": "500+",
+   "heat_score": 66,
    "news_count": 100,
-   "news_new_1h": 8,
+   "news_new_1h": 6,
    "news_provider": "Google News",
-   "summary": "\"화면 돌리고 1㎏ 벽 깨고…CES서 스마트폰·노트북 혁신대결\" — 아이뉴스24 등 100건이 함께 보도됐어요.",
+   "summary": "\"[CES 2027] 삼성전자, CES서 차세대 TV 예고…'더 퍼스트 룩' 공개\" — 파이낸셜신문 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "ces 2027 일정",
     "ces 2027",
@@ -556,16 +744,37 @@
      "from": "suggest"
     },
     {
-     "label": "cest",
+     "label": "ces 뜻",
      "from": "suggest"
     }
    ],
    "articles": [
     {
+     "title": "[CES 2027] 삼성전자, CES서 차세대 TV 예고…'더 퍼스트 룩' 공개",
+     "source": "파이낸셜신문",
+     "published_at": "2026-12-21T15:46:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpWl9rOF9aMW5FVGczNmRYQVk3STJJb3VFV0pVRkQtbmJoYUszUXJuUFJDaGU0ZEJmU0VCb3k3UTdkcFNNSXZKbVV1WXItWmVseVR0MXNPaEpmYjFQamVjQV9adkpSRW9lTkpR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[포토] 중소기업 기술력, CES 혁신상으로 입증",
+     "source": "전자신문",
+     "published_at": "2026-12-21T15:45:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1yamlSQ1QwUWphVXdhZFUxX3FDZHFsakltZG1SX3poNmpkWVZrdTRIS0FDT0NqU0pCcHh1WjBCZFZva0owRG5ETFZUZDRmZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "아틀라스 닮았는데 '발' 대신 '바퀴'…현대차그룹이 CES서 꺼낼 '새 로봇' 정체는",
+     "source": "뉴시스",
+     "published_at": "2026-12-21T15:41:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11SlY0VTMyb0NzVzZzNjZEWXpkRDExb2NKbEw5UjlkY0pzUm14WXhXTTFQYTMzQ25pZ3F0MS0xQ1NKZWJmbXFueEwwaVRBUEsxdlpLWlFRM040dHYzbFVjQ9IBeEFVX3lxTFBScC1DTTdwZVNSV1Eyb3F4SEFmV1NfZE5Zd1YyTkpvS0V1Nk9EbkE3TFJVZjZmV0kzWHVlNmctUW1FN1pwUlpFMWptdE5QaXVFVER6RUVqQXFaTmhBSnJHZEdpRmdyRXVQSmFQMHZqd1lzUUJCZW1kTw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "화면 돌리고 1㎏ 벽 깨고…CES서 스마트폰·노트북 혁신대결",
      "source": "아이뉴스24",
      "published_at": "2026-12-21T15:38:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1WQUM5WTNwOWlrVzN3OUg3Z3phbFp3YnNfakpvTXBORU9sQ1FGbDR2b2thQUdWSl9zdW9RN2RKUDhEdEVxMkFpbmJEOE4?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJT2N3MlhZUndsSWI0NjB6NEtRWGRvVjVobmM5aTQ3TlFYMHNJeFg5bE54QUMzS182OURnYldtbzBiQ2FGSFE5dU5iUQ?oc=5",
      "provider": "google_news"
     },
     {
@@ -574,42 +783,21 @@
      "published_at": "2026-12-21T15:12:16+09:00",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPd3Zwbjc1aHJqRWhLUkFYYWpCYXhPSmN4RVRzM2hWOHQ1Nk0yeXVRS0ktOUdwN1Y5UWN0QVhfN2hTbTBIOWViSDA2eVNPejZHYkM1X2VWcUhKLVBpaWFtcGlpbTlpZzZBSnB6cG41WTR0MklTSzdkcjV3QjBJUzNBTw?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-     "source": "다나와 자동차",
-     "published_at": "2026-12-21T15:02:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBONWR1bFZzRkYwRndKNWdzdlVwRlBTZU9Fbk5UUDRYZndJMlhPdWlvVndnVWVfTkVRaC1kUGJJeGw0VnlYTGNHZFlHLVU?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[마켓트래커] '연말·연초의 현대차는 다르다'…CES 앞두고 14%대 급등",
-     "source": "이코노미트리뷴",
-     "published_at": "2026-12-21T14:53:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YNWdHc1VXTWZuWjFkSGljbXNDUHRqRENOZG12WjM2azh1R3pNTmpvSkp6cS1jYnpYQ05WZU91Q1djXzR4ZUhMOVVYVTNHdHV2X3lHaFZoRlNGOG9raks0NmVYVHhLVVdJSUp3aGNmZEhnMmlaTmlB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "가전쇼가 반도체쇼로…CES 2027, 피지컬 AI 속 칩에 쏠린 눈",
-     "source": "글로벌이코노믹",
-     "published_at": "2026-12-21T14:50:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZW96Qm44Rndub1pKQXJsVVRURl9pRTgyaldicVFFRW5sazdkdjZ1bEdySG9qMzJsbklPN2RWVjBUU2E3ZjV0bWN4OE9TYWZiYUNOc0NmRHMxQlhueVRqQ09Ob1lhUXdMLU4zNDZlR0dXRVFqV3BqMWM5WVBJNjVvd3RMRmk?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-21T14:00:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 9,
    "keyword": "35기 광수",
-   "prev_rank": 5,
+   "prev_rank": 7,
    "rank_change": "▼2",
    "traffic": "100+",
-   "heat_score": 55,
-   "news_count": 35,
+   "heat_score": 49,
+   "news_count": 34,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"S대 출신 '나솔' 35기 광수, 첫 방송 직후 불거진 엑셀방송 의혹\" — graynews.co.kr 등 35건이 함께 보도됐어요.",
+   "summary": "\"S대 출신 '나솔' 35기 광수, 첫 방송 직후 불거진 엑셀방송 의혹\" — graynews.co.kr 등 34건이 함께 보도됐어요.",
    "related_naver": [
     "35기 광수 쭈잉",
     "35기 광수 엑셀",
@@ -636,11 +824,11 @@
      "from": "news"
     },
     {
-     "label": "35기 광수 쭈잉",
+     "label": "35기 광수 엑셀",
      "from": "suggest"
     },
     {
-     "label": "35기 광수 엑셀",
+     "label": "35기 광수 쭈잉",
      "from": "suggest"
     },
     {
@@ -692,110 +880,16 @@
    "pub_at": "2026-12-21T14:00:00+09:00"
   },
   {
-   "rank": 8,
-   "keyword": "이더리움",
-   "prev_rank": 6,
-   "rank_change": "▼2",
-   "traffic": "500+",
-   "heat_score": 64,
-   "news_count": 72,
-   "news_new_1h": 4,
-   "news_provider": "Google News",
-   "summary": "\"[시세] 모르포(MORPHO) 4.12% 밀렸다…1.74달러 되찾을까\" — 코인리더스 등 72건이 함께 보도됐어요.",
-   "related_naver": [
-    "이더리움 시세",
-    "이더리움 전망",
-    "이더리움 클래식",
-    "이더리움 2배 etf",
-    "이더리움네임서비스",
-    "이더리움가격",
-    "이더리움 창시자",
-    "이더리움 업비트"
-   ],
-   "related_topics": [
-    {
-     "label": "비트코인",
-     "from": "news"
-    },
-    {
-     "label": "ETH",
-     "from": "news"
-    },
-    {
-     "label": "ETF",
-     "from": "news"
-    },
-    {
-     "label": "시세",
-     "from": "news"
-    },
-    {
-     "label": "이더리움 시세",
-     "from": "suggest"
-    },
-    {
-     "label": "이더리움 달러",
-     "from": "suggest"
-    },
-    {
-     "label": "이더리움 가격",
-     "from": "suggest"
-    },
-    {
-     "label": "이더리움 차트",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "[시세] 모르포(MORPHO) 4.12% 밀렸다…1.74달러 되찾을까",
-     "source": "코인리더스",
-     "published_at": "2026-12-21T15:14:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9lUHVzT3MxUklzdFdaeTJtaEJJSFZvb2xQR2lLVVJTcmNXLUhlcHYwRXVKaFhwXzBib2t2Tlo0VEF6cG51WGo5LXdn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[시세] 솔라나(SOL) ETF 이탈 속 버텼다…60.58달러 넘을까",
-     "source": "코인리더스",
-     "published_at": "2026-12-21T15:10:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBSZ2kxNTFCclhacmo1LUtKT094ek1ueW43MVhKY253U2tOVldmMXgzSUFSREt4OUo1YVdfeWFMblBjUXFYQXl6TEFn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[시세] 이더리움(ETH) 1,512달러 밀렸다…ETF 자금 변수",
-     "source": "코인리더스",
-     "published_at": "2026-12-21T15:03:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE00a3hXekNaYU5FcmdQUXVGelpiVG8xQnhENnBkWGFHYk9WVkxNSHd3VUlmazFyS21WNlBqTC1aaDY2TU9TaXdRNGNB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "스티어, 알로라(Allora, ALLO) AI 예측 도입해 이더리움 가격 변동 예측 오차 약 20% 줄여",
-     "source": "전자신문",
-     "published_at": "2026-12-21T14:48:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5R1FOQloyaXhOSjdVOWFkelN4by1ab25XZFE3eV9kY0ZvN0ZNV2VRQmdGZkNfVkhFV25MQk1ScTNySW9Qc1MtMmhPNFYzUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[크립토 인앤아웃] 비트코인 5724만 달러 빠져...WBETH·이더리움은 각각 623만 달러 유입",
-     "source": "토큰포스트",
-     "published_at": "2026-12-21T14:30:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qdUc0d1NKT1Jza2hYbjJhejItVlJlUEUxeEhaMW5Ca01nWGJHMEpwcDZhcHNtbWJaQTFJUm83OFZlbjhMRXhCZ2xMbEl5QzVyNlNJM1ByeDdiVUZjMUxLONIBZkFVX3lxTE51M3dMZXBCaWl0eHlpUDVRUWJwT3NIZ1ozMFBoN3dVdEcxbnNKVW5odTBEblV2bTlWdDYyMV9RODk2OUg0T3FJRmdVdGFQVjlHWF80eW1fOTh5R21Pa09Ma3h4SWpUdw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-21T13:40:00+09:00"
-  },
-  {
-   "rank": 9,
+   "rank": 10,
    "keyword": "한미정상회담",
-   "prev_rank": 7,
-   "rank_change": "▼2",
+   "prev_rank": 9,
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 63,
+   "heat_score": 60,
    "news_count": 100,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"한미 정상회담 30분 전 뿌린 자료... 트럼프의 진짜 노림수\" — OhmyNews 등 100건이 함께 보도됐어요.",
+   "summary": "\"임웅순 \"트럼프 제기 '무역적자', 한미 조인트팩트시트 이행 영향 없도록 검토\"\" — 뉴시스 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "한미 정상회담 일정",
     "한미정상회담 조선업",
@@ -816,11 +910,11 @@
      "from": "news"
     },
     {
-     "label": "안보",
+     "label": "논의",
      "from": "news"
     },
     {
-     "label": "논의",
+     "label": "안보",
      "from": "news"
     },
     {
@@ -842,10 +936,10 @@
    ],
    "articles": [
     {
-     "title": "한미 정상회담 30분 전 뿌린 자료... 트럼프의 진짜 노림수",
-     "source": "OhmyNews",
-     "published_at": "2026-12-21T14:45:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16elFFWVU5WTB2UDA2STZ5NGdMSkJnN2sxOUNRcjloalJxQ09UMTlfZ0czdmRFc2R3VW9GY1dseTVla2NmZElaczVzVGxoeUlFdmNMNVdBWmV1VDhOVmNhSkNIRlBXOUF2Z3g5VTJ1VWhvdGh4VzN30gF0QVVfeXFMTURtTmlvRWNSaXVXTnE4UU1BaUIySUJDMmhwREV6a0xGSFljU2tBVjFjb0g1cWJ5a3hkMEdldXBXeTN0X0pZSzZEcFBUZGhKeHR6Q3k2YjFNWWtZNlg3Q3hSODJreU1jNnhrV0JhdXV6Ty02U2s?oc=5",
+     "title": "임웅순 \"트럼프 제기 '무역적자', 한미 조인트팩트시트 이행 영향 없도록 검토\"",
+     "source": "뉴시스",
+     "published_at": "2026-12-21T15:50:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12ZlpoUVdodTZOUlJOSUpLMHI5SGJYTFZNblluclZ1LVY1SU01TkxTUTFoTFRZVGRhQUFqbmpkWmxWd2pYU1RHbEtubWp0a0hqbXBCZFJxcGhCV0RGR3FlddIBeEFVX3lxTE4xb1lId2xrb0N1MUlDaXRBdjFqTUtmQm9qRjBKb1NBY2pRb1RMcXRfcFhOZENOWXdsb3FRVHZzbHRBLWxKcVFJVzNEVlMtaDAxYXhFc3I5Y0tfWUxGNXFCWHFNLWJOQlpMRTl6WlpPUkVvSkZLMERKZQ?oc=5",
      "provider": "google_news"
     },
     {
@@ -863,105 +957,17 @@
      "provider": "google_news"
     },
     {
+     "title": "오세훈, 한미정상회담에 \"뭘 얻었나? 핵잠·원자력 성과 없어\"",
+     "source": "cpbc News",
+     "published_at": "2026-12-21T12:39:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9lWW1mWm82TjVpSUpxRkJsUEJGM2VBWktqN0JnekhJVEs5QTk0Vk9pc2pvSDBoSEotU2Rhb2tVRmlaanMtRXgyLU5YMkdfOE5h?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "오세훈 “한미정상회담, 동맹 다질 마지막 기회 놓쳐…이재명 대통령 직접 설명해야”",
      "source": "서울뉴스통신",
      "published_at": "2026-12-21T11:44:37+09:00",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MLVNWY2JtSTN5bWVMbW4wMll0OUxlUjRpeDE3ZlptbjV1Y09lZ2h4WTdQVnhVNzFmTHgyTzhHamkwbFJuTEVJTDVSMDNsbDRVTVpvMDJWSHRnUnRHXzJqc0JDWEkxN0NacG8zUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "마러라고에서 열린 네 번째 한미정상회담",
-     "source": "미주중앙일보",
-     "published_at": "2026-12-21T11:37:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIbDN5QndXVHVZVFlBYXlRQnJGdTVrQWNzekh0akV1ZzQ0dm5LWUUxb3RVc3pzMTdHWVRqbWZOaTlrRFNsNlhMUVlWT3F6ZlpUenp1dS1DcjNQMkxubHZPRVFR?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-21T13:40:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "충청타임즈",
-   "prev_rank": 8,
-   "rank_change": "▼2",
-   "traffic": "200+",
-   "heat_score": 56,
-   "news_count": 98,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"민선 9기 원년, 충남의 미래 바꾼다\" — 충청타임즈 등 98건이 함께 보도됐어요.",
-   "related_naver": [
-    "충청타임즈 청주",
-    "충청타임즈 대표",
-    "충청타임즈 채널",
-    "충청타임즈 신문",
-    "충청타임즈 홈페이지",
-    "충청타임즈 연봉"
-   ],
-   "related_topics": [
-    {
-     "label": "지원",
-     "from": "news"
-    },
-    {
-     "label": "기탁",
-     "from": "news"
-    },
-    {
-     "label": "선정",
-     "from": "news"
-    },
-    {
-     "label": "성과",
-     "from": "news"
-    },
-    {
-     "label": "충청타임즈 중국",
-     "from": "suggest"
-    },
-    {
-     "label": "충청타임즈 로고",
-     "from": "suggest"
-    },
-    {
-     "label": "충청타임즈 이용주",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "민선 9기 원년, 충남의 미래 바꾼다",
-     "source": "충청타임즈",
-     "published_at": "2026-12-21T14:26:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZS3V2Q0toRzFabTV6OG4yenVTVnQ4cDluMTRJamhvRmZpa0NzbGNPM0JNaVJmVE5QUkltLTVhNG1ibENwSVV6bThwOUlDemZJMjZUWEVaOVFBNzZ4d1ZPTENlVDJOdnBQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "충주 곳곳에서 연말 이웃사랑 나눔 이어져",
-     "source": "충청타임즈",
-     "published_at": "2026-12-21T14:26:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XM0xQVUtvVTJaSnNRdGVkZENnaU9LVFBjM3k5eDhRSTBZd1k3X3hDUnprLXU4c1NVVHAxRDduUGlfZ09WYUhzUGlXM0JfYWlybG1faTlEenliLW9FeWY3dmdoMGxrQnJW?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "보은군의회 대한적십자사 회원유공장 금장",
-     "source": "충청타임즈",
-     "published_at": "2026-12-21T14:26:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MWTBQMC1OVUtiY0V4SnZOZDdUbHZHUUttbFJHYjdONGY0dlRuNDlEYXA3VDh6N0hnS09kNHFFOVFKelFIWkFMRXl2elF6c1Y4TkF3SURoVnUxUFlFS0h5d2E1T0RMTktw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "괴산군의회 반도체클러스터 건의문 채택",
-     "source": "충청타임즈",
-     "published_at": "2026-12-21T14:26:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10cmktRV9PeUI1YlZyaUdPWFliMDdVQVpHZ2k5ZjBacUVibGlSRVRoZDNxSjhiMElJOUwwVHU0ekZicmZtNHRBTmtvd2RxOTBNa0UxR3hub1RzVVVaQ2VnTnZ3V3NCTEc4?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "청전동 지사협, 이웃사랑 성금 600만원 기탁",
-     "source": "충청타임즈",
-     "published_at": "2026-12-21T14:26:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qWGNGY3FIU09rWkNGdFJ6cFJROFM5R3B3djFXVU1VUVhyZ0R2TTRSVFBZVU1aOTBSaEpLd2s2amtldVozbmhrMGdoTE5xb1ZzQUQtd3FQSllDMnp1QjNDTHZoZG50dDJy?oc=5",
      "provider": "google_news"
     }
    ],
@@ -974,32 +980,32 @@
    "keyword": "손태영",
    "heat_score": 100,
    "peak_heat": 78,
-   "appearances": 12,
+   "appearances": 11,
    "best_rank": 3,
-   "total_heat": 910.0,
+   "total_heat": 832.0,
    "news_count": 41,
    "traffic": "1000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-21T04:49:12+09:00",
+   "first_seen": "2026-12-21T04:55:31+09:00",
    "last_seen": "2026-12-21T07:10:40+09:00",
    "in_realtime": false
   },
   {
    "rank": 2,
    "keyword": "pl",
-   "heat_score": 99,
+   "heat_score": 98,
    "peak_heat": 83,
-   "appearances": 12,
+   "appearances": 11,
    "best_rank": 4,
-   "total_heat": 898.0,
+   "total_heat": 815.0,
    "news_count": 72,
    "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-21T04:49:12+09:00",
+   "first_seen": "2026-12-21T04:55:31+09:00",
    "last_seen": "2026-12-21T07:10:40+09:00",
    "in_realtime": false
   },
@@ -1008,56 +1014,56 @@
    "keyword": "프리미어리그 순위",
    "heat_score": 97,
    "peak_heat": 82,
-   "appearances": 12,
+   "appearances": 11,
    "best_rank": 1,
-   "total_heat": 886.0,
+   "total_heat": 804.0,
    "news_count": 30,
    "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-21T04:49:12+09:00",
+   "first_seen": "2026-12-21T04:55:31+09:00",
    "last_seen": "2026-12-21T07:10:40+09:00",
    "in_realtime": false
   },
   {
    "rank": 4,
    "keyword": "숲",
-   "heat_score": 90,
+   "heat_score": 88,
    "peak_heat": 88,
-   "appearances": 10,
+   "appearances": 9,
    "best_rank": 5,
-   "total_heat": 820.0,
+   "total_heat": 732.0,
    "news_count": 98,
    "traffic": "500+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-21T04:49:12+09:00",
+   "first_seen": "2026-12-21T04:55:31+09:00",
    "last_seen": "2026-12-21T06:40:24+09:00",
    "in_realtime": false
   },
   {
    "rank": 5,
    "keyword": "샬케 대 묀헨글라트바흐",
-   "heat_score": 83,
+   "heat_score": 82,
    "peak_heat": 74,
-   "appearances": 11,
+   "appearances": 10,
    "best_rank": 2,
-   "total_heat": 756.0,
+   "total_heat": 682.0,
    "news_count": 6,
    "traffic": "1000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-21T04:49:12+09:00",
+   "first_seen": "2026-12-21T04:55:31+09:00",
    "last_seen": "2026-12-21T07:10:40+09:00",
    "in_realtime": false
   },
   {
    "rank": 6,
    "keyword": "데포르티보 대 레알 마드리드",
-   "heat_score": 75,
+   "heat_score": 82,
    "peak_heat": 83,
    "appearances": 9,
    "best_rank": 1,
@@ -1073,25 +1079,8 @@
   },
   {
    "rank": 7,
-   "keyword": "อาร์เซนอล พบ แมนยู",
-   "heat_score": 70,
-   "peak_heat": 71,
-   "appearances": 10,
-   "best_rank": 6,
-   "total_heat": 641.0,
-   "news_count": 10,
-   "traffic": "500+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-21T04:49:12+09:00",
-   "last_seen": "2026-12-21T06:40:24+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 8,
    "keyword": "총학생회",
-   "heat_score": 70,
+   "heat_score": 77,
    "peak_heat": 100,
    "appearances": 8,
    "best_rank": 1,
@@ -1106,9 +1095,9 @@
    "in_realtime": false
   },
   {
-   "rank": 9,
+   "rank": 8,
    "keyword": "이진우",
-   "heat_score": 64,
+   "heat_score": 70,
    "peak_heat": 92,
    "appearances": 7,
    "best_rank": 1,
@@ -1123,9 +1112,26 @@
    "in_realtime": false
   },
   {
+   "rank": 9,
+   "keyword": "อาร์เซนอล พบ แมนยู",
+   "heat_score": 69,
+   "peak_heat": 71,
+   "appearances": 9,
+   "best_rank": 6,
+   "total_heat": 576.0,
+   "news_count": 10,
+   "traffic": "500+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-21T04:55:31+09:00",
+   "last_seen": "2026-12-21T06:40:24+09:00",
+   "in_realtime": false
+  },
+  {
    "rank": 10,
    "keyword": "중앙일보",
-   "heat_score": 60,
+   "heat_score": 65,
    "peak_heat": 90,
    "appearances": 7,
    "best_rank": 2,
