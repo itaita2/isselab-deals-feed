@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-21",
- "updated_at": "2026-12-21T09:40:23+09:00",
- "updated_at_unix": 1797813623,
+ "updated_at": "2026-12-21T09:55:24+09:00",
+ "updated_at_unix": 1797814524,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,39 +14,321 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 8,
+   "ok": 9,
    "total": 10
   },
   "google_suggest": {
-   "ok": 8,
+   "ok": 9,
    "total": 10
   },
   "google_news_rss": {
-   "ok": 8,
-   "total": 390,
+   "ok": 9,
+   "total": 552,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 2,
-   "total": 19,
+   "ok": 1,
+   "total": 7,
    "http": 200
   },
-  "news_provider_last": "bing_news",
+  "news_provider_last": "google_news",
   "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-21T09:40:23+09:00"
+  "fetched_at": "2026-12-21T09:55:24+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "광주시",
+   "keyword": "중국",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "200+",
-   "heat_score": 88,
-   "news_count": 92,
-   "news_new_1h": 9,
+   "traffic": "100+",
+   "heat_score": 87,
+   "news_count": 100,
+   "news_new_1h": 12,
    "news_provider": "Google News",
-   "summary": "\"전남광주시 산림연구원, 나주시 덕룡산서 특산·희귀 식물 23종 수집 - 보도자…\" — 더팩트 등 92건이 함께 보도됐어요.",
+   "summary": "\"중국 택배 2000억건 돌파...1인당 한 해 145건\" — 아주경제 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "중국 환율",
+    "중국집",
+    "중국 여행",
+    "중국 입국신고서",
+    "중국 무비자",
+    "중국 이심",
+    "중국 지도",
+    "중국어사전"
+   ],
+   "related_topics": [
+    {
+     "label": "중국서",
+     "from": "news"
+    },
+    {
+     "label": "대만",
+     "from": "news"
+    },
+    {
+     "label": "AI",
+     "from": "news"
+    },
+    {
+     "label": "반도체",
+     "from": "news"
+    },
+    {
+     "label": "중국어 번역기",
+     "from": "suggest"
+    },
+    {
+     "label": "중국 메르스",
+     "from": "suggest"
+    },
+    {
+     "label": "중국구글",
+     "from": "suggest"
+    },
+    {
+     "label": "중국환율",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "중국 택배 2000억건 돌파...1인당 한 해 145건",
+     "source": "아주경제",
+     "published_at": "2026-12-21T09:50:25+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81N0NYc2syNGVybm5oX01kYV9wOXZXMGxCT1kza2trR2s0VlVZYnhUamtESDhmSWFzTDdPSHZ4RU54R2NfbzBwUXlqNmxGUHJfNzlyZzBiTVJid9IBWEFVX3lxTE84RTQ4bkRGU1ZCQ0k2b3NkZWFBSUQzRW1WYnQ1TXdNMWdmdllwOWhwVFRjQ3p3RUUwaW1fMVNHQ01uNzRNU0FZQ1M0ZjhxOWxHS29lYXVYT2U?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "볼보, 중국·벨기에 공장 지배구조 바꾼다…비용 절감 기대",
+     "source": "디지털투데이",
+     "published_at": "2026-12-21T09:48:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5oNHRsYXVVLWlWcnZ3VlMwbm9IbzRsMWNXSEw5V050RUhBcjhPVVNzdWJVVjFrYmFuMjdhczBQblctVjM3QU9tWlhkN1pmSS1raE9TWkhEbGNxVWVnS3huQ1VaWlczbU1jOHNKWEZQLS11OTA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "달러 내다파는 중국…미 국채 보유량 18년 만에 최저",
+     "source": "아주경제",
+     "published_at": "2026-12-21T09:35:10+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WTjVYZWpLUnRaSnRTVmlRWHN4Ml94Rk9HREw4MjZqUTVXMXNaLUpiTDZ0TUVpX0R2aDZqRFBmWDJ3STJDRXl5RW04a1E4ZGZjbVAwRUJxUl84Z9IBWEFVX3lxTFBJaExQQ080cHRIM2Y2ckJ1SW5MU1Bmbi1OeEF6S1hvM25XaXNXUWQ5aXJ0RlduV0ZPa3RVclRyWXFOQ19WY2JtWUt2d2tRc2F2R0lsZDdMX0U?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "중국 메르스, 여행∙낙타 접촉 없는 3명 확진∙∙∙WHO 위험도 재평가",
+     "source": "바이오타임즈",
+     "published_at": "2026-12-21T09:28:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zT0tZNnBraEpCOXMwSEVJaFFEUlNMbjAyZWI1SzdjZ3Y4Uk1XZ0VWc0dQZlVKS2VWRk1OX194V0Q5aXAtU29PZDQ0UmE2cklKQWYxWkw1ZVZpRl85TUJQSXpKVms5cmNrc1NsRg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "농심 ‘라이필’, 중국 본토 공략 시동",
+     "source": "농축유통신문",
+     "published_at": "2026-12-21T09:17:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UQ1kyMmt2TFd0WTdwWWFyNWJYLW0tYk9ZLU5zN2d1NkRkUGJDeFJpUVVad3ZZOFJjbFg1MjN6cmJJcXNSa1NyVWVCWFNVTVFxdDBvQy1yQTZWSTZ2MzNJY1JfWTJPQmZo?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-21T08:50:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "저축",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 93,
+   "news_count": 98,
+   "news_new_1h": 7,
+   "news_provider": "Google News",
+   "summary": "\"한국투자증권, 연금저축도 맡겨서 운용…MP랩 출시\" — 파이낸셜뉴스 등 98건이 함께 보도됐어요.",
+   "related_naver": [
+    "저축은행",
+    "저축은행중앙회",
+    "sbi저축은행",
+    "ok저축은행",
+    "연금저축",
+    "연금저축 추천",
+    "웰컴저축은행",
+    "연금저축펀드"
+   ],
+   "related_topics": [
+    {
+     "label": "유출",
+     "from": "news"
+    },
+    {
+     "label": "OK저축은행",
+     "from": "news"
+    },
+    {
+     "label": "저축은행",
+     "from": "news"
+    },
+    {
+     "label": "삼성화재",
+     "from": "news"
+    },
+    {
+     "label": "저축은행중앙회",
+     "from": "suggest"
+    },
+    {
+     "label": "저축은행 금리 높은 곳 2026",
+     "from": "suggest"
+    },
+    {
+     "label": "저축 은행 해킹",
+     "from": "suggest"
+    },
+    {
+     "label": "저축은행 금리",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "한국투자증권, 연금저축도 맡겨서 운용…MP랩 출시",
+     "source": "파이낸셜뉴스",
+     "published_at": "2026-12-21T09:51:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HT25Jb25NSW52VXEyMm8wd1lvOTB4ZkRZbjNkTUJnRDRaSy1VMm5xOXZ5c2NlWHhnQWpsMDFEbWJUQ1RUSWNxT0R0TkdhWS0xcXdhbTlSTVV0dw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "한양증권, 연금저축 콘텐츠 확대…세제 안내로 장기 고객 잡는다",
+     "source": "더트래커",
+     "published_at": "2026-12-21T09:48:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00UGl5QUxlenBiNU0tck5RUTZCdkhkQkZRTWxzR2didHg3TXdrbk5TejM5R3R0ZmRjRWJUcGNZREVaeElCUUtlMWltTTQwNWpaUTZjZXZRZ3c?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "한국투자증권, 연금저축 운용 맡기는 ‘개인연금 MP랩’ 출시",
+     "source": "PRESS9",
+     "published_at": "2026-12-21T09:35:17+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LZVBtWWVJVmJYWVRSbUZlVEpDa3VxaVg1cDJlU2NjQ1prRzBxb2RQYkNXQndGZnk2ZUZNVkZxa1A3M1ZITTROMFgzYmlfOWU3eXlaUzJCQW5naVd2OXdVSmo5UE1QZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "JT저축·JT친애저축, 지역 아동 초청 크리스마스 행사 개최",
+     "source": "FETV",
+     "published_at": "2026-12-21T09:34:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvWUhqTkw1RUZ1RUcxY3E0d3c2bm5sUF9FbFEycTV6ajFyNlVZWEo5YzdKSDR5Ny14ZENSeEJZWmpuMmNBT3pyLUMzdWQwOWZPZ18xU0wxLUdwQzRnRVFjbjYzT3JlMUFq?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "한양증권, '최대 99만원 세액공제' 연금저축펀드 활용법…한양증권 LAB 공개",
+     "source": "전자신문",
+     "published_at": "2026-12-21T09:22:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9jZHB1QWlNeFlqUkltRWNHWFZXOGxOMGJmUDQtTHI2US1ETTRnLWpiaE1kVThnUUxtOG0yTDBJVVNobG9XZ2N1SmVsQWtkZw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-21T08:40:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "우회전",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "1000+",
+   "heat_score": 90,
+   "news_count": 57,
+   "news_new_1h": 6,
+   "news_provider": "Google News",
+   "summary": "\"경찰, 우회전 일시정지 위반 집중단속…무인단속 장비 개발도 검토\" — 아시아투데이 등 57건이 함께 보도됐어요.",
+   "related_naver": [
+    "우회전 일시정지",
+    "우회전 법",
+    "우회전 횡단보도",
+    "우회전 신호등",
+    "우회전 뜻",
+    "우회전 단속",
+    "이대남의 우회전",
+    "우회전 신호"
+   ],
+   "related_topics": [
+    {
+     "label": "일시정지",
+     "from": "news"
+    },
+    {
+     "label": "집중단속",
+     "from": "news"
+    },
+    {
+     "label": "경찰",
+     "from": "news"
+    },
+    {
+     "label": "어린이",
+     "from": "news"
+    },
+    {
+     "label": "우회전 규칙",
+     "from": "suggest"
+    },
+    {
+     "label": "우회전 횡단보도 초록불",
+     "from": "suggest"
+    },
+    {
+     "label": "우회전 신호등",
+     "from": "suggest"
+    },
+    {
+     "label": "우회전 신호",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "경찰, 우회전 일시정지 위반 집중단속…무인단속 장비 개발도 검토",
+     "source": "아시아투데이",
+     "published_at": "2026-12-21T09:52:30+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYWlFnWTdlSV9TOXdyY1FVODA2X0hDQXAxRjJUNGM1WWU0S2N6cGtZTHRUVnUzd1llUUlyMnpLdlh0a3V1VG1sUDVfWkNBSTJhMWpWYkRjU19DdzZha2NBSWdpWS01UnhGX3NydldB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“우회전 때 반드시 멈추세요”… 경찰, 내년 3월까지 집중단속",
+     "source": "코리아이글뉴스",
+     "published_at": "2026-12-21T09:31:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZU1Y2cWlKVC1RYV94MDdBd1RYNS1QbHZuZ1l5eW55cHc2dC1xSEViSVJ3VFVRSFN3SHYwbnpSNVJla3JENWh4MXJmampwbkRlNW1LUWliMU9YdmVRUFpIMlZWU3ZFN0JSNldBdmI3alVvZHc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "우회전 어린이 사망사고 잇따르자...경찰, 3개월간 집중단속",
+     "source": "데일리안",
+     "published_at": "2026-12-21T09:29:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNdU9EcHlrVzJWYmJMUkJQZGhER1RmWF9nN3FmbFlEWXNHUHBtUGdJTlRONHg0ekc0TnMza3l4LV9hWWQ4MUtuVEhFVGsxeGo0Yk55X0hkcWxpZXJRZFVmdDRUSzhNa0dob2RuYmZuOXVMT2lnMm1jdVlrZG5CVTJCVUJvTDZpeWs3Y21aRmFSNS1nRmlkdS1TUGxtcExXbjhvZzlNazNVZXpmY3ZuZHpKbGZ2bEE5X05qNk5YOWpZeWlJZHdUUGJYVnJVLWhqYkJULUtaZGdBcmNPVjFXbXpTMnVTc2tCMWdyVy1pdFhNbEgtWkEzV2dsYWNUeGNyNmUwcTNCdU5WQ21wVW0yRGpRN2ZnTDVSV2hX?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "우회전 일시정지 위반 ‘집중단속’… 경찰, 내년 3월 20일까지",
+     "source": "현대경제",
+     "published_at": "2026-12-21T09:27:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyM2FNbGVhWlhqeFBTSThjWkxFVFJzZjBHck8zUXJ6WXcyOFdYX1ZUZko5NXpJOWtEN1VIWE1FY0JJWjJ1S1VnbTlUbE5UY2JRMThra1dhUUltaG1SXzdROXZtWXMzS1RsNDRZ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "경찰, '우회전 일시정지' 3개월간 집중단속 … 내년 3월 20일까지",
+     "source": "뉴데일리",
+     "published_at": "2026-12-21T09:11:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1zTjBxWm9fMDBkR0tjb1VKUWRtSzhzdndHaURlaUZ0V2JkTUxCRnFQV0R2LTA0NXRPWG5TVVAxb19jbjNkczAzckZ4ZFRSbUI5UnBIYlFKNUVOc3dsVzJ3LW0wcC1tTXdGVjZYM3g4UXFSM3BKd2FEYXJCUdIBgAFBVV95cUxNTmNBSjdDZnpXYmpwbTZILWcwVDVtQlVpNDFUd0hVUkY4TW5LdF9FSi0zNVpYOTBPSnVQM3Y4SjVIQXU0eDlDVWFkNVlwQW0wZ0oyY3BTUFJITTRJVUliZnRpT1pXbVE2SzVSWjlWSEJvX3RXT2lMR0JpZWRkRlZhVQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-21T08:40:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "광주시",
+   "prev_rank": 1,
+   "rank_change": "▼3",
+   "traffic": "200+",
+   "heat_score": 81,
+   "news_count": 92,
+   "news_new_1h": 10,
+   "news_provider": "Google News",
+   "summary": "\"전남광주시, 산업 장벽 허물고 3조 8천억 투자 이끌어\" — BBS불교방송 등 92건이 함께 보도됐어요.",
    "related_naver": [
     "광주시청",
     "광주 신세계백화점",
@@ -79,11 +361,11 @@
      "from": "suggest"
     },
     {
-     "label": "광주시 날씨",
+     "label": "광주시장",
      "from": "suggest"
     },
     {
-     "label": "광주시장",
+     "label": "광주시 날씨",
      "from": "suggest"
     },
     {
@@ -93,10 +375,31 @@
    ],
    "articles": [
     {
+     "title": "전남광주시, 산업 장벽 허물고 3조 8천억 투자 이끌어",
+     "source": "BBS불교방송",
+     "published_at": "2026-12-21T09:43:41+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sa2JPOU5ZSkpxY1RjbG55OUQ1ODNPTVhOLS1tWDVaZHVkVUVPeU5oM3hTMG4zWUFLY1JxQlhNUF9CU2x0N1c2cURXS085TGluZ3RPUVF3YXFja3lNOEl2NnJ5UTVUOEp6dkRR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "광주시, 수돗물평가위원회서 수질관리 강화 논의",
+     "source": "팔당유역신문",
+     "published_at": "2026-12-21T09:37:54+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUNHV0VjQzeWV4ZHFNaVRuZFlSMDNEYzg4b1FVVDRCdHV4U0wxbS1YWGNNeTgySDRZQzctRnJHRWNkaUdjTzBLekhuQ3BCblpROVVaZlJkQncwTFJiVXMzYjVxU0N4NGVfdy1j?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "전남광주시 산림연구원, 나주시 덕룡산서 특산·희귀 식물 23종 수집 - 보도자료 | 기사",
      "source": "더팩트",
      "published_at": "2026-12-21T09:31:35+09:00",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HZGI1ZUZLRktQRDkyU1VndmVoQno4Mmw0cmo1YkJmc0ZNQzVFZ0Zsem5maUVrTExWQW9DY0QydGh4cktTMEVndFNrNUZjTWprTFdnUW9jNjNaaWJ3OWdR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "전남광주시 북구 사우나서 70대 남성 2명 쓰러져…1명 사망",
+     "source": "더팩트",
+     "published_at": "2026-12-21T09:31:30+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfejcwNDBjS3drY1NwdFVhQzJfV1daaFJTS2NJYjVaNjV6dVk2bW5RWG5jS0pfNXpSMF9EYXFhWWNoUEM4RnB5ajM0bnk3c2JkUm5sTmNldV9GT1nSAVZBVV95cUxOTGpDVkc4VEdNdlFVc3FNUnRjQXBKMkxUMVNwMG1TME1OYjFQQ2U0LV9Jdm42R0hpRHlidDZLMXN3MXk4Z0FWcTZFczRpRkN3QnpaNThVdw?oc=5",
      "provider": "google_news"
     },
     {
@@ -105,38 +408,104 @@
      "published_at": "2026-12-21T09:28:38+09:00",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0TENCNkZfNndVa2RYVWFsZmdCSnlJdjQydnE4Y09ENVJTUVlOUWE1NGFXa04tZnRDZFhpQktwNzF6ZFdoVFJZNWViT0VoZHEzamRIZmZJS3RYMU4xQXc1Ug?oc=5",
      "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-21T08:30:00+09:00"
+  },
+  {
+   "rank": 5,
+   "keyword": "rattle",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 55,
+   "news_count": 4,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"[김승주 교수 칼럼] AI 해킹의 시대, 우리 전자정부도 프로그래밍 언어부터…\" — 데일리시큐 등 4건이 함께 보도됐어요.",
+   "related_naver": [
+    "rattlesnake",
+    "rattle 뜻",
+    "rattled",
+    "rattle off",
+    "rattle on",
+    "rattlers",
+    "rattles뜻",
+    "rattlesnake 뜻"
+   ],
+   "related_topics": [
+    {
+     "label": "프로그래밍",
+     "from": "news"
     },
     {
-     "title": "전남광주시, 여순사건 희생자·유족 치유 지원 확대",
-     "source": "KBC광주방송",
-     "published_at": "2026-12-21T09:27:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vTlVrTXVEWDYzMnFhT1A2UWZwTFdDTHdwbmVvUDVleUZoZHRlVll0UDA3ZnpkY21EbEZvTUxTaG15UGxnZy1EWFZtaTdpdXUtWDRyNzYxTS1ZOEdrSEliNw?oc=5",
+     "label": "앤트로픽",
+     "from": "news"
+    },
+    {
+     "label": "증명하는",
+     "from": "news"
+    },
+    {
+     "label": "기계어",
+     "from": "news"
+    },
+    {
+     "label": "rattle github",
+     "from": "suggest"
+    },
+    {
+     "label": "rattle 언어",
+     "from": "suggest"
+    },
+    {
+     "label": "rattle 뜻",
+     "from": "suggest"
+    },
+    {
+     "label": "rattle no thanks",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "[김승주 교수 칼럼] AI 해킹의 시대, 우리 전자정부도 프로그래밍 언어부터 바꿔야 한다",
+     "source": "데일리시큐",
+     "published_at": "2026-12-21T09:05:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPSm1sU0pGbGlrVnctZEt5RXlZcU4tUldMa2JtRldEZ2VxZVluQVg0VERsUHBfV3prVnZXVGxHT0ZPeXl4N1BMUFhlWVg5MFBOUEdCanA2TXlLcEptRG84MEs4QktGWWxmYkM1MA?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "전남광주시, 행정통합후 3.8조 투자유치 성과",
-     "source": "뉴시스",
-     "published_at": "2026-12-21T09:19:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKdGc2WlhFdVNWdmpnU21TLXJwNW9Ec04yQlVWd3pHVklvNF83Sy05YzFpYjNJU203S2wyQVNsVzR5aUozTlpBaWVkd3BaMndHWUlORzdNcWhTNDFCWTluaA?oc=5",
+     "title": "앤트로픽, 기계어 수준까지 증명하는 프로그래밍 언어 '래틀' 공개…연구용 미리보기",
+     "source": "하이테크정보",
+     "published_at": "2026-12-20T18:11:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wVkhEQk41N0p3Zk8zZjk5VFl1ZDFrZnNZbWFxNjYxRXpUOWlDWVJWcXA5dEpHZ25uQ2FTaVF3eENNdWZtaGVtZlJMTjhaQXdqMkNpdmh5bWMzaWZlTUlXcUJuTEVfWmhYT0HSAWxBVV95cUxPUXJndHNFeWlxZjZLTlR5U3lIdmtlalR1TUJSLWt3YTZTZDAtTm5JUDdSZ0RjUnNGMmVKRm92M0JtRG1BOEtPM3NCcGl3ZGR3a0JIZ3VyRDAwcmFheVM0WUNRVzNoN2NGc2d1anQ?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "전남광주시 산림연구원, 나주 덕룡산 식물자원 561종 조사",
-     "source": "전남일보|진일보",
-     "published_at": "2026-12-21T09:14:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxS3VCc0dlcEQ5VUtPdTVUSy01aUY3bHo2R01Sby1WZDBqZ1JGUm1wclJfSTFfZkRqWUhmazhlZzYzam93WmFLcUtneURWbktyMXN3dWk4Uk54ZGc1QTN2SFpSUmw2QUNONlNZYXVtWQ?oc=5",
+     "title": "앤트로픽, 기계어 단계까지 검증하는 언어 'Rattle' 공개",
+     "source": "디지털포커스",
+     "published_at": "2026-12-20T08:59:25+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RbUhhSWVWLWQ2LVRjV2U0bS1BUzJpUmx3M0hKaDNjcmljeFZqd3M1NVFIWlFKUXVPV19iTlBTYUNBS3llczh4SU9NZHZhai1zSTM0SGNkNE9GVWRUUk0yVmJBWjlLZzJOYmUxZlNXazI?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "증명하는 시대가 온다, 그러나 스펙의 무게는 줄어들지",
+     "source": "브런치",
+     "published_at": "2026-12-20T00:00:30+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5UQlROa3ZzMWNTSnh0OWFiWmYtU0ltcG9Wa3JETmNvc3hLNUg3b2dhTi1zTlRGSkFoaTJGREJJajMtTUFxV1RvSw?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-21T08:30:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 6,
    "keyword": "청원경찰",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "▼4",
    "traffic": "200+",
-   "heat_score": 77,
+   "heat_score": 67,
    "news_count": 27,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -225,16 +594,110 @@
    "pub_at": "2026-12-21T08:20:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 7,
+   "keyword": "매일경제신문",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 77,
+   "news_count": 92,
+   "news_new_1h": 45,
+   "news_provider": "Google News",
+   "summary": "\"코스피, 1% 넘게 올라 5200선…코스닥도 장 초반 2%대 상승\" — 매일경제 마켓 등 92건이 함께 보도됐어요.",
+   "related_naver": [
+    "매일경제신문 구독",
+    "매일경제신문사",
+    "매일경제 신문 구독 취소",
+    "매일경제신문 구독료",
+    "매일경제신문 본사",
+    "매일경제신문 대표",
+    "매일경제 신문 무료",
+    "매일경제 신문 구독 해지"
+   ],
+   "related_topics": [
+    {
+     "label": "상승세에",
+     "from": "news"
+    },
+    {
+     "label": "특징주",
+     "from": "news"
+    },
+    {
+     "label": "테마",
+     "from": "news"
+    },
+    {
+     "label": "MAI부동산",
+     "from": "news"
+    },
+    {
+     "label": "매일경제신문 구독",
+     "from": "suggest"
+    },
+    {
+     "label": "매일경제신문 보기",
+     "from": "suggest"
+    },
+    {
+     "label": "매일경제신문사",
+     "from": "suggest"
+    },
+    {
+     "label": "매일경제신문 구독 취소",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "코스피, 1% 넘게 올라 5200선…코스닥도 장 초반 2%대 상승",
+     "source": "매일경제 마켓",
+     "published_at": "2026-12-21T09:44:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96MERsenRsOEZCY0NWZDFERHMyM1FwOVpJNEJFeTNMMkNxbHQxQjdKb3JBcklsTGJPZWluTzNMZ3RUazFPbThZcWxsbG81clRrd0E?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[MK 골든크로스 돌파종목 : 풍원정밀(371950) & 씨젠(096530)]",
+     "source": "매일경제",
+     "published_at": "2026-12-21T09:39:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OSGg5VnFyT21xRWxTcmVaRktzZGZrdkpsMUFrRkI0RTY3UDFiMGNncVJMREg2djFNRU1fcGZZOXc1M3NfbkItQVVfT1lVb1g5U2c?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[MK시그널] 하나마이크론, 패키징 외주 확대 및 호실적 등에 주가 상승세... MK시그널 추천 후 상승률 16.86% 기록",
+     "source": "매일경제",
+     "published_at": "2026-12-21T09:37:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kOWI4ZzZLMjBqbEozNnZRTUtvTnlqS0laUHFtQ2c0c3ZnSVZfeko4bkpVcHVCZzQyTnhUZFlMR0U1MV83Qm9iWWJfOGx6eGN4UGc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“사회혁신 성과 확산”…서부발전, 공익실현 혁신가 ‘체인지메이커’ 3명 발굴·시상",
+     "source": "매일경제",
+     "published_at": "2026-12-21T09:33:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pRG1WMkxFa2tYdEgwbWtNTGc3RFpfeTdiRDJkYXlxSlp6ejVIV05TVlplLVBSd2JtNlBtNFNVUmdIMGpRZUNIYnhqMU02MVNBVVlOd0ZB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“14년째 각자 관리 중”…모델 이현이 S전자 남편과 통장 안합친 이유",
+     "source": "매일경제",
+     "published_at": "2026-12-21T09:33:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pYzRSMjhBMDNSUGdyb0Jqd2FyNkFOcV9mV05DS0ItekxVTFU2S1V5QjVxQVR6UVFtMThLRHdkbUxVeS1ZX2ZYY2Vqa0J6Q1paWVVEcA?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-21T08:20:00+09:00"
+  },
+  {
+   "rank": 8,
    "keyword": "klasemen deportivo vs real madrid",
-   "prev_rank": 2,
-   "rank_change": "▼1",
+   "prev_rank": 3,
+   "rank_change": "▼5",
    "traffic": "100+",
-   "heat_score": 62,
+   "heat_score": 49,
    "news_count": 7,
    "news_new_1h": 0,
    "news_provider": "Bing News",
-   "summary": "\"Klasemen Liga Spanyol La Liga Usai Real Mad…\" — MerahPutih 등 7건이 함께 보도됐어요.",
+   "summary": "\"Update Klasemen LaLiga Pasca Deportivo vs R…\" — BolaSkor 등 7건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -250,11 +713,18 @@
      "from": "news"
     },
     {
-     "label": "Mbappe",
+     "label": "Hasil",
      "from": "news"
     }
    ],
    "articles": [
+    {
+     "title": "Update Klasemen LaLiga Pasca Deportivo vs Real Madrid: Barcelona Juara Paruh Musim, Los Blancos Mengekor",
+     "source": "BolaSkor",
+     "published_at": "2026-12-21T01:00:00+09:00",
+     "url": "https://bolaskor.merahputih.com/post/read/update-klasemen-laliga-pasca-deportivo-vs-real-madrid-barcelona-juara-paruh-musim-los-blancos-mengekor",
+     "provider": "bing_news"
+    },
     {
      "title": "Klasemen Liga Spanyol La Liga Usai Real Madrid Libas Deportivo 3-0, Pangkas Jarak dengan Barcelona",
      "source": "MerahPutih",
@@ -282,28 +752,21 @@
      "published_at": "2026-12-21T01:00:00+09:00",
      "url": "https://bolaskor.merahputih.com/post/read/hasil-pertandingan-real-madrid-pesta-gol-manchester-united-kian-terpuruk",
      "provider": "bing_news"
-    },
-    {
-     "title": "Klasemen Liga Spanyol Usai Skor Deportivo Vs Real Madrid 0-3",
-     "source": "Kompas Bola",
-     "published_at": "2026-12-21T00:57:00+09:00",
-     "url": "https://bola.kompas.com/read/2026/12/21/05260978/klasemen-liga-spanyol-usai-skor-deportivo-vs-real-madrid-0-3",
-     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-21T08:10:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 9,
    "keyword": "영주시장",
-   "prev_rank": 3,
-   "rank_change": "▼1",
+   "prev_rank": 4,
+   "rank_change": "▼5",
    "traffic": "100+",
-   "heat_score": 69,
-   "news_count": 35,
+   "heat_score": 56,
+   "news_count": 33,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"영주사과, 베트남 소비자 입맛 사로잡는다\" — 데일리대구경북뉴스 등 35건이 함께 보도됐어요.",
+   "summary": "\"영주사과, 베트남 소비자 입맛 사로잡는다\" — 데일리대구경북뉴스 등 33건이 함께 보도됐어요.",
    "related_naver": [
     "영주 시장순대",
     "영주 시장 맛집",
@@ -324,11 +787,11 @@
      "from": "news"
     },
     {
-     "label": "동정",
+     "label": "기탁",
      "from": "news"
     },
     {
-     "label": "기탁",
+     "label": "동정",
      "from": "news"
     },
     {
@@ -336,15 +799,15 @@
      "from": "suggest"
     },
     {
+     "label": "영주시장 맛집",
+     "from": "suggest"
+    },
+    {
      "label": "영주시장애인종합복지관",
      "from": "suggest"
     },
     {
-     "label": "영주시장 칼국수",
-     "from": "suggest"
-    },
-    {
-     "label": "영주시장 맛집",
+     "label": "영주시장 당선자",
      "from": "suggest"
     }
    ],
@@ -354,13 +817,6 @@
      "source": "데일리대구경북뉴스",
      "published_at": "2026-12-21T09:26:39+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1cGJESkcwOEY0WUowVWJuWXVZZ0tMOHdERlJRd3o2UWd1YVJiZ2w0d21YNWdyalpOYkZseTR6M1RUdjA5TUhTQms1dG9lSEEwQlQxdWxXSnp3RVBBelJmQkNGdzd3UQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "황병직 영주시장, 국회서 식물세포배양 기반 국비 건의",
-     "source": "안동MBC",
-     "published_at": "2026-12-20T17:15:34+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wRlVIQjlsWGJWdC1rMEtRcmk4QkVSSzlyeC1xcjJaQzZ4TlJvOWJkb01ZbzZQdU1XQk5vUUZHWUF2aE96eW9Nb0xVNGhzTDAtVjJKa2hjeC1sbzdkYWdlWmpOZS1qUV9ueEhLcHA1Mk9QMHAyVEE?oc=5",
      "provider": "google_news"
     },
     {
@@ -383,21 +839,28 @@
      "published_at": "2026-12-19T21:56:13+09:00",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVjZiSEkzZmsyYU5QdTdMYUREVGRuZExNZ3piZk9YMFAwQ1lPUkFPbG5ZY2xPUkpPUHNRNzB3a1BVOGpTSlVFZmxMSGNIOHBLS1ZrX3FTTnNVb29SdEl2UVlrUjZjNEdoQ3Q4cUJlR0YwczU1dzEyblVydFNzVFJDWXhEVzdPUXlTLUJiVUNJemNkX00wazVZbjJURm1xczl5REYyblg4M05tcFE?oc=5",
      "provider": "google_news"
+    },
+    {
+     "title": "1년 넘긴 시정 공백..황병직 영주시장의 과제는 / 안동MBC",
+     "source": "안동MBC",
+     "published_at": "2026-12-19T20:58:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LMGd5Y2hIRTdBVERjcWk5Wnk1TG9XYUlWaHVEa2V6TDVjY2lOQ0JLaUo2bTgzWFFhZnBTUWNreHhyLU82Z3NUUGVWQXBzOUEyRFM0QmlhYTQxeUJOUjI0LUZGNEd0d0p5b2J2LTR0YXR5Zw?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-21T08:00:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 10,
    "keyword": "적금",
    "prev_rank": 5,
-   "rank_change": "-",
+   "rank_change": "▼5",
    "traffic": "1000+",
-   "heat_score": 80,
-   "news_count": 48,
-   "news_new_1h": 3,
+   "heat_score": 68,
+   "news_count": 49,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"[이슈체크] 반도체 호황에 5대 은행 정기예금 70% 기업 돈...연말 이탈…\" — 조세금융신문 등 48건이 함께 보도됐어요.",
+   "summary": "\"[이슈체크] 반도체 호황에 5대 은행 정기예금 70% 기업 돈...연말 이탈…\" — 조세금융신문 등 49건이 함께 보도됐어요.",
    "related_naver": [
     "적금계산기",
     "적금 추천",
@@ -480,445 +943,6 @@
     }
    ],
    "pub_at": "2026-12-21T07:50:00+09:00"
-  },
-  {
-   "rank": 6,
-   "keyword": "옌스 카스트로프",
-   "prev_rank": 4,
-   "rank_change": "▼2",
-   "traffic": "2000+",
-   "heat_score": 76,
-   "news_count": 23,
-   "news_new_1h": 5,
-   "news_provider": "Google News",
-   "summary": "\"황희찬, 옌스 앞에서 2경기 연속골…샬케 2연승 견인\" — 뉴스1 등 23건이 함께 보도됐어요.",
-   "related_naver": [
-    "옌스 카스트로프 최고속도",
-    "옌스카스트로프 국가"
-   ],
-   "related_topics": [
-    {
-     "label": "황희찬",
-     "from": "news"
-    },
-    {
-     "label": "2경기",
-     "from": "news"
-    },
-    {
-     "label": "연속골",
-     "from": "news"
-    },
-    {
-     "label": "샬케",
-     "from": "news"
-    },
-    {
-     "label": "옌스 카스트로프 통계",
-     "from": "suggest"
-    },
-    {
-     "label": "옌스 카스트로프 부상",
-     "from": "suggest"
-    },
-    {
-     "label": "옌스 카스트로프 국대",
-     "from": "suggest"
-    },
-    {
-     "label": "옌스 카스트로프 군대",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "황희찬, 옌스 앞에서 2경기 연속골…샬케 2연승 견인",
-     "source": "뉴스1",
-     "published_at": "2026-12-21T09:23:15+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOWmNvbHpZYmlxdWlQTmkwQzJBQlpkMUVhRDF5WWdQaWVHYXJrZjFUZkRKZHN4YWtpTENWekxYbHYzSnJ3ODRKZDFzVFdadm4xcXA2VHVucldta2dkYUhDYQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'2경기 연속골' 샬케 황희찬, 옌스와의 코리안 더비 승리… 'MOM' 선정",
-     "source": "뉴스핌",
-     "published_at": "2026-12-21T09:09:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoNF9WZktDQ29PckpLVEJ6MTVFMVBLSmdTWXJLQlN4R3RkRW1aTWtUTE1WTHdwbEZHTmwwQmtEbDVfcEJkaVhYQm5jaE1sazVMX3pjMzNNWm1pOWNB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "황희찬이 깨운 '침묵의 샬케'…2경기 연속골로 '코리안더비' 승리",
-     "source": "더팩트",
-     "published_at": "2026-12-21T09:06:14+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LQjY1SGwzeWNSMm5wMVczc21Ja3FaTlBRY1hrN0NJMWZBT05TdUFSQzFRYndlU1R1anZackY0VDBZdEdHR0VIeEJ1X283X0NOQlJvdGhGZXbSAVNBVV95cUxORnFHSXZKeDJpcXVZY1diVU9Fb2gzMXBqb0FZSXdaTDR4SkNRRG51TUh3SHVBLWRINXI2aV9NMGdHVVk3ZTZzeVRlQjAwVzhwaUQ5TQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "황희찬이 깨뜨린 샬케의 홈 무득점 징크스…2년 만에 연속골·첫 MOM",
-     "source": "메디컬투데이",
-     "published_at": "2026-12-21T08:58:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zSmNKMnMzUi1hUHg1MDBGZXdiYU9kZ1NSdVYydHdITXVNdzQzT3Z4ZTZ0WjJMME5mNHJydFNmR2tma256U3BlVnVUclBkVFZHd0hmcWkyeGpvNGJVclF5M1hmRzNKTXZBSnFuOQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "日 이타쿠라 속인 황희찬의 '완벽 페인트' 모션→2경기 연속골 쾅! MOM까지... 옌스와 코리안더비 승리",
-     "source": "머니투데이",
-     "published_at": "2026-12-21T08:42:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FMk4xREhZc0xhSGRCOHlkaXlIR3hFT0ZIOU84eHlhSGRkam4zdGFScVhsUklOQ01lbTUtZUZDcUhpZUZ1REl5bmlFT0U4STNmaWExdGQydmVLVU02cjltaTVVMklHNTZvYkHSAW9BVV95cUxPYUMwLXlNejhQSlNCaHV5OVFobVNrMlQzbS04dmVEUkNwdkI1aTkyam5hRVRGSmtmYXJGMkZPa2d5VUQ3TXpYT2VETnRuZ2EzU2tuMnVyQ3RMQk8zbFIwenIyU0drNG5ITmRsR3NpaVk?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-21T07:50:00+09:00"
-  },
-  {
-   "rank": 7,
-   "keyword": "리트냥이",
-   "prev_rank": 6,
-   "rank_change": "▼1",
-   "traffic": "200+",
-   "heat_score": 57,
-   "news_count": 13,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"검사했더니 \"AI 확률 96%\"…'브레인 악셀' 폭로 또 나왔다\" — 한국경제 등 13건이 함께 보도됐어요.",
-   "related_naver": [
-    "리트냥이 뜻",
-    "리트냥이 짤",
-    "리트냥이 책",
-    "리트냥이 이진우",
-    "리트냥이 유서",
-    "송강 리트냥이",
-    "리트냥이 송강",
-    "리트냥이 사주"
-   ],
-   "related_topics": [
-    {
-     "label": "AI",
-     "from": "news"
-    },
-    {
-     "label": "확보",
-     "from": "news"
-    },
-    {
-     "label": "이진우",
-     "from": "news"
-    },
-    {
-     "label": "확률",
-     "from": "news"
-    },
-    {
-     "label": "리트냥이 짤",
-     "from": "suggest"
-    },
-    {
-     "label": "리트냥이 뜻",
-     "from": "suggest"
-    },
-    {
-     "label": "리트냥이 디시",
-     "from": "suggest"
-    },
-    {
-     "label": "리트냥이 책",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "검사했더니 \"AI 확률 96%\"…'브레인 악셀' 폭로 또 나왔다",
-     "source": "한국경제",
-     "published_at": "2026-12-21T07:36:20+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vWmFJaUZZNVdWU1ZTUm9Ud25oNjRIV3drd0c3T0ZTa3IyY0RBRmphOEducnU5NnJ5eWRHM3BONGV5cFNZUEE3MkYxWU9yVG9iMUZmRkZDMUFOQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "리트냥이, 저서도 AI로 딸칵?…교수 “사용 확률 96%, 매우 높아”",
-     "source": "매일경제",
-     "published_at": "2026-12-21T06:30:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1iTjZjQ09WR3hQdDlWMzBqQnJ4eVhQWmJQWDZ6dVF1RXNLWDh2aU0ybXlZazhmRkx1bHZnRE9xOE1DN0R4eUE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "리트냥이의 비극과 ‘한국식 시험 만능주의’",
-     "source": "campaigns.do",
-     "published_at": "2026-12-19T06:38:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PcWdySE5IckNjYjFHbDFhNk5BajRNVF95T0pDWXZvc0ZvVGg0OU9ScTQzWk5zV2VpRkxMZVRrcUJzVHlYWlhtSHMxZFBCUWk2VFBVOEJwS2c1X29lTHBQRmdqMlpJSU5EWHFJTzhB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "`그것이 알고 싶다`, 리트냥이 사건 다룬다",
-     "source": "마이데일리",
-     "published_at": "2026-12-19T06:02:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XN0dDWnMzaXlSMnF0ZmloODdPOGFTS0ZkRDFBeG1ZWGtBSTU1dTF6d0lmenpFSWlnUExrRDdfckNZNzBkREpKdVhUc3g4S0tVMzhqUjNiS1FrWk5CNkFJVQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "그것이알고싶다, 리트 만점자 이진우 #그알",
-     "source": "bnt뉴스",
-     "published_at": "2026-12-19T00:00:12+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaNzR6VjlfdHR4WHpQWHMwbTd0dkloU21LOEh1MnRKcDFMMUVTUlFRbmVELWNsNUZ1ZnBuWWNfRHNfSFhXYzIyZHRfSzhkRm1aOEJ1VE02T2VXX2pLbUs4MXU4UXE?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-21T07:50:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "한국마사회",
-   "prev_rank": 7,
-   "rank_change": "▼1",
-   "traffic": "200+",
-   "heat_score": 67,
-   "news_count": 95,
-   "news_new_1h": 5,
-   "news_provider": "Google News",
-   "summary": "\"마사회, 경마공원 이전 속도…노사 합의·지자체 협의\" — livesnews.com 등 95건이 함께 보도됐어요.",
-   "related_naver": [
-    "한국마사회 경마정보",
-    "한국마사회 채용",
-    "한국마사회 제주목장",
-    "한국마사회 더비온",
-    "한국마사회 연봉",
-    "한국마사회 이전",
-    "한국마사회장학관",
-    "한국마사회 본사"
-   ],
-   "related_topics": [
-    {
-     "label": "이전",
-     "from": "news"
-    },
-    {
-     "label": "경마공원",
-     "from": "news"
-    },
-    {
-     "label": "고객감사제",
-     "from": "news"
-    },
-    {
-     "label": "제주도",
-     "from": "news"
-    },
-    {
-     "label": "한국마사회 경마정보",
-     "from": "suggest"
-    },
-    {
-     "label": "한국마사회 채용",
-     "from": "suggest"
-    },
-    {
-     "label": "한국마사회 더 비온 앱",
-     "from": "suggest"
-    },
-    {
-     "label": "한국마사회 어플",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "마사회, 경마공원 이전 속도…노사 합의·지자체 협의",
-     "source": "livesnews.com",
-     "published_at": "2026-12-21T09:37:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PR3ZiOWxIWWFVQXhKamRxZnNXYWlpckNTdE4wNFVscVpKU090WUR1elVtNGxGeWtyU01OM2pmTms0bEx5UElsN3FCQW9FY0NnbEJWR0ZJOXhhbW5vQXZLaTlNaHE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "한국마사회 제주지역본부, ‘2026년 제주경마 연도대표상 시상식’ 개최",
-     "source": "뉴스N제주",
-     "published_at": "2026-12-21T09:33:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nMC03clE2c1VSWW5kQUZhMzBIMUx4aUZyaThTZWR6M3NjZ0NPcngyS1JLNGNhdkhrd3k1N2Y4WUJXcWRmcFd0MEM2TS0xVGRyMlYzTFRGVlNKWS1XZ0VSRVZOeEVjb01sSzlqaQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘강풍마’ 올해 한국 경마 최고의 별…27일 연도대표상 시상식 개최",
-     "source": "경기일보",
-     "published_at": "2026-12-21T09:31:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNZEJwYllvYmM3Y3llRnF3ZVhCRFNYeG10ellmSHdTOElqUnNYalZnbGd6QUo0eVNvWjF2dnJKaS1UdUJQR0pBbzZpYmw3d3lfZ0htM0M2dy1vc1k?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[인터뷰] 박희태 한국마사회 수원지사장, 경마를 넘어 지역사회와 동행",
-     "source": "수원화성신문",
-     "published_at": "2026-12-21T09:28:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5hcG4yQUVfTDhKMEtXNEZsb3NPMEtOczVsbGZ4WVRQLVVoZjR4LVJVNkRTZ3lydFpnMDlrM2V4czlzejg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "한국마사회, 대학생 봉사자 연계 아동돌봄 지원사업 발대식 개최",
-     "source": "BBS불교방송",
-     "published_at": "2026-12-21T09:26:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLT083elp3bFFCQThfOV9TR2ViWVR0dTNGWVljbzZucmZYbjUwWkNrQnVyRGxkQnZ0dFpYbXlCZ2NuNEdGclBKYmtraFFUUG8yWFc0d2gzQk9SMjNBMVFldEpmWHA5R19iSWpn?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-21T07:50:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "김혜성",
-   "prev_rank": 8,
-   "rank_change": "▼1",
-   "traffic": "100+",
-   "heat_score": 57,
-   "news_count": 57,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"로하스 '야구는 비즈니스'…김혜성 트레이드설 언급 나와\" — 재경일보 등 57건이 함께 보도됐어요.",
-   "related_naver": [
-    "김혜성 야구선수",
-    "김혜성 배우",
-    "김혜성 아나운서",
-    "김혜성 나무위키",
-    "김혜성 연봉",
-    "배우 김혜성",
-    "김혜성 근황",
-    "커플팰리스 김혜성"
-   ],
-   "related_topics": [
-    {
-     "label": "다저스",
-     "from": "news"
-    },
-    {
-     "label": "전망",
-     "from": "news"
-    },
-    {
-     "label": "로하스",
-     "from": "news"
-    },
-    {
-     "label": "야구",
-     "from": "news"
-    },
-    {
-     "label": "김혜성 연봉",
-     "from": "suggest"
-    },
-    {
-     "label": "김혜성 성우",
-     "from": "suggest"
-    },
-    {
-     "label": "김혜성 배우",
-     "from": "suggest"
-    },
-    {
-     "label": "김혜성 야구",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "로하스 '야구는 비즈니스'…김혜성 트레이드설 언급 나와",
-     "source": "재경일보",
-     "published_at": "2026-12-21T09:22:57+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5HQXJMUS1JNm5GOWtSQVJsU1JNc1RhRmlPQ0xzYjNQenFTZnhQM2xLYTQ0d3RDRFlWOGpBQzh3MngxRkJnblpjNDBOdw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'와' LA 다저스 김혜성이 유소년야구 대상 시상식에 떴다! 꿈나무들에게 전한 특별한 조언, \"MLB 꿈꾸기보다 그저 잘하고 싶었다...어린 시절부터 좋은 습관 만들었으면\" [MD현장]",
-     "source": "마이데일리",
-     "published_at": "2026-12-21T07:34:37+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DazFGZ1ZkdldiZllReWdzUDJTX2g1dVlvcnNrRFB4RmUyMVZ0NnBIVk9zM1lRb0FCOVJ6bmUyRmVTNHRPVXZvekwwOFdsbWFfY1FmcG1hazZaQUNHZUtIcER0eUZ2dw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘방출 위기’ 김혜성 입지 초비상! 끝내 국경까지 넘어야 하나…캐나다 트레이드설 떴다 “토론토, KIM 영입 검토하라”",
-     "source": "머니투데이",
-     "published_at": "2026-12-21T04:10:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XeTY5TTNfMGpDTFZDTFpoU3ZoX0x0Z1FuZ0ZFTnlSOG1rSUVTUkgxRG5TWVBxQXg0Vk83N3NCY0ZVNDJYeDg3S3lMUG1kOHhrMVNEdTAxOGpnc2VaclU0QkxPR0pVQ2xvb2fSAW9BVV95cUxORm1BT2JQMDBKQlFjUURGQTZHX0cwRnRhRlJ1bnZUV2JQd1FwZGc5bzJkSmdtVVhLVzVRN0RaRDdxeDE0STZTakFPSlNZeU5uX3dsOGh6amVjTzBBclNsR0ExZ2dPcUZhZ0JBaHB0N2s?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "김혜성 전격 트레이드되나, 폭풍 칭찬→의미심장 발언…로하스 \"함께하고 싶지만, 야구는 비즈니스\"",
-     "source": "SPOTV NEWS",
-     "published_at": "2026-12-21T04:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuMjB6VGN3VTE3LWtaRUc3UkIwbjJTVzA4bjNkMjR5ZWthTDZ3R2lwbXVfNmM3U0w5N2xVUE5pS0N4Wlo0VmVfVURYdUJPRmM4ODQ0V0EzbzV6SEJaeEJRblZEQ25QVkw5bXAtNWJaUU4?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“김혜성, 토론토 벤치에 활력 불어넣을 수비수” 다저스 트레이드 의향 있다? 락아웃 끝나면 탈출기원",
-     "source": "마이데일리",
-     "published_at": "2026-12-21T00:23:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqVmR6MmpqRm1NQ1dsRzdFMklpbklJcVVLZWw3dFlJRFZIdUUyOUVaOUgwR3NXTXJURjBjdDBVLU92d1dxaUVYNXFPTFd6VHRYNkVSZktXR003emtnb0haaQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-21T07:40:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "deportivo de la coruna vs real madrid standings",
-   "prev_rank": 9,
-   "rank_change": "▼1",
-   "traffic": "500+",
-   "heat_score": 53,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"Real Madrid Crushes Deportivo La Coruña and…\" — Soy Fútbol 등 12건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "Mbapp",
-     "from": "news"
-    },
-    {
-     "label": "Barcelona",
-     "from": "news"
-    },
-    {
-     "label": "birthday",
-     "from": "news"
-    },
-    {
-     "label": "starting",
-     "from": "news"
-    }
-   ],
-   "articles": [
-    {
-     "title": "Real Madrid Crushes Deportivo La Coruña and Keeps the Heat on Barcelona in LaLiga!",
-     "source": "Soy Fútbol",
-     "published_at": "2026-12-21T01:25:00+09:00",
-     "url": "https://www.soyfutbol.com/en/news/real-madrid-crushes-deportivo-la-coruna-and-keeps-the-heat-on-barcelona-in-laliga-20261220-0086.html",
-     "provider": "bing_news"
-    },
-    {
-     "title": "LaLiga Standings: Barcelona on Top, Real Madrid Chasing, Atlético Not Giving Up",
-     "source": "Soy Fútbol",
-     "published_at": "2026-12-21T01:25:00+09:00",
-     "url": "https://www.soyfutbol.com/en/news/laliga-standings-barcelona-on-top-real-madrid-chasing-atletico-not-giving-up-20261220-0088.html",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Real Madrid despide el 2026 con goleada ante el Dépor",
-     "source": "Diario Extra",
-     "published_at": "2026-12-21T01:16:00+09:00",
-     "url": "https://www.diarioextra.com/noticia/real-madrid-despide-el-2026-con-goleada-ante-el-depor/",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Real Madrid wint comfortabel van Deportivo in Riazor ondanks stormoverlast",
-     "source": "nl.headtopics.com",
-     "published_at": "2026-12-21T00:40:00+09:00",
-     "url": "https://nl.headtopics.com/news/real-madrid-wint-comfortabel-van-deportivo-in-riazor-ondanks-stormoverlast-90912994",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Spain: Mbappé keeps Real Madrid in the race",
-     "source": "Seneweb",
-     "published_at": "2026-12-21T00:27:00+09:00",
-     "url": "https://www.seneweb.com/en/news/Sport/espagne-mbappe-maintient-le-real-madrid-dans-la-course_n_999006995.html",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-21T07:30:00+09:00"
   }
  ],
  "daily": [
@@ -1099,5 +1123,5 @@
   "news_count": 2,
   "at": "2026-12-20T23:35:35+09:00"
  },
- "daily_runs": 25
+ "daily_runs": 26
 }
