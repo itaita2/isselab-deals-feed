@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-21",
- "updated_at": "2026-12-21T18:55:40+09:00",
- "updated_at_unix": 1797846940,
+ "updated_at": "2026-12-21T19:10:27+09:00",
+ "updated_at_unix": 1797847827,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,31 +22,31 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": 503
-  },
-  "bing_news_rss": {
    "ok": 10,
-   "total": 114,
+   "total": 530,
    "http": 200
   },
-  "news_provider_last": "bing_news",
-  "news_provider": "Bing News",
-  "fetched_at": "2026-12-21T18:55:40+09:00"
+  "bing_news_rss": {
+   "ok": 0,
+   "total": 0,
+   "http": null
+  },
+  "news_provider_last": "google_news",
+  "news_provider": "Google News",
+  "fetched_at": "2026-12-21T19:10:27+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "천대엽",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "500+",
+   "prev_rank": 1,
+   "rank_change": "-",
+   "traffic": "1000+",
    "heat_score": 93,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"천대엽 대행, 권한범위 '현상유지' 초점...전원합의체 심리 가능\" — YTN 등 12건이 함께 보도됐어요.",
+   "news_count": 58,
+   "news_new_1h": 2,
+   "news_provider": "Google News",
+   "summary": "\"천대엽 권한대행 \"대법 전합 심리·법관 인사 진행...'법원장 인사'는 잠정…\" — 조세일보 등 58건이 함께 보도됐어요.",
    "related_naver": [
     "천대엽 대법관",
     "천대엽고향",
@@ -89,39 +89,39 @@
    ],
    "articles": [
     {
-     "title": "천대엽 대행, 권한범위 '현상유지' 초점...전원합의체 심리 가능",
-     "source": "YTN",
-     "published_at": "2026-12-21T09:54:00+09:00",
-     "url": "https://www.ytn.co.kr/_ln/0103_202612211754086329",
-     "provider": "bing_news"
+     "title": "천대엽 권한대행 \"대법 전합 심리·법관 인사 진행...'법원장 인사'는 잠정 보류\"",
+     "source": "조세일보",
+     "published_at": "2026-12-21T18:34:27+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9EMld1TVZtU2hfUThaTTBCNnJxWEg1WjhrcXBwUU5GVm5iQXNLeTM4ZzFSYXpMamgxSkhZbVcxVzJKeE53MWg0SFc1bGNPTTZiQXIzNkVQS0pCOFNMSEpaMHZMQWxIbFFtSEFTQ3kwVQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "천대엽 권한대행, 대법 전원합의체 심리 진행한다... 법원장 인사는 보류",
-     "source": "아주경제 on MSN",
-     "published_at": "2026-12-21T09:23:56+09:00",
-     "url": "https://www.msn.com/ko-kr/news/other/%EC%B2%9C%EB%8C%80%EC%97%BD-%EA%B6%8C%ED%95%9C%EB%8C%80%ED%96%89-%EB%8C%80%EB%B2%95-%EC%A0%84%EC%9B%90%ED%95%A9%EC%9D%98%EC%B2%B4-%EC%8B%AC%EB%A6%AC-%EC%A7%84%ED%96%89%ED%95%9C%EB%8B%A4-%EB%B2%95%EC%9B%90%EC%9E%A5-%EC%9D%B8%EC%82%AC%EB%8A%94-%EB%B3%B4%EB%A5%98/ar-AA2k1CrQ",
-     "provider": "bing_news"
+     "title": "대법원, 권한대행 직무 범위 확정...법원장 인사 보류·전원합의체 심리 진행",
+     "source": "위키리크스한국",
+     "published_at": "2026-12-21T18:12:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QOUxFVzZXQjhTTDJTVk92dktmVGJfekhIU3ItdXVqakVIOWlEWnRUNkdjZWlWam1qSVBOY05lT2FOR1Vrc043Z1gydmlKZDFWQjc2X08tbm5CYm0wMkgzbnE3Y2tGYmFRRko1VzQtek8?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "[속보] 천대엽 권한대행 “2027년 법관 정기인사 시행…법원장은 잠정 보류”",
-     "source": "JTBC뉴스 on MSN",
-     "published_at": "2026-12-21T08:44:48+09:00",
-     "url": "https://www.msn.com/ko-kr/news/news/%EC%86%8D%EB%B3%B4-%EC%B2%9C%EB%8C%80%EC%97%BD-%EA%B6%8C%ED%95%9C%EB%8C%80%ED%96%89-2027%EB%85%84-%EB%B2%95%EA%B4%80-%EC%A0%95%EA%B8%B0%EC%9D%B8%EC%82%AC-%EC%8B%9C%ED%96%89-%EB%B2%95%EC%9B%90%EC%9E%A5%EC%9D%80-%EC%9E%A0%EC%A0%95-%EB%B3%B4%EB%A5%98/ar-AA2k2g6I",
-     "provider": "bing_news"
+     "title": "천대엽 권한대행, 전원합의체 심리 진행…법원장 인사는 보류",
+     "source": "데일리안",
+     "published_at": "2026-12-21T18:01:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPcVlqSjNpZ19QZzNsZm85TDVNSWVwbTZ5dTN6NldtLWhhcXRvZ1NxVFJLcWxscWxtd3FubVlnNnFYbl95RHRzdV83UDB2M0lSQnlIdTNSZ0RhWkpDQUtaYTBGLUd2NWRCVFRsVjZfMl84T3p1cXMtdFZjck1JVEVFYnMwbXpRdEI0SG1RajZPZTNiYU5QMUJzX3k5ZllDMkY1ZGJTdFBDMVMxLWk2VkN6bE1JUlNiRFZkRHNJUi1manVLdVRyVFRaSXI4cUcxUzg0ZEhZVHNOQ0UzVnRLU2RhN0I1ZjNNWVZaUTcyVWoybFJqQWVkaDQ5eDFjTHZwd1RwUmgtc0N3bFVjVkplRFUzU0YtZ3ZfaFdjSGlJVlFCZm1aRDQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "천대엽 권한대행, 대법 전합 심리 진행…법원장 인사는 보류(종합)",
-     "source": "뉴스1",
-     "published_at": "2026-12-21T06:33:00+09:00",
-     "url": "https://www.news1.kr/society/court-prosecution/6394219",
-     "provider": "bing_news"
+     "title": "대법 \"전합 심리·선고 사건 결정 예정‥법원장 인사는 보류\"",
+     "source": "MBC 뉴스",
+     "published_at": "2026-12-21T17:59:49+09:00",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ob2R1Sl95UlpKOEFFdThlN2RpUmItQXFWODR2RlZ6TTBHUUJleE94WGR2aDBnb2dPYjl5YmVKc0xLZFZPMWhUdWVNYWNKZVhTdzhrMG5HSVV6aVFyM0N1WV9NTjVEeXFCMzdGNXBLNTNzc1RLQk9wRNIBeEFVX3lxTE1JSm5vdTdDbC1XcEN2Rk9Pb2RjVnNDZS1jZzVueDE0VHlTMjk1dVBiSHpSUG53N0tMNFdvMEc5Z1BCQkh0TDYwYVEtRF9vMUlrUnlYR05KQU14QmhyalRldVluUXBfNEtrZ2JtSkFEUnlXMGdkQzBJZg?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "천대엽 권한대행 “대법 전원합의체 심리 진행…법원장 인사는 보류”",
-     "source": "아시아투데이",
-     "published_at": "2026-12-21T05:21:00+09:00",
-     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261221010008893",
-     "provider": "bing_news"
+     "title": "대법 “천대엽 권한대행, 전원합의체 심리진행…법원장 인사는 보류”",
+     "source": "문화일보",
+     "published_at": "2026-12-21T17:56:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE12UHc3WkJfd3RNdWV3TjlydzlHYkhvTVplUFA1ZG5BaFN0WXpMNFJ4LTRMX1VkRjl4b1A0OVpuZkFsZng5cWFlRmVjVDJNdkMw?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-21T17:50:00+09:00"
@@ -129,14 +129,14 @@
   {
    "rank": 2,
    "keyword": "진중권",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 85,
-   "news_count": 12,
+   "heat_score": 80,
+   "news_count": 48,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"조희대 탄핵 반대 대학생에 '출신계급' 공방...최혁진·김동춘 비판, 진중권…\" — ppss 등 12건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"진중권 \"고대생 시국선언이 강남 부르주아라서?…뿜었다\"\" — 이데일리 등 48건이 함께 보도됐어요.",
    "related_naver": [
     "진중권 교수",
     "진중권 정치성향",
@@ -153,15 +153,15 @@
      "from": "news"
     },
     {
-     "label": "뿜었다",
-     "from": "news"
-    },
-    {
      "label": "고대생",
      "from": "news"
     },
     {
-     "label": "김동춘",
+     "label": "시국선언",
+     "from": "news"
+    },
+    {
+     "label": "한준호",
      "from": "news"
     },
     {
@@ -183,39 +183,39 @@
    ],
    "articles": [
     {
-     "title": "조희대 탄핵 반대 대학생에 '출신계급' 공방...최혁진·김동춘 비판, 진중권 반박",
-     "source": "ppss",
-     "published_at": "2026-12-21T10:52:00+09:00",
-     "url": "https://www.ppss.kr/news/articleView.html?idxno=327721",
-     "provider": "bing_news"
+     "title": "진중권 \"고대생 시국선언이 강남 부르주아라서?…뿜었다\"",
+     "source": "이데일리",
+     "published_at": "2026-12-21T11:19:41+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObFROd0NlTkhoQTEtaTBZXzJZXzJTT2hBcXhIdkhkd3hXUGdhX1VuTnVyam9iQTFoZkIwNjdqRU1yR19ZSEJQSm5aOWlMak12djJpZnYtSmJjZHAwek5vY0hSdmlaeGZFaURxZWdqZDZRbDc3TEZvcXQwZUdlWmc5Vg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"고대생 다수 강남 부유층\" 교수가 이런 말…진중권 \"너희는 지방대냐?\"",
+     "source": "JTBC",
+     "published_at": "2026-12-21T10:23:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nTmlxT1ZCX05nbVJRTHlHU0dOY3BkMnVtT3lTY1U1N1pJaU1GWEFFODBIMnhITFJLbkIxY0FpdWVodS1QMHRkMTN0VmVwRWlvMkRLWHRtVFZiRF9oZEFqR2M3S01PQy1QZEE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"고대생 다수 강남 부유층\" 교수가 이런 말…진중권 \"너희는 지방대냐?\"",
+     "source": "JTBC",
+     "published_at": "2026-12-21T10:23:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UT1RJSURmX0tkYXhFSUhFeGhDZTlSWkV5cnpLLWE1QzJaVDZreVpnMzZ5bk5XQjZPaG5TN0FlSG1TMmJWZ1dzSGlTcGlDWU5QRTZNdA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "진중권 김동춘 반박, 탄핵 정국 세대 논쟁으로 번져",
+     "source": "재경일보",
+     "published_at": "2026-12-21T10:07:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA5TlJXWlMteE0wWlBRM1M3cW1ta3Q1TUF3eHg3ZUluVWpKZktpdEZMeG16ZVEtd3NoZ04zZHlsZ3BGMlVIbkN6MmtWMA?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "고대 시국선언이 ‘강남 출신’ 탓? 진중권 “보고 뿜었다”",
      "source": "국민일보",
-     "published_at": "2026-12-21T10:47:00+09:00",
-     "url": "https://www.kmib.co.kr/article/20261221500229",
-     "provider": "bing_news"
-    },
-    {
-     "title": "고령화 농촌의 반전⋯“농지 모아 완판까지 책임지자 소득은 두 배로”",
-     "source": "국민일보",
-     "published_at": "2026-12-21T10:16:00+09:00",
-     "url": "https://www.kmib.co.kr/article/20261221500205",
-     "provider": "bing_news"
-    },
-    {
-     "title": "진중권 “고대생 저러는 게 ‘강남 부르주아 자녀’라서?…보고 뿜었다”",
-     "source": "서울신문",
-     "published_at": "2026-12-21T09:36:00+09:00",
-     "url": "https://www.seoul.co.kr/news/society/2026/12/21/20261221500018",
-     "provider": "bing_news"
-    },
-    {
-     "title": "진중권 \"지금은 너희들이 전두환\"...\"고대생 강남 부르주아 자식?\" 발언 진보 인사 직격",
-     "source": "jasm",
-     "published_at": "2026-12-21T07:57:00+09:00",
-     "url": "https://www.jasm.co.kr/news/view/328740/%EC%A7%84%EC%A4%91%EA%B6%8C-%EC%A7%80%EA%B8%88-%EB%84%88%ED%9D%AC%EB%93%A4-%EC%A0%84%EB%91%90%ED%99%98-%EA%B3%A0%EB%8C%80%EC%83%9D-%EA%B0%95%EB%82%A8-%EB%B6%80%EB%A5%B4%EC%A3%BC%EC%95%84-%EC%9E%90%EC%8B%9D-%EB%B0%9C%EC%96%B8-%EC%A7%84%EB%B3%B4-%EC%9D%B8%EC%82%AC-%EC%A7%81%EA%B2%A9-2026",
-     "provider": "bing_news"
+     "published_at": "2026-12-21T09:47:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WOEdua2JUbWtZdFZnVWZ6VXg1MVJtTzB5NHNFUFh5WWJGVDlSakU0eEdMT2g0emlZeDlGbDNjMVJsR2YwUDVzcVpEWmlqR3NtMW5qa3Y4WWc?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-21T17:50:00+09:00"
@@ -223,14 +223,14 @@
   {
    "rank": 3,
    "keyword": "염경엽",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 75,
-   "news_count": 6,
+   "heat_score": 59,
+   "news_count": 2,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"‘역할 야구’ 한시 중단…염경엽 감독은 ‘LG 2027’ 캐스팅을 스프링캠프…\" — 스포츠경향 등 6건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"‘역할 야구’ 한시 중단…염경엽 감독은 ‘LG 2027’ 캐스팅을 스프링캠프…\" — 스포츠경향 등 2건이 함께 보도됐어요.",
    "related_naver": [
     "염경엽 구자욱",
     "염경엽 감독"
@@ -241,23 +241,7 @@
      "from": "news"
     },
     {
-     "label": "보상선수",
-     "from": "news"
-    },
-    {
-     "label": "투수",
-     "from": "news"
-    },
-    {
-     "label": "홍창기",
-     "from": "news"
-    },
-    {
      "label": "염경엽 감독",
-     "from": "suggest"
-    },
-    {
-     "label": "염경엽 재계약",
      "from": "suggest"
     },
     {
@@ -265,7 +249,19 @@
      "from": "suggest"
     },
     {
-     "label": "염경엽 회사론",
+     "label": "염경엽 계약기간",
+     "from": "suggest"
+    },
+    {
+     "label": "염경엽 계약",
+     "from": "suggest"
+    },
+    {
+     "label": "염경엽 연봉",
+     "from": "suggest"
+    },
+    {
+     "label": "염경엽 먼작귀",
      "from": "suggest"
     }
    ],
@@ -273,37 +269,16 @@
     {
      "title": "‘역할 야구’ 한시 중단…염경엽 감독은 ‘LG 2027’ 캐스팅을 스프링캠프 이후로 미뤘다",
      "source": "스포츠경향",
-     "published_at": "2026-12-20T21:31:00+09:00",
-     "url": "https://sports.khan.co.kr/article/202612211031003",
-     "provider": "bing_news"
+     "published_at": "2026-12-21T10:31:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZcFZpTEdXN19LQmt1X08xbi1FcEUyV1pSVVpPOTFHM19fR1U4UFFnVEhTRnJqNVNoQnh1LXdIanAxU1hPbGNMU3VEdDFWd052akFYRU5mQWZrSnFwZlHSAWNBVV95cUxQcnJ4Z0kxY3h4TVRVdW9DcnRDMkVTTnd0OVRkbUE1c2pGUklwUF9zUzF0T0RBT2hnMk0tbVJLb2JVU1JiTVRQRlRIUUhaZXotMU9fdkUyckFvS2U4NXNhcWRTeEU?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "LG 홍창기 FA 보상선수 지명…KIA 명단 압축",
-     "source": "재경일보",
-     "published_at": "2026-12-19T15:30:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1178418",
-     "provider": "bing_news"
-    },
-    {
-     "title": "LG 홍창기 보상선수 18일 지명…보상금 10억4000만원",
-     "source": "재경일보",
-     "published_at": "2026-12-18T14:12:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1176066",
-     "provider": "bing_news"
-    },
-    {
-     "title": "투수 보강이냐 야수 수혈이냐⋯LG의 선택은",
-     "source": "국민일보",
-     "published_at": "2026-12-17T17:21:00+09:00",
-     "url": "https://www.kmib.co.kr/article/20261217501192",
-     "provider": "bing_news"
-    },
-    {
-     "title": "보상선수 선택 앞둔 LG, 또 즉시전력감 투수 선택할까[초점]",
-     "source": "스포츠한국",
-     "published_at": "2026-12-17T13:42:00+09:00",
-     "url": "https://sports.hankooki.com/news/articleView.html?idxno=6945454",
-     "provider": "bing_news"
+     "title": "“염경엽 감독이 5선발로 키웠던 선수” KIA 강효종, LG 복귀 가능성을 살펴보니",
+     "source": "Daum",
+     "published_at": "2026-12-17T05:06:35+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1faWszamNHbWRIMHJUUk1jLW43eXYzc0x4RFJCRXlRX3Z1RzN2d0FGRXl0ODhBUEM3cTdCM1N6S0lsWl9BckE?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-21T17:40:00+09:00"
@@ -311,18 +286,22 @@
   {
    "rank": 4,
    "keyword": "이종섭",
-   "prev_rank": 1,
-   "rank_change": "▼3",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 79,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"'이종섭 해외도피' 윤석열 \"전형적인 정치 수사·소추권 남용\"(종합)\" — 뉴스1 on MSN 등 12건이 함께 보도됐어요.",
+   "heat_score": 73,
+   "news_count": 41,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"이종섭 호주대사 임명 의혹 윤석열…특검, 항소심서 징역 5년 구형\" — 공감신문 등 41건이 함께 보도됐어요.",
    "related_naver": [
     "이종섭 교수"
    ],
    "related_topics": [
+    {
+     "label": "구형",
+     "from": "news"
+    },
     {
      "label": "징역",
      "from": "news"
@@ -332,65 +311,61 @@
      "from": "news"
     },
     {
-     "label": "구형",
+     "label": "특검",
      "from": "news"
-    },
-    {
-     "label": "윤석열",
-     "from": "news"
-    },
-    {
-     "label": "이종섭 장관",
-     "from": "suggest"
     },
     {
      "label": "이종섭 교수",
      "from": "suggest"
     },
     {
-     "label": "이종섭 재판",
+     "label": "이종섭 장관",
      "from": "suggest"
     },
     {
-     "label": "이종섭 근황",
+     "label": "이종섭 교수 서울대",
+     "from": "suggest"
+    },
+    {
+     "label": "이종섭 재판",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "'이종섭 해외도피' 윤석열 \"전형적인 정치 수사·소추권 남용\"(종합)",
-     "source": "뉴스1 on MSN",
-     "published_at": "2026-12-21T10:12:38+09:00",
-     "url": "https://www.msn.com/ko-kr/news/news/%EC%9D%B4%EC%A2%85%EC%84%AD-%ED%95%B4%EC%99%B8%EB%8F%84%ED%94%BC-%EC%9C%A4%EC%84%9D%EC%97%B4-%EC%A0%84%ED%98%95%EC%A0%81%EC%9D%B8-%EC%A0%95%EC%B9%98-%EC%88%98%EC%82%AC-%EC%86%8C%EC%B6%94%EA%B6%8C-%EB%82%A8%EC%9A%A9-%EC%A2%85%ED%95%A9/ar-AA2k1Pml",
-     "provider": "bing_news"
-    },
-    {
-     "title": "'이종섭 도피' 윤석열, 1심 무죄에…특검, 2심서 징역 5년 구형",
-     "source": "MBN",
-     "published_at": "2026-12-21T08:51:00+09:00",
-     "url": "https://m.mbn.co.kr/news/society/5237512",
-     "provider": "bing_news"
-    },
-    {
-     "title": "특검, '이종섭 호주도피' 윤석열 2심서 징역 5년 구형",
-     "source": "채널A on MSN",
-     "published_at": "2026-12-21T07:50:03+09:00",
-     "url": "https://www.msn.com/ko-kr/news/other/%ED%8A%B9%EA%B2%80-%EC%9D%B4%EC%A2%85%EC%84%AD-%ED%98%B8%EC%A3%BC%EB%8F%84%ED%94%BC-%EC%9C%A4%EC%84%9D%EC%97%B4-2%EC%8B%AC%EC%84%9C-%EC%A7%95%EC%97%AD-5%EB%85%84-%EA%B5%AC%ED%98%95/ar-AA2k0ENr",
-     "provider": "bing_news"
+     "title": "이종섭 호주대사 임명 의혹 윤석열…특검, 항소심서 징역 5년 구형",
+     "source": "공감신문",
+     "published_at": "2026-12-21T18:57:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hZU9yRzluR2FSUkI5TUpGd05XS1Q0WWl4eXpsZzZOSHhBdkdLNWFOTllESnQ3R0dydHI2ZEdUZ0Nwdjd5OTBjZXFDZlVBbjZqQ1JnYUNQQVZFX1drVEVzNk9aU2tHYzAx?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "'이종섭 호주 도피' 尹 \"정치수사\"…특검 2심 징역 5년 구형",
      "source": "이데일리",
-     "published_at": "2026-12-21T07:10:00+09:00",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=03608006645680816",
-     "provider": "bing_news"
+     "published_at": "2026-12-21T18:09:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVlotNl8zMmplQUN0ckxWa2hFM2FvLWRyV3ZMeEs0TThTZ0J6OVJfRjJuVEZpLUdoOVdJcF9pek5nWnMyRTctcjBqNVZVSTFJQkl2MW5wVExyWENIbWpYOEdKSG1ZT2tJTWVrbFcxZWVMU2JOek50WnY3bnhxcW9hTw?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "‘여성새로일하기센터’에서 ‘여성경력온센터’로 변경… 새로운 도약의 시작",
-     "source": "IPN뉴스",
-     "published_at": "2026-12-21T05:03:00+09:00",
-     "url": "https://www.ipnews.kr/news/articleView.html?idxno=1282693",
-     "provider": "bing_news"
+     "title": "尹 '이종섭 도피' 2심도 징역 5년 구형…내년 1월19일 선고(종합)",
+     "source": "뉴시스",
+     "published_at": "2026-12-21T17:58:42+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGczFEdHB1UkNfRGw5T2U3elhuaTRWWTJSejJXTjVYVHNrdTZENWd6X3h4T094aFVBY2NZRGZxVnFZajJyQkNVcHdOdlE3cE50bFlvMml5U2dUM1hwZFI3RNIBeEFVX3lxTE1kZlRDdlF0akd0b095MkFScXlYeW0tcU9GZk1ma1V0bkpxYm9mUExJTlJRMTVwRHhLQmx0Q0lCbnVLVlRiajZmUklVeGFocHhiTVQwNS14ck1Sei1fQ0xaM3hCYUJEVHdpLWpYelhJWW5MbkRCcjdaSw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[속보] 檢 \"윤석열 징역 5년 구형\"…무죄 받은 尹 '런종섭 지시' 항소심선 바뀔까",
+     "source": "프레시안",
+     "published_at": "2026-12-21T17:09:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pbmpkT3M0bFVtSnRJbmRLYXZRSGxXc2djM3lQbnRHejl4MlFxbVVvaW5LdGJKQUxmXy1lM3RrVFBHT2NsQ0FNMVNOTmJwV2ZmN09xakI0QzlKSHJyc1dQV2JhUXltMlhzSjdv?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "특검, '이종섭 도피 의혹' 尹에 징역 5년 구형",
+     "source": "데일리굿뉴스",
+     "published_at": "2026-12-21T17:02:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sRVNKM05sLWFvS1BsM2hBaU84Rk04R3RqWEhEZUxFcGpCb3VRT1NENU9fRVRUbEk5TzhIRW13UVJIYkZoSTJYZ2cwMUJPXzhMOEc1WGdoQW5BYUJjeURCQ29oWHBNYXBYZlIw0gFwQVVfeXFMUGFUdk4zRzd3cTBhQjRrdDVDTEZtdGJtOFktZHBmRTVZTjZ2enF0UnE1QkVEVmxjN25KY0FVSVFNQi0tRjhvQ3VRS1hyWUhtdUNLUU9GbHh6UktyUXotM3VoOHVjbTd3enZzQ3pkM3JrUw?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-21T17:30:00+09:00"
@@ -398,21 +373,21 @@
   {
    "rank": 5,
    "keyword": "최민희",
-   "prev_rank": 2,
-   "rank_change": "▼3",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 84,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"민주 윤심원, 최민희 재심 기각...'당원자격 정지 2년' 확정\" — YTN 등 12건이 함께 보도됐어요.",
+   "news_count": 92,
+   "news_new_1h": 37,
+   "news_provider": "Google News",
+   "summary": "\"최민희 당원권 정지 2년 확정…총선 출마 불가\" — 에너지경제신문 등 92건이 함께 보도됐어요.",
    "related_naver": [
     "최민희 의원",
     "최민희 징계"
    ],
    "related_topics": [
     {
-     "label": "정지",
+     "label": "재심",
      "from": "news"
     },
     {
@@ -420,7 +395,7 @@
      "from": "news"
     },
     {
-     "label": "재심",
+     "label": "정지",
      "from": "news"
     },
     {
@@ -446,39 +421,39 @@
    ],
    "articles": [
     {
-     "title": "민주 윤심원, 최민희 재심 기각...'당원자격 정지 2년' 확정",
-     "source": "YTN",
-     "published_at": "2026-12-21T10:47:00+09:00",
-     "url": "https://www.ytn.co.kr/_ln/0101_202612211847177493",
-     "provider": "bing_news"
+     "title": "최민희 당원권 정지 2년 확정…총선 출마 불가",
+     "source": "에너지경제신문",
+     "published_at": "2026-12-21T19:06:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5SVFSdVZSYXFGeHNhVGZJSWhSLVQ3Rl9FcnNuYUNTMzNJLVV3VExSRmZVbG4yY3dBZ2VMYzJkcU41Zl9FNEVHSVRkMFc5YXR2OThoS1FJLTV0aE1ia0Z5eXhB?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "이성윤 \"최민희, 정치적 사형선고 받을 정도로 뭘 잘못했나\"",
-     "source": "뉴스1",
-     "published_at": "2026-12-21T10:47:00+09:00",
-     "url": "https://www.news1.kr/politics/assembly/6393306",
-     "provider": "bing_news"
+     "title": "정청래, 최민희 징계 확정에 \"부당·과도·불공정·불의\"",
+     "source": "머니투데이",
+     "published_at": "2026-12-21T19:02:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pV2dLUnhnLUN0bEliRjNraFdzZmQtaFNpeVR3Q0wtdU0weUtiUmtadmdDaWN0Y01ob09nenlIT2tKbjVock9RZFRyZFdTQ1ZZenY1aXlGNzJ2NXBZRGt3QXpJdjhkdHZUcHdkUdIBckFVX3lxTE5YdWdVLWZhRFIyZlQ5TkFEanFpdGNsWWk0M0VJTGNOZ2h2d3F2Z04zSnY5SEhad2ppMExnMlJTNV9XZ2Z4VEYwQnRURTEwLS11Wk94bGVvLTlQMWg1eEo2NXZ0dERkbEtrdlRkRFRIbGFMQQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "최민희 최고위원 '당원 자격 정지 2년' 확정…2028년 총선서 민주당 공천 막혀",
-     "source": "매일신문 on MSN",
-     "published_at": "2026-12-21T10:39:55+09:00",
-     "url": "https://www.msn.com/ko-kr/news/news/%EC%B5%9C%EB%AF%BC%ED%9D%AC-%EC%B5%9C%EA%B3%A0%EC%9C%84%EC%9B%90-%EB%8B%B9%EC%9B%90-%EC%9E%90%EA%B2%A9-%EC%A0%95%EC%A7%80-2%EB%85%84-%ED%99%95%EC%A0%95-2028%EB%85%84-%EC%B4%9D%EC%84%A0%EC%84%9C-%EB%AF%BC%EC%A3%BC%EB%8B%B9-%EA%B3%B5%EC%B2%9C-%EB%A7%89%ED%98%80/ar-AA2k2mgu",
-     "provider": "bing_news"
+     "title": "與 윤리심판원, 최민희 재심 '기각'…'당원 자격 정지' 확정",
+     "source": "신아일보",
+     "published_at": "2026-12-21T19:01:57+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hTmNVV1RyWXVVTjhJYUl6RVBhRkhrTnF6dU9zMUFvNWk5RTB2cXNGRjhqRnM0S0FaWC1CTnR3VWt6bzJyVG93U21ieG5HS2lyaU1QcjBVRnpfVzF1Nm5IbVJLeW1oWnJseFdhUmVremg?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "[속보] 최민희 당원권 정지 2년 확정…2028년 총선 민주당 공천 불가",
-     "source": "시대신문 on MSN",
-     "published_at": "2026-12-21T10:32:02+09:00",
-     "url": "https://www.msn.com/ko-kr/news/news/%EC%86%8D%EB%B3%B4-%EC%B5%9C%EB%AF%BC%ED%9D%AC-%EB%8B%B9%EC%9B%90%EA%B6%8C-%EC%A0%95%EC%A7%80-2%EB%85%84-%ED%99%95%EC%A0%95-2028%EB%85%84-%EC%B4%9D%EC%84%A0-%EB%AF%BC%EC%A3%BC%EB%8B%B9-%EA%B3%B5%EC%B2%9C-%EB%B6%88%EA%B0%80/ar-AA2k24wr",
-     "provider": "bing_news"
+     "title": "[속보]최민희, 당원권 정지 2년 확정..與후보로 총선 출마 불가",
+     "source": "KBC광주방송",
+     "published_at": "2026-12-21T19:00:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByaVYyRFU4VEV5QVBwa2RnamZFWFk0RlBnaDVDR2hBdmpXM0V4dnZMREJmUEw1aEdKRWM2LUV1UUN0SThDVFhSaGd3cXkzalprZGZMcFF4N0xvQnVfOTF0UQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "與, 오늘 최민희 재심…당원권 2년 정지 유지 여부 주목",
-     "source": "아시아경제",
-     "published_at": "2026-12-21T09:41:00+09:00",
-     "url": "https://www.asiae.co.kr/article/2026122108412448752",
-     "provider": "bing_news"
+     "title": "최민희, 2년 당원권 정지 확정…친명·친청 '징계 전쟁' 막 오르나",
+     "source": "머니투데이",
+     "published_at": "2026-12-21T18:53:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43cHpKVkRPeTdfTmgwNHNIUmdTM1dkaG85SDI3R1NrRTQ2bXN0bWFPNU05MG9DQ0d6TjUzSEtrYkVwV281Q0pRVzRoWk1ZXzV1NEZ4cnNFSlN3eG93RUZYSXJiSGZ5S1NoaVA4SNIBckFVX3lxTFB2RHZWMHF5ZmN1Rl9rbnpwbFRtbnM1bVZveFFiTnI0QWlubFF1S1gyLWVwOTdPeE5rQ0Fxcjl6UjNmOUtfTkdzc0p0RmZXUlN0alRKdVRLQmNXbmNfaFRDbnFILXNJNHNjMjZ0MkY3Z0RpQQ?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-21T17:20:00+09:00"
@@ -486,32 +461,16 @@
   {
    "rank": 6,
    "keyword": "new zealand vs australia",
-   "prev_rank": 3,
-   "rank_change": "▼3",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "100+",
-   "heat_score": 69,
-   "news_count": 12,
+   "heat_score": 51,
+   "news_count": 5,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"New Zealand beat Australia by 77 runs to wi…\" — France 24 등 12건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"Malaysia vs Indonesia 1–0 | Esports Nations…\" — Sheep Esports 등 5건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
-    {
-     "label": "Test",
-     "from": "news"
-    },
-    {
-     "label": "win",
-     "from": "news"
-    },
-    {
-     "label": "Adelaide",
-     "from": "news"
-    },
-    {
-     "label": "India",
-     "from": "news"
-    },
     {
      "label": "new zealand vs australia flag",
      "from": "suggest"
@@ -527,43 +486,51 @@
     {
      "label": "new zealand vs australia rugby results",
      "from": "suggest"
+    },
+    {
+     "label": "new zealand vs australia today match",
+     "from": "suggest"
+    },
+    {
+     "label": "new zealand vs australia test series live telecast in india",
+     "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "New Zealand beat Australia by 77 runs to win second Test thriller",
-     "source": "France 24",
-     "published_at": "2026-12-21T10:39:00+09:00",
-     "url": "https://www.france24.com/en/live-news/20261221-head-falls-as-australia-102-2-chasing-351-against-new-zealand",
-     "provider": "bing_news"
+     "title": "Malaysia vs Indonesia 1–0 | Esports Nations Cup 2026 SEA & OCE Qualifier Round 2",
+     "source": "Sheep Esports",
+     "published_at": "2026-12-19T12:09:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcU5ta0ctMUJ2YjNpWmk1MnBpdU9KSVkwWGI4OXZkM1VQODlzU0VKZkpqWEFCbV9DZVBGRzY3enBBNDVBcDZqNVZ0U2lERjJqajFNMldBM2pldzhsSm4xWjhZZzVWOExydXNsUzZsbDMzcTRsWWxnam9QOFg1M2wyNUV4MVdUajI2MU1YRU1HbjlWV05mSWltX1FndlpSWF9CU2VjOFlwMHhCdEZIVmhybVhTeDF6TTRZeFF1Wng4Rm40OG50cjNXVkxNV3l5NHFraDhlcg?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "Australia & New Zealand Just Proved Once Again Why Test Cricket Continues to Rule Supreme",
-     "source": "MensXP",
-     "published_at": "2026-12-21T10:33:00+09:00",
-     "url": "https://www.mensxp.com/sports/cricket/187392-australia-and-new-zealand-just-proved-once-again-why-test-cricket-continues-to-rule-supreme.html",
-     "provider": "bing_news"
+     "title": "Tokyo 2020 여자 B조 결과 - 올림픽 하키",
+     "source": "olympics.com",
+     "published_at": "2026-12-17T14:57:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT1ZULWhKTGVCcW5NY3BLUG8tdVFaSXhNZDVmZGVNYm52amwtdWE3X3A1ZVg3Z0VfZ3pMajdjemJXcWxEYUsxdFNYc0VJZXR5dDhhLWhMX3J4YW91M3cxYW9UTjRxN1V6S2swQ193QUFSZlNVM05WTnFlOXFUbjNRYmNGcjVJVmpxellaNVhMUHgxOFdNd1RVTE1PZHc0a3JCZGVHME9vYXRUeld5RnNQRmdJbS05T2traFpteTV6dWI?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "New Zealand Players Jump Into Stands, Hug Fans After Historic Adelaide Test Win; Emotional Celebration VIDEOS Go Viral",
-     "source": "Free Press Journal",
-     "published_at": "2026-12-21T10:33:00+09:00",
-     "url": "https://www.freepressjournal.in/sports/new-zealand-players-jump-into-stands-hug-fans-after-historic-adelaide-test-win-emotional-celebration-videos-go-viral",
-     "provider": "bing_news"
+     "title": "New Zealand Urges 3-Day Food Stockpile After Woolworths Cyberattack",
+     "source": "Seoul Economic Daily",
+     "published_at": "2026-12-16T20:52:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOEtMTkFtTTN2V3pvb29uSU5qZEk4TTFDcVlOWjg0WldyNzc5emhiQ0tLaklib1RrZVRFSkJfYXUtdmN5WGxKY2IyMWIxTm91dHlucnJtZFBtak9ETDd6QWgzM1pfM2VCdHRGeWtrcWZLWkhweWlhYkU2aVhZODZNVmRCRW5xN2R1QVhya0dFcHc2U3pCTnZvemliOA?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "WTC final race: How New Zealand's Adelaide Test win impacts India's chances",
-     "source": "India Today",
-     "published_at": "2026-12-21T10:33:00+09:00",
-     "url": "https://www.indiatoday.in/sports/cricket/story/wtc-final-race-new-zealand-adelaide-test-win-india-qualification-chances-3065866-2026-12-21",
-     "provider": "bing_news"
+     "title": "OliX Wins New Zealand Approval for Macular Degeneration Drug's Phase 2a Trial, Global Study Advances",
+     "source": "뉴스1",
+     "published_at": "2026-12-16T09:15:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhSmFmYlZ6MXdnTlZQY1dhSTR6bHkwWlFYeFhtSm9NaHpxNVlkbHVyR1ByakRkWjlvZzRyTFNGWDg1WEFJNl9QU0E2Q19uUmxGc3VzenBxd3NFeUVtdzNjbA?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "New Zealand defeat Australia to register first Test victory in Australia after 15 years",
-     "source": "Deccan Herald",
-     "published_at": "2026-12-21T10:31:00+09:00",
-     "url": "https://www.deccanherald.com/sports/cricket/new-zealand-defeat-australia-to-register-first-test-victory-in-australia-after-15-years-4262172",
-     "provider": "bing_news"
+     "title": "더위 피해 바다에 풍덩…호주 동부해안가 폭염 계속",
+     "source": "연합뉴스",
+     "published_at": "2026-12-16T06:38:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiSGJfbW5GbkVLaXpNbFpaRWt6enJPajcydDdWTkE2TEpZUjhhcG5kaWplSmdzWXNOUnlZS211WFJ5akJxWnpLQjllVHpnc0pHRXo3aWszYVhaQjQ?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-21T17:10:00+09:00"
@@ -571,14 +538,14 @@
   {
    "rank": 7,
    "keyword": "kt wiz",
-   "prev_rank": 4,
-   "rank_change": "▼3",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 70,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"KT wiz, 좌완 투수 박성웅 영입…연봉 4천만원 계약\" — 톱스타뉴스 on MSN 등 12건이 함께 보도됐어요.",
+   "heat_score": 69,
+   "news_count": 87,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"kt 배정대 두산행 사인 앤드 트레이드…김기연·천현재 영입\" — 재경일보 등 87건이 함께 보도됐어요.",
    "related_naver": [
     "kt wiz 샵",
     "kt wiz 선수",
@@ -599,11 +566,11 @@
      "from": "news"
     },
     {
-     "label": "FA",
+     "label": "두산",
      "from": "news"
     },
     {
-     "label": "박성웅",
+     "label": "FA",
      "from": "news"
     },
     {
@@ -625,39 +592,39 @@
    ],
    "articles": [
     {
-     "title": "KT wiz, 좌완 투수 박성웅 영입…연봉 4천만원 계약",
-     "source": "톱스타뉴스 on MSN",
-     "published_at": "2026-12-21T05:54:14+09:00",
-     "url": "https://www.msn.com/ko-kr/news/other/kt-wiz-%EC%A2%8C%EC%99%84-%ED%88%AC%EC%88%98-%EB%B0%95%EC%84%B1%EC%9B%85-%EC%98%81%EC%9E%85-%EC%97%B0%EB%B4%89-4%EC%B2%9C%EB%A7%8C%EC%9B%90-%EA%B3%84%EC%95%BD/ar-AA2k11kE",
-     "provider": "bing_news"
-    },
-    {
      "title": "kt 배정대 두산행 사인 앤드 트레이드…김기연·천현재 영입",
      "source": "재경일보",
-     "published_at": "2026-12-21T05:21:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1183566",
-     "provider": "bing_news"
+     "published_at": "2026-12-21T18:21:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQSmpmakduWmNhMVZvRzBxWFJHTmhiUFBPM1JHb1ZlTEtPVE9yclZmVW9INW9KMlpHTlZJM3pwdEhwdF8zZUVNRmFGOA?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "[Official] 'Reasonably priced' 1.4 billion won for 3 years! FA center fielder Bae Jung-dae leaves KT for Doosan via sign-and-trade",
-     "source": "en.sportalkorea.com",
-     "published_at": "2026-12-21T05:15:00+09:00",
-     "url": "https://en.sportalkorea.com/news/articleView.html?idxno=56782",
-     "provider": "bing_news"
+     "title": "KT, 울산 좌완 박성웅도 합류...배정대 사인 & 트레이드 단행",
+     "source": "TSN KOREA",
+     "published_at": "2026-12-21T17:56:13+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMaTF1Wi0zQ3ZUNzl1Q0ZKNkZfRWtrNExualFQdG1Va3BaaFJSYldwTGdLWnR3T1c2ZnJYM2pkR2xNbDZxeDZrQjVtbW9yUE5iQ1Q2ZUVoRXJoM2dQYzh4YQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "두산 경기를 '끝내줬던' 배정대, 이제는 두산을 위해 '끝내줄까'",
+     "source": "일간스포츠",
+     "published_at": "2026-12-21T17:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52YUcyMzBTQWl6azlKeVdUZWxiMlFUYnFhTEc1cVlFTmJhZXBuelZycGswVU0yUjVabTVzaXVnUFc0SWNOdlQ5cTkwTHlZaEM4Q04yU251Wkt3VGc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "KT 위즈, 배정대와 FA 계약 후 트레이드 단행...두산 포수 김기연·외야수 천현재 영입",
+     "source": "중부일보",
+     "published_at": "2026-12-21T17:24:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6TWJBbWNDWnF6UFFGTDVxNHdLeVpsOTdsQVBCS0xnd2lheEJ2eHY4MXJ3aW9KUEp5Y3NMdHBvbVFWa3BVQzZJdGZaVTlaY18xdmhrdEFiRU9SUkJLSFlsaHNKVzZkZkVpY3UxMV9n?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "KT 위즈, 익산과 상생의 인연 이어간다…야구용품·성금 5000만원 기탁",
-     "source": "thepennews",
-     "published_at": "2026-12-21T04:20:00+09:00",
-     "url": "https://www.thepennews.net/news/article.html?no=49327",
-     "provider": "bing_news"
-    },
-    {
-     "title": "배정대, kt wiz 떠나 두산 베어스행…FA 사인 앤드 트레이드 완료",
-     "source": "톱스타뉴스 on MSN",
-     "published_at": "2026-12-21T03:58:09+09:00",
-     "url": "https://www.msn.com/ko-kr/sports/%EC%9D%BC%EB%B0%98/%EB%B0%B0%EC%A0%95%EB%8C%80-kt-wiz-%EB%96%A0%EB%82%98-%EB%91%90%EC%82%B0-%EB%B2%A0%EC%96%B4%EC%8A%A4%ED%96%89-fa-%EC%82%AC%EC%9D%B8-%EC%95%A4%EB%93%9C-%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%93%9C-%EC%99%84%EB%A3%8C/ar-AA2k0Jnh",
-     "provider": "bing_news"
+     "source": "더펜뉴스",
+     "published_at": "2026-12-21T17:20:37+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuUEdOQmFkMGVjZV9ISThTdk5QNzNLdG5jODQ5RUpqZEJrRXhXMEYxUm9vMmZfZ1g3djlSSTlDRWN2cmlrMHJrUnUwcUhnUzlLZXhIdWVrbmp2a21mZWg2d0VhWQ?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-21T17:00:00+09:00"
@@ -665,14 +632,14 @@
   {
    "rank": 8,
    "keyword": "신용카드",
-   "prev_rank": 5,
-   "rank_change": "▼3",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "2000+",
-   "heat_score": 79,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"취약계층에 ‘月 50만원’ 신용카드 나온다…6개월 후 한도 증액 가능\" — 동아일보 on MSN 등 12건이 함께 보도됐어요.",
+   "heat_score": 76,
+   "news_count": 59,
+   "news_new_1h": 2,
+   "news_provider": "Google News",
+   "summary": "\"넉 달 줄었던 카드론 다시 증가세…연말 자금 수요에 43조원 근접\" — 파이낸셜포스트 등 59건이 함께 보도됐어요.",
    "related_naver": [
     "신용카드연말정산",
     "20대신용카드",
@@ -687,15 +654,15 @@
      "from": "news"
     },
     {
-     "label": "취약계층에",
+     "label": "추진",
      "from": "news"
     },
     {
-     "label": "나온다",
+     "label": "확대",
      "from": "news"
     },
     {
-     "label": "소액카드",
+     "label": "서민금융",
      "from": "news"
     },
     {
@@ -717,39 +684,39 @@
    ],
    "articles": [
     {
-     "title": "취약계층에 ‘月 50만원’ 신용카드 나온다…6개월 후 한도 증액 가능",
-     "source": "동아일보 on MSN",
-     "published_at": "2026-12-21T08:14:00+09:00",
-     "url": "https://www.msn.com/ko-kr/money/other/%EC%B7%A8%EC%95%BD%EA%B3%84%EC%B8%B5%EC%97%90-%EC%9B%94-50%EB%A7%8C%EC%9B%90-%ED%95%9C%EB%8F%84-%EC%8B%A0%EC%9A%A9%EC%B9%B4%EB%93%9C-%EB%82%98%EC%98%A8%EB%8B%A4-%EC%A3%BC%EA%B1%B0%EB%B3%B5%EC%A7%80%EB%8F%84-%EC%97%B0%EA%B3%84/ar-AA2k2aGk",
-     "provider": "bing_news"
+     "title": "넉 달 줄었던 카드론 다시 증가세…연말 자금 수요에 43조원 근접",
+     "source": "파이낸셜포스트",
+     "published_at": "2026-12-21T18:43:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zU3dURDZwTFJCQkpKRVU5V2J5TFNmcGMySERDdFlpNjlTSUZVRDVqMlJCT21lMEp2UnhnVGI1ck9HMHdFT1UxVVZ4Rl9PN3R0a3NNQ1J0bU5IR25vb05rdFh4R1FnU1NaOTV3UXU0dWtNR2Vx?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "신용카드 못만드는 취약층에 ‘월 50만원 카드’ 발급해준다…‘모두의 AI’ 채무상담도 가능해져",
-     "source": "경향신문",
-     "published_at": "2026-12-21T03:02:00+09:00",
-     "url": "https://www.khan.co.kr/article/202612211602001",
-     "provider": "bing_news"
+     "title": "11월 카드 결제액 1년 새 4.5% 증가…증가분 59% ‘법인 구매전용카드’",
+     "source": "핀포인트뉴스",
+     "published_at": "2026-12-21T18:30:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MNnNkZHZjQy1nY01aSTVNelF1VjVFSHBYLUdjb1Q0WlYwR3JPSTlkSFA1Tk1TcDVUUV9hZF9HYVB2TTktZGFWNk9BRC1IYzhFMWxPU3hIMXZ4WXVxZGRWRGdYTUdkbTE1S2hUVHRUazVYdXPSAXdBVV95cUxNUWExdkVDS0lGWDRhRV9RVHJfTDcwbUFhUEJDNWxOY3FST1B0VEhRbmI4NklqOXdnZkF1NmVKaDYtMGlIQlI5T25Vd2UxYk5faWpvSFViaVBvNzUxekNjT0VReFltNFNtQ3ZEZ0E5VXZoZktMZ0dJNA?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "내년 ‘복합지원’ 전방위 확대…소액카드·무료보험 출시",
-     "source": "메트로신문",
-     "published_at": "2026-12-21T02:55:00+09:00",
-     "url": "https://www.metroseoul.co.kr/article/20261221500121",
-     "provider": "bing_news"
+     "title": "카드론 잔액 42조8천억원...연말 자금 수요에 두 달 연속 증가",
+     "source": "M이코노미뉴스",
+     "published_at": "2026-12-21T17:45:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GTFlXNnNvQ3lGTFo1UnI1dG1FRk50ekt4eVIwcnJOMUdDeUxxZlBwM2daU2tqMVFaUnlXcjhnNTFXNGpvc0ptZlpQZGZTaXRYREh1bXpyWkt1cmlOeER0OXBwS3B5b2M?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "햇살론카드마저 거절된 서민에 50만원 신용카드",
-     "source": "시대신문 on MSN",
-     "published_at": "2026-12-21T02:40:00+09:00",
-     "url": "https://www.msn.com/ko-kr/news/other/%ED%96%87%EC%82%B4%EB%A1%A0%EC%B9%B4%EB%93%9C%EB%A7%88%EC%A0%80-%EA%B1%B0%EC%A0%88%EB%90%9C-%EC%84%9C%EB%AF%BC%EC%97%90-50%EB%A7%8C%EC%9B%90-%EC%8B%A0%EC%9A%A9%EC%B9%B4%EB%93%9C/ar-AA2k01RU",
-     "provider": "bing_news"
+     "title": "다음 달로 미룬 카드값 7조2256억 원…리볼빙 잔액 8개월째 증가",
+     "source": "포커스타임즈",
+     "published_at": "2026-12-21T17:40:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tMkcxNGluNjJDd0JEbDBuWWVNOGFXTUhWTjBwNkhyNzdzNHVLREwzMlZRdzI4ZDBEb1F6WjJIeFVnUEE3RVdOTEZjcGJYeUdkTW1SZHdDUUQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "자본 47억 인니 법인에 510억 쏜 KB국민카드, 지분 93.77%",
-     "source": "creditnews",
-     "published_at": "2026-12-21T02:29:00+09:00",
-     "url": "https://www.creditnews.kr/news/articleView.html?idxno=34047",
-     "provider": "bing_news"
+     "title": "카드론 한 달 새 2000억 늘어…서민 금융부담 확대",
+     "source": "산경투데이",
+     "published_at": "2026-12-21T17:23:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jUVZaTmI0RkIta2x2dk5IWVNxTVFxYnhJd0I2Y1oyR1J5ME9NZmlmdEdhak84OWE5UlRvRENzLXFaV1I5Yy1JcTJSZ2JPRXNIZjhQMnlpY2d6MzR6TWJuLTVJS1FWNEZteFhEM1Q0MXbSAXRBVV95cUxNNlpWMlVFYjM1dkY2OTNrTnMxR0l0RVBwYnh3aXNDV1lZMjdpUUlRQmxKZU1NNTZUdmM1MzdOZTdxTDRiQ2twTVRieUxoQWh1OTlyX1U3TDFDZDJPakY3LWpuOUx4SW00TXJMdk9JZ3ZiSkVMXw?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-21T17:00:00+09:00"
@@ -757,14 +724,14 @@
   {
    "rank": 9,
    "keyword": "일산신도시",
-   "prev_rank": 6,
-   "rank_change": "▼3",
+   "prev_rank": 9,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 64,
-   "news_count": 12,
+   "heat_score": 58,
+   "news_count": 38,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"내년 1기 신도시 특별정비구역 9.9만가구…기존의 4.4배\" — 메트로신문 등 12건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"일산에만 3.1만가구…1.5만가구 받은 분당 “너무 적다” 불만\" — 서울경제 등 38건이 함께 보도됐어요.",
    "related_naver": [
     "일산 신도시 아파트",
     "일산 신도시 재개발",
@@ -777,19 +744,19 @@
    ],
    "related_topics": [
     {
-     "label": "1기",
-     "from": "news"
-    },
-    {
      "label": "지정",
      "from": "news"
     },
     {
-     "label": "확대",
+     "label": "특별정비구역",
      "from": "news"
     },
     {
-     "label": "특별정비구역",
+     "label": "백송마을",
+     "from": "news"
+    },
+    {
+     "label": "재건축",
      "from": "news"
     },
     {
@@ -811,39 +778,39 @@
    ],
    "articles": [
     {
-     "title": "내년 1기 신도시 특별정비구역 9.9만가구…기존의 4.4배",
-     "source": "메트로신문",
-     "published_at": "2026-12-21T08:48:00+09:00",
-     "url": "https://www.metroseoul.co.kr/article/20261221500807",
-     "provider": "bing_news"
+     "title": "일산에만 3.1만가구…1.5만가구 받은 분당 “너무 적다” 불만",
+     "source": "서울경제",
+     "published_at": "2026-12-21T17:51:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTV2NvN3M5LXlObFpsY2JOQkNtX0xxeW01VkVUc2tYb0wzT1NlZ3VKZ0VjVS0wTnVEWVVUY3h5dzlaZlJoeVRFLVJZQ3k2dzF1amfSAVNBVV95cUxPc0ZBTUhHcGozUDdEV08xMXR1Q214VUZlal9KVEF0OHhsc3UtUkNnNlpObEZzT0w1TmI0UDBUVmk5RjZiUXpqaVBwanpucGFUdTlhWQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "국토교통부, '27년 1기 신도시 특별정비구역 지정 가능물량 대폭 확대",
-     "source": "뉴스체인지",
-     "published_at": "2026-12-21T07:39:00+09:00",
-     "url": "https://www.newschange.co.kr/2214698",
-     "provider": "bing_news"
+     "title": "1기 신도시 정비 물량 9만9000가구로 확대…일산 3만여 가구 지정",
+     "source": "재경일보",
+     "published_at": "2026-12-21T17:50:42+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE82eGJPczdxbEdqakh1aHBtUEFncm1IYXhnckt1QmMyNjVYT2oxRkRpSkd2aVdRaHZXWHZuNC1URU1mSG5abm8tcGVrYw?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "1기 신도시 정비구역 지정 가능 물량 대폭 확대…9만9017가구",
-     "source": "건설타임즈",
-     "published_at": "2026-12-21T06:12:00+09:00",
-     "url": "https://www.constimes.co.kr/news/articleView.html?idxno=315788",
-     "provider": "bing_news"
+     "title": "1기 신도시 재정비 '탄력'…특별구역 9.9만가구",
+     "source": "한국경제",
+     "published_at": "2026-12-21T17:16:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0dV9tRERYUEZaMUl5LWJ5a2xPb3lVd3FwbF9UcGdkVGhDNG1CQ1QyeWNSYnpHeng4Vy1MaHQzRUlvRUx5eU82djhEdHgyWExZSHJJV09FLThxQQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "1기 신도시 정비구역 지정 물량 9.9만호…일산 3만호 넘어",
-     "source": "SBS Biz on MSN",
-     "published_at": "2026-12-21T06:00:00+09:00",
-     "url": "https://www.msn.com/ko-kr/news/other/1%EA%B8%B0-%EC%8B%A0%EB%8F%84%EC%8B%9C-%EC%A0%95%EB%B9%84%EA%B5%AC%EC%97%AD-%EC%A7%80%EC%A0%95-%EB%AC%BC%EB%9F%89-9-9%EB%A7%8C%ED%98%B8-%EC%9D%BC%EC%82%B0-3%EB%A7%8C%ED%98%B8-%EB%84%98%EC%96%B4/ar-AA2k1sUG",
-     "provider": "bing_news"
+     "title": "내년 1기 신도시 특별정비구역 9.9만호 지정 가능…계획 대비 4.4배 증가",
+     "source": "기계설비신문",
+     "published_at": "2026-12-21T17:00:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhWnp3ZXBSYzRPci1hMk9hVjYyREJGNm9rVnRJY0V1T01SOHQ3ajY3R1ZFYng2MmlXSm5iVzNoLUU3aXhJR3h5SWFWOG9SQWxqbHppQlcxdWNEZHR1alNDaTk4Q2NadFk3TVBiZQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "일산·분당·평촌·중동·산본 2027년 9만9017호 특별정비구역 확대",
-     "source": "한국사회복지저널",
-     "published_at": "2026-12-21T05:40:00+09:00",
-     "url": "https://www.ksw-news.com/news/articleView.html?idxno=3078781",
-     "provider": "bing_news"
+     "title": "1기 신도시 내년 재건축 10만호 육박..\"2029년 이주 주택 충분\"",
+     "source": "일간경기",
+     "published_at": "2026-12-21T16:51:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsQVlWVkttQUFVVGEtclRjZFBRVlhNeXc3SEhzY3MzYVI5TGNIOXVabFhqRGJwRjl6TnZsMXVVTzQ0akVWcHZuNU1mRnJUOHdWZVhCaVNza2hzUkJSSXhjM0NEU0RtUzlV?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-21T16:40:00+09:00"
@@ -851,14 +818,14 @@
   {
    "rank": 10,
    "keyword": "파주시",
-   "prev_rank": 7,
-   "rank_change": "▼3",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 61,
-   "news_count": 12,
+   "news_count": 100,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"파주시, 2027년 도시발전 전략 가동… 평화경제도시 도약에 속도\" — 브릿지경제 등 12건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"파주시 파평면, 두포1리 주민 성금 기탁으로 이웃사랑 실천\" — 파주에서신문 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "파주시청",
     "파주 신세계 아울렛",
@@ -875,23 +842,23 @@
      "from": "news"
     },
     {
+     "label": "모집",
+     "from": "news"
+    },
+    {
      "label": "평화경제도시",
      "from": "news"
     },
     {
-     "label": "도시발전",
+     "label": "시민통합위원회",
      "from": "news"
-    },
-    {
-     "label": "전략",
-     "from": "news"
-    },
-    {
-     "label": "파주시청",
-     "from": "suggest"
     },
     {
      "label": "파주시 날씨",
+     "from": "suggest"
+    },
+    {
+     "label": "파주시청",
      "from": "suggest"
     },
     {
@@ -905,39 +872,39 @@
    ],
    "articles": [
     {
-     "title": "파주시, 2027년 도시발전 전략 가동… 평화경제도시 도약에 속도",
-     "source": "브릿지경제",
-     "published_at": "2026-12-21T10:57:00+09:00",
-     "url": "https://www.viva100.com/article/20261221500734",
-     "provider": "bing_news"
+     "title": "파주시 파평면, 두포1리 주민 성금 기탁으로 이웃사랑 실천",
+     "source": "파주에서신문",
+     "published_at": "2026-12-21T18:06:12+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BOC1USXhra0JEMERZcTc3VFJtSzUxbkZCM0RBZmpia3VfZHo0bU83NkJ4TFVmYWI2dzZkTG1vZ2hIY2d5ZW9yaFc4VGdNNlpFbXAzaXRxeEVXSGVHZG1MbUV3UDl5dmc?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "파주시, 2027년 도시개발 청사진 공개…GTX 역세권 및 공공시설 확충 예고",
-     "source": "메트로신문",
-     "published_at": "2026-12-21T10:57:00+09:00",
-     "url": "https://www.metroseoul.co.kr/article/20261221500361",
-     "provider": "bing_news"
+     "title": "[인터뷰] 옥승철 파주시의원 \"교육을 위해 이사 오는 도시로\"",
+     "source": "교육플러스",
+     "published_at": "2026-12-21T17:51:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vOXg0UUNKcXpqa1JhbV9LUWpKR1dLYlEyUHlnbWZKQkFCTVp3ZVNXNTFQWjRxWHY2LVpIMUVGMUVuQ3k5bXkwS21SNGxCTGxpVjBmZEcwQjk2dXQ1TkFDMGFkOHdvdzg?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "접경지역 한계 넘어 평화경제도시로… 파주시 성장 전략",
-     "source": "경인일보",
-     "published_at": "2026-12-21T10:41:00+09:00",
-     "url": "https://www.kyeongin.com/article/1777198",
-     "provider": "bing_news"
+     "title": "파주시의회, 제268회 제2차 정례회 폐회 - 2027년 파주시 예산 2조 2,497억 원 규모 최종 확정",
+     "source": "파주에서신문",
+     "published_at": "2026-12-21T17:21:37+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5adXBqdkpCeTJBZVBCallZX21wTElTTTJ6ZjJNVDlwejlEUk1JZDlydHBsUW9uQTVZY0ZYUVJkUkV2S1JzQzN0Q0FGTUptX0Y0RXlsWjBhdmtQZHNtci1QSGdQNHRqT3c?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "파주시, 내년 1조9000억 평화경제특구·종합병원 본궤도…“접경지 한계 넘는다”",
-     "source": "아시아경제",
-     "published_at": "2026-12-21T09:56:00+09:00",
-     "url": "https://www.asiae.co.kr/article/2026122108550551553",
-     "provider": "bing_news"
+     "title": "경기도, 파주 지방도 360호선 단절 구간 착공… 1,555억 원 투입",
+     "source": "로이슈",
+     "published_at": "2026-12-21T17:11:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAwcjZKNGdDY01LZk81c0NxZG9PT0IwX28tWkpOUVJLR2tGNkV1TlJzZlc5NGRaRDJCTjJBdzZzYXROenFVVVdRTV9IekVYOVVvQUwzZTZOeDJCamZIZXFwV3pDc0ZjYWh5bFc3dmtMV1duTEM0ZmJNcDF3?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "\"DMZ의 역사와 예술을 하나로\" 파주시, 문화예술 협력망 구축",
-     "source": "위키트리",
-     "published_at": "2026-12-21T09:49:00+09:00",
-     "url": "https://www.wikitree.co.kr/articles/1184913",
-     "provider": "bing_news"
+     "title": "파주시청소년재단 금촌청소년문화의집, 청소년 생태체험 ‘파주수피아’ 성황리 마쳐",
+     "source": "파주에서신문",
+     "published_at": "2026-12-21T16:44:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WREt2RVZDc0xpRHdQdkFUbVBDVjBRUW54SDVlZXoxMnpoZmhwZ2FIZjAzdG5xSEZlYmZhM2JVOGZfT3V4S1dTS3pzaWVOdHNIN2ZPTWZ2QW9wRHZpZm9KUkpGeUZsdU0?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-21T16:30:00+09:00"
@@ -1099,20 +1066,28 @@
   },
   {
    "rank": 10,
-   "keyword": "수사",
-   "heat_score": 78,
-   "peak_heat": 80,
+   "keyword": "파주시",
+   "heat_score": 79,
+   "peak_heat": 88,
    "appearances": 7,
    "best_rank": 2,
-   "total_heat": 498.0,
-   "news_count": 99,
+   "total_heat": 505.0,
+   "news_count": 100,
    "traffic": "200+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-21T17:25:24+09:00",
-   "last_seen": "2026-12-21T18:40:24+09:00",
-   "in_realtime": false
+   "summary": "\"파주시 파평면, 두포1리 주민 성금 기탁으로 이웃사랑 실천\" — 파주에서신문 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "파주시청",
+    "파주 신세계 아울렛",
+    "파주시 날씨"
+   ],
+   "related_topics": [
+    "2027년",
+    "모집",
+    "평화경제도시"
+   ],
+   "first_seen": "2026-12-21T17:55:22+09:00",
+   "last_seen": "2026-12-21T19:10:27+09:00",
+   "in_realtime": true
   }
  ],
  "yesterday": {
