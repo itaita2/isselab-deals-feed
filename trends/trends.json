@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-22",
- "updated_at": "2026-12-22T06:25:22+09:00",
- "updated_at_unix": 1797888322,
+ "updated_at": "2026-12-22T06:40:23+09:00",
+ "updated_at_unix": 1797889223,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,31 +22,31 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 9,
-   "total": 300,
+   "ok": 10,
+   "total": 308,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 1,
-   "total": 1,
-   "http": 200
+   "ok": 0,
+   "total": 0,
+   "http": null
   },
   "news_provider_last": "google_news",
-  "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-22T06:25:22+09:00"
+  "news_provider": "Google News",
+  "fetched_at": "2026-12-22T06:40:23+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "서장훈",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 84,
-   "news_count": 50,
+   "heat_score": 81,
+   "news_count": 51,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"‘나는 솔로’ 돌싱男, 13살 연하 여친 사로잡은 비결은? (물어보살) [TV…\" — 티브이데일리 등 50건이 함께 보도됐어요.",
+   "summary": "\"‘나는 솔로’ 돌싱男, 13살 연하 여친 사로잡은 비결은? (물어보살) [TV…\" — 티브이데일리 등 51건이 함께 보도됐어요.",
    "related_naver": [
     "서장훈 와이프",
     "서장훈 나무위키",
@@ -133,10 +133,10 @@
   {
    "rank": 2,
    "keyword": "chelsea vs aston villa",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 79,
+   "heat_score": 75,
    "news_count": 17,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -218,10 +218,10 @@
   {
    "rank": 3,
    "keyword": "경마장",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 80,
+   "heat_score": 76,
    "news_count": 33,
    "news_new_1h": 1,
    "news_provider": "Google News",
@@ -312,14 +312,14 @@
   {
    "rank": 4,
    "keyword": "유재석",
-   "prev_rank": 1,
-   "rank_change": "▼3",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 84,
+   "heat_score": 80,
    "news_count": 93,
-   "news_new_1h": 1,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"[단독] \"간다잉\" 허경환, 결혼·2세 고백 후 유재석 만난다..첫 행보는 2…\" — 스타뉴스 등 93건이 함께 보도됐어요.",
+   "summary": "\"유재석, 폐업 위기 반찬가게에 매주 50만원어치 주문\" — 재경일보 등 93건이 함께 보도됐어요.",
    "related_naver": [
     "유재석 나무위키",
     "유재석 프로그램",
@@ -340,11 +340,11 @@
      "from": "news"
     },
     {
-     "label": "틈만나면",
+     "label": "매주",
      "from": "news"
     },
     {
-     "label": "매주",
+     "label": "틈만나면",
      "from": "news"
     },
     {
@@ -365,6 +365,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "유재석, 폐업 위기 반찬가게에 매주 50만원어치 주문",
+     "source": "재경일보",
+     "published_at": "2026-12-22T06:18:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zY3JMbFlUVVF4eEJteHJvYUtQbDBIUnA4SDR0QlhzTGJBYUV5RFFXNlJROTZ3ME5fX051MWFpV3hoNG42bmdPcnRfNA?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "[단독] \"간다잉\" 허경환, 결혼·2세 고백 후 유재석 만난다..첫 행보는 24일 '놀뭐' [종합]",
      "source": "스타뉴스",
@@ -392,13 +399,6 @@
      "published_at": "2026-12-21T22:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWaHNsTlZudm9qUFVMQ1lfTGJ3R0loRkF5bUJNeWJtcjNLOXZpQktGdkh6c0hJRXRoWHhxa2tPcTZ3VnVnMTdLeE5QdU1qSWVBZ3dwaG9B?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "유재석, 인성 다 들켰다…’폐업 위기’ 반찬가게서 매주 ’50만 원’ 플렉스→반찬은 ‘후배들’ 나눠줘",
-     "source": "mhnse.com",
-     "published_at": "2026-12-21T21:34:57+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YOXVBUmJ0RVRaTjhtMGdDMTctQzM4cGRqM2szY0pRNXh5dTQxZ3phTzBPQzJpb2Zhak5qZW5VamhfcG1ScTNlQk5lYnhfTzEzOURLNGVLVm9tLURWRllvS1hyRQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-22T04:40:00+09:00"
@@ -406,14 +406,14 @@
   {
    "rank": 5,
    "keyword": "레알 마드리드 cf",
-   "prev_rank": 2,
-   "rank_change": "▼3",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "1000+",
-   "heat_score": 70,
-   "news_count": 10,
+   "heat_score": 66,
+   "news_count": 9,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"“정말 어려운 결정, 마음이 아프다”… ‘2경기 연속골’ 비니시우스 벤치에 앉…\" — 베스트일레븐 등 10건이 함께 보도됐어요.",
+   "summary": "\"“정말 어려운 결정, 마음이 아프다”… ‘2경기 연속골’ 비니시우스 벤치에 앉…\" — 베스트일레븐 등 9건이 함께 보도됐어요.",
    "related_naver": [
     "레알 마드리드 CF",
     "레알마드리드 cf fc 차이",
@@ -495,14 +495,14 @@
   {
    "rank": 6,
    "keyword": "opus 5.6",
-   "prev_rank": 3,
-   "rank_change": "▼3",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 62,
-   "news_count": 16,
+   "heat_score": 59,
+   "news_count": 17,
    "news_new_1h": 12,
    "news_provider": "Google News",
-   "summary": "\"앤스로픽, 보안·안전장치 강화한 '클로드 5.6' 모델 출시\" — 뉴스핌 등 16건이 함께 보도됐어요.",
+   "summary": "\"AI '안전장치 논쟁' 속에 오픈AI·앤스로픽 신모델 일제히 공개\" — 파이낸셜뉴스 등 17건이 함께 보도됐어요.",
    "related_naver": [
     "opus 5.6 출시일",
     "opus 5.6 확인방법",
@@ -544,6 +544,13 @@
    ],
    "articles": [
     {
+     "title": "AI '안전장치 논쟁' 속에 오픈AI·앤스로픽 신모델 일제히 공개",
+     "source": "파이낸셜뉴스",
+     "published_at": "2026-12-22T06:23:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKcWUtZGVLd1ZkbEotNVhNcUVtZ0tJMzhlRmljTUM0WlhibEQ4cmpjRkxOaS1iT0k3TTFiTVFWSXY2Z0xFcnFPbEZmWWxUaTUyelk1TldVVWxxZw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "앤스로픽, 보안·안전장치 강화한 '클로드 5.6' 모델 출시",
      "source": "뉴스핌",
      "published_at": "2026-12-22T06:10:00+09:00",
@@ -570,13 +577,6 @@
      "published_at": "2026-12-22T05:58:20+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EXzZhdDhyTUdvOUNEVHpVTGpHU25CSnRPbWJ6ZHRZZmRmeHhhc212ZDBZbXVwaTRteWhSdnVDQVBoR29makUyaFEzbE9jaG5yVlZUYW1vRHRvY3ZIUkkzQUI5TlI?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "앤트로픽, '오퍼스·소네트 5.6' 출시...성능 높이고 가격은 그대로",
-     "source": "AI타임스",
-     "published_at": "2026-12-22T05:56:20+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXaFJCSExsUS10NnlHLXRCT0FjMndEbzdGcUFVTnpFR3daYlNSb1JzVTVNUmpiZmxWR251SEtiOWhSZnhHcXU2SjUzRkpSa3dWeUtxMlE5SGZ4c3NxYVFDaHdXN1ZlWTdPLVE?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-22T04:20:00+09:00"
@@ -584,16 +584,24 @@
   {
    "rank": 7,
    "keyword": "첼시 대 애스턴 빌라",
-   "prev_rank": 4,
-   "rank_change": "▼3",
-   "traffic": "2000+",
-   "heat_score": 57,
-   "news_count": 1,
+   "prev_rank": 7,
+   "rank_change": "-",
+   "traffic": "5000+",
+   "heat_score": 65,
+   "news_count": 6,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"프리미어리그 애스턴 빌라, 첼시 상대 전반 2-0 리드\" — bntnews 보도로 순위에 올랐어요.",
+   "news_provider": "Google News",
+   "summary": "\"프리미어리그: 라비아: 높은 기대치 때문에 동료들이 비판받아, 첼시 우승 확신\" — 懂球帝 등 6건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
+    {
+     "label": "아스톤",
+     "from": "news"
+    },
+    {
+     "label": "예측",
+     "from": "news"
+    },
     {
      "label": "첼시 대 애스턴 빌라 경기 티켓",
      "from": "suggest"
@@ -621,11 +629,39 @@
    ],
    "articles": [
     {
-     "title": "프리미어리그 애스턴 빌라, 첼시 상대 전반 2-0 리드",
-     "source": "bntnews",
-     "published_at": "2026-12-21T17:05:00+09:00",
-     "url": "https://www.bntnews.co.kr/article/view/bnt202612220010",
-     "provider": "bing_news"
+     "title": "프리미어리그: 라비아: 높은 기대치 때문에 동료들이 비판받아, 첼시 우승 확신",
+     "source": "懂球帝",
+     "published_at": "2026-12-21T17:19:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80UmF6WVprTUF5U0lTbUFXMWJRekw3UGFRVnFNR0ZBWEZBcnJNWjZIRkFacW9zZVk4SlhLVVBXQ08tVldNTHpHZ1hMSmRaOXlTaWsyMG5FWQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "경기 프리뷰: 첼시 vs 아스톤 빌라, 12월 22일 새벽 3시: 공격 축구의 향연.",
+     "source": "Vietnam.vn",
+     "published_at": "2026-12-21T10:55:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQXNGVWtYMXFEeUZWRnQtWUVPZ190c0R6SEdhTDNWRGYzcGgxZXkydjNGTThhS2NzZnFYVzdJUW9MOV9SeEl6dHF2dnEtN2dvOGU3bGk2S0MyeVNGN2RXVjVMVVIwSnFadzVrWm5RNnB0eERUQU5QWGdxRXQ1NnNCRGdXbXlYc3k1QnAxR0ppd3haUnRzenZmR2szSmlvMEF2dU93?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "첼시 vs 아스톤 빌라 예측: 골 잔치",
+     "source": "Vietnam.vn",
+     "published_at": "2026-12-21T10:31:47+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOXp6T2RpcGF2cS1kSXExbTNOeDg5LXFYeWpLSkVodVhtZ3BDSnFYbGZSeVcyTzdTR0dvTVlyNHZtQ29Nbi0zY3FaQWNtZGc2QUlOZU1nYVJqaWd2bjJRdl94NFRvQTlPSE9kWTh5RWtZbE8xZnZZLXN2Ykw5eFdkZmh4cHZUX0pESmc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "첼시 대 아스톤 빌라 프리미어 리그 축구 예측",
+     "source": "Laodong.vn",
+     "published_at": "2026-12-21T10:30:35+09:00",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQekxsY2E5aF9rQ3N6UUZoZllkeVI4YlV1M25qMGo5RHRXSmNkQnpSbXAyTXhJeHlyNHgxWVI0cVl4VjhKdm1kamVPSllzX0F2NVk4WDR1dFA0eFVkLUdpdV9Zbm9GU3Y1WGE1blRvVUxzSGFCZ1RpbWUzRE5yMjBhOFlmcnVPdXFuRWd0Y3R5d25vdE5Pa0NXQ2ZTV1M5M3NobWcyRg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "Nicolas Jackson, 친정 첼시 상대 복귀…João Pedro·Emmanuel Emegha 동반 결장 가능성",
+     "source": "懂球帝",
+     "published_at": "2026-12-20T18:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sWmZLeUc4cG5FcldHc2RCNE52RklJYXV3T0ZISnRnSkhkUnpWb1BJY0VwT2ZNdFBnMzFJckxoZG9GTmpSZHNiUDJqT0hYYWc?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-22T04:10:00+09:00"
@@ -633,10 +669,10 @@
   {
    "rank": 8,
    "keyword": "억만장자",
-   "prev_rank": 5,
-   "rank_change": "▼3",
-   "traffic": "200+",
-   "heat_score": 58,
+   "prev_rank": 8,
+   "rank_change": "-",
+   "traffic": "500+",
+   "heat_score": 59,
    "news_count": 22,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -727,14 +763,14 @@
   {
    "rank": 9,
    "keyword": "광화문 마켓",
-   "prev_rank": 6,
-   "rank_change": "▼3",
+   "prev_rank": 9,
+   "rank_change": "-",
    "traffic": "100+",
-   "heat_score": 55,
-   "news_count": 39,
+   "heat_score": 52,
+   "news_count": 40,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"[거기 가봤어] 연말 분위기 사라진 줄 알았다, 광화문에 가기 전까지는…\" — 비즈한국 등 39건이 함께 보도됐어요.",
+   "summary": "\"[거기 가봤어] 연말 분위기 사라진 줄 알았다, 광화문에 가기 전까지는…\" — 비즈한국 등 40건이 함께 보도됐어요.",
    "related_naver": [
     "광화문 마켓 2026",
     "크리스마스 광화문 마켓",
@@ -821,10 +857,10 @@
   {
    "rank": 10,
    "keyword": "대진연",
-   "prev_rank": 7,
-   "rank_change": "▼3",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 56,
+   "heat_score": 52,
    "news_count": 20,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -984,29 +1020,12 @@
   },
   {
    "rank": 5,
-   "keyword": "대한민국",
-   "heat_score": 77,
-   "peak_heat": 94,
-   "appearances": 19,
-   "best_rank": 1,
-   "total_heat": 1585.0,
-   "news_count": 100,
-   "traffic": "500+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-22T00:40:25+09:00",
-   "last_seen": "2026-12-22T06:10:24+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 6,
    "keyword": "대진연",
-   "heat_score": 77,
+   "heat_score": 79,
    "peak_heat": 85,
-   "appearances": 20,
+   "appearances": 21,
    "best_rank": 1,
-   "total_heat": 1566.0,
+   "total_heat": 1618.0,
    "news_count": 20,
    "traffic": "500+",
    "summary": "\"공언련 \"MBC뉴스, 대진연은 일반 학생으로 일반 학생은 극우로 소개\"\" — 프리진뉴스 등 20건이 함께 보도됐어요.",
@@ -1021,8 +1040,25 @@
     "탄핵"
    ],
    "first_seen": "2026-12-22T01:55:23+09:00",
-   "last_seen": "2026-12-22T06:25:22+09:00",
+   "last_seen": "2026-12-22T06:40:23+09:00",
    "in_realtime": true
+  },
+  {
+   "rank": 6,
+   "keyword": "대한민국",
+   "heat_score": 77,
+   "peak_heat": 94,
+   "appearances": 19,
+   "best_rank": 1,
+   "total_heat": 1585.0,
+   "news_count": 100,
+   "traffic": "500+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-22T00:40:25+09:00",
+   "last_seen": "2026-12-22T06:10:24+09:00",
+   "in_realtime": false
   },
   {
    "rank": 7,
@@ -1099,5 +1135,5 @@
   "news_count": 61,
   "at": "2026-12-21T23:55:24+09:00"
  },
- "daily_runs": 27
+ "daily_runs": 28
 }
