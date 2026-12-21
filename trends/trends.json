@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-21",
- "updated_at": "2026-12-21T20:25:24+09:00",
- "updated_at_unix": 1797852324,
+ "updated_at": "2026-12-21T20:40:23+09:00",
+ "updated_at_unix": 1797853223,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 483,
+   "total": 474,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,20 +33,105 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-21T20:25:24+09:00"
+  "fetched_at": "2026-12-21T20:40:23+09:00"
  },
  "realtime": [
   {
    "rank": 1,
+   "keyword": "대구 도시철도 1호선",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 67,
+   "news_count": 10,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"2027년도 영천·청도 국비 1426억원 규모 확정\" — 경상투데이 등 10건이 함께 보도됐어요.",
+   "related_naver": [
+    "대구 도시철도 1호선 연장",
+    "대구 도시철도 1호선 영천연장",
+    "대구 도시철도 1호선 시간"
+   ],
+   "related_topics": [
+    {
+     "label": "영천",
+     "from": "news"
+    },
+    {
+     "label": "대구도시철도",
+     "from": "news"
+    },
+    {
+     "label": "연장",
+     "from": "news"
+    },
+    {
+     "label": "영천시의회",
+     "from": "news"
+    },
+    {
+     "label": "대구 도시철도 1호선 노선도",
+     "from": "suggest"
+    },
+    {
+     "label": "대구 도시철도 1호선 연장",
+     "from": "suggest"
+    },
+    {
+     "label": "대구 도시철도 1호선 시간표",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "2027년도 영천·청도 국비 1426억원 규모 확정",
+     "source": "경상투데이",
+     "published_at": "2026-12-21T19:37:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtQXZMbldHaEVKYjJkVVI1LVl3Q1BvTlJFc0tiYy12Nmh6Q3J4QWNhLXJSd2F1OFpnLTRKa0ZtdThISGYxNFJWZmRJTF93bDQxQWFiVzhwWm9jSVJvT1VpRFNBZDE5MGM?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "대구 도시철도 무료자전거 41개 역…공공데이터로 확인",
+     "source": "비건뉴스",
+     "published_at": "2026-12-21T18:14:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HTFFlVlAtSXN3UkNETVpwUkJzd0pLM2VpTnpJNmdhcG9uRzdxX0FCaTI1Y1BXa2prVDNiUjk3MTBjVXhpQlBDRThGaTYzSms4ODNnUGNWN284b3Fkam9KZ0tWbzZrQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "R]대구 도시철도 1호선, 경북 영천 도심까지 연장?..1,2호선 서쪽 연장은?",
+     "source": "안동MBC",
+     "published_at": "2026-12-21T08:09:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjRGxrNFF1bW4xcnJPS0hpME9CQ1RqalV0UGVfcGF4SXliWFZyWldUVGhKRTdyRDAzNjBmWFE4WDJRXzV4QUdPRm9WeHl2SHFJQkF2VkxpX0ZyUDlSSjJ0d2FUdW1WNmti?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "대구도시철도 1호선 영천(금호) 연장 노선, ‘남측 선형 조정’으로 해법 실마리",
+     "source": "영남일보",
+     "published_at": "2026-12-20T21:06:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yUHA0T0NCc2tUSXVmeFJvbDNObmplV2d5M0xOV0Y5bHZ5ckpzVFgwNUlFTmw4WTI2endyT3M2bjhqVmJvWkdiblVQQ2RUakZPTjliNEZMMlY1VWJXaEtVWmhuam9rdDE0c3BB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "주민 반발에 다시 그린 도시철도 1호선 영천 연장안…이번에는 동의 얻을까",
+     "source": "대구일보",
+     "published_at": "2026-12-20T16:03:27+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCSC0zSnZ5cnpPeXZqZzJnLUtiV3FoVnFONkx1N05iY0ZuMTFfNGdjTjNfME5HdmhyaUxMXzA1Rl9jeVhTTDBVSk9zeUZWYUxoUW9zNThyS2w2V2JrQXdTWkNHNk9Hc0Q3?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-21T19:30:00+09:00"
+  },
+  {
+   "rank": 2,
    "keyword": "한국",
    "prev_rank": 1,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 85,
+   "heat_score": 82,
    "news_count": 100,
-   "news_new_1h": 7,
+   "news_new_1h": 9,
    "news_provider": "Google News",
-   "summary": "\"양천구, ‘대한민국 도시·주거 컨퍼런스’서 목동 재건축 혁신 사례 소개…100…\" — 더코리아 등 100건이 함께 보도됐어요.",
+   "summary": "\"한국소비자원, AI 윤리 준수기관 확인마크 획득\" — 경찰뉴스24 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "한국장학재단",
     "한국금거래소",
@@ -63,7 +148,7 @@
      "from": "news"
     },
     {
-     "label": "개최",
+     "label": "AI",
      "from": "news"
     },
     {
@@ -71,7 +156,7 @@
      "from": "news"
     },
     {
-     "label": "AI",
+     "label": "개최",
      "from": "news"
     },
     {
@@ -93,10 +178,31 @@
    ],
    "articles": [
     {
+     "title": "한국소비자원, AI 윤리 준수기관 확인마크 획득",
+     "source": "경찰뉴스24",
+     "published_at": "2026-12-21T20:34:42+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11THBkbDNpRjRJVVU1QnJ0SU1hVVYyM2UtdGduUWlwSlY1QTRTa21NNmR1UEZwS1lyOXZEMmxRZnpTOXpCczJmc1FTUmRNSDdCZmlQZTZVa2hkb1lELU9RazIzMU95SW5jaWZZNllTanQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "신진서, 안성준 잡고 세계 기선전 8강 진출…한국 2연패 청신호",
+     "source": "뉴시스",
+     "published_at": "2026-12-21T20:31:53+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NWmpwcEpyb2dlc2tza3ctVVI2Nm5aMnNXUmN6anlnejI0Y2djb2xJVno3U3otUW1fY185SXA4NWxTR3k4bXUycTc4c24yakFqOW5nNFlINWhZem5ZWGdmaNIBeEFVX3lxTE14b0FjWmd0VnUwajBjSFZKQUVMdkhURkRzNDlVZS1VdXZWcVhnaFhyOVZTS2FaS1hwVXFUamRGaUVPTHRfeHBrOUR0RzlXcV9VcjA2Z3ItMG9hX2o2SVZhNWt5SkdWU2Fka0VWQVNMWW0tMDhBMW40UA?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "양천구, ‘대한민국 도시·주거 컨퍼런스’서 목동 재건축 혁신 사례 소개…100년 미래도시 비전 제시",
      "source": "더코리아",
      "published_at": "2026-12-21T20:19:20+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5vMldQTUk1X3VWVkowWXZLVFVPNVlYYjY5X1dvQ2RRcmlLLUtCbEltVzF5VFVoNTdST3kxQURvRktKTU93NGhBNFJZRQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "아산시시설관리공단, 18일 한국공공ESG학회 주관 공공ESG 대상 수상",
+     "source": "충청뉴스",
+     "published_at": "2026-12-21T20:16:17+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DdmgzS0E5X0oxbTVrYV8zNE9mQVU4YTBiSUhEY1RaYVd1WG9kTkljb2ZaMVByMDBJdHYyMzZFVlNpLXczTHhWWUxQVVVacXJnbzFpZXJHa1FKb1hjWWhiN3V5V2R6QVpxWFNMMA?oc=5",
      "provider": "google_news"
     },
     {
@@ -105,42 +211,21 @@
      "published_at": "2026-12-21T20:16:16+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yWThjYU0yZlFJdGtydVFiZHhOQl9RdklvZllWaXIxa2tQZUZrbWNrcEpYYmZKZWVvTkQ3LUJxR09NeHdUTTJrOUl5eHJwd0VPUmtLRUg3TzhwcVBya0lVbjYyY3o?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "한전, 「한국행정학회 공공기관 혁신성과 경진대회」최우수상 수상 > 뉴스",
-     "source": "더코리아",
-     "published_at": "2026-12-21T19:47:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1RWTYxZEtfNFlOV0pnMExwd1hUczNWakVUa2FvTUpSbHdjZ0I3djV1bXhDdXVKVlhuQ0tXcVlNdkE3U3A4bkRMc2RJOA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "와이와이소프트, ‘한국사회보장정보원장’ 표창 수상",
-     "source": "콜드체인뉴스",
-     "published_at": "2026-12-21T19:41:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10ZWYyTWRqNXJ6RTY2djZpZ1NRRFYxa0xJb0ktX2FFZDl4Q3FOcXR6NjdtTlV3Y0VSRUFJU2pGSTVabkdvbWJONmJLc1FzZl9IbUlBV3J6cDlkVkZQZ0tILTd1UTlUQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "훈련기에서 군함까지! 대한민국과 페루가 함께 만든 14년의 성과 - 영상 | 멀티미디어",
-     "source": "대한민국 정책브리핑",
-     "published_at": "2026-12-21T19:41:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNFR4Z3RZcVJJWGxZUjFyUjVpenhCNUZhc1BBTjR5dTNLUXNOc09zUHhYbWRTdTg3R0E2ejNHb0cwMnRrNXBDNUxVaE5iZ25iYmhuRzI3V0NteGgyMXZhSklJMjVGc1NnLTgxQWUxT2prTTNvbDdGY2RTazUzQVJJajJoaThpZGl5WVE?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-21T18:50:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "부산 kcc 대 창원 lg",
    "prev_rank": 2,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 77,
-   "news_count": 14,
+   "heat_score": 74,
+   "news_count": 13,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"이정현 3만4237표 올스타 중간 1위…유기상 2위\" — 재경일보 등 14건이 함께 보도됐어요.",
+   "summary": "\"이정현 3만4237표 올스타 중간 1위…유기상 2위\" — 재경일보 등 13건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -216,12 +301,12 @@
    "pub_at": "2026-12-21T18:40:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "사형수",
    "prev_rank": 3,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 70,
+   "heat_score": 67,
    "news_count": 13,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -310,100 +395,6 @@
    "pub_at": "2026-12-21T18:40:00+09:00"
   },
   {
-   "rank": 4,
-   "keyword": "국가장학금",
-   "prev_rank": 4,
-   "rank_change": "-",
-   "traffic": "200+",
-   "heat_score": 67,
-   "news_count": 26,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"소득 10구간이면 국가장학금을 전혀 받지 못하나요?\" — 베이비뉴스 등 26건이 함께 보도됐어요.",
-   "related_naver": [
-    "2027 국가장학금",
-    "국가장학금 신청",
-    "국가장학금 소득분위",
-    "국가장학금 신청기간",
-    "국가장학금 기준",
-    "2027 국가장학금 신청",
-    "국가장학금 신청방법",
-    "국가장학금 지급일"
-   ],
-   "related_topics": [
-    {
-     "label": "신청",
-     "from": "news"
-    },
-    {
-     "label": "1차",
-     "from": "news"
-    },
-    {
-     "label": "마감",
-     "from": "news"
-    },
-    {
-     "label": "1월",
-     "from": "news"
-    },
-    {
-     "label": "국가장학금 신청",
-     "from": "suggest"
-    },
-    {
-     "label": "국가장학금 신청기간",
-     "from": "suggest"
-    },
-    {
-     "label": "국가장학금 기준",
-     "from": "suggest"
-    },
-    {
-     "label": "국가장학금 소득분위",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "소득 10구간이면 국가장학금을 전혀 받지 못하나요?",
-     "source": "베이비뉴스",
-     "published_at": "2026-12-20T21:52:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ZMGhINWxxVW9KNmsxSTEzR2YyeHlyWE0tbU5iUDZ3Y19DRHUxSUdfZTYzaFFLbnlSeHNvRThvdnZtR3NrdTV0dVZ3?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "국가장학금 Ⅰ유형은 구간별로 얼마나 지원하나요?",
-     "source": "베이비뉴스",
-     "published_at": "2026-12-20T21:43:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8yNktJWVNGTy1KUk5oNENJdnBrWW9VSVdoY0EwSUhkN2o5WFp1NDBnb2NISVp3SllnV3dzZERaN2dEaUplaXpJbTZR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "맞벌이라 소득이 높으면 국가장학금은 어떻게 되나요?",
-     "source": "베이비뉴스",
-     "published_at": "2026-12-20T21:43:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1MdlFvV3NYNUhIMHRFV09YVG92M0g2UHdrYkdzVHFoMzRWZ2JhWVJiS1FZV3c2MFJpYXVlYWt3cUZPRHJLNjZxSGZB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[한입신문 장학브리핑] 12월 넷째 주 ④ 국가장학금과 국가근로 1차 신청 1월 7일 마감.. 취업 후 상환 학자금대출 채무자신고 12월 31일까지",
-     "source": "한입신문",
-     "published_at": "2026-12-20T20:54:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xbzlFVzcwX1NLWGozYTFBd0VCZ2NqWEU0Rnlfek42V29ZOUdzT2FpUzY5RnRaT1RGbFB4MG9rQkswcGNWN1p2SUg0RW5wendyQ0FRWjVHaGZEbDRDZHRSeks2amxaTWMtRVE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "국가장학금 1차 신청 1월 7일 오후 6시 마감…지원구간 10개에서 5개로 바뀌었다",
-     "source": "CBC뉴스",
-     "published_at": "2026-12-19T15:03:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qc3hKcW80clduTEN1eG12emlUdVgyOUh0ekxkX2pvcWlLLUNDem94anpwbENsME5ZV2FmejJGWEN0RDJneGt4amh0ZDNQYkU1RFl4eTYtYV92V1pQZkdzaXVuVWQtVGFq?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-21T18:40:00+09:00"
-  },
-  {
    "rank": 5,
    "keyword": "앤트로픽",
    "prev_rank": 5,
@@ -446,11 +437,11 @@
      "from": "suggest"
     },
     {
-     "label": "앤트로픽 상장일",
+     "label": "앤트로픽 상장",
      "from": "suggest"
     },
     {
-     "label": "앤트로픽 상장",
+     "label": "앤트로픽 상장일",
      "from": "suggest"
     },
     {
@@ -503,11 +494,11 @@
    "prev_rank": 6,
    "rank_change": "-",
    "traffic": "2000+",
-   "heat_score": 77,
-   "news_count": 60,
-   "news_new_1h": 0,
+   "heat_score": 78,
+   "news_count": 61,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"사법부 천대엽 대법원장 권한대행 체제 전환\" — 재경일보 등 60건이 함께 보도됐어요.",
+   "summary": "\"천대엽 권한대행 “대법 전원합의체 심리와 법관 정기인사는 진행…법원장 인사는…\" — 뉴스데일리 등 61건이 함께 보도됐어요.",
    "related_naver": [
     "천대엽 대법관",
     "천대엽고향",
@@ -550,6 +541,13 @@
    ],
    "articles": [
     {
+     "title": "천대엽 권한대행 “대법 전원합의체 심리와 법관 정기인사는 진행…법원장 인사는 보류”",
+     "source": "뉴스데일리",
+     "published_at": "2026-12-21T20:19:41+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42djluLXdSU0VmNkUydVVzQ0lrNm84TGUtQlNMODNycTh0UTJ3Y2ljbGlzVnJTaEJnMVoxa1BPOVdQUDgxem01SEFPN0VpNkZwdnBvQWlIME85b0FtN3JDM0lReE1mcFZ6a3lz?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "사법부 천대엽 대법원장 권한대행 체제 전환",
      "source": "재경일보",
      "published_at": "2026-12-21T19:18:45+09:00",
@@ -576,13 +574,6 @@
      "published_at": "2026-12-21T19:08:21+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzQ3VCZGU3MzM2dlFqSGFjeF9aZ1VnNmF3QWl1WExKSldodkdOWkZzNk9SdU83N0pNVWNhYTkzT1lJa3E2SVlWWTBLMA?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "천대엽 권한대행, '曺'직무정지에도 전합 심리한다...인사권은 '보류'",
-     "source": "더퍼블릭",
-     "published_at": "2026-12-21T18:58:43+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WcVo0VS0zb0VVYTRHZndSbnYxTk9SbldSQnVtazRmQmNTS2xOX2V4eF85MUdlSG83blBLYTdLeVM1cE4wVDZSS2JSUXdYWERMbDE5OUNnVTRwc241NDc5RGF6cnRjLWdpVktR0gFvQVVfeXFMT0xiTVNmeFdtVkR3OW9rdnFHb1JTNWFheWpHMUE0VTBaejNMY1p6SEZLcXJQN0dDX0wzTllJQVJSNjR6N2NCU0lRdVpUd3BBQjJPSjFUTWRaTGxHOXhpX2pMT3htVVpTTXpTRzRfb1hZ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-21T17:50:00+09:00"
@@ -594,10 +585,10 @@
    "rank_change": "-",
    "traffic": "200+",
    "heat_score": 61,
-   "news_count": 39,
+   "news_count": 38,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"진중권 \"고대생 시국선언이 강남 부르주아라서?…뿜었다\"\" — 이데일리 등 39건이 함께 보도됐어요.",
+   "summary": "\"진중권 \"고대생 시국선언이 강남 부르주아라서?…뿜었다\"\" — 이데일리 등 38건이 함께 보도됐어요.",
    "related_naver": [
     "진중권 교수",
     "진중권 정치성향",
@@ -714,6 +705,10 @@
      "from": "suggest"
     },
     {
+     "label": "염경엽 계약기간",
+     "from": "suggest"
+    },
+    {
      "label": "염경엽 계약",
      "from": "suggest"
     },
@@ -722,11 +717,7 @@
      "from": "suggest"
     },
     {
-     "label": "염경엽 계약기간",
-     "from": "suggest"
-    },
-    {
-     "label": "염경엽 부인",
+     "label": "염경엽 먼작귀",
      "from": "suggest"
     }
    ],
@@ -761,11 +752,11 @@
    "prev_rank": 9,
    "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 54,
-   "news_count": 36,
-   "news_new_1h": 0,
+   "heat_score": 56,
+   "news_count": 44,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"이종섭 호주대사 임명 의혹 윤석열…특검, 항소심서 징역 5년 구형\" — 공감신문 등 36건이 함께 보도됐어요.",
+   "summary": "\"이명현 해병특검팀,'이종섭 호주도피' 尹에 항소심도 1심과 같이 징역 5년 구…\" — 뉴스데일리 등 44건이 함께 보도됐어요.",
    "related_naver": [
     "이종섭 교수"
    ],
@@ -787,23 +778,37 @@
      "from": "news"
     },
     {
+     "label": "이종섭 교수",
+     "from": "suggest"
+    },
+    {
      "label": "이종섭 장관",
      "from": "suggest"
     },
     {
-     "label": "이종섭 교수",
+     "label": "이종섭 교수 서울대",
      "from": "suggest"
     },
     {
      "label": "이종섭 재판",
      "from": "suggest"
-    },
-    {
-     "label": "이종섭 근황",
-     "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "이명현 해병특검팀,'이종섭 호주도피' 尹에 항소심도 1심과 같이 징역 5년 구형…내년 1월 선고",
+     "source": "뉴스데일리",
+     "published_at": "2026-12-21T20:34:46+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12NUI0Wlp1NkhfSUw2dlBTVU8xd2EtM2xOZ185VE5aWmdMSFEyMS13Qi1CbmM3U2tqaXFKbEhTWFppclJPamM5Zm1SWGNpcG15eVVjaXJZSlRNOXotbDJaSGtfUVhxYWJlZWpB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'이종섭 호주대사 임명' 윤석열 2심도 징역 5년 구형…\"인사 아닌 도피\"",
+     "source": "더팩트",
+     "published_at": "2026-12-21T20:00:09+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VbXMxekFfeWVsMGstNjdkRkJWMUZWeUNmRVp1Zkx0M0VDMzF1bW9obGE3azkxckRHUVViOFNiLUYzZXlERFo1Smk1Q3E1QjRWTGZWZHl30gFQQVVfeXFMTVVsZHprNGhEcmZCLXFIdUQ1eHpmZGI4c3VlRERQT01yN2tIN09MMC1GUklkUUkyZE1iNmZFeVN4c05JUU03Qm9SYXV2T1ZidjQ?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "이종섭 호주대사 임명 의혹 윤석열…특검, 항소심서 징역 5년 구형",
      "source": "공감신문",
@@ -812,31 +817,17 @@
      "provider": "google_news"
     },
     {
+     "title": "'이종섭 호주 도피' 尹 \"정치수사\"…특검 2심 징역 5년 구형",
+     "source": "이데일리",
+     "published_at": "2026-12-21T18:09:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVlotNl8zMmplQUN0ckxWa2hFM2FvLWRyV3ZMeEs0TThTZ0J6OVJfRjJuVEZpLUdoOVdJcF9pek5nWnMyRTctcjBqNVZVSTFJQkl2MW5wVExyWENIbWpYOEdKSG1ZT2tJTWVrbFcxZWVMU2JOek50WnY3bnhxcW9hTw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "尹 '이종섭 도피' 2심도 징역 5년 구형…내년 1월19일 선고(종합)",
      "source": "뉴시스",
      "published_at": "2026-12-21T17:58:42+09:00",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGczFEdHB1UkNfRGw5T2U3elhuaTRWWTJSejJXTjVYVHNrdTZENWd6X3h4T094aFVBY2NZRGZxVnFZajJyQkNVcHdOdlE3cE50bFlvMml5U2dUM1hwZFI3RNIBeEFVX3lxTE1kZlRDdlF0akd0b095MkFScXlYeW0tcU9GZk1ma1V0bkpxYm9mUExJTlJRMTVwRHhLQmx0Q0lCbnVLVlRiajZmUklVeGFocHhiTVQwNS14ck1Sei1fQ0xaM3hCYUJEVHdpLWpYelhJWW5MbkRCcjdaSw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'이종섭 호주도피' 尹에 2심도 징역 5년 구형…내년 1월 선고(종합)",
-     "source": "연합뉴스",
-     "published_at": "2026-12-21T17:58:30+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxTnFHRnVTaHZrMUkwN1N5MUNnN2YwdWJjdENrQUVBUWFqZllCRG5rVVdWeWRYbEFhbWVsWG1meklvcy02bEk0Y3JOT2lfQ3Q0cjRKdm1zaDFRazjSAWBBVV95cUxQTjh1RlI3YVdHd2xTWXdzbHdfLVE4bzJQUXdJV1c1S1N2Y1JGMW4yUXEyUFpGR0d1ZExEZ2NNaGVwVXZUOHpDQ0U4NnBjX2NQYWVlaERJOHgzMFpVdTUta08?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[속보] 檢 \"윤석열 징역 5년 구형\"…무죄 받은 尹 '런종섭 지시' 항소심선 바뀔까",
-     "source": "프레시안",
-     "published_at": "2026-12-21T17:09:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pbmpkT3M0bFVtSnRJbmRLYXZRSGxXc2djM3lQbnRHejl4MlFxbVVvaW5LdGJKQUxmXy1lM3RrVFBHT2NsQ0FNMVNOTmJwV2ZmN09xakI0QzlKSHJyc1dQV2JhUXltMlhzSjdv?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "특검, '이종섭 도피 의혹' 尹에 징역 5년 구형",
-     "source": "데일리굿뉴스",
-     "published_at": "2026-12-21T17:02:24+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sRVNKM05sLWFvS1BsM2hBaU84Rk04R3RqWEhEZUxFcGpCb3VRT1NENU9fRVRUbEk5TzhIRW13UVJIYkZoSTJYZ2cwMUJPXzhMOEc1WGdoQW5BYUJjeURCQ29oWHBNYXBYZlIw0gFwQVVfeXFMUGFUdk4zRzd3cTBhQjRrdDVDTEZtdGJtOFktZHBmRTVZTjZ2enF0UnE1QkVEVmxjN25KY0FVSVFNQi0tRjhvQ3VRS1hyWUhtdUNLUU9GbHh6UktyUXotM3VoOHVjbTd3enZzQ3pkM3JrUw?oc=5",
      "provider": "google_news"
     }
    ],
@@ -850,28 +841,28 @@
    "traffic": "500+",
    "heat_score": 62,
    "news_count": 92,
-   "news_new_1h": 12,
+   "news_new_1h": 8,
    "news_provider": "Google News",
-   "summary": "\"최민희 중징계 확정에 친청계 집단 반발…민주 내홍 격화\" — 강원일보 등 92건이 함께 보도됐어요.",
+   "summary": "\"“정치적 사형선고”라는 최민희…정작 징계 부른 자신의 언행은 쏙 뺐다\" — 주간경향 등 92건이 함께 보도됐어요.",
    "related_naver": [
     "최민희 의원",
     "최민희 징계"
    ],
    "related_topics": [
     {
-     "label": "정지",
-     "from": "news"
-    },
-    {
      "label": "2년",
      "from": "news"
     },
     {
-     "label": "재심",
+     "label": "정지",
      "from": "news"
     },
     {
      "label": "당원권",
+     "from": "news"
+    },
+    {
+     "label": "재심",
      "from": "news"
     },
     {
@@ -883,48 +874,48 @@
      "from": "suggest"
     },
     {
-     "label": "최민희 재심",
+     "label": "최민희 징계 이유",
      "from": "suggest"
     },
     {
-     "label": "최민희 징계 이유",
+     "label": "최민희 재심",
      "from": "suggest"
     }
    ],
    "articles": [
     {
+     "title": "“정치적 사형선고”라는 최민희…정작 징계 부른 자신의 언행은 쏙 뺐다",
+     "source": "주간경향",
+     "published_at": "2026-12-21T20:32:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYem8xbnRkWTdFU1labU93STllUUFWajREYXdhcE1OaEJEb3hhbVlPMG02eHR4UFJlaDBDV3c5YkVZLUdjejI4QmFJWVB6b19qVkxJU0xjcWRMZGIzWVE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "최민희 당원권 정지 2년 확정…최고위원직 박탈",
+     "source": "조세일보",
+     "published_at": "2026-12-21T20:27:47+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VQzdSYjdOUHFVZkNzTDBfWXBrOTZaQnlsWTVCZ2VoWlFueWN0TWJLcklpazRmWG5FT0NZSmpldDFSNkN4dW5EeTAwVzYwZHhxYXd1cnlENFlZVVhXSDZoM0lGYU5TaFpTQjk0NUZyNA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "민주당 윤리심판원, 최민희 재심 기각…당원권 정지 2년 확정",
+     "source": "주간경향",
+     "published_at": "2026-12-21T20:26:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVaXo3bjAzUE5pTjdfQ3plU3lWQXF5MWZac1JkbDNPSloyQnRDTnhtNG02eXBDOUhMMGNyM3gtLTc2aVFzZ25ibEVJWl9Hdnk3bERQTW5FMF9XRlRSZUE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "최민희 ‘당원권 2년 정지’ 재심 신청 기각…최고위원직 박탈",
+     "source": "한겨레",
+     "published_at": "2026-12-21T20:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YVGtNZk5wY0E4dmQ4a0VGR2lyNmtrZU1RVlJjMHlYQkZkZ0tvTUxSV2N1bTUyc2VvbERNQnpWQVpxN192c01GLXVSZTBvSmc0Q1Q2NmlPbE11NXdWUjJqMFowa2FkZ2N6X3RwUUZPc0lnb0xx?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "최민희 중징계 확정에 친청계 집단 반발…민주 내홍 격화",
      "source": "강원일보",
      "published_at": "2026-12-21T20:13:09+09:00",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05eWRKR2s3Um91SGliQklpTU1VNU94T3J4WkZ6TG9OMWxETjlDVUpkMERfTlpSdGdvOGFXWXZvUnV1LWp2RlJpbkRlZmlONEJKTFpwRVJxWjhwem8?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "최민희, 중징계에 \"'김민석 민주당'이 내쳐\"…정청래 \"가처분 신청\"(종합)",
-     "source": "연합뉴스 한민족센터",
-     "published_at": "2026-12-21T20:02:10+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BLXFsaGt3N2Y3UnRlZnhLX2lCeFJ0VFFYejJObGdnXzJINmdkdTZ4UmJ2Q3FickpkV1pLdG1RSlVyanJyVXJqaV80R0d6ZldtTGpnanB6OXc3ODRFUUk2UEdQQldzU0thTGZMOW9TNE1SMDhj?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "與윤심원, 최민희 중징계 확정… 친청계 “정치적 사형선고” 반발",
-     "source": "서울신문",
-     "published_at": "2026-12-21T19:55:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QWFN0VXN5MTlDNm5oTjVPOVNZaWhWMlJSRHJXS0tGTjRJdjNWMEctUjdIRTNmWW9wcDZJX21Ga2d2ZXl5OEViTE02Y0RoSVhma2NmeXEzZ3ktaGZ4bHNmbllrODVYeHZYZEdkd1JIaU0?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[속보] 정청래, 최민희 중징계에 “공식서류 오는 순간 가처분 신청”",
-     "source": "중앙일보",
-     "published_at": "2026-12-21T19:38:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JUGRJeE05YVNYMGxURm9DM1R5bEcyMUJBNjExNmVIWnh3Q3djZ3VOMkV4YjRPMnhicTlnUmZDaDA2NWx0WWdNM3RYb3d6S2QyTWxkclh3?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[속보] 정청래, 최민희 중징계에 \"공식서류 오는 순간 가처분 신청\"",
-     "source": "연합뉴스 한민족센터",
-     "published_at": "2026-12-21T19:37:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50UElvYkhzalZORTJLT2dGWnU0RzQtbUZmZEVDZkNWU19FYjFualo4N2hMcF9pZmFtWXpSZmRod3JMdjdwRTY0X3VBQWxVdkVDLTJzcnlUbm5iY09lTFpuVE90UHVpcVZfS0FibUw1eExTT0ZL?oc=5",
      "provider": "google_news"
     }
    ],
@@ -937,29 +928,77 @@
    "keyword": "최민희",
    "heat_score": 100,
    "peak_heat": 84,
-   "appearances": 9,
+   "appearances": 10,
    "best_rank": 2,
-   "total_heat": 665.0,
+   "total_heat": 727.0,
    "news_count": 92,
    "traffic": "500+",
-   "summary": "\"최민희 중징계 확정에 친청계 집단 반발…민주 내홍 격화\" — 강원일보 등 92건이 함께 보도됐어요.",
+   "summary": "\"“정치적 사형선고”라는 최민희…정작 징계 부른 자신의 언행은 쏙 뺐다\" — 주간경향 등 92건이 함께 보도됐어요.",
    "related_naver": [
     "최민희 의원",
     "최민희 징계"
    ],
    "related_topics": [
-    "정지",
     "2년",
-    "재심"
+    "정지",
+    "당원권"
    ],
    "first_seen": "2026-12-21T18:36:52+09:00",
-   "last_seen": "2026-12-21T20:25:24+09:00",
+   "last_seen": "2026-12-21T20:40:23+09:00",
    "in_realtime": true
   },
   {
    "rank": 2,
+   "keyword": "천대엽",
+   "heat_score": 91,
+   "peak_heat": 93,
+   "appearances": 8,
+   "best_rank": 1,
+   "total_heat": 664.0,
+   "news_count": 61,
+   "traffic": "2000+",
+   "summary": "\"천대엽 권한대행 “대법 전원합의체 심리와 법관 정기인사는 진행…법원장 인사는…\" — 뉴스데일리 등 61건이 함께 보도됐어요.",
+   "related_naver": [
+    "천대엽 대법관",
+    "천대엽고향",
+    "천대엽 수사"
+   ],
+   "related_topics": [
+    "권한대행",
+    "보류",
+    "법원장"
+   ],
+   "first_seen": "2026-12-21T18:55:40+09:00",
+   "last_seen": "2026-12-21T20:40:23+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 3,
+   "keyword": "이종섭",
+   "heat_score": 91,
+   "peak_heat": 79,
+   "appearances": 10,
+   "best_rank": 1,
+   "total_heat": 659.0,
+   "news_count": 44,
+   "traffic": "200+",
+   "summary": "\"이명현 해병특검팀,'이종섭 호주도피' 尹에 항소심도 1심과 같이 징역 5년 구…\" — 뉴스데일리 등 44건이 함께 보도됐어요.",
+   "related_naver": [
+    "이종섭 교수"
+   ],
+   "related_topics": [
+    "구형",
+    "징역",
+    "5년"
+   ],
+   "first_seen": "2026-12-21T18:36:52+09:00",
+   "last_seen": "2026-12-21T20:40:23+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 4,
    "keyword": "퇴직금",
-   "heat_score": 96,
+   "heat_score": 88,
    "peak_heat": 80,
    "appearances": 9,
    "best_rank": 2,
@@ -974,9 +1013,9 @@
    "in_realtime": false
   },
   {
-   "rank": 3,
+   "rank": 5,
    "keyword": "총학생회",
-   "heat_score": 96,
+   "heat_score": 88,
    "peak_heat": 100,
    "appearances": 8,
    "best_rank": 1,
@@ -991,9 +1030,9 @@
    "in_realtime": false
   },
   {
-   "rank": 4,
+   "rank": 6,
    "keyword": "신용카드",
-   "heat_score": 95,
+   "heat_score": 87,
    "peak_heat": 93,
    "appearances": 8,
    "best_rank": 2,
@@ -1008,9 +1047,9 @@
    "in_realtime": false
   },
   {
-   "rank": 5,
+   "rank": 7,
    "keyword": "이더 리움",
-   "heat_score": 94,
+   "heat_score": 86,
    "peak_heat": 85,
    "appearances": 8,
    "best_rank": 1,
@@ -1025,32 +1064,9 @@
    "in_realtime": false
   },
   {
-   "rank": 6,
-   "keyword": "이종섭",
-   "heat_score": 91,
-   "peak_heat": 79,
-   "appearances": 9,
-   "best_rank": 1,
-   "total_heat": 603.0,
-   "news_count": 36,
-   "traffic": "200+",
-   "summary": "\"이종섭 호주대사 임명 의혹 윤석열…특검, 항소심서 징역 5년 구형\" — 공감신문 등 36건이 함께 보도됐어요.",
-   "related_naver": [
-    "이종섭 교수"
-   ],
-   "related_topics": [
-    "구형",
-    "징역",
-    "5년"
-   ],
-   "first_seen": "2026-12-21T18:36:52+09:00",
-   "last_seen": "2026-12-21T20:25:24+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 7,
+   "rank": 8,
    "keyword": "kt wiz",
-   "heat_score": 90,
+   "heat_score": 83,
    "peak_heat": 87,
    "appearances": 8,
    "best_rank": 1,
@@ -1065,9 +1081,9 @@
    "in_realtime": false
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "일산신도시",
-   "heat_score": 89,
+   "heat_score": 82,
    "peak_heat": 84,
    "appearances": 9,
    "best_rank": 1,
@@ -1082,34 +1098,9 @@
    "in_realtime": false
   },
   {
-   "rank": 9,
-   "keyword": "천대엽",
-   "heat_score": 88,
-   "peak_heat": 93,
-   "appearances": 7,
-   "best_rank": 1,
-   "total_heat": 586.0,
-   "news_count": 60,
-   "traffic": "2000+",
-   "summary": "\"사법부 천대엽 대법원장 권한대행 체제 전환\" — 재경일보 등 60건이 함께 보도됐어요.",
-   "related_naver": [
-    "천대엽 대법관",
-    "천대엽고향",
-    "천대엽 수사"
-   ],
-   "related_topics": [
-    "권한대행",
-    "보류",
-    "법원장"
-   ],
-   "first_seen": "2026-12-21T18:55:40+09:00",
-   "last_seen": "2026-12-21T20:25:24+09:00",
-   "in_realtime": true
-  },
-  {
    "rank": 10,
    "keyword": "이진우",
-   "heat_score": 87,
+   "heat_score": 80,
    "peak_heat": 92,
    "appearances": 7,
    "best_rank": 1,
