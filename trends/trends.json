@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-21",
- "updated_at": "2026-12-21T10:10:32+09:00",
- "updated_at_unix": 1797815432,
+ "updated_at": "2026-12-21T10:25:40+09:00",
+ "updated_at_unix": 1797816340,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,39 +14,321 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 9,
+   "ok": 10,
    "total": 10
   },
   "google_suggest": {
-   "ok": 9,
+   "ok": 10,
    "total": 10
   },
   "google_news_rss": {
-   "ok": 9,
-   "total": 593,
-   "http": 200
+   "ok": 0,
+   "total": 0,
+   "http": 503
   },
   "bing_news_rss": {
-   "ok": 1,
-   "total": 7,
+   "ok": 10,
+   "total": 116,
    "http": 200
   },
   "news_provider_last": "bing_news",
-  "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-21T10:10:32+09:00"
+  "news_provider": "Bing News",
+  "fetched_at": "2026-12-21T10:25:40+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "인터엑스",
+   "keyword": "총학생회",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "2000+",
+   "heat_score": 100,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"부산대 총학생회장 “정치인 방문 사양한다, 외부 개입 안돼”\" — 중앙일보 등 12건이 함께 보도됐어요.",
+   "related_naver": [
+    "고려대 총학생회",
+    "고대 총학생회",
+    "서울대 총학생회",
+    "연세대 총학생회",
+    "고려대학교 총학생회",
+    "총학생회장",
+    "전국대학총학생회",
+    "고려대 총학생회장"
+   ],
+   "related_topics": [
+    {
+     "label": "23일",
+     "from": "news"
+    },
+    {
+     "label": "전국대학",
+     "from": "news"
+    },
+    {
+     "label": "총궐기",
+     "from": "news"
+    },
+    {
+     "label": "행진",
+     "from": "news"
+    },
+    {
+     "label": "총학생회 공동 행동",
+     "from": "suggest"
+    },
+    {
+     "label": "총학생회장",
+     "from": "suggest"
+    },
+    {
+     "label": "총학생회 공동 포럼",
+     "from": "suggest"
+    },
+    {
+     "label": "총학생회 더쿠",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "부산대 총학생회장 “정치인 방문 사양한다, 외부 개입 안돼”",
+     "source": "중앙일보",
+     "published_at": "2026-12-21T01:00:00+09:00",
+     "url": "https://www.joongang.co.kr/article/25489284",
+     "provider": "bing_news"
+    },
+    {
+     "title": "전국 30여개 대학 총학생회, 23일 총궐기 나선다… \"국회까지 행진\"",
+     "source": "한국일보",
+     "published_at": "2026-12-21T00:41:00+09:00",
+     "url": "https://www.hankookilbo.com/news/article/A2026122023310004987",
+     "provider": "bing_news"
+    },
+    {
+     "title": "전국 대학 총학생회, 23일 대법원장 탄핵 규탄 총궐기집회…국회까지 행진도",
+     "source": "데일리안",
+     "published_at": "2026-12-21T00:16:00+09:00",
+     "url": "https://www.dailian.co.kr/news/view/1729573/%EC%A0%84%EA%B5%AD-%EB%8C%80%ED%95%99-%EC%B4%9D%ED%95%99%EC%83%9D%ED%9A%8C-23%EC%9D%BC-%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5-2026",
+     "provider": "bing_news"
+    },
+    {
+     "title": "전국대학 총학생회, 23일 曺탄핵소추 규탄 총궐기…\"신촌에서 집회 후 국회로 행진\"",
+     "source": "한국NGO신문",
+     "published_at": "2026-12-21T00:13:00+09:00",
+     "url": "https://www.ngonews.kr/news/articleView.html?idxno=246604",
+     "provider": "bing_news"
+    },
+    {
+     "title": "전국 대학 총학생회, 23일 曺 탄핵소추 규탄 총궐기… 국회까지 행진",
+     "source": "아시아투데이 on MSN",
+     "published_at": "2026-12-21T00:11:19+09:00",
+     "url": "https://www.msn.com/ko-kr/news/news/%EC%A0%84%EA%B5%AD-%EB%8C%80%ED%95%99-%EC%B4%9D%ED%95%99%EC%83%9D%ED%9A%8C-23%EC%9D%BC-%E6%9B%BA-%ED%83%84%ED%95%B5%EC%86%8C%EC%B6%94-%EA%B7%9C%ED%83%84-%EC%B4%9D%EA%B6%90%EA%B8%B0-%EA%B5%AD%ED%9A%8C%EA%B9%8C%EC%A7%80-%ED%96%89%EC%A7%84/ar-AA2k0CxG",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-21T09:20:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "한국산업인력공단",
    "prev_rank": null,
    "rank_change": "NEW",
    "traffic": "200+",
-   "heat_score": 88,
-   "news_count": 37,
-   "news_new_1h": 10,
-   "news_provider": "Google News",
-   "summary": "\"인터엑스, 코스닥 상장 첫날 장중 190% 급등 [특징주]\" — 데일리안 등 37건이 함께 보도됐어요.",
+   "heat_score": 85,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"국가직무능력표준·직무능력은행 회원 8만여명 휴대전화번호 등 유출\" — 한겨레 등 12건이 함께 보도됐어요.",
+   "related_naver": [
+    "한국산업인력공단 큐넷",
+    "한국산업인력공단 채용",
+    "한국산업인력공단 자격증",
+    "한국산업인력공단 연봉",
+    "한국산업인력공단 자격증 조회",
+    "한국산업인력공단 광주",
+    "한국산업인력공단 부산",
+    "한국산업인력공단 대구"
+   ],
+   "related_topics": [
+    {
+     "label": "유출",
+     "from": "news"
+    },
+    {
+     "label": "개인정보",
+     "from": "news"
+    },
+    {
+     "label": "NCS",
+     "from": "news"
+    },
+    {
+     "label": "8만839명",
+     "from": "news"
+    },
+    {
+     "label": "한국산업인력공단 자격증 조회",
+     "from": "suggest"
+    },
+    {
+     "label": "한국산업인력공단 채용",
+     "from": "suggest"
+    },
+    {
+     "label": "한국산업인력공단 자격증",
+     "from": "suggest"
+    },
+    {
+     "label": "한국산업인력공단 큐넷",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "국가직무능력표준·직무능력은행 회원 8만여명 휴대전화번호 등 유출",
+     "source": "한겨레",
+     "published_at": "2026-12-20T23:53:00+09:00",
+     "url": "https://www.hani.co.kr/arti/society/labor/1292866.html",
+     "provider": "bing_news"
+    },
+    {
+     "title": "\"이름·생년월일·주소까지 털렸다\"…NCS·직무능력은행 8만명 정보 유출",
+     "source": "머니투데이",
+     "published_at": "2026-12-20T22:53:00+09:00",
+     "url": "https://www.mt.co.kr/society/2026/12/20/2026122021311141602",
+     "provider": "bing_news"
+    },
+    {
+     "title": "산업인력공단 NCS 홈피 해킹… 8만839명 이름·주소·전화번호 등 유출",
+     "source": "한국일보",
+     "published_at": "2026-12-20T22:36:00+09:00",
+     "url": "https://www.hankookilbo.com/news/article/A2026122021090004988",
+     "provider": "bing_news"
+    },
+    {
+     "title": "산업인력공단 8만여명 정보유출…이름·생년월일·주소 등 9개 항목",
+     "source": "뉴시스",
+     "published_at": "2026-12-20T22:31:00+09:00",
+     "url": "https://www.newsis.com/view/NISX20261220_0003916608",
+     "provider": "bing_news"
+    },
+    {
+     "title": "산업인력공단 NCS 홈페이지 해킹…8만여 명 개인정보 유출",
+     "source": "서울경제",
+     "published_at": "2026-12-20T22:17:00+09:00",
+     "url": "https://www.sedaily.com/article/20128991",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-21T09:10:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "인벤",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 82,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"요코야마 대표 \"기분 상하게 한 분들께 정말 죄송\"\" — 인벤 등 12건이 함께 보도됐어요.",
+   "related_naver": [
+    "메이플 인벤",
+    "인벤티지랩",
+    "로아인벤",
+    "아이온2 인벤",
+    "피파인벤",
+    "로스트아크 인벤",
+    "와우인벤",
+    "롤 인벤"
+   ],
+   "related_topics": [
+    {
+     "label": "DDC",
+     "from": "news"
+    },
+    {
+     "label": "던파",
+     "from": "news"
+    },
+    {
+     "label": "시작",
+     "from": "news"
+    },
+    {
+     "label": "인벤게임즈",
+     "from": "suggest"
+    },
+    {
+     "label": "인벤 메이플",
+     "from": "suggest"
+    },
+    {
+     "label": "인벤 터짐",
+     "from": "suggest"
+    },
+    {
+     "label": "인벤터",
+     "from": "suggest"
+    },
+    {
+     "label": "인벤토리",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "요코야마 대표 \"기분 상하게 한 분들께 정말 죄송\"",
+     "source": "인벤",
+     "published_at": "2026-12-21T02:26:00+09:00",
+     "url": "https://www.inven.co.kr/board/party/6292/2165",
+     "provider": "bing_news"
+    },
+    {
+     "title": "[취재] 비슷한 구도 속 뺏고 빼앗는 접전, 27차 공성 주요 이슈",
+     "source": "인벤",
+     "published_at": "2026-12-21T00:46:00+09:00",
+     "url": "https://www.inven.co.kr/webzine/news/?news=324796",
+     "provider": "bing_news"
+    },
+    {
+     "title": "넷마블 게임 13종, 크리스마스 이벤트 진행",
+     "source": "인벤",
+     "published_at": "2026-12-20T21:17:00+09:00",
+     "url": "https://www.inven.co.kr/webzine/news/?news=324809",
+     "provider": "bing_news"
+    },
+    {
+     "title": "[뉴스] 증폭 재검토부터 계정 귀속 아이템까지, 던파 DDC 3부 파밍 이야기",
+     "source": "인벤",
+     "published_at": "2026-12-20T19:13:00+09:00",
+     "url": "https://www.inven.co.kr/webzine/news/?news=324791",
+     "provider": "bing_news"
+    },
+    {
+     "title": "[인터뷰] 800명 규모로 커진 선본 네트워크, 우중 PD가 말하는 '소녀전선 IP'의 다음 스텝",
+     "source": "인벤",
+     "published_at": "2026-12-20T18:05:00+09:00",
+     "url": "https://www.inven.co.kr/webzine/news/?news=324793",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-21T09:10:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "인터엑스",
+   "prev_rank": 1,
+   "rank_change": "▼3",
+   "traffic": "200+",
+   "heat_score": 77,
+   "news_count": 10,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"[IPO 워치] 인터엑스 등 4곳 코스닥 입성…제논, 올해 마지막 상장 장식\" — 뉴스투데이 등 10건이 함께 보도됐어요.",
    "related_naver": [
     "인터엑스 공모주",
     "인터엑스 수요예측",
@@ -67,11 +349,11 @@
      "from": "news"
     },
     {
-     "label": "공모가",
+     "label": "첫날",
      "from": "news"
     },
     {
-     "label": "첫날",
+     "label": "특징주",
      "from": "news"
     },
     {
@@ -87,60 +369,60 @@
      "from": "suggest"
     },
     {
-     "label": "인터엑스 매출",
+     "label": "인터엑스 연봉",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "인터엑스, 코스닥 상장 첫날 장중 190% 급등 [특징주]",
-     "source": "데일리안",
-     "published_at": "2026-12-21T10:03:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVk1USlhPdjJxMURFbUFIY0NOc3l4Vjg2UTgzakRCb1lORjVvd1A0b2xVU01PZmpidTNhZFhHNkRBb1VVazMxb0VPN1RZSWFhc2VONXdQVzlQRzZ1ZXczRGRfbVBHRDFqTW1kWWZ4eUlJOUV3Sk01RWd2UWstOWdGTlBnbThnS2ZxT3VPZ1AxdllPb0VPR2ZfOHY3Z2ZqYXVMODFVRlZyUkVTX3B6ZWdKbms4c1NVNGJBb2ZNNUdpMkkyRl9vQmhvSUwzMThmSjQ0amNWYlE2TDBsSnBhRWRXWU9LVGFWaGNLbVZwNHFLbUsyeVctUlhQZUVpNTJqRXpXTERn?oc=5",
-     "provider": "google_news"
+     "title": "[IPO 워치] 인터엑스 등 4곳 코스닥 입성…제논, 올해 마지막 상장 장식",
+     "source": "뉴스투데이",
+     "published_at": "2026-12-21T02:26:00+09:00",
+     "url": "https://www.news2day.co.kr/article/20261221500005",
+     "provider": "bing_news"
     },
     {
-     "title": "인터엑스, 코스닥 입성 첫날 공모가 대비 167% 급등",
-     "source": "미디어파인",
-     "published_at": "2026-12-21T09:55:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42RDJmQk1aLUN3WWt1eXhPSGJRTE8xdkpDNnBnTG9aQXpSX1ZlV2xzbS1ZdUNEWlFWSGYtREJ1UG9tdUZkeGxBeFluYktXTEN5WHRNM0psSEUtNVRJMUt0anNYQWNSRTgtRHRUMS1B?oc=5",
-     "provider": "google_news"
+     "title": "[특징주] 인터엑스, 코스닥 입성 첫날 170%대 강세",
+     "source": "에너지경제신문 on MSN",
+     "published_at": "2026-12-21T01:28:22+09:00",
+     "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%ED%8A%B9%EC%A7%95%EC%A3%BC-%EC%9D%B8%ED%84%B0%EC%97%91%EC%8A%A4-%EC%BD%94%EC%8A%A4%EB%8B%A5-%EC%9E%85%EC%84%B1-%EC%B2%AB%EB%82%A0-170-%EB%8C%80-%EA%B0%95%EC%84%B8/ar-AA2k0iT7",
+     "provider": "bing_news"
     },
     {
-     "title": "[특징주] 인터엑스, 청약 부진 딛고 코스닥 상장 첫날.. 178% '급등'",
-     "source": "글로벌이코노믹",
-     "published_at": "2026-12-21T09:54:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUHlWVXF1RU9UVk45YVpnVDFlWHd1YWFlWEkzWHpCQ2ZBdHpPakdFOXFXYkMzaWZxWEV5cy1YMVBsTVJRd0NsMVZQZ1NGY2dtN05DYmltbHpINnJUQ0dWeWY4TjBlbFhjVThwWXprOHJJRjRObEFvY19jM19vZVdFRHBfOUw?oc=5",
-     "provider": "google_news"
+     "title": "인터엑스, 코스닥 상장 첫 날 공모가 대비 150% 이상 상승",
+     "source": "머니투데이 on MSN",
+     "published_at": "2026-12-21T01:06:52+09:00",
+     "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EC%9D%B8%ED%84%B0%EC%97%91%EC%8A%A4-%EC%BD%94%EC%8A%A4%EB%8B%A5-%EC%83%81%EC%9E%A5-%EC%B2%AB-%EB%82%A0-%EA%B3%B5%EB%AA%A8%EA%B0%80-%EB%8C%80%EB%B9%84-150-%EC%9D%B4%EC%83%81-%EC%83%81%EC%8A%B9/ar-AA2k0Pq8",
+     "provider": "bing_news"
     },
     {
-     "title": "인터엑스, 코스닥시장 상장기념식 개최",
-     "source": "이머니뉴스",
-     "published_at": "2026-12-21T09:45:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsTnFZWnltMjNpcEVJRklDRkpFcTVoQmpJYms5bU01UHNYZmpHMmZBcHF0bkhBLVdCc3FDX2JWMWpreEE3NUtDNTliVEJENGY2NmV0QkJQSVRwM0d4YlBUckM3M1NKZUVQcVVZMldTVmk?oc=5",
-     "provider": "google_news"
+     "title": "[특징주] 인터엑스, 코스닥 상장 첫날 공모가 대비 178% 급등",
+     "source": "뉴스핌",
+     "published_at": "2026-12-21T01:00:00+09:00",
+     "url": "https://www.newspim.com/news/view/20261221000192",
+     "provider": "bing_news"
     },
     {
-     "title": "[특징주] 인터엑스, 코스닥 상장 첫날 '급등'",
-     "source": "컨슈머타임스",
-     "published_at": "2026-12-21T09:43:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EaVVhVllRX1gwSmY5MnBJOHFjdEhlZ1ZTN3VtYVgzb1M3VXBNVHFoRzUyR0h6Nzd5Vm9GMTZKNnVJLW9NLVQtSWZSaVNPVGViR0FFQWpTYVdhVDNjNjV2b09pSmlxbVdxdEE?oc=5",
-     "provider": "google_news"
+     "title": "제조 AI 플랫폼 앞세운 인터엑스, 코스닥 입성",
+     "source": "marketin.edaily",
+     "published_at": "2026-12-21T01:00:00+09:00",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01410406645680816",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-21T09:00:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 5,
    "keyword": "안랩",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "▼3",
    "traffic": "100+",
-   "heat_score": 85,
-   "news_count": 81,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"[특징주] 금융권 잇단 해킹에 보안株 '드림시큐리티·앤키화이트햇' 강세\" — 뉴스핌 등 81건이 함께 보도됐어요.",
+   "heat_score": 71,
+   "news_count": 11,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"쉴 새 없는 AI 해킹에…보안株 안랩 10% 급등 불기둥 [줍줍리포트]\" — 서울경제 on MSN 등 11건이 함께 보도됐어요.",
    "related_naver": [
     "안랩 주가",
     "안랩 기업정보",
@@ -153,7 +435,7 @@
    ],
    "related_topics": [
     {
-     "label": "급등",
+     "label": "안철수",
      "from": "news"
     },
     {
@@ -161,11 +443,11 @@
      "from": "news"
     },
     {
-     "label": "안철수",
+     "label": "보안",
      "from": "news"
     },
     {
-     "label": "보안",
+     "label": "급등",
      "from": "news"
     },
     {
@@ -177,64 +459,158 @@
      "from": "suggest"
     },
     {
-     "label": "안랩 채용",
+     "label": "안랩 목표 주가",
      "from": "suggest"
     },
     {
-     "label": "안랩 v3",
+     "label": "안랩 채용",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "[특징주] 금융권 잇단 해킹에 보안株 '드림시큐리티·앤키화이트햇' 강세",
-     "source": "뉴스핌",
-     "published_at": "2026-12-21T09:47:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xb1haX2NfMmpGVkxYaWp0QmVBT0NXSDQtSHVXVy1fUUYtRVNtXzF4enVLRVUxaVVMX0RTcVV3UFc5eGMteEt6X1BLSXpBSFYwRF92Z0lwNkZGSUw4?oc=5",
-     "provider": "google_news"
+     "title": "쉴 새 없는 AI 해킹에…보안株 안랩 10% 급등 불기둥 [줍줍리포트]",
+     "source": "서울경제 on MSN",
+     "published_at": "2026-12-21T00:29:29+09:00",
+     "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EC%89%B4-%EC%83%88-%EC%97%86%EB%8A%94-ai-%ED%95%B4%ED%82%B9%EC%97%90-%EB%B3%B4%EC%95%88%E6%A0%AA-%EC%95%88%EB%9E%A9-10-%EA%B8%89%EB%93%B1-%EB%B6%88%EA%B8%B0%EB%91%A5-%EC%A4%8D%EC%A4%8D%EB%A6%AC%ED%8F%AC%ED%8A%B8/ar-AA2k0A1o",
+     "provider": "bing_news"
     },
     {
-     "title": "특징주, 안랩-정보보안 테마 상승세에 9.6% ↑",
-     "source": "매일경제 마켓",
-     "published_at": "2026-12-21T09:14:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PV2xVYVBUY0kwQlFtc3pxT1RpanJWZjVQb0dzQWltTDI5MTJmX0JGdm9nOVNuR3luYXRSdUlNZlc3aC10QmxnbktDRXlEOHhhZWc?oc=5",
-     "provider": "google_news"
+     "title": "[증시키워드] 삼성전자·SK하이닉스 혼조…안랩 5%대 급등·두산에너빌리티 원전 수주 기대",
+     "source": "이투데이 on MSN",
+     "published_at": "2026-12-20T23:30:01+09:00",
+     "url": "https://www.msn.com/ko-kr/money/%EA%B8%B0%EC%88%A0/%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C-%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-sk%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4-%ED%98%BC%EC%A1%B0-%EC%95%88%EB%9E%A9-5-%EB%8C%80-%EA%B8%89%EB%93%B1-%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0-%EC%9B%90%EC%A0%84-%EC%88%98%EC%A3%BC-%EA%B8%B0%EB%8C%80/ar-AA2k0pWl",
+     "provider": "bing_news"
     },
     {
-     "title": "안랩 등 보안 관련주 오늘도 불을 뿜나 '프리마켓에서 로봇주는 약보합'",
-     "source": "베이비타임즈",
-     "published_at": "2026-12-21T08:50:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWQ1FkWE1jTzBGTXJMUS1sVlZ6QTRHYU1BQVlWRkkwMDNTalBreFhDZWtkSzBic0Mtck9qbUU1WjFkZGQwMXdEQ0xVSEJCS2xsc2xvTDJqeU1NUEVlRGhYN2NSTEw1dHd2SXZmWQ?oc=5",
-     "provider": "google_news"
+     "title": "[기업분석] 안랩, V3 넘어 AI 보안시장 정조준…해킹 공포가 키운 성장 엔진",
+     "source": "씨이오뉴스",
+     "published_at": "2026-12-20T21:24:00+09:00",
+     "url": "https://www.ceomagazine.co.kr/ko-kr/articles/35408",
+     "provider": "bing_news"
     },
     {
-     "title": "쉴 새 없는 AI 해킹에…보안株 안랩 10% 급등 ‘불기둥’ [줍줍리포트]",
-     "source": "서울경제",
-     "published_at": "2026-12-21T08:29:29+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5NmtIWnZDSk5ZOFYyNUFyYzg1OFVyRDBQRlNVZ3dyUUxrd1BLSTZqOWNjSUdqV0lCSTlCWTZXYWJfeXFETHc0UUExR0NBUU5rV0HSAVNBVV95cUxNR2dpdm5UZ1FLemVGYnAtLXB5TjY5cndXR2Ixb1ZublhMWTFEQjkyQzhaR01IamYtcXQtc0xVdmZzU2IwdDJ3eHpIRnpHX205Umg0dw?oc=5",
-     "provider": "google_news"
+     "title": "'안철수 테마주'에서 '해킹 수혜주'로…안랩, 사상 첫 30만원 돌파[급등주 지금은]",
+     "source": "뉴시스",
+     "published_at": "2026-12-20T12:12:00+09:00",
+     "url": "https://www.newsis.com/view/NISX20261218_0003915654",
+     "provider": "bing_news"
     },
     {
-     "title": "안랩, 사상 첫 30만원 돌파...AI·보안 테마가 상승 동력",
-     "source": "증권일보",
-     "published_at": "2026-12-21T07:52:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vcUV6STZTMEFGNXg2Wmk1Y0VXM0NRM3JnUmpZUDUyamMtdFcwb0FaSllsOHptWkVQcDNPbW10Y0Q5QjVFSFJwUktlM3M1NjlEX2dIQ0xKLS1BeEVEOWpHZQ?oc=5",
-     "provider": "google_news"
+     "title": "안철수 '함박 웃음'…해킹사태 수혜주, 안랩 주식가치 1118억→6299억 [증시 레이더]",
+     "source": "디지털데일리",
+     "published_at": "2026-12-19T10:00:00+09:00",
+     "url": "https://www.ddaily.co.kr/page/view/2026121813292382099",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-21T09:00:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 6,
+   "keyword": "민생지원금",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 78,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"[기자의 눈] 민생지원금, 선별 지원에서 보편 지급으로...성주·정읍·장성·무…\" — 프레시안 등 12건이 함께 보도됐어요.",
+   "related_naver": [
+    "2026 민생지원금",
+    "12월민생지원금",
+    "2027 민생지원금",
+    "전국민 민생지원금",
+    "3차 민생지원금",
+    "설날 민생지원금",
+    "설 민생지원금",
+    "2027년 민생지원금"
+   ],
+   "related_topics": [
+    {
+     "label": "1월",
+     "from": "news"
+    },
+    {
+     "label": "민생회복지원금",
+     "from": "news"
+    },
+    {
+     "label": "내년",
+     "from": "news"
+    },
+    {
+     "label": "지급",
+     "from": "news"
+    },
+    {
+     "label": "민생지원금 4차",
+     "from": "suggest"
+    },
+    {
+     "label": "민생지원금 조회",
+     "from": "suggest"
+    },
+    {
+     "label": "민생지원금 지급일",
+     "from": "suggest"
+    },
+    {
+     "label": "민생지원금 신청",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "[기자의 눈] 민생지원금, 선별 지원에서 보편 지급으로...성주·정읍·장성·무안 잇따라 추진",
+     "source": "프레시안",
+     "published_at": "2026-12-21T01:35:00+09:00",
+     "url": "https://www.pressian.com/pages/articles/2026122017483580448&ref=rss",
+     "provider": "bing_news"
+    },
+    {
+     "title": "장신상 횡성군수 “내년 1월 중 전 군민 ‘민생회복지원금’ 지급”",
+     "source": "쿠키뉴스",
+     "published_at": "2026-12-21T01:20:00+09:00",
+     "url": "https://www.kukinews.com/article/view/kuk202612210001",
+     "provider": "bing_news"
+    },
+    {
+     "title": "‘1인당 20만원’ 횡성 민생회복지원금 준다",
+     "source": "강원도민일보",
+     "published_at": "2026-12-21T01:07:00+09:00",
+     "url": "https://www.kado.net/news/articleView.html?idxno=2092720",
+     "provider": "bing_news"
+    },
+    {
+     "title": "횡성군, 92억 민생회복지원금 확정…내년 1월 20만원 지급",
+     "source": "파이낸셜뉴스",
+     "published_at": "2026-12-21T01:00:00+09:00",
+     "url": "https://www.fnnews.com/news/202612200912361793",
+     "provider": "bing_news"
+    },
+    {
+     "title": "정읍시, 전 시민 1인당 30만원 민생지원금…내년 1월 11일부터 신청",
+     "source": "kitvnews",
+     "published_at": "2026-12-20T21:10:00+09:00",
+     "url": "https://www.kitvnews.co.kr/news/article.html?no=1708220",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-21T08:50:00+09:00"
+  },
+  {
+   "rank": 7,
    "keyword": "중국",
-   "prev_rank": 1,
-   "rank_change": "▼2",
+   "prev_rank": 3,
+   "rank_change": "▼4",
    "traffic": "200+",
-   "heat_score": 88,
-   "news_count": 100,
-   "news_new_1h": 15,
-   "news_provider": "Google News",
-   "summary": "\"쎄니팡, 중국 수무집단과 상수도관망 질소세척 업무협약…중국 시장 진출 추진\" — 팍스경제TV 등 100건이 함께 보도됐어요.",
+   "heat_score": 70,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"주력 AI 해킹 도구 된 ‘아르텍스’…“아마추어 100만명이 문고리 흔드는 꼴”\" — 한겨레 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "중국 환율",
     "중국집",
@@ -247,19 +623,19 @@
    ],
    "related_topics": [
     {
-     "label": "반도체",
+     "label": "화웨이는",
      "from": "news"
     },
     {
-     "label": "중국서",
+     "label": "삼성화재",
      "from": "news"
     },
     {
-     "label": "대만",
+     "label": "라이필",
      "from": "news"
     },
     {
-     "label": "AI",
+     "label": "본격화",
      "from": "news"
     },
     {
@@ -267,7 +643,7 @@
      "from": "suggest"
     },
     {
-     "label": "중국환율",
+     "label": "중국 메르스",
      "from": "suggest"
     },
     {
@@ -275,60 +651,60 @@
      "from": "suggest"
     },
     {
-     "label": "중국 메르스",
+     "label": "중국환율",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "쎄니팡, 중국 수무집단과 상수도관망 질소세척 업무협약…중국 시장 진출 추진",
-     "source": "팍스경제TV",
-     "published_at": "2026-12-21T10:05:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1VTF5aDV1Q1RJYmhJTUFxNHhlZVhZR1hJSS1SMUg1R0RxVmJUVmlsd1Y4dlh0SklwQzNJMWw3ZVBRWG8tb05xVTJkMGVBdkVHVUhZSUYxSW01YjlHb1NFRENrRWZNekE?oc=5",
-     "provider": "google_news"
+     "title": "주력 AI 해킹 도구 된 ‘아르텍스’…“아마추어 100만명이 문고리 흔드는 꼴”",
+     "source": "한겨레",
+     "published_at": "2026-12-21T02:26:00+09:00",
+     "url": "https://www.hani.co.kr/arti",
+     "provider": "bing_news"
+    },
+    {
+     "title": "텐센트, YG와 협력 확대한다… 중국 내 사업 확대 구체화될 것",
+     "source": "텐아시아 on MSN",
+     "published_at": "2026-12-21T01:52:01+09:00",
+     "url": "https://www.msn.com/ko-kr/entertainment/%EC%9C%A0%EB%AA%85-%EC%9D%B8%EC%82%AC/%ED%85%90%EC%84%BC%ED%8A%B8-yg%EC%99%80-%ED%98%91%EB%A0%A5-%ED%99%95%EB%8C%80%ED%95%9C%EB%8B%A4-%EC%A4%91%EA%B5%AD-%EB%82%B4-%EC%82%AC%EC%97%85-%ED%99%95%EB%8C%80-%EA%B5%AC%EC%B2%B4%ED%99%94%EB%90%A0-%EA%B2%83/ar-AA2k0qKg",
+     "provider": "bing_news"
+    },
+    {
+     "title": "볼보, 유럽·중국 공장 지분 잇따라 매각…지리와 한 지붕 생산",
+     "source": "알파경제 on MSN",
+     "published_at": "2026-12-21T00:02:54+09:00",
+     "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EB%B3%BC%EB%B3%B4-%EC%9C%A0%EB%9F%BD-%EC%A4%91%EA%B5%AD-%EA%B3%B5%EC%9E%A5-%EC%A7%80%EB%B6%84-%EC%9E%87%EB%94%B0%EB%9D%BC-%EB%A7%A4%EA%B0%81-%EC%A7%80%EB%A6%AC%EC%99%80-%ED%95%9C-%EC%A7%80%EB%B6%95-%EC%83%9D%EC%82%B0/ar-AA2k0Cxa",
+     "provider": "bing_news"
+    },
+    {
+     "title": "미 상원, 의원·직원 간 성적 관계 금지 규칙 만장일치 승인",
+     "source": "한겨레",
+     "published_at": "2026-12-20T21:09:00+09:00",
+     "url": "https://www.hani.co.kr/arti/international",
+     "provider": "bing_news"
     },
     {
      "title": "라면 넘어 'K이너뷰티'…농심, 라이필 중국 사업 본격화",
      "source": "전자신문",
-     "published_at": "2026-12-21T10:05:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mQXJ0NUMzMkxoUlV2NE00NklyT3RBQ2ZxZVQ0SGliOVNMUmM3UGZxbHJZb3haX1ZZaTl2LUU0Q2F1RmVmZW1YLTcxNzE0QQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "농심 '라이필' 중국 상륙…6조원 콜라겐 시장 정조준",
-     "source": "비즈워치",
-     "published_at": "2026-12-21T09:59:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSZGhYdE02TGpNa1RLNDNrSzhaNUVBUERicXRHY2VvNzB4YWkzYURxdmg1LTlNV2kwaVFFeWllX2hYcE9OT2wtVnBtVVExdnNodDEtd3Z1UkpYR29ZRk8yTmpIeWJWRUlEdkRjSQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[중국 식탁에 스며드는 K-밥]풀무원, 중국 냉동김밥 170만 봉 판매…K-밥 시장 공략 확대",
-     "source": "전국뉴스",
-     "published_at": "2026-12-21T09:55:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzajIzUGJDaVQzc3JQVG9RN0Y0dHFaQWw0ZC1OTTEyc3VDUWJQSnQzUFdnUWVUNGxualVDR2R1ZFEzWUMwaU1hRk9ZS0t4Z1VvcGo0bnh2X1RoUnFpQ3k4WUVFRXY3WlhXSWlfUG11Ny0?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[위클리오늘] 미국 상원, 대중국 반도체 수출통제 강화 법안 통과…한국 반도체 산업에도 파장",
-     "source": "위클리오늘",
-     "published_at": "2026-12-21T09:55:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wRUtXSEo3cjBfbU5mY011ajMwMy10S0lkM0dkNThKdkgtanVMeVhBTFBMNUlNNTJvbUxYcnI2SWNXM0h1VzktRmRqT1ZOTEhWSVFtRXRVR2Z1SGJpMmNvU1VUa2VuUkk1T05BeHln?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-20T21:05:00+09:00",
+     "url": "https://www.etnews.com/20261221000114",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-21T08:50:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 8,
    "keyword": "저축",
-   "prev_rank": 2,
-   "rank_change": "▼2",
-   "traffic": "500+",
-   "heat_score": 91,
-   "news_count": 98,
-   "news_new_1h": 9,
-   "news_provider": "Google News",
-   "summary": "\"한양증권, 연금저축 절세법 쉽게 푼 '한양증권 LAB' 공개\" — 이투데이 등 98건이 함께 보도됐어요.",
+   "prev_rank": 4,
+   "rank_change": "▼4",
+   "traffic": "1000+",
+   "heat_score": 75,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"한양증권, 연금저축 절세법 쉽게 푼 '한양증권 LAB' 공개\" — 이투데이 on MSN 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "저축은행",
     "저축은행중앙회",
@@ -341,20 +717,24 @@
    ],
    "related_topics": [
     {
-     "label": "유출",
-     "from": "news"
-    },
-    {
-     "label": "OK저축은행",
-     "from": "news"
-    },
-    {
-     "label": "저축은행",
+     "label": "한양증권",
      "from": "news"
     },
     {
      "label": "삼성화재",
      "from": "news"
+    },
+    {
+     "label": "연금저축",
+     "from": "news"
+    },
+    {
+     "label": "3위",
+     "from": "news"
+    },
+    {
+     "label": "저축은행",
+     "from": "suggest"
     },
     {
      "label": "저축은행중앙회",
@@ -365,10 +745,6 @@
      "from": "suggest"
     },
     {
-     "label": "저축은행 금리",
-     "from": "suggest"
-    },
-    {
      "label": "저축 은행 해킹",
      "from": "suggest"
     }
@@ -376,53 +752,53 @@
    "articles": [
     {
      "title": "한양증권, 연금저축 절세법 쉽게 푼 '한양증권 LAB' 공개",
-     "source": "이투데이",
-     "published_at": "2026-12-21T10:03:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Ob0JUWFE0QVVmTGhFZVlfd1FDckJuX2wtekl6dWdRQzZiczByMk1wbllWdDcwVjFtang4OUFHRXh0SWVjekZ3dFNrZzczNVBWal9SMw?oc=5",
-     "provider": "google_news"
+     "source": "이투데이 on MSN",
+     "published_at": "2026-12-21T02:03:06+09:00",
+     "url": "https://www.msn.com/ko-kr/news/other/%ED%95%9C%EC%96%91%EC%A6%9D%EA%B6%8C-%EC%97%B0%EA%B8%88%EC%A0%80%EC%B6%95-%EC%A0%88%EC%84%B8%EB%B2%95-%EC%89%BD%EA%B2%8C-%ED%91%BC-%ED%95%9C%EC%96%91%EC%A6%9D%EA%B6%8C-lab-%EA%B3%B5%EA%B0%9C/ar-AA2k0Io0",
+     "provider": "bing_news"
     },
     {
-     "title": "한국투자증권, 연금저축 투자일임 서비스 ‘MP랩’ 출시",
-     "source": "라이센스뉴스",
-     "published_at": "2026-12-21T09:58:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GclFtbHRHcDRkcE5DNXd2M1hBUWU4aUpsSVRnYjUzUmJpcXQ0Ul9wbGNvVlRZWG93OG8yNDlPa1dvQVdYNUUtamFZX1BPWTItVllyYWlOTHd2UnRzNWt2b29EVm9UN2Fwekxz?oc=5",
-     "provider": "google_news"
+     "title": "한양증권, 최대 99만원 세액공제 연금저축펀드 활용법…한양증권 LAB 공개",
+     "source": "전자신문 on MSN",
+     "published_at": "2026-12-21T01:22:26+09:00",
+     "url": "https://www.msn.com/ko-kr/money/%EA%B2%BD%EC%A0%9C/%ED%95%9C%EC%96%91%EC%A6%9D%EA%B6%8C-%EC%B5%9C%EB%8C%80-99%EB%A7%8C%EC%9B%90-%EC%84%B8%EC%95%A1%EA%B3%B5%EC%A0%9C-%EC%97%B0%EA%B8%88%EC%A0%80%EC%B6%95%ED%8E%80%EB%93%9C-%ED%99%9C%EC%9A%A9%EB%B2%95-%ED%95%9C%EC%96%91%EC%A6%9D%EA%B6%8C-lab-%EA%B3%B5%EA%B0%9C/ar-AA2k0qHC",
+     "provider": "bing_news"
     },
     {
-     "title": "한국투자증권, 연금저축도 맡겨서 운용…MP랩 출시",
-     "source": "파이낸셜뉴스",
-     "published_at": "2026-12-21T09:51:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HT25Jb25NSW52VXEyMm8wd1lvOTB4ZkRZbjNkTUJnRDRaSy1VMm5xOXZ5c2NlWHhnQWpsMDFEbWJUQ1RUSWNxT0R0TkdhWS0xcXdhbTlSTVV0dw?oc=5",
-     "provider": "google_news"
+     "title": "삼성화재, OK저축은행 완파하고 3위 도약",
+     "source": "SBS 뉴스",
+     "published_at": "2026-12-20T22:27:00+09:00",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901781",
+     "provider": "bing_news"
     },
     {
      "title": "한양증권, 연금저축 콘텐츠 확대…세제 안내로 장기 고객 잡는다",
-     "source": "더트래커",
-     "published_at": "2026-12-21T09:48:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00UGl5QUxlenBiNU0tck5RUTZCdkhkQkZRTWxzR2didHg3TXdrbk5TejM5R3R0ZmRjRWJUcGNZREVaeElCUUtlMWltTTQwNWpaUTZjZXZRZ3c?oc=5",
-     "provider": "google_news"
+     "source": "thetracker",
+     "published_at": "2026-12-20T20:48:00+09:00",
+     "url": "https://thetracker.co.kr/View.aspx?No=4367370",
+     "provider": "bing_news"
     },
     {
-     "title": "한국투자증권, 연금저축 운용 맡기는 ‘개인연금 MP랩’ 출시",
-     "source": "PRESS9",
-     "published_at": "2026-12-21T09:35:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LZVBtWWVJVmJYWVRSbUZlVEpDa3VxaVg1cDJlU2NjQ1prRzBxb2RQYkNXQndGZnk2ZUZNVkZxa1A3M1ZITTROMFgzYmlfOWU3eXlaUzJCQW5naVd2OXdVSmo5UE1QZw?oc=5",
-     "provider": "google_news"
+     "title": "한투증권, 연금저축 투자일임 서비스 '개인연금 MP랩' 출시",
+     "source": "뉴시스",
+     "published_at": "2026-12-20T20:43:00+09:00",
+     "url": "https://www.newsis.com/view/NISX20261221_0003917013",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-21T08:40:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 9,
    "keyword": "우회전",
-   "prev_rank": 3,
-   "rank_change": "▼2",
-   "traffic": "500+",
-   "heat_score": 85,
-   "news_count": 59,
-   "news_new_1h": 7,
-   "news_provider": "Google News",
-   "summary": "\"스쿨존서 연이은 사망 사고 발생…경찰, 3개월간 '교차로 우회전' 집중단속\" — 데일리안 등 59건이 함께 보도됐어요.",
+   "prev_rank": 5,
+   "rank_change": "▼4",
+   "traffic": "1000+",
+   "heat_score": 71,
+   "news_count": 11,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"사망 사고 빈발 '우회전' 집중단속 '멈춤' 기준은? [앵커리포트] / YTN\" — Dailymotion on MSN 등 11건이 함께 보도됐어요.",
    "related_naver": [
     "우회전 일시정지",
     "우회전 법",
@@ -435,10 +811,6 @@
    ],
    "related_topics": [
     {
-     "label": "일시정지",
-     "from": "news"
-    },
-    {
      "label": "집중단속",
      "from": "news"
     },
@@ -447,7 +819,11 @@
      "from": "news"
     },
     {
-     "label": "어린이",
+     "label": "일시정지",
+     "from": "news"
+    },
+    {
+     "label": "위반",
      "from": "news"
     },
     {
@@ -459,64 +835,64 @@
      "from": "suggest"
     },
     {
-     "label": "우회전 신호등",
+     "label": "우회전 집중 단속",
      "from": "suggest"
     },
     {
-     "label": "우회전 신호",
+     "label": "우회전 신호등",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "스쿨존서 연이은 사망 사고 발생…경찰, 3개월간 '교차로 우회전' 집중단속",
-     "source": "데일리안",
-     "published_at": "2026-12-21T10:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQb1N2ZV93SEhVTjNsV3RLMWtoenRGMFFKMUdkQ2t4RGJPM0V1ejBfVGRHMFRzOUhCdElJN3lPWHc4TjhGN1RTUzlQZHFiS3FaVnF5cUNaYzZ6WkJjX1NodEhiR2w0dlBtdGZuMTgxV3hLOXVabzMwdFpiLTF5Y2dvSTVnNkNtYU1YeUFwNXlHLVluVWhzN1hkQ1lpZkpSdnhsZkx0T1J0anVSRFI0NEtfMThrN3E4bEFqWkU3UEdPQ2N6NmxhMnlXM2I2RnZSSllmTkNUN3FyZXQteWRIc3FGQW15MERzYUExQnJHUC00MDM5RE1YQWtSSDlwOW5KZlNZRzl4T0c2RjVkWWJ3MHc?oc=5",
-     "provider": "google_news"
+     "title": "사망 사고 빈발 '우회전' 집중단속 '멈춤' 기준은? [앵커리포트] / YTN",
+     "source": "Dailymotion on MSN",
+     "published_at": "2026-12-21T02:00:42+09:00",
+     "url": "https://www.msn.com/ko-kr/news/news/%EC%82%AC%EB%A7%9D-%EC%82%AC%EA%B3%A0-%EB%B9%88%EB%B0%9C-%EC%9A%B0%ED%9A%8C%EC%A0%84-%EC%A7%91%EC%A4%91%EB%8B%A8%EC%86%8D-%EB%A9%88%EC%B6%A4-%EA%B8%B0%EC%A4%80%EC%9D%80-%EC%95%B5%EC%BB%A4%EB%A6%AC%ED%8F%AC%ED%8A%B8-ytn/vi-AA2k0iZK",
+     "provider": "bing_news"
     },
     {
-     "title": "잇따른 스쿨존 어린이 사망사고…경찰, 우회전 위반 단속 강화",
-     "source": "신아일보",
-     "published_at": "2026-12-21T09:52:43+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEemc1QXJXU1g2djFCYncwQWtBS19GQ0hhRi1mejJ1Q1paSGl6SkNCR1JHempJWDFoVUk2QlBocHozbEhRWTZzQVdONlVLLWk4eXJkUi1Vb2FOZ2I0MlRrck5kQm9RM2RQOWJSMWdQX1Y?oc=5",
-     "provider": "google_news"
+     "title": "우회전 때 '일단 멈춤'...경찰, 3개월 집중단속",
+     "source": "YTN",
+     "published_at": "2026-12-21T01:00:00+09:00",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612210601135983",
+     "provider": "bing_news"
+    },
+    {
+     "title": "경찰, 우회전 일시정지 위반 3개월 집중단속",
+     "source": "재경일보",
+     "published_at": "2026-12-20T22:22:00+09:00",
+     "url": "https://news.jkn.co.kr/post/1181778",
+     "provider": "bing_news"
+    },
+    {
+     "title": "경찰청, 교차로 우회전, 21일부터 집중단속",
+     "source": "jybtv.kr",
+     "published_at": "2026-12-20T20:56:00+09:00",
+     "url": "https://www.jybtv.kr/news/articleView.html?idxno=212812",
+     "provider": "bing_news"
     },
     {
      "title": "경찰, 우회전 일시정지 위반 집중단속…무인단속 장비 개발도 검토",
      "source": "아시아투데이",
-     "published_at": "2026-12-21T09:52:30+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYWlFnWTdlSV9TOXdyY1FVODA2X0hDQXAxRjJUNGM1WWU0S2N6cGtZTHRUVnUzd1llUUlyMnpLdlh0a3V1VG1sUDVfWkNBSTJhMWpWYkRjU19DdzZha2NBSWdpWS01UnhGX3NydldB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“우회전 때 반드시 멈추세요”… 경찰, 내년 3월까지 집중단속",
-     "source": "코리아이글뉴스",
-     "published_at": "2026-12-21T09:31:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZU1Y2cWlKVC1RYV94MDdBd1RYNS1QbHZuZ1l5eW55cHc2dC1xSEViSVJ3VFVRSFN3SHYwbnpSNVJla3JENWh4MXJmampwbkRlNW1LUWliMU9YdmVRUFpIMlZWU3ZFN0JSNldBdmI3alVvZHc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "우회전 어린이 사망사고 잇따르자...경찰, 3개월간 집중단속",
-     "source": "데일리안",
-     "published_at": "2026-12-21T09:29:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNdU9EcHlrVzJWYmJMUkJQZGhER1RmWF9nN3FmbFlEWXNHUHBtUGdJTlRONHg0ekc0TnMza3l4LV9hWWQ4MUtuVEhFVGsxeGo0Yk55X0hkcWxpZXJRZFVmdDRUSzhNa0dob2RuYmZuOXVMT2lnMm1jdVlrZG5CVTJCVUJvTDZpeWs3Y21aRmFSNS1nRmlkdS1TUGxtcExXbjhvZzlNazNVZXpmY3ZuZHpKbGZ2bEE5X05qNk5YOWpZeWlJZHdUUGJYVnJVLWhqYkJULUtaZGdBcmNPVjFXbXpTMnVTc2tCMWdyVy1pdFhNbEgtWkEzV2dsYWNUeGNyNmUwcTNCdU5WQ21wVW0yRGpRN2ZnTDVSV2hX?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-20T20:52:00+09:00",
+     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261221010008517",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-21T08:40:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 10,
    "keyword": "광주시",
-   "prev_rank": 4,
-   "rank_change": "▼2",
+   "prev_rank": 6,
+   "rank_change": "▼4",
    "traffic": "200+",
-   "heat_score": 79,
-   "news_count": 92,
-   "news_new_1h": 11,
-   "news_provider": "Google News",
-   "summary": "\"전남광주시, 기업 투자 '3.7조' 유치…2700명 고용 창출 기대\" — 뉴스핌 등 92건이 함께 보도됐어요.",
+   "heat_score": 61,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"전남광주시, 행정통합후 3.8조 투자유치 성과\" — 뉴시스 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "광주시청",
     "광주 신세계백화점",
@@ -533,15 +909,15 @@
      "from": "news"
     },
     {
-     "label": "지원",
+     "label": "친환경농업육성기금",
      "from": "news"
     },
     {
-     "label": "평가",
+     "label": "투자유치",
      "from": "news"
     },
     {
-     "label": "반도체",
+     "label": "70억",
      "from": "news"
     },
     {
@@ -549,11 +925,11 @@
      "from": "suggest"
     },
     {
-     "label": "광주시 날씨",
+     "label": "광주시장",
      "from": "suggest"
     },
     {
-     "label": "광주시장",
+     "label": "광주시 날씨",
      "from": "suggest"
     },
     {
@@ -563,386 +939,42 @@
    ],
    "articles": [
     {
-     "title": "전남광주시, 기업 투자 '3.7조' 유치…2700명 고용 창출 기대",
-     "source": "뉴스핌",
-     "published_at": "2026-12-21T09:55:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96MjVxbElreE1PWWUzMUpmNENLcW5rMXZPekJSVVJ2NGhPX0xYVk83SjFjeHBVZllrcHRIODM1T2JEWlJ3WTdBWEFiR1lyZks3d0k2MnVBV2tWc3li?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "\"전남광주시의회, 월정수당 13.5% 인상 시도 중단하라\"",
+     "title": "전남광주시, 행정통합후 3.8조 투자유치 성과",
      "source": "뉴시스",
-     "published_at": "2026-12-21T09:54:20+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ibjZQZUxITWQ2ZXBWWklaRjBYZU5SenNUSG5JSElwZlpnS1ZwdlZzVjhKVndqaVBvc2xNTGlEUzJTek85TkFmSjYyek9IaHhMLTN5LV9zZGRXaC1HdjRuQdIBeEFVX3lxTFBxYUUyLTFjOHJIRWhZZE1WamxDU3duWFkyNlBhd0lnV1RtaXItSUVpUXlVNzN3TWhwYXgwcFphNGQtSWk0Q0ZMeTlheTZMNlJHWDV6QWZQb3V3WndiV0YtTlpvNEhDWmRXWjNnOWswb2ZuM3hzOTZCeQ?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-20T20:19:00+09:00",
+     "url": "https://www.newsis.com/view/NISX20261221_0003916936",
+     "provider": "bing_news"
     },
     {
-     "title": "국민의힘 전남광주시당, 민형배 시장 '측근 인사 논란'... 정면 비판",
-     "source": "뉴스워커",
-     "published_at": "2026-12-21T09:48:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtMkwzRmRfNk9oVVZOSVZpa3ZSUVB6NEU5Mjd2UFNEazAwX0F1OEdaQWZhYWQ2VEltZEhsTnFZQ3NSUTFyZnhaRU9JeTBQbWZ0Z2FYRVZTVnE0N05pMG5oZHdfT1RVd3A2V1VkNWxOdG7SAXRBVV95cUxQOUhiWTdzekxycTRnS3Jjdks2WXAwM0NVdkF6UlM5UzFjLVdMbF8ycEJVclE2VFQ4eUNBQTBHRnVlTTZCSTBTTEJrU081M2RER0NSaEY4X2ItYmlWblRoQkYycDlnVWhaVlZzdWFBSlFqT3dkQg?oc=5",
-     "provider": "google_news"
+     "title": "전남광주시, 민선 9기 앰코·HD현대삼호 등 40개 기업 3조7천936억 투자유치",
+     "source": "전자신문",
+     "published_at": "2026-12-20T20:12:00+09:00",
+     "url": "https://www.etnews.com/20261221000030",
+     "provider": "bing_news"
     },
     {
-     "title": "전남광주시, 산업 장벽 허물고 3조 8천억 투자 이끌어",
-     "source": "BBS불교방송",
-     "published_at": "2026-12-21T09:43:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sa2JPOU5ZSkpxY1RjbG55OUQ1ODNPTVhOLS1tWDVaZHVkVUVPeU5oM3hTMG4zWUFLY1JxQlhNUF9CU2x0N1c2cURXS085TGluZ3RPUVF3YXFja3lNOEl2NnJ5UTVUOEp6dkRR?oc=5",
-     "provider": "google_news"
+     "title": "'40년 만에 하나로'…320만 초광역 지방정부 전남광주시 탄생",
+     "source": "뉴스1",
+     "published_at": "2026-12-20T18:00:00+09:00",
+     "url": "https://www.news1.kr/local/gwangju-jeonnam/6391482",
+     "provider": "bing_news"
     },
     {
-     "title": "광주시, 수돗물평가위원회서 수질관리 강화 논의",
-     "source": "팔당유역신문",
-     "published_at": "2026-12-21T09:37:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUNHV0VjQzeWV4ZHFNaVRuZFlSMDNEYzg4b1FVVDRCdHV4U0wxbS1YWGNNeTgySDRZQzctRnJHRWNkaUdjTzBLekhuQ3BCblpROVVaZlJkQncwTFJiVXMzYjVxU0N4NGVfdy1j?oc=5",
-     "provider": "google_news"
+     "title": "전남광주시, 목포서 '서남권 타운홀미팅'",
+     "source": "연합뉴스",
+     "published_at": "2026-12-20T17:43:00+09:00",
+     "url": "https://www.yna.co.kr/view/PYH20261220083800054",
+     "provider": "bing_news"
+    },
+    {
+     "title": "전남광주시, 친환경농업육성기금 70억 융자 지원",
+     "source": "연합뉴스",
+     "published_at": "2026-12-20T15:05:00+09:00",
+     "url": "https://www.yna.co.kr/view/AKR20261220031900054",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-21T08:30:00+09:00"
-  },
-  {
-   "rank": 7,
-   "keyword": "rattle",
-   "prev_rank": 5,
-   "rank_change": "▼2",
-   "traffic": "100+",
-   "heat_score": 52,
-   "news_count": 4,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"[김승주 교수 칼럼] AI 해킹의 시대, 우리 전자정부도 프로그래밍 언어부터…\" — 데일리시큐 등 4건이 함께 보도됐어요.",
-   "related_naver": [
-    "rattlesnake",
-    "rattle 뜻",
-    "rattled",
-    "rattle off",
-    "rattle on",
-    "rattlers",
-    "rattles뜻",
-    "rattlesnake 뜻"
-   ],
-   "related_topics": [
-    {
-     "label": "프로그래밍",
-     "from": "news"
-    },
-    {
-     "label": "앤트로픽",
-     "from": "news"
-    },
-    {
-     "label": "증명하는",
-     "from": "news"
-    },
-    {
-     "label": "기계어",
-     "from": "news"
-    },
-    {
-     "label": "rattle github",
-     "from": "suggest"
-    },
-    {
-     "label": "rattle 언어",
-     "from": "suggest"
-    },
-    {
-     "label": "rattle 뜻",
-     "from": "suggest"
-    },
-    {
-     "label": "rattle no thanks",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "[김승주 교수 칼럼] AI 해킹의 시대, 우리 전자정부도 프로그래밍 언어부터 바꿔야 한다",
-     "source": "데일리시큐",
-     "published_at": "2026-12-21T09:05:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPSm1sU0pGbGlrVnctZEt5RXlZcU4tUldMa2JtRldEZ2VxZVluQVg0VERsUHBfV3prVnZXVGxHT0ZPeXl4N1BMUFhlWVg5MFBOUEdCanA2TXlLcEptRG84MEs4QktGWWxmYkM1MA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "앤트로픽, 기계어 수준까지 증명하는 프로그래밍 언어 '래틀' 공개…연구용 미리보기",
-     "source": "하이테크정보",
-     "published_at": "2026-12-20T18:11:59+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wVkhEQk41N0p3Zk8zZjk5VFl1ZDFrZnNZbWFxNjYxRXpUOWlDWVJWcXA5dEpHZ25uQ2FTaVF3eENNdWZtaGVtZlJMTjhaQXdqMkNpdmh5bWMzaWZlTUlXcUJuTEVfWmhYT0HSAWxBVV95cUxPUXJndHNFeWlxZjZLTlR5U3lIdmtlalR1TUJSLWt3YTZTZDAtTm5JUDdSZ0RjUnNGMmVKRm92M0JtRG1BOEtPM3NCcGl3ZGR3a0JIZ3VyRDAwcmFheVM0WUNRVzNoN2NGc2d1anQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "앤트로픽, 기계어 단계까지 검증하는 언어 'Rattle' 공개",
-     "source": "디지털포커스",
-     "published_at": "2026-12-20T08:59:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RbUhhSWVWLWQ2LVRjV2U0bS1BUzJpUmx3M0hKaDNjcmljeFZqd3M1NVFIWlFKUXVPV19iTlBTYUNBS3llczh4SU9NZHZhai1zSTM0SGNkNE9GVWRUUk0yVmJBWjlLZzJOYmUxZlNXazI?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "증명하는 시대가 온다, 그러나 스펙의 무게는 줄어들지",
-     "source": "브런치",
-     "published_at": "2026-12-20T00:00:30+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5UQlROa3ZzMWNTSnh0OWFiWmYtU0ltcG9Wa3JETmNvc3hLNUg3b2dhTi1zTlRGSkFoaTJGREJJajMtTUFxV1RvSw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-21T08:30:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "청원경찰",
-   "prev_rank": 6,
-   "rank_change": "▼2",
-   "traffic": "200+",
-   "heat_score": 65,
-   "news_count": 27,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"세 아이 키우는 35세 워킹맘, 정부청사 최초 여성 청원경찰 대장 됐다ㅣ35-…\" — 글로벌휴먼타임즈 등 27건이 함께 보도됐어요.",
-   "related_naver": [
-    "청원경찰 채용",
-    "청원경찰 연봉",
-    "청원경찰 뜻",
-    "청원경찰 시험",
-    "청원경찰서",
-    "중수청 청원경찰",
-    "청원경찰법",
-    "청주청원경찰서"
-   ],
-   "related_topics": [
-    {
-     "label": "여성",
-     "from": "news"
-    },
-    {
-     "label": "대장",
-     "from": "news"
-    },
-    {
-     "label": "김유진",
-     "from": "news"
-    },
-    {
-     "label": "공고",
-     "from": "news"
-    },
-    {
-     "label": "청원경찰 채용",
-     "from": "suggest"
-    },
-    {
-     "label": "청원경찰 디시",
-     "from": "suggest"
-    },
-    {
-     "label": "청원경찰법",
-     "from": "suggest"
-    },
-    {
-     "label": "청원경찰 남친",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "세 아이 키우는 35세 워킹맘, 정부청사 최초 여성 청원경찰 대장 됐다ㅣ35-Year-Old Working Mom of Three Named First Female Petitioned Police Chief at Government Complex",
-     "source": "글로벌휴먼타임즈",
-     "published_at": "2026-12-21T07:04:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tUkszR0Q1d1VqeDcyTzIxNmkxcDNaYlBHbXJpUjQwdDBnRFphVmxDYlM1X3Fra3NiNzNxeTlwUE9HYTFCNzAxanZ6b3Q5b3NXWVZ4SXVBNlZfYjJNb2dUWFk0dHZvb0tGd0tUU1lDeGcxQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "세아이 엄마, 정부대전청사 첫 여성 청원경찰 대장 됐다",
-     "source": "동아일보",
-     "published_at": "2026-12-21T04:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HeUppNzQ5LVl3MmlCd05PbEFhbERRa2lrRlVZbTVROXBxYk56cGl0SDhQTlBFX3VTOVN6VEtucTVmRV9pRnNJNk41ZDdxbFhVckNYWHM2NVE4SXJCX1hON0U3YVlyUWFwdHhhbGtLOExyN2JH0gFmQVVfeXFMTm5DNjRoNmFjUWVZbl9OWXlDVFhxTTI5ZGhhb2c1WDY4a2g5TVRCTXozM3BpSkVNY1BqblpaUm1ZUk44cnl5RUU1ZXBwM3Bmb0R6aUZ5eEFVTFlUZ2JxZk90dl9zRFdn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "삼남매 키우며 이룬 꿈…여성 최초·최연소 정부청사 청원경찰 이끈다",
-     "source": "한국일보",
-     "published_at": "2026-12-21T04:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0V1I4RnU1cmRZRFJ3cGZwUWtDQnJob0NTYWxlTmhqNVpoSzh3NVZ0bm5jQzdxNE9UUF8wUUhfdG02YXlUUjlXNmxmRFEzTW4yWGlkQWZoVnBsZXRGWFFLSXhxQ3U0NXNLY3M5OTB30gFzQVVfeXFMUF9UREIyZnJ5STk3RG04WUZBM1JkNWFTMzFocjVOVDlJTjgzemlVOVVoaHNtd1NKU1BsVUtORHZxalRLdXdKTzlMdW9uM1Z5OWtKYmZ4V0NGNUhYdTdBNFIxR3RmS3QzTHdWVHppaVFCRFpyZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "김유진 반장, 정부대전청사 첫 여성 청원경찰 대장 선발",
-     "source": "재경일보",
-     "published_at": "2026-12-21T00:18:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aZXhoVGtiWng4NEhaS0h5WE9nanduM2dMT3U5a3NkTEpRTkxjR2FqQkpiQUp6RU00QjNFeFZIMXphaS1HTXRISHJvUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "정부종합청사 첫 여성 청원경찰 대장 탄생…다자녀 엄마 김유진 반장 발탁",
-     "source": "아시아경제",
-     "published_at": "2026-12-20T20:26:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xbWhnS0xEbVl1M1ctYThyeXlpU0NPaC1IM1g5a2JnTGE4SC1STDdDRl9ZZ1BzcUNmYTJCb0RScFQwUWdSbUM3RDV2OG8zc1dIYWxrQnJMejRhRmdHUDQyTw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-21T08:20:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "매일경제신문",
-   "prev_rank": 7,
-   "rank_change": "▼2",
-   "traffic": "500+",
-   "heat_score": 76,
-   "news_count": 95,
-   "news_new_1h": 34,
-   "news_provider": "Google News",
-   "summary": "\"“식감에 반하고, 비주얼에 빠졌다”…올해 치킨 소비 트렌드\" — 매일경제 등 95건이 함께 보도됐어요.",
-   "related_naver": [
-    "매일경제신문 구독",
-    "매일경제신문사",
-    "매일경제 신문 구독 취소",
-    "매일경제신문 구독료",
-    "매일경제신문 본사",
-    "매일경제신문 대표",
-    "매일경제 신문 무료",
-    "매일경제 신문 구독 해지"
-   ],
-   "related_topics": [
-    {
-     "label": "상승세에",
-     "from": "news"
-    },
-    {
-     "label": "특징주",
-     "from": "news"
-    },
-    {
-     "label": "테마",
-     "from": "news"
-    },
-    {
-     "label": "3년",
-     "from": "news"
-    },
-    {
-     "label": "매일경제신문 구독",
-     "from": "suggest"
-    },
-    {
-     "label": "매일경제신문사",
-     "from": "suggest"
-    },
-    {
-     "label": "매일경제신문 보기",
-     "from": "suggest"
-    },
-    {
-     "label": "매일경제신문 구독 취소",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "“식감에 반하고, 비주얼에 빠졌다”…올해 치킨 소비 트렌드",
-     "source": "매일경제",
-     "published_at": "2026-12-21T10:05:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxMVd4a2U5cDFyU3phd1B0bTR5UEdlZ0lvY2JfX1NsdHF5VDJvVFVycWZCZkhZUWtvWS1lQ2RNY2FiY0YxaFBUODUtdmpXUG5nY2tKVDVR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[MK시그널] 콤프X 인터내셔널 매도신호 포착, 수익률 44.2% 달성",
-     "source": "매일경제",
-     "published_at": "2026-12-21T10:03:31+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FZExEa19UWXh6dHR0WG9weDBLN01XWHRXUzBPcjZBLVJvRTJhT1NKU2xQd3I3NUxYcHNFdkJmdjVjc2pEc0R0ekl5TlFSMkY0R1E?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“서울 입주 465가구뿐” 내년 1월 아파트 입주 ‘반토막’…전세 대란 우려",
-     "source": "매일경제",
-     "published_at": "2026-12-21T09:58:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5FLXAyTnRaX2I0a0lNUXJ1d1RfZU96X1U4cEpoZ3pVOHFVcTh3bXNLZmUtSTQtR3N3dGpIekRkZnU0a2dSbHNaWnRDeFVZYmNQTHpiY1NldXk?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“7년 새 매출 25배 성장”…차봇, 벤처창업진흥유공 중기부 장관상",
-     "source": "매일경제",
-     "published_at": "2026-12-21T09:57:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CQUxVNWFNMDNDd3dLRHpzZjlwWGNZNkdJSENpSUVOWWxHaHZab1ExQlJmZk00RUlrSnV1SF9BZTNRbG14X3dvNlNlUGxVbk1CUVVqTHJR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[매경경영지원본부 칼럼] 기업인이 진정한 애국자이다",
-     "source": "매일경제",
-     "published_at": "2026-12-21T09:51:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hNGJKNm5USVlmRmxFaTNoQjlENFp3LWdXclMyMUpvQXJqQi1ra2ZENzF3YW9yVU1VY2FxWWYzRkNVcDhKRFpaNDNqUDRRM3BiS3NyNURB?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-21T08:20:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "klasemen deportivo vs real madrid",
-   "prev_rank": 8,
-   "rank_change": "▼2",
-   "traffic": "100+",
-   "heat_score": 46,
-   "news_count": 7,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"Update Klasemen LaLiga Pasca Deportivo vs R…\" — BolaSkor 등 7건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "Barcelona",
-     "from": "news"
-    },
-    {
-     "label": "Liga",
-     "from": "news"
-    },
-    {
-     "label": "Spanyol",
-     "from": "news"
-    },
-    {
-     "label": "Mbappe",
-     "from": "news"
-    }
-   ],
-   "articles": [
-    {
-     "title": "Update Klasemen LaLiga Pasca Deportivo vs Real Madrid: Barcelona Juara Paruh Musim, Los Blancos Mengekor",
-     "source": "BolaSkor",
-     "published_at": "2026-12-21T01:00:00+09:00",
-     "url": "https://bolaskor.merahputih.com/post/read/update-klasemen-laliga-pasca-deportivo-vs-real-madrid-barcelona-juara-paruh-musim-los-blancos-mengekor",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Klasemen Liga Spanyol La Liga Usai Real Madrid Libas Deportivo 3-0, Pangkas Jarak dengan Barcelona",
-     "source": "MerahPutih",
-     "published_at": "2026-12-21T01:00:00+09:00",
-     "url": "https://www.merahputih.com/post/read/klasemen-liga-spanyol-real-madrid-menang-3-0-deportivo-mbappe",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Mbappe Menggila! Real Madrid Hajar Deportivo 3-0, Barcelona Masih Diburu",
-     "source": "viralsumsel",
-     "published_at": "2026-12-21T01:00:00+09:00",
-     "url": "https://www.viralsumsel.com/mbappe-menggila-real-madrid-hajar-deportivo-3-0-barcelona-masih-diburu/",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Hasil Liga Spanyol La Liga: Mbappé Borong Dua Gol, Real Madrid Tekuk Deportivo 3-0 dan Terus Kejar Barcelona",
-     "source": "MerahPutih",
-     "published_at": "2026-12-21T01:00:00+09:00",
-     "url": "https://www.merahputih.com/post/read/hasil-liga-spanyol-la-liga-mbapp-borong-dua-gol-real-madrid-tekuk-deportivo-3-0-dan-terus-kejar-barcelona",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Hasil Pertandingan: Real Madrid Pesta Gol, Manchester United Kian Terpuruk",
-     "source": "BolaSkor",
-     "published_at": "2026-12-21T01:00:00+09:00",
-     "url": "https://bolaskor.merahputih.com/post/read/hasil-pertandingan-real-madrid-pesta-gol-manchester-united-kian-terpuruk",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-21T08:10:00+09:00"
   }
  ],
  "daily": [
@@ -1123,5 +1155,5 @@
   "news_count": 2,
   "at": "2026-12-20T23:35:35+09:00"
  },
- "daily_runs": 27
+ "daily_runs": 28
 }
