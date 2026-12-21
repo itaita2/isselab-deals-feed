@@ -7,7 +7,13 @@ name: update-trends
 #  - trends/fetch_trends.py 가 Google Trends KR RSS · 네이버 자동완성 · Google Suggest ·
 #    Google News RSS(막히면 Bing News RSS) 를 모아 trends/trends.json 을 다시 쓴다.
 #  - 바뀐 파일만 trends/ 폴더 안에서 커밋·푸시한다 (다른 파일은 건드리지 않음).
-#  - 다른 자동화(특가 피드)가 같은 순간에 푸시해도 밀리지 않도록 rebase 후 최대 3회 재시도한다.
+#  - 다른 자동화(특가 피드)나 한밤중에 겹친 schedule·workflow_dispatch 실행이 먼저 푸시해도
+#    충돌이 남지 않도록, 시도할 때마다 최신 origin/$BRANCH 위로 새로 만든 trends/ 파일만 다시 얹어
+#    (git reset --mixed + git add trends) 커밋·푸시를 최대 5회 재시도한다. 머지·리베이스를 하지 않으므로
+#    Git 충돌 마커(<<<<<<<)가 파일에 남을 수 없다.
+#    (2026-12-22 #228: schedule 실행이 직전 workflow_dispatch 푸시와 rebase 충돌 → `|| echo` 가 삼켜
+#     trends.json 에 충돌 마커가 남고 신선도 확인이 JSONDecodeError 로 실패했던 사고의 재발 방지.)
+#  - 커밋 전에 trends.json 이 유효한 JSON 인지 먼저 검증한다.
 #  - 마지막에 피드가 실제로 몇 분 전 것인지 확인해 로그에 남긴다.
 #  - 비용 0원: GitHub Actions 무료 실행 + GitHub Pages 정적 파일.
 
@@ -48,22 +54,52 @@ jobs:
           git config user.name "isselab-bot"
           git config user.email "isselab@users.noreply.github.com"
           BRANCH="${GITHUB_REF_NAME:-main}"
-          git add trends
-          if git diff --cached --quiet; then
-            echo "변경 없음 — 커밋 생략"
-            exit 0
-          fi
-          git commit -m "chore(trends): 실시간 급상승 피드 자동 갱신 $(date -u +'%Y-%m-%d %H:%M') UTC"
-          for attempt in 1 2 3; do
-            echo "== 푸시 시도 ${attempt}회차 =="
-            git pull --rebase --autostash origin "$BRANCH" || echo "rebase 건너뜀(로컬이 최신일 수 있음)"
+
+          # 커밋 전 사전 검증 — 깨진 산출물은 절대 커밋·푸시하지 않는다
+          python3 - <<'PY'
+          import json, pathlib, sys
+          p = pathlib.Path('trends/trends.json')
+          try:
+              doc = json.loads(p.read_text(encoding='utf-8'))
+          except Exception as e:
+              print(f'::error::trends.json 이 유효한 JSON 이 아닙니다: {e}')
+              sys.exit(1)
+          if not doc.get('updated_at') or not doc.get('realtime'):
+              print('::error::trends.json 에 updated_at 또는 realtime 이 없습니다')
+              sys.exit(1)
+          h = pathlib.Path('trends/history') / f"{doc.get('date')}.json"
+          if h.exists():
+              try:
+                  json.loads(h.read_text(encoding='utf-8'))
+              except Exception as e:
+                  print(f'::error::{h} 가 유효한 JSON 이 아닙니다: {e}')
+                  sys.exit(1)
+          print(f"trends.json 사전 검증 통과 · {doc['updated_at']} · 키워드 {len(doc['realtime'])}개")
+          PY
+
+          # trends/trends.json · trends/history/*.json 은 fetch_trends.py 가 매 실행 새로 쓰는 산출물이라
+          # 수동 머지·리베이스가 필요 없다. 시도할 때마다 최신 origin/$BRANCH 로 HEAD·인덱스만 맞추고
+          # (git reset --mixed — 워킹트리의 새 trends/ 파일은 그대로 둔다) trends/ 만 다시 얹어 커밋한다.
+          # 이 방식은 충돌 마커를 만들지 않으며, 그 사이 다른 자동화가 푸시한 파일(특가 피드 등)은
+          # origin/$BRANCH 의 최신 내용을 그대로 보존한다.
+          for attempt in 1 2 3 4 5; do
+            echo "== 시도 ${attempt}회차 =="
+            git fetch origin "$BRANCH"
+            git reset --mixed "origin/$BRANCH"
+            git add -A trends
+            if git diff --cached --quiet; then
+              echo "원격과 동일한 trends/ — 커밋할 변경 없음"
+              exit 0
+            fi
+            git commit -m "chore(trends): 실시간 급상승 피드 자동 갱신 $(date -u +'%Y-%m-%d %H:%M') UTC"
             if git push origin "HEAD:$BRANCH"; then
               echo "푸시 성공 (${attempt}회차)"
               exit 0
             fi
+            echo "푸시 거부됨(그 사이 다른 자동화가 먼저 푸시) — 최신 origin/$BRANCH 기준으로 다시 시도"
             sleep 8
           done
-          echo "푸시 3회 모두 실패 — 이 실행은 수집 결과를 남기지 못했습니다." >&2
+          echo "푸시 5회 모두 실패 — 이 실행은 수집 결과를 남기지 못했습니다." >&2
           exit 1
 
       - name: 피드 신선도 확인
