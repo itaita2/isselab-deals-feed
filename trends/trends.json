@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-22",
- "updated_at": "2026-12-22T03:10:25+09:00",
- "updated_at_unix": 1797876625,
+ "updated_at": "2026-12-22T03:25:44+09:00",
+ "updated_at_unix": 1797877544,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,18 +22,18 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 9,
-   "total": 495,
+   "ok": 8,
+   "total": 451,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 1,
-   "total": 1,
+   "ok": 2,
+   "total": 12,
    "http": 200
   },
   "news_provider_last": "google_news",
   "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-22T03:10:25+09:00"
+  "fetched_at": "2026-12-22T03:25:44+09:00"
  },
  "realtime": [
   {
@@ -161,11 +161,11 @@
      "from": "news"
     },
     {
-     "label": "공략",
+     "label": "추경호",
      "from": "news"
     },
     {
-     "label": "추경호",
+     "label": "공략",
      "from": "news"
     },
     {
@@ -227,12 +227,12 @@
   {
    "rank": 3,
    "keyword": "대한민국",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 85,
    "news_count": 100,
-   "news_new_1h": 2,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"[알고보니] 대한민국은 왜 반도체 강국이 됐을까?\" — 강릉뉴스 등 100건이 함께 보도됐어요.",
    "related_naver": [
@@ -321,14 +321,14 @@
   {
    "rank": 4,
    "keyword": "버거킹",
-   "prev_rank": 3,
-   "rank_change": "▼1",
-   "traffic": "500+",
-   "heat_score": 80,
-   "news_count": 34,
+   "prev_rank": 4,
+   "rank_change": "-",
+   "traffic": "1000+",
+   "heat_score": 84,
+   "news_count": 33,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"버거킹, 와퍼주니어 등 2개 6000원·7000원 행사\" — 재경일보 등 34건이 함께 보도됐어요.",
+   "summary": "\"버거킹, 와퍼주니어 등 2개 6000원·7000원 행사\" — 재경일보 등 33건이 함께 보도됐어요.",
    "related_naver": [
     "버거킹 메뉴",
     "버거킹 행사",
@@ -357,11 +357,11 @@
      "from": "news"
     },
     {
-     "label": "버거킹 메뉴",
+     "label": "버거킹 플레임그라운드",
      "from": "suggest"
     },
     {
-     "label": "버거킹 플레임그라운드",
+     "label": "버거킹 메뉴",
      "from": "suggest"
     },
     {
@@ -415,8 +415,8 @@
   {
    "rank": 5,
    "keyword": "엘리자베스 올슨",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 53,
    "news_count": 1,
@@ -439,6 +439,10 @@
      "from": "suggest"
     },
     {
+     "label": "엘리자베스 올슨 올드보이",
+     "from": "suggest"
+    },
+    {
      "label": "엘리자베스 올슨 미드",
      "from": "suggest"
     },
@@ -448,10 +452,6 @@
     },
     {
      "label": "엘리자베스 올슨 리즈",
-     "from": "suggest"
-    },
-    {
-     "label": "엘리자베스 올슨 올드보이 시간 디시",
      "from": "suggest"
     }
    ],
@@ -469,8 +469,8 @@
   {
    "rank": 6,
    "keyword": "해커",
-   "prev_rank": 5,
-   "rank_change": "▼1",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 71,
    "news_count": 95,
@@ -501,7 +501,7 @@
      "from": "news"
     },
     {
-     "label": "화이트해커",
+     "label": "해킹",
      "from": "news"
     },
     {
@@ -563,14 +563,14 @@
   {
    "rank": 7,
    "keyword": "골드만삭스",
-   "prev_rank": 6,
-   "rank_change": "▼1",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 78,
-   "news_count": 55,
+   "news_count": 53,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"골드만삭스 2027년 투자…위험 보상·AI 중복 점검\" — 재경일보 등 55건이 함께 보도됐어요.",
+   "summary": "\"골드만삭스 2027년 투자…위험 보상·AI 중복 점검\" — 재경일보 등 53건이 함께 보도됐어요.",
    "related_naver": [
     "골드만삭스 주가",
     "골드만삭스 한국",
@@ -583,11 +583,11 @@
    ],
    "related_topics": [
     {
-     "label": "전망",
+     "label": "AI",
      "from": "news"
     },
     {
-     "label": "AI",
+     "label": "전망",
      "from": "news"
     },
     {
@@ -657,8 +657,8 @@
   {
    "rank": 8,
    "keyword": "김연아",
-   "prev_rank": 7,
-   "rank_change": "▼1",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 56,
    "news_count": 20,
@@ -750,15 +750,109 @@
   },
   {
    "rank": 9,
+   "keyword": "이시아",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 49,
+   "news_count": 11,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"‘솔로라서2’ 이시아, 35만 게임 유튜버의 반전 일상…“무병장수가 인생의 목…\" — 브릿지경제 등 11건이 함께 보도됐어요.",
+   "related_naver": [
+    "이시아폴리스 대구",
+    "이시아 배우",
+    "이시아 롯데아울렛",
+    "이시안",
+    "이시아폴리스",
+    "이시아 맛집",
+    "대구 이시아폴리스",
+    "이동국 이시안"
+   ],
+   "related_topics": [
+    {
+     "label": "솔로라서2",
+     "from": "news"
+    },
+    {
+     "label": "게임",
+     "from": "news"
+    },
+    {
+     "label": "유튜버",
+     "from": "news"
+    },
+    {
+     "label": "일상",
+     "from": "news"
+    },
+    {
+     "label": "이시안",
+     "from": "suggest"
+    },
+    {
+     "label": "이시아 배우",
+     "from": "suggest"
+    },
+    {
+     "label": "이시아 나이",
+     "from": "suggest"
+    },
+    {
+     "label": "이시아 미드",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "‘솔로라서2’ 이시아, 35만 게임 유튜버의 반전 일상…“무병장수가 인생의 목표”",
+     "source": "브릿지경제",
+     "published_at": "2026-12-21T18:47:00+09:00",
+     "url": "https://www.viva100.com/article/20261221501255",
+     "provider": "bing_news"
+    },
+    {
+     "title": "'솔로라서2' 이시아, \"무명장수가 인생의 목표\" 앤티크 하우스 공개",
+     "source": "nc",
+     "published_at": "2026-12-21T17:35:00+09:00",
+     "url": "https://www.nc.press/news/articleView.html?idxno=633740",
+     "provider": "bing_news"
+    },
+    {
+     "title": "36세 배우 이시아 \"집에서 게임 하다보니 연애하기 쉽지 않아\"",
+     "source": "헉스",
+     "published_at": "2026-12-21T15:24:00+09:00",
+     "url": "https://hugs.fnnews.com/article/202612211424091018",
+     "provider": "bing_news"
+    },
+    {
+     "title": "이시아, 여배우 최초 게임 유튜버..“아줌마·절벽” 악플 달려도 미소 (‘솔로라서2’)",
+     "source": "OSEN",
+     "published_at": "2026-12-21T14:11:00+09:00",
+     "url": "https://www.osen.co.kr/article/G1112925899",
+     "provider": "bing_news"
+    },
+    {
+     "title": "이시아, 배우 아닌 게임 유튜버 일상? \"집에만 있다 보니 새로운 사람 만날 기회 없어\"",
+     "source": "조선비즈",
+     "published_at": "2026-12-21T12:32:00+09:00",
+     "url": "https://biz.chosun.com/entertainment/tv/2026/12/21/GZSDMNJSMRTGCZTGMNRDIYZXGM/",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-21T22:50:00+09:00"
+  },
+  {
+   "rank": 10,
    "keyword": "오영준",
-   "prev_rank": 8,
+   "prev_rank": 9,
    "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 64,
-   "news_count": 30,
-   "news_new_1h": 0,
+   "heat_score": 62,
+   "news_count": 31,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"헌재, 曺 측 '소추권 남용' 주장 논의 … '이해충돌 논란' 김상환·오영준…\" — 뉴데일리 등 30건이 함께 보도됐어요.",
+   "summary": "\"오영준 헌법재판관 기피 검토…조희대 측 이번 주 결론\" — 재경일보 등 31건이 함께 보도됐어요.",
    "related_naver": [
     "오영준재판관",
     "오영주 나무위키"
@@ -773,16 +867,12 @@
      "from": "news"
     },
     {
-     "label": "재판관",
-     "from": "news"
-    },
-    {
      "label": "기피",
      "from": "news"
     },
     {
-     "label": "오영준 재판관",
-     "from": "suggest"
+     "label": "재판관",
+     "from": "news"
     },
     {
      "label": "오영준 판사",
@@ -795,9 +885,20 @@
     {
      "label": "오영준 판사 성향",
      "from": "suggest"
+    },
+    {
+     "label": "오영준 배우자",
+     "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "오영준 헌법재판관 기피 검토…조희대 측 이번 주 결론",
+     "source": "재경일보",
+     "published_at": "2026-12-22T03:03:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE52REdqbW5WYnNsNUprQlQ1WHRyYzh3aDZTdEYwOXBDWDBhWEpuMzZCdjU2SFBrMHBuMTV2bWJEektkWUdTZlNOc0pnbw?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "헌재, 曺 측 '소추권 남용' 주장 논의 … '이해충돌 논란' 김상환·오영준 기피·회피 문제도 검토",
      "source": "뉴데일리",
@@ -825,104 +926,9 @@
      "published_at": "2026-12-21T17:45:37+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBLenRFZkdsOWZVQl9PeVp3dW1KR3dEZUJzZG5nSDBTRWdYVGpXOTVVZ3lKZUdiTklUSjdwMThCeS1FcDg2TUJqYVN6QQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "조희대 측, 김상환·오영준 기피 신청 검토…\"이번 주 결정\"",
-     "source": "민주신문",
-     "published_at": "2026-12-21T17:37:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmdVFtNmgwVGVNei1jdXFabWpDUUZnaUh4NGY5dnk5dTJwU1M2RFRmdDVlOVcyem5wbEJvVHFfREo3cXNlRExRQUlwVGFUQ1lwQzdObzNVdW1mdFEtY3NWcS04dVYyOGM?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-21T22:40:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "홍원식",
-   "prev_rank": 9,
-   "rank_change": "▼1",
-   "traffic": "100+",
-   "heat_score": 54,
-   "news_count": 42,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"홍원식 전 남양유업 회장 2심 징역 5년…법정구속\" — 중앙일보 등 42건이 함께 보도됐어요.",
-   "related_naver": [
-    "홍원식당",
-    "홍원식품"
-   ],
-   "related_topics": [
-    {
-     "label": "남양유업",
-     "from": "news"
-    },
-    {
-     "label": "회장",
-     "from": "news"
-    },
-    {
-     "label": "징역",
-     "from": "news"
-    },
-    {
-     "label": "5년",
-     "from": "news"
-    },
-    {
-     "label": "홍원식 재산",
-     "from": "suggest"
-    },
-    {
-     "label": "홍원식 전 남양 유업 회장",
-     "from": "suggest"
-    },
-    {
-     "label": "홍원식 법정 구속",
-     "from": "suggest"
-    },
-    {
-     "label": "홍원식 남양 유업 회장",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "홍원식 전 남양유업 회장 2심 징역 5년…법정구속",
-     "source": "중앙일보",
-     "published_at": "2026-12-22T00:05:24+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsbzkwb1dzRnVaV0JzLXp3UFJmS0w4RmlEUkNwRmw3elZSR1B6blgxQVZVMDNVMm5mdUV3LXNmU0J3eUZfMWNOZWg2QV9HWHZOejVCSEVR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'배임' 홍원식 전 남양유업 회장, 2심서 징역 5년",
-     "source": "아시아뉴스통신",
-     "published_at": "2026-12-22T00:03:34+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sMFBmN1JZN2xWYkx2LW45S0t3dUFrQUxZMXpVanRWeHBoaVNEaERCZGxaRm5BaDBTblFjTmhvd1J3d3A1Vm9OV01KQTJ2OWhPWU4yY1U5bkE1cno2UnFrcjRNN2VzdEw5SVlZZUdlMEV1ZDBk?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘횡령·배임’ 홍원식 전 남양유업 회장 2심 징역 5년...법정 구속",
-     "source": "조선일보",
-     "published_at": "2026-12-21T22:55:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRXB4UmtZcUJQakRRVThsOXJfWWFmWkZwbVRoZzlfMGd6U3U4WGhoZ0JVbDNza0E4WENXNHdUUlFBdkR0UTBucGN1aEU3a1dacjNybDlZMC1CQ1BQNWZTbmJCQWo4QVAxUkpRM1hYWlhPTVhhWG5OTWRZemFkbGJFeVVJQ1VHelU?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[기업과 기업人.44] 남양유업 60년 막내린 경영...또다시 전 회장 사법심판대",
-     "source": "이세종경제",
-     "published_at": "2026-12-21T21:13:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95ZlNWSDRwS1ZxMG12NHJjUm96MTVxWTMxc19Pc3k4RjBGdVFVem5sZ2wyY3VQblZrNGZjUUZienZPbzlfeEs2WHBqc0dqY3pGQ3F5aXRSdTJGSVZnamRfbmd3TllxWUExbHhfQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘횡령·배임’ 홍원식 남양 전 회장, 2심서 징역 5년으로 늘어…법정구속",
-     "source": "KBS 뉴스",
-     "published_at": "2026-12-21T21:01:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvdHpIQURySm4xRmlUeUVTdl9Uc2EyaUZrZlVTQWxGQ0d1MkZPdGRCTEJsWUxXSXBPZ1hGOWlieDJLWGpMLVF5dkJfS2Z4Ym5OMHJ1SWl0ZkF5Z0kxZXFIcE00YUUxUQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-21T22:20:00+09:00"
   }
  ],
  "daily": [
@@ -931,37 +937,37 @@
    "keyword": "골드만삭스",
    "heat_score": 100,
    "peak_heat": 97,
-   "appearances": 13,
+   "appearances": 14,
    "best_rank": 1,
-   "total_heat": 1105.0,
-   "news_count": 55,
+   "total_heat": 1183.0,
+   "news_count": 53,
    "traffic": "1000+",
-   "summary": "\"골드만삭스 2027년 투자…위험 보상·AI 중복 점검\" — 재경일보 등 55건이 함께 보도됐어요.",
+   "summary": "\"골드만삭스 2027년 투자…위험 보상·AI 중복 점검\" — 재경일보 등 53건이 함께 보도됐어요.",
    "related_naver": [
     "골드만삭스 주가",
     "골드만삭스 한국",
     "티맵 골드만삭스"
    ],
    "related_topics": [
-    "전망",
     "AI",
+    "전망",
     "내년"
    ],
    "first_seen": "2026-12-22T00:10:27+09:00",
-   "last_seen": "2026-12-22T03:10:25+09:00",
+   "last_seen": "2026-12-22T03:25:44+09:00",
    "in_realtime": true
   },
   {
    "rank": 2,
    "keyword": "버거킹",
-   "heat_score": 92,
+   "heat_score": 93,
    "peak_heat": 94,
-   "appearances": 12,
+   "appearances": 13,
    "best_rank": 1,
-   "total_heat": 1014.0,
-   "news_count": 34,
-   "traffic": "500+",
-   "summary": "\"버거킹, 와퍼주니어 등 2개 6000원·7000원 행사\" — 재경일보 등 34건이 함께 보도됐어요.",
+   "total_heat": 1098.0,
+   "news_count": 33,
+   "traffic": "1000+",
+   "summary": "\"버거킹, 와퍼주니어 등 2개 6000원·7000원 행사\" — 재경일보 등 33건이 함께 보도됐어요.",
    "related_naver": [
     "버거킹 메뉴",
     "버거킹 행사",
@@ -973,7 +979,7 @@
     "어워즈"
    ],
    "first_seen": "2026-12-22T00:25:25+09:00",
-   "last_seen": "2026-12-22T03:10:25+09:00",
+   "last_seen": "2026-12-22T03:25:44+09:00",
    "in_realtime": true
   },
   {
@@ -981,9 +987,9 @@
    "keyword": "해커",
    "heat_score": 84,
    "peak_heat": 87,
-   "appearances": 12,
+   "appearances": 13,
    "best_rank": 2,
-   "total_heat": 926.0,
+   "total_heat": 997.0,
    "news_count": 95,
    "traffic": "100+",
    "summary": "\"비트고 CEO, “해커가 사토시 비트코인 탈취해도 충격 제한적”\" — 경향게임스 등 95건이 함께 보도됐어요.",
@@ -998,17 +1004,17 @@
     "협의체"
    ],
    "first_seen": "2026-12-22T00:25:25+09:00",
-   "last_seen": "2026-12-22T03:10:25+09:00",
+   "last_seen": "2026-12-22T03:25:44+09:00",
    "in_realtime": true
   },
   {
    "rank": 4,
    "keyword": "시장",
-   "heat_score": 77,
+   "heat_score": 79,
    "peak_heat": 87,
-   "appearances": 10,
+   "appearances": 11,
    "best_rank": 1,
-   "total_heat": 849.0,
+   "total_heat": 933.0,
    "news_count": 100,
    "traffic": "100+",
    "summary": "\"[포커스] 추경호 대구시장 \"돔구장 유치, 마지막까지 총력 다해야\"\" — 포커스데일리 등 100건이 함께 보도됐어요.",
@@ -1020,10 +1026,10 @@
    "related_topics": [
     "전력시장",
     "전통시장",
-    "공략"
+    "추경호"
    ],
    "first_seen": "2026-12-22T00:55:23+09:00",
-   "last_seen": "2026-12-22T03:10:25+09:00",
+   "last_seen": "2026-12-22T03:25:44+09:00",
    "in_realtime": true
   },
   {
@@ -1031,12 +1037,12 @@
    "keyword": "오영준",
    "heat_score": 77,
    "peak_heat": 73,
-   "appearances": 13,
+   "appearances": 14,
    "best_rank": 4,
-   "total_heat": 846.0,
-   "news_count": 30,
+   "total_heat": 908.0,
+   "news_count": 31,
    "traffic": "500+",
-   "summary": "\"헌재, 曺 측 '소추권 남용' 주장 논의 … '이해충돌 논란' 김상환·오영준…\" — 뉴데일리 등 30건이 함께 보도됐어요.",
+   "summary": "\"오영준 헌법재판관 기피 검토…조희대 측 이번 주 결론\" — 재경일보 등 31건이 함께 보도됐어요.",
    "related_naver": [
     "오영준재판관",
     "오영주 나무위키"
@@ -1044,10 +1050,10 @@
    "related_topics": [
     "김상환",
     "조희대",
-    "재판관"
+    "기피"
    ],
    "first_seen": "2026-12-22T00:10:27+09:00",
-   "last_seen": "2026-12-22T03:10:25+09:00",
+   "last_seen": "2026-12-22T03:25:44+09:00",
    "in_realtime": true
   },
   {
@@ -1055,9 +1061,9 @@
    "keyword": "김연아",
    "heat_score": 73,
    "peak_heat": 76,
-   "appearances": 13,
+   "appearances": 14,
    "best_rank": 2,
-   "total_heat": 809.0,
+   "total_heat": 865.0,
    "news_count": 20,
    "traffic": "100+",
    "summary": "\"고우림 ‘불후’서 댄스 후기…김연아 애잔한 눈빛\" — 재경일보 등 20건이 함께 보도됐어요.",
@@ -1072,13 +1078,13 @@
     "불후"
    ],
    "first_seen": "2026-12-22T00:10:27+09:00",
-   "last_seen": "2026-12-22T03:10:25+09:00",
+   "last_seen": "2026-12-22T03:25:44+09:00",
    "in_realtime": true
   },
   {
    "rank": 7,
    "keyword": "말자쇼",
-   "heat_score": 65,
+   "heat_score": 61,
    "peak_heat": 74,
    "appearances": 12,
    "best_rank": 5,
@@ -1095,11 +1101,11 @@
   {
    "rank": 8,
    "keyword": "대한민국",
-   "heat_score": 55,
+   "heat_score": 59,
    "peak_heat": 94,
-   "appearances": 7,
+   "appearances": 8,
    "best_rank": 1,
-   "total_heat": 610.0,
+   "total_heat": 695.0,
    "news_count": 100,
    "traffic": "200+",
    "summary": "\"[알고보니] 대한민국은 왜 반도체 강국이 됐을까?\" — 강릉뉴스 등 100건이 함께 보도됐어요.",
@@ -1114,37 +1120,30 @@
     "대상"
    ],
    "first_seen": "2026-12-22T00:40:25+09:00",
-   "last_seen": "2026-12-22T03:10:25+09:00",
+   "last_seen": "2026-12-22T03:25:44+09:00",
    "in_realtime": true
   },
   {
    "rank": 9,
    "keyword": "홍원식",
-   "heat_score": 53,
+   "heat_score": 49,
    "peak_heat": 63,
    "appearances": 10,
    "best_rank": 7,
    "total_heat": 583.0,
    "news_count": 42,
    "traffic": "100+",
-   "summary": "\"홍원식 전 남양유업 회장 2심 징역 5년…법정구속\" — 중앙일보 등 42건이 함께 보도됐어요.",
-   "related_naver": [
-    "홍원식당",
-    "홍원식품"
-   ],
-   "related_topics": [
-    "남양유업",
-    "회장",
-    "징역"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2026-12-22T00:55:23+09:00",
    "last_seen": "2026-12-22T03:10:25+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
    "rank": 10,
    "keyword": "술",
-   "heat_score": 53,
+   "heat_score": 49,
    "peak_heat": 84,
    "appearances": 8,
    "best_rank": 6,
@@ -1165,5 +1164,5 @@
   "news_count": 61,
   "at": "2026-12-21T23:55:24+09:00"
  },
- "daily_runs": 13
+ "daily_runs": 14
 }
