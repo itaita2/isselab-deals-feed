@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-21",
- "updated_at": "2026-12-21T12:40:23+09:00",
- "updated_at_unix": 1797824423,
+ "updated_at": "2026-12-21T12:55:33+09:00",
+ "updated_at_unix": 1797825333,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,31 +22,467 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 10,
-   "total": 563,
+   "ok": 9,
+   "total": 522,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": null
+   "ok": 1,
+   "total": 3,
+   "http": 200
   },
   "news_provider_last": "google_news",
-  "news_provider": "Google News",
-  "fetched_at": "2026-12-21T12:40:23+09:00"
+  "news_provider": "Bing News · Google News",
+  "fetched_at": "2026-12-21T12:55:33+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "박동원",
+   "keyword": "nep vs kuw",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "5000+",
-   "heat_score": 93,
-   "news_count": 36,
+   "traffic": "500+",
+   "heat_score": 68,
+   "news_count": 3,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"Umm-e-Hani and Tuba Hassan spin Pakistan to…\" — cricinfo.com 등 3건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "nep vs kuwait",
+     "from": "suggest"
+    },
+    {
+     "label": "nep vs kuw live score",
+     "from": "suggest"
+    },
+    {
+     "label": "nep vs kuw t20 scorecard",
+     "from": "suggest"
+    },
+    {
+     "label": "nep vs kuw live",
+     "from": "suggest"
+    },
+    {
+     "label": "nep vs kuwait live",
+     "from": "suggest"
+    },
+    {
+     "label": "kuw vs nep scorecard",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "Umm-e-Hani and Tuba Hassan spin Pakistan to ODI series win",
+     "source": "cricinfo.com",
+     "published_at": "2026-12-21T01:00:00+09:00",
+     "url": "https://www.cricinfo.com/series/pakistan-women-in-west-indies-2026-27-1564605/west-indies-women-vs-pakistan-women-3rd-odi-1564613/match-report",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Nep Vs Kuw set for Dec. 21 qualifier play-off in Kirtipur",
+     "source": "Mogaz Masr",
+     "published_at": "2026-12-20T23:02:00+09:00",
+     "url": "https://www.mogazmasr.com/163025",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Fisher fuels New Zealand belief after Head onslaught",
+     "source": "cricinfo.com",
+     "published_at": "2026-12-20T19:56:00+09:00",
+     "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-2nd-test-1528712/match-report-5",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-21T11:50:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "베트남",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 86,
+   "news_count": 96,
+   "news_new_1h": 10,
+   "news_provider": "Google News",
+   "summary": "\"이미연 주베트남 대사, 베트남 국회의장 예방…양국 협력 강화 논의\" — 파이낸셜뉴스 등 96건이 함께 보도됐어요.",
+   "related_naver": [
+    "베트남 환율",
+    "베트남항공",
+    "베트남 푸꾸옥",
+    "베트남 시간",
+    "베트남 나트랑",
+    "베트남 여행",
+    "베트남 다낭",
+    "베트남 날씨"
+   ],
+   "related_topics": [
+    {
+     "label": "횡령",
+     "from": "news"
+    },
+    {
+     "label": "영주사과",
+     "from": "news"
+    },
+    {
+     "label": "신한은행",
+     "from": "news"
+    },
+    {
+     "label": "신한베트남",
+     "from": "news"
+    },
+    {
+     "label": "베트남 환율",
+     "from": "suggest"
+    },
+    {
+     "label": "베트남항공",
+     "from": "suggest"
+    },
+    {
+     "label": "베트남 전쟁",
+     "from": "suggest"
+    },
+    {
+     "label": "베트남 여행",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "이미연 주베트남 대사, 베트남 국회의장 예방…양국 협력 강화 논의",
+     "source": "파이낸셜뉴스",
+     "published_at": "2026-12-21T12:36:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12MUM3VHZ4VXNVczJjTGt5SmYzNnJSa1pMS3M0aHlCRzJabTdlSmtlVzdrVXFiRWo3RUQ1c2RVZjliTGhRZzFjcUlnQjIzcnZCRk5IRDJHbGhsdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "고급 설날 여행 상품이 인기를 끌고 있으며, 일부 베트남 가족들은 푸꾸옥 여행에 5억 VND를 지출하고 있습니다.",
+     "source": "Vietnam.vn",
+     "published_at": "2026-12-21T12:33:17+09:00",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTnp6Z2dRNmg0aXV0U09oY3FFQ0c0M3p6MDNyNS16S0hvMnY0UEpnOG9mLUJQQktESGo2M2QtS2w2dG5TT3hmUWg3NEcxNGhuV0diYzR1R1VMRlFuazBjN3BsOHpQYmpmaEtLaHU2RWV3d21vUmFCcjlLSEh6eEZKREk5RUp4WnIxNkVMbnhHYzJBb3ZCdFlTd0pBanJtaGxj?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "원자력硏 “韓 원전 도입 경험, 베트남에 전수한다”",
+     "source": "인사이트N파워",
+     "published_at": "2026-12-21T12:25:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92eGFsZWZfWWNsMlZjNlVyZGF3bUtKN3R5NTlGSm5sUHJINnNVaWZjczQ2Nm1naEtsU2s0eVdUc3Q5a25RZEFaeUQtZjFRZjZjMHAtZS1SNmY4NExVcXNWMTJ1eHRnZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "2027년 베트남 국가대표팀의 공격진은 엄청나게 강한 체격을 가진 선수들로 구성될 것이다.",
+     "source": "Vietnam.vn",
+     "published_at": "2026-12-21T12:21:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOV2NGa2t6dkt1eXN5Y2FLV2tpWTdpcDhZUHMtNWh6WEF6Z1JzcUlBamZLQ1pJS0luLXBKSFY1cTV4b2JUWVhLYWRHSUEzd3lDSlgzYXV5RmdYVDYxcXBPUVdBVlh3TDJ2ZXhuSE51RVB6cDdwYjRoRkpLSVFyZTBIbkN0MHFZTDV4M0k5WVktWEFkelE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "영주사과, 베트남 5개 매장 진출 올해 11톤 수출",
+     "source": "일간대한뉴스",
+     "published_at": "2026-12-21T12:12:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EbVduR0N0LWxFRXBrNzJ0X3liUU1lY3pxUTZBMjR0NXdtOXJOckJfY2pWV0ZfMnp6QzFYcEtMTVROSW1mNnpHV2tUbktXbEtUWmZpeC0xY0o3c3NlblY0LWRZMi0tM0E?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-21T11:50:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "배정대",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "2000+",
+   "heat_score": 82,
+   "news_count": 32,
+   "news_new_1h": 9,
+   "news_provider": "Google News",
+   "summary": "\"두산 배정대 3년 14억 계약 승계…우익수 보강 완료\" — 재경일보 등 32건이 함께 보도됐어요.",
+   "related_naver": [
+    "배정대 fa",
+    "배정대 김다솔",
+    "kt 배정대",
+    "배정대 나무위키",
+    "배정대 키움",
+    "김다솔 배정대",
+    "배정대 한화",
+    "배구 김다솔 배정대"
+   ],
+   "related_topics": [
+    {
+     "label": "두산",
+     "from": "news"
+    },
+    {
+     "label": "사인",
+     "from": "news"
+    },
+    {
+     "label": "트레이드",
+     "from": "news"
+    },
+    {
+     "label": "김기연",
+     "from": "news"
+    },
+    {
+     "label": "배정대 fa",
+     "from": "suggest"
+    },
+    {
+     "label": "배정대 김다솔",
+     "from": "suggest"
+    },
+    {
+     "label": "배정대 fa 등급",
+     "from": "suggest"
+    },
+    {
+     "label": "배정대 연봉",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "두산 배정대 3년 14억 계약 승계…우익수 보강 완료",
+     "source": "재경일보",
+     "published_at": "2026-12-21T12:51:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1lSVh1Rno2SklBV2l1eHdYdjJZTEhLckRYcUNuWElzU1FXVGtGRUpLNGNSRmdWd0JGNlVjM3Nac0VQc3VvWkpsS0dNaw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘사인 앤 트레이드’ 두산이 먼저 요청했다! 정수빈 44억 잔류→왜 또 중견수 데려왔나 ”우익수 활용, 공수주 능력 고평가“",
+     "source": "Chosunbiz",
+     "published_at": "2026-12-21T12:42:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZnBoTTRNZDJ1OHJDOTlVY0ZxWEkyMUphamdYTDVaMldRMEdocEhhdVpjZWxULUFsTGZaRXJ5SUdYRDVZdGg2eF9peGlzNEYxc19VVVUtOG01U0syNF9CUEtrTkEwSDNDaGwyWm1RSmtDNjByTmN1MTNYZ25yajlSZ0x1RdIBlwFBVV95cUxQRGQzR2MtSENqejNxM3VYTDhJMXNnekgyRFJQLWJueHNUQ2gyc1VpVDJjbm1lLWJndzk4a3F5VXR4OUs5RVZqMW1Xc3FuTmFGbUJHSFExelNjRVY3N3pOUnlSUmltdGYySUVlYXlXQkVUMTBRS1Z6TVBWcFBLQ3Y2YnFkSldmOE5lQ1UxR0o3YmhFbkJtOHhR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "배정대 두산행 트레이드…김기연·천현재 kt로",
+     "source": "재경일보",
+     "published_at": "2026-12-21T12:30:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE52eVZHeU5ZT2hSSWR4NHlSbnEwTUNhUWh6WTVQWkJJUlMzMTB6MGdPRTIxbzB4TWNkUy1MUkIydmFSMUhNWFNBRkpNYw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "배정대, 3년 최대 14억에 '사인 앤 트레이드' 두산행…kt는 김기연+천현재 받는다",
+     "source": "노컷뉴스",
+     "published_at": "2026-12-21T12:19:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VUS1RZ2ptLUhKTXdUTnRCWl81Yks4MWpCdW9WVkZzTmJnbnRzNHFrcGhCS0FlXzJKdWdGX25RTllUQ1dub2dXdTU2V2NYTmN5UlE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "두산-kt와 사인＆트레이드...두산은 외야 해결사 얻고, kt는 뎁스 강화",
+     "source": "서울신문",
+     "published_at": "2026-12-21T12:18:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBSN2JQT2N0ZHBRUVZWRTZUVWhMbThKandVM2NrSU5kcFFtOUYyMXpBaFNzNHVhbXJHeFo0R1pBNDJMRmJ3T3F6MWg4LXM4UFdXZjQ3Qno1a1l6bmtBUUxIVFkxbTY2OEVwOEJYVS1sektvbElfMGp6TQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-21T11:40:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "김소유",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "1000+",
+   "heat_score": 68,
+   "news_count": 8,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"‘딱 52억 남았다’ 사상 첫 FA ‘1000억 시대’ 눈앞…마지막 대어 박동…\" — 스포츠서울 등 36건이 함께 보도됐어요.",
+   "summary": "\"김소유, 12월의 신부 됐다…’절친’ 송가인 직접 축가\" — MHN스포츠 등 8건이 함께 보도됐어요.",
+   "related_naver": [
+    "가수김소유",
+    "김소윤",
+    "김소율",
+    "미즈메디 김소윤",
+    "김소유두여인"
+   ],
+   "related_topics": [
+    {
+     "label": "송가인",
+     "from": "news"
+    },
+    {
+     "label": "결혼",
+     "from": "news"
+    },
+    {
+     "label": "박구윤",
+     "from": "news"
+    },
+    {
+     "label": "미스트롯",
+     "from": "news"
+    },
+    {
+     "label": "김소율",
+     "from": "suggest"
+    },
+    {
+     "label": "김소윤",
+     "from": "suggest"
+    },
+    {
+     "label": "김소유가수",
+     "from": "suggest"
+    },
+    {
+     "label": "김소유 두 여인",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "김소유, 12월의 신부 됐다…’절친’ 송가인 직접 축가",
+     "source": "MHN스포츠",
+     "published_at": "2026-12-21T12:11:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2dldqdlBjWDcxYWVOVmVEdVdkUW44eFlxeEx0UENCZDhET0FYMVlQUEEtTXV5ZXFOVzVUYlc0ZnRRM1Y2WlIxSU5UTWtQS3FjSFBUMjJsYWNidXFCbC1GRjVYdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘미스트롯’ 김소유, 비연예인과 결혼…송가인·박구윤 축가",
+     "source": "메디컬투데이",
+     "published_at": "2026-12-21T11:34:41+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuNnlDakI0RDVrMDFkR2dDT2lGNXBmVGdsMVQzZVI4d0dWUmdkUkF1ZGRUWGNBTnUwcTFPUDZkVjF4dnlzQ1ZTbkpobHFYMS1KUnp3d2ZRMWFnRktaNEIwMGdJSVRyVVVNRklGVQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김소유, 호텔 예식으로 새 출발…송가인·박구윤 무대 채워",
+     "source": "베타뉴스",
+     "published_at": "2026-12-21T11:25:23+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56NzhzMDdQWkV5TjUxcUR4VUFXLTN6ZVpDbWVaM0VHWkQ0S2FqT3VmMFRmRlQxcWk5YTl3U2lVUm1MNW5YZ21uZkJ2T01vYUcwMUdLd1NCODR4c0l4YVRKUTlvd1o?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘미스트롯’ 출신 김소유, 결혼…“평생 함께하기로 약속”",
+     "source": "매일경제",
+     "published_at": "2026-12-21T10:33:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBkTjkzUVF1Z1N0UkREa1pPc0w3MUc3dlJJMWZVdVpLY1dmU1ZkZXlIY0E0cHdiNGM2Ukl2cnBweENPSkMxc3c?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김소유, 20일 결혼…송가인·박구윤 축가로 함께했다",
+     "source": "재경일보",
+     "published_at": "2026-12-21T10:04:13+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hdm1JdncxNW9CdnpqbUR3elRxdkRiWUt1al8zY19PNWpUVTR3TnJLbDVKV283S2g4MVpXSkVhTDQzZXRYajBYZGZRUQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-21T11:40:00+09:00"
+  },
+  {
+   "rank": 5,
+   "keyword": "한지민",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 75,
+   "news_count": 66,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"“이 조합 실화?” 한지민·한효주·박보영·정호연 한자리에\" — 서울뉴스통신 등 66건이 함께 보도됐어요.",
+   "related_naver": [
+    "한지민 최정훈",
+    "한지민 나무위키",
+    "한지민 잔나비",
+    "한지민 이서진",
+    "한지민 가방",
+    "한지민 mbti",
+    "한지민프로",
+    "한지민 모자"
+   ],
+   "related_topics": [
+    {
+     "label": "이서진",
+     "from": "news"
+    },
+    {
+     "label": "그사친",
+     "from": "news"
+    },
+    {
+     "label": "그냥사람친구",
+     "from": "news"
+    },
+    {
+     "label": "선물",
+     "from": "news"
+    },
+    {
+     "label": "한지민 최정훈",
+     "from": "suggest"
+    },
+    {
+     "label": "한지민 결혼",
+     "from": "suggest"
+    },
+    {
+     "label": "한지민 나이",
+     "from": "suggest"
+    },
+    {
+     "label": "한지민 남편",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "“이 조합 실화?” 한지민·한효주·박보영·정호연 한자리에",
+     "source": "서울뉴스통신",
+     "published_at": "2026-12-21T12:43:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Sa0VlRFdueG41ZU1LMk1NUzhiVE1EQnc1MXQyYklpQUFxU1h5S281VW1wVC01LUdDNldRZjBlQVE2Y3hrWXhrUVEwMWhPLXdwMEI0Y1VhZkVwRTM1bzlyNS0waW1HcThqT3R3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'핑계고'서 뭉친 미녀들…한효주부터 박보영·한지민까지 '눈호강 비주얼' [★해시태그]",
+     "source": "www.xportsnews.com",
+     "published_at": "2026-12-21T11:15:43+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Qc3BkeDVyc3hMdVRub1Y2enZNR2JqazIwUnNnU1N2YVdKVVY0MGhhVEdGVEtsOTl5UWx1S1gwZUt1SHYzOUxfWWpWQ25PejdXTzM3UQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "한지민부터 박보영까지…다들 늙지를 않네",
+     "source": "뉴시스",
+     "published_at": "2026-12-21T10:53:57+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HbXU3LUJ6bEdxMmJkVTVMeUp2cmlhR0dVOTRCVUM1Z0JtbGItdnZrWFVmRl9HRVZoSWE3SnQ4eEV0d1FTVFMyakYyWm9SZDlNLWRYSFE0d21lXzlrdldrT9IBeEFVX3lxTE1DbjA3dXlxTGtGTVl6YnJadWtuX08wY3ROVDZKaWlpdWd3ajNmdEZjNTFTVVFmdGxQc1lra3hCUDlDR0dOSTkzZ2xpMHpUYkQ4SXYyeHJfTXYySUtLWHNUYkIydGlTTXVZYTI5b1NsSnBVWm9wQzAzZQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "한지민도 “내 거” 찜했다‥한효주, 핑계고 시상식 뜬 올화이트룩 여신",
+     "source": "뉴스엔",
+     "published_at": "2026-12-21T10:30:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xX1pDSmdNRFc2Zl85b0JjQUZWRDdfZ3hEcF9nOFNQd3d5U1JYSDVUbWNzVTJNU2FGa2tkaVVhZFFPdDVyVlJQYzk0SzRwSlB5T2NkOExsSkhiVGt5clNGdVZPUlhjMHBo?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'최정훈♥' 한지민, 40대 중반이라고?..'세월 역행' 동안 미모",
+     "source": "스타뉴스",
+     "published_at": "2026-12-21T00:40:46+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmZm1iMkd4dWduenRVS3NacmFBam1VRnVkcnFka1VKYXRENU1tSTNyMlJXTFRnS19SbEF6T2FJbktWak9sRlBRbDkxTTV3NWFfeTJaSkVpR3RrcW9JcVZyU0tmcnIzdTkxR2h6cjVFZ3U4N2c?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-21T11:40:00+09:00"
+  },
+  {
+   "rank": 6,
+   "keyword": "박동원",
+   "prev_rank": 1,
+   "rank_change": "▼5",
+   "traffic": "5000+",
+   "heat_score": 78,
+   "news_count": 36,
+   "news_new_1h": 2,
+   "news_provider": "Google News",
+   "summary": "\"프로야구 FA 22명 중 13명 계약…박동원 등 9명 협상 지속\" — 재경일보 등 36건이 함께 보도됐어요.",
    "related_naver": [
     "박동원 fa",
     "박동원 삼성",
@@ -93,6 +529,13 @@
    ],
    "articles": [
     {
+     "title": "프로야구 FA 22명 중 13명 계약…박동원 등 9명 협상 지속",
+     "source": "재경일보",
+     "published_at": "2026-12-21T12:40:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Bb3BNQmJXd0J3WnJDeHVWQVFVcFFOSWFFQ2RKd1I2WTVnVHY1T1J6TXVPS2tWdXRxLXlrdWRMaGotWWZzbGdkdlMyYw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "‘딱 52억 남았다’ 사상 첫 FA ‘1000억 시대’ 눈앞…마지막 대어 박동원의 몸값은? [SS포커스]",
      "source": "스포츠서울",
      "published_at": "2026-12-21T12:22:54+09:00",
@@ -119,28 +562,21 @@
      "published_at": "2026-12-20T21:15:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zYWhDaEZUX01ucVZvUGwzaWJLbV85aFpkZmU5ZFdsRk5KZ2V3MmJpb1A0ZDMxT2MweGdiWFRxR3VWdWNmUGtkNEJ3V1F0cHVpYnJnNkRyZVE?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "LG 박동원 측, 먼저 연락해 세 번째 협상 성사…열흘째 타 구단 적극 오퍼는 안 보인다",
-     "source": "위키트리",
-     "published_at": "2026-12-20T17:34:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wd01IR3hOd0Q3Z0N4Yjc0N0k2V1kwT0tReDZrSmVEdnFuVnMzTWxtVkRfQlR0QlpIYnIyMi10RjB3N3EyV2NXNGVGMVpFazZENHl5T3J3?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-21T11:30:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 7,
    "keyword": "손주",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "▼5",
    "traffic": "2000+",
-   "heat_score": 88,
-   "news_count": 50,
+   "heat_score": 73,
+   "news_count": 49,
    "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"외손주 15만엔, 친손주 3000엔…손주 용돈 차이가 부른 거리두기\" — 재경일보 등 50건이 함께 보도됐어요.",
+   "summary": "\"외손주 15만엔, 친손주 3000엔…손주 용돈 차이가 부른 거리두기\" — 재경일보 등 49건이 함께 보도됐어요.",
    "related_naver": [
     "손주은",
     "손주 뜻",
@@ -161,11 +597,11 @@
      "from": "news"
     },
     {
-     "label": "박미선",
+     "label": "제주시",
      "from": "news"
     },
     {
-     "label": "제주시",
+     "label": "공개",
      "from": "news"
     },
     {
@@ -195,9 +631,9 @@
     },
     {
      "title": "함안군, 하반기 아이(손주)돌봄교실 성료",
-     "source": "경남도민뉴스",
-     "published_at": "2026-12-21T12:11:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1GcUlQNU51ckdFNFluWHRaWWc4aUlEVzhwWVhnckdJZHZET3VqZ2MzcVUtb2ZxOVgxZnp6ZTRFdUJOUE5FeVczbkNZNzBDWk9ySFVSZ0VGdG40dUZsSUNKWGEtbw?oc=5",
+     "source": "뉴스투게더",
+     "published_at": "2026-12-21T12:10:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51aDFyMU5zaUotMmVsN2RfY3lmb1Q4R1BQai16RWVrRmVFLTRDTVAxZUpNdVFaYzRnQUJRcHcybl9DOGQtWGF3THZlTjJxQjdCdEFQTUkxbWo2ejRoUHFj?oc=5",
      "provider": "google_news"
     },
     {
@@ -225,16 +661,16 @@
    "pub_at": "2026-12-21T11:10:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 8,
    "keyword": "한국여자프로골프협회",
-   "prev_rank": 2,
-   "rank_change": "▼1",
+   "prev_rank": 3,
+   "rank_change": "▼5",
    "traffic": "500+",
-   "heat_score": 80,
-   "news_count": 57,
+   "heat_score": 64,
+   "news_count": 56,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"KLPGA 2027 홍보모델 12명 발표…첫 외국인 포함\" — 재경일보 등 57건이 함께 보도됐어요.",
+   "summary": "\"KLPGA 2027 홍보모델 12명 발표…첫 외국인 포함\" — 재경일보 등 56건이 함께 보도됐어요.",
    "related_naver": [
     "한국여자프로골프협회 채용",
     "한국여자프로골프협회 KLPGA"
@@ -249,11 +685,11 @@
      "from": "news"
     },
     {
-     "label": "연속",
+     "label": "유지나",
      "from": "news"
     },
     {
-     "label": "유지나",
+     "label": "연속",
      "from": "news"
     },
     {
@@ -313,16 +749,16 @@
    "pub_at": "2026-12-21T11:00:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 9,
    "keyword": "중앙일보",
-   "prev_rank": 3,
-   "rank_change": "▼1",
+   "prev_rank": 4,
+   "rank_change": "▼5",
    "traffic": "1000+",
-   "heat_score": 83,
+   "heat_score": 68,
    "news_count": 100,
-   "news_new_1h": 12,
+   "news_new_1h": 5,
    "news_provider": "Google News",
-   "summary": "\"24년 된 광화문점 문 닫은 스타벅스, 세종문화회관 옥상에 매장 연다\" — 중앙일보 등 100건이 함께 보도됐어요.",
+   "summary": "\"“힙한 장소로 입소문”…400만 관람객 국립현대미술관 찾은 강유정\" — 중앙일보 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "중앙일보 대학평가",
     "중앙일보 미술대회",
@@ -335,10 +771,6 @@
    ],
    "related_topics": [
     {
-     "label": "반도체",
-     "from": "news"
-    },
-    {
      "label": "AI",
      "from": "news"
     },
@@ -347,7 +779,11 @@
      "from": "news"
     },
     {
-     "label": "12월",
+     "label": "반도체",
+     "from": "news"
+    },
+    {
+     "label": "오늘의",
      "from": "news"
     },
     {
@@ -368,6 +804,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "“힙한 장소로 입소문”…400만 관람객 국립현대미술관 찾은 강유정",
+     "source": "중앙일보",
+     "published_at": "2026-12-21T12:37:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ab0hDNV9WOGtwS3daRXZRVkg5Z0VXeDRSNFMxU0dGWTh0RzF0M0NyTk52Z1FNVlRTZ0hRNWNYZTkyMkZ4VTNIRTJhM21xaE4yUFVZVW9n?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "24년 된 광화문점 문 닫은 스타벅스, 세종문화회관 옥상에 매장 연다",
      "source": "중앙일보",
@@ -395,24 +838,17 @@
      "published_at": "2026-12-21T12:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SRnJaWERBWlRmNUR4UWxCT0hCbFJ1WTJmdm1WdG9mUTZUWDNQVkxkTFAxWU5PUHNFcWRnUjBEWmdsSy1Ia2JhaXNXMVUzT01UbzdrVzBn?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "“이순채 본받으라” 팀장 훈계에 직장인 불만",
-     "source": "중앙일보",
-     "published_at": "2026-12-21T11:49:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uVDVvVzh6NGNVa3BsWndSa1l1U2Z1Y2sycjM4RFFDTHFHTkVGSC1VUGszZGNheHFhSVhweGRzU0FuRmdySGVKbzNoeWJWb2Zzc2dscEln?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-21T11:00:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 10,
    "keyword": "스타필드 빌리지 청주",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "prev_rank": 5,
+   "rank_change": "▼5",
    "traffic": "200+",
-   "heat_score": 71,
+   "heat_score": 56,
    "news_count": 79,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -499,455 +935,6 @@
     }
    ],
    "pub_at": "2026-12-21T11:00:00+09:00"
-  },
-  {
-   "rank": 6,
-   "keyword": "구축함",
-   "prev_rank": 5,
-   "rank_change": "▼1",
-   "traffic": "200+",
-   "heat_score": 57,
-   "news_count": 13,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"캐나다가 다시 찾은 K조선…HD현대重, 구축함 사업서 조 단위 수주 기대\" — 더퍼블릭 등 13건이 함께 보도됐어요.",
-   "related_naver": [
-    "구축함 뜻",
-    "이지스 구축함",
-    "줌왈트급 구축함",
-    "구축함 프라모델",
-    "구축함 모형",
-    "구축함의뜻",
-    "구축함 레고",
-    "구축함 호위함"
-   ],
-   "related_topics": [
-    {
-     "label": "차세대",
-     "from": "news"
-    },
-    {
-     "label": "교체",
-     "from": "news"
-    },
-    {
-     "label": "연기",
-     "from": "news"
-    },
-    {
-     "label": "HD현대",
-     "from": "news"
-    },
-    {
-     "label": "구축함 순양함 차이",
-     "from": "suggest"
-    },
-    {
-     "label": "구축함 뜻",
-     "from": "suggest"
-    },
-    {
-     "label": "구축함 영어로",
-     "from": "suggest"
-    },
-    {
-     "label": "구축함 가격",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "캐나다가 다시 찾은 K조선…HD현대重, 구축함 사업서 조 단위 수주 기대",
-     "source": "더퍼블릭",
-     "published_at": "2026-12-21T12:08:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lZ0VzdDZHSG1DREQyemF6amxLWkZHZDh6QnRlOFJ6cnRqekpJM3RMc2tYbWFyNHpPemxQem94U2w2YTdMYVNwYm5RZm05V3k0ZTNjdmpUNzA1WW8zbWxUd2o4VnEzUHVHZFJZ0gFvQVVfeXFMUGItX1pfUDVtZFJWaTFuYkhBSUZ5VV9xTUtIdmJXQTFNVTlTREZMaDFnTHpJdXNUaUpXVTNWZDFNby0yazRTZ2M4RmJmazltcC1iNHpfSUlDUXN2bE9aeDUyRmdkcFJDRjVuM1dsRndF?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "HD현대중공업, 캐나다 75조원 차세대 구축함 설계·건조 협력 논의",
-     "source": "재경일보",
-     "published_at": "2026-12-21T10:32:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91QnVXaFZnUC02LW53R3hJaDZtZk9temVVbnNiMmZnVW5FSFpHcnFqbGJQUjNLT3RZQVA4aXFHZWc1VXlsRTU2UzhiNA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "한국에 맡긴 호위함은 '뚝딱' 수리 완료 인도 [여의도 Pick!]",
-     "source": "MTN 머니투데이방송",
-     "published_at": "2026-12-21T08:41:24+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5aFVaMThRY3I3d1g3VFp1SVJMMktoNkVMVjFLa1J2R0tIY2FpS0tpd0w1SlMxc2V4U0dtTGVLclZycklCTkVkYWFIbnprOW9IWnFlMmVlSlVMdWpxa3BJ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "75조원 차세대 구축함 사업… 加, HD현대重에 참여 요청",
-     "source": "동아일보",
-     "published_at": "2026-12-21T00:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNdDJfUHdNNVpTNXl3YklMcjFudW5XZ0M3RE9ZZER6T0ViVEtYbi0tN083Sk84QzR3U3ppRVExazFVdlBHTnFoeDdQYi1nY1BnVVZPVWtqaHEtQmxiZWloeU5CVWFOLVZTNnpXVEx4NVNGLWtxU3fSAWZBVV95cUxNdHhaRUV5bFgtUWxDME94Y1g2RGtjdDlST3FwWnZ5cUJiWkJXYUZnc3JtdnBvUTRHenFkVTJsdDk5TWxfZUlPcHBzRG1tbmtQTm5kemxfWGtiRVpsZTUyNmhrek16cHc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "캐나다, HD현대에 구축함 건조 지원 요청",
-     "source": "파이낸셜뉴스",
-     "published_at": "2026-12-20T19:36:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYR0l3SVhScTF0SG9HcVZzQjd3LU5zT0xsd3NpMUNGdFIzTVdFT1NqSGhHMEdhdEdpeEYtMHpselhXTFdnaC1RLUQ4VlZsRGpFLWcxLXlTMFN4UQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-21T11:00:00+09:00"
-  },
-  {
-   "rank": 7,
-   "keyword": "안랩 주가",
-   "prev_rank": 6,
-   "rank_change": "▼1",
-   "traffic": "200+",
-   "heat_score": 64,
-   "news_count": 68,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"[특징주] 안랩, 해킹 사고에 보안 투자 기대.. 17%대 '급등'\" — 글로벌이코노믹 등 68건이 함께 보도됐어요.",
-   "related_naver": [
-    "안랩 주가전망",
-    "안랩 주가 상승 이유",
-    "안랩 주가 전망 목표가",
-    "안랩 주가 급등",
-    "안랩 주가 가격",
-    "안랩 주가전망가격",
-    "안랩 주가 전망 분석",
-    "안랩 주가 배당금"
-   ],
-   "related_topics": [
-    {
-     "label": "안철수",
-     "from": "news"
-    },
-    {
-     "label": "급등",
-     "from": "news"
-    },
-    {
-     "label": "1년",
-     "from": "news"
-    },
-    {
-     "label": "재산",
-     "from": "news"
-    },
-    {
-     "label": "안랩 주가 전망",
-     "from": "suggest"
-    },
-    {
-     "label": "안랩 주가 상승 이유",
-     "from": "suggest"
-    },
-    {
-     "label": "안랩 주가 토스",
-     "from": "suggest"
-    },
-    {
-     "label": "안랩 주가 하락 이유",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "[특징주] 안랩, 해킹 사고에 보안 투자 기대.. 17%대 '급등'",
-     "source": "글로벌이코노믹",
-     "published_at": "2026-12-21T10:50:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUGNvenVKNFIyaVQxZkU3N2dOOVVqNmM1bXFNMFBEenFFaEVSTm9iQkJjLU5kQURHV1piR0lIdkQwc2otS3JZMGJjTjBWRTdRbEQxcGdQYXRiYWlsSjlVaDhNcGd2cXRaY1I3SHd1bVBaem04Z0QyRkprRWVuLTB6WW50Y3U?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "안랩, 장중 17%대 급등하며 38만 원선 돌파",
-     "source": "재경일보",
-     "published_at": "2026-12-21T10:23:20+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1HbGFna0p2Mkg0VXBnSVJlQlVTU0pjTjdpZnJiS1dQNURzWmNOajAwUnRxRUZwa1lIN3RuLWVqdThlNDVybzVHbnMyVQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[기업분석] 안랩, V3 넘어 AI 보안시장 정조준…해킹 공포가 키운 성장 엔진",
-     "source": "CEONEWS",
-     "published_at": "2026-12-21T10:22:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ubjM2WE1reXZTYVZ2RGRqUEZSUWRCb3VKcVg3X2U5TW5CemRhd1BSQ3ZGcHJoNGNiMWkxN25UUS0zMmc3bDlObnc4MnM5OHlIRTJXT0N2SzByZHcycUFV?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "안랩 주가 9.6% 급등…정보보안 테마 강세",
-     "source": "재경일보",
-     "published_at": "2026-12-21T10:11:14+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA2Q0Nlc3VUVWJXc005WXgzRjJrQUhxaHRuWTVFR0dBRHFEZUh1MWxjSl9uYlJuNXoxQ1oyRldMZ2pNZEJ4UlQtQmpEZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "석 달 만에 주가 7배 뛰었다…연말 증시 달군 '이 종목'",
-     "source": "한국경제",
-     "published_at": "2026-12-21T09:22:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qSkdUaG5TbTZnRUdiYk5qMVg4alB5VGkwYUZ6Y0h1RUsxU29tczBmeW4wS3BRQ2EtV2M0ZDlmZENFbFpaUkZrRDRLUW9zUFp4V2tWcElRdmlqUQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-21T11:00:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "행정",
-   "prev_rank": 7,
-   "rank_change": "▼1",
-   "traffic": "100+",
-   "heat_score": 61,
-   "news_count": 100,
-   "news_new_1h": 24,
-   "news_provider": "Google News",
-   "summary": "\"野 불참 속 법사위…與, 법원행정처장과 충돌\" — 연합뉴스TV 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "행정안전부",
-    "행정안전부 장관",
-    "행정복지센터",
-    "행정공제회",
-    "행정 뜻",
-    "행정사",
-    "행정학과",
-    "행정고시"
-   ],
-   "related_topics": [
-    {
-     "label": "적극행정",
-     "from": "news"
-    },
-    {
-     "label": "선정",
-     "from": "news"
-    },
-    {
-     "label": "우수기관",
-     "from": "news"
-    },
-    {
-     "label": "충남도",
-     "from": "news"
-    },
-    {
-     "label": "행정안전부",
-     "from": "suggest"
-    },
-    {
-     "label": "행정공제회",
-     "from": "suggest"
-    },
-    {
-     "label": "행정고시",
-     "from": "suggest"
-    },
-    {
-     "label": "행정안전부 장관",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "野 불참 속 법사위…與, 법원행정처장과 충돌",
-     "source": "연합뉴스TV",
-     "published_at": "2026-12-21T12:28:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZeW0zVWpwb294RVFNRFVrdDQ3c3dzcmRaTGJUbFJlNDdfNk9mOGNiMWw4SjB6TGF3UlNfS2p0S09wdWkwRDF4bDVXbGJDbUEwT0lNVXdtLUs5SVV2WlpZSjZVQ25LUzg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "유경현 경기도의원, 도정·교육행정 투명성 조례 통과",
-     "source": "동방일보",
-     "published_at": "2026-12-21T12:26:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9obmFrYmo3Qmw2OGpDcnRuV1oteFRGMFRqTl83bUQyREo5M0Z4TkRGOEVUMU1TQ2x3b3dmUFdLOXRGWGR3ajlSdjVCci1DbUJFOUtPYWVhNkEzWUdHQW5adkZWX2p4LVloMW1YejZVS05rSms?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[포토] 한준호 행정안전부 장관, 행안위 전체회의 인사말",
-     "source": "뉴데일리",
-     "published_at": "2026-12-21T12:23:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5nem9mTUVGaG85TzY5MDF3N1Q4TXVoVTJ6ZGxFWVliSXhabVJVSXhHNVcxYnJqbktVLXY4am5mSzM5eDR3dUhVazFIbWRNLXdSR3ZpcVdlcHVwNGNWN1p3TzVmRWdWVms3QWhvR1hXMUN3RzFvbkJULW01UdIBgAFBVV95cUxPMEhER0VoaG1XTVk4R1paMTEteWFXTWsxRk9RM1RVUUQzdkFSRmEwd3VZOWR3MndHLUhMcDFnX2lTZlYxRDA4SWpmNS1aSmpjbUtQdTY3OXRKbzIwOGpibW92cFNneGZXdGNUS0xYTnNmV19XYXBpNkV1RktZTkxTZA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[포토] 단상으로 향하는 한준호 행정안전부 장관",
-     "source": "뉴데일리",
-     "published_at": "2026-12-21T12:22:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAyd2pONkdMMnJHb3BYYW96SERaTkl6UTVJR3VETC1KWU9hdWY1SU53X3VuU0Rlbk9nN1MxZmlRZjU1dTQzUVVOQUJVR0tpRW85Qy1ZaHVfNDhkWE9SVWc2QkxTMk5GcFB0bHR2TWlsZFdqeHAyRERnOXRwc9IBgAFBVV95cUxNSTVTSWJicVh5NWlMRVNrODlSYV9TUkRnYUhZaU9QTjVLZ0hLSFJsQ1lyLUpXUnFleUwwYkJfTGZOR0lYVUVoMDlmdy1EdWhCN1NkVzN4VEtsOFZWUlFMRWFwRFpseHFpUmZMY0g4S2lLLVR0UzBveDJpUkdPZVZCRg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이기형 김포시장, ‘2026 한국청년의정 행정대상’ 수상",
-     "source": "경인신문",
-     "published_at": "2026-12-21T12:19:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtelNTM2JlTDBuWldqSlFrUnZReHJuRGR1MlJFbW9FY1RyRm45aTNrN2lHVXMwUmhkcjlKVFhPTnZ0VFRVZTZRdW1fS3VwVWIzNEYtSjA5RWMtU2dBZi01VENjYmFpWDA?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-21T11:00:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "국민명령서",
-   "prev_rank": 8,
-   "rank_change": "▼1",
-   "traffic": "500+",
-   "heat_score": 58,
-   "news_count": 34,
-   "news_new_1h": 5,
-   "news_provider": "Google News",
-   "summary": "\"서강대교 고공 농성…'국민명령서' 발표 요구에 출근길 혼란\" — 톱스타뉴스 등 34건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "서강대교",
-     "from": "news"
-    },
-    {
-     "label": "발표",
-     "from": "news"
-    },
-    {
-     "label": "고공",
-     "from": "news"
-    },
-    {
-     "label": "남성",
-     "from": "news"
-    },
-    {
-     "label": "국민명령서발표",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "서강대교 고공 농성…'국민명령서' 발표 요구에 출근길 혼란",
-     "source": "톱스타뉴스",
-     "published_at": "2026-12-21T12:22:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5JQVZzOUFaY2wydnBxMmEwMVRwNUhjWmV5SjkyUm9DR09tS18xOUJpdFBKU0xvaHVFaVMxa2lNbmw3VjlPTDRkR1kxUGxqV3hPRGdKR004VFBJd1BVYjZuMDdsUm9zbnlITG1PUmxVXzZEUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“생방송 연결하라”…서강대교 고공 시위로 교통혼잡",
-     "source": "시사저널",
-     "published_at": "2026-12-21T12:00:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03U1lPN3BGTHo2MmM0YklENnpxXzFoRnZYZHpjR1FoVGJKQTdtTXkxR2dWeEJWV3hpUUc0bDl3RF9SZ3dOeElrQURqSTdMb1NqbW1iUVliS1J2QmVSbXpPT09Vc2tKWlk0LURYRUdkZ9IBc0FVX3lxTE9jVDNjaml1LW1OM2V1dkVmVDd3TUtfVFd5TzlQZ2U4dGhHS2d3TlBzZDVseGJqWnFlMXFJRXZYakJXMnJlQ1V5UGZTOVIyOWktd0dYTlJnb0l1ckg0cldBSEZhYW9TbE1FYUpTRTEwWTFleXM?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "서강대교 남단서 '국민명령서' 생방송 요구 고공 시위…도로 통제",
-     "source": "뉴스핌",
-     "published_at": "2026-12-21T11:54:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UOXNkam8za080VW5kSDR1SEhkUmNWRU5uY3h4SVB4Q205TnI2dmtpbnlRdVlxMTNkWklPYzJuRUlJcWIxUEJFTkpzTkJ3Sl91VmdKWnMzdXFjbjAt?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "서강대교 남단서 '국민명령서' 생방송 요구 고공 시위…도로 통제",
-     "source": "뉴스핌",
-     "published_at": "2026-12-21T11:50:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00UjBNdVZPOUhkNEVjQy1pRmcxa1ZLZXN6YTZOdExtUEU2dVpMRkZvSEN0NDNveklVVGhRd0F2RUc3cmxudEQ3VTV4OXhTUnp5SGlKQm1XMkNTWGVw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "\"생방송 연결해 국민명령서 발표\"…서강대교서 3시간 넘게 고공 시위(종합)",
-     "source": "뉴스1",
-     "published_at": "2026-12-21T11:49:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FSmNCSl85ZDJCSTBtc0ZSUW5ScmtaNkIwV3ZOYTZKV2JzMWlCSHJocXhvdkwyQnJSMWV0TTdwa1BUR2l4bUhXSVpweEVoTHhLeks3RTdsN1FtczNNNzMxNl9FTkU?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-21T10:50:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "한양증권",
-   "prev_rank": 9,
-   "rank_change": "▼1",
-   "traffic": "200+",
-   "heat_score": 49,
-   "news_count": 26,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"한양증권, 연금저축펀드 투자·절세 교육 콘텐츠 공개\" — 코리아리포트 등 26건이 함께 보도됐어요.",
-   "related_naver": [
-    "한양증권 주가",
-    "한양증권 민은기",
-    "한양증권 채용",
-    "한양증권우",
-    "한양증권 연봉",
-    "한양증권 대표",
-    "한양증권 매각",
-    "한양증권 본사"
-   ],
-   "related_topics": [
-    {
-     "label": "공개",
-     "from": "news"
-    },
-    {
-     "label": "연금저축",
-     "from": "news"
-    },
-    {
-     "label": "콘텐츠",
-     "from": "news"
-    },
-    {
-     "label": "MTS",
-     "from": "news"
-    },
-    {
-     "label": "한양증권 채용",
-     "from": "suggest"
-    },
-    {
-     "label": "한양증권 주가",
-     "from": "suggest"
-    },
-    {
-     "label": "한양증권 연봉",
-     "from": "suggest"
-    },
-    {
-     "label": "한양증권 블라인드",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "한양증권, 연금저축펀드 투자·절세 교육 콘텐츠 공개",
-     "source": "코리아리포트",
-     "published_at": "2026-12-21T11:46:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwUmdtRmtjZGZvUWVYWUR5UzVEUHlYMjFieHVXWEdPcE5VYjZLdzYtTTY2OTRIR2YtSWJiYmstQjMxVDY5a3N2SEVrdk5RdlBtaWVVQTdkLWtoN19kX1MyVWw5Ui1KQzV4bl9ETDc4Rm4?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "연말 연금저축 고객 공략…한투證 일임서비스 출시·한양證 절세 콘텐츠 [여의도 소식]",
-     "source": "매일일보",
-     "published_at": "2026-12-21T10:47:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpSlpxNnY0RDNtSERaUnU3ak5hY0Qxa0UxOWtuWnB3QlVhZGl6blZKcDFUOE55NUhuNXRQYjcwQ2lNUWpRQVFHWERHZVZIVWExQ2RoRWFxNGNrTmRCZkhkLWt4ZVQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "70년 역사 한양증권이 OK로 이름 바꿀까?",
-     "source": "데일리브리프",
-     "published_at": "2026-12-21T10:44:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnTU8xY2pvZDRkOWxIWTVrQ0pkS3g5ZjEwZ1kxdkhYZW52U0FhUWRSS0p5SjdiMGlmZzdITk10a19TeEo1UDBWN0UtXzFEWnVqQ0hKR1BJeFcyR21FbWZlTnhPRG9Lb2ZMa1REekln?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "한양증권, ‘한양증권 LAB’ 세 번째 콘텐츠 ‘연금저축펀드의 이해’ 공개",
-     "source": "BBS불교방송",
-     "published_at": "2026-12-21T10:41:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3eFdUMVg3UHo5R3NlakN2SnROalA0bVZ1TUExdDZyT2g4OWVaeXVZR29sMm5WUjNkTjdmSURfY1lwWkxpMHlESEwyTWIyVWtkY0dtdml2bTVYTDFCejNVS1d6WXpycjc5NU5r?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "한양증권 사명 변경에 선 그은 OK금융…'OK증권' 상표는 2월 등록",
-     "source": "뉴스저널리즘",
-     "published_at": "2026-12-21T10:33:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DZF9NYXUwcEdPUjBWMXhpUFhfZDdEdEFSY1RvRlVvOV9Dc0tCdkdmQkhlRktmTHRSOUpMVl9ST3BSSmtVa25BQnFNWkZuUmhhOWkzajBhejZwaGcwcmNMVVlfblBHWEhsY0Nn?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-21T10:50:00+09:00"
   }
  ],
  "daily": [
@@ -1128,5 +1115,5 @@
   "news_count": 2,
   "at": "2026-12-20T23:35:35+09:00"
  },
- "daily_runs": 38
+ "daily_runs": 39
 }
