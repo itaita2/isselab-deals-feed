@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-22",
- "updated_at": "2026-12-22T10:49:35+09:00",
- "updated_at_unix": 1797904175,
+ "updated_at": "2026-12-22T10:55:22+09:00",
+ "updated_at_unix": 1797904522,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,31 +22,125 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 8,
-   "total": 435,
+   "ok": 7,
+   "total": 422,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 1,
-   "total": 4,
+   "ok": 2,
+   "total": 16,
    "http": 200
   },
-  "news_provider_last": "google_news",
+  "news_provider_last": "bing_news",
   "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-22T10:49:35+09:00"
+  "fetched_at": "2026-12-22T10:55:22+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "가디 아이젠코트",
+   "keyword": "새벽배송",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "100+",
-   "heat_score": 90,
+   "traffic": "500+",
+   "heat_score": 87,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"내가 괜찮다는데... 새벽배송 제한 논란에 진화 나선 정부 [앵커리포트] /…\" — YTN on MSN 등 12건이 함께 보도됐어요.",
+   "related_naver": [
+    "새벽배송 규제",
+    "월가 새벽배송",
+    "네이버 새벽배송",
+    "쿠팡 새벽배송",
+    "새벽배송 제한",
+    "마켓컬리 새벽배송",
+    "새벽배송 금지",
+    "자라 새벽배송"
+   ],
+   "related_topics": [
+    {
+     "label": "제한",
+     "from": "news"
+    },
+    {
+     "label": "규제",
+     "from": "news"
+    },
+    {
+     "label": "택배기사",
+     "from": "news"
+    },
+    {
+     "label": "홍지선",
+     "from": "news"
+    },
+    {
+     "label": "새벽배송 규제",
+     "from": "suggest"
+    },
+    {
+     "label": "새벽배송 금지",
+     "from": "suggest"
+    },
+    {
+     "label": "새벽배송 시간",
+     "from": "suggest"
+    },
+    {
+     "label": "새벽배송 업체",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "내가 괜찮다는데... 새벽배송 제한 논란에 진화 나선 정부 [앵커리포트] / YTN",
+     "source": "YTN on MSN",
+     "published_at": "2026-12-22T00:36:59+09:00",
+     "url": "https://www.msn.com/ko-kr/news/other/%EB%82%B4%EA%B0%80-%EA%B4%9C%EC%B0%AE%EB%8B%A4%EB%8A%94%EB%8D%B0-%EC%83%88%EB%B2%BD%EB%B0%B0%EC%86%A1-%EC%A0%9C%ED%95%9C-%EB%85%BC%EB%9E%80%EC%97%90-%EC%A7%84%ED%99%94-%EB%82%98%EC%84%A0-%EC%A0%95%EB%B6%80-%EC%95%B5%EC%BB%A4%EB%A6%AC%ED%8F%AC%ED%8A%B8-ytn/vi-AA2k5fGC",
+     "provider": "bing_news"
+    },
+    {
+     "title": "기사도 기업도 소비자도 반대…누굴 위한 새벽배송 족쇄인가",
+     "source": "이데일리 on MSN",
+     "published_at": "2026-12-21T21:50:03+09:00",
+     "url": "https://www.msn.com/ko-kr/money/%EA%B2%BD%EC%A0%9C/%EA%B8%B0%EC%82%AC%EB%8F%84-%EA%B8%B0%EC%97%85%EB%8F%84-%EC%86%8C%EB%B9%84%EC%9E%90%EB%8F%84-%EB%B0%98%EB%8C%80-%EB%88%84%EA%B5%B4-%EC%9C%84%ED%95%9C-%EC%83%88%EB%B2%BD%EB%B0%B0%EC%86%A1-%EC%A1%B1%EC%87%84%EC%9D%B8%EA%B0%80/ar-AA2k4Pxj",
+     "provider": "bing_news"
+    },
+    {
+     "title": "우재준 의원·택배기사 단체 국회 공동 회견… “현장 외면한 새벽배송 제한 철회하라”",
+     "source": "문화뉴스",
+     "published_at": "2026-12-21T20:51:00+09:00",
+     "url": "https://www.mhns.co.kr/news/articleView.html?idxno=773392",
+     "provider": "bing_news"
+    },
+    {
+     "title": "홍지선 장관 “새벽배송 제한 검토한 바 없어”…논란 진화 나서",
+     "source": "서울경제",
+     "published_at": "2026-12-21T17:20:00+09:00",
+     "url": "https://www.sedaily.com/article/20129329",
+     "provider": "bing_news"
+    },
+    {
+     "title": "'새벽배송 규제’ 택배기사 80% 반대…\"획일적 통제보다 선택권 존중을\"",
+     "source": "이데일리",
+     "published_at": "2026-12-21T16:51:00+09:00",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01767926645681144",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-22T09:50:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "가디 아이젠코트",
+   "prev_rank": 1,
+   "rank_change": "▼1",
+   "traffic": "200+",
+   "heat_score": 91,
    "news_count": 90,
-   "news_new_1h": 4,
+   "news_new_1h": 5,
    "news_provider": "Google News",
-   "summary": "\"네타냐후 \"퇴임 직전 이란 공습 준비\"…아이젠코트 정부는 전면 부인\" — 더팩트 등 90건이 함께 보도됐어요.",
+   "summary": "\"이스라엘·이집트 정상 통화... \"하마스 해체 협력 논의\"\" — 파이낸셜뉴스 등 90건이 함께 보도됐어요.",
    "related_naver": [
     "가디 아이젠코트 뜻"
    ],
@@ -74,6 +168,13 @@
    ],
    "articles": [
     {
+     "title": "이스라엘·이집트 정상 통화... \"하마스 해체 협력 논의\"",
+     "source": "파이낸셜뉴스",
+     "published_at": "2026-12-22T10:47:57+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JSWhzOURJVVZjZ2RkeWNfUUN1LTJBSGN6XzlIT3RscGJWVGFNVjhqSkZjZ2ZUSUtGWG5QZGtsVk83dWJIU2RCS3VjSTJpdkpFTjNZVWN3UVVEUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "네타냐후 \"퇴임 직전 이란 공습 준비\"…아이젠코트 정부는 전면 부인",
      "source": "더팩트",
      "published_at": "2026-12-22T10:42:49+09:00",
@@ -100,28 +201,21 @@
      "published_at": "2026-12-22T10:19:51+09:00",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BV0ZLSV9PajROTWRlT21DX2h4TVBoOVBqRk1zVXNiT01Xb1RJQmtHbEFYS2E2aVhRWk5CTEgyajlUalN5cmNCYnctVlB5V0dmU0dpaGVfZkF0N3BoVTVTY9IBeEFVX3lxTE1SeVJISUtIUDRtYjU5UzFrdHlERlpZaWQwREEwSzJtTEk4YmR3a0lZdDUzOHpQVlpwMGN6NVNmbEFQOVMybXMyOUQ5WDhMVE5lbUFKYzFWUmdaRTBsSldaRVlJcWdEZ190WFdMaWJHaVVRMzNZSVFmZg?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "아이젠코트 이스라엘 총리, 트럼프와 첫 정상회담…대이란 전략·중동 평화 구상 논의",
-     "source": "파이낸스투데이",
-     "published_at": "2026-12-22T09:31:20+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DTFo0YVY1YTZLQm8zX3ZZX3JJa3J4M2htSzQtR2lqV2FReEd5YkJpcUFmejhzZGk5QW9ES2QxaXJLcUJZMS16dHhuRnRJZW0wT082eTdKMGcxejZzUkNrX1EtMm1WdUl6cUR2Sw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-22T09:40:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "접종",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 85,
-   "news_count": 74,
-   "news_new_1h": 3,
+   "heat_score": 82,
+   "news_count": 75,
+   "news_new_1h": 4,
    "news_provider": "Google News",
-   "summary": "\"[인천소식]연수구, 내년부터 영아RSV 예방접종 지원 등\" — 뉴시스 등 74건이 함께 보도됐어요.",
+   "summary": "\"연수구, 2027년부터 영아 호흡기세포융합바이러스(RSV) 예방접종 지원\" — 뉴스투게더 등 75건이 함께 보도됐어요.",
    "related_naver": [
     "예방접종도우미",
     "예방접종 조회",
@@ -168,6 +262,20 @@
    ],
    "articles": [
     {
+     "title": "연수구, 2027년부터 영아 호흡기세포융합바이러스(RSV) 예방접종 지원",
+     "source": "뉴스투게더",
+     "published_at": "2026-12-22T10:50:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zdHFJd1RKeHJVcGFQZ0lKQTBJeWxFOERXdHlpTjVvSnVHa1JOY0RtVFRXX1NpUnpMbXN6ZW5kOThUTXNlMDYycE9USDVHanUtdVprWUo4NkZjbEVCVkRj?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "연천군, 4분기 산업안전보건위 개최…예방접종 지원·산재 매뉴얼 성과",
+     "source": "www.gukjenews.com",
+     "published_at": "2026-12-22T10:47:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0ySUxnV2lTQWZWQ1pQMWZIYXEyX2EwSi01Y3ZsTDJfWTVQa0hxaDh0eTBZM2JUT3NFLUkwbVhDZ2R3WHNVdW1TV1F0bWVzU0dubXljRmM0Mnh6ekpSX1lQZGs0TWpGMHRrdVpJanhn?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "[인천소식]연수구, 내년부터 영아RSV 예방접종 지원 등",
      "source": "뉴시스",
      "published_at": "2026-12-22T10:12:07+09:00",
@@ -182,40 +290,26 @@
      "provider": "google_news"
     },
     {
-     "title": "연수구, 2027년부터 영아 호흡기세포융합바이러스 예방접종 지원",
-     "source": "서프라이즈뉴스",
-     "published_at": "2026-12-22T09:55:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tTnlhUzlsbGI2NUo3aG1HR011Q1V4Tkc5Mko3bFVDNFF1SHBiZ1AxSlJfalRTRHR1aTlKNlhMa1liZ1ZUZW5ZRndUUm5SRXFyUGtMYjBMQ2pDamVFNGJkZzVtRzZmY3lnUjJIeldR?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "백암서 돼지 구제역 발생 … 18만 6000마리 긴급 백신 접종",
      "source": "용인신문",
      "published_at": "2026-12-22T09:39:24+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40UmhvTWlhWlRGLWt5amdDNXJiQzI0OHA3RGFGLWxPelZtNHUyVm5SWVdWVDN0VUEtWFB1cGt0aHd6V2VJQWFoY1VnOFd1ZXU0MU9ZVHluSTkzNS14bVNXZ3l2Nlc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "삼척시, 대상포진 예방접종 60세부터 지원…2027년 연령 기준 확대",
-     "source": "http://www.reporternside.com/",
-     "published_at": "2026-12-22T08:33:30+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pSFpURFU2XzVDZzJEVy1NV29WM0NqbEIyamhyMXlXY2swWVExdmdpZnZlV3dCX0hfQmRMNFFqLTZvM0lfaVl0b3IxN1hJNlJDS251aHJIaFdyUDViZWVDWFU5aWIwOXZqeERXZklHdmdLdw?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-22T09:40:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "의원님이 보우하사",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 79,
-   "news_count": 48,
+   "heat_score": 77,
+   "news_count": 49,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"'의원님이 보우하사' 김윤석X김선호 ‘기묘한 첫 만남’ 티저 공개! “내가 보…\" — 국민뉴스 등 48건이 함께 보도됐어요.",
+   "summary": "\"'의원님이 보우하사' 김윤석X김선호 ‘기묘한 첫 만남’ 티저 공개! “내가 보…\" — 국민뉴스 등 49건이 함께 보도됐어요.",
    "related_naver": [
     "의원님이 보우하사 웹툰",
     "의원님이 보우하사 등장인물",
@@ -300,16 +394,16 @@
    "pub_at": "2026-12-22T09:30:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "동지팥죽",
-   "prev_rank": 1,
-   "rank_change": "▼3",
+   "prev_rank": 4,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 85,
+   "heat_score": 82,
    "news_count": 92,
    "news_new_1h": 6,
    "news_provider": "Google News",
-   "summary": "\"오늘 동지, 팥죽만 먹어야 할까?…액운 쫓고 새해 안녕 기원하는 팥 요리\" — 키즈맘 등 92건이 함께 보도됐어요.",
+   "summary": "\"동지의 지혜 ‘팥죽’…겨울철 혈관·대사 건강 챙기는 한 그릇\" — 이투데이 등 92건이 함께 보도됐어요.",
    "related_naver": [
     "동지 팥죽 먹는 시간",
     "동지 팥죽 레시피",
@@ -356,6 +450,20 @@
    ],
    "articles": [
     {
+     "title": "동지의 지혜 ‘팥죽’…겨울철 혈관·대사 건강 챙기는 한 그릇",
+     "source": "이투데이",
+     "published_at": "2026-12-22T10:48:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GT1BKMXRrTlhseWtrOVBVaC1fMWJMVFVLSDE0YWxZRmJOSEwxMlRUelVWdmdVUEJ1ZFdEa3pDbDRtNnp6VV9JTnNDcHRibkhuWmVZLQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "오늘은 동지, 팥죽 한 그릇에 담긴 겨울의 온기",
+     "source": "OMATE 시니어",
+     "published_at": "2026-12-22T10:42:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iTmZ1YkZSWnVzZEd5eFJUN3ZaX3g3cklKdWExZzcxU2N5U3BjSnR1MmhTdk5yTnpISzgzS3VaN0FTdVBBNjEzSWtJaGpsUzMwa3VHTlpGS1h1SnFRcHdYTnlIYWw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "오늘 동지, 팥죽만 먹어야 할까?…액운 쫓고 새해 안녕 기원하는 팥 요리",
      "source": "키즈맘",
      "published_at": "2026-12-22T10:13:06+09:00",
@@ -375,31 +483,17 @@
      "published_at": "2026-12-22T10:04:16+09:00",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52Y05paGpmbHhCTU1xbXV4WmJRWE12aFNEanVrdk5YdmdtQzVZQldQc2toT0pyWk5KMzRaT1hRNzdaTnAzclF5QVE5RzlLRENkZEE?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "샘표, 저당 팥죽 앞세워 겨울 간편식 시장 공략",
-     "source": "https://www.ppss.kr/",
-     "published_at": "2026-12-22T09:57:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GNjVrTVNSbmZwbnpldFlWcjVYTjBIZmtfS3NTc3YySXVza3RmYW9nVGowQ2poX0hCWUFKcGIzN3J5cjJpTGVvNG9Ha1BsOV8wM3lNejJVek9kR3FTX0x1bGVXUGg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "문경우리음식연구회, 동지팥죽 나눔",
-     "source": "세명일보",
-     "published_at": "2026-12-22T09:55:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5waks1TjViVURqWExGZl9DVmVhYTFSODRmU1RTUllFcjJ1emcyaF9IR2luS1d5U0RnV01KVXNpdUxGWXpfQ3I2aVlRMHE5UXFXdnFocE44RTJ1OFRPTV85Zw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-22T09:30:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "서경석",
-   "prev_rank": 2,
-   "rank_change": "▼3",
+   "prev_rank": 5,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 67,
+   "heat_score": 64,
    "news_count": 18,
    "news_new_1h": 2,
    "news_provider": "Google News",
@@ -488,12 +582,12 @@
    "pub_at": "2026-12-22T09:30:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "삼성중공업",
-   "prev_rank": 3,
-   "rank_change": "▼3",
+   "prev_rank": 6,
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 82,
+   "heat_score": 79,
    "news_count": 62,
    "news_new_1h": 2,
    "news_provider": "Google News",
@@ -582,16 +676,16 @@
    "pub_at": "2026-12-22T09:20:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "데스틴파워",
-   "prev_rank": 4,
-   "rank_change": "▼3",
+   "prev_rank": 7,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 70,
-   "news_count": 37,
-   "news_new_1h": 9,
+   "heat_score": 67,
+   "news_count": 36,
+   "news_new_1h": 8,
    "news_provider": "Google News",
-   "summary": "\"데스틴파워 주가 상장 첫날 공모가보다 두 배 올라\" — 비즈니스포스트 등 37건이 함께 보도됐어요.",
+   "summary": "\"데스틴파워 주가 상장 첫날 공모가보다 두 배 올라\" — 비즈니스포스트 등 36건이 함께 보도됐어요.",
    "related_naver": [
     "데스틴파워 수요예측",
     "데스틴파워 공모주",
@@ -676,12 +770,12 @@
    "pub_at": "2026-12-22T09:20:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "샬럿 대 필라데피아",
-   "prev_rank": 5,
-   "rank_change": "▼3",
+   "prev_rank": 8,
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 49,
+   "heat_score": 46,
    "news_count": 0,
    "news_new_1h": 0,
    "news_provider": "",
@@ -692,12 +786,12 @@
    "pub_at": "2026-12-22T09:10:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "fc 파말리카오 대 fc 포르투",
-   "prev_rank": 6,
-   "rank_change": "▼3",
+   "prev_rank": 9,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 46,
+   "heat_score": 43,
    "news_count": 4,
    "news_new_1h": 0,
    "news_provider": "Bing News",
@@ -768,93 +862,6 @@
     }
    ],
    "pub_at": "2026-12-22T09:10:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "애덤 백",
-   "prev_rank": 7,
-   "rank_change": "▼3",
-   "traffic": "200+",
-   "heat_score": 55,
-   "news_count": 14,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"애덤 백 \"사토시의 110만 BTC, 언젠가는 움직일 것\"\" — Cryptopolitan 등 14건이 함께 보도됐어요.",
-   "related_naver": [
-    "애덤백 가격"
-   ],
-   "related_topics": [
-    {
-     "label": "사토시",
-     "from": "news"
-    },
-    {
-     "label": "비트코인",
-     "from": "news"
-    },
-    {
-     "label": "이동",
-     "from": "news"
-    },
-    {
-     "label": "나카모토",
-     "from": "news"
-    },
-    {
-     "label": "애덤 백 나무 위키",
-     "from": "suggest"
-    },
-    {
-     "label": "애덤 백 비트코인",
-     "from": "suggest"
-    },
-    {
-     "label": "애덤 백 사토시",
-     "from": "suggest"
-    },
-    {
-     "label": "애덤 백 디시",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "애덤 백 \"사토시의 110만 BTC, 언젠가는 움직일 것\"",
-     "source": "Cryptopolitan",
-     "published_at": "2026-12-22T06:15:37+09:00",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFQTJ6UHI2QnlZcU1qUF9uUlVvMnZUZ2dqb2FxR1J2N1dCZWtyVnN6VkJlLXJGbWE2a29IU1BFOGJQai12eG0xQThfenFMSjc2bXJyMC1tMVdTZV9uSWE4dkl2V2tQQ2ZSY2hhTDRQU2k1WkRsc3FVSTRMV2ZTZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "사토시 코인은 공개키 노출 P2PK 방식…양자컴퓨터가 서명 깨면 우선 표적 될 수 있다",
-     "source": "위키트리",
-     "published_at": "2026-12-22T03:05:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zc2RpbFkwSUlnTlVIRXdMcWh6SC1RekQ4dDRWOVQ0Z19pQWRqcjhaZEs2amx4X2dwbEhGNFBiY0dFNVZNMnBNOGMzb0pvQ0d1M0VYaGJn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "스콧 멜커: 애덤 백, 사토시의 코인이 여전히 움직일 수 있다고 시사",
-     "source": "Traders Union",
-     "published_at": "2026-12-22T02:42:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVmtMd1Y1M1ZYay1mb09NclV2cEtFUWpiODJuR0JHZFVlNFNUc0hza3JwNmVYS3hBU1J5S1Z4QUJqNF9yZkt3eDlfSEhzM2lDamNyMkxzdnBoSDJlZmlQbDl4LTRBYVR3aHFyWEtXY0RIaGdiaGF2VHJ3ZVhmSG8wVlgyRkp1Q0N3eEtWZFVB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'사토시로 지목됐던' 애덤 백 \"사토시 110만개 비트코인 옮길 것\"",
-     "source": "이데일리",
-     "published_at": "2026-12-21T22:01:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeGh6dGtzQmIxekF6cldMWk1LelNGWENCT2pGTWxsSDRaTkFZQjVnMGlodFVyOXFIUnJDdGVLLVozOVJLM1B1T0R4S3g5N3JDb3JuMWRQV0p5d3dzT2lrS25CcDU3cG9XZGMyVFlwSE93Z0d2aGhrdm1lU3hfTF9oUA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "애덤 백, 사토시 정체 추측에 상식적 판단 해명",
-     "source": "토큰포스트",
-     "published_at": "2026-12-21T20:52:20+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XQklIQndpeTZvRkkyMDJ6TFA5czd5VkVwekxZS3ZfYnc3b2tuQmRPWEhEWEV3aFdmeXZTcDd6d25PWjRtcXpHWUlGNjVyZk5ScGtMVEhYdXYwZW1NMW10eNIBZkFVX3lxTE5EZHFUZG1nWjRhTU94S1Z3Z09GbzR2cURkUDN5dEZ5S1hHLUZSUmRSRnFicXhySTNjU3BuQXYwblBnaWRUU2pNMkdKcGdpUGFrUTBkYmtUX2FyYk53T25RNGJMbWoxQQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-22T09:00:00+09:00"
   }
  ],
  "daily": [
@@ -1035,5 +1042,5 @@
   "news_count": 61,
   "at": "2026-12-21T23:55:24+09:00"
  },
- "daily_runs": 45
+ "daily_runs": 46
 }
