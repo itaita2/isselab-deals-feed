@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-22",
- "updated_at": "2026-12-22T19:55:22+09:00",
- "updated_at_unix": 1797936922,
+ "updated_at": "2026-12-22T19:56:04+09:00",
+ "updated_at_unix": 1797936964,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,49 +22,33 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 9,
-   "total": 599,
+   "ok": 10,
+   "total": 595,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 1,
-   "total": 8,
-   "http": 200
+   "ok": 0,
+   "total": 0,
+   "http": null
   },
   "news_provider_last": "google_news",
-  "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-22T19:55:22+09:00"
+  "news_provider": "Google News",
+  "fetched_at": "2026-12-22T19:56:04+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "썬더스 대 울산 현대모비스",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 71,
-   "news_count": 8,
+   "heat_score": 64,
+   "news_count": 2,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"[BK 프리뷰] ‘공동 선두 복귀’ 노리는 삼성 vs ‘시즌 첫 연승’ 노리는…\" — 바스켓코리아 등 8건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"선두 턱밑 쫓는 삼성·5연승 질주 가스공사…프로토 승부식 151회차, KBL…\" — 매일경제 등 2건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
-    {
-     "label": "KCC",
-     "from": "news"
-    },
-    {
-     "label": "스펠맨",
-     "from": "news"
-    },
-    {
-     "label": "3점슛",
-     "from": "news"
-    },
-    {
-     "label": "BK",
-     "from": "news"
-    },
     {
      "label": "서울 삼성 썬더스 대 울산 현대모비스 순위",
      "from": "suggest"
@@ -80,43 +64,30 @@
     {
      "label": "서울 삼성 썬더스 대 울산 현대모비스 방송 채널",
      "from": "suggest"
+    },
+    {
+     "label": "서울 삼성 썬더스 대 울산 현대모비스",
+     "from": "suggest"
+    },
+    {
+     "label": "울산 현대모비스 대 썬더스 경기 티켓",
+     "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "[BK 프리뷰] ‘공동 선두 복귀’ 노리는 삼성 vs ‘시즌 첫 연승’ 노리는 현대모비스",
-     "source": "바스켓코리아",
-     "published_at": "2026-12-22T08:00:00+09:00",
-     "url": "https://m.basketkorea.com/news/newsview.php?ncode=1065552753690780",
-     "provider": "bing_news"
+     "title": "선두 턱밑 쫓는 삼성·5연승 질주 가스공사…프로토 승부식 151회차, KBL 주중 격돌 담는다",
+     "source": "매일경제",
+     "published_at": "2026-12-22T11:57:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jZFVsZmxBVWtQaTlmLXVPX04tclE1SWxaWWltZGJHd2lsVWc4T1QycE1LYWZUUEJvSkpoZmZaVGdqZUE3N2JqckliRnNhZEQyVkk4?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "양동근의 현대모비스, KCC 꺾고 최근 3경기 2승",
-     "source": "재경일보",
-     "published_at": "2026-12-20T23:51:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1181340",
-     "provider": "bing_news"
-    },
-    {
-     "title": "'베즐리·김승우 살아난' 현대모비스, KCC 96-80 제압…스펠맨 3점슛 8방 26점",
-     "source": "제민일보",
-     "published_at": "2026-12-19T17:50:00+09:00",
-     "url": "https://www.jemin.com/news/articleView.html?idxno=853268",
-     "provider": "bing_news"
-    },
-    {
-     "title": "'스펠맨 8방 신인 김승우 5방' 둘이서만 3점슛 13개 폭격! 현대모비스, 13점 차 뒤집고 KCC에 96-80 대역전승",
-     "source": "머니투데이",
-     "published_at": "2026-12-19T17:21:00+09:00",
-     "url": "https://www.mt.co.kr/sports/2026/12/19/202612191606776408O",
-     "provider": "bing_news"
-    },
-    {
-     "title": "현대모비스, KCC전 96-80 승리…2쿼터에 승부 갈랐다",
-     "source": "재경일보",
-     "published_at": "2026-12-19T16:59:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1178648",
-     "provider": "bing_news"
+     "title": "부상 선수 복귀에 살아난 경기력…이번에는 원정 공략 나선다 [LG 미리보기]",
+     "source": "경남도민일보",
+     "published_at": "2026-12-17T17:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrLUlKbjk0TXRHalgyM2tFYnVTUDB3ejRXMDFhVWpJUzE2SFFnejZXTlUyRWRVekM0bzgxTHlwaWlEU1R6enQ0a0h6Y2g1NWRXbFpNS25XY2RPVkRjWW5QQXlRU3p2UG5Td2c?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-22T18:50:00+09:00"
@@ -124,8 +95,8 @@
   {
    "rank": 2,
    "keyword": "배임죄",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 74,
    "news_count": 21,
@@ -168,11 +139,11 @@
      "from": "suggest"
     },
     {
-     "label": "배임죄 폐지 확정",
+     "label": "배임죄 구성요건",
      "from": "suggest"
     },
     {
-     "label": "배임죄란",
+     "label": "배임죄 폐지 확정",
      "from": "suggest"
     }
    ],
@@ -218,14 +189,14 @@
   {
    "rank": 3,
    "keyword": "디플러스 기아",
-   "prev_rank": 1,
-   "rank_change": "▼2",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 62,
-   "news_count": 15,
+   "news_count": 16,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"디플러스 기아 계약 해지 대신 매각 추진. . . LCK, 스포츠 ESG 책임…\" — STN SPORTS 등 15건이 함께 보도됐어요.",
+   "summary": "\"디플러스 기아 계약 해지 대신 매각 추진. . . LCK, 스포츠 ESG 책임…\" — STN SPORTS 등 16건이 함께 보도됐어요.",
    "related_naver": [
     "롤 디플러스 기아",
     "디플러스 기아 급여 미지급",
@@ -238,19 +209,19 @@
    ],
    "related_topics": [
     {
+     "label": "임금",
+     "from": "news"
+    },
+    {
+     "label": "체불",
+     "from": "news"
+    },
+    {
      "label": "펍지",
      "from": "news"
     },
     {
      "label": "유나이티드",
-     "from": "news"
-    },
-    {
-     "label": "월급",
-     "from": "news"
-    },
-    {
-     "label": "임금",
      "from": "news"
     },
     {
@@ -279,6 +250,13 @@
      "provider": "google_news"
     },
     {
+     "title": "정부·국회, 디플러스 기아(DK) '임금 체불' 예의주시",
+     "source": "인벤",
+     "published_at": "2026-12-22T10:30:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14WGl6ZFhXdUF6TVktNU05TW5wei0tWWRrcTVlblloLXRmanFZVkNXZVVnOGx0VFdQRVF2M3NXVVVhSmQteHZ2RUtKYlNxWW5HcFphd3RJakpYNmlaeTl4dS1VdG5LOWROTTFFNjg0cE4?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "3달 월급 밀린 디플러스 기아...내년 3월까지 미뤄달라",
      "source": "게임와이",
      "published_at": "2026-12-22T08:54:26+09:00",
@@ -298,13 +276,6 @@
      "published_at": "2026-12-22T00:18:12+09:00",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9SVEhWbkt3d1hkNldvSkEyTFJjbFJTbmtuZ3pIV1gyZXlVYTdaSkotaEFySThmMk5Wa2l0ZFdfeUlwZ3pxZWl0N1JuVHI0Mzk2eEd5MTNObE40S2RSOXFRNkZpdHgtUmdienRuZXFnaw?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "DK 기아 급여 미지급 5개월째, 구단은 “매각 끝나야 지급”…에이전시들 잇따라 입장문",
-     "source": "위키트리",
-     "published_at": "2026-12-21T22:03:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nb1E1Y1MxUndqbTJpeGl0S05ucTBoMmlzZ3ltcFhnSVRTR3o1cU9qeDBjY2JUN3pBWWctREY1TG5odU42Z2Q2b3NBYi1qVmRQbWxDMUVB?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-22T18:20:00+09:00"
@@ -312,14 +283,14 @@
   {
    "rank": 4,
    "keyword": "이화 여대 학생 총회",
-   "prev_rank": 2,
-   "rank_change": "▼2",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "10000+",
    "heat_score": 91,
    "news_count": 100,
-   "news_new_1h": 3,
+   "news_new_1h": 4,
    "news_provider": "Google News",
-   "summary": "\"잇단 학생총회…\" — EBS 등 100건이 함께 보도됐어요.",
+   "summary": "\"\"시간표 짜는 고민보다 짧은 탄핵\"…서강대 10년 만에 학생총회 소집 [초유의…\" — 파이낸셜뉴스 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "이화여대 학생총회"
    ],
@@ -355,6 +326,13 @@
    ],
    "articles": [
     {
+     "title": "\"시간표 짜는 고민보다 짧은 탄핵\"…서강대 10년 만에 학생총회 소집 [초유의 대법원장 탄핵]",
+     "source": "파이낸셜뉴스",
+     "published_at": "2026-12-22T19:51:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxUzg1VkI2VVlVc19EUnVFcko0OVlaQWEyT0tnZ042THB2d2dUQmloQVZpMEs0SmJhWkNnSjRBM2h4eXZOenVGaXRPdE4yalBSd1hSdkxmQVVhUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "잇단 학생총회…",
      "source": "EBS",
      "published_at": "2026-12-22T19:21:57+09:00",
@@ -381,13 +359,6 @@
      "published_at": "2026-12-22T17:59:20+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BMUVhTzRKbjNFMEdaV3FpTVFZQXNQWkRFOGdPVFM3YTlHS1o3V2xsUmlfTTdqSFgzeXRMQkhtd2loNjkxLS0xRzJiWmh5UzIyVnhDc2k4a0pYUQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "불 붙은 대학가 '탄핵 규탄' 학생총회...이 시각 서울대",
-     "source": "YTN",
-     "published_at": "2026-12-22T17:41:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44eTFKeDlqaTRhSU9BSjQyeEFsWGtmYmd3NzZwMTEtYUs4UDEwcm04MjVPdGtVY3BfQ3BlNXBBdk83aVloWFlBX0wwWm1kRnBSY1lIX1k0Y29YQTRmYnc?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-22T18:10:00+09:00"
@@ -395,14 +366,14 @@
   {
    "rank": 5,
    "keyword": "에이블뉴스",
-   "prev_rank": 3,
-   "rank_change": "▼2",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 62,
-   "news_count": 13,
+   "heat_score": 58,
+   "news_count": 6,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"복지부, 내년부터 통합복지카드 발급 중단 어떻게 바라봐야 하나\" — 에이블뉴스 등 13건이 함께 보도됐어요.",
+   "summary": "\"복지부, 내년부터 통합복지카드 발급 중단 어떻게 바라봐야 하나\" — 에이블뉴스 등 6건이 함께 보도됐어요.",
    "related_naver": [
     "에이블뉴스 장애인",
     "에이블뉴스 전화번호",
@@ -453,17 +424,17 @@
      "provider": "google_news"
     },
     {
-     "title": "“관심은 높지만, 이용은 어렵다”‥무장애 관광 현실",
-     "source": "에이블뉴스",
-     "published_at": "2026-12-18T18:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUU1BIam04eVFOMmJoVXJuQ0dyeERORmpjRDdUaXJOME9JMDV1eVpTZVowQW13bDlGbk00RGdBT1BTMTM1VVdPbjB6UjRVQ3dqNXgydE53TFB3QUt4WjFPeUhqY3Y0WE9JX3RxdkdB0gFyQVVfeXFMTTYyUVhONDFNNTZmOXh4YkZWZ0steUFDM0pKVWVoSG51M2VXSld2c2RKOGlTUWJLdE81UDV1Z1lyaUtPVjctMWFZZE11YWwwSnFZTG9PQXFoVlZ5ZDFMdFpBRHl2TTNXS0xveEtTX0ZkZzFn?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "2027년도 에이블뉴스 칼럼니스트 선정자 발표",
      "source": "에이블뉴스",
      "published_at": "2026-12-18T18:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZQjMxbGE5Ym9yM093TkxpYmJQdnFuakNMX0FCVTZkR3dpWUpyaVB4bEFVRjJlRy1CZGFkQnJ4ZzRCbnlOWDdTalNtOU8zdUNKcnFrRkdJcDl4Y1I1eWU5X3JJZWVxbUpEbXJkbDlR0gFyQVVfeXFMT0hOWnJEdzNNVHBDVlNzdVFldEl6NUhMcUZZWndzajJOZ3RtU0NfTjhJdnEyRDNKUGl4ZW9INzJCc3kybUpmZjRiYUVBc1lxZEFqU04xLTBxclVFSzYwei16MjM5MGdIam9HODJUdVl5YVF3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "중증장애인생산품 의무구매 2032년까지 ‘2%로’ 상향 제언",
+     "source": "에이블뉴스",
+     "published_at": "2026-12-18T17:06:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oNWVxTklmbmg5TENER2VLb1hYbEk1T0ZSdi1uX3hHNUpfWGJ1VnBxY1lyNnVsc05ESmZBVGc1NVJFS21sdDBxNThuSGFEUEdNRGx4R3JMd09WX2JENjAwWTBtbUhMTER1NGpIOUlB0gFyQVVfeXFMTWJSWW5WRDVVNlFTSlg4d21ZYjJHSW5sMWhHbXBDYW92NnpyMHRsQk1uRV96Vmx4WjNCSHFzMWV5NmZSYUJGV0g0Z3h5YUtISFNVaVJHMEZ0UHBxR2tzX09Bb1FJc1JJZHpHTXA1X1R1Q0RB?oc=5",
      "provider": "google_news"
     }
    ],
@@ -472,8 +443,8 @@
   {
    "rank": 6,
    "keyword": "실종자",
-   "prev_rank": 4,
-   "rank_change": "▼2",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "2000+",
    "heat_score": 77,
    "news_count": 88,
@@ -566,8 +537,8 @@
   {
    "rank": 7,
    "keyword": "국민은행",
-   "prev_rank": 5,
-   "rank_change": "▼2",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 68,
    "news_count": 92,
@@ -660,8 +631,8 @@
   {
    "rank": 8,
    "keyword": "lig 디펜스 & 에어로 스페이스",
-   "prev_rank": 6,
-   "rank_change": "▼2",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 61,
    "news_count": 90,
@@ -747,8 +718,8 @@
   {
    "rank": 9,
    "keyword": "다산 정약용함",
-   "prev_rank": 7,
-   "rank_change": "▼2",
+   "prev_rank": 9,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 62,
    "news_count": 92,
@@ -827,8 +798,8 @@
   {
    "rank": 10,
    "keyword": "브라질",
-   "prev_rank": 8,
-   "rank_change": "▼2",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 52,
    "news_count": 88,
@@ -939,6 +910,31 @@
   },
   {
    "rank": 2,
+   "keyword": "브라질",
+   "heat_score": 99,
+   "peak_heat": 84,
+   "appearances": 9,
+   "best_rank": 1,
+   "total_heat": 632.0,
+   "news_count": 88,
+   "traffic": "100+",
+   "summary": "\"[단독] 기아, 中에 선전포고…30년 앓던 이까지 뽑았다\" — 한국경제 등 88건이 함께 보도됐어요.",
+   "related_naver": [
+    "브라질 환율",
+    "브라질리언왁싱",
+    "브라질 수도"
+   ],
+   "related_topics": [
+    "축구",
+    "방탄소년단",
+    "만났다"
+   ],
+   "first_seen": "2026-12-22T18:25:25+09:00",
+   "last_seen": "2026-12-22T19:56:04+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 3,
    "keyword": "김혜성",
    "heat_score": 97,
    "peak_heat": 88,
@@ -955,7 +951,7 @@
    "in_realtime": false
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "005930",
    "heat_score": 96,
    "peak_heat": 88,
@@ -972,7 +968,7 @@
    "in_realtime": false
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "공원",
    "heat_score": 93,
    "peak_heat": 85,
@@ -989,7 +985,7 @@
    "in_realtime": false
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "다산정약용함",
    "heat_score": 93,
    "peak_heat": 87,
@@ -1006,7 +1002,7 @@
    "in_realtime": false
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "퇴직",
    "heat_score": 91,
    "peak_heat": 96,
@@ -1021,31 +1017,6 @@
    "first_seen": "2026-12-22T17:25:21+09:00",
    "last_seen": "2026-12-22T18:55:23+09:00",
    "in_realtime": false
-  },
-  {
-   "rank": 7,
-   "keyword": "브라질",
-   "heat_score": 91,
-   "peak_heat": 84,
-   "appearances": 8,
-   "best_rank": 1,
-   "total_heat": 580.0,
-   "news_count": 88,
-   "traffic": "100+",
-   "summary": "\"[단독] 기아, 中에 선전포고…30년 앓던 이까지 뽑았다\" — 한국경제 등 88건이 함께 보도됐어요.",
-   "related_naver": [
-    "브라질 환율",
-    "브라질리언왁싱",
-    "브라질 수도"
-   ],
-   "related_topics": [
-    "축구",
-    "방탄소년단",
-    "만났다"
-   ],
-   "first_seen": "2026-12-22T18:25:25+09:00",
-   "last_seen": "2026-12-22T19:55:22+09:00",
-   "in_realtime": true
   },
   {
    "rank": 8,
