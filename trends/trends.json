@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-23",
- "updated_at": "2026-12-23T00:55:38+09:00",
- "updated_at_unix": 1797954938,
+ "updated_at": "2026-12-23T01:10:24+09:00",
+ "updated_at_unix": 1797955824,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 485,
+   "total": 489,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,20 +33,20 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-23T00:55:38+09:00"
+  "fetched_at": "2026-12-23T01:10:24+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "서천 지진",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "10000+",
-   "heat_score": 95,
-   "news_count": 47,
-   "news_new_1h": 45,
+   "heat_score": 96,
+   "news_count": 51,
+   "news_new_1h": 31,
    "news_provider": "Google News",
-   "summary": "\"충남 서천 규모 3.6 지진에 전북도 '흔들'…유감신고 24건\" — 뉴스1 등 47건이 함께 보도됐어요.",
+   "summary": "\"기상청 \"서천 규모 3.6 지진에 충남서 흔들림 신고 6건…188곳 재난문자\"\" — 파이낸셜뉴스 등 51건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -68,10 +68,31 @@
    ],
    "articles": [
     {
-     "title": "충남 서천 규모 3.6 지진에 전북도 '흔들'…유감신고 24건",
-     "source": "뉴스1",
-     "published_at": "2026-12-23T00:42:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91Qm43TnVQR1BURW1rajBpelQ0TmtGeFJUTDZMOExscno5TlRwQWtmaUVGTmoyaXJsanVPNVk2U0I2QjFvanc1YXVyRUdxeUhtNURUZw?oc=5",
+     "title": "기상청 \"서천 규모 3.6 지진에 충남서 흔들림 신고 6건…188곳 재난문자\"",
+     "source": "파이낸셜뉴스",
+     "published_at": "2026-12-23T01:06:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pTFZUQWJ4QlB4Wl80S1MybVBBenMtNGU5SjlsN2xERXU2SHRSajAzV2ZMUG1WMHVVNzBxVmZSRTJ4SE9MTzNXUVJyZGRqVVdoMnVaem1pLTFCdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "자정 직전 서천 덮친 규모 3.6 지진…충남·전북 잠 깨웠다",
+     "source": "노컷뉴스",
+     "published_at": "2026-12-23T01:03:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qdTJiTjdkUDR4b0xEMkVrR0Y1UXEtZHh3ajVjV0dES1p5dl9ua3YzZEhzOV9TTjg4YTVJTXZzSHdxUmluVFlOaXdZLVgzSG9VcXc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "충남 서천군서 밤중 규모 3.6 지진…진앙 한산면",
+     "source": "스페셜타임스",
+     "published_at": "2026-12-23T01:01:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qeFdvQWtxcmJ5akNfcTRLZkJ5a3JrN1k5dEZfdnNhdWdxcWhVWUNuMHFaLWtmc040Wkl3dS1tUmw4ZDh4V2VhdlVpYjY1cENoUi1HRC15Z2E5SjA3ajRDanlzQjVaSzFKWFNBc2pzejBtZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "한밤 충남 서천서 규모 3.6 지진… 김천서도 진도 Ⅱ",
+     "source": "대경일보",
+     "published_at": "2026-12-23T00:56:25+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aWUg0OGJ4cHFFNHBkdWFpYmdnRktkbTY1aFd3TGRwd3c4bzhVZzgwVmZva3ZuRGg4QzVTVWV3YXJqMkc2eWpjZ3VMUWRhU2VISUF2X1k0anJ4akRETDY5T0RRVTA2UjF3?oc=5",
      "provider": "google_news"
     },
     {
@@ -80,27 +101,6 @@
      "published_at": "2026-12-23T00:42:06+09:00",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObGIwREhIWmZMd2g5V1UtQlllaXpMbGNlZl9MQ3JOcTF5N25VMUdLOGhEYnNuSGJnTm96REl1alhvS2JSQXF3M3pzSGRQOUNvaUFYZkU2YnR5TGd6RmhCUVBhVmtIWDZWUjlFZzZQcGpPQ3k0VWZRb0hvLTFZSHBYdTh4M2NDbnNhYU5JWE1DWdIBZkFVX3lxTE5nXzdKMW52bGYtSWFaTUhUcDNTODhwRVR0cmJ1eUZEUUJuWDFzRFZLUWRac1hjRVp5N2pHcjdoUFBEbXZSektDREI4UHIxNXMyQVl2bnVFTU1OWjItUW9PM040eEtoUQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "서천에서 한밤중 규모 3.6 지진, 올해 국내 '최대'",
-     "source": "국제뉴스",
-     "published_at": "2026-12-23T00:41:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Td2x1bXF2OXoxTjhqWTI1WHctdm5YTzdYaW5UQTBtUU5wTC1jLUx4YlE5X3hXdEUxS1E4dVdwaF9tRGJLSk1XLWVwdWdtbTQzTmJsVUZEZEZkdjBrV0ZFaHFGcmNMdGQtenFqUGNB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "한밤중 서천 덮친 지진…충남 최대진도 5 기록",
-     "source": "노컷뉴스",
-     "published_at": "2026-12-23T00:37:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FeE1nVmk4Qlp0ZmVBVGhidDN6MUc1aW1xZEF2aUg0dnhUVHZ1V2FNVlRzXzg5SmtTNVpQeVRxLWU5aTZkZ3hmSG94N2p5ODdmTFE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[2보]서천 지진 규모 3.6으로 조정...“현재까지 인명.재산 피해 없음”",
-     "source": "뉴스스토리",
-     "published_at": "2026-12-23T00:36:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sbEMtLUh5M1NxWHItOWtBdWtJZ2wtUDVlOV9pdnQtYkhyUDlrOVB2ZFRvNmJLa2NDWmJGYnptODFNTEY1SlhfV0gzWmkxcHhKekR6V2d5d3YtQ1B6R19jQkZDNkdMcEVuNGN1V1ZB?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-22T23:50:00+09:00"
@@ -108,14 +108,14 @@
   {
    "rank": 2,
    "keyword": "재난문자",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 71,
-   "news_count": 25,
-   "news_new_1h": 1,
+   "news_count": 26,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"충남 서천 규모 4.2 지진 문자 확산\" — 톱스타뉴스 등 25건이 함께 보도됐어요.",
+   "summary": "\"기상청 \"서천 규모 3.6 지진에 충남서 흔들림 신고 6건…188곳 재난문자\"\" — 파이낸셜뉴스 등 26건이 함께 보도됐어요.",
    "related_naver": [
     "아이폰 재난문자 차단",
     "긴급재난문자",
@@ -162,6 +162,13 @@
    ],
    "articles": [
     {
+     "title": "기상청 \"서천 규모 3.6 지진에 충남서 흔들림 신고 6건…188곳 재난문자\"",
+     "source": "파이낸셜뉴스",
+     "published_at": "2026-12-23T01:06:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pTFZUQWJ4QlB4Wl80S1MybVBBenMtNGU5SjlsN2xERXU2SHRSajAzV2ZMUG1WMHVVNzBxVmZSRTJ4SE9MTzNXUVJyZGRqVVdoMnVaem1pLTFCdw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "충남 서천 규모 4.2 지진 문자 확산",
      "source": "톱스타뉴스",
      "published_at": "2026-12-23T00:16:12+09:00",
@@ -188,13 +195,6 @@
      "published_at": "2026-12-22T15:47:57+09:00",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43UFF6dWZkZUZ6Q2F1dGh1VlFHNVBKNWJGQ1E2YVhjakJCWFFkeEJ0OEppSGQteWRFSFB6V0FJdHZmWHpHaE04VXFxWkd4WmRtMFhQODNjQWhBLThTY1dSN21WWnFsSDJ1dzNoNFVBUmhPTnM?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "경상남도 김해시 창원터널 내 차량 화재 사고 발생(김해→창원 방면) 구간 도로 통제 중이오니 차량우회",
-     "source": "스페셜타임스",
-     "published_at": "2026-12-22T15:37:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxRXdPd0Nrc2JfREVkYUM4R25mZHRPT3NmVndsQmpFWnBiend6Z1hHNWJYQ2NwdFRIQXRzbWcxa3hVaDZQTDdsUU9wcVlINm1OYjcyWENRV29OdWRvTmxuU0szcGo0aTlrOHJjTUs0SWt5YTQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-22T23:50:00+09:00"
@@ -202,8 +202,8 @@
   {
    "rank": 3,
    "keyword": "두번째 시그널",
-   "prev_rank": 1,
-   "rank_change": "▼2",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 74,
    "news_count": 96,
@@ -296,8 +296,8 @@
   {
    "rank": 4,
    "keyword": "이차 전지",
-   "prev_rank": 2,
-   "rank_change": "▼2",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 68,
    "news_count": 61,
@@ -390,12 +390,12 @@
   {
    "rank": 5,
    "keyword": "강원랜드",
-   "prev_rank": 3,
-   "rank_change": "▼2",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 67,
    "news_count": 85,
-   "news_new_1h": 2,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"구윤철 전 부총리 재산 52억…강원랜드 전 상임감사 57억\" — 뉴시스 등 85건이 함께 보도됐어요.",
    "related_naver": [
@@ -484,12 +484,12 @@
   {
    "rank": 6,
    "keyword": "자동차",
-   "prev_rank": 4,
-   "rank_change": "▼2",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "2000+",
    "heat_score": 78,
    "news_count": 100,
-   "news_new_1h": 3,
+   "news_new_1h": 1,
    "news_provider": "Google News",
    "summary": "\"볼보 전기차 질주… 대형 세단·SUV로 패밀리카 수요 공략\" — 조선일보 등 100건이 함께 보도됐어요.",
    "related_naver": [
@@ -557,17 +557,17 @@
      "provider": "google_news"
     },
     {
-     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-     "source": "다나와 자동차",
-     "published_at": "2026-12-22T23:34:14+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9rSl9NeDBEU1U0aldaYTVndjZlYVpQODhMbGlaRHpiN2YwU3h4cE1aTWxNdTIzUzQ4aEFwVVhsbWk1R2tYSXV6LTJQZ2o?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "패딩도 자동차도 B/W…한국인은 왜 색깔을 잃어버렸을까",
      "source": "주간경향",
      "published_at": "2026-12-22T22:43:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wLXg2ZUZOVkJ3VjdBSjNzQ3lITm5HWVpkZE1JWVZaSmdybm85T2J1Q3dEaEp6U0hzY3VSdTRQdEVJdlE0WE9vclhpckwzdWRsQVgtc2pWblR5bjAyRHc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"차값 얼마까지 깎아줄래?\"…이젠 AI가 자동차값 깎는다",
+     "source": "뉴시스",
+     "published_at": "2026-12-22T22:26:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pZHNxSTZ3c1NITnRxSS1PM0RBdHA3alprZ2pxWkdqRXFpaU1hNUVGcUdGUWxvNnZMVENwVkxhTURKTXNMMk8xR1FBaWJZbmdkdGFnbEM4UHZkWjVHZXV3X9IBeEFVX3lxTE5jQU9hX3Q0cHZRVEo3VzN4bGtOcE5ycUFBM1kwOVl2M2w4TFUtUG5VcnVYWDFiR3VkY3R5ZVVDWnJ0MFNicVRtbHFZS1pHRUNUSDdEdGI4M1EyMTNQMUlnU2lmRThJNTlGMEN2WUphRGo0SUNPeWJfMQ?oc=5",
      "provider": "google_news"
     }
    ],
@@ -576,14 +576,14 @@
   {
    "rank": 7,
    "keyword": "지휘관",
-   "prev_rank": 5,
-   "rank_change": "▼2",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 52,
-   "news_count": 21,
+   "news_count": 20,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"목표는 각 직책의 요건과 임무를 충족하는 진정으로 모범적인 경찰 지도자 및 지…\" — Vietnam.vn 등 21건이 함께 보도됐어요.",
+   "summary": "\"목표는 각 직책의 요건과 임무를 충족하는 진정으로 모범적인 경찰 지도자 및 지…\" — Vietnam.vn 등 20건이 함께 보도됐어요.",
    "related_naver": [
     "니케 지휘관",
     "지휘관 휘장",
@@ -596,19 +596,19 @@
    ],
    "related_topics": [
     {
-     "label": "한국군",
-     "from": "news"
-    },
-    {
-     "label": "지도자",
-     "from": "news"
-    },
-    {
      "label": "김규하",
      "from": "news"
     },
     {
      "label": "사망",
+     "from": "news"
+    },
+    {
+     "label": "소녀전선2",
+     "from": "news"
+    },
+    {
+     "label": "합참의장",
      "from": "news"
     },
     {
@@ -670,8 +670,8 @@
   {
    "rank": 8,
    "keyword": "hlb이노베이션",
-   "prev_rank": 6,
-   "rank_change": "▼2",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 55,
    "news_count": 34,
@@ -764,8 +764,8 @@
   {
    "rank": 9,
    "keyword": "sri lanka vs india",
-   "prev_rank": 7,
-   "rank_change": "▼2",
+   "prev_rank": 9,
+   "rank_change": "-",
    "traffic": "2000+",
    "heat_score": 53,
    "news_count": 7,
@@ -849,8 +849,8 @@
   {
    "rank": 10,
    "keyword": "송지효",
-   "prev_rank": 8,
-   "rank_change": "▼2",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 41,
    "news_count": 9,
@@ -947,9 +947,9 @@
    "keyword": "자동차",
    "heat_score": 100,
    "peak_heat": 96,
-   "appearances": 5,
+   "appearances": 6,
    "best_rank": 1,
-   "total_heat": 450.0,
+   "total_heat": 528.0,
    "news_count": 100,
    "traffic": "2000+",
    "summary": "\"볼보 전기차 질주… 대형 세단·SUV로 패밀리카 수요 공략\" — 조선일보 등 100건이 함께 보도됐어요.",
@@ -964,17 +964,17 @@
     "사장"
    ],
    "first_seen": "2026-12-23T00:10:23+09:00",
-   "last_seen": "2026-12-23T00:55:38+09:00",
+   "last_seen": "2026-12-23T01:10:24+09:00",
    "in_realtime": true
   },
   {
    "rank": 2,
    "keyword": "sri lanka vs india",
-   "heat_score": 73,
+   "heat_score": 72,
    "peak_heat": 75,
-   "appearances": 5,
+   "appearances": 6,
    "best_rank": 4,
-   "total_heat": 329.0,
+   "total_heat": 382.0,
    "news_count": 7,
    "traffic": "2000+",
    "summary": "\"India vs Jordan 1–0 | Asian Games 2026 Qual…\" — Sheep Esports 등 7건이 함께 보도됐어요.",
@@ -985,67 +985,17 @@
     "Esports"
    ],
    "first_seen": "2026-12-23T00:10:23+09:00",
-   "last_seen": "2026-12-23T00:55:38+09:00",
+   "last_seen": "2026-12-23T01:10:24+09:00",
    "in_realtime": true
   },
   {
    "rank": 3,
-   "keyword": "hlb이노베이션",
-   "heat_score": 71,
-   "peak_heat": 72,
-   "appearances": 5,
-   "best_rank": 3,
-   "total_heat": 318.0,
-   "news_count": 34,
-   "traffic": "200+",
-   "summary": "\"에이치엘비이노베이션 사실상지배주주 에이치엘비, 소유 주식 수량 26만9064주…\" — 디지털투데이 등 34건이 함께 보도됐어요.",
-   "related_naver": [
-    "HLB이노베이션",
-    "HLB이노베이션 주가",
-    "hlb이노베이션 무상증자"
-   ],
-   "related_topics": [
-    "CAR",
-    "주식",
-    "확대"
-   ],
-   "first_seen": "2026-12-23T00:10:23+09:00",
-   "last_seen": "2026-12-23T00:55:38+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 4,
-   "keyword": "지휘관",
-   "heat_score": 69,
-   "peak_heat": 71,
-   "appearances": 5,
-   "best_rank": 2,
-   "total_heat": 312.0,
-   "news_count": 21,
-   "traffic": "100+",
-   "summary": "\"목표는 각 직책의 요건과 임무를 충족하는 진정으로 모범적인 경찰 지도자 및 지…\" — Vietnam.vn 등 21건이 함께 보도됐어요.",
-   "related_naver": [
-    "니케 지휘관",
-    "지휘관 휘장",
-    "예비군지휘관"
-   ],
-   "related_topics": [
-    "한국군",
-    "지도자",
-    "김규하"
-   ],
-   "first_seen": "2026-12-23T00:10:23+09:00",
-   "last_seen": "2026-12-23T00:55:38+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 5,
    "keyword": "이차 전지",
-   "heat_score": 68,
+   "heat_score": 71,
    "peak_heat": 81,
-   "appearances": 4,
+   "appearances": 5,
    "best_rank": 1,
-   "total_heat": 305.0,
+   "total_heat": 373.0,
    "news_count": 61,
    "traffic": "100+",
    "summary": "\"특허심사의 틀이 바뀐다... 기술별 맞춤형 심사체계 강화\" — 특허뉴스 등 61건이 함께 보도됐어요.",
@@ -1060,17 +1010,42 @@
     "포항시"
    ],
    "first_seen": "2026-12-23T00:25:23+09:00",
-   "last_seen": "2026-12-23T00:55:38+09:00",
+   "last_seen": "2026-12-23T01:10:24+09:00",
    "in_realtime": true
   },
   {
-   "rank": 6,
+   "rank": 4,
+   "keyword": "hlb이노베이션",
+   "heat_score": 71,
+   "peak_heat": 72,
+   "appearances": 6,
+   "best_rank": 3,
+   "total_heat": 373.0,
+   "news_count": 34,
+   "traffic": "200+",
+   "summary": "\"에이치엘비이노베이션 사실상지배주주 에이치엘비, 소유 주식 수량 26만9064주…\" — 디지털투데이 등 34건이 함께 보도됐어요.",
+   "related_naver": [
+    "HLB이노베이션",
+    "HLB이노베이션 주가",
+    "hlb이노베이션 무상증자"
+   ],
+   "related_topics": [
+    "CAR",
+    "주식",
+    "확대"
+   ],
+   "first_seen": "2026-12-23T00:10:23+09:00",
+   "last_seen": "2026-12-23T01:10:24+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 5,
    "keyword": "강원랜드",
-   "heat_score": 67,
+   "heat_score": 70,
    "peak_heat": 80,
-   "appearances": 4,
+   "appearances": 5,
    "best_rank": 2,
-   "total_heat": 301.0,
+   "total_heat": 368.0,
    "news_count": 85,
    "traffic": "100+",
    "summary": "\"구윤철 전 부총리 재산 52억…강원랜드 전 상임감사 57억\" — 뉴시스 등 85건이 함께 보도됐어요.",
@@ -1085,76 +1060,42 @@
     "IR"
    ],
    "first_seen": "2026-12-23T00:25:23+09:00",
-   "last_seen": "2026-12-23T00:55:38+09:00",
+   "last_seen": "2026-12-23T01:10:24+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 6,
+   "keyword": "지휘관",
+   "heat_score": 69,
+   "peak_heat": 71,
+   "appearances": 6,
+   "best_rank": 2,
+   "total_heat": 364.0,
+   "news_count": 20,
+   "traffic": "100+",
+   "summary": "\"목표는 각 직책의 요건과 임무를 충족하는 진정으로 모범적인 경찰 지도자 및 지…\" — Vietnam.vn 등 20건이 함께 보도됐어요.",
+   "related_naver": [
+    "니케 지휘관",
+    "지휘관 휘장",
+    "예비군지휘관"
+   ],
+   "related_topics": [
+    "김규하",
+    "사망",
+    "소녀전선2"
+   ],
+   "first_seen": "2026-12-23T00:10:23+09:00",
+   "last_seen": "2026-12-23T01:10:24+09:00",
    "in_realtime": true
   },
   {
    "rank": 7,
-   "keyword": "송지효",
-   "heat_score": 58,
-   "peak_heat": 61,
-   "appearances": 5,
-   "best_rank": 5,
-   "total_heat": 261.0,
-   "news_count": 9,
-   "traffic": "200+",
-   "summary": "\"송지효에 밀린 '9억' 안 준 전 대표, 국세청 고액세납자 명단 올랐다[스타이…\" — 스타뉴스 등 9건이 함께 보도됐어요.",
-   "related_naver": [
-    "송지효 나무위키",
-    "송지효 사업",
-    "송지효 궁"
-   ],
-   "related_topics": [
-    "대표",
-    "미지급",
-    "송지효에"
-   ],
-   "first_seen": "2026-12-23T00:10:23+09:00",
-   "last_seen": "2026-12-23T00:55:38+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 8,
-   "keyword": "정유미",
-   "heat_score": 58,
-   "peak_heat": 71,
-   "appearances": 4,
-   "best_rank": 6,
-   "total_heat": 260.0,
-   "news_count": 73,
-   "traffic": "200+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-23T00:10:23+09:00",
-   "last_seen": "2026-12-23T00:47:36+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 9,
-   "keyword": "부천 하나은행",
-   "heat_score": 55,
-   "peak_heat": 68,
-   "appearances": 4,
-   "best_rank": 7,
-   "total_heat": 248.0,
-   "news_count": 78,
-   "traffic": "200+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-23T00:10:23+09:00",
-   "last_seen": "2026-12-23T00:47:36+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 10,
    "keyword": "두번째 시그널",
-   "heat_score": 54,
+   "heat_score": 60,
    "peak_heat": 84,
-   "appearances": 3,
+   "appearances": 4,
    "best_rank": 1,
-   "total_heat": 242.0,
+   "total_heat": 316.0,
    "news_count": 96,
    "traffic": "100+",
    "summary": "\"김혜수 이어 조진웅마저 죽었다…’두 번째 시그널’, 최악의 배드엔딩으로 치닫나\" — MHN스포츠 등 96건이 함께 보도됐어요.",
@@ -1169,8 +1110,67 @@
     "안재홍"
    ],
    "first_seen": "2026-12-23T00:40:38+09:00",
-   "last_seen": "2026-12-23T00:55:38+09:00",
+   "last_seen": "2026-12-23T01:10:24+09:00",
    "in_realtime": true
+  },
+  {
+   "rank": 8,
+   "keyword": "송지효",
+   "heat_score": 57,
+   "peak_heat": 61,
+   "appearances": 6,
+   "best_rank": 5,
+   "total_heat": 302.0,
+   "news_count": 9,
+   "traffic": "200+",
+   "summary": "\"송지효에 밀린 '9억' 안 준 전 대표, 국세청 고액세납자 명단 올랐다[스타이…\" — 스타뉴스 등 9건이 함께 보도됐어요.",
+   "related_naver": [
+    "송지효 나무위키",
+    "송지효 사업",
+    "송지효 궁"
+   ],
+   "related_topics": [
+    "대표",
+    "미지급",
+    "송지효에"
+   ],
+   "first_seen": "2026-12-23T00:10:23+09:00",
+   "last_seen": "2026-12-23T01:10:24+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 9,
+   "keyword": "정유미",
+   "heat_score": 49,
+   "peak_heat": 71,
+   "appearances": 4,
+   "best_rank": 6,
+   "total_heat": 260.0,
+   "news_count": 73,
+   "traffic": "200+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-23T00:10:23+09:00",
+   "last_seen": "2026-12-23T00:47:36+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 10,
+   "keyword": "부천 하나은행",
+   "heat_score": 47,
+   "peak_heat": 68,
+   "appearances": 4,
+   "best_rank": 7,
+   "total_heat": 248.0,
+   "news_count": 78,
+   "traffic": "200+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-23T00:10:23+09:00",
+   "last_seen": "2026-12-23T00:47:36+09:00",
+   "in_realtime": false
   }
  ],
  "yesterday": {
@@ -1179,5 +1179,5 @@
   "news_count": 34,
   "at": "2026-12-22T23:55:25+09:00"
  },
- "daily_runs": 5
+ "daily_runs": 6
 }
