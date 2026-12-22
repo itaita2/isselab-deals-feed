@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-22",
- "updated_at": "2026-12-22T15:10:23+09:00",
- "updated_at_unix": 1797919823,
+ "updated_at": "2026-12-22T15:25:24+09:00",
+ "updated_at_unix": 1797920724,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 9,
+   "ok": 10,
    "total": 10
   },
   "google_suggest": {
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 642,
+   "total": 710,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,18 +33,386 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-22T15:10:23+09:00"
+  "fetched_at": "2026-12-22T15:25:24+09:00"
  },
  "realtime": [
   {
    "rank": 1,
+   "keyword": "김민우",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 66,
+   "news_count": 5,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"한화가 기다리는 김민우 “한 이닝, 아니 공 한 개라도 던지고 싶다”\" — 중앙일보 등 5건이 함께 보도됐어요.",
+   "related_naver": [
+    "김민웅",
+    "김민우 축구선수",
+    "김민욱",
+    "김민우 가수",
+    "한화 김민우",
+    "김민울",
+    "가수 김민우",
+    "김민우 콘서트"
+   ],
+   "related_topics": [
+    {
+     "label": "김민웅",
+     "from": "suggest"
+    },
+    {
+     "label": "김민우 사랑일뿐야",
+     "from": "suggest"
+    },
+    {
+     "label": "김민욱",
+     "from": "suggest"
+    },
+    {
+     "label": "김민우 축구",
+     "from": "suggest"
+    },
+    {
+     "label": "김민우 가수",
+     "from": "suggest"
+    },
+    {
+     "label": "김민우 야구",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "한화가 기다리는 김민우 “한 이닝, 아니 공 한 개라도 던지고 싶다”",
+     "source": "중앙일보",
+     "published_at": "2026-12-22T00:02:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aV3RKSEUxVjVNSFBLUnBOa2tBVnY0TkNoV1FjQWVPd1JYQm1MZmdlZHZ2YmNlZ1RiMVByczBfU0pyeTYzbk1xN2s4TG1qT1FhZkh6ekpB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이소라 리메이크 파트 1 공개…김민우·강수지 노래 재해석",
+     "source": "재경일보",
+     "published_at": "2026-12-18T15:56:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBUczNzdzAxWlRZM3dvRmREbVJiN0ZOOGJpcTk1T083ZER2cE9TRFRtVGFYYjFPU203VzktNFg1SjhIODBUdm5MOHVQbw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[사진]김민우,'씁쓸하네'",
+     "source": "OSEN",
+     "published_at": "2026-12-17T23:48:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiQ2pEVk5aNGVkdTB5aFV1NXQwdEZOV0FtU3k3eVJWYzJvelI2ejBWUTh1MHB3YWE4QlFlX1NIWXBFeWdZOUNIdlZxcUNvbVRZdE1Ccw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[김민우의 인서트] 모든 것은 눈 때문이었을까",
+     "source": "국제신문",
+     "published_at": "2026-12-16T18:06:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNC04VURvQzBneUlfbjhkOGFlT2M2WVhsYVRNMmlzdmEtNExSdjdleDdYeWtPX3AtbnJQMnRtSzItekxBVHVudTJmYXVHaThzd3YxTEJWbjUwb200NXc5S2d5alpNNTFXRzN4dnROVlFsLU5HMjZ0S05nRGw1TVZWV3FzVmVJRmxTSndIQXJR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'불타는청춘' 김민우 \"제대 후에도 앨범 냈지만 망해...빚 갚기 위해 자동차 딜러 취직\"",
+     "source": "조이뉴스24",
+     "published_at": "2026-12-15T21:44:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15YjdmYVFYQ2tPQkp6bjhhVktJc0phNjd2RklPcllXRUw1U05TQm95elNFTWx5dG9Xdlk1UzlhT1J2RFNBU3otRC1QekFaNnc?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-22T14:20:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "시즌2",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 90,
+   "news_count": 100,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"배두나 '가족계획' 시즌2 터졌다…시즌1 넘어선 흥행, 새 식구 정체는?\" — 키즈맘 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "가족계획 시즌2",
+    "시그널 시즌2",
+    "원더독스 시즌2",
+    "비서진 시즌2",
+    "무빙 시즌2",
+    "복면가왕 시즌2",
+    "로키 시즌2",
+    "삼체 시즌2"
+   ],
+   "related_topics": [
+    {
+     "label": "가족계획",
+     "from": "news"
+    },
+    {
+     "label": "겨울왕국",
+     "from": "news"
+    },
+    {
+     "label": "페스티벌",
+     "from": "news"
+    },
+    {
+     "label": "CMA",
+     "from": "news"
+    },
+    {
+     "label": "시즌2 룬워드",
+     "from": "suggest"
+    },
+    {
+     "label": "시즌2 룬워드 추천",
+     "from": "suggest"
+    },
+    {
+     "label": "시즌2 초월 순서",
+     "from": "suggest"
+    },
+    {
+     "label": "시즌2 수도사",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "배두나 '가족계획' 시즌2 터졌다…시즌1 넘어선 흥행, 새 식구 정체는?",
+     "source": "키즈맘",
+     "published_at": "2026-12-22T14:37:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnbTNkaHk0ZENXazRYR2c5c0xPVDFxeDF1SVd6WTdwcHN4alBSSTVvX3ZJQWhZd2FOUzZHQW1WUXJBY1lwQWcxbTVFUk1udWJyajd6RDVUYmhtcmFBbkFoZzg2QVdldXp0?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'가족계획' 시즌2, 시청 시간 전작 1.5배 돌파⋯3·4화 예고 공개",
+     "source": "이투데이",
+     "published_at": "2026-12-22T14:19:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BU0NmR2lYMC1WSzluNHM4clM0QW5oakNFbWhPSV9ySHpCTi0wWmhJZkV0eFc1YjM4QXV1SXJDSWpmZEhqNFpxSkVGR2N2a0c5SWVCbQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'가족계획2', 시청시간 1.5배로 시즌1 '껑충'",
+     "source": "iMBC 연예",
+     "published_at": "2026-12-22T14:02:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvemw0NjJHZEpoLWFpd1VrVmxXN01sWGtYU3p5aWJpS1ZnWWFLVnUwUzZfOVNQc1FZMnk0V1VzOUROQXR6akQ0dUxwcERTZVJBVy1uc1dwQU8tVU1oeFdySA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[보도자료] ‘가족계획’ 시즌2, 시청시간 1.5배 터지며 속설 깼다! 3-4화 예고편 & 예고 스틸 공개!",
+     "source": "쿠팡 뉴스룸",
+     "published_at": "2026-12-22T13:50:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEY05sN3ItRGRGSG5uTGRCZGJqakJvRmhnMjIzaExMajZFR3NiVWlUZ19zOGZrNGExaGVZQmpPREJDUTA5VmdDWXd4T0hURTY2MlE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "제천 겨울왕국 페스티벌 시즌2, 화려한 개막 39일간 겨울축제 돌입",
+     "source": "충북일보",
+     "published_at": "2026-12-22T13:35:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE56MFJmVFR6N3AyTkZWcnZEd1hlWjUySWE5aWRmTXN3VG1SRXFuWkJVd1F6blBTdUZOR0haYXFIUGI2anRaRWxiLUllMHY1WUM4RlRKSjlCSW1UN1ZfRk91d253?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-22T14:10:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "3기 신도시",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 84,
+   "news_count": 66,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"[주거 이모저모] 옛 공항고 270호 복합개발·3기 신도시 조명 기준·스마트홈…\" — 데일리팝 등 66건이 함께 보도됐어요.",
+   "related_naver": [
+    "3기 신도시 지역",
+    "3기 신도시 청약 일정",
+    "시흥광명 3기 신도시",
+    "하남 3기 신도시",
+    "과천 3기 신도시",
+    "광명 3기 신도시",
+    "계양 3기 신도시",
+    "3기 신도시 청약"
+   ],
+   "related_topics": [
+    {
+     "label": "LH",
+     "from": "news"
+    },
+    {
+     "label": "야간경관",
+     "from": "news"
+    },
+    {
+     "label": "도시조명",
+     "from": "news"
+    },
+    {
+     "label": "마련",
+     "from": "news"
+    },
+    {
+     "label": "3기 신도시 분양 일정",
+     "from": "suggest"
+    },
+    {
+     "label": "3기 신도시 위치",
+     "from": "suggest"
+    },
+    {
+     "label": "3기 신도시 하남 교산 일정",
+     "from": "suggest"
+    },
+    {
+     "label": "3기 신도시 청약",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "[주거 이모저모] 옛 공항고 270호 복합개발·3기 신도시 조명 기준·스마트홈 AI까지",
+     "source": "데일리팝",
+     "published_at": "2026-12-22T13:32:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsRjNPV0lOWXk3NUpBVm1PWGZBNS1XZ2JPdms2WGk1LU9uc2xWODctMy1Ld0QxeUMyVkd1UWU4aWdYWEhfWVNBYlpzMndNNnJNOVhWdkU4RXE4eVU1VWstamlKX0xTOV9v?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "광명시흥 신도시에 5만석 돔구장 품은 ‘돔시티’ 구상",
+     "source": "일간경기",
+     "published_at": "2026-12-22T11:57:30+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1aHE0eU1vV1ZxV0lyWUVfYmZUVTNMaDRqVU14WGVNci12NjEzQmkxc2I0c1BmNlpYclBWQ2xQOU1YaHJLcDMzc1RGX2tnYUNIQTE5S2FrSGJ1clFad19hcjN3M0x0Y1pR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"광명시흥 3기 신도시, 5만석 돔구장 중심 ‘복합 돔시티’ 조성\"",
+     "source": "프레시안",
+     "published_at": "2026-12-22T11:51:12+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05WGM3WGJoZjMtTFlYZFNqYWFmMDZKdTRFcDctWjJBcU43Yks5eHNwcHNaVE5XS25oclVSS2lZMVZYMHN0Q1RZRGhadkhyMUhjVk1GRngwSUQ5LWkyTlBrWVV5VER4NUZJN0ZB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "광명시, 광명시흥 3기 신도시 ‘5만 석 돔구장 품은 복합 돔시티’로 조성",
+     "source": "인천일보",
+     "published_at": "2026-12-22T11:08:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQTUliRGl5OGIwQm9UUDVfSFEwSXdfeFo0ZlZBRkpOaGVJeEc1OVhPZHRRY2RzQS0xQUlfY0hoZ3p5N1pBNUpXelN5ckkybDVKX1Jzam9KQUxUQjRDMkN4RlZOQW1aRXdkbFExbUY4aEI?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "광명시 “5만석 돔구장 중심으로 철도·상권·산업 잇는 복합 돔시티 조성”",
+     "source": "G밸리타임스",
+     "published_at": "2026-12-22T10:40:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80UlFGTWVrWkZ5MloyaE5pTVo3QUc4VnJrOUpkRllIYTV1cWNMUkFDaFpIRk1aa0F4cVpfSURTOGR2MVMwa2p6MWVXdEdfZHZad0dUYy1pdVFxdDlfVTVYWURFZHRIaDM4aXE5Vm9n?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-22T14:10:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "철도",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 84,
+   "news_count": 100,
+   "news_new_1h": 17,
+   "news_provider": "Google News",
+   "summary": "\"철도공단, 주민 참여형 기본설계 완료\" — 충남일보 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "철도파업",
+    "철도노조",
+    "철도 준법투쟁",
+    "한국철도공사",
+    "철도청",
+    "철도노조 파업",
+    "공항철도",
+    "5차 국가철도망"
+   ],
+   "related_topics": [
+    {
+     "label": "지하화",
+     "from": "news"
+    },
+    {
+     "label": "전국",
+     "from": "news"
+    },
+    {
+     "label": "추진",
+     "from": "news"
+    },
+    {
+     "label": "12곳",
+     "from": "news"
+    },
+    {
+     "label": "철도망",
+     "from": "suggest"
+    },
+    {
+     "label": "철도 파업",
+     "from": "suggest"
+    },
+    {
+     "label": "철도교통안전관리자",
+     "from": "suggest"
+    },
+    {
+     "label": "철도노조 파업",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "철도공단, 주민 참여형 기본설계 완료",
+     "source": "충남일보",
+     "published_at": "2026-12-22T15:15:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9nbjdJUEhfSGFFb21QNVhMQ05rWndjMnpmNUVSVVZiMzQ5eUlBb2NZZGctTWFpd1gxbUtvQ0V6QkZ2eWJJcmFGQzl6eGttTnlZdEtpNTR1a3NzZUF2eWkwazNVREoyQ19BWFFQZmtiT3ZSdGM?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "화순군, 철도·고속도로·국지도 ‘국가계획 3관왕’ 달성... 호남 교통·산업 중심지로 도약",
+     "source": "투데이광주전남",
+     "published_at": "2026-12-22T15:14:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aVlVWLTZrdnYyWTdYeXZSaUVwTXpVOTRvMUR6aUhTWVhZRlBHV0xYdHI0dzJGcGg4NDNSbjVUald0X3cxUTd0d2JibUxVMnJuS3d6b0g3NmtJTTZ2U0dhSnlOb01hd0Jrd29iWEpYNzk?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "GTX·경기남부광역철도 등 국가철도망 반영 사업, 착공까지 과제는",
+     "source": "뉴스1",
+     "published_at": "2026-12-22T15:13:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDajI1U0xlX1dxRTFEY3J4Sld1VWNmUU5vZnZJa2NkLTlzREd3Tl9lRXNyMEN5ZW1VN040bEk1bElpelpFb0NuMkZzRWdwT2JXNTJyUXFB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "코레일테크, 철도산업 변화 대응 본격화",
+     "source": "충남일보",
+     "published_at": "2026-12-22T15:12:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oYUZrd1Q2eEUwVkM1RW1wdkZDck1iaG1WVGtqZ2dNWWUzUGVFb1lCS0lSZzZmRHVDbkdHVWttUDRNRGpvRG5MUFRVTzZOMVVsblJXOGs3SkZNeHFFVElMZTJUWWItOGgzZG9TRzdTdU9SZ3c?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "코레일 광역철도, 개통 52년 만에 연간 운송수입 1조원 돌파",
+     "source": "디트NEWS24",
+     "published_at": "2026-12-22T15:11:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEOGNJc2NuMmFOUmY0c1FkN3VEMS1iQXl4MUpfOENQcDljclRVSV9jWGRwdmg4dWRsT0dZcVkwdV80clpONDM5cmQ1RnprR3FlQ0VNR09ud3M2TjV3TF91VFFNR1BGWEljbEhN?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-22T14:10:00+09:00"
+  },
+  {
+   "rank": 5,
    "keyword": "미스터트롯",
    "prev_rank": 1,
-   "rank_change": "-",
+   "rank_change": "▼4",
    "traffic": "1000+",
-   "heat_score": 98,
+   "heat_score": 83,
    "news_count": 78,
-   "news_new_1h": 2,
+   "news_new_1h": 1,
    "news_provider": "Google News",
    "summary": "\"미스터트롯4 첫방 영상 1000만뷰…시청률 10.6%\" — 재경일보 등 78건이 함께 보도됐어요.",
    "related_naver": [
@@ -79,15 +447,15 @@
      "from": "suggest"
     },
     {
-     "label": "미스터트롯4 방송시간",
-     "from": "suggest"
-    },
-    {
      "label": "미스터트롯3",
      "from": "suggest"
     },
     {
      "label": "미스터트롯3 우승자",
+     "from": "suggest"
+    },
+    {
+     "label": "미스터트롯2 우승자",
      "from": "suggest"
     }
    ],
@@ -131,16 +499,16 @@
    "pub_at": "2026-12-22T13:50:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 6,
    "keyword": "국무회 의",
    "prev_rank": 2,
-   "rank_change": "-",
-   "traffic": "1000+",
-   "heat_score": 97,
+   "rank_change": "▼4",
+   "traffic": "2000+",
+   "heat_score": 85,
    "news_count": 100,
-   "news_new_1h": 8,
+   "news_new_1h": 9,
    "news_provider": "Google News",
-   "summary": "\"국무회의서 '독립유공자 21명 포상 취소' 의결…친일흠결·허위공적 등\" — 뉴시스 등 100건이 함께 보도됐어요.",
+   "summary": "\"한준호 장관, 첫 대통령 주재 국무회의서 ‘허위 공적’ 서훈 취소\" — 문화저널21 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "국무회의",
     "국무회의 일정",
@@ -187,6 +555,27 @@
    ],
    "articles": [
     {
+     "title": "한준호 장관, 첫 대통령 주재 국무회의서 ‘허위 공적’ 서훈 취소",
+     "source": "문화저널21",
+     "published_at": "2026-12-22T15:17:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZV2dtZFNYVWQ4cWV3dVhaRVJ4VUJlYjFTT1p3alRIODBUNDN2R3RrWjJvZTJNY090WHlMRFIzeklxMEZlMmlVTjF1bVNVTzRzTl9FVkJNZ1AyYzNnVnd1SjhpYWlXeWs?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "李대통령 \"한두 명이 못 갚는 것까지 추심…일종의 부당이득\"",
+     "source": "신아일보",
+     "published_at": "2026-12-22T15:15:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Pbjc2dVlJc2hhMFlYSzNUNU9wUGQzUGFaM3VWenduc3hRcXV0aTFTWjhOSmYxSXRsZUQwcU9GWUJDVzNGbFBEeGxMODBXRkoyQ3VmYk1PaG9HMnkxeG8zejM0QWI2d0JySDQ1WTNrQVo?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "한준호, 취임 후 李 첫 대면…\"주거복지 재원 7500억\" 의견개진",
+     "source": "뉴시스",
+     "published_at": "2026-12-22T14:59:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PZEM2Vjc4b0dUZXhqa2JZZHZmS1E1YVhsaWRKdXNkRUw3N25nLUMzSC1yZU9kSUc3d212LWdueDd0SFlZb2NCWkZpTmkzMkEtVHJocTdjRnhoVDdBRlVQQ9IBeEFVX3lxTFBqeFRsQTJ3cGQtUUMydUZJeXB3NjFOWEVzS25aSm01T0F6S0hhY0ZmeF9TRHJ4OWdVRU1EdmJKS2hkYk12ZjBlLXA1TDZEcUNPTTE2a2pOUmNQMVoxYVY1NklDOVFINmUyeWpncHNhNGo3TjhFM3FUbw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "국무회의서 '독립유공자 21명 포상 취소' 의결…친일흠결·허위공적 등",
      "source": "뉴시스",
      "published_at": "2026-12-22T14:58:41+09:00",
@@ -199,42 +588,21 @@
      "published_at": "2026-12-22T14:51:49+09:00",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84WVlCVEsyVmdBai1MR2FfWDFCZnZNdVdBZl9LTUc4MUF3QnY0UjktWUZ5ZG1Hal9DWXRfU2VHLUwtWVp1NG9UYUdaaWc0ZGEyRXNqcHJwU05hellaa0ZBWmFKVzlaaGhNRVhLaUZ3?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "이 대통령, “한반도 평화 위한 주체적 역할 강화해야”",
-     "source": "통일뉴스",
-     "published_at": "2026-12-22T14:39:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wcVVBRy1fcUZ1ZWFocmxjdzlCdmhLVkR4UGpBRk5HMzdURjFyZDVlLVhOTVR1TVRVM1VQMkF5aFNHbGUwM1VtdmFKUlppS2VaZGdrazN5NFo5OU1RTWxsOWktZ3ltak96eXNobjhB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이 대통령 \"전월세 씨 안 말랐다…물량 오히려 늘어\"",
-     "source": "연합뉴스TV",
-     "published_at": "2026-12-22T14:34:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15bU1xbGxOTFlPNG1ELVZ2Q3NGZFYyVjhCN3owU29LUGgyNnVfaXpHV2xnd21uMmZsTTJiWmNMNnhVTFhlcGgwVElRTXByVm93WWRuUk1Yb0ZQMEFRcThHNF9QYkJYaG8?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "李대통령 \"태양광발전, 반드시 해야할 일…말만 하고 진척 안돼\"",
-     "source": "연합뉴스",
-     "published_at": "2026-12-22T14:32:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAza19FZUhhTHF5VkVydFpReXAtcHdsZHVfWmpjUjRicFB5bk5JblY3SncwUE84MkZjSFUyTldQYk5jMVZJUGxhLVFjeGxfUGxPZ1lTb3NvTTFmN0HSAWBBVV95cUxOa1ZNWG5QVzhBSnVwcGQycWxZUXp6NzFGXzhlVjhOZEUwbHhyRkRhczRBSlUwUTRKTGd1NzRYN0psZmpCSlluVWJSdlFRakRWcTZudE1mc1dPTzJpcGZJbUE?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-22T13:40:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 7,
    "keyword": "전기 요금",
    "prev_rank": 3,
-   "rank_change": "-",
+   "rank_change": "▼4",
    "traffic": "200+",
-   "heat_score": 85,
-   "news_count": 98,
-   "news_new_1h": 12,
+   "heat_score": 70,
+   "news_count": 99,
+   "news_new_1h": 8,
    "news_provider": "Google News",
-   "summary": "\"대구경북 산업용 전기료 ㎾h당 12.4~16.4원 내린다\" — 경북매일 등 98건이 함께 보도됐어요.",
+   "summary": "\"“산업용 전기요금 지방 깎아준다”…최대 2000억원 혜택”\" — 헤럴드경제 등 99건이 함께 보도됐어요.",
    "related_naver": [
     "심야전기 요금",
     "전기 요금 청구서",
@@ -267,24 +635,24 @@
      "from": "suggest"
     },
     {
-     "label": "전기 요금 동결",
-     "from": "suggest"
-    },
-    {
      "label": "전기 요금 납부",
      "from": "suggest"
     },
     {
      "label": "전기 요금 공기업 기출 2026",
      "from": "suggest"
+    },
+    {
+     "label": "전기 요금 계산기",
+     "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "대구경북 산업용 전기료 ㎾h당 12.4~16.4원 내린다",
-     "source": "경북매일",
-     "published_at": "2026-12-22T15:07:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQcHZWN2NVVmVLUFVMTm5famtiUXpwZXgtSWp3azBlcDFRMjBiX20xRUxMZUV6elNVWFFuNzVaQnRGZUVMQm9QRHFjTHRhM1VWTWxZR1NHaTEzdw?oc=5",
+     "title": "“산업용 전기요금 지방 깎아준다”…최대 2000억원 혜택”",
+     "source": "헤럴드경제",
+     "published_at": "2026-12-22T15:21:42+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TWVprNWN6amxZUUVXT3o1V1BjWGY1d0VEOTViZEZiMFcxZllsaG93Y3lRbVhwdFJKY0JYUlV2MEpFNFNBT21JVXZCLVA1TkE0X2lPLWhR?oc=5",
      "provider": "google_news"
     },
     {
@@ -309,26 +677,26 @@
      "provider": "google_news"
     },
     {
-     "title": "산업용 전기료 지역별 차등 인하…건설업계 시멘트 원가 부담 덜까",
-     "source": "녹색경제신문",
-     "published_at": "2026-12-22T14:51:30+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tdHZ4dDA0M2lhdS1taEpPTmRnZ0xkWUgxbEtkbFBTWFNiR0p3cE5GM0M2dEVxZFk0RGd4V2h0alJnRnhxSy04ZlhOM05VTzNldHN0SFJOTFpOUTR6WXlVRUFHaFA3YTdk?oc=5",
+     "title": "산업용 지역요금제 4월 시행…지역별 전기요금 할인액, 가정·소상공인은?",
+     "source": "톱스타뉴스",
+     "published_at": "2026-12-22T14:43:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxdmpsX0xjOTBja3ljOUxKR2N5SVFSQVpNTGxpYmZfZ2YxWkN2VFRGdThKTS16QmtfTlktTFpmQlo4R2NKTE95dEQzMmJLTUxUVUpqLWdhamVGcTdqekVpZlp2STV6SFozYVZ6WjUtb0lEUQ?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-22T13:40:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 8,
    "keyword": "스마트폰",
    "prev_rank": 4,
-   "rank_change": "-",
+   "rank_change": "▼4",
    "traffic": "200+",
-   "heat_score": 82,
+   "heat_score": 67,
    "news_count": 100,
-   "news_new_1h": 7,
+   "news_new_1h": 11,
    "news_provider": "Google News",
-   "summary": "\"'반도체 호황' 삼성 하반기 메모리 성과급 최대 100%…스마트폰은 25%\" — 파이낸셜뉴스 등 100건이 함께 보도됐어요.",
+   "summary": "\"삼성전자 하반기 성과급, 반도체 최대 100%…스마트폰 25%·생활가전 12.…\" — KBC광주방송 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "스마트폰이란",
     "스마트폰기기변경",
@@ -373,54 +741,54 @@
    ],
    "articles": [
     {
+     "title": "삼성전자 하반기 성과급, 반도체 최대 100%…스마트폰 25%·생활가전 12.5%",
+     "source": "KBC광주방송",
+     "published_at": "2026-12-22T15:22:49+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yNlhDdHhIc1UzRE1iRml6WUl5bXh2V0V3S3Azc1B0dGZ3bmlPeHBnZDYyMGRrOWJ2ZUtxRkpyaVRpdXI0Q2xid2pZbDkzb0JfZTk0TjNvekFBZFdhdmkwRg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "스마트폰 시대에 종이 소식지 딜레마… \"고령층 위해\" vs \"효과 미미\" 엇갈려",
+     "source": "매일신문",
+     "published_at": "2026-12-22T15:18:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBySVZzWTh6c09QQlZuR0FadWRKWEtqN3AxbXhOTmFodFgwTXJGVENZb1EzV3NEaFd5UV9nRUFRdFFTWEZ5dFljVGtNT1VDdlF6MXk3Mk9TWkxiN3FEWWtQNjlR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "삼성전자 하반기 성과급, 메모리 100%·스마트폰 25%",
+     "source": "아주경제",
+     "published_at": "2026-12-22T15:16:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WaGF1SFRJN3BNak9ZUFZoRFVFRVJ1NG1GQVZja1Nlc0FuUW9MeWlrUm1EdHU4R1FEVVlWZ1JTMGxsQW91QVVRNmVPRkhMcDZwZjVjUmVxNFBaUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "LG유플러스, AI 기반 안심 기능 탑재한 ‘무너폰3’ 출시",
+     "source": "문화일보",
+     "published_at": "2026-12-22T15:09:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4ycWV5bDlNUGN2VlN4azZyWTVpQm1pcmhhaUNFelJlVGtEVjR3dEwxUUlrb2JFREdic1pkZHp2cWZ3RnlGbXZxX0ltRGI0WE54?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "'반도체 호황' 삼성 하반기 메모리 성과급 최대 100%…스마트폰은 25%",
      "source": "파이낸셜뉴스",
      "published_at": "2026-12-22T14:47:38+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VNDlqd3NyZDVkRkVOX0RWdE5LNC1lNGVjRlV3RmJHSTlDaDZWcWdjZDdYbVVpM1pxaUg1U3FlY2RfWWc3eWhiWlRfazVNQmtfbEdkWFQ4TzFNQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "삼성전자 성과급 확정…스마트폰·TV·가전 반토막",
-     "source": "IT조선",
-     "published_at": "2026-12-22T14:45:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WMHZIOG1ibkdZYms5Y0JNWmFZUUZvRFMtQlM5VVJDR1VteFVTTUZFa2ZHX1h2b1lnSmdiR2daVTlrSjNvczZ0MG13T2x1Q0VnYUZrcTBoODV0ckhYZ0lZV3NwVFBaU1RVVFVNckVEd3HSAXRBVV95cUxNem03SV84alZBNDhLUWxKelJpeEFDaENuei14SUxKUFFtZ2JVcng5QUZZYktCNVhMVldLRkxRUDVRZ29UbXc4LVFSQWFXX0RNZGt5N2FKampCVHhzeWlYSjNCZjFPXzdSVE1jN3dXQzNUY2dEZQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "삼성전자, 하반기 성과급 희비…메모리 100%·스마트폰 25%",
-     "source": "핀포인트뉴스",
-     "published_at": "2026-12-22T14:43:59+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qeEhqU090MWNjMmpudlFuOVlqSld0QV9YemN3N0RITjFQUV9EZlBYcDBkak43bFl6NjlkUW5wdm85LUh0NFROTElreUVzNHQwWjZIVXNYVFE4dzU4Zm96SnpDUFhFOVVHX3p0T2NTdVBQdFE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "신용카드 크기 초소형폰 돌아온다…칩 개선·5G 통신 기능 탑재",
-     "source": "지디넷코리아",
-     "published_at": "2026-12-22T14:32:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sNjhkR0NMXzNoUzlrSlplQi1vYVZyNXkzLWpkNm1WeXViRVdqYVhhLWhmdlZXU0RnMFpXYnFUMy11M3dodHVNWU5vUmRBVlJjRlFPVHNn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "삼성전자 메모리 호황의 역풍…갤럭시 생산 애플에 밀렸다",
-     "source": "자본시장뉴스",
-     "published_at": "2026-12-22T14:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wbVQ0ODJMcXlLbTVlLXZ2X2hDOEZpUXBrRUVOQ1pWX2JBSzFWb0dWSk5YTHNwUWRRZm1lWHhjZFlsNTRYM2Z4UVVOUllEdmFJVFdnd3p4MDRsellNZUJiblpUZjI1LWxs?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-22T13:20:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 9,
    "keyword": "제니",
    "prev_rank": 5,
-   "rank_change": "-",
+   "rank_change": "▼4",
    "traffic": "1000+",
-   "heat_score": 84,
-   "news_count": 56,
+   "heat_score": 69,
+   "news_count": 58,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"제니 악성 게시물 확산에 소속사 “법적 조치를 적극적으로 취할 예정”\" — 재경일보 등 56건이 함께 보도됐어요.",
+   "summary": "\"\"뱃살 관리 좀 해라\"...제니 리허설 영상 속 도 넘은 몸매 품평 논란 [헬…\" — 파이낸셜뉴스 등 58건이 함께 보도됐어요.",
    "related_naver": [
     "제니쿠키",
     "제니 나무위키",
@@ -441,11 +809,11 @@
      "from": "news"
     },
     {
-     "label": "강주은",
+     "label": "리허설",
      "from": "news"
     },
     {
-     "label": "600억",
+     "label": "강주은",
      "from": "news"
     },
     {
@@ -457,15 +825,22 @@
      "from": "suggest"
     },
     {
-     "label": "제니 침대",
+     "label": "제니퍼 로페즈",
      "from": "suggest"
     },
     {
-     "label": "제니퍼 로페즈",
+     "label": "제니쿠키",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "\"뱃살 관리 좀 해라\"...제니 리허설 영상 속 도 넘은 몸매 품평 논란 [헬스톡]",
+     "source": "파이낸셜뉴스",
+     "published_at": "2026-12-22T15:14:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwMG1iZlNqdXJEQzFwRG1UOXdjS0pVa2ZIQ0kybnpKZ01Wb3lJMUdsX0NMRUtoVEJPUFF5MjV0Rkg3WFRjOWhpeDlFUXVLblJvX1lxcGtvREVDQQ?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "제니 악성 게시물 확산에 소속사 “법적 조치를 적극적으로 취할 예정”",
      "source": "재경일보",
@@ -493,24 +868,17 @@
      "published_at": "2026-12-22T11:55:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pQ2Q5elgtWlhCTGxWZ1VHQk1qT2FDdUhBbTVrWDdJdE9SS2JSRnFJcXZ6d0RlaWlJLTA3YnVremd6UUpGYXJRMDhHWFhBVEUxeERwOU4zZVM3dXBGVlZHNUc5TGNEdERENExTZ25pRmtiSUExTnVXS3pR?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "[강일홍의 오늘연예] 2026년 빛낸 연예계 '스타 5인' BTS·임영웅부터 제니까지",
-     "source": "더팩트",
-     "published_at": "2026-12-22T11:22:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5YaWcyZVc1ZmdUSERqY1dvdmRxSzFjcnVHc3BONnVEN3pOdGhrWDh6bkk0azZFWG5JWGRXZFdvOF9tbGpneGNrRTdvZEhkSHRFWWRzbG5XQkh5bVpo0gFXQVVfeXFMUDN1UnRPeng4Tm9jR1BvS3NCQUFEMW00dUIzX19rSTBfOFpuaHh5YUp2VlhJdUxtTjZoSlZWeHV2WmdWanJEb1FNeDFzaG1TdjMydjZlWFU0?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-22T13:10:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 10,
    "keyword": "존리",
    "prev_rank": 6,
-   "rank_change": "-",
+   "rank_change": "▼4",
    "traffic": "200+",
-   "heat_score": 56,
+   "heat_score": 41,
    "news_count": 4,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -590,373 +958,6 @@
     }
    ],
    "pub_at": "2026-12-22T13:00:00+09:00"
-  },
-  {
-   "rank": 7,
-   "keyword": "카를로스 알카라스",
-   "prev_rank": 8,
-   "rank_change": "▲1",
-   "traffic": "500+",
-   "heat_score": 65,
-   "news_count": 13,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"카를로스 알카라스 스포츠맨십상 수상 “미소를 지으며 떠난다”\" — 재경일보 등 13건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "알카라스와",
-     "from": "news"
-    },
-    {
-     "label": "떠난다",
-     "from": "news"
-    },
-    {
-     "label": "코트",
-     "from": "news"
-    },
-    {
-     "label": "세계",
-     "from": "news"
-    },
-    {
-     "label": "카를로스 알카라스 여자친구",
-     "from": "suggest"
-    },
-    {
-     "label": "카를로스 알카라스 축구",
-     "from": "suggest"
-    },
-    {
-     "label": "카를로스 알카라스 랭킹",
-     "from": "suggest"
-    },
-    {
-     "label": "카를로스 알카라스 경기",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "카를로스 알카라스 스포츠맨십상 수상 “미소를 지으며 떠난다”",
-     "source": "재경일보",
-     "published_at": "2026-12-22T14:19:14+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGdllweERERVNyR0c2RUtfYUdrRnV3dWRYOHJ2SXhCMXhaRlRKMzkxWk5jMUw1TDNlV05MNHQ3b2lUaENzVjF6UWZVSQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "알카라즈는 2026년 시즌에 조코비치보다 더 나은 기록을 가지고 있습니다.",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-22T14:06:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS0o2ZDlLV0hiOUpaS29VS1d6WDN1TnNzWkdXOWtoY1N0cklMRlpDMnRYSTI0Z0RoMzAwekY0VGI0UjZhQWRhV0NxQ3pwN1N5UTdFclN6U0J5N1FOOXk5Rk5ZZ0k3TkZoMWhINDVuTmZCbHJ2d1hHMVdGdTVwYTRzeThqRQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "알카라스에 '생애 첫 패배' 안겼던 코리아, 결국 코트 떠난다…27년 2월 은퇴 선언 \"불빛이 꺼졌다\"",
-     "source": "엑스포츠뉴스",
-     "published_at": "2026-12-21T20:39:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wd3VjTmpmLWdrd0xNdS15YVc5ODhOQklQaDg5YUJIWk1DQl9NOFRJNVo0andEQm9jcDlZc0Njc0ZfZmdPR2VuaWxhLXFsYzR3REMtTw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "알카라즈가 즈베레프를 제치고 세계 랭킹 1위에 오를 것으로 예측된다.",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-21T12:01:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ0tnalZOV1lUb0Z3RTktR1RPUkQ1bUp4VzlsemxYRllyMU16TWd5QzlFSUhJY3pjUE04S1NtZEcxdGxFZ19Wdi1TYkxEdFN0ZmN4VEowc040cDVjcVFicDk0dGVkYmVaUm16dno0WFNrZFJEeWdPeHIwVUVDNlMxQ2lQRVRFTjRGbzV2REhuaw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[김경무의 오디세이] ‘코트 위의 품격’인가, ‘팬들의 사랑’인가?…알카라스와 시너, 다른 방식으로 다시 ATP 투어 정점에 서다",
-     "source": "테니스코리아",
-     "published_at": "2026-12-20T19:36:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTTHp3NW85d3hfXzVCYkJOYlhfR0xZMGUwRjBkdHN4aXA2TDNadWNwNW5DSzBsZ2JMdFZ3OG9KMlp2bENaSk1FbEVSREpIeklOQ0tZUzJwZllUVzh1Vm5RVkk5aFQ4NThaelE?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-22T12:50:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "현행범",
-   "prev_rank": 7,
-   "rank_change": "▼1",
-   "traffic": "500+",
-   "heat_score": 70,
-   "news_count": 49,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"사우나 수면실서 남성 5명 ‘음란행위’…현직 경찰관 현행범 체포\" — JTBC 등 49건이 함께 보도됐어요.",
-   "related_naver": [
-    "현행범 체포 요건",
-    "현행범 뜻",
-    "현행범체포",
-    "음주운전 현행범",
-    "현행범인 체포 요건",
-    "현행범 체포 시간",
-    "현행범체포 필요성",
-    "현행범체포 입건"
-   ],
-   "related_topics": [
-    {
-     "label": "체포",
-     "from": "news"
-    },
-    {
-     "label": "30대",
-     "from": "news"
-    },
-    {
-     "label": "서강대교",
-     "from": "news"
-    },
-    {
-     "label": "남성",
-     "from": "news"
-    },
-    {
-     "label": "현행범 체포 요건",
-     "from": "suggest"
-    },
-    {
-     "label": "현행범 뜻",
-     "from": "suggest"
-    },
-    {
-     "label": "현행범 체포",
-     "from": "suggest"
-    },
-    {
-     "label": "현행범 요건",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "사우나 수면실서 남성 5명 ‘음란행위’…현직 경찰관 현행범 체포",
-     "source": "JTBC",
-     "published_at": "2026-12-22T10:06:34+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oZlE5ZnBFd0tucGhiUWE4NFYtMmplWl9qV3ZfUDRzei1ROWFfd2ZNeWQyRUVqdzJmT1ljTTZPbE1PT3AtdzkyWDNhWmFPR3pXaWxRdXpIc3JBZmhDSzhscjdVeE42bkw0dWc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "가족이 물건 건드리자 자택에 불…60대 현행범 체포",
-     "source": "남도일보",
-     "published_at": "2026-12-22T10:03:40+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xU2s2VS1Ud2ExbHhJZWlxa0ZRMDVnSEZkcHJwN0lSNlpVUndZZExHVmc5NDh2dVd2LTBCZmkyTk9WbWczSU5uR19mRkxSM1FETkJ1QV9tcVNjdVZvVlZJNjRDX2dGUGxoVUt4U9IBcEFVX3lxTE15dTB4SnlGWHp2dHpQZTlnLU1CRG5YSFF6MF9hb1Zwc3NFNEo4SFNWMlV0ZzJxUlQzMVY4NTNrRHZiT1ZaakoweEw2U2daaXBfUXJnLTRBcnhyajQxanZpWmc1WDVuUVpEZ1NWRG90Zmw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "가족이 물건 건드리자 자택에 불 지른 60대 현행범 체포",
-     "source": "파이낸셜뉴스",
-     "published_at": "2026-12-21T22:39:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1Umsyal9KQW9ETVl6OUVnZGZqWkhYV3JCSE9peVY4NGlrQlliV2hJRkttWHQ4MEV0WEt0a21uNXJEWFk3NHBTT1dyeXlod2dHQVF2VWNWTUlydw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "전남광주 아파트 14층서 불…60대 방화 혐의 현행범 체포",
-     "source": "뉴스1",
-     "published_at": "2026-12-21T22:08:14+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpTHg5NTJmUDE0Ty15M0RwT0MxUG9Ud2Q0eGtvRGtQanJ2N3JCeExkM2tHai14QnlVWVZqUWZRaDlQQTZhalVHaXVBMmJhcFBxMXhXdTZUazgtcm43Unhn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "부산 중학교서 음란행위 30대 남성 체포",
-     "source": "부산일보",
-     "published_at": "2026-12-21T17:27:10+09:00",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OOVJzQ1p3NDJGQzdKM1BGQVFkWmdSR0tSV1VzY1dwQ2hlZ0lHRFJ3cG1uSnhqQXRhY01qT0lGQkt5X3hNSGFweF9ybVNpbTFmUFFvQ2FZR2ZMcGtzNngtSWRrMWtTVDh1WGdJaWZVaF9BVlBGU2Vxdg?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-22T12:50:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "인공지능",
-   "prev_rank": 9,
-   "rank_change": "-",
-   "traffic": "500+",
-   "heat_score": 72,
-   "news_count": 100,
-   "news_new_1h": 19,
-   "news_provider": "Google News",
-   "summary": "\"HUG, 인공지능으로 일하는 방식 전환\" — 충남일보 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "인공지능 뜻",
-    "인공지능 수학",
-    "인공지능 ai",
-    "인공지능학과",
-    "서울로봇인공지능관",
-    "양산인공지능고",
-    "인공지능기초",
-    "서울인공지능고"
-   ],
-   "related_topics": [
-    {
-     "label": "AI",
-     "from": "news"
-    },
-    {
-     "label": "구축",
-     "from": "news"
-    },
-    {
-     "label": "안전",
-     "from": "news"
-    },
-    {
-     "label": "기반",
-     "from": "news"
-    },
-    {
-     "label": "인공지능 수학",
-     "from": "suggest"
-    },
-    {
-     "label": "인공지능 뜻",
-     "from": "suggest"
-    },
-    {
-     "label": "인공지능학과",
-     "from": "suggest"
-    },
-    {
-     "label": "인공지능 기초",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "HUG, 인공지능으로 일하는 방식 전환",
-     "source": "충남일보",
-     "published_at": "2026-12-22T15:03:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TVFpkVFY5T3V4TmhYR0k5dmxiX0x0bUVpY1BmNk9SZ29oM0lKWFdfSWxHOFVweWZBdzVObWFKRmdJQzVMM19GVUI1VGViUmFaMkpzZjlfVkZtMk9Rb1diLWdjY3lEZmxpWUVwd3FXWFRrSGs?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[단독] 단국대 기말고사 AI 부정행위…‘공유 계정’에 덜미",
-     "source": "KBS 뉴스",
-     "published_at": "2026-12-22T15:01:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93c1JuOEp6STRaS1BocktuMlZtSUpnSGR1ZlZyR3d2SU1lNnhaOFFMbV9qLTBUcGtJZzdxRmRobmtBOW0zXzcxSU1Xd08xUGh3RzFBcnhkRHV5eGNOdm9uT045Vnhwdw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[국립경국대 AX대학원 출범] '경북형 AI 전환(AX) 인재 양성' 닻 올렸다",
-     "source": "전자신문",
-     "published_at": "2026-12-22T15:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mWE80UVhuWExnN052SWg2OVZ5MmJDTkZqWDd5Y1hyeF9weW54TjhpUkJKcXFXbWFCNXZlUDRTWmRCQ2JrVGJNRlB6WUxfUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "한국인공지능협회, 한국 창업 생태계 세계 10위권으로 도약하기 위한 디딤돌 될 것 [서울창경 x 모두의 창업]",
-     "source": "동아일보",
-     "published_at": "2026-12-22T14:54:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TUndoUmJDMzZvZjNSanFoalZlSnR1VHZXM3EyZFRQSXRnVkxrMlRnWG4xNjRvTU01cVZMLV9MV0lXWlZ3a2NjUU03Z2MwT1FXMVpmbUJDQnBzN0g0T1dRU3lxRHFIRXVkUUhPV0VRQdIBZkFVX3lxTE1qcnFtM3I3UERfMnk0dm9DRnRmdFRSOUUyNzlRTE9xZDkyNnFSQm1yRmpONlBBeFJoNUlmOFVxbFRHOHg1M2pjcDlTZVVab3pETWx2SWhsa3FhSTZ2SnF6MmVOdU1ldw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "충북대 산업인공지능연구센터 '2026 제2회 충북 지능화 혁신 실무자 협의회' 성료",
-     "source": "충청비즈",
-     "published_at": "2026-12-22T14:54:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1oNXI3dlhYbXV6TjB4QTNuYktrN1M0X21ZYzVOdWRXZzZUcXRiUHJ2dHZUR0dZdFpLUWdnNTVvRmg5cEhlWjhoNlZsdm80QTBLRUdPWXlUTURfNXFZeENUMldR?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-22T12:50:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "동부건설",
-   "prev_rank": 10,
-   "rank_change": "-",
-   "traffic": "1000+",
-   "heat_score": 68,
-   "news_count": 44,
-   "news_new_1h": 3,
-   "news_provider": "Google News",
-   "summary": "\"공공기관 지방이전·인프라 투자 확대 예고…계룡·동부건설 등 중견사 수주 기회…\" — 녹색경제신문 등 44건이 함께 보도됐어요.",
-   "related_naver": [
-    "동부건설 도급순위",
-    "동부건설 아파트",
-    "동부건설 주가",
-    "동부건설 채용",
-    "동부건설 연봉",
-    "동부건설 회장",
-    "동부건설 본사",
-    "동부건설 순위"
-   ],
-   "related_topics": [
-    {
-     "label": "임직원",
-     "from": "news"
-    },
-    {
-     "label": "해상풍력",
-     "from": "news"
-    },
-    {
-     "label": "준공",
-     "from": "news"
-    },
-    {
-     "label": "반도체",
-     "from": "news"
-    },
-    {
-     "label": "동부건설 도급순위",
-     "from": "suggest"
-    },
-    {
-     "label": "동부건설 채용",
-     "from": "suggest"
-    },
-    {
-     "label": "동부건설 주가",
-     "from": "suggest"
-    },
-    {
-     "label": "동부건설 아파트",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "공공기관 지방이전·인프라 투자 확대 예고…계룡·동부건설 등 중견사 수주 기회 전망",
-     "source": "녹색경제신문",
-     "published_at": "2026-12-22T14:51:14+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BeFVXc1VmUEZEM2x2NjZjZnB0a3BoVGJGNnNyVEVyMzZlem1kMGs3X3ZOSGFoNHhqNjdWRlpsX0FpRXhraDBCVHI2NDhZZ255aExRcE5DZ3l3ZXlhTmt0NXNlVDJ4TDlC?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "동부건설, 1903억원 반도체 공장 완공…첨단산업시설 시장 공략",
-     "source": "한국금융신문",
-     "published_at": "2026-12-22T14:45:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE10a1ZCWVc3QzJvYUZkZGdfN0pMNnRGY0tCZ3hueHdUWUcwUzRldDVLWGREa2w5SnpQS2VGbW80eWxnMUNUZHRyaHJqMU1CbkJTeXcwQXptRnZUaTJ6TU84SHhPemFpT0xONWFEbUhNaXZDVDhYdkl1UTVyV2U?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "동부건설, 앰코 송도 반도체 테스트동 준공…첨단산업시설 수주 기반 확대",
-     "source": "핀포인트뉴스",
-     "published_at": "2026-12-22T14:12:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tWE5GSmxXb2hQRmVmQjVfMW9OM3lxYzR1bC1SNmpCeURtNVNtU3l6cFNwY0NmQ0VKTGRiMGZFcUliWDUzd2FtRXd2bmdXVnVMNm16bklLOTRlaUt3VEtLcURFeUhkZWdJSDhJbVJHdlNJajjSAXdBVV95cUxOdDRBSWpHa0RTWlVoNWxkeUlCbE9KeVFEdWRqamdxQkw3SGFKQVpCb0hiTUMwSlNkZVh3U2syVUF3UHpHeTYtVjBtZ3lQZ21IVFJHYTktUVZLaVRxYmpDamVXT3BFemRKWUtBM2xCa29jay1JX1RyQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "동부건설, 1903억원 규모 앰코테크놀로지 송도사업장 준공",
-     "source": "헤럴드경제",
-     "published_at": "2026-12-22T14:06:57+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44UkJiWjY2T1lEQTFGLWpQYmpwZjVlTEUtUGdqUllJbURDWDZIU0xkcmY1ZnNwanA5b08yWWRTTG5ocGtIM25obHZWZWIzZTdMeWFGTEtn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "동부건설, 앰코테크놀로지 송도사업장 준공… 반도체 시설 시공 경쟁력 강화",
-     "source": "비즈트리뷴",
-     "published_at": "2026-12-22T13:53:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PYWdzNUNJWkJ2ZDhhMHdpUW5SMTRlZW8tREJwazMzQk1oc3J0eUlIY1dpTG5Ba09nelcxal93Qk5OSEh0ekpPXzZuUmtGcndSYkQyQTdqS0FmTGJGNFdiWWtnNFZtdlpXamUyRnlabGg?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-22T12:40:00+09:00"
   }
  ],
  "daily": [
@@ -965,107 +966,90 @@
    "keyword": "대진연",
    "heat_score": 100,
    "peak_heat": 85,
-   "appearances": 13,
+   "appearances": 12,
    "best_rank": 1,
-   "total_heat": 982.0,
+   "total_heat": 902.0,
    "news_count": 20,
    "traffic": "500+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-22T03:55:24+09:00",
+   "first_seen": "2026-12-22T04:10:22+09:00",
    "last_seen": "2026-12-22T06:40:23+09:00",
    "in_realtime": false
   },
   {
    "rank": 2,
    "keyword": "대한민국",
-   "heat_score": 91,
+   "heat_score": 89,
    "peak_heat": 85,
-   "appearances": 11,
+   "appearances": 10,
    "best_rank": 3,
-   "total_heat": 890.0,
+   "total_heat": 805.0,
    "news_count": 100,
    "traffic": "500+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-22T03:55:24+09:00",
+   "first_seen": "2026-12-22T04:10:22+09:00",
    "last_seen": "2026-12-22T06:10:24+09:00",
    "in_realtime": false
   },
   {
    "rank": 3,
    "keyword": "시장",
-   "heat_score": 88,
+   "heat_score": 86,
    "peak_heat": 84,
-   "appearances": 11,
+   "appearances": 10,
    "best_rank": 2,
-   "total_heat": 864.0,
+   "total_heat": 780.0,
    "news_count": 100,
    "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-22T03:55:24+09:00",
+   "first_seen": "2026-12-22T04:10:22+09:00",
    "last_seen": "2026-12-22T06:10:24+09:00",
    "in_realtime": false
   },
   {
    "rank": 4,
    "keyword": "버거킹",
-   "heat_score": 88,
+   "heat_score": 86,
    "peak_heat": 84,
-   "appearances": 11,
+   "appearances": 10,
    "best_rank": 4,
-   "total_heat": 861.0,
+   "total_heat": 777.0,
    "news_count": 32,
    "traffic": "1000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-22T03:55:24+09:00",
+   "first_seen": "2026-12-22T04:10:22+09:00",
    "last_seen": "2026-12-22T06:10:24+09:00",
    "in_realtime": false
   },
   {
    "rank": 5,
    "keyword": "골드만삭스",
-   "heat_score": 70,
+   "heat_score": 67,
    "peak_heat": 78,
-   "appearances": 9,
+   "appearances": 8,
    "best_rank": 7,
-   "total_heat": 683.0,
+   "total_heat": 605.0,
    "news_count": 51,
    "traffic": "1000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-22T03:55:24+09:00",
+   "first_seen": "2026-12-22T04:10:22+09:00",
    "last_seen": "2026-12-22T05:40:24+09:00",
    "in_realtime": false
   },
   {
    "rank": 6,
-   "keyword": "해커",
-   "heat_score": 63,
-   "peak_heat": 71,
-   "appearances": 9,
-   "best_rank": 6,
-   "total_heat": 622.0,
-   "news_count": 95,
-   "traffic": "100+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-22T03:55:24+09:00",
-   "last_seen": "2026-12-22T05:40:24+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 7,
    "keyword": "유재석",
-   "heat_score": 58,
+   "heat_score": 63,
    "peak_heat": 92,
    "appearances": 7,
    "best_rank": 1,
@@ -1080,9 +1064,9 @@
    "in_realtime": false
   },
   {
-   "rank": 8,
+   "rank": 7,
    "keyword": "첼시 대 애스턴 빌라",
-   "heat_score": 56,
+   "heat_score": 61,
    "peak_heat": 80,
    "appearances": 8,
    "best_rank": 2,
@@ -1097,9 +1081,26 @@
    "in_realtime": false
   },
   {
+   "rank": 8,
+   "keyword": "해커",
+   "heat_score": 61,
+   "peak_heat": 71,
+   "appearances": 8,
+   "best_rank": 6,
+   "total_heat": 551.0,
+   "news_count": 95,
+   "traffic": "100+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-22T04:10:22+09:00",
+   "last_seen": "2026-12-22T05:40:24+09:00",
+   "in_realtime": false
+  },
+  {
    "rank": 9,
    "keyword": "오현규",
-   "heat_score": 54,
+   "heat_score": 59,
    "peak_heat": 99,
    "appearances": 6,
    "best_rank": 1,
@@ -1116,7 +1117,7 @@
   {
    "rank": 10,
    "keyword": "조희대",
-   "heat_score": 54,
+   "heat_score": 59,
    "peak_heat": 100,
    "appearances": 6,
    "best_rank": 1,
