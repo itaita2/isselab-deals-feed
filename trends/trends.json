@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-22",
- "updated_at": "2026-12-22T20:10:46+09:00",
- "updated_at_unix": 1797937846,
+ "updated_at": "2026-12-22T20:25:25+09:00",
+ "updated_at_unix": 1797938725,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,18 +22,18 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 9,
-   "total": 514,
-   "http": 429
-  },
-  "bing_news_rss": {
-   "ok": 1,
-   "total": 12,
+   "ok": 10,
+   "total": 601,
    "http": 200
   },
-  "news_provider_last": "bing_news",
-  "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-22T20:10:46+09:00"
+  "bing_news_rss": {
+   "ok": 0,
+   "total": 0,
+   "http": null
+  },
+  "news_provider_last": "google_news",
+  "news_provider": "Google News",
+  "fetched_at": "2026-12-22T20:25:25+09:00"
  },
  "realtime": [
   {
@@ -193,10 +193,10 @@
    "rank_change": "-",
    "traffic": "100+",
    "heat_score": 64,
-   "news_count": 16,
+   "news_count": 15,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"디플러스 기아 계약 해지 대신 매각 추진. . . LCK, 스포츠 ESG 책임…\" — STN SPORTS 등 16건이 함께 보도됐어요.",
+   "summary": "\"디플러스 기아 계약 해지 대신 매각 추진. . . LCK, 스포츠 ESG 책임…\" — STN SPORTS 등 15건이 함께 보도됐어요.",
    "related_naver": [
     "롤 디플러스 기아",
     "디플러스 기아 급여 미지급",
@@ -217,11 +217,11 @@
      "from": "news"
     },
     {
-     "label": "펍지",
+     "label": "논란",
      "from": "news"
     },
     {
-     "label": "유나이티드",
+     "label": "DK",
      "from": "news"
     },
     {
@@ -250,6 +250,20 @@
      "provider": "google_news"
     },
     {
+     "title": "디플러스 기아 임금 체불 논란, 에이전시 3곳 잇따라 입장 발표",
+     "source": "뉴스투온",
+     "published_at": "2026-12-22T15:43:40+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MdS1UNEpOTHRURWJTVFBMVGVxa0ZXREg1UWM3Q09PcHIyUERvczZXS2dFQThBSTZsTzBOQ29CYVJ5ZnUzOWtKeXdjNVJ1Tnd3ZG5YaGN6cWNURmNDSl84Q1lWRzRKallPWWF2aQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[단독] 퇴출 대신 직접매각? LCK, 디플러스 기아 사태에 10개팀 유지 가닥",
+     "source": "인벤",
+     "published_at": "2026-12-22T15:00:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FdW00MlJkQnpGT0o1WUdkcThUcVBmQ0pseXJ0R3FPMGNwOUhKWWlaMHF2c2hQZVZ4X08yTTNZWUVsOW45aE5aNFpiQXd0dHRhcFZWa2dISGstcEdBckQ0UA?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "정부·국회, 디플러스 기아(DK) '임금 체불' 예의주시",
      "source": "인벤",
      "published_at": "2026-12-22T10:30:48+09:00",
@@ -261,20 +275,6 @@
      "source": "게임와이",
      "published_at": "2026-12-22T08:54:26+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zWXNFWXMxNGZwY0IxSnRodXA0ZFN3bm5mMTV6dWdubGNpejFSRzlQb2pXX0VHUVZIRjBrYVAzNU1XOGxicU1BbFBTRWNKSmh4WFRSTzlKdU1XTXVYZ3VZcGtxelhtaE3SAWtBVV95cUxQQ2N2OWhmZHkzQzlFMmtKS1d2NU9KdDJwYUhEb0xCb3J5bzlkMi1BYXpqU2xJeUNpOFJ3bEYyZkg3SndSeXNoWU1GOWI2VWlKejh0VE5RUFpkTGZBUkFKd1EwY29aYi12YUgxRQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "기아차 이름을 단 프로게임단은 왜 6개월간 임금체불을 했지?",
-     "source": "르몽드디플로마티크",
-     "published_at": "2026-12-22T04:46:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOQzdrNjBuYnZfZlRERlFhSzlYYWJBMlVOQk9Wc2U2UEJhWlpvOU1KYWtXaDltZTJMVkhGMDZOMkRnbF96MnVhTTE2OU5NWUgwZl9mOVRBQzBZckZmaEVmbE9NSGR6RFE0b2fSAW5BVV95cUxOTDdEeGtBd1UxbVhsOENIU08wMzBLU2hmVS1STVJ1X0RyN2FxQU55aU0zdTR4bmFVZVByeXVObGVhWWtveVdfNFBSaExmMFFId0s1Vk9qaXRQcVFBZTBPMktLVUlwMzlrWVlnYkUtZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "선수 월급 석 달 밀린 디플러스 기아…국회도 실태 점검 나선다",
-     "source": "전남일보|진일보",
-     "published_at": "2026-12-22T00:18:12+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9SVEhWbkt3d1hkNldvSkEyTFJjbFJTbmtuZ3pIV1gyZXlVYTdaSkotaEFySThmMk5Wa2l0ZFdfeUlwZ3pxZWl0N1JuVHI0Mzk2eEd5MTNObE40S2RSOXFRNkZpdHgtUmdienRuZXFnaw?oc=5",
      "provider": "google_news"
     }
    ],
@@ -288,7 +288,7 @@
    "traffic": "5000+",
    "heat_score": 91,
    "news_count": 100,
-   "news_new_1h": 5,
+   "news_new_1h": 3,
    "news_provider": "Google News",
    "summary": "\"“이렇게라도 목소리 내야”…‘조희대 탄핵’ 학생총회 모인 이대생들\" — 이데일리 등 100건이 함께 보도됐어요.",
    "related_naver": [
@@ -542,7 +542,7 @@
    "traffic": "500+",
    "heat_score": 71,
    "news_count": 92,
-   "news_new_1h": 1,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"2년 3개월간 뚫린 내부통제… KB국민은행, 36억 규모 여신 배임 사고\" — 뉴스퀘스트 등 92건이 함께 보도됐어요.",
    "related_naver": [
@@ -656,7 +656,7 @@
      "from": "news"
     },
     {
-     "label": "개편",
+     "label": "천궁",
      "from": "news"
     },
     {
@@ -723,7 +723,7 @@
    "traffic": "500+",
    "heat_score": 65,
    "news_count": 92,
-   "news_new_1h": 3,
+   "news_new_1h": 2,
    "news_provider": "Google News",
    "summary": "\"바다 위 '한국형 3축체계' 강화…최신예 이지스구축함 다산정약용함 인도\" — 굿모닝충청 등 92건이 함께 보도됐어요.",
    "related_naver": [
@@ -765,13 +765,6 @@
      "provider": "google_news"
     },
     {
-     "title": "남양주시, 다산정약용함 인도·인수식 참석…'1호 명예승조원' 위촉",
-     "source": "이로운넷",
-     "published_at": "2026-12-22T19:31:09+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4dThGRE9FY244Y0dvc1o4akZwNlU5R1BoNFRjV2ZqblJobDItOFpqNXV2bVJEOWNNWjNEUU16a1FKWVdzdGg2YTd0dlBKTVJFTkZYbWVocTJMUmhfYWY2QXVKMzFURUk?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "해군, 두 번째 정조대왕급 ‘다산정약용함’ 인수",
      "source": "www.newsphere.kr",
      "published_at": "2026-12-22T19:29:47+09:00",
@@ -791,6 +784,13 @@
      "published_at": "2026-12-22T18:53:03+09:00",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1cmRSWkxlbndkSFc0NEF1cWVURFpheWl4bEMxUFA1Qk9Sb1NtS09tWEJxM3F3dHJIT1E1RUNZNHRxS3M5UWlYc0xua3M2Mldmam8wWllhRENNTDA2M1NPRnc2VnF4MWVsaDdF?oc=5",
      "provider": "google_news"
+    },
+    {
+     "title": "HD현대중공업, 8200톤급 이지스구축함 ‘다산정약용함’ 해군에 조기 인도",
+     "source": "퍼블릭뉴스통신",
+     "published_at": "2026-12-22T18:35:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Ja0k4X044ZjVFbDh4ZzV2b1lINEcxMnNaTGNtZEw3MkxTblZiQTVUQmVYLTJnRFRBdEFhLUFBaHZZc3RMblZET1U0VmxqLWJNV19zOGg5dTlJR3VZak1WVHd4Y1g5cTI4eG5B?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-22T17:20:00+09:00"
@@ -801,11 +801,11 @@
    "prev_rank": 10,
    "rank_change": "-",
    "traffic": "100+",
-   "heat_score": 41,
-   "news_count": 12,
+   "heat_score": 54,
+   "news_count": 88,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"'10명도 못 이겼다' 첼시, 안방서 망신 제대로...20세 브라질 신성에 멀…\" — 머니투데이 등 12건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"[단독] 기아, 中에 선전포고…30년 앓던 이까지 뽑았다\" — 한국경제 등 88건이 함께 보도됐어요.",
    "related_naver": [
     "브라질 환율",
     "브라질리언왁싱",
@@ -818,19 +818,19 @@
    ],
    "related_topics": [
     {
-     "label": "달려라",
-     "from": "news"
-    },
-    {
-     "label": "방탄",
-     "from": "news"
-    },
-    {
      "label": "축구",
      "from": "news"
     },
     {
-     "label": "공장",
+     "label": "방탄소년단",
+     "from": "news"
+    },
+    {
+     "label": "만났다",
+     "from": "news"
+    },
+    {
+     "label": "달려라",
      "from": "news"
     },
     {
@@ -852,39 +852,39 @@
    ],
    "articles": [
     {
-     "title": "'10명도 못 이겼다' 첼시, 안방서 망신 제대로...20세 브라질 신성에 멀티골 헌납→아스톤 빌라에 0-2 완패, 10위 추락",
-     "source": "머니투데이",
-     "published_at": "2026-12-22T11:17:00+09:00",
-     "url": "https://www.mt.co.kr/sports/2026/12/22/202612220820771722O",
-     "provider": "bing_news"
+     "title": "[단독] 기아, 中에 선전포고…30년 앓던 이까지 뽑았다",
+     "source": "한국경제",
+     "published_at": "2026-12-22T18:50:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sNWRTa3NObURqS0NZMzlMTmlKaUQ4ZDYwWjhHd1Vxdl84TzRmMFZmdUJTYTRjaGczYkk2VGk4VHlWM29tU1ZUbGtFWGhmeXlRaFViS3hEWW9wUQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "인도·프랑스·브라질 잇단 은행 해킹… 한국 금융망은 안전한가",
-     "source": "뉴스투데이",
-     "published_at": "2026-12-22T10:48:00+09:00",
-     "url": "https://www.news2day.co.kr/article/20261222500079",
-     "provider": "bing_news"
+     "title": "브라질 '축구 스타' 네이마르, 산투스와 2027년까지 재계약",
+     "source": "뉴시스",
+     "published_at": "2026-12-22T18:13:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43QXNXZjdnSWM1aTF5MHZVb1JsTTVqczZLeGtCelJEYWNiZXlJVE5zZm5DX1E5Yjhmb1d2NzRyeHB2SldWdFhjenpicE5nTFMweGl6c05WcjlYU05uQVZkT9IBeEFVX3lxTE1JVGdlRWpKcXVsbGVnb3cxRlRIYTQ4S2E0OHI4b1hQU2d2ZmZxMGNjdS1yQzJhdGdXVS1taXhvOXlRWG1xbVlmd3N0aWJNdl9GXzNyYnNCTnNJQnh4anV4MUVoSXgzZHRMcl95YkdYbHlEU3ZwMkZJQg?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "‘달려라 방탄 2.0’, 브라질 ‘리빙 레전드’ 축구 선수 카카 만났다!",
-     "source": "스포츠경향",
-     "published_at": "2026-12-22T10:19:00+09:00",
-     "url": "https://sports.khan.co.kr/article/202612220919003",
-     "provider": "bing_news"
+     "title": "네이마르는 왜 미국이 아니라 브라질을 택했나…도전보다 마무리, 고향팀에서 우승 도전",
+     "source": "MHN스포츠",
+     "published_at": "2026-12-22T17:48:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tQUFGNGtJX0pRR25zRVZ4bWlSNENYRFJrU2xvVUx0NkttYjdrTGZxVTRTcjhjSXFZb0xsQTAyWkNwaEdQMXB0SEVfZl8wRHIzTDFVV3lQMHNzcHJ0WjVHSGp6NA?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "‘20세 브라질 신성’ 알리송에게 당했다···첼시, 10명 뛴 애스턴 빌라에 0-2 완패",
-     "source": "스포츠경향",
-     "published_at": "2026-12-22T09:19:00+09:00",
-     "url": "https://sports.khan.co.kr/article/202612220819013",
-     "provider": "bing_news"
+     "title": "LG전자, 또 개인정보 유출 우려…해외 법인도 보안 비상",
+     "source": "1코노미뉴스",
+     "published_at": "2026-12-22T16:46:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5La3dob09WeElmYUVtTmdYU3htSmNxWnRWRFhjSEsyRnd0MElsREV6a29jVm9URl9GVkFJMnVUbHdfTlRwMXNYZzZoQ3RMU1VscEY5TFlIWDlaSVA5dkVSTHFQcExmZWVTekJ4VnV3STY?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "BTS, 브라질 축구 전설 카카 만났다… 달려라 방탄 2.0 새로운 에피소드 공개",
-     "source": "SBS 뉴스 on MSN",
-     "published_at": "2026-12-22T06:26:18+09:00",
-     "url": "https://www.msn.com/ko-kr/news/other/bts-%EB%B8%8C%EB%9D%BC%EC%A7%88-%EC%B6%95%EA%B5%AC-%EC%A0%84%EC%84%A4-%EC%B9%B4%EC%B9%B4-%EB%A7%8C%EB%82%AC%EB%8B%A4-%EB%8B%AC%EB%A0%A4%EB%9D%BC-%EB%B0%A9%ED%83%84-20-%EC%83%88%EB%A1%9C%EC%9A%B4-%EC%97%90%ED%94%BC%EC%86%8C%EB%93%9C-%EA%B3%B5%EA%B0%9C/ar-AA2k6n0l",
-     "provider": "bing_news"
+     "title": "HMM, 한발 빠른 남미 공략···페루·에콰도르 잇고 서안 수송량 30%↑",
+     "source": "시사저널e",
+     "published_at": "2026-12-22T16:38:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rSmJhaTFyOGI5X2k2aDZvMThrSlpCTUp6c3Jlb1hzRmkzelFQY1otMGRQLWNaTDFzaWpXODB0dDAtZVVUdDJ2YXVydk5BMVNDN2pWSTBYTDJGaThYU0VQVEkzNGRUNk01b1RXMExHLW9Nd9IBdkFVX3lxTE51cE1obFNFVzdTeW1HTGVSdk4yY0hsaFlwVzFEejZmVUctSlNPVXVsV2txRmtmTGVaYzB4R2pkaGV5cktscmpkaFFXc0lQc1hRam5mR2JLZlhJSkpHNlVIUEt2aWZWNmt5dXRFWmJWTkk0LUU5clE?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-22T17:20:00+09:00"
@@ -896,85 +896,34 @@
    "keyword": "브라질",
    "heat_score": 100,
    "peak_heat": 84,
-   "appearances": 10,
+   "appearances": 11,
    "best_rank": 1,
-   "total_heat": 673.0,
-   "news_count": 12,
+   "total_heat": 727.0,
+   "news_count": 88,
    "traffic": "100+",
-   "summary": "\"'10명도 못 이겼다' 첼시, 안방서 망신 제대로...20세 브라질 신성에 멀…\" — 머니투데이 등 12건이 함께 보도됐어요.",
+   "summary": "\"[단독] 기아, 中에 선전포고…30년 앓던 이까지 뽑았다\" — 한국경제 등 88건이 함께 보도됐어요.",
    "related_naver": [
     "브라질 환율",
     "브라질리언왁싱",
     "브라질 수도"
    ],
    "related_topics": [
-    "달려라",
-    "방탄",
-    "축구"
+    "축구",
+    "방탄소년단",
+    "만났다"
    ],
    "first_seen": "2026-12-22T18:25:25+09:00",
-   "last_seen": "2026-12-22T20:10:46+09:00",
+   "last_seen": "2026-12-22T20:25:25+09:00",
    "in_realtime": true
   },
   {
    "rank": 2,
-   "keyword": "수익",
-   "heat_score": 95,
-   "peak_heat": 87,
-   "appearances": 8,
-   "best_rank": 2,
-   "total_heat": 640.0,
-   "news_count": 100,
-   "traffic": "500+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-22T17:55:25+09:00",
-   "last_seen": "2026-12-22T19:26:03+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 3,
-   "keyword": "김혜성",
-   "heat_score": 92,
-   "peak_heat": 88,
-   "appearances": 8,
-   "best_rank": 1,
-   "total_heat": 619.0,
-   "news_count": 12,
-   "traffic": "500+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-22T17:03:07+09:00",
-   "last_seen": "2026-12-22T18:40:35+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 4,
-   "keyword": "005930",
-   "heat_score": 91,
-   "peak_heat": 88,
-   "appearances": 8,
-   "best_rank": 1,
-   "total_heat": 615.0,
-   "news_count": 29,
-   "traffic": "2000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-22T17:55:25+09:00",
-   "last_seen": "2026-12-22T19:26:03+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 5,
    "keyword": "실종자",
-   "heat_score": 90,
+   "heat_score": 95,
    "peak_heat": 96,
-   "appearances": 7,
+   "appearances": 8,
    "best_rank": 1,
-   "total_heat": 608.0,
+   "total_heat": 688.0,
    "news_count": 87,
    "traffic": "2000+",
    "summary": "\"제주항 앞바다서 60대 선장 실종…해경 야간수색 돌입\" — 뉴시스 등 87건이 함께 보도됐어요.",
@@ -989,13 +938,112 @@
     "경찰"
    ],
    "first_seen": "2026-12-22T19:10:25+09:00",
-   "last_seen": "2026-12-22T20:10:46+09:00",
+   "last_seen": "2026-12-22T20:25:25+09:00",
    "in_realtime": true
   },
   {
-   "rank": 6,
-   "keyword": "공원",
+   "rank": 3,
+   "keyword": "lig 디펜스 & 에어로 스페이스",
+   "heat_score": 89,
+   "peak_heat": 92,
+   "appearances": 9,
+   "best_rank": 1,
+   "total_heat": 646.0,
+   "news_count": 90,
+   "traffic": "200+",
+   "summary": "\"LIG D&A, 감사조직 감사위 직속으로…준법경영 ‘고삐’\" — 서울경제TV 등 90건이 함께 보도됐어요.",
+   "related_naver": [
+    "LIG 디펜스&에어로스페이스"
+   ],
+   "related_topics": [
+    "LIG디펜스앤에어로스페이스",
+    "감사조직",
+    "수출"
+   ],
+   "first_seen": "2026-12-22T18:55:23+09:00",
+   "last_seen": "2026-12-22T20:25:25+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 4,
+   "keyword": "수익",
    "heat_score": 88,
+   "peak_heat": 87,
+   "appearances": 8,
+   "best_rank": 2,
+   "total_heat": 640.0,
+   "news_count": 100,
+   "traffic": "500+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-22T17:55:25+09:00",
+   "last_seen": "2026-12-22T19:26:03+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 5,
+   "keyword": "김혜성",
+   "heat_score": 85,
+   "peak_heat": 88,
+   "appearances": 8,
+   "best_rank": 1,
+   "total_heat": 619.0,
+   "news_count": 12,
+   "traffic": "500+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-22T17:03:07+09:00",
+   "last_seen": "2026-12-22T18:40:35+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 6,
+   "keyword": "국민은행",
+   "heat_score": 85,
+   "peak_heat": 89,
+   "appearances": 8,
+   "best_rank": 2,
+   "total_heat": 616.0,
+   "news_count": 92,
+   "traffic": "500+",
+   "summary": "\"2년 3개월간 뚫린 내부통제… KB국민은행, 36억 규모 여신 배임 사고\" — 뉴스퀘스트 등 92건이 함께 보도됐어요.",
+   "related_naver": [
+    "국민은행 고객센터",
+    "국민은행 atm",
+    "국민은행 영업시간"
+   ],
+   "related_topics": [
+    "KB국민은행",
+    "금융사고",
+    "배임"
+   ],
+   "first_seen": "2026-12-22T19:10:25+09:00",
+   "last_seen": "2026-12-22T20:25:25+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 7,
+   "keyword": "005930",
+   "heat_score": 85,
+   "peak_heat": 88,
+   "appearances": 8,
+   "best_rank": 1,
+   "total_heat": 615.0,
+   "news_count": 29,
+   "traffic": "2000+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-22T17:55:25+09:00",
+   "last_seen": "2026-12-22T19:26:03+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 8,
+   "keyword": "공원",
+   "heat_score": 82,
    "peak_heat": 85,
    "appearances": 8,
    "best_rank": 2,
@@ -1010,9 +1058,9 @@
    "in_realtime": false
   },
   {
-   "rank": 7,
+   "rank": 9,
    "keyword": "다산정약용함",
-   "heat_score": 88,
+   "heat_score": 82,
    "peak_heat": 87,
    "appearances": 8,
    "best_rank": 1,
@@ -1027,32 +1075,9 @@
    "in_realtime": false
   },
   {
-   "rank": 8,
-   "keyword": "lig 디펜스 & 에어로 스페이스",
-   "heat_score": 87,
-   "peak_heat": 92,
-   "appearances": 8,
-   "best_rank": 1,
-   "total_heat": 583.0,
-   "news_count": 90,
-   "traffic": "200+",
-   "summary": "\"LIG D&A, 감사조직 감사위 직속으로…준법경영 ‘고삐’\" — 서울경제TV 등 90건이 함께 보도됐어요.",
-   "related_naver": [
-    "LIG 디펜스&에어로스페이스"
-   ],
-   "related_topics": [
-    "LIG디펜스앤에어로스페이스",
-    "감사조직",
-    "수출"
-   ],
-   "first_seen": "2026-12-22T18:55:23+09:00",
-   "last_seen": "2026-12-22T20:10:46+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 9,
+   "rank": 10,
    "keyword": "퇴직",
-   "heat_score": 86,
+   "heat_score": 80,
    "peak_heat": 96,
    "appearances": 7,
    "best_rank": 2,
@@ -1064,23 +1089,6 @@
    "related_topics": [],
    "first_seen": "2026-12-22T17:25:21+09:00",
    "last_seen": "2026-12-22T18:55:23+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 10,
-   "keyword": "가짜ai",
-   "heat_score": 86,
-   "peak_heat": 88,
-   "appearances": 8,
-   "best_rank": 1,
-   "total_heat": 578.0,
-   "news_count": 23,
-   "traffic": "500+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-22T18:10:42+09:00",
-   "last_seen": "2026-12-22T19:40:43+09:00",
    "in_realtime": false
   }
  ],
