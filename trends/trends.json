@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-22",
- "updated_at": "2026-12-22T17:55:25+09:00",
- "updated_at_unix": 1797929725,
+ "updated_at": "2026-12-22T18:10:42+09:00",
+ "updated_at_unix": 1797930642,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,39 +14,108 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 10,
+   "ok": 9,
    "total": 10
   },
   "google_suggest": {
-   "ok": 10,
+   "ok": 9,
    "total": 10
   },
   "google_news_rss": {
-   "ok": 10,
-   "total": 462,
-   "http": 200
-  },
-  "bing_news_rss": {
    "ok": 0,
    "total": 0,
-   "http": null
+   "http": 503
   },
-  "news_provider_last": "google_news",
-  "news_provider": "Google News",
-  "fetched_at": "2026-12-22T17:55:25+09:00"
+  "bing_news_rss": {
+   "ok": 10,
+   "total": 99,
+   "http": 200
+  },
+  "news_provider_last": "bing_news",
+  "news_provider": "Bing News",
+  "fetched_at": "2026-12-22T18:10:42+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "005930",
+   "keyword": "가짜ai",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "1000+",
+   "traffic": "200+",
    "heat_score": 88,
-   "news_count": 29,
+   "news_count": 12,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"삼성전자(005930), 텍사스 투자 계획 177조원까지 확대\" — 토큰포스트 등 29건이 함께 보도됐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"[단독] AI가 만든 ‘가짜 참고문헌’ 논문에 쓴 대학교수…학술지 게재 철회\" — 한겨레 등 12건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "AI",
+     "from": "news"
+    },
+    {
+     "label": "AI로",
+     "from": "news"
+    },
+    {
+     "label": "사인",
+     "from": "news"
+    },
+    {
+     "label": "AI에",
+     "from": "news"
+    }
+   ],
+   "articles": [
+    {
+     "title": "[단독] AI가 만든 ‘가짜 참고문헌’ 논문에 쓴 대학교수…학술지 게재 철회",
+     "source": "한겨레",
+     "published_at": "2026-12-22T04:54:00+09:00",
+     "url": "https://www.hani.co.kr/arti/society/schooling/1293186.html",
+     "provider": "bing_news"
+    },
+    {
+     "title": "'가짜 판례' 우려 속 등장한 AI 법률상담…대륜, AWS 기반 AI에 변호사 검수 더했다",
+     "source": "머니투데이",
+     "published_at": "2026-12-22T04:26:00+09:00",
+     "url": "https://www.mt.co.kr/industry/2026/12/22/2026122214324528948",
+     "provider": "bing_news"
+    },
+    {
+     "title": "“해남 배추가 중국산?”…AI 유튜브 가짜뉴스에 ‘분통’",
+     "source": "농민신문",
+     "published_at": "2026-12-22T03:24:00+09:00",
+     "url": "https://www.nongmin.com/article/20261221500635",
+     "provider": "bing_news"
+    },
+    {
+     "title": "AI에 가짜정보·유해 답변 유도…정부, '레드티밍' 개최",
+     "source": "이데일리 on MSN",
+     "published_at": "2026-12-22T02:00:28+09:00",
+     "url": "https://www.msn.com/ko-kr/news/other/ai%EC%97%90-%EA%B0%80%EC%A7%9C%EC%A0%95%EB%B3%B4-%EC%9C%A0%ED%95%B4-%EB%8B%B5%EB%B3%80-%EC%9C%A0%EB%8F%84-%EC%A0%95%EB%B6%80-%EB%A0%88%EB%93%9C%ED%8B%B0%EB%B0%8D-%EA%B0%9C%EC%B5%9C/ar-AA2k5JRE",
+     "provider": "bing_news"
+    },
+    {
+     "title": "윤남노 셰프, 'AI 가짜 사인' 피해 고백... \"가본 적 없는 천안 횟집에 내 사인 걸렸다고\"",
+     "source": "인사이트",
+     "published_at": "2026-12-21T17:36:00+09:00",
+     "url": "https://www.insight.co.kr/news/586928",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-22T17:00:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "005930",
+   "prev_rank": 1,
+   "rank_change": "▼1",
+   "traffic": "2000+",
+   "heat_score": 86,
+   "news_count": 4,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"삼성전자 하반기 성과급, 메모리 100% 가전은 12.5%\" — 프라임경제 on MSN 등 4건이 함께 보도됐어요.",
    "related_naver": [
     "005930주가",
     "005930지수",
@@ -58,18 +127,6 @@
    "related_topics": [
     {
      "label": "삼성전자",
-     "from": "news"
-    },
-    {
-     "label": "삼전닉스",
-     "from": "news"
-    },
-    {
-     "label": "1위",
-     "from": "news"
-    },
-    {
-     "label": "공개",
      "from": "news"
     },
     {
@@ -85,60 +142,61 @@
      "from": "suggest"
     },
     {
+     "label": "005930 stock price",
+     "from": "suggest"
+    },
+    {
      "label": "005930 주식",
+     "from": "suggest"
+    },
+    {
+     "label": "005930 ticker",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "삼성전자(005930), 텍사스 투자 계획 177조원까지 확대",
-     "source": "토큰포스트",
-     "published_at": "2026-12-22T12:35:57+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvc2lnN1lyYlQzZU95bU1KcDZQcDktUS0wcUZUdXU1ME1jRnpld0ZBLU9odWhRU0xFSkJqRTZHbFNDc0h0M2c1RlhLc0Vub05TNkx6V0c2N1fSAV5BVV95cUxPS21QSHJSS2pyMTJYS0JWSzNYVEFVYXhqR3hTVy1NcFptaE5oNm40SlNtLU12STZOdURJT3NOUGJpZE52dWo1NmtrcmFXMWdfcDZaUER2bTVlOUlud0F3?oc=5",
-     "provider": "google_news"
+     "title": "삼성전자 하반기 성과급, 메모리 100% 가전은 12.5%",
+     "source": "프라임경제 on MSN",
+     "published_at": "2026-12-22T08:32:44+09:00",
+     "url": "https://www.msn.com/ko-kr/news/other/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%ED%95%98%EB%B0%98%EA%B8%B0-%EC%84%B1%EA%B3%BC%EA%B8%89-%EB%A9%94%EB%AA%A8%EB%A6%AC-100-%EA%B0%80%EC%A0%84%EC%9D%80-125/ar-AA2k6FIy",
+     "provider": "bing_news"
     },
     {
-     "title": "삼성전자 18만원선 하회, 2.75% 하락세",
-     "source": "재경일보",
-     "published_at": "2026-12-22T10:20:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE82VlFyNG83VllTVDlIN1ZtaVVRMFVEWjR0WElTQmZhQ3hKN1lEcW92b1ByWHhaNVlPbE8yQUlIaUw1R1Z6cUJoeFB3QQ?oc=5",
-     "provider": "google_news"
+     "title": "[서울데이터랩]코스피, 장초반 5156.43까지 올랐지만 혼조…반도체 약세에 상승폭 제한",
+     "source": "twig24",
+     "published_at": "2026-12-18T10:20:00+09:00",
+     "url": "https://www.twig24.com/news/entertainments/2026/12/18/20261218500029",
+     "provider": "bing_news"
     },
     {
-     "title": "[특징주] 삼전닉스, 美반도체 수출통제법 가결에 장초반 약세",
-     "source": "연합뉴스",
-     "published_at": "2026-12-22T09:21:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ER2hNNk9DRTA0LTZJSW9YYTNKbFB6c09QelhRTzZheklqMUNfZTAwNFpSZ2kwajhjSy1UdlJuTTNiUnVLRnBuckJRMTF1VHhnRl9XdS1RaUZ2T2fSAWBBVV95cUxOVVFMQ3g0QVdyQThoTmFmNkg5cjJ2U0ROallSck9ycUI2eW1GN0M2dWR0dVpseFVYRjdKbUNYbVN5eTBmcUlyMTg3aXF4dEYydDM5VGp1YmdXSHktS3ZZZTI?oc=5",
-     "provider": "google_news"
+     "title": "삼성전자 ‘UFS 5.0’, CES 2027 혁신상…데이터 읽기 3.4배 끌어올렸다",
+     "source": "서울경제",
+     "published_at": "2026-12-16T10:28:00+09:00",
+     "url": "https://www.sedaily.com/article/20127234",
+     "provider": "bing_news"
     },
     {
-     "title": "\"삼성전자, 내년 HBM 시장 1위 전망…SK하이닉스 앞지른다\"",
-     "source": "이데일리",
-     "published_at": "2026-12-22T07:45:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdW1zWVc5NmpsSVJWZVVrY1VYUnNnR1NweldvT3A5YVcyeUZyX01tbmRxeEN6a2tGY1duNmxXSnBybjMyRVhQclI5YVZUSEFaaTlfYlg1MUdTZUJlc0YxZTNuOHBxSG80MHRSS3ZMV1BqbDV1dnJBV3BLU3lack1saw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "국산 AI반도체 딥엑스와 협업 내세운 삼성전자…'성공사례' 소개",
-     "source": "연합뉴스",
-     "published_at": "2026-12-22T06:30:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxV2R2aWVBckptWjhvS2JxcHZKcDc5aUJJZGtCRXR4QTJVTlFSc1FOREFqV1NzZ2Q5T2xFMzFnZFdtZjNXUEVSRXd3YzlMSmN5SWZzbmlyOHVBTE3SAWBBVV95cUxNQU0zNDdReW5tbDJUYlJyV0M1YUZydi11WFdrNHBQR1BwbDJ5Q2plMEJKSksya0ZlWmFzbFkzU1psSjlpZC1OSDY4S1ZJNmlrUHJfQU14aFEzMThpdWxrWGQ?oc=5",
-     "provider": "google_news"
+     "title": "Samsung Freezes Pay for Executives in Struggling Units",
+     "source": "The Wall Street Journal",
+     "published_at": "2026-12-16T09:53:00+09:00",
+     "url": "https://www.wsj.com/business/telecom/samsung-freezes-pay-for-executives-in-struggling-units-21afa2c9",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-22T16:50:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "수익",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "200+",
-   "heat_score": 85,
-   "news_count": 100,
-   "news_new_1h": 5,
-   "news_provider": "Google News",
-   "summary": "\"카카오페이증권, 美 시버트 대주주 등극…해외주식 돌파구 되나\" — CEO스코어데일리 등 100건이 함께 보도됐어요.",
+   "prev_rank": 2,
+   "rank_change": "▼1",
+   "traffic": "500+",
+   "heat_score": 87,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"[단독] 평택항 전대수익 271억 논란 수사 중…해양수산부 공식 확인\" — 뉴스투데이 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "수익률 계산기",
     "수익 시그널",
@@ -151,19 +209,15 @@
    ],
    "related_topics": [
     {
-     "label": "수익화",
-     "from": "news"
-    },
-    {
-     "label": "AI",
-     "from": "news"
-    },
-    {
      "label": "범죄수익",
      "from": "news"
     },
     {
-     "label": "추진",
+     "label": "확인",
+     "from": "news"
+    },
+    {
+     "label": "환수",
      "from": "news"
     },
     {
@@ -181,76 +235,72 @@
     {
      "label": "수익자 부담 원칙",
      "from": "suggest"
+    },
+    {
+     "label": "수익증권",
+     "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "카카오페이증권, 美 시버트 대주주 등극…해외주식 돌파구 되나",
-     "source": "CEO스코어데일리",
-     "published_at": "2026-12-22T17:37:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YRUkzREU5MFZkMEJobHRiaWI3c3NDRlpJUGpYMjZZblprdmJlYS1JQ3czYWVFdFA5b2tWVlA3Nk5pN3hKLUxDekh1QmRLWVg5SWQ5ZkhEc2VDNUtLYXhodDlkRnp4VWs?oc=5",
-     "provider": "google_news"
+     "title": "[단독] 평택항 전대수익 271억 논란 수사 중…해양수산부 공식 확인",
+     "source": "뉴스투데이",
+     "published_at": "2026-12-22T10:11:00+09:00",
+     "url": "https://www.news2day.co.kr/article/20261221500134",
+     "provider": "bing_news"
     },
     {
-     "title": "[단독]회생 저울질 중이던 대동, 투자자엔 수익까지 얹어 돌려줬다",
-     "source": "이데일리",
-     "published_at": "2026-12-22T17:37:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbUFrbXA1UVJqcnZBVmZNRjE3QjliLXlvdHI3V0VxYmNrWGdmX1o3OVdINFdnaHJPREF1bUx4bjRRM0NGMmJ4WTJVbU44UGxnVlpEcG9UZTZlek5NNUNlZDBaTTJQeEhYa1RJSDBNaWs1bklWQ2NBbC1WUWJXZ0c2Vw?oc=5",
-     "provider": "google_news"
+     "title": "IFRS18 착시효과 커질수록…지주사 체력 보려면 ‘숨은 배당수익’ 봐야",
+     "source": "한국경제",
+     "published_at": "2026-12-22T09:56:00+09:00",
+     "url": "https://www.hankyung.com/article/202612224393i",
+     "provider": "bing_news"
     },
     {
-     "title": "도시농협 수익을 농촌으로…목포농협, 농촌농협 9곳에 총 9,000만원 지원",
-     "source": "한국영농신문",
-     "published_at": "2026-12-22T17:22:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4XzBNNlBwWHJqR2QwbmNPS2ExTko3TG9TbHRaem5OdlVWa0phTGJORDNSRFEzMUFTVmd1ZEV5U0s5cDRHS2FIXzVISjllZTZidWRUTUZIVHdTZ0tORnNfT3M3QXV3eWV1bWtjWGd3?oc=5",
-     "provider": "google_news"
+     "title": "\"기업투자 비자로 임대수익 챙겨\"…외국인 부동산 위법의심행위 543건 적발",
+     "source": "아시아경제 on MSN",
+     "published_at": "2026-12-22T08:00:00+09:00",
+     "url": "https://www.msn.com/ko-kr/money/%EB%B6%80%EB%8F%99%EC%82%B0/%EA%B8%B0%EC%97%85%ED%88%AC%EC%9E%90-%EB%B9%84%EC%9E%90%EB%A1%9C-%EC%9E%84%EB%8C%80%EC%88%98%EC%9D%B5-%EC%B1%99%EA%B2%A8-%EC%99%B8%EA%B5%AD%EC%9D%B8-%EB%B6%80%EB%8F%99%EC%82%B0-%EC%9C%84%EB%B2%95%EC%9D%98%EC%8B%AC%ED%96%89%EC%9C%84-543%EA%B1%B4-%EC%A0%81%EB%B0%9C/ar-AA2k61rb",
+     "provider": "bing_news"
     },
     {
-     "title": "KKGI, Rp129.35 billion 규모 PLTS 프로젝트 추진…반복 수익 목표",
-     "source": "IDNFinancials",
-     "published_at": "2026-12-22T17:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPdUlqbDBVNEVJQ21vNUtQbWE0UnRYb2pSaGRnTmRySGNyQlBXN1hHQ2dEMmhJVFkxUkJqRERpYS1xdVFZcExDdUE1aU12N3VtR0UxYnE1MU1hdEVubzczZ0VQNDRrUk5FTFJfOXMxcVFneWQ1SGQxd2hmQmM2TWYtVHY4OUpzUlRCSUg3WEwzLUs4QVU5QXNCUERvYXdidkI2TVYzaVFaRHN2dW1kaTVTWEp6VWlrazFHSHBYRVdiY3REQXJyc01RamVObmlubTMzWkxVcGRheG9IYWhYaG4xQ2o5MktiVEt4enU2bEcyanRnQjJzVHF2YzFhZHFTM0JlREhmRGpqaGVNR0VrWjZmWWpQNXZTZVJrWmFZZGNQSEE5QUlhcnppaA?oc=5",
-     "provider": "google_news"
+     "title": "[종합] 사이트당 평균 수익 2억원…정부, 성착취 사이트 '돈줄 차단' 추진",
+     "source": "뉴스핌",
+     "published_at": "2026-12-22T07:37:00+09:00",
+     "url": "https://www.newspim.com/news/view/20261222000489",
+     "provider": "bing_news"
     },
     {
-     "title": "2026 연말 재테크·세테크 마감 체크리스트 BEST 4｜12월 31일 전 확정 수익 환급 가이드",
-     "source": "고향사랑기부제 위기브",
-     "published_at": "2026-12-22T16:57:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BaVJJaUFtWXotX1hPZTFHQWRkci1VYjNOTWRtN21DN2JZcFVMNks0d25Lb2pJSmpHWWJyZzFxbmhDaVBMWlVLWEN4VlpaZldvTkp6akN3?oc=5",
-     "provider": "google_news"
+     "title": "李대통령, 가짜 주식 앱 사기 대응 주문…\"범죄수익 환수 인력·예산 필요하면 보강\"",
+     "source": "뉴스핌",
+     "published_at": "2026-12-22T07:37:00+09:00",
+     "url": "https://www.newspim.com/news/view/20261222000599",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-22T16:50:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "크릭앤리버엔터테인먼트",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "▼1",
    "traffic": "500+",
    "heat_score": 67,
-   "news_count": 4,
+   "news_count": 2,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"크릭앤리버엔터테인먼트 개인정보 대거 유출…주민번호·비번 '평문 노출'에 2차…\" — 브레이크뉴스 등 4건이 함께 보도됐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"크릭앤리버엔터테인먼트서 개인정보 유출…비밀번호·주민번호 싹 털렸다\" — 아이티데일리 등 2건이 함께 보도됐어요.",
    "related_naver": [
     "크릭앤리버 엔터테인먼트"
    ],
    "related_topics": [
     {
-     "label": "주민번호",
-     "from": "news"
-    },
-    {
      "label": "개인정보",
      "from": "news"
     },
     {
-     "label": "비밀번호",
-     "from": "news"
-    },
-    {
-     "label": "구인구직",
+     "label": "유출",
      "from": "news"
     },
     {
@@ -268,51 +318,41 @@
     {
      "label": "크릭앤리버엔터테인먼트 후기",
      "from": "suggest"
+    },
+    {
+     "label": "(주)크릭앤리버엔터테인먼트",
+     "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "크릭앤리버엔터테인먼트 개인정보 대거 유출…주민번호·비번 '평문 노출'에 2차 피해 공포",
-     "source": "브레이크뉴스",
-     "published_at": "2026-12-21T18:05:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5XZXZYazQ5c3VzdWlDMHNPaHBxMlk1ekhEODJpZHY4RnN1N05CRURQdVEwcDI0RVBYdFcyTVp3MzdGUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "크릭앤리버엔터테인먼트 해킹…비밀번호·주민번호 암호화도 안 됐다",
+     "title": "크릭앤리버엔터테인먼트서 개인정보 유출…비밀번호·주민번호 싹 털렸다",
      "source": "아이티데일리",
-     "published_at": "2026-12-21T17:51:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sUEp3cWJMTXJZTl83UUJRRzNWcGwyQ2c5czFJRzJZbklGRHRxZFhDUmRxV3AyYURHSlJ6YlYycHl0UzBqemRoZFFzRWppS2hrSzFibGdCeENzYkwxSGJhWTBiaFk1QmNj?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-21T18:51:00+09:00",
+     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243838",
+     "provider": "bing_news"
     },
     {
      "title": "크릭앤리버엔터테인먼트, 해킹으로 구인구직 개인정보 유출",
-     "source": "센트럴경제",
-     "published_at": "2026-12-21T17:31:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jZHg0bEhOMnlUYVhiTjMyQ0lWQ2lESEJhQW1ZRElLSXdma2FCRmFKSlp4ZTgtZVJmUW5odjZ4c2JMNkZvLUZ3bHA5akgzaGNrbTZITXVrN3dmWFJKMDl2cmdhYnI1QdIBakFVX3lxTE5fdzZiNVdjbTUyQlFUMkFtMEJHMkZqTDNLVXllcEE2Q3dOMDZzOHdqTFp0TkZGUDdGdVhRSENQZnVrUGRHc2h3NElaVzI4eUsyREhFaGpQY2Vaa1VoODdmb0djVlM1eHZPQlE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[단독] “내 구인구직 정보 어쩌지?” 크릭앤리버엔터테인먼트, 이름·아이디·비밀번호·주민번호 다 털렸다",
-     "source": "ER 이코노믹리뷰",
-     "published_at": "2026-12-21T17:27:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TV04taDRXN3lFaU5jU1kzVXdxM0Iza28tc2NjVkFKV2VCYmpwSk5penBySTFVLTNxTXh1b0p4ZWd6S1NPYjlzQXNwTXJUS0R4bmhwai05OUtHRTVZcXl2aDV5YXV1VnR4UXlRMg?oc=5",
-     "provider": "google_news"
+     "source": "한국농어촌방송",
+     "published_at": "2026-12-21T18:31:00+09:00",
+     "url": "https://www.newskr.kr/news/articleView.html?idxno=109109",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-22T16:40:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "빗썸",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 4,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 69,
-   "news_count": 39,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"비트코인 오지급에서 대형 해킹까지···흔들린 디지털자산업 신뢰\" — 뉴스웨이 등 39건이 함께 보도됐어요.",
+   "heat_score": 71,
+   "news_count": 11,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"빗썸 XRP 준비금 59일 새 1억 9,000만 개 줄었는데…업비트는 요지부동\" — 위키트리 on MSN 등 11건이 함께 보도됐어요.",
    "related_naver": [
     "빗썸 이벤트",
     "빗썸 비트코인",
@@ -325,88 +365,88 @@
    ],
    "related_topics": [
     {
-     "label": "입출금",
+     "label": "자산",
      "from": "news"
     },
     {
-     "label": "업비트",
+     "label": "휴면",
      "from": "news"
     },
     {
-     "label": "일시",
+     "label": "2345억원",
      "from": "news"
     },
     {
-     "label": "중지",
+     "label": "367만명",
      "from": "news"
+    },
+    {
+     "label": "빗썸 테더 시세",
+     "from": "suggest"
     },
     {
      "label": "빗썸 이벤트",
      "from": "suggest"
     },
     {
-     "label": "빗썸 출금제한",
+     "label": "빗썸 채용",
      "from": "suggest"
     },
     {
-     "label": "빗썸 거래소",
-     "from": "suggest"
-    },
-    {
-     "label": "빗썸 출금",
+     "label": "빗썸 해외 납세 의무",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "비트코인 오지급에서 대형 해킹까지···흔들린 디지털자산업 신뢰",
-     "source": "뉴스웨이",
-     "published_at": "2026-12-22T17:08:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84Z0ZYTkFXdHk2eG1sM3gtbVNTZDRxUFVFUTlHLU14VTkxLXFFa2E5WmRNLW1BUHFadTM2RFR6Ui0xX2s4NXJiTTFIM3FmMDU1dGVLVTc5Zks5M1BmbWJ3YzlSaGdtZGpPcVE?oc=5",
-     "provider": "google_news"
+     "title": "빗썸 XRP 준비금 59일 새 1억 9,000만 개 줄었는데…업비트는 요지부동",
+     "source": "위키트리 on MSN",
+     "published_at": "2026-12-20T17:07:17+09:00",
+     "url": "https://www.msn.com/ko-kr/money/%EA%B2%BD%EC%A0%9C/%EB%B9%97%EC%8D%B8-xrp-%EC%A4%80%EB%B9%84%EA%B8%88-59%EC%9D%BC-%EC%83%88-1%EC%96%B5-9-000%EB%A7%8C-%EA%B0%9C-%EC%A4%84%EC%97%88%EB%8A%94%EB%8D%B0-%EC%97%85%EB%B9%84%ED%8A%B8%EB%8A%94-%EC%9A%94%EC%A7%80%EB%B6%80%EB%8F%99/ar-AA2jZgQD",
+     "provider": "bing_news"
     },
     {
-     "title": "비트코인 6099만 원대 약보합, '양자 해킹' 대응책 놓고 개발자들 의견 엇갈려",
-     "source": "비즈니스포스트",
-     "published_at": "2026-12-22T09:00:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFByVWVzNm9LWHdKZDZXZ0FsOTlnYWNmUW82RGcyWE5uVW5SdDhteVVuRkdHQXMwWEZDd3lJLUxlOFhmQ1NLYXlzSWVGekIxbDBneEMzNmJEdWxhZmZGaFZIQTh4d1JReWVzOTB6dTl3V2FGQVU?oc=5",
-     "provider": "google_news"
+     "title": "두나무·빗썸홀딩스 장외가, 52주 고점보다 최대 81.9% 하락",
+     "source": "토큰포스트",
+     "published_at": "2026-12-17T15:14:00+09:00",
+     "url": "https://www.tokenpost.kr/news/market/456912",
+     "provider": "bing_news"
     },
     {
-     "title": "[금주의 빗썸 투자자 픽] 디파이앱 137% 상승",
-     "source": "경향게임스",
-     "published_at": "2026-12-22T04:48:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yLTFSSlIzWDFZVVN5dmpWZlQzNWZFbXBKTFNmVW5LODlLcjE4OEJVUUk0RUUtRFZVZWVXYUYwT0c0eHpoZnpjdzhSeXNfWVdsRUhNUXNBbW42eXg4dndBTE1EUVE1RVNkSmpRUw?oc=5",
-     "provider": "google_news"
+     "title": "업비트 41%·빗썸 61% 거래대금 '뚝'…규제에 묶이고 시장 한파에 갇힌 거래소",
+     "source": "뉴시스",
+     "published_at": "2026-12-17T12:26:00+09:00",
+     "url": "https://www.newsis.com/view/NISX20261217_0003912866",
+     "provider": "bing_news"
     },
     {
-     "title": "빗썸나눔, 원주·동두천 난방 취약계층에 연탄 6000장 지원",
-     "source": "폴리뉴스 Polinews",
-     "published_at": "2026-12-21T17:59:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJMHp0NTQ5ekJWWHdnam9WeGxQaS03cFRoWjByTmVrenFNN2FVY0pUMmYxY2wyb2Y1R3FIM0lxQ056cnR0Um93UWt0bHdYNkx2bzFkOG45UGJ3NVNOQWowd0pYNWVmU0pkN19tNEln?oc=5",
-     "provider": "google_news"
+     "title": "[더밸류 브리핑] 오늘의 디지털금융 소식...네이버페이·빗썸",
+     "source": "더밸류뉴스",
+     "published_at": "2026-12-16T16:11:00+09:00",
+     "url": "https://www.thevaluenews.co.kr/news/204440",
+     "provider": "bing_news"
     },
     {
-     "title": "빗썸, 고객정보 털리고도 수집·활용 확대···'보호 없는 정보 장사' 논란",
-     "source": "스마트비즈",
-     "published_at": "2026-12-21T15:55:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nOEE4U21SSVRzTkdtNExXM01DOWJvblJITEdiLWFkYnM0Z2FYTXN0Zk9MY2dFT05jTG0yMFJfYk9wM2g3Nm84cXlsMTFCUGZfMlcwbU5zZ3V1aDRVeWZQQmt3Q2gzZG1CTDNSeQ?oc=5",
-     "provider": "google_news"
+     "title": "빗썸, 휴면 자산 2345억 주인 찾는다...367만명 대상",
+     "source": "디지털투데이",
+     "published_at": "2026-12-16T15:14:00+09:00",
+     "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722896",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-22T16:40:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "은마아파트",
-   "prev_rank": 1,
-   "rank_change": "▼4",
+   "prev_rank": 5,
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 77,
-   "news_count": 32,
+   "heat_score": 79,
+   "news_count": 10,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"[단독] 은마 상가, 조합과 설계변경 협력안 통과…아파트 200가구 추가 논의…\" — 아주경제 등 32건이 함께 보도됐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"[단독] 은마 상가, 조합과 설계변경 협력안 통과…아파트 200가구 추가 논의…\" — 아주경제 등 10건이 함께 보도됐어요.",
    "related_naver": [
     "은마아파트 재건축",
     "은마아파트 시세",
@@ -419,7 +459,7 @@
    ],
    "related_topics": [
     {
-     "label": "이주",
+     "label": "30억",
      "from": "news"
     },
     {
@@ -427,11 +467,11 @@
      "from": "news"
     },
     {
-     "label": "강남구",
+     "label": "이주",
      "from": "news"
     },
     {
-     "label": "기간",
+     "label": "강남구",
      "from": "news"
     },
     {
@@ -447,7 +487,7 @@
      "from": "suggest"
     },
     {
-     "label": "은마아파트 가격",
+     "label": "은마아파트 재건축 분담금",
      "from": "suggest"
     }
    ],
@@ -455,52 +495,52 @@
     {
      "title": "[단독] 은마 상가, 조합과 설계변경 협력안 통과…아파트 200가구 추가 논의 탄력 받나",
      "source": "아주경제",
-     "published_at": "2026-12-22T16:33:34+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0eno3YTNZYTJDdEdlb3JfeVJDNklRUXhWa0cxSGc4RjluX3RaT21uX0oxaXpqV2dtdnlOZThfU0pNUUxrZzNNRUd0YUlBS3RxbXdSMXEwRmNjUQ?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-22T03:33:00+09:00",
+     "url": "https://www.ajunews.com/view/20261222155702931",
+     "provider": "bing_news"
     },
     {
      "title": "대치동 은마 하락, 30억 선 붕괴… 고점 대비 23% 급락에 강남 재건축 '휘청'",
      "source": "내외일보",
-     "published_at": "2026-12-22T13:56:14+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LQTB5WW5OZjZmLWE2cjZ5d3BLV1B6bUJNNGFKUFQzMURIVUlwTEVBRDYwOUtVdGpWZl84MnJrNzZOUUlkOWxhY0UzY21TZUVhbU9EeklLSlhTVWlzeXg2YThULWdPeFk2eWZnNndjZw?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-22T01:31:00+09:00",
+     "url": "https://www.naewoeilbo.com/news/articleView.html?idxno=2482961",
+     "provider": "bing_news"
     },
     {
-     "title": "상가의 저주?…은마 재건축 '빨간불'",
-     "source": "네이버페이 머니스토리",
-     "published_at": "2026-12-22T13:34:07+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GZmdTaVl2SHZtRHEySEJCQlFkc0FzYXk3NEJDQ2RnSjVjeHlSMGtoNENmTzVfWnlwd21oT3piaGFRdnlVcGlXaC1RQk9FaUJyV1E?oc=5",
-     "provider": "google_news"
+     "title": "강남구, 은마아파트 이주 기간 10개월…\"대규모 재건축 수요 분산\"",
+     "source": "news.dlive",
+     "published_at": "2026-12-21T13:26:00+09:00",
+     "url": "https://news.dlive.kr/news/articleView.html?idxno=30023",
+     "provider": "bing_news"
     },
     {
-     "title": "은마아파트 76㎡ 29억5500만원…고점보다 8억4500만원 하락",
-     "source": "재경일보",
-     "published_at": "2026-12-22T11:51:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE52MHB1TzVCcFZIaEZxN3R3VVVLdko3SWlYS0VnSGxvOF9zNkp0cHNjTlBuYXhsaUtHbmJHNTM3NzFFR3AzRHF4ck02Yw?oc=5",
-     "provider": "google_news"
+     "title": "재초환 부담에 은마 30억 깨졌다",
+     "source": "뉴시스",
+     "published_at": "2026-12-19T13:00:00+09:00",
+     "url": "https://www.newsis.com/view/NISX20261218_0003915165",
+     "provider": "bing_news"
     },
     {
-     "title": "은마 하락, 강남도 흔들.. 대출 규제에 아파트 재건축 냉각 > 뉴스",
-     "source": "지데일리",
-     "published_at": "2026-12-22T10:39:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BZ0h1RnFla1c0ZXdwTUE0SWYwQzlfSHBzdFBWSl85b1Q2YWxZQi1BUTZtS2xaTnZHOHNoTGZwTld0UE1xc3hJd1VRYnlvZDZtSzg2N1Q5NjRKV0p6bVNHcXAtbm0xbnhBWXhRMw?oc=5",
-     "provider": "google_news"
+     "title": "은마 30억·잠실주공5단지 40억 깨졌다…강남 재건축 대장주도 하락",
+     "source": "뉴스1",
+     "published_at": "2026-12-18T06:05:00+09:00",
+     "url": "https://www.news1.kr/realestate/general/6390231",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-22T16:20:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "퇴직",
-   "prev_rank": 2,
-   "rank_change": "▼4",
+   "prev_rank": 6,
+   "rank_change": "▼1",
    "traffic": "2000+",
-   "heat_score": 84,
-   "news_count": 87,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"이마트, 희망퇴직 2년 만에 권고사직…노조 \"경영진 먼저 책임져야\"\" — 뉴스핌 등 87건이 함께 보도됐어요.",
+   "heat_score": 82,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"근로복지공단 운영 中企퇴직연금 적립 2조원 도달…사업장 4만7000곳·노동자…\" — 메트로신문 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "퇴직금계산기",
     "퇴직금 지급기준",
@@ -517,15 +557,15 @@
      "from": "news"
     },
     {
-     "label": "신한은행",
+     "label": "푸른씨앗",
      "from": "news"
     },
     {
-     "label": "로보어드바이저",
+     "label": "2조원",
      "from": "news"
     },
     {
-     "label": "일임서비스",
+     "label": "22만명",
      "from": "news"
     },
     {
@@ -541,60 +581,60 @@
      "from": "suggest"
     },
     {
-     "label": "퇴직금 지급 기준",
+     "label": "퇴직연금 db dc 차이",
      "from": "suggest"
     }
    ],
    "articles": [
     {
+     "title": "근로복지공단 운영 中企퇴직연금 적립 2조원 도달…사업장 4만7000곳·노동자 22만명 가입",
+     "source": "메트로신문",
+     "published_at": "2026-12-22T10:11:00+09:00",
+     "url": "https://www.metroseoul.co.kr/article/20261222500795",
+     "provider": "bing_news"
+    },
+    {
      "title": "이마트, 희망퇴직 2년 만에 권고사직…노조 \"경영진 먼저 책임져야\"",
      "source": "뉴스핌",
-     "published_at": "2026-12-22T17:49:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54ZzNZUzdUYzZ3Y0t4c2tUWlhJb2hpdGd6RGhOZ3RRRm1vRzFSTkFicXhsbmRIVVk1dUZnbzNZMFU5WTM5cVRxRjdxUGZQYXVnVlRSWVpJeWRXNVk3?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-22T09:30:00+09:00",
+     "url": "https://www.newspim.com/news/view/20261222001072",
+     "provider": "bing_news"
     },
     {
      "title": "이마트 노조, 퇴직 제안에 \"정용진 회장 등 임원부터 책임져라\"",
-     "source": "지디넷코리아",
-     "published_at": "2026-12-22T16:53:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jZG9fd3VUWVJZTF91emVyaVNmWU55SlJUdEhRcHZGZEZaYnhNT2lxQ1RLbW5zQUpBTHJHSmhvT3I0OURmYmlXMi12eWZGVTQ2REpQSmNB?oc=5",
-     "provider": "google_news"
+     "source": "지디넷코리아 on MSN",
+     "published_at": "2026-12-22T08:53:39+09:00",
+     "url": "https://www.msn.com/ko-kr/money/%EC%9D%B8%EC%A0%81-%EC%9E%90%EC%9B%90/%EC%9D%B4%EB%A7%88%ED%8A%B8-%EB%85%B8%EC%A1%B0-%ED%87%B4%EC%A7%81-%EC%A0%9C%EC%95%88%EC%97%90-%EC%A0%95%EC%9A%A9%EC%A7%84-%ED%9A%8C%EC%9E%A5-%EB%93%B1-%EC%9E%84%EC%9B%90%EB%B6%80%ED%84%B0-%EC%B1%85%EC%9E%84%EC%A0%B8%EB%9D%BC/ar-AA2k61SV",
+     "provider": "bing_news"
     },
     {
-     "title": "'비대면 특수' 한계 다다른 인뱅..법인뱅킹-M&A-퇴직연금 등 수익 다각화 '관건'",
-     "source": "핀포인트뉴스",
-     "published_at": "2026-12-22T16:30:37+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oVTZxQ3h1N0tJUHM2Q0F5NjhTZkdjcGoyUnVGaHk2dEtORl9OTzZCU2kwRlRGcDV5QUp3QjhkeVo4SjZtY0Vvekc3a1NLazFtVE9jSm1KeXVMWkdWRzg3RXN5a2t6alZIWmF1ZHpwRmRPRWPSAXdBVV95cUxQaFFwQjBWdWxJaHZsS3pUWGNEWm5zWVo0eURVdUVtd050OU4yU3FCYXgtTkhxM29ocVZmNzNvdXlfcDBOSVJBZ1NOeHpJRkRLMnZwTXBhR1U3MkxBT1RqMlBqOE82SXFvWmhhX21MbGZpYm9oWmlxcw?oc=5",
-     "provider": "google_news"
+     "title": "[노동입법 하세월] 노동교육·산재보험 지원·퇴직급여, 꽉 막힌 ‘민생’",
+     "source": "매일노동뉴스",
+     "published_at": "2026-12-22T07:29:00+09:00",
+     "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238370",
+     "provider": "bing_news"
     },
     {
-     "title": "육아휴직 신청에 대기발령·퇴직 요구 의혹… 고용노동부, 녹십자MS 직권조사",
-     "source": "베이비뉴스",
-     "published_at": "2026-12-22T16:22:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84NGRiSnk1MUxWQ2lQVk5MMko3dnYwS0NrS2JTXzEtcTlBNnpCQmJVLVMwRU93Nkk0ekwxTGt4bUl6X0JuZzAwQWdUVG9NX3BwOUZWNkNXakpmUUpLeTZGZXlJeHg1eW1OV0wwQw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "50대 퇴직했어도 중장년내일센터를 만나면...'가능한 취업'",
-     "source": "머니투데이",
-     "published_at": "2026-12-22T16:03:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hQU04U3lkYy00RWpHQjFaQ2txZF9UWVRYR3RTeV82VkRBNDNvU2dxd2d1X3ljSkRiek9ZTURVV3E1aUxuWExCbTlFRnVTbFB3WXFjTm9qcEMzYlk0ZkVTYWw4X1plblhGTWfSAW9BVV95cUxPYjF2WW9HMnVhNUU2QzQ3WlkyLVl0Nm8teWxidno2YWFkdkt3c2kyQVVoeXE4MmREUFV4eW5OS054aWZsZUJxYkpiLXFZODlvREZtSVVYWk5NX08zTVdyQ2w4REljVXdTc2ZUamZWVXM?oc=5",
-     "provider": "google_news"
+     "title": "SKT 희망퇴직 정규직 15% 몰렸다…인력구조 재편 속도",
+     "source": "문화일보 on MSN",
+     "published_at": "2026-12-22T06:16:03+09:00",
+     "url": "https://www.msn.com/ko-kr/money/%EC%9D%B8%EC%A0%81-%EC%9E%90%EC%9B%90/skt-%ED%9D%AC%EB%A7%9D%ED%87%B4%EC%A7%81-%EC%A0%95%EA%B7%9C%EC%A7%81-15-%EB%AA%B0%EB%A0%B8%EB%8B%A4-%EC%9D%B8%EB%A0%A5%EA%B5%AC%EC%A1%B0-%EC%9E%AC%ED%8E%B8-%EC%86%8D%EB%8F%84/ar-AA2k5yla",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-22T16:10:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "김혜성",
-   "prev_rank": 3,
-   "rank_change": "▼4",
+   "prev_rank": 7,
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 73,
-   "news_count": 72,
-   "news_new_1h": 6,
-   "news_provider": "Google News",
-   "summary": "\"키움 허승필 단장 '김혜성 등 복귀 논의한 적 없다'\" — 재경일보 등 72건이 함께 보도됐어요.",
+   "heat_score": 72,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"달라진 키움, 너무 오랜만에 지갑 열었더니…이정후·김하성·김혜성·송성문 복귀…\" — 스포츠서울 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "김혜성 야구선수",
     "김혜성 배우",
@@ -607,10 +647,6 @@
    ],
    "related_topics": [
     {
-     "label": "다저스",
-     "from": "news"
-    },
-    {
      "label": "이정후",
      "from": "news"
     },
@@ -620,6 +656,10 @@
     },
     {
      "label": "송성문",
+     "from": "news"
+    },
+    {
+     "label": "매체",
      "from": "news"
     },
     {
@@ -641,54 +681,54 @@
    ],
    "articles": [
     {
-     "title": "키움 허승필 단장 '김혜성 등 복귀 논의한 적 없다'",
-     "source": "재경일보",
-     "published_at": "2026-12-22T17:21:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ERHRJVXgwcDRuOVpWZEpJNFJaUzNYWGZnNFVPWjlYREw3NHhURm1EZVd2THBrNXhRY3JSZ2tab2QzcXF2djlFMTVuYw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "키움 '김혜성 등 메이저리거 복귀 검토 안 해'",
-     "source": "재경일보",
-     "published_at": "2026-12-22T17:19:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE84bGwtUDVNMmF4cDN3RDRUSjR0VWlMVzQ3ZHh6SzlnaFlmNFNVNlpqQl9PMXlkMnBVYXJ3bEJnVmxNMmdZa05UZmhlYw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "김혜성 등 메이저리거 복귀설에…키움 ‘검토 안 해’ 선긋기",
-     "source": "재경일보",
-     "published_at": "2026-12-22T17:11:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBiQVhMeXdlUERpb3g3cHVsZVIyckVvRjRoSlhJUzFmdmJWbldHcGxROEloc1lYZ3VLM3k3cmliTm41bFlGQ3cxd2xzOA?oc=5",
-     "provider": "google_news"
+     "title": "달라진 키움, 너무 오랜만에 지갑 열었더니…이정후·김하성·김혜성·송성문 복귀 레츠고? “검토하고 있지 않습니다” [SS시선집중]",
+     "source": "스포츠서울",
+     "published_at": "2026-12-22T09:56:00+09:00",
+     "url": "https://www.sportsseoul.com/news/read/1658012",
+     "provider": "bing_news"
     },
     {
      "title": "日 언론도 주목한 이정후·김하성·김혜성·송성문 복귀설…중남미는 빅리거 모시기 나섰는데 키움은 단호했다",
      "source": "머니투데이",
-     "published_at": "2026-12-22T17:10:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uUGJqaFBseGFvUF9scE52RjlqVi1jN050bHRYQ0UwdFo0MmdGcEI0MV84dTltck43VFVxRVZsaGtPS3pwNmUzb3Y3SllORnNwN2pCMDhjMUJPZGZnOXQ1ZDFUakRPV1ZDa2fSAW9BVV95cUxQQ2cyVlFIV3NmcGhBNDRwSC1VWlFoeUpZeUtjSEZ2X3ZMaEFLV0pacERqcDVVcWRGV2Z6MWZnd3ZpMTFJMHJwdHE2Rk9TY0RsLWJodVJLNHp6VEtXZF9XSGlvWnlfaEpKVURvYm96c1U?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-22T04:12:00+09:00",
+     "url": "https://www.mt.co.kr/sports/2026/12/22/202612221417779456O",
+     "provider": "bing_news"
     },
     {
-     "title": "日 언론도 주목한 이정후·김하성·김혜성·송성문 복귀설…중남미는 빅리거 모시기 나섰는데 키움은 단호했다",
-     "source": "미주중앙일보",
-     "published_at": "2026-12-22T17:10:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE56djRJU1Q3WlVxSHRSemlycjZJVHlhM1VuZEh3OG9xN1VsM0U3NzV4TWFzalN6dTNDV0xQZWhlU2htbkpJSzc5NERmV2lUNTZGZ0pqTHRuaTRpOEVBaWtzZHl3?oc=5",
-     "provider": "google_news"
+     "title": "'충격의 키움 복귀설' 김혜성, ML 생존 해법 나왔다!…美 매체 \"삼진 줄었지만 생산성 하락, 더 적극적으로 방망이 휘둘러야\"",
+     "source": "엑스포츠뉴스",
+     "published_at": "2026-12-22T03:33:00+09:00",
+     "url": "https://www.xportsnews.com/article/2231230",
+     "provider": "bing_news"
+    },
+    {
+     "title": "\"김혜성, 컨택 비율 높이려다 장타 잃었다\"…美매체, 뼈아픈 지적→\"오프시즌 매진해야할 명확한 해법있다\"",
+     "source": "스포츠조선",
+     "published_at": "2026-12-22T01:45:00+09:00",
+     "url": "https://www.sportschosun.com/baseball/2026-12-21/202612220100125190009436",
+     "provider": "bing_news"
+    },
+    {
+     "title": "“오면 너무 좋죠” 이정후·김하성·김혜성·송성문, 설마 키벤져스 어셈블?…KBO “원칙적으로 가능하지만…”",
+     "source": "OSEN",
+     "published_at": "2026-12-22T01:00:00+09:00",
+     "url": "https://www.osen.co.kr/article/G1112925958",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-22T16:00:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "디 에이치 반포 124",
-   "prev_rank": 4,
-   "rank_change": "▼4",
+   "prev_rank": 8,
+   "rank_change": "▼1",
    "traffic": "2000+",
-   "heat_score": 73,
-   "news_count": 39,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"디에이치반포124 평당 9768만원 확정…성과보수 83억원\" — 재경일보 등 39건이 함께 보도됐어요.",
+   "heat_score": 76,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"분양가 확정 18일째 공고 못 낸 반포124…공공보행통로 지역권 설정 걸림돌\" — 동아일보 on MSN 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "디에이치 반포124 청약일정",
     "디에이치 반포124",
@@ -705,15 +745,15 @@
      "from": "news"
     },
     {
+     "label": "로또",
+     "from": "news"
+    },
+    {
+     "label": "30억",
+     "from": "news"
+    },
+    {
      "label": "디에이치",
-     "from": "news"
-    },
-    {
-     "label": "연기",
-     "from": "news"
-    },
-    {
-     "label": "모집공고",
      "from": "news"
     },
     {
@@ -729,60 +769,60 @@
      "from": "suggest"
     },
     {
-     "label": "디 에이치 반포 124 모집 공고",
+     "label": "디 에이치 반포 124 분양 일정",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "디에이치반포124 평당 9768만원 확정…성과보수 83억원",
+     "title": "분양가 확정 18일째 공고 못 낸 반포124…공공보행통로 지역권 설정 걸림돌",
+     "source": "동아일보 on MSN",
+     "published_at": "2026-12-22T08:54:03+09:00",
+     "url": "https://www.msn.com/ko-kr/news/other/%EB%B6%84%EC%96%91%EA%B0%80-%ED%99%95%EC%A0%95-18%EC%9D%BC%EC%A7%B8-%EA%B3%B5%EA%B3%A0-%EB%AA%BB-%EB%82%B8-%EB%B0%98%ED%8F%AC124-%EA%B3%B5%EA%B3%B5%EB%B3%B4%ED%96%89%ED%86%B5%EB%A1%9C-%EC%A7%80%EC%97%AD%EA%B6%8C-%EC%84%A4%EC%A0%95-%EA%B1%B8%EB%A6%BC%EB%8F%8C/ar-AA2k6Nmb",
+     "provider": "bing_news"
+    },
+    {
+     "title": "디에이치반포124 분양가 평당 9768만원 확정",
      "source": "재경일보",
-     "published_at": "2026-12-22T17:37:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5nVUhER0VCRm5MeWg3RFdMbl9pWGxqTVpXTlZjY2VjTU52VUwwVmpTbXpMeEdnU3V6cW1sMEVVMlNyWHhLWVBWWWxrcw?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-22T04:50:00+09:00",
+     "url": "https://news.jkn.co.kr/post/1186651",
+     "provider": "bing_news"
     },
     {
-     "title": "분양가 확정 18일째 공고 못 낸 ‘반포124’…공공보행통로 지역권 설정 걸림돌",
-     "source": "동아일보",
-     "published_at": "2026-12-22T16:54:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FeHNzTDRSZnJONWtkcHdMMkdZNU5wY1YwVzExejA1ZUJIUmVNSVdtQ3JVaVl1WWt0bmJlR2NrbS04MkhaVWlmdjVUTXNwWlZ3MXM1dk1DbjNreGFyTGdGdUFoOUw3WGh6SEkwWkdfMmRkYmpHY1HSAWZBVV95cUxOZ3l1YkFfQldTZzdyOS1KZWZxcWMtMjBtMkxOWUh0N1FFOXBCT1lVbHBxNXFHUW1KZ0xxanF1SXNZUVBQc1UzTjVMb2NhNDJsVUwtNHZzTmVSRkRQN3F6LVFYRWFVRGc?oc=5",
-     "provider": "google_news"
+     "title": "디에이치반포124 평당 9768만원 확정…대행업체 성과보수 논란",
+     "source": "재경일보",
+     "published_at": "2026-12-22T04:50:00+09:00",
+     "url": "https://news.jkn.co.kr/post/1186652",
+     "provider": "bing_news"
     },
     {
-     "title": "“연 7%에 30억까지 빌려줍니다”…반포 ‘로또 청약’에 대부업체까지 찾는다 [부동산360]",
-     "source": "헤럴드경제",
-     "published_at": "2026-12-22T10:34:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yLVRoMEYtT1pBYW1EVjVpOEY3WjdzbGh4aE9Pc2dsaUd2em5VYWRoeXQ0dXBMdEZsSEsyVmhOU0xDa0l6LWUyblNSUzlYSDVaNFdjSlpvRQ?oc=5",
-     "provider": "google_news"
+     "title": "'30억 로또' 디에이치 반포124 분양 또 연기…청약 해 넘길 듯",
+     "source": "아주경제",
+     "published_at": "2026-12-18T15:59:00+09:00",
+     "url": "https://www.ajunews.com/view/20261218141722966",
+     "provider": "bing_news"
     },
     {
-     "title": "반포 124, 컨설팅사에 83억 내고 조합 6000억 잭팟…\"돈으로 만든 분양가\" 논란",
-     "source": "땅집고",
-     "published_at": "2026-12-22T06:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52MjJXamVPQnlENm1NcXhoUmtzZ3pKVW9DT253cUlhTThrWmlBU1FoZXpzWFFmcHN5SXFvR1VUdHpLUVhXWVJZZU5iWHZjYzhyWmZoa0Vrb3JQd3ZpMEowVDBXWjY2UFN5Ql82LUtrS2ZFY3VEdFNBM0VncGlnN0XSAXNBVV95cUxOZU52UmFObFdFYnktMkRCQUVIUndPTkNKcEx2R2RLd1duQl9iVXFtSzczMXhaRy1iU1RTUG1wa3N1czhCUmNIc2FETFFxN2VoRlctMFRUbTlFcEpadmZQRS1qZHVtWHV3bF9fc2Y3V241U0pR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "반포124 모집공고 17일 연기, 84㎡ 33억4000만원·시세차익 22억…대출 2억이라 현금 31억 필요",
-     "source": "경제시그널",
-     "published_at": "2026-12-22T05:42:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PaFBnTW5WZ0c4OVlBLTZLOWlfcTN4emdzUVpKb00zcEFBTE9SVjUyWU83WFdUT0x0UWltS3FkUURHejhfNmN6M2lzMkR1VDRSRFczTlF1SDJVZkxMLV9TZm1mazFhUWE2emJ5WDJuU2MtcU0?oc=5",
-     "provider": "google_news"
+     "title": "‘30억 로또’ 디에이치 반포124 또 제동…청약 해 넘기나",
+     "source": "FNTIMES",
+     "published_at": "2026-12-18T15:56:00+09:00",
+     "url": "https://www.fntimes.com/html/view.php?ud=202612181453023427048b718333_18",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-22T15:50:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "이승환",
-   "prev_rank": 5,
-   "rank_change": "▼4",
+   "prev_rank": 9,
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 68,
-   "news_count": 50,
-   "news_new_1h": 8,
-   "news_provider": "Google News",
-   "summary": "\"이승환, \"이혼이나 당하고\" 글 쓴 윤서인 상대 손배소 패소\" — 한국경제 등 50건이 함께 보도됐어요.",
+   "heat_score": 69,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"이혼이나 당하고 발언에 소송 냈지만…이승환, 윤서인에 패소\" — JTBC뉴스 on MSN 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "가수 이승환",
     "이승환 콘서트",
@@ -799,11 +839,11 @@
      "from": "news"
     },
     {
-     "label": "윤서인",
+     "label": "이혼이나",
      "from": "news"
     },
     {
-     "label": "이혼이나",
+     "label": "당하고",
      "from": "news"
     },
     {
@@ -823,142 +863,48 @@
      "from": "suggest"
     },
     {
-     "label": "이승환 개그맨",
+     "label": "이승환 이혼",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "이승환, \"이혼이나 당하고\" 글 쓴 윤서인 상대 손배소 패소",
-     "source": "한국경제",
-     "published_at": "2026-12-22T17:47:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MX0VIMm5ta3BIYXZCSHZjM1JIckE5T2tvVUhZc0hrcTNtRlNtWlFyLXE3UnlpRHd6QjdkMUxWeGdVdTZRUF9VM3JHalo0dHNkbGM2TGcxcExhUQ?oc=5",
-     "provider": "google_news"
+     "title": "이혼이나 당하고 발언에 소송 냈지만…이승환, 윤서인에 패소",
+     "source": "JTBC뉴스 on MSN",
+     "published_at": "2026-12-22T09:00:12+09:00",
+     "url": "https://www.msn.com/ko-kr/entertainment/%EC%9C%A0%EB%AA%85-%EC%9D%B8%EC%82%AC/%EC%9D%B4%ED%98%BC%EC%9D%B4%EB%82%98-%EB%8B%B9%ED%95%98%EA%B3%A0-%EB%B0%9C%EC%96%B8%EC%97%90-%EC%86%8C%EC%86%A1-%EB%83%88%EC%A7%80%EB%A7%8C-%EC%9D%B4%EC%8A%B9%ED%99%98-%EC%9C%A4%EC%84%9C%EC%9D%B8%EC%97%90-%ED%8C%A8%EC%86%8C/ar-AA2k6h5M",
+     "provider": "bing_news"
     },
     {
-     "title": "이승환, '이혼이나 당하고' 글 쓴 윤서인에 1심 패소",
-     "source": "한국경제",
-     "published_at": "2026-12-22T17:38:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56MjBFY05CX2xtenRILUotUmh4eERNZ2NWZGdPbHVOTU81bzhQeFZ2dWF2LU1BYi1zcUJfVk8zZWpjQ08xeUVSWVNRV3BYeVo2OExYbk5UYzdPQQ?oc=5",
-     "provider": "google_news"
+     "title": "“이혼이나 당하고”…가수 이승환, 윤서인 상대 손배소 패소",
+     "source": "중앙일보",
+     "published_at": "2026-12-22T08:37:00+09:00",
+     "url": "https://www.joongang.co.kr/article/25489890",
+     "provider": "bing_news"
     },
     {
-     "title": "이승환, \"이혼이나 당하고\" 글 올린 윤서인에 1심 패소 [투데이픽]",
-     "source": "파이낸셜포스트",
-     "published_at": "2026-12-22T17:38:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2R3NtcGNyeGJheENaYWxEOG9IVUNDN0VaNmoxQS0xNU1KdEhIT3NSTjU5UEpZSmhzX0dRLU1WVWswWEFYU08xRG83QUxYYzY0dUVWN2M3YXpoZ3VINTBlXy0taE92MGdKOHBRZ3Y0a1FPVDE4?oc=5",
-     "provider": "google_news"
+     "title": "이혼이나 당하고 이승환, 윤서인 상대 손배소 패소 [자막뉴스]",
+     "source": "채널A on MSN",
+     "published_at": "2026-12-22T08:23:58+09:00",
+     "url": "https://www.msn.com/ko-kr/entertainment/%EC%9C%A0%EB%AA%85-%EC%9D%B8%EC%82%AC/%EC%9D%B4%ED%98%BC%EC%9D%B4%EB%82%98-%EB%8B%B9%ED%95%98%EA%B3%A0-%EC%9D%B4%EC%8A%B9%ED%99%98-%EC%9C%A4%EC%84%9C%EC%9D%B8-%EC%83%81%EB%8C%80-%EC%86%90%EB%B0%B0%EC%86%8C-%ED%8C%A8%EC%86%8C-%EC%9E%90%EB%A7%89%EB%89%B4%EC%8A%A4/ar-AA2k6Blb",
+     "provider": "bing_news"
     },
     {
-     "title": "이승환, \"이혼이나 당하고\" 사생활 언급 윤서인 상대 손배소…1심 패소",
-     "source": "엑스포츠뉴스",
-     "published_at": "2026-12-22T17:22:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzemJhVnMwaVNkSXFhTE82M2hmZzhLa1VBYWVZQXptV1RXQzU3MGk4NEZFUlI3M19XR08tdW1qZkZaU3pFTU9WcU84Skw4bnVDeXZmYg?oc=5",
-     "provider": "google_news"
+     "title": "이승환 한강청장, 하수도지원센터 점검…\"수도권 도시침수 예방 만전\"",
+     "source": "뉴스1",
+     "published_at": "2026-12-22T05:29:00+09:00",
+     "url": "https://www.news1.kr/local/gyeonggi/6395475",
+     "provider": "bing_news"
     },
     {
-     "title": "'표현의 자유' 외치던 이승환, 윤서인에 '모욕' 소송 냈다 패소",
-     "source": "데일리안",
-     "published_at": "2026-12-22T17:21:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNbTl2VzJhUEZ2S19JNFFJT1FoMzhPeHF6eUFER2ZabjkzRl9DRW9tMkRiMlg5QVRmWmVkMVZpak9CMDJ0bEhUYVgwWkpwcjJVQzlrbWljNHRrWG1QVEVDTDFlYXpmRU9zbEFGZ1UtTE9sWXNySDdRZVF1Qm4yOUJLLXhTWWRnYUtTRWVwc2xBQlRPYnlJd29oUVc0RHJCcDJ4azRvVy1TamtZY1g0NEJ2dnpFUHhISnRNS3lVd2JLVEI3a2o0NFJEdUJPd3hLTnlPSFV2cF9wSDJsRnRvR2dyczgyeWVCRXAwNUFkUnVpSm1GT1RELXdvQjB0cHZnZmIyTnpwRjE0OGt6bHM1eEx6UWdzV2RFMHVP?oc=5",
-     "provider": "google_news"
+     "title": "이승환, 비난글 올린 만화가 윤서인 상대 손배소 패소",
+     "source": "한겨레",
+     "published_at": "2026-12-22T04:57:00+09:00",
+     "url": "https://www.hani.co.kr/arti/society/society_general/1293195.html",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-22T15:40:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "여자 야구",
-   "prev_rank": 6,
-   "rank_change": "▼4",
-   "traffic": "200+",
-   "heat_score": 46,
-   "news_count": 10,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"박주아 美 여자야구 첫 시즌 타율 4할…재계약 완료\" — 재경일보 등 10건이 함께 보도됐어요.",
-   "related_naver": [
-    "여자 야구선수",
-    "여자 야구모자",
-    "여자 야구 국가대표",
-    "여자 야구팀",
-    "여자 야구점퍼",
-    "여자 야구 프로그램",
-    "여자 야구 영화",
-    "여자 야구 모자 추천"
-   ],
-   "related_topics": [
-    {
-     "label": "여자야구",
-     "from": "news"
-    },
-    {
-     "label": "LG전자",
-     "from": "news"
-    },
-    {
-     "label": "후원",
-     "from": "news"
-    },
-    {
-     "label": "개최",
-     "from": "news"
-    },
-    {
-     "label": "여자 야구 없는 이유",
-     "from": "suggest"
-    },
-    {
-     "label": "여자 야구선수",
-     "from": "suggest"
-    },
-    {
-     "label": "여자 야구 예능",
-     "from": "suggest"
-    },
-    {
-     "label": "여자 야구 최고 구속",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "박주아 美 여자야구 첫 시즌 타율 4할…재계약 완료",
-     "source": "재경일보",
-     "published_at": "2026-12-22T16:31:34+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1mTndwckFXTzJYekRSeGJoSDltRjByYThXdEZEdnhvdWVpSVVNWTloVGl3dEVJN2g1WDZxR1AwUmVNWTdZZ0FoX2NRNA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "여자야구 선수→기록원→피치클락 운영도 해봤는데... 여성 야구팬은 '왜' 10년 만에 KBO 심판학교 다시 찾았나 [인터뷰]",
-     "source": "머니투데이",
-     "published_at": "2026-12-22T12:31:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NVWpxeXJVRkFhdjFVS28teDI3RmxDQVdUaUpXZWtLeW9QbnlRdmpEZzNRVHU4VHdhR2hzbjE1c2h1VVE4TkRxNkdiM1VKV284cjRrUk1ocmpGNFRLM3BIekxvU0hjbU9XTFHSAW9BVV95cUxOeEIxMl9ZMnl4RzZWN2d6MUl0NWFNcGNnR3hIVUt3SlY3TlJvZDdtS0FZdXF0bHFoeXVwdFplT1Vla1ZDVHRmeExZd1NuSkt1LVlOSWpqS05BZlFSRzNURmlMVVNmSWRJeVh0SWRtWTQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "꿈 찾아 미국으로… 방망이가 불타오르네",
-     "source": "조선일보",
-     "published_at": "2026-12-22T00:41:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSHpBMFE5cHo5bEViVTNfZ1E0c0dXbzBkRldQOVJOYXFXUUlDeGhiZTR1ZTZCYldxVDZXZVpxNzA0Nm5Tc1A3SVhnWGg3WjZ4WVY1Z01DRTVST2dQX244M2FMNHAxeEhoakNjTnJ6VWtZUkpZZmxiX1BpT1l6dzBkQWVWNDZNRmFKeFVZ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "지난해 열린 2025 LX배 한국여자야구대회 개막식에서 선수들이 기념촬영을 하고 있다. (사진=LX홀딩스)",
-     "source": "전자신문",
-     "published_at": "2026-12-21T14:13:16+09:00",
-     "url": "https://news.google.com/rss/articles/CBMi6wdBVV95cUxPMVpLNU45U0JUNUNra2dkbV8tcjJPa19nWGI3dEFfNWlmdGhGQ2R0MU9NOFk1RHNSV2k2NnJpZmFFdHZxdmFVQW1WWFJWY1RqWEVqX3I4cklzR000clpKb3o2cjU4OXBKM1FIck1TbkhYNUVibEx5dXF0MFVsazF4WXB4VTREdkU1RzFOUUdoNnk2VWw0dWdGR3RvWWdvcXdNM2lsY0F5UmFMNXlxWEhuOG5oc1N4Q1Q2Tmh6b2FPLS0wVXlQSXNELU9wTDI5aWxmWUVfbmZQZUJRdXEzT0xxd3Z3bFhpU2k2TGtocGpYcTBIbHl2YUxCR1Yxb25wMGRVX1dlb1RwWE90UE9HN3VpRlpWQXNjYklvVi1VU3JEU3h3MjMzd1pNcjZqNlIxQjVWTG9XOE1yZzAtZ2duUGJYbUk3bEtHNlhfSUllTkFEbHhvbWJxWllSVWNobGxqVFFNSzAzaE5EbkVQUy1VMEx6UmVsX1BoajVRbmpFVVdXQVBNdjNBNWw1Z0ZPUS1LMGU2aHF3WXZZcVNBZDVfTHljbG1KV0tfdmhiclRhdWhjbDR2cGYwWkxPNm9LZXNNY0FkOTZPUXh2TS1mb2FGX1VwZEY5YldULTM3Y2pwd3NDZHZqMHBQT3pWX2QzalVZU3QtcUg1MVlpVmZJelJnWTVCVjIyMHN4Mmk3MVB2b3F1M0VHTVVGcUprRnBTcmFzUEpOU0l2LTY4OElxRHIzbk9MQk53YVZLWHQwQi1aTGpmd1BTLWIzd1Voblk1a0pXSGNPd2Iyc0VSUWpWdElFNlNmZkNPQkg3dnFsV3dTeV9NQlh1aUxYY010Qnl4b3loRFBHSnpOQmNwalJvdHptODFyTTZHc0hMZUVfV1Y3LXdncFhnT2d2bXBEbHNHZ0ZKaUZ0LXk1OUR4MmNDV1I4enRBTXY0cTZadWJKenY4RmtUeGVfTHdTNmh1aE5STnpzeXlYWTZPYWVXeDJ4dnNYem5YSmFMQVlmalk3cVdMTHRuTF95NkFTc0Ytc3RibDV1Y0xMdTRSN1VLUUhmZWp6OVM2QV9QWjNEaDZQTkVVam02WVQ5MkRvbnpZVW5YTl9mWGJQV3VKNVRqdThEMzlKTzU3ekItOU9FLVJnTEhhekwxX3RxYkxhVGVQdUczYVA3OTYzdHA2Q1pJRk5oU3JwbFhYMzRaNm1wYVhicmpLUFBJc0dmNHVleWJpM3V5QWsxY3FpbjNIMDFwVThVUlZDLTEySW5yVnFRRnZaRlkwdGwxREZJWjhZRFp3c08zai1Iem1NcjFQV1ZCR2dLdTNvZkR1b0N2M2J1N1VMNDdj?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "2026 한국프로야구선수협회장배 전국 중등·여자야구 왕중왕전",
-     "source": "전자신문",
-     "published_at": "2026-12-20T19:34:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMisgZBVV95cUxPVDM1YnVNSFk0eWNCUm8yU09LOUNWdktBRzhqRVhpRzhYLXRHajRHcDc3UHJkUjNYLXRQX29NRjl1VmluUURIRUIxWWdXR29TOGVBeDJVWXdYNFhfOEptemlMajg0SzhxRjZXZUhOYk9OT0FOVE95ZkY5TU44aFZfY09wZTFpNG1kWkZfRlFOUkNpcGZWUUpJTC1pcE4tSHpZZ0NoQktaLXlFZmV2OW9URlFzamRDUTFHMUlteTNuNDF1Y1ltVjgzdG0wZlpsRl9NdVV2UmhhVFpLZ3d5U1JzaEJ6cFY4dV9CX3NiTl9PeGpKQW9CaFNlLUw4d3dWcktVSTZyUEdBNVUwMG9xcmphVW04YUh5RGN0bmc0cG9hN3pSdmxVX2hnbE1pN1JLQWlEcEJzQnpEaDlIaDVkT1FMVEp4amp6Y25lbWx5YXBTWDlkN3dKTXozVXVaMG8xWTRTWWxRcmNNRnhwdzNoYTZELVVXZnE2bHdmdkxIbldldmstSmdFME5QdlBlcTRoRkJUWHhpaDhISDk4UjVUVnJ3c1Z5Rk9uRk1USXkwZ1hoT0MyWE1peVNLSDdTdkQyd2h4ZUVvd0JPM1ZNeFhrYlpIbUdOX3l4bk1PTkRqcTJEM0xlM1lMZjF3TlBZc0M4NXd0cVNsUTFqaFBuMTFRVHRJbjdPVzdPcHEzdXVaNFVkRjJhRE52bW5nSlFOc0tKSHhVeG4tS0lrTlQtbWp1SUNUNHgyVnZFTVpLSzNLeDFWZjg3NzBmT1gzUU1SR3duMWQ1SFlOWXNTLV9UVDcwU2FGakcweWdFQ25tdmtOQV9RaXpoMEllVmhRUUd3R0Y4aW5ENWQ1VHdUbkNQVVRodDVGTEZCNTVXUTlkcXpHSXh2N3RXSk1Sc3JFS0xsand4NTI5cTN1MzFhWW5PcHctbmRidFdiNnFCZWNvVjNKVVVwWF9UdXZyTzZIVVJ5U0JfajFUS0FYN2RWdFh5eHpROURiTVBwa3dEUGtHZEFJWDVBN1VNNkxnbUlxb2w2NHZXMmViQjljRXduSUtoeElWckx4ZS1TQ2RYMVlTMU1DZ3lkaG5mdw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-22T15:20:00+09:00"
   }
  ],
  "daily": [
@@ -998,6 +944,31 @@
   },
   {
    "rank": 3,
+   "keyword": "이승환",
+   "heat_score": 96,
+   "peak_heat": 94,
+   "appearances": 7,
+   "best_rank": 1,
+   "total_heat": 571.0,
+   "news_count": 12,
+   "traffic": "1000+",
+   "summary": "\"이혼이나 당하고 발언에 소송 냈지만…이승환, 윤서인에 패소\" — JTBC뉴스 on MSN 등 12건이 함께 보도됐어요.",
+   "related_naver": [
+    "가수 이승환",
+    "이승환 콘서트",
+    "이승환 노래"
+   ],
+   "related_topics": [
+    "패소",
+    "이혼이나",
+    "당하고"
+   ],
+   "first_seen": "2026-12-22T16:55:40+09:00",
+   "last_seen": "2026-12-22T18:10:42+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 4,
    "keyword": "lig 디펜스&에어로스페이스",
    "heat_score": 94,
    "peak_heat": 90,
@@ -1014,7 +985,7 @@
    "in_realtime": false
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "종합병원",
    "heat_score": 94,
    "peak_heat": 93,
@@ -1031,7 +1002,7 @@
    "in_realtime": false
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "스마트폰",
    "heat_score": 93,
    "peak_heat": 91,
@@ -1048,7 +1019,7 @@
    "in_realtime": false
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "장동혁",
    "heat_score": 92,
    "peak_heat": 91,
@@ -1065,7 +1036,7 @@
    "in_realtime": false
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "오현규",
    "heat_score": 89,
    "peak_heat": 99,
@@ -1082,7 +1053,7 @@
    "in_realtime": false
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "조희대",
    "heat_score": 89,
    "peak_heat": 100,
@@ -1099,7 +1070,7 @@
    "in_realtime": false
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "여자 야구",
    "heat_score": 86,
    "peak_heat": 75,
@@ -1108,36 +1079,11 @@
    "total_heat": 513.0,
    "news_count": 10,
    "traffic": "200+",
-   "summary": "\"박주아 美 여자야구 첫 시즌 타율 4할…재계약 완료\" — 재경일보 등 10건이 함께 보도됐어요.",
-   "related_naver": [
-    "여자 야구선수",
-    "여자 야구모자",
-    "여자 야구 국가대표"
-   ],
-   "related_topics": [
-    "여자야구",
-    "LG전자",
-    "후원"
-   ],
-   "first_seen": "2026-12-22T16:25:24+09:00",
-   "last_seen": "2026-12-22T17:55:25+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 10,
-   "keyword": "국무회 의",
-   "heat_score": 86,
-   "peak_heat": 97,
-   "appearances": 6,
-   "best_rank": 2,
-   "total_heat": 513.0,
-   "news_count": 100,
-   "traffic": "1000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-22T14:55:33+09:00",
-   "last_seen": "2026-12-22T16:10:26+09:00",
+   "first_seen": "2026-12-22T16:25:24+09:00",
+   "last_seen": "2026-12-22T17:55:25+09:00",
    "in_realtime": false
   }
  ],
