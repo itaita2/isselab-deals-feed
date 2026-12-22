@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-22",
- "updated_at": "2026-12-22T13:55:24+09:00",
- "updated_at_unix": 1797915324,
+ "updated_at": "2026-12-22T14:10:25+09:00",
+ "updated_at_unix": 1797916225,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 658,
+   "total": 627,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,16 +33,103 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-22T13:55:24+09:00"
+  "fetched_at": "2026-12-22T14:10:25+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "현행범",
+   "keyword": "존리",
    "prev_rank": null,
    "rank_change": "NEW",
    "traffic": "200+",
-   "heat_score": 77,
+   "heat_score": 62,
+   "news_count": 4,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"\"울면서 버티라더니\" 코스피 정말 폭등 앞뒀나…'5만피' 내놓은 존리\" — 아시아경제 등 4건이 함께 보도됐어요.",
+   "related_naver": [
+    "존리의 부자학교",
+    "존리대표",
+    "존립",
+    "존림",
+    "존립 뜻",
+    "존리 책",
+    "존 리스고",
+    "존리 부자학교"
+   ],
+   "related_topics": [
+    {
+     "label": "코스피",
+     "from": "news"
+    },
+    {
+     "label": "5만도",
+     "from": "news"
+    },
+    {
+     "label": "가능",
+     "from": "news"
+    },
+    {
+     "label": "조언",
+     "from": "news"
+    },
+    {
+     "label": "존리의 부자학교",
+     "from": "suggest"
+    },
+    {
+     "label": "존리 실체",
+     "from": "suggest"
+    },
+    {
+     "label": "존리 재산",
+     "from": "suggest"
+    },
+    {
+     "label": "존리 논란",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "\"울면서 버티라더니\" 코스피 정말 폭등 앞뒀나…'5만피' 내놓은 존리",
+     "source": "아시아경제",
+     "published_at": "2026-12-22T09:49:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lUGlKX2VWMnVnMVY0UXRCdXRwalJ2c014YW80RnAzLXVYNG9tOGh2VmJGc0k3LU5Ibk9nZFpzcm5YckJxTlUxbVVGb2x4djhkeEd2V21lRTRkY1VDT1Bobw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"수익률 30%라서 판다? 부적절…코스피 5만도 가능\" 존리 대표 조언",
+     "source": "머니투데이",
+     "published_at": "2026-12-22T09:41:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FVTF3MkxuaHk4OHdYVTlYQlM5eWROaU5CeUFVMl9xQVRNbXJaak1jNHcxZG9aYWNQel95MGpQWnpiT19ZQmFNVEhOa0R2cnRfT2paTXlfRTVxa2dURW5KQ0ZHOFRHNVlu0gFuQVVfeXFMT2s1c25wZHBIT0N3anJ5N0hoMHZwZlpUUFdwamhoT1RUS1NhQnVrbzItOUdWZkFlTmZLdEVjSGVMVHdLVTN6d1h4OGhYZ21vOE1iRTh1OUdIMm50b2ZVX1lMRnMxTjRvckJZa0p4V1E?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "코스피 5000대인데…존리 \"1만 넘어 5만도 가능\" 조건은?",
+     "source": "이데일리",
+     "published_at": "2026-12-21T16:21:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUlhWcmNLbjJUWjZjanpJZVR4LWx6OUM1eWd2STBPaVhxR3AwUGRNNjFwOGZ4ZnRxTDhPSE03R3pVSzNfMl83YWxjNHozUUVzMDhNNXFHbWRJY0JoRU4wZVFBTFFKYXFCQk9JOXkwVDB4QjZLLXlVbGV1TERLQ2F4VA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"마통 빚부터 갚는 게 확정 수익\"…존리, 손실 본 40대 직장인에 건넨 조언",
+     "source": "뉴시스",
+     "published_at": "2026-12-16T00:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sLUliR2lHTkx4U0czUmdWZzVrdnQyczc0bUE3UGFkdWZoUTIweUJ1dTNILWVwbDdtOUFaeTA4UlhpdXR3NWJkQXJOM0JhYm1IX1U1QzF4bnpDX0RpYVJhN9IBeEFVX3lxTE9rbWxocGlESUJRYll1UGJCclF3QkpCTkY4V2tKMWwzaDdfLVF3Ym54NjVDQ244V05McG5LMFVycmhZZG1jRUtycUFmc182QVR6Q1Q2dFhYQjlnR0wyUkd4N1ZZdmxpQjhKblNDY0cyenVHdi1NV1dVSw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-22T13:00:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "현행범",
+   "prev_rank": 1,
+   "rank_change": "▼1",
+   "traffic": "200+",
+   "heat_score": 74,
    "news_count": 49,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -107,6 +194,13 @@
      "provider": "google_news"
     },
     {
+     "title": "지하철 불법촬영 현행범, 첫 조사 전 할 일 허은석 변호사",
+     "source": "로톡",
+     "published_at": "2026-12-22T01:20:35+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RSHNZUkgxT0JHUzBnWk5WdUFuN0JtbU0tU2RyamR1NU1UUDRHOGJYdzVPaEM1WDRNLVlLbGczN1VVaWtwYjR5VGtxNmhZTTA?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "가족이 물건 건드리자 자택에 불 지른 60대 현행범 체포",
      "source": "파이낸셜뉴스",
      "published_at": "2026-12-21T22:39:19+09:00",
@@ -119,28 +213,21 @@
      "published_at": "2026-12-21T22:08:14+09:00",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpTHg5NTJmUDE0Ty15M0RwT0MxUG9Ud2Q0eGtvRGtQanJ2N3JCeExkM2tHai14QnlVWVZqUWZRaDlQQTZhalVHaXVBMmJhcFBxMXhXdTZUazgtcm43Unhn?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "부산 중학교서 음란행위 30대 남성 체포",
-     "source": "부산일보",
-     "published_at": "2026-12-21T17:27:10+09:00",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OOVJzQ1p3NDJGQzdKM1BGQVFkWmdSR0tSV1VzY1dwQ2hlZ0lHRFJ3cG1uSnhqQXRhY01qT0lGQkt5X3hNSGFweF9ybVNpbTFmUFFvQ2FZR2ZMcGtzNngtSWRrMWtTVDh1WGdJaWZVaF9BVlBGU2Vxdg?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-22T12:50:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "인공지능",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 82,
+   "heat_score": 79,
    "news_count": 100,
-   "news_new_1h": 9,
+   "news_new_1h": 14,
    "news_provider": "Google News",
-   "summary": "\"전화·예약·결제까지..글로벌 통신사 AI 에이전트 동맹\" — 포쓰저널 등 100건이 함께 보도됐어요.",
+   "summary": "\"국립부경대, ‘인공지능의 발전과 시니어케어 산업’ 세미나 개최\" — 부산일보 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "인공지능 뜻",
     "인공지능 수학",
@@ -161,11 +248,11 @@
      "from": "news"
     },
     {
-     "label": "오픈AI",
+     "label": "개최",
      "from": "news"
     },
     {
-     "label": "구축",
+     "label": "오픈AI",
      "from": "news"
     },
     {
@@ -187,54 +274,54 @@
    ],
    "articles": [
     {
-     "title": "전화·예약·결제까지..글로벌 통신사 AI 에이전트 동맹",
-     "source": "포쓰저널",
-     "published_at": "2026-12-22T13:45:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CdzFmeXRpTFRIcG5mbnhJeWhuUzVfZ3pKNUxSNkFRTC1iaXFFNHJ3X2pxX3Q4TWVfSEtfbU02bzIxWUJxTVlSUm1aUzdoQ2xadXFHenl6UWdwY3hsZUhhdVZiMUE?oc=5",
+     "title": "국립부경대, ‘인공지능의 발전과 시니어케어 산업’ 세미나 개최",
+     "source": "부산일보",
+     "published_at": "2026-12-22T13:59:54+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44bnFJSUNoS19RUEVzYUlZZzMyX2xiSGM2dHJDNkg1eGVHLTdRdHdPZ0hfdjBBNXB2eFdlUElFb0MwVWF1V21CLUhYcG15N09DajZHLV9JNjdEeWtDZVhEUU5FRVpHc2xTQ2xyUy1fc1VZbWN5?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "보건복지 현장 인공지능(AI) 혁신 이끌 ‘보건복지 인공지능(AI)챔피언’ 223명 배출",
-     "source": "데일리경제",
-     "published_at": "2026-12-22T13:33:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pRzBDV2ZPc01PUUtuZXVPQ3J2OXR2ZXVvQ0lvcGJ2TDB0aHFZWW43ZXdnMTdXSHlCWm12eWllQjFJbWJxc2JtS2tlVkZySDdyR1RmMnBmbDVRWTc2QjVLOUlrMC13UU1ta3EtNA?oc=5",
+     "title": "충남도 인공지능 정부 실험실 활용 ‘우수 지방정부’ 선정",
+     "source": "SNS 타임즈",
+     "published_at": "2026-12-22T13:57:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVHhEZXFQQllIQnNzT1R4NnZHN21xeWRTVjZtbFkzNFBENGVzZ2ljRWc4SDNSZ0s2ZXQydzRyXzFaNmpUbUFldTRNRHdZa3A3aFZ5UWtfS3lPd3I5RjZNUjdSaFBjRXdmeWJNZTBscThoNG4yQjlaZmZfd3NZRlliS3dmWmViLUdaMWIxY3p5ZlgzTHhUWkdnaHRZUGVWUGJUWkVsSmpCOEp5c1E?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "[2026 IT결산⑧] 대학 넘어 국가시험까지···공정성 흔든 ‘AI 커닝’",
-     "source": "시사저널e",
-     "published_at": "2026-12-22T13:22:15+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE10T2RNQ0dkOURab1JuMTh1NzV5QjdMSzFhT0h5MTRQQWpfMVMtYks0c2JGVEhDcm5UcXF2TnRSSFlMV1J5b2taV2dwUkVaNFVYMGw3N0VRQ0lsa1VvZW84RjNPbVNvQmNsWlB2M3ctNDBfd9IBdkFVX3lxTE11TS1zNUhPMWwzamFkS2s4clhtRGJJdjFubXlia29FUUJ5TmZQSmNRN25ZTXdSYzhRRUwtVWlWZ2FJdmNCM2xOaTkwUFVtUUtpaUU4MS1HYUNsY0ZHU2JEREgyWWktVWRYYUhPQnpGc1lmWEpzTEE?oc=5",
+     "title": "'실패 경험' 학습한 AI, 복잡한 에너지·화학 공정 최적화 척척",
+     "source": "연합뉴스",
+     "published_at": "2026-12-22T13:51:47+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QZzNQem5aMW5JelRGdTZhR1FaTDBtMEhBazUwQ2FHdVBLRjRSbF9FM2xJYTB5TnVSa0Z3RldyLXUta3F2X19zWWprODRuOV9QWTV0cnZJdzM4SVHSAWBBVV95cUxPT045Q3pCVjd3aEYzY3FKRUdlUnpUb2V5bHhzZDA0UXhIVkczcWltZm9zNDdYak85Y0ZZS3pKWHE2U2JmcTRGc2ZtTlZfRmZHTWJjSXRDaWF5aEJoWmp4UzQ?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "밸류엑스 인니 법인, 인도네시아 리테일 기업 MHI '인공지능전환(AX) 기반 구축'",
-     "source": "브레이크뉴스",
-     "published_at": "2026-12-22T13:16:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBiMHptdnViUnBMM1FzdVljRWRpV29RQkFSYUd1UzFEYVU5QkRsajJQU0FYSFlfYlR3VVFzaVJNOGlIdUNqRWM0?oc=5",
+     "title": "내 씀씀이 분석해주는 ‘AI 금융비서’…카카오페이, 포스텍과 공동 연구",
+     "source": "매일경제 마켓",
+     "published_at": "2026-12-22T13:51:43+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ENkFBZ0I3Mm80X0NyeE5kckNnQ0Z0N0dNSTJwY1VMdW1rSmV2TE9sYXN3RGdSa0RvdlhxcTBqQ0EtSVczbS1FWU1NMjdMS200Tmc?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "구리시, 인공지능(AI)·정보자료 활용해 시민 안전·디지털 행정서비스 강화",
-     "source": "경기경제신문",
-     "published_at": "2026-12-22T13:14:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lQllYV08tMHI0U3hKblZnUkZ1RGFnb3B5WVZnY2pfQ002QVJWaTUzNUUxUlE0a21QR3psUGZJWnBZRGpoSENzdElKNUp0eEZtamM0VHUtOGF5Y2ZBWVJtbA?oc=5",
+     "title": "[2027년 경제정책방향]'AI 인프라'로 성장 견인…반도체·피지컬AI·데이터센터 투자 속도전",
+     "source": "전자신문",
+     "published_at": "2026-12-22T13:51:27+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0RndNM1RCMUdYNThMOHFMblpVeHFBSG5FeUExS0ZMUXBiYld2dWtIV2V3RWw5RFFWQXZ2MzBURGd4bmNfRUw3aXpHWFIydw?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-22T12:50:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "동부건설",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "500+",
+   "prev_rank": 3,
+   "rank_change": "▼1",
+   "traffic": "1000+",
    "heat_score": 73,
-   "news_count": 37,
-   "news_new_1h": 2,
+   "news_count": 39,
+   "news_new_1h": 4,
    "news_provider": "Google News",
-   "summary": "\"동부건설, 송도 ‘앰코 테스트동’ 준공…‘고청정·고정밀 시공’ 입증\" — 뉴시안 등 37건이 함께 보도됐어요.",
+   "summary": "\"동부건설, 앰코테크놀로지 송도사업장 준공… 반도체 시설 시공 경쟁력 강화\" — 비즈트리뷴 등 39건이 함께 보도됐어요.",
    "related_naver": [
     "동부건설 도급순위",
     "동부건설 아파트",
@@ -281,6 +368,20 @@
    ],
    "articles": [
     {
+     "title": "동부건설, 앰코테크놀로지 송도사업장 준공… 반도체 시설 시공 경쟁력 강화",
+     "source": "비즈트리뷴",
+     "published_at": "2026-12-22T13:53:49+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PYWdzNUNJWkJ2ZDhhMHdpUW5SMTRlZW8tREJwazMzQk1oc3J0eUlIY1dpTG5Ba09nelcxal93Qk5OSEh0ekpPXzZuUmtGcndSYkQyQTdqS0FmTGJGNFdiWWtnNFZtdlpXamUyRnlabGg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "동부건설 광교 자연앤 센트레빌 계약…지분적립형 첫 적용",
+     "source": "재경일보",
+     "published_at": "2026-12-22T13:51:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0UlZTZEtiemRGdXIxTkRJNGxPOU5YLTJZbzBhTU1UZnRRV0V5OXdHS1psTUkwXzdPR2pjRmFKa2lTaXFHTktpeGhKWQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "동부건설, 송도 ‘앰코 테스트동’ 준공…‘고청정·고정밀 시공’ 입증",
      "source": "뉴시안",
      "published_at": "2026-12-22T13:50:49+09:00",
@@ -288,10 +389,10 @@
      "provider": "google_news"
     },
     {
-     "title": "동부건설, 앰코테크놀로지 송도사업장 테스트동 준공…1903억 규모",
-     "source": "뉴스핌",
-     "published_at": "2026-12-22T13:41:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95a2MzMXd3cVFZbVhNQ3Y3SjM3aVZfcjlybk1UVHdIUmNwOW51TzVMX19qMTFKZFlwZ3owRkZ0ZGgyU0VOMi0wakp3b1pJdjFlUm44X1JZd0UzTmJY?oc=5",
+     "title": "동부건설 “고부가가치 사업 중심 포트폴리오 다변화”",
+     "source": "재경일보",
+     "published_at": "2026-12-22T13:50:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1YOG1fVWtpa256TGlBNG1HWEROUU80OVdnV2ktZmxYRGhqeVFIa1hWajNRb09wbjJWdkpBVVdYMG5Yb09tV0VsU3psaw?oc=5",
      "provider": "google_news"
     },
     {
@@ -300,35 +401,21 @@
      "published_at": "2026-12-22T12:20:58+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zYk1pQ1JQejdIOFhzU29ieW8zQi1VRkc1amdGWFN6N2FwSG04TDlieGZ2cFdfR3FTZ0RpTnNQRkRRc2RSNzc0anpZSjI0ZUdyMXFqbHd5Y2hiLTF1dGZzOTE0eFM?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "동부건설, 반도체 산업시설 ‘앰코테크놀로지 송도사업장’ 준공",
-     "source": "국토일보",
-     "published_at": "2026-12-22T12:01:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KU2VjdmJhZ1RPY01LZlQ0WGlhZUVpdE9tQUJYZnlDMGdKZkFTbUZPMFBidzZTRHlYeDVFSEpxVVg0amN1TGpRVDJZN1VfMEhOVHp0c3Y0VUVsYWZkc0V1Uk85ZFc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "윤진오의 동부건설, 1903억원 규모 ‘앰코테크놀로지 송도사업장’ 준공",
-     "source": "팍스경제TV",
-     "published_at": "2026-12-22T11:53:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53TDdhRHNyLUl3WWRxYnJ1UXRRVHQzOEFKTi12VDJHc2hNUTdpTG9yNU91RnpPeUQ3TkJSZTN5SlYxOHFQcnpJLTV3YVFHeVYySXotWGRsSFRKSUZkb3JjSkNBTEJuNVk?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-22T12:40:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "개인정보",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 4,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 72,
-   "news_count": 95,
-   "news_new_1h": 2,
+   "heat_score": 69,
+   "news_count": 97,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"수자원공사 고객 등 1만6602명 개인정보 유출…긴급 대응체계 가동\" — 뉴스1 등 95건이 함께 보도됐어요.",
+   "summary": "\"개인정보 유출 넘어 출금 시도까지…해킹 급속 진화 중\" — www.ebn.co.kr 등 97건이 함께 보도됐어요.",
    "related_naver": [
     "개인정보유출",
     "개인정보포털",
@@ -375,6 +462,20 @@
    ],
    "articles": [
     {
+     "title": "개인정보 유출 넘어 출금 시도까지…해킹 급속 진화 중",
+     "source": "www.ebn.co.kr",
+     "published_at": "2026-12-22T13:50:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wS1dIR3B2NzJSbFEtVEcxVTlyaGd6R09MY0hqSjBRTXVpbF90aGxlZVZOaGpfdl90NjZQME8weVV0T180Y1VjV1ZCQTBQRDVLdGJxamxvc0lkN3Z0Zk02NkRYakR2M25T?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "개인정보 유출 뒤 로봇 배송 띄운 GS건설…입주민 보안 우려엔 '느릿'",
+     "source": "경기신문",
+     "published_at": "2026-12-22T13:43:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhMUNrRWJ3eWxNYm5CaldjbVhTdzNJZlNsTko4b1pVRVhubnM0aG5tZExrNVlzUFVTcGw2N0RoMWhDQ1c3T3dyak5ORFl2NGVPRmFidnlfbkhxYU1Ydzc2WDBn?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "수자원공사 고객 등 1만6602명 개인정보 유출…긴급 대응체계 가동",
      "source": "뉴스1",
      "published_at": "2026-12-22T13:25:07+09:00",
@@ -394,35 +495,21 @@
      "published_at": "2026-12-22T12:52:51+09:00",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YQ3pHemRab3Z2cmhpT255T2FLakRuYU1KdzVzZy1UM3NuRU5YZVNiZWNocnlNOE5uNTh1c0NvSzdRNjFWTTNQVjFZV2VnQ25jdUx3QWdjNWdWV2JYQzZJc0pOLU9MX0dCcVNB?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "아이들 개인정보 딥페이크·맞춤광고까지…아·태 21개국 공통 원칙 제시",
-     "source": "베이비뉴스",
-     "published_at": "2026-12-22T12:43:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYSmt1cHRzNTdJVVBoSHJwNDdqdEhrUlFnU3F0ZzB0RE4wRVdCaGRZbWFCZ1VZcEl3Q0pHQUZxR3NjcFN5V0xWWXhOZDQ2OXFtd3hRVFpmdlctbDlXY3pTT2NMZjF1dWc4SzAxQw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "소노스테이션 해킹 피해 확대…협력사 임직원 이어 일반 회원 개인정보도 유출",
-     "source": "데일리시큐",
-     "published_at": "2026-12-22T12:18:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lZTBiWXdRNm1kSk5wTGFucy1GaFB1djJYZGtZUk9jMnA5QmEyeTU4VEZFWGEyTkdwWk5fRjFkdzR0Wk5yUEVnaWRBbGM2blRFcnRfMTZZVjhMdTN6ZGJmdkpBMzZEeGxpcGVDdQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-22T12:40:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "쿠웨이트",
-   "prev_rank": 1,
-   "rank_change": "▼4",
+   "prev_rank": 5,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 66,
-   "news_count": 58,
+   "heat_score": 63,
+   "news_count": 59,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"이란, 8일 만에 쿠웨이트 美 기지 또 타격 \"호르무즈 침범 보복\"\" — 파이낸셜뉴스 등 58건이 함께 보도됐어요.",
+   "summary": "\"이란, 8일 만에 쿠웨이트 美 기지 또 타격 \"호르무즈 침범 보복\"\" — 파이낸셜뉴스 등 59건이 함께 보도됐어요.",
    "related_naver": [
     "쿠웨이트박",
     "쿠웨이트 수도",
@@ -455,11 +542,11 @@
      "from": "suggest"
     },
     {
-     "label": "쿠웨이트 수도",
+     "label": "쿠웨이트 이란",
      "from": "suggest"
     },
     {
-     "label": "쿠웨이트 이란",
+     "label": "쿠웨이트 수도",
      "from": "suggest"
     },
     {
@@ -507,12 +594,12 @@
    "pub_at": "2026-12-22T12:30:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "권한쟁의심판",
-   "prev_rank": 2,
-   "rank_change": "▼4",
+   "prev_rank": 6,
+   "rank_change": "▼1",
    "traffic": "2000+",
-   "heat_score": 63,
+   "heat_score": 60,
    "news_count": 13,
    "news_new_1h": 2,
    "news_provider": "Google News",
@@ -587,30 +674,30 @@
      "title": "대법원 판결 취소될까…헌재, 내일 재판소원 첫 선고",
      "source": "데일리안",
      "published_at": "2026-12-22T12:24:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqVEhlTWZZYjNFMHo0Qk9xUDVobGk4V3NyTzV5eDJ3eV9lUGtOZlVXdmluM0VLa0R6OW55Y0NkWVN3VXV2c3B0U2p5ZTBYTjJHdlU1ektESQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQZnE4ZmJ2Y2dGVUQwcXdCNFlaUzJjTlp2ajF0NHlvbC14STcybUxsUmlUVzZBalhIOW40WUQ4eDZVVnRLQ0NhZHR5eFlsUzNpaXZiZ283Sm5PbFNZZVNncVZJUU1FbEkzVUVicF9CdkJZdUlnMFBUMDk1cGdtUWFFaExTR1Q2Q0tkVGhSUlJyTFBWVmk0cFBPLWdTYWJDSnpyUnlFbEItdzVtVXh5b3pMdDFWNnI4NGVBaW5hMXAydTRKdHRqQi1QMVJsaXhXWGhlcnd6c0tabzZEY0pDRHpDU2RBbHFDVXdhQWhSdUo5OVpXLVZocnRFSTFPaGNqVmZJWFIyS2ViOWtsbkVEZlpLN19iNEhjOFctc3hRNzY5LUpJQkk?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "헌재, 23일 재판소원 첫 선고…'대법관 재제청' 권한쟁의 심판도",
-     "source": "노컷뉴스",
-     "published_at": "2026-12-22T11:23:40+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNaFhfT2wxdVcyQVQ2QzE5R3BfN0pTOUo5eFJhb3pmZWFzS09aaXM0NUc0d0l4dUtwU3p6eUg1MFoxaEpobDVQOFQ4MEE2V0czM1E?oc=5",
+     "title": "헌재, 내일 '대법관 재제청' 권한쟁의 결론",
+     "source": "MBC 뉴스",
+     "published_at": "2026-12-22T12:10:37+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VYVIyX3BtYWNDVjF5UFlGVXdwcXNaNzJpbS1wUU1wQW1Kdlp1TGdwR1FhVjJ5UnNzbEM0UVVZVmRKYWdCLVltam1DaVVJZzZobHI5Y05nWlliTGxIa3JsYzlWblBDMGo0MmNOaFpTR1NWbTh3QjIwUUNR0gF6QVVfeXFMUFBvVjVWeVNNUUNFVU9wdFVfNXh2VUQwZ3RQVlJmdDRUS0ZjdHNYb3Rwc01BZGNRTWlHZEs4a1htSU13bkxYNkM3SmJqYjZ1NE9wVlh1RV9OQUxnU1BobUE5YTk4MVdENGtyeEtTU19JV3k5S2lBOVpPeWc?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-22T12:20:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "전투기",
-   "prev_rank": 3,
-   "rank_change": "▼4",
+   "prev_rank": 7,
+   "rank_change": "▼1",
    "traffic": "2000+",
-   "heat_score": 70,
-   "news_count": 68,
-   "news_new_1h": 1,
+   "heat_score": 67,
+   "news_count": 66,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"한국 차세대 전투기 사업 아직 미정…전력화 2050년대 이후\" — 재경일보 등 68건이 함께 보도됐어요.",
+   "summary": "\"벨기에가 F-35 전투기 11대 추가 구매 결정을 연기했다.\" — Vietnam.vn 등 66건이 함께 보도됐어요.",
    "related_naver": [
     "전투기 장난감",
     "한국 전투기",
@@ -627,11 +714,11 @@
      "from": "news"
     },
     {
-     "label": "광주",
+     "label": "추가",
      "from": "news"
     },
     {
-     "label": "추가",
+     "label": "광주",
      "from": "news"
     },
     {
@@ -651,11 +738,18 @@
      "from": "suggest"
     },
     {
-     "label": "전투기 종류",
+     "label": "전투기 게임",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "벨기에가 F-35 전투기 11대 추가 구매 결정을 연기했다.",
+     "source": "Vietnam.vn",
+     "published_at": "2026-12-22T14:06:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1HT3dSaWJ1MUlvbEJsV195SVA3T1pfcXVRRERkaEEwRTJ4eWZkek5EQnNMLXhNbXZMOWEybXJjMXhXd29lRUl5YXI2WmczUVd0aUIyd190dWw3a0hWWklyNlpLNmZLQzJkUm5NT1ZNcm1ZMzVPbFpfYVlhOA?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "한국 차세대 전투기 사업 아직 미정…전력화 2050년대 이후",
      "source": "재경일보",
@@ -683,28 +777,21 @@
      "published_at": "2026-12-22T07:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pQ0VkaURwSFQ3Mzhja0txeG5NV2NueDFVbFhIcTNYa1o3a3NmSTI0Ni14TlExTDFWRS1DWXFyUG9ueGtkOGpWMHpDekktZGE4U1Y0bnJ6VHA2NlNmNDFJX1lENGFjR1Y2aHZvVHR2Skc?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "중국 정체불명 비행체 영상 유포...저가 스텔스·수직이착륙기 개발설 확산",
-     "source": "글로벌이코노믹",
-     "published_at": "2026-12-22T03:31:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMnJVUWgyb09MdFRwQ2EzeUhVTTNScGlfaFVOT0pfM0ZkbC1OTkZTdTcwX3NZSm9yM3pKSWk1d1FUOHZ6OGp0cG8ydkJjWkxTQUNhWEpWUW83ckIzZVlRc29kX2kwY3JxS2MxUjFCV1F6U2RRc2tWY3N0VUMta1lBVWV3?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-22T12:20:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "수출규제",
-   "prev_rank": 4,
-   "rank_change": "▼4",
+   "prev_rank": 8,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 58,
+   "heat_score": 55,
    "news_count": 100,
    "news_new_1h": 5,
    "news_provider": "Google News",
-   "summary": "\"미국 반도체 수출 규제 강화에 코스피 등 아시아 증시 대체로 하락\" — 베이비타임즈 등 100건이 함께 보도됐어요.",
+   "summary": "\"결국 만장일치 통과된 美 '매치법'…중국향 소부장 수출길 막힌다\" — 뉴시스 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "반도체 수출 규제",
     "수출 규제",
@@ -749,6 +836,13 @@
    ],
    "articles": [
     {
+     "title": "결국 만장일치 통과된 美 '매치법'…중국향 소부장 수출길 막힌다",
+     "source": "뉴시스",
+     "published_at": "2026-12-22T13:58:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45S3Vxd2E3YmhqendnbWN1czMtTHRReno1OXhMSVpXT3FVcXhxUVJVaTFZdjBRaEhvX0NCeUtmYkVWVzZfQTQwZkJkaEdxRkdLa1g4RnFiMjRnQWN1bUkxUtIBeEFVX3lxTE1kc18weDZNZExBZlQ3ejhuZi0wUVUtZjE3VlJBQkVHel9VNzFJLW1XRE1LNXptQUM1YUVxUjRjckt0eWRtZ2ZGMTQ5TkxJUFF4WVlWMU9ETEg1ZTBHeG1sR2ZpM1VxcGVPUFVMdTQ2djFhQ014ODRTNQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "미국 반도체 수출 규제 강화에 코스피 등 아시아 증시 대체로 하락",
      "source": "베이비타임즈",
      "published_at": "2026-12-22T13:54:44+09:00",
@@ -775,26 +869,19 @@
      "published_at": "2026-12-22T13:12:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VcGJBbVl5UG43cV9HdmhxalJhQ0czUnRDVE41Y0pfYU5vc2tvTEZLOXhZSW9VVTJVYTZNN012anN0Zk5vTzdDSXRrZjBCaG1fMFZmaTBZYmUzNEI1cVAwMDVvZW1WN0htZ2kyam5idjA?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "[경제읽기] 美 대중국 반도체 수출규제 강화…내년 증시 전망은",
-     "source": "연합뉴스TV",
-     "published_at": "2026-12-22T13:03:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZMkM1WF9DeS1RcG93WVh0dVZIUEpkb1FWa2NJTlE4aVgwYVVrVzQ1VXJCSTNsMFY5U1dBZ2RmNVhTZy1weXZZU1NjM1R5YjgyaDZOMDVKTnV0d0MyVG96WFdJek9PX1k?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-22T12:10:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "조희대",
-   "prev_rank": 5,
-   "rank_change": "▼4",
+   "prev_rank": 9,
+   "rank_change": "▼1",
    "traffic": "20000+",
-   "heat_score": 76,
+   "heat_score": 73,
    "news_count": 100,
-   "news_new_1h": 5,
+   "news_new_1h": 3,
    "news_provider": "Google News",
    "summary": "\"한동훈 “이 대통령, 조희대 탄핵에 찬성하느나. 반대하느나”\" — 주간경향 등 100건이 함께 보도됐어요.",
    "related_naver": [
@@ -821,7 +908,7 @@
      "from": "news"
     },
     {
-     "label": "민주당",
+     "label": "대법원장",
      "from": "news"
     },
     {
@@ -879,100 +966,6 @@
     }
    ],
    "pub_at": "2026-12-22T11:50:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "디에이치 반포124",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "1000+",
-   "heat_score": 55,
-   "news_count": 38,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"“연 7%에 30억까지 빌려줍니다”…반포 ‘로또 청약’에 대부업체까지 찾는다…\" — 헤럴드경제 등 38건이 함께 보도됐어요.",
-   "related_naver": [
-    "디에이치 반포124 청약일정",
-    "디에이치 반포124 분양가",
-    "디에이치 반포124 모집공고",
-    "디에이치 반포124 평면도",
-    "디에이치 반포124 청약조건",
-    "디에이치 반포124 청약",
-    "디에이치 반포124 모델하우스",
-    "디에이치 반포124 59"
-   ],
-   "related_topics": [
-    {
-     "label": "연기",
-     "from": "news"
-    },
-    {
-     "label": "모집공고",
-     "from": "news"
-    },
-    {
-     "label": "로또",
-     "from": "news"
-    },
-    {
-     "label": "30억",
-     "from": "news"
-    },
-    {
-     "label": "디에이치 반포124 분양가",
-     "from": "suggest"
-    },
-    {
-     "label": "디에이치 반포124 청약",
-     "from": "suggest"
-    },
-    {
-     "label": "디에이치 반포124 평면도",
-     "from": "suggest"
-    },
-    {
-     "label": "디에이치 반포124 분양 일정",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "“연 7%에 30억까지 빌려줍니다”…반포 ‘로또 청약’에 대부업체까지 찾는다 [부동산360]",
-     "source": "헤럴드경제",
-     "published_at": "2026-12-22T10:34:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yLVRoMEYtT1pBYW1EVjVpOEY3WjdzbGh4aE9Pc2dsaUd2em5VYWRoeXQ0dXBMdEZsSEsyVmhOU0xDa0l6LWUyblNSUzlYSDVaNFdjSlpvRQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "반포 124, 컨설팅사에 83억 내고 조합 6000억 잭팟…\"돈으로 만든 분양가\" 논란",
-     "source": "땅집고",
-     "published_at": "2026-12-22T06:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52MjJXamVPQnlENm1NcXhoUmtzZ3pKVW9DT253cUlhTThrWmlBU1FoZXpzWFFmcHN5SXFvR1VUdHpLUVhXWVJZZU5iWHZjYzhyWmZoa0Vrb3JQd3ZpMEowVDBXWjY2UFN5Ql82LUtrS2ZFY3VEdFNBM0VncGlnN0XSAXNBVV95cUxOZU52UmFObFdFYnktMkRCQUVIUndPTkNKcEx2R2RLd1duQl9iVXFtSzczMXhaRy1iU1RTUG1wa3N1czhCUmNIc2FETFFxN2VoRlctMFRUbTlFcEpadmZQRS1qZHVtWHV3bF9fc2Y3V241U0pR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "반포124 모집공고 17일 연기, 84㎡ 33억4000만원·시세차익 22억…대출 2억이라 현금 31억 필요",
-     "source": "경제시그널",
-     "published_at": "2026-12-22T05:42:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PaFBnTW5WZ0c4OVlBLTZLOWlfcTN4emdzUVpKb00zcEFBTE9SVjUyWU83WFdUT0x0UWltS3FkUURHejhfNmN6M2lzMkR1VDRSRFczTlF1SDJVZkxMLV9TZm1mazFhUWE2emJ5WDJuU2MtcU0?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[단독] 디에이치 반포124 분양가 평당 9천768만원…역대 최고",
-     "source": "SBS Biz",
-     "published_at": "2026-12-22T00:00:10+09:00",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80V29odGdjM0FraTNRenJvemRoUjZGTkwxXzBYRURHR19vcnRkV2Fpb0hqc1JSVngtR296NHVwa0QxMnRCWE1KYWkxeTdnZ0dlcEJwTWJLN0gwU0Y3RjVfcW5fdFVIdkdzRXVZQ09fNjNTRWRDSGQ0RUFnLTHSAVhBVV95cUxNWHFjOFVLWFJ4NU9PSDU3MGR3RDVUSnJLUHBjSWZCcUdQbVlzdmpqNzNsbnhwd19wX3JGd3ZYeXhNaUVSVzk4Vi0tN1E3WUozZVYzQ2VGSFJE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "반포124 청약 내년 1월로 밀렸다, 공고 세 번째 연기…가점 기준일도 바뀐다",
-     "source": "경제시그널",
-     "published_at": "2026-12-21T10:04:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zT2Zkd3V0RkJXOHdhWXc0V21kUUxJY2pwVnZicmR5eWdEVmw4RnQ0SENhLUg4VHh4NWdYSUkwTHJDclpGOFFwM09XdGozcGVrcjYwVlFBZnJTV05UTkRsNkY2U3BrX2hvWXdDVjgyOGRkclE?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-22T11:50:00+09:00"
   }
  ],
  "daily": [
@@ -981,73 +974,56 @@
    "keyword": "대진연",
    "heat_score": 100,
    "peak_heat": 85,
-   "appearances": 18,
+   "appearances": 17,
    "best_rank": 1,
-   "total_heat": 1382.0,
+   "total_heat": 1302.0,
    "news_count": 20,
    "traffic": "500+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-22T02:40:23+09:00",
+   "first_seen": "2026-12-22T02:55:23+09:00",
    "last_seen": "2026-12-22T06:40:23+09:00",
    "in_realtime": false
   },
   {
    "rank": 2,
    "keyword": "시장",
-   "heat_score": 93,
+   "heat_score": 92,
    "peak_heat": 84,
-   "appearances": 16,
+   "appearances": 15,
    "best_rank": 2,
-   "total_heat": 1284.0,
+   "total_heat": 1200.0,
    "news_count": 100,
    "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-22T02:40:23+09:00",
+   "first_seen": "2026-12-22T02:55:23+09:00",
    "last_seen": "2026-12-22T06:10:24+09:00",
    "in_realtime": false
   },
   {
    "rank": 3,
    "keyword": "버거킹",
-   "heat_score": 93,
+   "heat_score": 92,
    "peak_heat": 87,
-   "appearances": 16,
+   "appearances": 15,
    "best_rank": 3,
-   "total_heat": 1279.0,
+   "total_heat": 1195.0,
    "news_count": 32,
    "traffic": "1000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-22T02:40:23+09:00",
+   "first_seen": "2026-12-22T02:55:23+09:00",
    "last_seen": "2026-12-22T06:10:24+09:00",
    "in_realtime": false
   },
   {
    "rank": 4,
-   "keyword": "골드만삭스",
-   "heat_score": 79,
-   "peak_heat": 85,
-   "appearances": 14,
-   "best_rank": 5,
-   "total_heat": 1087.0,
-   "news_count": 51,
-   "traffic": "1000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-22T02:40:23+09:00",
-   "last_seen": "2026-12-22T05:40:24+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 5,
    "keyword": "대한민국",
-   "heat_score": 77,
+   "heat_score": 81,
    "peak_heat": 85,
    "appearances": 13,
    "best_rank": 3,
@@ -1062,60 +1038,60 @@
    "in_realtime": false
   },
   {
+   "rank": 5,
+   "keyword": "골드만삭스",
+   "heat_score": 77,
+   "peak_heat": 82,
+   "appearances": 13,
+   "best_rank": 6,
+   "total_heat": 1002.0,
+   "news_count": 51,
+   "traffic": "1000+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-22T02:55:23+09:00",
+   "last_seen": "2026-12-22T05:40:24+09:00",
+   "in_realtime": false
+  },
+  {
    "rank": 6,
    "keyword": "해커",
-   "heat_score": 72,
-   "peak_heat": 77,
-   "appearances": 14,
-   "best_rank": 4,
-   "total_heat": 989.0,
+   "heat_score": 70,
+   "peak_heat": 74,
+   "appearances": 13,
+   "best_rank": 5,
+   "total_heat": 912.0,
    "news_count": 95,
    "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-22T02:40:23+09:00",
+   "first_seen": "2026-12-22T02:55:23+09:00",
    "last_seen": "2026-12-22T05:40:24+09:00",
    "in_realtime": false
   },
   {
    "rank": 7,
    "keyword": "오영준",
-   "heat_score": 54,
+   "heat_score": 53,
    "peak_heat": 67,
-   "appearances": 12,
-   "best_rank": 7,
-   "total_heat": 750.0,
+   "appearances": 11,
+   "best_rank": 8,
+   "total_heat": 685.0,
    "news_count": 31,
    "traffic": "500+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-22T02:40:23+09:00",
+   "first_seen": "2026-12-22T02:55:23+09:00",
    "last_seen": "2026-12-22T05:10:23+09:00",
    "in_realtime": false
   },
   {
    "rank": 8,
-   "keyword": "김연아",
-   "heat_score": 53,
-   "peak_heat": 62,
-   "appearances": 13,
-   "best_rank": 6,
-   "total_heat": 733.0,
-   "news_count": 20,
-   "traffic": "100+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-22T02:40:23+09:00",
-   "last_seen": "2026-12-22T05:25:35+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 9,
    "keyword": "엘리자베스 올슨",
-   "heat_score": 49,
+   "heat_score": 52,
    "peak_heat": 56,
    "appearances": 13,
    "best_rank": 4,
@@ -1130,9 +1106,26 @@
    "in_realtime": false
   },
   {
+   "rank": 9,
+   "keyword": "김연아",
+   "heat_score": 52,
+   "peak_heat": 59,
+   "appearances": 12,
+   "best_rank": 7,
+   "total_heat": 671.0,
+   "news_count": 20,
+   "traffic": "100+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-22T02:55:23+09:00",
+   "last_seen": "2026-12-22T05:25:35+09:00",
+   "in_realtime": false
+  },
+  {
    "rank": 10,
    "keyword": "유재석",
-   "heat_score": 41,
+   "heat_score": 43,
    "peak_heat": 92,
    "appearances": 7,
    "best_rank": 1,
