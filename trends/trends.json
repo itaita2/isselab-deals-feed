@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-23",
- "updated_at": "2026-12-23T19:25:22+09:00",
- "updated_at_unix": 1798021522,
+ "updated_at": "2026-12-23T19:40:44+09:00",
+ "updated_at_unix": 1798022444,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,31 +22,31 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 10,
-   "total": 593,
-   "http": 200
+   "ok": 9,
+   "total": 505,
+   "http": 429
   },
   "bing_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": null
+   "ok": 1,
+   "total": 12,
+   "http": 200
   },
-  "news_provider_last": "google_news",
-  "news_provider": "Google News",
-  "fetched_at": "2026-12-23T19:25:22+09:00"
+  "news_provider_last": "bing_news",
+  "news_provider": "Bing News · Google News",
+  "fetched_at": "2026-12-23T19:40:44+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "휴머노이드 로봇",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "100+",
-   "heat_score": 81,
-   "news_count": 96,
-   "news_new_1h": 3,
+   "prev_rank": 1,
+   "rank_change": "-",
+   "traffic": "200+",
+   "heat_score": 85,
+   "news_count": 95,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"\"휴머노이드 400대, 5분마다 집단학습!\"…피규어AI, 실세계 강화학습 시설…\" — 인공지능신문 등 96건이 함께 보도됐어요.",
+   "summary": "\"\"휴머노이드 400대, 5분마다 집단학습!\"…피규어AI, 실세계 강화학습 시설…\" — 인공지능신문 등 95건이 함께 보도됐어요.",
    "related_naver": [
     "휴머노이드 로봇 주식",
     "휴머노이드 로봇주가",
@@ -133,14 +133,14 @@
   {
    "rank": 2,
    "keyword": "렉스턴",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "5000+",
    "heat_score": 96,
    "news_count": 92,
-   "news_new_1h": 2,
+   "news_new_1h": 5,
    "news_provider": "Google News",
-   "summary": "\"KGM, 렉스턴 PHEV 사전 계약 실시… 4390만 원부터\" — 오토뷰 등 92건이 함께 보도됐어요.",
+   "summary": "\"[현장] 렉스턴 PHEV 옆에 웬 자전거?…KGM의 새로운 도전\" — 뉴스투데이 등 92건이 함께 보도됐어요.",
    "related_naver": [
     "렉스턴 phev",
     "렉스턴 신형",
@@ -187,6 +187,27 @@
    ],
    "articles": [
     {
+     "title": "[현장] 렉스턴 PHEV 옆에 웬 자전거?…KGM의 새로운 도전",
+     "source": "뉴스투데이",
+     "published_at": "2026-12-23T19:29:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFByVmthemNYem5yeDhwWm1QeDdQeFowLUc2Zk1LWmV1Z21UUmtFNnNuSUJqVkVTOE5kLUJhajNCdWZ1LXRuU2FEa3piMTNTUTBiamlmTzZ6QlhGeWRIeHc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "KGM, 렉스턴 PHEV 4390만원 승부수…\"글로벌 8만대 도전\"",
+     "source": "지디넷코리아",
+     "published_at": "2026-12-23T19:22:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YU2JkUGVCYnl0MnlHMFAxemZ4RVBlQkVDZEdCSTdMQWlYMmZfS0VYY3JtTFVjVlZrNy1hd3JOMmtYRHRGUVZTTHJ4YjFSLXQyc2hSUzZR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "KG모빌리티, 렉스턴 25년 만에 첫 전동화…4390만원부터",
+     "source": "한겨레",
+     "published_at": "2026-12-23T19:19:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0ZHVTa1Y2YXk0MVdCcl9uX3RhRENRSlJaZS10djJrVkdXc2NvSGlueWs5dEU2ZGZfd2xpcW1pTkpjYTFDanpDU0VsbXRJcWV2UmVVdVlRS19ZdE9NRmlpWE9n?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "KGM, 렉스턴 PHEV 사전 계약 실시… 4390만 원부터",
      "source": "오토뷰",
      "published_at": "2026-12-23T18:56:00+09:00",
@@ -199,27 +220,6 @@
      "published_at": "2026-12-23T18:55:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uelZ2cFFMX1lvVm9ZZ1lsS2FzWlpDcWRWdUxsMmN0WWdDeDVRQktWamIxOVpJTFh3UGV0ZDFmN2VDR0VYamxCeXUxZGJWdDJw?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "렉스턴 PHEV 4390만원부터 사전계약… 전기 141㎞ 모델은 4710만원",
-     "source": "한국면세뉴스",
-     "published_at": "2026-12-23T18:22:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rRWpYTUNic0Y5aF9vR0V4Zi1sbUJYTVRha2hZNjZ0WTVKM1VvRktTR2pGbHFxZFl0Y3FBWEcxVTc3OUZFOW5ZZE5XcjhLenVobTN3Z3hmQ0x3MkVhZm1oWlVPM24wcUI2MkE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "中 손잡고 中과 대결… 전기 모터 단 렉스턴",
-     "source": "서울신문",
-     "published_at": "2026-12-23T18:02:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14RXFhWTNua1lZeV9rSk5wX0NsZmxZYXlqS1RjdjY2VWxGcGlydU5CRm9Ba1ZDaVNTc25lSFN5cGQtRkpIR2l3N1czNnN3VFBUUExhOUx2ZVkzdEpkTEZZT2ZneVJSdHZWcGJIX3dJQmUyU00w?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[프리뷰] KGM 렉스턴 PHEV",
-     "source": "다나와 자동차",
-     "published_at": "2026-12-23T18:02:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBIb2hna0VIMUUyNWRKWlhvakNrYXRqRS1wN2ZReGktOWsxUExqdmVoS28zZ1gtcEJHYmxaa2s3dnowM1FpMUU3bjZVNHk?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-23T18:10:00+09:00"
@@ -227,14 +227,14 @@
   {
    "rank": 3,
    "keyword": "이진숙",
-   "prev_rank": 1,
-   "rank_change": "▼2",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 74,
-   "news_count": 80,
-   "news_new_1h": 2,
+   "news_count": 79,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"이진숙 “헌재, 존재 가치 있나… 448일 만에 내린 ‘지연된 부정의’”\" — 이데일리 등 80건이 함께 보도됐어요.",
+   "summary": "\"이진숙 “헌재, 존재 가치 있나… 448일 만에 내린 ‘지연된 부정의’”\" — 이데일리 등 79건이 함께 보도됐어요.",
    "related_naver": [
     "이진숙의원",
     "이진숙소아과",
@@ -317,12 +317,12 @@
   {
    "rank": 4,
    "keyword": "유강남",
-   "prev_rank": 2,
-   "rank_change": "▼2",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "2000+",
    "heat_score": 72,
    "news_count": 10,
-   "news_new_1h": 2,
+   "news_new_1h": 1,
    "news_provider": "Google News",
    "summary": "\"롯데 FA 침묵 속 유강남 등 170억 투자 실패 부각\" — 재경일보 등 10건이 함께 보도됐어요.",
    "related_naver": [
@@ -411,14 +411,14 @@
   {
    "rank": 5,
    "keyword": "청년문화예술패스",
-   "prev_rank": 3,
-   "rank_change": "▼2",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 76,
-   "news_count": 79,
-   "news_new_1h": 0,
+   "news_count": 80,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"[경북제일신문]\" — 경북제일신문 등 79건이 함께 보도됐어요.",
+   "summary": "\"청년문화예술패스 보은군 “문화예술 경험 기회 놓치지 않도록”\" — 재경일보 등 80건이 함께 보도됐어요.",
    "related_naver": [
     "청년문화예술패스 2027",
     "청년문화예술패스 도서",
@@ -465,10 +465,10 @@
    ],
    "articles": [
     {
-     "title": "[경북제일신문]",
-     "source": "경북제일신문",
-     "published_at": "2026-12-22T22:32:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMS0tdHFRVV9nTlZ4bDJjeW5OQ0JhVUlnSk5uNzktUVdLNVg1OVBEclBMc3VNaXZzS3pENGxpcm1rdmwtdmc1S3k0RmpZX2p1bllBN0NadVRYaTZQaDJRVEQxNWY1SkxXSTdkWDNOTDBoSUdOMGJ3NmkwcG9BeExVdQ?oc=5",
+     "title": "청년문화예술패스 보은군 “문화예술 경험 기회 놓치지 않도록”",
+     "source": "재경일보",
+     "published_at": "2026-12-23T19:18:23+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TRERtczdjbGJDbzdNcko0bmFRMFRLV21PamE0TkQtVllOemVBUUQ1R2N5aEV0NjhwVUlGNWZ3a2tVYUZ5c0FxcURDbw?oc=5",
      "provider": "google_news"
     },
     {
@@ -505,14 +505,14 @@
   {
    "rank": 6,
    "keyword": "이재시",
-   "prev_rank": 4,
-   "rank_change": "▼2",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 59,
-   "news_count": 9,
-   "news_new_1h": 1,
+   "heat_score": 60,
+   "news_count": 11,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"이재시 이승훈 관심 표시…최상문 “조금 당황했다”\" — 재경일보 등 9건이 함께 보도됐어요.",
+   "summary": "\"이재시 이승훈 관심 표시…최상문 “조금 당황했다”\" — 재경일보 등 11건이 함께 보도됐어요.",
    "related_naver": [
     "이재시 이재아",
     "이재시 나무위키",
@@ -529,15 +529,15 @@
      "from": "news"
     },
     {
-     "label": "최상문",
-     "from": "news"
-    },
-    {
      "label": "공개",
      "from": "news"
     },
     {
-     "label": "이승훈에",
+     "label": "최상문",
+     "from": "news"
+    },
+    {
+     "label": "새끼의",
      "from": "news"
     },
     {
@@ -599,8 +599,8 @@
   {
    "rank": 7,
    "keyword": "푸바 오",
-   "prev_rank": 5,
-   "rank_change": "▼2",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "2000+",
    "heat_score": 61,
    "news_count": 7,
@@ -635,7 +635,11 @@
      "from": "news"
     },
     {
-     "label": "푸바 오 사망",
+     "label": "푸바 오 사망 이유",
+     "from": "suggest"
+    },
+    {
+     "label": "푸바 오 임신",
      "from": "suggest"
     },
     {
@@ -643,11 +647,7 @@
      "from": "suggest"
     },
     {
-     "label": "푸바 오맘",
-     "from": "suggest"
-    },
-    {
-     "label": "푸바 오 사망 이유",
+     "label": "푸바 오 사망",
      "from": "suggest"
     }
    ],
@@ -693,14 +693,14 @@
   {
    "rank": 8,
    "keyword": "거창군",
-   "prev_rank": 6,
-   "rank_change": "▼2",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "5000+",
    "heat_score": 79,
    "news_count": 100,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"거창군, AI·드론·로봇 산업 실증수도 조성 '본격화'\" — 프레시안 등 100건이 함께 보도됐어요.",
+   "summary": "\"거창군, AI·드론·로봇 융합 신산업 육성 본격화\" — 경남일보 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "거창군청",
     "거창군 인구",
@@ -747,6 +747,13 @@
    ],
    "articles": [
     {
+     "title": "거창군, AI·드론·로봇 융합 신산업 육성 본격화",
+     "source": "경남일보",
+     "published_at": "2026-12-23T19:19:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00QUQ0al9haVkxOUhHYlcyb3BxeWUtdURTY0ZZaEVyZ2VTZ3h0ZmlDMjcxU1JfLUotaktiZWVCLTRWQVoyWnB4YVBuNURWN2FUNGFZSWxUc3JFNERDTmZnT3ZNR212TWtiTDYw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "거창군, AI·드론·로봇 산업 실증수도 조성 '본격화'",
      "source": "프레시안",
      "published_at": "2026-12-23T18:36:07+09:00",
@@ -773,13 +780,6 @@
      "published_at": "2026-12-23T17:56:39+09:00",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pcEMyQ3BTa1FQRG1sR0ZnWkFSV3o5c3A3aVk1RlpWUzBVMi1BTVFKYmJQdGFWOG9fMkFmOWE0ODhPNi1KdEJIMENnSmhpZGY4ZHk2Zjh5NFhmSUJSZFEzNHNua2hWdlFOR2c?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "거창군, 2026년 산업재해 예방 우수사례 지방정부 포상 장려상 수상",
-     "source": "웹이코노미",
-     "published_at": "2026-12-23T17:43:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WdmlVTTNQZmRnOHJ2TnhIcnI3a1pYTk1ydHFjOE0yVjBOOHBUbnloQ0JpY3I0VVBtR0Etem1OS0VIbkJnTnJjT1RMZFRtWUZXQXVBaUZsT2NCdDUyQUxRcFIxWW9oWkFGenB2QVotaUJsZw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-23T17:00:00+09:00"
@@ -787,14 +787,14 @@
   {
    "rank": 9,
    "keyword": "005930",
-   "prev_rank": 7,
-   "rank_change": "▼2",
+   "prev_rank": 9,
+   "rank_change": "-",
    "traffic": "2000+",
    "heat_score": 64,
-   "news_count": 30,
+   "news_count": 31,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"자사주 매입 100조 중 38조는 삼전닉스 직원용…주주환원 ‘글쎄’\" — 이데일리 등 30건이 함께 보도됐어요.",
+   "summary": "\"자사주 매입 100조 중 38조는 삼전닉스 직원용…주주환원 ‘글쎄’\" — 이데일리 등 31건이 함께 보도됐어요.",
    "related_naver": [
     "005930주가",
     "005930지수",
@@ -879,14 +879,14 @@
   {
    "rank": 10,
    "keyword": "이찬진",
-   "prev_rank": 8,
-   "rank_change": "▼2",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 62,
-   "news_count": 90,
+   "heat_score": 49,
+   "news_count": 12,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"'실세' 이찬진의 힘?…'서울 금감원-세종 한은' 운명 왜 갈렸나[공공기관 이…\" — 뉴시스 등 90건이 함께 보도됐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"이찬진 금감원장 ''주식 장기투자 稅혜택 F4서 검토''vs \"구체방안 논의안…\" — 일간 NTN 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "이찬진 금감원장",
     "김희애 이찬진",
@@ -897,7 +897,7 @@
    ],
    "related_topics": [
     {
-     "label": "ETF",
+     "label": "금감원장",
      "from": "news"
     },
     {
@@ -905,11 +905,11 @@
      "from": "news"
     },
     {
-     "label": "금감원장",
+     "label": "ETF",
      "from": "news"
     },
     {
-     "label": "논의",
+     "label": "검토",
      "from": "news"
     },
     {
@@ -931,39 +931,39 @@
    ],
    "articles": [
     {
-     "title": "'실세' 이찬진의 힘?…'서울 금감원-세종 한은' 운명 왜 갈렸나[공공기관 이전]",
-     "source": "뉴시스",
-     "published_at": "2026-12-23T12:12:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50ejQ4Ti11cFNjR0R2cHVZVm9fN3JtVnVnSU81RUd6aHRaRzE5X0diQ1JLODBzSlR6eXdSOVV5cW1FWWMyZ3NFM3RaYzlkOUFySWtrTTl3RDFaeTBKOWpQZ9IBeEFVX3lxTFAzRlRHVGdJSEJxQzFiM2lxZUhQSXJNeWd0VHA2blJvOC1LUENqSDV3dVBLZmI0SE5IOFRPbUFhT1o1OGh0a3I3WjZOemVyQ0V1dkFxQ2k1cTJDck9pUm82RElZTHExbDhwdU1mcnNDRGtYWXRGR0xCOA?oc=5",
-     "provider": "google_news"
+     "title": "이찬진 금감원장 ''주식 장기투자 稅혜택 F4서 검토''vs \"구체방안 논의안해\"",
+     "source": "일간 NTN",
+     "published_at": "2026-12-22T21:05:00+09:00",
+     "url": "https://www.intn.co.kr/news/articleView.html?idxno=3001154",
+     "provider": "bing_news"
     },
     {
-     "title": "이찬진 \"증안펀드 가동중\" 발언 하루 만에 … 외인 1.1조 투매, 코스피 또 'ATM' 신세",
+     "title": "｢이찬진“단일종목 레버리지 ETF 일부는 상폐 검토”｣ vs 구체방안 검토안해",
+     "source": "일간 NTN",
+     "published_at": "2026-12-22T21:05:00+09:00",
+     "url": "https://www.intn.co.kr/news/articleView.html?idxno=3001155",
+     "provider": "bing_news"
+    },
+    {
+     "title": "NH농협금융 차기 회장 인선 예고된 후폭풍, 이찬진 '소설' 일축에도 이미 드리워진 관치 그림자",
+     "source": "비즈니스포스트",
+     "published_at": "2026-12-22T16:27:00+09:00",
+     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455069",
+     "provider": "bing_news"
+    },
+    {
+     "title": "이찬진 \"단일종목 레버리지 ETF, 차라리 도입 막았어야 했다\"",
+     "source": "뉴스로드",
+     "published_at": "2026-12-22T16:00:00+09:00",
+     "url": "https://www.newsroad.co.kr/news/articleView.html?idxno=69979",
+     "provider": "bing_news"
+    },
+    {
+     "title": "\"금감원장도 물렸다\" … 집 팔아 주식 산 이찬진 \"계좌 안 보려 해\"",
      "source": "뉴데일리 경제",
-     "published_at": "2026-12-23T10:11:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lWWdvamVXQUx4RnFiaFk1aXduaExqVzZLOGVfdUVZaVhNYmJHb1N5WTA3VjNyWHB5TWtrMlA0TWJma0NmNjBhX3VMTGxrSU5KaUlXYVJIN2RTUzhXUjRkUFh4V3R2VVlTS0ZhRURVZFdnMnRRS24zTTVsMNIBgAFBVV95cUxNb1Y0NkZFbm5GdnVKSU14bDBlOWhuQlExNm9mcjFjNzVHTkkzUTlELXFFVnREN1ZDODRIN1pnV1h0dmltdmRGTFBjOWRxY0oyTGVTU0pNbHNta0pmVkRvWjVIM3JQU1VHeEQ3ZEtGUXIxRnBtaWU5X056ejZaMWYyQw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이찬진 ETF 상폐 논의…단일종목 레버리지 투자자 보호 방안은?",
-     "source": "CBC뉴스",
-     "published_at": "2026-12-23T03:09:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ISV93cXFtVTM2UjNmQ1RIdEcwMF9xY3d1M1h4ek9PSmg2UHpWRkxYajh6V0xiS2daWElfU1RSc2VzNWk5REVJd0NjQ1VRQ2M5SU5DQ2czQ2d3LW9BSGFDODVMNldnMmhx?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "증권사 교육세 1조 '폭증'…이찬진 \"F4에 업계 입장 전달\"",
-     "source": "머니투데이",
-     "published_at": "2026-12-22T22:24:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxLUFQbGhwTHlFMnZYZjBKazN3TVZKOEgzaGxqVzBOdGFDcS1FQm5OUHZNZ3IzYXNPWGFQRUlBM3lpTXVaSDZwRHJIU29pWS16U1I5TjhTSnRSMnBhS0VoaGlnZnVGV0NN0gFuQVVfeXFMT0NNRlhqLWM3SmxDSVBUTnQ3cGdPaDlNalozYjc3WDBwYVJTOEtsYjV3Y3Z1S1B5UWxTRWNtSnV5SG9MTEVqb0JGcHU4N0ZoYjRDVXFRWXhHcmVuUFNGb0tFbkdkRUJXUFNDWXZqZ2c?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "\"레버리지 ETF 도입 여전히 후회\"·\"지방이전 반대\"…이찬진 금감원장 말말말",
-     "source": "뉴스토마토",
-     "published_at": "2026-12-22T15:16:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44RkFTck1uMjBwbzdiQkFXTHFOeHlhWU1wdG9FN040aFllTFYzOTVCcTVRc2dNbEJpYWFtX2VENVVyVFJJYm1fX3Z5ZlVsV3BhRUo5b2E1MlBHSEd5LTM5SA?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-22T15:52:00+09:00",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250252.html",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-23T16:40:00+09:00"
@@ -1023,6 +1023,31 @@
   },
   {
    "rank": 4,
+   "keyword": "005930",
+   "heat_score": 81,
+   "peak_heat": 92,
+   "appearances": 8,
+   "best_rank": 1,
+   "total_heat": 613.0,
+   "news_count": 31,
+   "traffic": "2000+",
+   "summary": "\"자사주 매입 100조 중 38조는 삼전닉스 직원용…주주환원 ‘글쎄’\" — 이데일리 등 31건이 함께 보도됐어요.",
+   "related_naver": [
+    "005930주가",
+    "005930지수",
+    "005930 특별배당금"
+   ],
+   "related_topics": [
+    "삼성전자",
+    "반도체",
+    "삼전닉스"
+   ],
+   "first_seen": "2026-12-23T17:55:23+09:00",
+   "last_seen": "2026-12-23T19:40:44+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 5,
    "keyword": "파면",
    "heat_score": 80,
    "peak_heat": 96,
@@ -1039,7 +1064,32 @@
    "in_realtime": false
   },
   {
-   "rank": 5,
+   "rank": 6,
+   "keyword": "거창군",
+   "heat_score": 80,
+   "peak_heat": 100,
+   "appearances": 7,
+   "best_rank": 1,
+   "total_heat": 607.0,
+   "news_count": 100,
+   "traffic": "5000+",
+   "summary": "\"거창군, AI·드론·로봇 융합 신산업 육성 본격화\" — 경남일보 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "거창군청",
+    "거창군 인구",
+    "거창군 날씨"
+   ],
+   "related_topics": [
+    "조성",
+    "AI",
+    "드론"
+   ],
+   "first_seen": "2026-12-23T18:10:24+09:00",
+   "last_seen": "2026-12-23T19:40:44+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 7,
    "keyword": "hd현대중공업",
    "heat_score": 77,
    "peak_heat": 95,
@@ -1056,7 +1106,7 @@
    "in_realtime": false
   },
   {
-   "rank": 6,
+   "rank": 8,
    "keyword": "김수현",
    "heat_score": 76,
    "peak_heat": 85,
@@ -1073,7 +1123,7 @@
    "in_realtime": false
   },
   {
-   "rank": 7,
+   "rank": 9,
    "keyword": "헌혈",
    "heat_score": 75,
    "peak_heat": 93,
@@ -1090,7 +1140,7 @@
    "in_realtime": false
   },
   {
-   "rank": 8,
+   "rank": 10,
    "keyword": "김용빈",
    "heat_score": 74,
    "peak_heat": 92,
@@ -1105,48 +1155,6 @@
    "first_seen": "2026-12-23T14:55:24+09:00",
    "last_seen": "2026-12-23T16:25:23+09:00",
    "in_realtime": false
-  },
-  {
-   "rank": 9,
-   "keyword": "김주원",
-   "heat_score": 73,
-   "peak_heat": 84,
-   "appearances": 7,
-   "best_rank": 1,
-   "total_heat": 555.0,
-   "news_count": 70,
-   "traffic": "5000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-23T14:25:24+09:00",
-   "last_seen": "2026-12-23T15:55:27+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 10,
-   "keyword": "005930",
-   "heat_score": 72,
-   "peak_heat": 92,
-   "appearances": 7,
-   "best_rank": 1,
-   "total_heat": 549.0,
-   "news_count": 30,
-   "traffic": "2000+",
-   "summary": "\"자사주 매입 100조 중 38조는 삼전닉스 직원용…주주환원 ‘글쎄’\" — 이데일리 등 30건이 함께 보도됐어요.",
-   "related_naver": [
-    "005930주가",
-    "005930지수",
-    "005930 특별배당금"
-   ],
-   "related_topics": [
-    "삼성전자",
-    "반도체",
-    "삼전닉스"
-   ],
-   "first_seen": "2026-12-23T17:55:23+09:00",
-   "last_seen": "2026-12-23T19:25:22+09:00",
-   "in_realtime": true
   }
  ],
  "yesterday": {
