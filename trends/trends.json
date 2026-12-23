@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-23",
- "updated_at": "2026-12-23T09:40:23+09:00",
- "updated_at_unix": 1797986423,
+ "updated_at": "2026-12-23T09:55:44+09:00",
+ "updated_at_unix": 1797987344,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,27 +22,309 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 10,
-   "total": 476,
+   "ok": 9,
+   "total": 504,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": null
+   "ok": 1,
+   "total": 12,
+   "http": 200
   },
   "news_provider_last": "google_news",
-  "news_provider": "Google News",
-  "fetched_at": "2026-12-23T09:40:23+09:00"
+  "news_provider": "Bing News · Google News",
+  "fetched_at": "2026-12-23T09:55:44+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "정미애",
+   "keyword": "영화",
    "prev_rank": null,
    "rank_change": "NEW",
    "traffic": "100+",
-   "heat_score": 72,
+   "heat_score": 87,
+   "news_count": 100,
+   "news_new_1h": 11,
+   "news_provider": "Google News",
+   "summary": "\"닌텐도, 영화 ‘젤다의 전설’ 예고편 첫 공개…내년 4월 개봉\" — 뷰어스 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "영화순위",
+    "영화 개봉",
+    "개봉영화",
+    "영화예매",
+    "영화 추천",
+    "역대 영화 순위",
+    "영화 폭설",
+    "호프 영화"
+   ],
+   "related_topics": [
+    {
+     "label": "개봉",
+     "from": "news"
+    },
+    {
+     "label": "전설",
+     "from": "news"
+    },
+    {
+     "label": "젤다의",
+     "from": "news"
+    },
+    {
+     "label": "실조찬",
+     "from": "news"
+    },
+    {
+     "label": "영화 추천",
+     "from": "suggest"
+    },
+    {
+     "label": "영화관",
+     "from": "suggest"
+    },
+    {
+     "label": "영화 호프",
+     "from": "suggest"
+    },
+    {
+     "label": "영화의전당",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "닌텐도, 영화 ‘젤다의 전설’ 예고편 첫 공개…내년 4월 개봉",
+     "source": "뷰어스",
+     "published_at": "2026-12-23T09:47:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWZ3BqWUI2a0FLb1JmOTRqMVJLUmNnU05ZbDBFSmVQZmRjTHpacjRBaDY2QVJ0eFQtU0FsRURreDFmZU1vOVhoVnk1aFA3R2lWRHBxSXlQaGE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“티저는 분위기, 본예고편은 이야기”…영화 예고편 차이",
+     "source": "비건뉴스",
+     "published_at": "2026-12-23T09:45:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPZXJGYkRKaC1aTVJxWk5RNWlkdW8xTzdqS29DLVUwTnF0Q21ySUNfMVhMS0lteFFVaW5HcldzdmRuckRsSTU3eWUzOVJneGNzek1rUzVha1hxS29aUUQ3YTBmVXBhdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "수지·이진욱, '유퀴즈'·'채널십오야' 출격…영화 '실조찬' 홍보 시동",
+     "source": "entersia.net",
+     "published_at": "2026-12-23T09:30:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SVGMyR29jendwYTJXd1JuMk9TR1V6b1VtdGlpZW1sSlVLaFpLX29RcjZ6LTJoVTZXMWRkeDRiTWQwQTdYRVVmSEFHU2t5TlplUXFF?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "닌텐도, '젤다의 전설' 실사 영화로 스크린 진출…내년 4월28일 국내 개봉",
+     "source": "CWN",
+     "published_at": "2026-12-23T09:29:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKZ2tHNjZxak1Yb3AxazJLakE0aGR3dlV0V014WkNHQzJydDR4cEdlaG95dVA5QXRIc1N6SGVOTzVWeUZHM0cwVjAtVmVMajk0aEg4RU0zam5CbWcyVUozMTdB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "영화 ‘대통령 김대중’ 춘천서 특별시사회…인제서 첫 당선, 동해항서 시작한 금강산 뱃길 되새겨",
+     "source": "강원도민일보",
+     "published_at": "2026-12-23T09:25:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aS0tCVG81REpfa1lZWkNWNXozSG5Kb1lTRkNOMHp2R1hRRGFOWF82Y05DVERiVU95WTFSQTFVVmlraEw0NFl4ZzN2UEE3Tlg1Y2VZMi11WUdFaXZ3alU5OFBsWmlBVWM?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-23T08:50:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "공공기관 지방이전",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "1000+",
+   "heat_score": 96,
+   "news_count": 88,
+   "news_new_1h": 13,
+   "news_provider": "Google News",
+   "summary": "\"한국은행, 서울 떠나나…정부 오늘 공공기관 지방이전 명단 공개\" — OBC 뉴스 등 88건이 함께 보도됐어요.",
+   "related_naver": [
+    "2차 공공기관 지방이전 발표",
+    "공공기관 지방이전 발표",
+    "2차 공공기관 지방이전",
+    "공공기관 지방이전 명단",
+    "공공기관 지방이전 15일",
+    "공공기관 지방이전 2차",
+    "공공기관 지방이전 대구",
+    "공공기관 지방이전 1차"
+   ],
+   "related_topics": [
+    {
+     "label": "발표",
+     "from": "news"
+    },
+    {
+     "label": "2차",
+     "from": "news"
+    },
+    {
+     "label": "정부",
+     "from": "news"
+    },
+    {
+     "label": "한은",
+     "from": "news"
+    },
+    {
+     "label": "공공기관 지방이전 찌라시",
+     "from": "suggest"
+    },
+    {
+     "label": "공공기관 지방이전 발표",
+     "from": "suggest"
+    },
+    {
+     "label": "공공기관 지방이전 2차",
+     "from": "suggest"
+    },
+    {
+     "label": "공공기관 지방이전 블라인드",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "한국은행, 서울 떠나나…정부 오늘 공공기관 지방이전 명단 공개",
+     "source": "OBC 뉴스",
+     "published_at": "2026-12-23T09:40:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Qd0kydDhpRzRXeVdCVHViYjVsbUE5VG16eDFBenNMQkJXcHFCdkFQa3daRl9tSjhnLVRiaEdldEw1TkwyY0VLZHRNMXdiajV5OUdPQWZHUWx5V1BxRmliU3V6U0tCdUpnalE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "2차 공공기관 지방이전 곧 발표‥한국은행 '촉각'",
+     "source": "MBC 뉴스",
+     "published_at": "2026-12-23T09:37:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvNkVDeEdNd2EyNE5HdXR0NzRoMGhxa3RWMDA4UWNfTHFrcnhCdGN0TWZ3T1lpQ0FwQ0xxQkhaU1gxY2phdEltaWtqeGNxbEVBak00THd3YkNmQVdELVFhck1WQjN0LWtxc0dWVlV6X1NTVVlUX0RKS9IBeEFVX3lxTE1obWw1UzV5R1dpTVhha19RRENCYWpZckxfb0I5dEg1LUU5SVprUTljajMtMlgzeGtYbmRwOFktYVpDWnpkWWNVanZPSmFDWnlrX3pJZmxydllVUmdqNFR0WVlQcmR4SDZqVmw0QVpxN2NDZ3VMa0paVQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "정부, 오늘 '2차 공공기관 지방이전' 발표… 수도권 소재 350곳 대상",
+     "source": "대전일보",
+     "published_at": "2026-12-23T09:36:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEcl94LVVEOUd5cVJVMmJPMFZ2STI4dWctdDY4UzRrc1VqakpXVWFiMWU2NlphUlJjakFkREdHbE9Ybi1reDNIWXFHcXhBY1VwX2MtNm9ZUTJqa3NCRkt5TFFyZmlIZi1HLWVTQVI4c9IBc0FVX3lxTE5xRmtXUlpUbEdOY21LbGtnQW4zLVpjV2k1SE95YkZyR0pvS1hCamRQcnBDTy15a3N6QnFna242WkNaVU9EbjJCZV9IbE1mY2R2cE50elZYSzI3VjN4czhCQ1lDaWctZjFFYWVRYm1BRlJNYlE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "공공기관 2차 지방 이전 오늘 발표",
+     "source": "OBS경인TV",
+     "published_at": "2026-12-23T09:27:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04bmlMbk53NV9EYlpOR2RNdUo5QzJEWHBJQ2ZJa1l6WEZzam9OMWZnaUpsaVlFeHJDSFFjMlExR050TGt6NHNhUXhZeGxla0FZRWQ3Vm1pMWdsNkZVQ2JURDI1cC12Y1huSFE0YWdn?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "나주시, 2차 공공기관 이전 정부 발표 앞두고 선제 대응",
+     "source": "온라인더뉴스",
+     "published_at": "2026-12-23T09:17:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBSNDRMZk5hZFh5eElpMm85TW82UnI2RDlYVVJyTEZPUjV4NWRVbDNobEZ5d1ZOOE5oN284d00zZU1BNWo1VDdV?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-23T08:40:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "재건축",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 90,
+   "news_count": 94,
+   "news_new_1h": 7,
+   "news_provider": "Google News",
+   "summary": "\"안산 현대1차 재건축 42층으로…용적률 360%까지\" — 경기연합신문 등 94건이 함께 보도됐어요.",
+   "related_naver": [
+    "재건축 분담금",
+    "재건축 절차",
+    "재건축 현금청산",
+    "재건축 단계",
+    "재건축 이주비",
+    "산본 재건축",
+    "은마 재건축",
+    "은마아파트 재건축"
+   ],
+   "related_topics": [
+    {
+     "label": "선정",
+     "from": "news"
+    },
+    {
+     "label": "최고",
+     "from": "news"
+    },
+    {
+     "label": "강남구",
+     "from": "news"
+    },
+    {
+     "label": "재건축조합",
+     "from": "news"
+    },
+    {
+     "label": "재건축 초과 이익 환수제",
+     "from": "suggest"
+    },
+    {
+     "label": "재건축 재개발 차이",
+     "from": "suggest"
+    },
+    {
+     "label": "재건축 분담금",
+     "from": "suggest"
+    },
+    {
+     "label": "재건축 예정 아파트",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "안산 현대1차 재건축 42층으로…용적률 360%까지",
+     "source": "경기연합신문",
+     "published_at": "2026-12-23T09:42:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zNUV3SlMxckVoUHNVSkp6cXpYaDhCWWF4MW9ENndSTUhQc0FSUnAteU1WM3dNcHJkQ1VMNl9HR3dkc2pnVDVRbEJ5Mk8xUDZTQlJNWWNLV1Z5Q3EtcUl3SzE4Q0RHUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "노원구, 상계한신1·2차 재건축안 재공람…최고 35층·1140가구",
+     "source": "https://www.ppss.kr/",
+     "published_at": "2026-12-23T09:41:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ySGhpeGZ4Q19SZ3pCcUNPU2lMa0xNenItSXhQT3FxX21aQ1hhNUMteDFHQkRhZWR2OFprZWo5X3paek1uWGN0aUVKYVZvcEVkb1FIRnh5bWplVWZHOXZrZE40OWM?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "강남구, 도시행정 대상 수상…재건축 인허가 최대 67% 단축",
+     "source": "시사포커스",
+     "published_at": "2026-12-23T09:28:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1KeGM3anFBb1NXcXpxdllaaEdTZDF2NGtzNlFuNHlKbDBLOU1LOEhLdTFOV2YyTlNwVGJYU05zdGtZSmVLbHRPZFlySlNHbFkwaHhaanNYWGFmT2JpM2V0Wkxidk5tN3dCN3JwOUowQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "노원구 상계한신1·2차 재건축 본격화…최고 35층·1천140세대 추진",
+     "source": "전국매일신문",
+     "published_at": "2026-12-23T09:26:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhNVlPM2lQaldmbmdNNEhaTEswX1BkSjdwOTN0X1dPaGNOSzFnXzNETVVqelBQZGtnU1AwVmcycEJybzh4R0pMYWVZSmJZUjZzWGw0YVE0dDI0Nmh0NGk3b19yRU5rRUF2TkstX1ZR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[아유경제_재건축] 동양건설산업 ‘파라곤’, 강남 청담현대1차 소규모재건축 시공자 선정",
+     "source": "www.areyou.co.kr",
+     "published_at": "2026-12-23T09:18:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfc3FxeWgwQVpZaHVQY0hiTUtwSVNnM1ZEVldicHdITjh1QTNWcHZRYVhGYVdsZElhYW53bGdmZWtTbVZCVFNqMzFaNU45Q1hWYmlDckNnWDFPNkFWOG1YQlRmR0o1VmtIc0tR?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-23T08:30:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "정미애",
+   "prev_rank": 1,
+   "rank_change": "▼3",
+   "traffic": "200+",
+   "heat_score": 67,
    "news_count": 9,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -129,110 +411,16 @@
    "pub_at": "2026-12-23T08:30:00+09:00"
   },
   {
-   "rank": 2,
-   "keyword": "지방이전",
-   "prev_rank": 1,
-   "rank_change": "▼1",
-   "traffic": "500+",
-   "heat_score": 93,
-   "news_count": 100,
-   "news_new_1h": 12,
-   "news_provider": "Google News",
-   "summary": "\"정부, 2차 공공기관 지방이전 발표…수도권 소재 350곳 대상\" — 조세금융신문 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "공공기관 지방이전",
-    "2차 지방이전 발표",
-    "지방이전 발표",
-    "2차 지방이전",
-    "농협 지방이전",
-    "한은 지방이전",
-    "한국은행 지방이전",
-    "코트라 지방이전"
-   ],
-   "related_topics": [
-    {
-     "label": "공공기관",
-     "from": "news"
-    },
-    {
-     "label": "발표",
-     "from": "news"
-    },
-    {
-     "label": "한은",
-     "from": "news"
-    },
-    {
-     "label": "정부",
-     "from": "news"
-    },
-    {
-     "label": "지방이전 찌라시",
-     "from": "suggest"
-    },
-    {
-     "label": "지방이전 공공기관",
-     "from": "suggest"
-    },
-    {
-     "label": "지방이전 발표",
-     "from": "suggest"
-    },
-    {
-     "label": "지방이전 엠바고",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "정부, 2차 공공기관 지방이전 발표…수도권 소재 350곳 대상",
-     "source": "조세금융신문",
-     "published_at": "2026-12-23T09:33:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVdVViVFM2OTM0dDRPektQX013WnlweVhFdnE4VU9GUTI1SktsdWtFTXd4ZEF3c05FRWp1QVYtSW4tU2pTZHBCOFBvUG9MQTl1M1hWOE84Q0cwTkY1YlhMYWUtdw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "한은 노조, 지방 이전에 반발…\"끝까지 투쟁\"",
-     "source": "연합뉴스",
-     "published_at": "2026-12-23T09:32:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzMkJ4UUl0T3doUlM2Y19NZzFBTkhBQzM1dUs4LWpyUEk5ZkstNUZPRkc5N0pXUWNxdzFYUEYtQUNPdzFRaUZLN01LVS1VUEtHWndVZTA3cmN1N2_SAWBBVV95cUxQN1ByMk1Bd2ZXbGNkU01qMjNydl9xdzgydG5XTTBCQWZZSFhLRDUxNzNLQUtLT0lBM0laXzIxMW1USE1XTmxnYzBoNEJCb25rMUpJQWlZazNsRmZNTHNmVXM?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "지방이전 반대 목소리 내는 한국은행 노조",
-     "source": "뉴시스",
-     "published_at": "2026-12-23T09:25:30+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5icmh4bmpkN2QtVXdBWHFNaDJ0MDFFT3hGM3NEV01Razl1ekhpdHA3STdPZWtwU1ZwU3RsWGtYaDB4ZVphSXBpQ1J4MGt1cE5ZeVptbmFIWEoxRWFIcDV4X3F6QXVKQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "국토硏 \"지방 이전 공공기관 직원 59% 불만, 이전보단 정착이 관건\"",
-     "source": "조선일보",
-     "published_at": "2026-12-23T09:13:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORVR1d2Ixa3ZBem9NR1U1RzdGM0Y0dE9RamtXZkk0U1QxYmc0NDQ1SVBfZEFOQ1JUdjlaWU93UXUzNnpkUzhwTTJWckJHMnBJZGdCLTJQNDR3MlphVnFnNlV4dFJqZWNkWDhUS1JlQ1hXbU5FWUFNd3JzcXU3Z0p5WHJJWGpfQzZj?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "공공기관 지방이전 계획 오늘 발표… 한은 포함될까",
-     "source": "천지일보",
-     "published_at": "2026-12-23T09:12:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JcGNBQXJ3cENXd0hhMWlQUzAtNkpIU3l6YUI3VUpISXhvX014ODExYk1XemsxTGdUZVc2bFp2UFZ2MGlUa0ZtcEctQTdPNXNUYXpKZFh0bnFPeHI4eHY1LVVKVy1zQ3VxREE?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-23T08:20:00+09:00"
-  },
-  {
-   "rank": 3,
+   "rank": 5,
    "keyword": "인천e음",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "▼2",
    "traffic": "100+",
-   "heat_score": 66,
-   "news_count": 10,
+   "heat_score": 61,
+   "news_count": 11,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"인천e음 기록한 책의 인세, 이웃과 학생에게 돌아갔다\" — THE인천​ 등 10건이 함께 보도됐어요.",
+   "summary": "\"인천e음 기록한 책의 인세, 이웃과 학생에게 돌아갔다\" — THE인천​ 등 11건이 함께 보도됐어요.",
    "related_naver": [
     "인천e음31",
     "인천e음88",
@@ -317,16 +505,16 @@
    "pub_at": "2026-12-23T08:20:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 6,
    "keyword": "강소휘",
-   "prev_rank": 2,
+   "prev_rank": 4,
    "rank_change": "▼2",
-   "traffic": "500+",
-   "heat_score": 83,
-   "news_count": 51,
-   "news_new_1h": 1,
+   "traffic": "1000+",
+   "heat_score": 81,
+   "news_count": 50,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"김연경 이어 강소휘도 반발…여자배구 FA 규정 논란\" — 파이트타임즈 등 51건이 함께 보도됐어요.",
+   "summary": "\"김연경 이어 강소휘도 반발…여자배구 FA 규정 논란\" — 파이트타임즈 등 50건이 함께 보도됐어요.",
    "related_naver": [
     "강소휘 배구",
     "강소휘 연봉",
@@ -342,15 +530,15 @@
      "from": "news"
     },
     {
-     "label": "김영래",
+     "label": "GS칼텍스",
      "from": "news"
     },
     {
-     "label": "감독",
+     "label": "강소휘의",
      "from": "news"
     },
     {
-     "label": "GS칼텍스전",
+     "label": "받을게",
      "from": "news"
     },
     {
@@ -379,13 +567,6 @@
      "provider": "google_news"
     },
     {
-     "title": "김영래 감독 도로공사, GS칼텍스전 6연패 탈출…3-0 셧아웃으로 선두 질주",
-     "source": "제민일보",
-     "published_at": "2026-12-23T05:26:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FaUFwcEJjZVByZTZNZGdLTHJDZ1Y0Zlh5LWxXLUNJc1lzX0VJbmhXMXRFSHJ0ZnlvRG1oZDNIczFYcnNWazBOTlQzV2VMSEZ2SzdVbGZNTVg3UVBWME44QUJIS3p1NTg?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "GS칼텍스만 만나면 꼬였는데 마침내 웃었다…12득점 강소휘의 달라진 마음가짐 “그냥 즐기면서 했다”",
      "source": "머니투데이",
      "published_at": "2026-12-23T01:23:00+09:00",
@@ -405,17 +586,24 @@
      "published_at": "2026-12-23T01:23:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWkV3bTlwLXlfYWg0TXh3T0JHTmYyb1I5dW9JVTZ4bGRZU1JyTkZVaTloMDJDelBRNTBzSUd3U2FNQ1hKTDhJYUZXZHBEWkQ2cTN6OE83bW9GLXRsZkdvUW9yZkljdnRRai1rMzVVNTk1RW9LUXZhM2dfdllxM0k1MHpLQWNKanQyWDlhdW5pN3BlRmFuam1aVTVDV0thNzTSAZ8BQVVfeXFMUFpFd205cC15X2FoNE14d09CR05mMm9SOXVvSVU2eGxkWVNSck5GVWk5aDAyQ3pQUTUwc0lHd1NhTUNYSkw4SWFGV2RwRFpENnEzejhPN21vRi10bGZHb1FvcmZJY3Z0UWotazM1VTU5NUVvS1F2YTNnX3ZZcTNJNTB6S0FjSmp0Mlg5YXVuaTdwZUZhbmptWlU1Q1dLYTc0?oc=5",
      "provider": "google_news"
+    },
+    {
+     "title": "\"이러면 앞으로 누가 배구를 하겠나\" 현역도 입 열었다, '최고연봉자' 강소휘, 샐러리캡·FA 규정 개편한 KOVO '직격'[장충 현장]",
+     "source": "스포츠조선",
+     "published_at": "2026-12-23T00:03:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNGdYZDhONkNiUXBzUklLZmZyMW1lN1FSdjB0SGpFSFcwMGZzVFMwNnFqNnlwV2VBTktjYXN1bUpaWVItcGFRYkhidC1idEo5bWtrRXFRNWRROE13QmFhZnczMlRVT1huX0RnUzZEYlZFbHRCUm9SVFNsYlc2VFRyYQ?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-23T08:10:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 7,
    "keyword": "ionq",
-   "prev_rank": 3,
+   "prev_rank": 5,
    "rank_change": "▼2",
    "traffic": "100+",
-   "heat_score": 64,
+   "heat_score": 58,
    "news_count": 19,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -504,16 +692,16 @@
    "pub_at": "2026-12-23T08:00:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 8,
    "keyword": "보험",
-   "prev_rank": 4,
+   "prev_rank": 6,
    "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 76,
-   "news_count": 97,
-   "news_new_1h": 20,
+   "heat_score": 70,
+   "news_count": 98,
+   "news_new_1h": 21,
    "news_provider": "Google News",
-   "summary": "\"동물병원 50여 곳서 진료비 표준영수증…반려동물 보험 청구 간소화\" — 한국영농신문 등 97건이 함께 보도됐어요.",
+   "summary": "\"DB손해보험·코트라, 수출 중소기업 소송보험 보험료 지원\" — 코리아리포트 등 98건이 함께 보도됐어요.",
    "related_naver": [
     "보험종류",
     "저축성연금보험",
@@ -529,15 +717,15 @@
      "from": "news"
     },
     {
+     "label": "기술분쟁",
+     "from": "news"
+    },
+    {
      "label": "건강보험",
      "from": "news"
     },
     {
-     "label": "보험료",
-     "from": "news"
-    },
-    {
-     "label": "내년",
+     "label": "실손보험료",
      "from": "news"
     },
     {
@@ -559,6 +747,27 @@
    ],
    "articles": [
     {
+     "title": "DB손해보험·코트라, 수출 중소기업 소송보험 보험료 지원",
+     "source": "코리아리포트",
+     "published_at": "2026-12-23T09:47:17+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTSWl5RWZSeGVfTEpEajFLUGlvSk41RFpQMHRlQVRHSEQ3QV9SNUtENFczVzVkc2wzVUk3TUpmVFlzX3cxYVMyYW95SzJzc2hnTWI0Tld0VkFhdlhpcWZ3VGVCVktzYlVSeEtXRUVuU00?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "DB손해보험, 수출 중소기업 ‘기술분쟁 소송보험’ 지원",
+     "source": "뉴스웰",
+     "published_at": "2026-12-23T09:44:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wQ3pVMFBQQm1wS1NfN2FPVl9NOFRPR0hxX1pMMl9sX3dzM2U5QmNEVjZDLVlNRDExYThLUnVHcGNuQ3pvLXRDTURNaXV6dXM5MXV4ekJzelZIVGxINDRnZUMtZnZfQXBoWXR5RQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[보험家소식] NH농협생명·DB손보·카카오페이손보 등",
+     "source": "이지경제",
+     "published_at": "2026-12-23T09:40:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wLUVGS09veXd4OVdmZk1SY2VHT2Jfck9YTU9BUHc0X3lRSG0zdmwzVHJ3aHN4RVI3QlBNZTBydXVSLVBXZG1sVmlKdG00WlpydWhHSUtVWUNIYlBzZUZOckhmcUZ0d3ZFM01uQkdn?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "동물병원 50여 곳서 진료비 표준영수증…반려동물 보험 청구 간소화",
      "source": "한국영농신문",
      "published_at": "2026-12-23T09:33:03+09:00",
@@ -571,42 +780,115 @@
      "published_at": "2026-12-23T09:31:51+09:00",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90TW42cDdDeTh1MFliSWNnMGVNQTk2QTIyY2llOXdEUzBoWXJCeTJsV3A1VUFTNkdqMUdqTHRZdUpudE40LXRQWWYzbm1VRUxwR1M3UkFXTzRIaEhDX2NWRWo1UG5fOVg0ZFY4?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "DB손보, 코트라와 수출 중소기업 기술분쟁 소송보험 지원",
-     "source": "더팩트",
-     "published_at": "2026-12-23T09:25:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hajlPYWtDZ1pqU0xITGhpY2hRSmFGMWtxOUZkR3VXNlNyYjhkQVdGbWpiZW52T1htNDRTYUhOQ2hRSnhvbWtXcVF2ZXhsTzRjRG9ySnBMNTdnd9IBVEFVX3lxTFBUZHk1djNrMjA4WGRaQzkxTFlIZkNid21SVU45dnZBanlHTkE3Yzl1LXFScEJaSWxGMlhGNkh3N1RWcm9HT1dwN3Fsa0dCZlExZWNfdA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "악사손해보험, 보육 아동 지원 ‘크리스마스 온기 소원우체국’ 진행",
-     "source": "보험신보",
-     "published_at": "2026-12-23T09:20:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94c0JpMDBLOFc4NThjYVpCMFFFMlZFWlZSWGVYVEhqbU1ybFpESHZUY3EwNmI2S1BjYzhhYjlGa214Rm93UGcyZ01FUFNneE1kcGVoNnp2QTdBTVNkdEdHMHdsWGs1UndSNXlF?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“동료 보험설계사가 직접 가르친다”…인카금융서비스, 사내강사 지원자 4배 몰려",
-     "source": "디지털데일리",
-     "published_at": "2026-12-23T09:16:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YME9FLUdkR1JVWDV4WVkySDZpMndxWlc5ZzU1UmhvdEI5MDhSWVR6TGJRLUJtOVN1OW9ydzNxYUEtdFpNbWtxejVtUFJCZHVtZy1rVDNEMUxON2x1dGtmeUh3?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-23T07:40:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 9,
+   "keyword": "불",
+   "prev_rank": 8,
+   "rank_change": "▼1",
+   "traffic": "200+",
+   "heat_score": 53,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"제2경인고속도로 화물차 불, 야산 번져…32분 만에 진화\" — 뉴시스 등 12건이 함께 보도됐어요.",
+   "related_naver": [
+    "불꽃야구",
+    "불후의명곡",
+    "불 환율",
+    "불가리",
+    "불닭볶음면",
+    "불가리 목걸이",
+    "불스원샷",
+    "불국사"
+   ],
+   "related_topics": [
+    {
+     "label": "스틸타카",
+     "from": "news"
+    },
+    {
+     "label": "17년",
+     "from": "news"
+    },
+    {
+     "label": "사령탑",
+     "from": "news"
+    },
+    {
+     "label": "멜빈",
+     "from": "news"
+    },
+    {
+     "label": "붉은사막",
+     "from": "suggest"
+    },
+    {
+     "label": "붉은장미",
+     "from": "suggest"
+    },
+    {
+     "label": "불가리",
+     "from": "suggest"
+    },
+    {
+     "label": "불닭볶음면",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "제2경인고속도로 화물차 불, 야산 번져…32분 만에 진화",
+     "source": "뉴시스",
+     "published_at": "2026-12-22T20:47:00+09:00",
+     "url": "https://www.newsis.com/view/NISX20261223_0003920616",
+     "provider": "bing_news"
+    },
+    {
+     "title": "인천 옹진군 고등학교 강당서 불…전기적 요인 추정",
+     "source": "경기일보",
+     "published_at": "2026-12-22T20:32:00+09:00",
+     "url": "https://www.kyeonggi.com/article/20261223580032",
+     "provider": "bing_news"
+    },
+    {
+     "title": "제2경인고속도로 달리던 화물차서 불…야산 번져 32분만에 진화",
+     "source": "연합뉴스",
+     "published_at": "2026-12-22T20:30:00+09:00",
+     "url": "https://www.yna.co.kr/view/AKR20261223040700065",
+     "provider": "bing_news"
+    },
+    {
+     "title": "경남도, 홍콩·태국 공략해 70만 불 수출 길 텄다",
+     "source": "뉴스경남",
+     "published_at": "2026-12-22T19:39:00+09:00",
+     "url": "https://www.newsgn.com/news/articleView.html?idxno=593063",
+     "provider": "bing_news"
+    },
+    {
+     "title": "포항스틸러스, 39세 멜빈 불 감독 선임…‘스틸타카’ 재건 맡긴다",
+     "source": "경북일보",
+     "published_at": "2026-12-22T19:35:00+09:00",
+     "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095340",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-23T07:30:00+09:00"
+  },
+  {
+   "rank": 10,
    "keyword": "삼성sdi",
-   "prev_rank": 5,
-   "rank_change": "▼2",
+   "prev_rank": 7,
+   "rank_change": "▼3",
    "traffic": "500+",
-   "heat_score": 71,
-   "news_count": 36,
-   "news_new_1h": 7,
+   "heat_score": 62,
+   "news_count": 35,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"DB證 \"삼성SDI, 전기차 배터리 회복 지연…목표가 70만원으로 하향\"\" — 아주경제 등 36건이 함께 보도됐어요.",
+   "summary": "\"DB證 \"삼성SDI, 전기차 배터리 회복 지연…목표가 70만원으로 하향\"\" — 아주경제 등 35건이 함께 보도됐어요.",
    "related_naver": [
     "삼성sdi 주가",
     "삼성sdi 채용",
@@ -689,287 +971,6 @@
     }
    ],
    "pub_at": "2026-12-23T07:30:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "불",
-   "prev_rank": 6,
-   "rank_change": "▼2",
-   "traffic": "200+",
-   "heat_score": 70,
-   "news_count": 100,
-   "news_new_1h": 6,
-   "news_provider": "Google News",
-   "summary": "\"경북 고령 비닐하우스 불…농자재 등 소실\" — 뉴시스 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "불꽃야구",
-    "불후의명곡",
-    "불 환율",
-    "불가리",
-    "불닭볶음면",
-    "불가리 목걸이",
-    "불스원샷",
-    "불국사"
-   ],
-   "related_topics": [
-    {
-     "label": "대피",
-     "from": "news"
-    },
-    {
-     "label": "서울",
-     "from": "news"
-    },
-    {
-     "label": "1명",
-     "from": "news"
-    },
-    {
-     "label": "포항",
-     "from": "news"
-    },
-    {
-     "label": "붉은사막",
-     "from": "suggest"
-    },
-    {
-     "label": "붉은장미",
-     "from": "suggest"
-    },
-    {
-     "label": "불가리",
-     "from": "suggest"
-    },
-    {
-     "label": "불닭볶음면",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "경북 고령 비닐하우스 불…농자재 등 소실",
-     "source": "뉴시스",
-     "published_at": "2026-12-23T09:35:20+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsR3pXWXpsTDRYbXhxNlhIRU50enBCWUc5SXhKcEVaQWdNYnZPZ2lqelhnbXp4MGkxdzJSLWN4X1NnN1lNR29HMnFwdUc2VHlCWFVJWnBtQjVUMDJ6eGY5Vw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "인천 옹진군 고등학교 강당서 불…전기적 요인 추정",
-     "source": "경기일보",
-     "published_at": "2026-12-23T09:32:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LNnl1VGtxYkM0U2R0eUw5YWk5TVV1Zm42aTl5a2UtV05iUS1qdHk5OUp2NkQ2c3VUbGlUazBmODJWT3RobkY3SEFVclV3UVcxaGRUZGFnVkJqM2M?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "제2경인고속도로 달리던 화물차서 불…야산 번져 32분만에 진화",
-     "source": "연합뉴스",
-     "published_at": "2026-12-23T09:29:43+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TMWFzZ1NidGpHX1ZzeUxwUHRMZ25SakhTaDVpNk51Z0lKeU9uQ2drRlllR1BPa29TWkFrMU5USGU3NEh3Z3NINHFzaVFtUVhwU1hFRUZQTzB3MXfSAWBBVV95cUxNM3V2TjE3dnphRVhCaVFxRGhkbWNKUUV5TTE0RjZrWlVtSDU0MUpOOE45WkJJTlpVQnEtYjhNTU5pYnIzVXdWTmYzRF9FUE52QmNNc2xHZDZrT1ExcVlWMmc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "새벽, 서울 성동구 아파트서 불…주민 70여명 대피, 8명 병원 이송",
-     "source": "문화일보",
-     "published_at": "2026-12-23T09:26:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1lcnVxdjVkX3FoZGZPeU1tY2x3UThHV3h2UmdsandQNm1Od0VMbkl1VS1IWVZJeGRvc0N5NHZHbjNKOEZtUC1BR0V3Z3ZCNlVW?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "태안 해상 좌대 낚시터서 불…1시간여만에 꺼져",
-     "source": "연합뉴스",
-     "published_at": "2026-12-23T09:04:24+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BVXBqd0p5Q0hOc3NqbEt6NkxBM1pWNGEtVjBvUTZ4cXBGVEhNRFdpOWxtWHFJQkVmOXpJRVdYdzE3Y2lxWFlFOEZHRkhIUVgxU3hPanI5RFhnRTjSAWBBVV95cUxQUGdpUmJlUENRWGUwQ3J6SVVZbzl1RGlnZUVscTA5ZFAyeHNRN3phZWgxeFZscjRyRXJuSWNfelFOTkZuWUNlMzcyMC1IalBpN08taml6MmJTdkl1X01SRm4?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-23T07:30:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "nvda",
-   "prev_rank": 7,
-   "rank_change": "▼2",
-   "traffic": "200+",
-   "heat_score": 62,
-   "news_count": 49,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"[서학개미 레이더] 엔비디아 주가 4.6% 털렸다…비트코인은 8.5% 급등\" — 코인리더스 등 49건이 함께 보도됐어요.",
-   "related_naver": [
-    "nvda 주가",
-    "nvda 토스",
-    "nvdausdt",
-    "NVDA무슨뜻",
-    "nvda 2배",
-    "nvda 종토방",
-    "nvda 토스 증권",
-    "nvda stock"
-   ],
-   "related_topics": [
-    {
-     "label": "엔비디아",
-     "from": "news"
-    },
-    {
-     "label": "GraniteShares",
-     "from": "news"
-    },
-    {
-     "label": "Daily",
-     "from": "news"
-    },
-    {
-     "label": "ETF",
-     "from": "news"
-    },
-    {
-     "label": "nvda stock",
-     "from": "suggest"
-    },
-    {
-     "label": "nvda 주가",
-     "from": "suggest"
-    },
-    {
-     "label": "nvda stock price",
-     "from": "suggest"
-    },
-    {
-     "label": "nvdausdt",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "[서학개미 레이더] 엔비디아 주가 4.6% 털렸다…비트코인은 8.5% 급등",
-     "source": "코인리더스",
-     "published_at": "2026-12-23T08:16:43+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE13clp1QlFRczZIRm80Z01MSXdTQXN6SmNERldPSEJoMmlWS3dwTk5hUnZyWGNCMlFQV3VVdXNlb1ZMQmZrdW1KSUFB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "신용등급 강등된 NVDA, 사면초가 트럼프 [12/23 G모닝]｜Global Money Club",
-     "source": "중앙일보",
-     "published_at": "2026-12-23T08:02:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kZ04yRHBEb2tuU1dQMXIyVHRqVHZZV2FzUDl0UE9mUnZrMXppSGhhaGFxUzk4SzlTMmpkZ2NyWE5oTUFjNGxPUllGS0RYUG1UdDJGWHNhWVduakU?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[오늘장특징주]엔비디아, 나이키, 길리어드 사이언스",
-     "source": "이데일리",
-     "published_at": "2026-12-23T07:11:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOY0RRcklsR3R1VVYzMWFHVEhaSTIxWDJaT3NXMl9LZVlHR0lRT2trYzJFY2ZIMEdNbl83eWNrSTJ2dUxZZmNhaDhMYXdfeTZsQWZweXVtMk9oMTVsZGhVcHBiVUxYRXRGT1JJVGltX2JjOW1iNERJRWQ4bmVVbTVtZA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[美특징주]이란산 드론서 엔비디아 칩 발견…하락했던 주가는 시간외서↑",
-     "source": "이데일리",
-     "published_at": "2026-12-23T06:59:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVmYzQjFENVZxZlpQc0hUdkVwTzFGazdLSEd1OGtGRWRkVkNBdTltcVd0VU8xWU05WGFWaHZpdUZvVENJRXdSTHdfckVPcG1PNXJNeFJENTVhVEhDNFg0U29XZDkxZTJpUGdhY1NFQTZkQ2Q5XzlOVFRSQ19CNk1Mdw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[美특징주]제프 킬버그 “엔비디아 주가 급락, 매력적 매수 기회”",
-     "source": "이데일리",
-     "published_at": "2026-12-23T05:31:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMnhEMm5UT1VLWWR4X3BRSTU5cWZfS3NSbV9EV2c1RVdmVmZ3dVByRmwyOXNUUTZVXzEtdHAyS0p4cXBiSnc5OHRPZ1BjdV9KbmpGdnZnYXE5bE5kMHNfdC1MWGZFanpFYjZyeVllRlFEWXBUMF9YR08tWVF6LXNzWg?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-23T07:20:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "환태평양 조산대",
-   "prev_rank": 8,
-   "rank_change": "▼2",
-   "traffic": "1000+",
-   "heat_score": 55,
-   "news_count": 5,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"일본·인도네시아·미국에서 동시에 지진... 불의 고리 대지진 예고일까\" — 조선일보 등 5건이 함께 보도됐어요.",
-   "related_naver": [
-    "환태평양 조산대 뜻",
-    "환태평양 조산대 대만",
-    "환태평양 조산대 영어로",
-    "환태평양 조산대 미국",
-    "환태평양 조산대 국가",
-    "환태평양 조산대 위치",
-    "환태평양 조산대 불의고리"
-   ],
-   "related_topics": [
-    {
-     "label": "불의",
-     "from": "news"
-    },
-    {
-     "label": "고리",
-     "from": "news"
-    },
-    {
-     "label": "지진",
-     "from": "news"
-    },
-    {
-     "label": "강진",
-     "from": "news"
-    },
-    {
-     "label": "환태평양 조산대 뜻",
-     "from": "suggest"
-    },
-    {
-     "label": "환태평양 조산대 알프스 히말라야 조산대",
-     "from": "suggest"
-    },
-    {
-     "label": "환태평양 조산대 위치",
-     "from": "suggest"
-    },
-    {
-     "label": "환태평양 조산대 범위",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "일본·인도네시아·미국에서 동시에 지진... 불의 고리 대지진 예고일까",
-     "source": "조선일보",
-     "published_at": "2026-12-22T17:51:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOE9rbnJYVVZpRnV3QW91WnZKTE93Y3RkbFVlNEdfNnJVODNwandaNzZMVVI0VzFkVTRqci1HcU8xS3U5VXNJblNzVXJDZDY2MHVORHBGWmJBb2VhcTR4Y1l2aURxTHRUdEZ0T01nZE13QkdxcWQ1b0s4akRnN0s4c2p2c2taT0d2WVRBZlg4TlNmRjh3ejFIQ1BoSk12eWgt?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "홋카이도 7.4 강진 5분 전 美에서도… ‘불의 고리’ 주목받는 이유",
-     "source": "재경일보",
-     "published_at": "2026-12-21T10:06:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBScHcyVjU4M0xwVWk5T1dkY1BCUC1qN2d3WkdTV0swaEFOaXB6VXlCZElJZllqTFNxWlJkblN6UW9DM1lUUDczVEhuUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘불의 고리’서 잇따라 지진... 대재앙의 전조인가",
-     "source": "조선일보",
-     "published_at": "2026-12-20T15:25:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONUdxWUlYM014Yy01VnNneWlkdDlFOFA1Y2dVRGR4NjBzX0lxeUxEVU9VM3FsUnVJSTYwbGI0NmJtX2N0YjVJUURBSmt6eXZHRVZXS3o3N09yX1B5QTdrc0psLUtKMjhmMF9YOFg2OVF4elVZa0lYd0gwUTU0NDhhMDJsaVUwTjllMGs1cXpFNDc4MUtQdlFDYXRIdlMtQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘불의 고리’ 불붙나…에콰도르 7.8 강진, 최소 28명 사망",
-     "source": "JTBC",
-     "published_at": "2026-12-19T23:24:20+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhd2Z2dUxaeTB0NFBHRjhDOFZTR2txNkhZTy02cFFDUzNOM1Z5aGxQR2lCWjhaRkU4NnVaQmN1clNsWEVIR3lfekxYelRxOVMzcDZIQw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "환태평양 조산대 화산 75% 집중, 대도시 아래 숨겨진 분화 위험",
-     "source": "팸타임스 FAM Times",
-     "published_at": "2026-12-19T08:34:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zUUpySDVLUXZxemtjM2p5MVVwRVBFWTY3ZTl0TXJDWVFDdGJxNE1lVWtpRDdRcXpIZ3paUmxkZ2VyaGZMWHRLZkxuY1pycERnUFlmNWVBcnhZSTg0Yms4Rm9sS2FnbmVVeUpYWk53?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-23T07:10:00+09:00"
   }
  ],
  "daily": [
@@ -1150,5 +1151,5 @@
   "news_count": 34,
   "at": "2026-12-22T23:55:25+09:00"
  },
- "daily_runs": 41
+ "daily_runs": 42
 }
