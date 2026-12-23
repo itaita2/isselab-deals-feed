@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-24",
- "updated_at": "2026-12-24T07:55:23+09:00",
- "updated_at_unix": 1798066523,
+ "updated_at": "2026-12-24T08:10:25+09:00",
+ "updated_at_unix": 1798067425,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 9,
-   "total": 760,
+   "total": 732,
    "http": 200
   },
   "bing_news_rss": {
@@ -31,22 +31,116 @@
    "total": 12,
    "http": 200
   },
-  "news_provider_last": "google_news",
+  "news_provider_last": "bing_news",
   "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-24T07:55:23+09:00"
+  "fetched_at": "2026-12-24T08:10:25+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "전환사채",
+   "keyword": "nvda",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "100+",
-   "heat_score": 80,
-   "news_count": 82,
-   "news_new_1h": 1,
+   "traffic": "200+",
+   "heat_score": 81,
+   "news_count": 53,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"12월 24일 개장 전 주요 공시\" — 서울파이낸스 등 82건이 함께 보도됐어요.",
+   "summary": "\"엔비디아(NVDA.O) 칩, 이란 드론에 탑재...美 수출규제 구멍\" — 알파경제 등 53건이 함께 보도됐어요.",
+   "related_naver": [
+    "nvda 주가",
+    "nvdausdt",
+    "nvda 토스",
+    "NVDA무슨뜻",
+    "nvda 종토방",
+    "nvda 2배",
+    "nvda 토스 증권",
+    "nvda 주가 전망"
+   ],
+   "related_topics": [
+    {
+     "label": "엔비디아",
+     "from": "news"
+    },
+    {
+     "label": "주가",
+     "from": "news"
+    },
+    {
+     "label": "서학개미",
+     "from": "news"
+    },
+    {
+     "label": "레이더",
+     "from": "news"
+    },
+    {
+     "label": "nvda stock",
+     "from": "suggest"
+    },
+    {
+     "label": "nvda 주가",
+     "from": "suggest"
+    },
+    {
+     "label": "nvda stock price",
+     "from": "suggest"
+    },
+    {
+     "label": "nvda per",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "엔비디아(NVDA.O) 칩, 이란 드론에 탑재...美 수출규제 구멍",
+     "source": "알파경제",
+     "published_at": "2026-12-24T07:42:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVMks2NEJiWXlnQVVEQVZwTnpjZEVHc21SRFZvZzVEd2w1dmF0cU83cDF0V0Y4RElhcVBHcDVRMzFDVWlaOTF5WWVOc3l1cGxuUmpKZE55WGM1X2M5UU1DMTRnc1lBUDB0NEN0RU1R?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "엔비디아, 테슬라, 디즈니",
+     "source": "마켓인",
+     "published_at": "2026-12-24T07:40:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xV1pxVEhrTnNWS095ZXd2Vlp5dDBsOTlaS3BBZ1VvV2ZPbmtuODl3dGhxQk9kR0ItX2JoYWlxZmNGemEzSFhkOVJ0SmNwOXZUbDJVVFd5eEE0eTVSWktDVWZsdWE2T3JkcXg4elhxWmFTTGM?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[美특징주]엔비디아, 수출 규제 우려 딛고 반등에 성공…월가 신뢰+스페이스X 효과",
+     "source": "이데일리",
+     "published_at": "2026-12-24T07:26:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFFMTndJN0xMYlBjR2tsSHdROUFxZ2x3RG1GMDcyNmx0Wm9OUlJkcG45ck1nN2l2Z29rOC04Z1RRWXBIM1Z6c0xHLV9fMHJDU0F2UndCQWdCS3NzeG5STzlMWEtlSFozM1JkaTFRdWlnU0h5V1pycUdtWGFOUm5oag?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[시세] 엔비디아 4.3%·AMD 2.5% 상승 마감",
+     "source": "코인리더스",
+     "published_at": "2026-12-24T06:31:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE83c0lPWFVUN0VlcHlKUTBCQjBmeVdVMF8xVU1OanVpS0pYZ3hVbkFjV0hrbXJPSDVfeV91bXFkRXFnN3VyZGdGRi13?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[오후장특징주]엔비디아, 앤스로픽, 코어위브",
+     "source": "이데일리",
+     "published_at": "2026-12-24T05:57:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR2JBTzNwV1AzZUNBS0lMVm9kRzJ1ak1QNjBnTjNpeHVBTlQtOWQ0UXpqSnZiUE9VLW1ydGlyQXhjOVVVQnV3b2lUb3lPTlpfR0c0T0MzbWZLV3BpWS1PbV9FcEJWMncwUlVCLUlTVXEzNi12VHJzdEFJUTNWejNpeg?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-24T07:00:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "전환사채",
+   "prev_rank": 1,
+   "rank_change": "▼1",
+   "traffic": "200+",
+   "heat_score": 81,
+   "news_count": 84,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"12월 24일 개장 전 주요 공시\" — 서울파이낸스 등 84건이 함께 보도됐어요.",
    "related_naver": [
     "전환사채권 뜻",
     "전환사채권",
@@ -79,15 +173,15 @@
      "from": "suggest"
     },
     {
+     "label": "전환사채란",
+     "from": "suggest"
+    },
+    {
      "label": "전환사채 발행 이유",
      "from": "suggest"
     },
     {
      "label": "전환사채 호재 악재",
-     "from": "suggest"
-    },
-    {
-     "label": "전환사채 회계처리",
      "from": "suggest"
     }
    ],
@@ -131,16 +225,16 @@
    "pub_at": "2026-12-24T06:50:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "신인감독 김연경 2",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "▼1",
    "traffic": "5000+",
-   "heat_score": 94,
-   "news_count": 63,
-   "news_new_1h": 2,
+   "heat_score": 91,
+   "news_count": 66,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"신인감독 김연경2 팝업스토어, 부산 센텀시티서 열린다\" — 재경일보 등 63건이 함께 보도됐어요.",
+   "summary": "\"신세계백화점, 부산 센텀시티에 '신인감독 김연경2' 팝업스토어 오픈\" — 베타뉴스 등 66건이 함께 보도됐어요.",
    "related_naver": [
     "신인감독 김연경2",
     "신인감독 김연경2 나무위키",
@@ -187,6 +281,13 @@
    ],
    "articles": [
     {
+     "title": "신세계백화점, 부산 센텀시티에 '신인감독 김연경2' 팝업스토어 오픈",
+     "source": "베타뉴스",
+     "published_at": "2026-12-24T08:05:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yTWxXR2hnLVB5eEFROGdQYmRhOGtPb0FVX3J2SGo5eVlJYUpTTHByQjEyQmV1US11ZkwtSEdGN3I3S2lTVWhWUVVfNG9qUDBmMnpuOVYxVTYwWExzNFZlVmtSN3o?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "신인감독 김연경2 팝업스토어, 부산 센텀시티서 열린다",
      "source": "재경일보",
      "published_at": "2026-12-24T07:48:00+09:00",
@@ -213,28 +314,21 @@
      "published_at": "2026-12-24T06:01:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4OGFSdXFNc3lkTms0NEtMb2psUEFBaXhyODhQalJ0NU1qOHlINTB4ZUlsLWUxZW00LWRvWnV4VVZZcWZiSGlVNzJZajRPNDlaNWQ0OVJPT3Radw?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "신세계百 센텀시티서 '신인감독 김연경2' 팝업…라커룸 재현",
-     "source": "연합뉴스",
-     "published_at": "2026-12-24T06:00:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vck0wMDVPRkowdlJMR1A0c2J2T2c5UEVhR0dTUGZEVTdFZnJ3U2V2WkVlLTIyZm5XSHZ1WlBlYzAtcHd6STlOc0gzWm10VG9MNzJ0MFo1S2R1WEnSAWBBVV95cUxPWFdrdFFjR1ZlOHl0UXpoTTQzT2U5R21iSFZYbnBJOThBR3k1UzI5YTZsZFJySUZFakI3c3RWZFplVndMRWFNdy1WTHFoVUt1OFVKU0xWcWV3SENDUl9NeGs?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T06:40:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "현대카드",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 77,
-   "news_count": 79,
+   "heat_score": 75,
+   "news_count": 81,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"[단독] 고작 ‘F12’에 뚫린 현대카드…‘암호화’ 계좌번호도 풀렸다\" — KBS 뉴스 등 79건이 함께 보도됐어요.",
+   "summary": "\"[단독] 고작 ‘F12’에 뚫린 현대카드…‘암호화’ 계좌번호도 풀렸다\" — KBS 뉴스 등 81건이 함께 보도됐어요.",
    "related_naver": [
     "현대카드 고객센터",
     "현대카드 m포인트몰",
@@ -319,16 +413,16 @@
    "pub_at": "2026-12-24T06:40:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "청년",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 4,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 73,
+   "heat_score": 70,
    "news_count": 100,
-   "news_new_1h": 2,
+   "news_new_1h": 5,
    "news_provider": "Google News",
-   "summary": "\"안양시 청년활동가 한 해 활동 성과 공유\" — 경기헤럴드 등 100건이 함께 보도됐어요.",
+   "summary": "\"“여기선 살 만하다” 청년이 선택한 9개 도시\" — 더나은미래 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "청년미래적금",
     "청년다방",
@@ -375,6 +469,20 @@
    ],
    "articles": [
     {
+     "title": "“여기선 살 만하다” 청년이 선택한 9개 도시",
+     "source": "더나은미래",
+     "published_at": "2026-12-24T08:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jVVdsYlpUbmNqR0U5eGtJYWYtTkt4NmxxV25Tb3p3Mmsta0tieXk5STBKeDEtZTE2YzlrVzJGMU9ncmlZeUZzWFhzOXRqZE1UYlE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘천원의 아침밥’, 청년정책 어워즈 최우수상 수상",
+     "source": "한국식품의약신문",
+     "published_at": "2026-12-24T07:52:30+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmLTJ4WVFybjB4a0ZreFgwbUI1aXB0X1ZncXNlNnZydEhRazdjMTRCZW9tYWdjTk01LTdBbG8wNGNiZkZUQ09GMDRnM0ttQWFqS3NBdlpSeTNRU085MFVjaUtra21NMGM?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "안양시 청년활동가 한 해 활동 성과 공유",
      "source": "경기헤럴드",
      "published_at": "2026-12-24T07:48:08+09:00",
@@ -389,40 +497,26 @@
      "provider": "google_news"
     },
     {
-     "title": "M3시스템즈, 70억 규모 음성군 모듈러 ‘청년농촌보금자리’ 커뮤니티센터 수주",
-     "source": "대한경제",
-     "published_at": "2026-12-24T06:00:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wOUpiVHNTVkZ3T3pkV2R1NHlUZnIxTFVDN2tjckdQZVh5RTlFdFBGM3VDVkZ6Sk9BMEJzdTNMWm1SOExROHBfVHd0ZjZOanZnZmotOGN5N2xaTW8tbG5SUEVzMzE2MW9WTFJSd3h3Q1dINDZl?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[사설] 내년 선택적 모병제, 청년 고용 확대 마중물 되길",
-     "source": "이데일리",
-     "published_at": "2026-12-24T05:00:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMHdQNXBrREw1ZXFIbm1CMXFoZnhRbFk3bjFGNVJwaVUyMklPelB3NzZqeUg2aVpVMzJReEx0eXdGM3Vsd3hsWHhPTU9NaUJDTk5CY2g2MnVHdHZaa2hEajlZZV9Kb3pHekJwRVBtOVlzWWE0ZjBiSHRhYlJoLUpncA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“청년과 소통”외치며 탄핵철회 선그은 與…내부선 두려움 떤다",
-     "source": "중앙일보",
-     "published_at": "2026-12-24T05:00:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMYXE4emRIaGdBSkZYUkRPdy04aUN2WEhzbnEwMG1CQWhPSHJpZ1h1ZTl4OVp4b0NMemNrbUZSQzhxd1FncDMxMlN0Qy1DalRzdWFlVjh3?oc=5",
+     "title": "경기북부 자치경찰 청년 서포터즈 제5기 수료…3명 경찰관 꿈 이뤄",
+     "source": "뉴스파이어",
+     "published_at": "2026-12-24T07:12:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RNlpycTZJUEk2VHVJZ3VVRlJQdHNoZFdjeGVOQllpc0Y1bUlOalVfRGo1TFRHbUEwUGJHckR0RUFqYXd4eFY4TEFoZ0YzTjVUX0VPcWU3TW1iN2ktYUJZcmRHVGNHSjN4dlh0Z280VQ?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T06:40:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "전기 자동차",
-   "prev_rank": 1,
-   "rank_change": "▼4",
+   "prev_rank": 5,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 69,
-   "news_count": 57,
-   "news_new_1h": 1,
+   "heat_score": 66,
+   "news_count": 58,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"中 BYD, EU서 현대차 이어 기아도 제쳤다…내년엔 관세장벽도 무력화\" — 뉴스1 등 57건이 함께 보도됐어요.",
+   "summary": "\"2027년 '신차 라인업', 렉스턴 PHEV부터 BMW i3까지 5\" — 에스콰이어 코리아 등 58건이 함께 보도됐어요.",
    "related_naver": [
     "전기 자동차 배터리 종류",
     "전기 자동차단 해제 방법",
@@ -439,15 +533,15 @@
      "from": "news"
     },
     {
-     "label": "현대차",
-     "from": "news"
-    },
-    {
      "label": "지원",
      "from": "news"
     },
     {
      "label": "전기자동차",
+     "from": "news"
+    },
+    {
+     "label": "현대차",
      "from": "news"
     },
     {
@@ -469,6 +563,20 @@
    ],
    "articles": [
     {
+     "title": "2027년 '신차 라인업', 렉스턴 PHEV부터 BMW i3까지 5",
+     "source": "에스콰이어 코리아",
+     "published_at": "2026-12-24T08:00:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95RUVlbTlmZzZBd09OQU83TjRHYzdXTVJpUkcyYnpSRUR1TlpYNW5KRENvcnd3aHAyRElabk1yR2VYQVV5MkU2emk5TDNyLUtyWF9pX240ZFNRZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "독일차 출고 지연에 유럽 전기차 판도 흔들…현대차·기아 납기 경쟁 부상",
+     "source": "글로벌이코노믹",
+     "published_at": "2026-12-24T07:46:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMnNUNVFUejVUTWdYcG1zZFJsZ3VtOFRQZE8xNlQyS2NEbV9xa0VEN3BpeDIyenRpX2JlTWRPOGRNZ3pnM2R0RERBSi1oeWdjMXVPUUdBSzhBOWpQYmlBbkFQWHhReTRDSWZUUTc2NXVWOFdQLW85ZWxiejhvSXdvNkJ3?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "中 BYD, EU서 현대차 이어 기아도 제쳤다…내년엔 관세장벽도 무력화",
      "source": "뉴스1",
      "published_at": "2026-12-24T07:30:00+09:00",
@@ -488,35 +596,21 @@
      "published_at": "2026-12-24T03:25:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1amhBcFFHd01KVEEwYnBGeDR1SVJSRXd5TXJiVWx6Y3FNSmg2VFJvcUxrS3NSVV9reERKUHdLbnplODdmMUNxSHJIRXhZWVhrVmJGTURWLWJxaUYwZmlMcElmcUxidFVjM2NiYtIBckFVX3lxTE9BMnlJVlR6aENMZVZpY3pOcFpWcnJ6N0hRdV92cWNudTlsNGVvZGpGQUJPeHdQM04yQTYxSnZseGtvcEZPQjgybGxjZU5MMHA4QzRSbXdzbDdwWGNUeFFfU3NSUndCOW9pZGZoZDloaDdrUQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "볼보자동차코리아, EX90·ES90까지..수입 전기차 시장 3위로 도약",
-     "source": "탑라이더",
-     "published_at": "2026-12-24T01:15:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLcmZRS0taMXo2SC1RZDhacjNzT2dMQ01xdDBQMHRKeXVRYU5hZEhDRm1VNEF3bUZfb2MtRXJhS0RyZHZvVkV6RURCajRwX0hpNUJBY3Z3TnF1Q0pZelY5elZCeE0?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[영상] 4천만 원대 대형 PHEV SUV, 진짜 가성비는?",
-     "source": "다나와 자동차",
-     "published_at": "2026-12-24T01:00:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TSzVVaUpOVWVjcjRLVnJHSV83aVNrRmJHd21ObTB3NndPVTI1R3llTndUSTJzbmNZY2FZbFBqa3JWVHdiZHJ1bGRCMno?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T06:30:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "수익률",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 6,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 67,
+   "heat_score": 64,
    "news_count": 100,
    "news_new_1h": 4,
    "news_provider": "Google News",
-   "summary": "\"“삼전은 똑같이 샀는데”…수익률 높은 개미들, 뭘 더 담았나\" — 이데일리 등 100건이 함께 보도됐어요.",
+   "summary": "\"교사·군인·경찰 노후 자금 굴리는 공제회도 지방행… 수익률 하락 우려\" — 조선일보 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "수익률 계산기",
     "국채수익률",
@@ -563,6 +657,20 @@
    ],
    "articles": [
     {
+     "title": "교사·군인·경찰 노후 자금 굴리는 공제회도 지방행… 수익률 하락 우려",
+     "source": "조선일보",
+     "published_at": "2026-12-24T08:03:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM2dXOFR3b2tNM3IzTUItNlpNSHdpZEpuN3FaUmJUSUlnMExEWjVTQUJfcW1uaXdaTjJldW9HdkVGbnlKRTZNRV84RnpDR1czSmZwdy1TLW1xQjJhbEw4SHU4NUkyeUFLTE5RcmlnWjFwSjFWNlc5MmVnTGl2SzduZW54UE9OVWNiOXpUOVlB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“삼전은 똑같이 샀는데”…수익률 높은 개미들, 뭘 더 담았나",
+     "source": "마켓인",
+     "published_at": "2026-12-24T07:45:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BOHlucTVhb2lxZDVXU2czZVNmOHI0dlltTlZPSGNDTFV2Q05zUy1RZmxKOHFrbXhpenlPV1BUbE91TGJKdnZjYnR2aFllQmJUMDFTck5lMkhtWW12REEyY05xc3o4ZW84X2IwR0JYYVhDSjg?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "“삼전은 똑같이 샀는데”…수익률 높은 개미들, 뭘 더 담았나",
      "source": "이데일리",
      "published_at": "2026-12-24T07:45:14+09:00",
@@ -582,35 +690,21 @@
      "published_at": "2026-12-24T07:01:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPNGhNdy1fc0c0Vnp5MWlXYW1iSkdqNk1HdkkwSzFiT2dKZjA4VmxtWjA4VjM0YWhhOXozWk5NWU9pYm84NDlON0g0UmVDMjYzNC1rX2V1ekdJQ2lwd0F2TVMyMjFQNkFYTTU4NXFRTkxZMHVIUDRuVGtabjNsVlVxLVJFQmV0ZERwZFF2b3RMby0xMUFudlk1czdBVnB3WmhkNzJieldRRGd2aWl1YVRjaU5TbzRiNVRIVHFsUXc4T01iRmZocmN2OWNScjY3eUJiZlhCS25NWElmRW52MkJnZF9yTmg3UGd5YjFlRXJKUUl3VUxBcEdWQ0ZiUkxkUVhNUWc?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "[주간 파이낸셜] 내 돈은 제자리에 놓여 있는가",
-     "source": "대전일보",
-     "published_at": "2026-12-24T07:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6Y3Rka0dwU1JVSGpsVzk2NjQ1cFVKd0lSRjBtQ3VKVEtDSFRKQkVOdFVRYlV0UFY1NEZwZkRYNWJ6Y1JyUkdYdGNqUVdxS2xaYlVqVlFST0FZeWRhc0Zrc3QwQmh0UFZlQlNHUWdTRdIBc0FVX3lxTE1NZGtDNl96T2pDR0VsQnhjVzV0dDlZOEpaOWtKU3BCWkR2TWdsSjJRRUhZcWJSVm5KNlVzMkxJZFFTWTJVZTVGNmUzVGlaRVlSWnVwTld2WlZsaDRhOC1UdW83TmJvYlM0SnJ6amRnanNLTGM?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“그냥 단타나 칠 껄” 후회하는 개미들…‘사팔사팔’ 수익은 더 엉망",
-     "source": "매일경제 마켓",
-     "published_at": "2026-12-24T06:14:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mNWlETk5vU0dLT1NFQWNNazNRZV85ZVJaRGhDSnFtajdsMTBRcEV5Z0RYM1ZwSTBrNm5iMlRScmNBanRLQ2ROR1dfMU9LOGplM1E?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T06:30:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "택시",
-   "prev_rank": 2,
-   "rank_change": "▼5",
-   "traffic": "1000+",
-   "heat_score": 74,
-   "news_count": 99,
+   "prev_rank": 7,
+   "rank_change": "▼1",
+   "traffic": "2000+",
+   "heat_score": 75,
+   "news_count": 98,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"증평군, 시골마을 행복택시 확대 농촌 주민 이동권 강화\" — 메가충청뉴스 등 99건이 함께 보도됐어요.",
+   "summary": "\"증평군, 시골마을 행복택시 확대 농촌 주민 이동권 강화\" — 메가충청뉴스 등 98건이 함께 보도됐어요.",
    "related_naver": [
     "택시 기본요금",
     "택시 할증시간",
@@ -695,16 +789,16 @@
    "pub_at": "2026-12-24T06:10:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "인천광역시",
-   "prev_rank": 3,
-   "rank_change": "▼5",
+   "prev_rank": 8,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 63,
-   "news_count": 91,
-   "news_new_1h": 0,
+   "heat_score": 60,
+   "news_count": 92,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"[프로필] 남창신 신한은행 부행장…인천기관본부장 출신\" — 자본시장뉴스 등 91건이 함께 보도됐어요.",
+   "summary": "\"인천시 '외로움' 1년의 기적\" — m.ctnews.kr 등 92건이 함께 보도됐어요.",
    "related_naver": [
     "인천광역시교육청",
     "인천광역시청",
@@ -725,11 +819,11 @@
      "from": "news"
     },
     {
-     "label": "읽걷쓰AI",
+     "label": "인천시",
      "from": "news"
     },
     {
-     "label": "인천시",
+     "label": "읽걷쓰AI",
      "from": "news"
     },
     {
@@ -750,6 +844,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "인천시 '외로움' 1년의 기적",
+     "source": "m.ctnews.kr",
+     "published_at": "2026-12-24T07:53:25+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0tb05fM2ptWTFpekdydzBhVDBQTk1LUlltRm9GdkFuVVNzYXF3RHFraG5kbVZuZkpqaWE2c0hwMEhiR3ZoV3czMXdjWi1nS19x?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "[프로필] 남창신 신한은행 부행장…인천기관본부장 출신",
      "source": "자본시장뉴스",
@@ -777,24 +878,17 @@
      "published_at": "2026-12-24T02:21:53+09:00",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qY2lhc1dUMl81ekhGRjJqd0lnaXZETHR1V2t1R2V3a2dUSmdLelQtMmZsMVc4d3hjVlVMMUI1dFFTM2RRMTg2eFMyNGRra0tIQnNyczk5MWhYQXpwTndmQ2pVU1lXbFVjeGc?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "[집중진단] 인천은 대한민국의 관문 아닌가…항공기관 지방이전, 국가 항공산업 경쟁력은 안중에 없나",
-     "source": "영종뉴스",
-     "published_at": "2026-12-24T01:14:31+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53VjhHY3hlcEVVUzdQOU9BWlhMdUFVS1NEQTdXUFNZX0NTY0xGUl9XelNCWlprZk1HYVZKTEFFdWVOeDlOdlVrVjNtTURyblB4VXhiZXhmVXprbXlSNmV6V1lmQVZCdVZyblc4Yw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T06:00:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "al-ahli saudi đấu với al-nassr",
-   "prev_rank": 4,
-   "rank_change": "▼5",
+   "prev_rank": 9,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 44,
+   "heat_score": 41,
    "news_count": 12,
    "news_new_1h": 0,
    "news_provider": "Bing News",
@@ -861,93 +955,6 @@
      "published_at": "2026-12-23T17:55:00+09:00",
      "url": "https://www.starnewskorea.com/vi/sports/2026/12/24/2026122405575791898",
      "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-24T06:00:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "목적 기반 모빌리티",
-   "prev_rank": 5,
-   "rank_change": "▼5",
-   "traffic": "100+",
-   "heat_score": 54,
-   "news_count": 89,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"기아, 화성공장에 PBV 20만대 생산체제…다차종 유연생산\" — 매일경제 마켓 등 89건이 함께 보도됐어요.",
-   "related_naver": [
-    "목적기반모빌리티"
-   ],
-   "related_topics": [
-    {
-     "label": "기아",
-     "from": "news"
-    },
-    {
-     "label": "PV5",
-     "from": "news"
-    },
-    {
-     "label": "PBV",
-     "from": "news"
-    },
-    {
-     "label": "누적",
-     "from": "news"
-    },
-    {
-     "label": "목적 기반 모빌리티 pbv",
-     "from": "suggest"
-    },
-    {
-     "label": "목적 기반 모빌리티 그룹",
-     "from": "suggest"
-    },
-    {
-     "label": "목적 기반 모빌리티 예시",
-     "from": "suggest"
-    },
-    {
-     "label": "기아 목적 기반 모빌리티",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "기아, 화성공장에 PBV 20만대 생산체제…다차종 유연생산",
-     "source": "매일경제 마켓",
-     "published_at": "2026-12-24T05:04:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfNm1SY1ItWGJLeExueFNMaF9EeWhDZXRDRWVWblZPZmVCZ1pqSHBwMkxMZTg2V0FJbktuS2EwcWwtSzBmbi1FZG5tNDdBWWk5aUE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "기아 적재공간 키운 'PV5 카고 하이루프' 모델 출시…4790만원",
-     "source": "머니투데이",
-     "published_at": "2026-12-23T23:55:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaQm9mZnRsdFFuM2ZleEI4a1ppQmZpQlVJLVZESjB6bkdIVFNTME5INFhKbjZLV1E0Q2I1NjZFc0NTRnBMb1ZMUmxxYTFRWkR3Nl8tWnVKc2o5d21Xb1Fzako2YWptTjlTNEdkdNIBckFVX3lxTE5UZTMzaFdjTXlpbXNjTm5LMUFQdDRuNlBLLUlNTUw3bDFJWnBwamlIazNac0dEdzlVUVJiaVBwZGtTQmN0THZSdnRCSHA1cXdCSVhVNm1IeEl0WFM3cE9GMURheDVwS01BSE94ZHIyOVRrZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "기아, '제2회 목적 기반 모빌리티(PBV) 아이디어 공모전' 개최",
-     "source": "다나와 자동차",
-     "published_at": "2026-12-23T21:20:43+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zOW9VdVdOWlVrMDhRRFEzWnp1YW1Jbk4xU1BuY1c5OVdXQjF5UU1ZbnFxWFR3anBXWHFOdjlDVVI2a3JNTVNjenkzOFYxSEFmMlRoLU9nRU95ZXJTYXc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "기아 PV5, 글로벌 누적 판매 7만대 돌파… 내년 PV7 출격",
-     "source": "IT조선",
-     "published_at": "2026-12-23T20:12:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xSS1nRGhfMWJtZ284bUFwUW9IdktiVkZTWFRqOWV0eG45eVJaWDJlMV9WSVBWTkxzVS1JWjc0RndtdTJYMFE0N1BQVG10Zm1aTjA3MUNJZHBtaVFldGhEZmxqclB5WlFaYlhJTGdBZ1fSAXRBVV95cUxNSW9FVUU3NWtXUEJuQVdGcTNrZTlXbXR1b0pBenlwZ2hUcW5GWXNIYkZUSGxZREthQVZ6NVNnZFAwZUVtOW4wemZkdkRJMXFYY0JYcjVrWnQ5Vk5SNFlFc050aFkyR25HT1YtdFlvWkVsSnBxNw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "기아 PV5, 유럽 전기 밴 점유율 1위···누적 7만대 돌파",
-     "source": "이뉴스투데이",
-     "published_at": "2026-12-23T16:55:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSRnBlQkp0TGJGcUpUbnV5TERZZDY1eEJVb2tGVmFRaWNoYWhJSldaWWJNRGJiM01vaS1MRE9SdUoyQk5jN3liV0dCUjNNV3A5ZktnRjdlUDF1Z0txRWhlQWxiUVpHMlVjX3U5eGJodDHSAXRBVV95cUxNSlprNTJSbmNMMlN0ZzVIeHpmRks3TFZmUEJ0eElhSXI3eFJURDJYNms1MlpHdHZaaXpEbnRicE1udjg3V1ItQVgxcjdXNUdQSUNBUEJ2S2ZoZDBsOEFmMGtTb2hLQ3hPUzdRZkYxTWFHNEdvVQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T06:00:00+09:00"
@@ -1131,5 +1138,5 @@
   "news_count": 99,
   "at": "2026-12-23T23:55:26+09:00"
  },
- "daily_runs": 34
+ "daily_runs": 35
 }
