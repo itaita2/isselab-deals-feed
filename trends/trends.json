@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-24",
- "updated_at": "2026-12-24T06:10:22+09:00",
- "updated_at_unix": 1798060222,
+ "updated_at": "2026-12-24T06:25:42+09:00",
+ "updated_at_unix": 1798061142,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 477,
+   "total": 480,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,7 +33,7 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-24T06:10:22+09:00"
+  "fetched_at": "2026-12-24T06:25:42+09:00"
  },
  "realtime": [
   {
@@ -220,8 +220,8 @@
    "keyword": "al nassr",
    "prev_rank": 3,
    "rank_change": "-",
-   "traffic": "500+",
-   "heat_score": 79,
+   "traffic": "200+",
+   "heat_score": 74,
    "news_count": 31,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -522,15 +522,15 @@
      "from": "suggest"
     },
     {
-     "label": "고려대 학생총회",
-     "from": "suggest"
-    },
-    {
-     "label": "고려대 시국선언",
+     "label": "고려대학교",
      "from": "suggest"
     },
     {
      "label": "고려대 포털",
+     "from": "suggest"
+    },
+    {
+     "label": "고려대 학생총회",
      "from": "suggest"
     }
    ],
@@ -581,9 +581,9 @@
    "traffic": "100+",
    "heat_score": 66,
    "news_count": 100,
-   "news_new_1h": 0,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"“전원을 꺼도 빛의 색을 기억한다”... 연세대, 차세대 비휘발성 발광 메모리…\" — 특허뉴스 등 100건이 함께 보도됐어요.",
+   "summary": "\"연세대 원주캠 학생들, ‘학력 부풀리기’ 한준호에 공식 사과 요구 추진\" — 경기일보 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "연세대학교",
     "연세대 미래캠퍼스",
@@ -608,27 +608,34 @@
      "from": "news"
     },
     {
-     "label": "가결",
+     "label": "조희대",
      "from": "news"
-    },
-    {
-     "label": "연세대학교 미래캠퍼스",
-     "from": "suggest"
     },
     {
      "label": "연세대 입학처",
      "from": "suggest"
     },
     {
-     "label": "연세대 학생총회",
+     "label": "연세대학교 미래캠퍼스",
      "from": "suggest"
     },
     {
      "label": "연세대학교",
      "from": "suggest"
+    },
+    {
+     "label": "연세대 학생총회",
+     "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "연세대 원주캠 학생들, ‘학력 부풀리기’ 한준호에 공식 사과 요구 추진",
+     "source": "경기일보",
+     "published_at": "2026-12-24T06:16:37+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZQUtzaWhCam9MMG5Jb1JFY3RlM24tVzFGZWw5T25JZzFHLWRrQU1zT2NpYVZ4WkpNbTRfM0RwNXFqeGdLcG5DWll5UjI0U2RYeXV3SHViMHZJNFU?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "“전원을 꺼도 빛의 색을 기억한다”... 연세대, 차세대 비휘발성 발광 메모리 구현",
      "source": "특허뉴스",
@@ -656,13 +663,6 @@
      "published_at": "2026-12-23T21:43:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TRnIxSGxBX3ZaaEhockZOTlNna2tqZnJUMW5WaTlKTTZlS1NuVGpDS2loLUtFRmRGSVF6NlY1MWJLN3ZHRHJwcXhqQTRNRldfX1R5ZmFn?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "연세대 원주캠, ‘한준호 사과 요구’도 학생총회 안건 추진",
-     "source": "조선일보",
-     "published_at": "2026-12-23T21:29:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR2F0M0Y5U3JOeF9BVmNFcUprZFgwd0FDM1BSZlpjM253MUI5S2lFMDFpR3FqS3RyQTVHSC0yQ3U5cFhpVHFTaDZFWjVhQ1RIU3VTc18zVTZoRFhYQ05mOXk5V1BnZng3NlFGMEVXWWtUNjF5ejFzRGRQME5PVUREaE16bGRWSTlESHQ3aWlNaGo?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T00:20:00+09:00"
@@ -674,10 +674,10 @@
    "rank_change": "-",
    "traffic": "500+",
    "heat_score": 67,
-   "news_count": 46,
-   "news_new_1h": 3,
+   "news_count": 49,
+   "news_new_1h": 6,
    "news_provider": "Google News",
-   "summary": "\"`심형탁♥` 사야, 쌍둥이 품은 D라인 공개…子 하루도 찰싹\" — 마이데일리 등 46건이 함께 보도됐어요.",
+   "summary": "\"'심형탁♥' 사야, 쌍둥이 임신 소감 \"내년 봄 끝날 무렵 인사드리고 싶어\"…\" — OSEN 등 49건이 함께 보도됐어요.",
    "related_naver": [
     "심형탁 와이프",
     "심형탁 아기",
@@ -724,6 +724,20 @@
    ],
    "articles": [
     {
+     "title": "'심형탁♥' 사야, 쌍둥이 임신 소감 \"내년 봄 끝날 무렵 인사드리고 싶어\" [전문]",
+     "source": "OSEN",
+     "published_at": "2026-12-24T06:14:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSWXNNcjVidzh3cEpVX0otcmpoUXp6ZmNacmg5ckxrT2JNdjN4T3k3YlJhOUVhY3RlX3hIUEI4MTAxcXNXWmxsQnctTUJDWVcwMVBIbQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "심형탁♥사야, 둘째 셋째 한방에 생겼다‥하루 동생 쌍둥이 임신 발표 눈물(슈돌)[어제TV]",
+     "source": "뉴스엔",
+     "published_at": "2026-12-24T06:06:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9BVWk3M25JdngweHFSc3gtSy1kUDlsclduWG1FNWVOTGxUN19pREhLNG80TEhmbnR4U3VXbGZFVDZDVG5vcEQxSHB5aGlzaU5QOXE3V0RqLUxGNVVKbV9DZG12WkhxdXRINXYtaVYxX0VsX0VFM2pCNTdmYw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "`심형탁♥` 사야, 쌍둥이 품은 D라인 공개…子 하루도 찰싹",
      "source": "마이데일리",
      "published_at": "2026-12-24T06:02:00+09:00",
@@ -742,20 +756,6 @@
      "source": "www.xportsnews.com",
      "published_at": "2026-12-24T05:30:01+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0eXBaOGliUzYtOWZ4OE1yWXBtN0wzX0JKVTd3cmpyNWx2cXQtc1BfZHZiZEtaZGg3RC1qa1A4TmlxQVRiNWpJeDRyQ3BVd1liaWR0ZQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "심형탁♥사야, 쌍둥이 임신 5개월…\"기적 같은 나날\"",
-     "source": "톱스타뉴스",
-     "published_at": "2026-12-24T02:15:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WSGpGdF9VeEhSelo2c1VPdlJPWUtDRFdnb3ZvLTA5Y2V2MkR5OHJNcUNNNGVLamdtSERpZUZhU3dBRExYZEFGLTVGMjliZTJDMDc2Y0lmYVdEbURwUWNBZnJacjVVZU5GZTExU1NXLUJTQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "심형탁, ♥사야 쌍둥이 임신 발표 “5명 가족 완성”",
-     "source": "동아일보",
-     "published_at": "2026-12-24T02:12:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uVGZxMWY1NE0tbEd3VGJvNkRpUkp1WEI3ZE5fVkI5QVNnUHR6b1lrRVNIb0Q0VXp6Z0dDUjdkdXM3S25LU1prRkk5a0otODdlSWhmYmdEV1daVGltZnhKMmdhTWZ0ckY1b3FVeGE0TWdTM05uRXfSAWZBVV95cUxQWE9hQWNsS0U0R3dnemQ1bkxnQmQtNTRqSmRLOHpvMXRlZnF4dUdjdkdoc2c4aXFubnNld2t6X0U3VkF3NTE5VnhSQ0U1bkxnQ0lnS1RGY1NzSnVSQXRuVmlta1B5Nmc?oc=5",
      "provider": "google_news"
     }
    ],
@@ -956,9 +956,9 @@
    "keyword": "김희애",
    "heat_score": 100,
    "peak_heat": 82,
-   "appearances": 23,
+   "appearances": 24,
    "best_rank": 1,
-   "total_heat": 1606.0,
+   "total_heat": 1667.0,
    "news_count": 65,
    "traffic": "200+",
    "summary": "\"김희애, \"사람들 정 없어\" 달라진 회식 문화 섭섭했는데…스태프와 저녁에 '방…\" — www.xportsnews.com 등 65건이 함께 보도됐어요.",
@@ -973,20 +973,20 @@
     "로맨스"
    ],
    "first_seen": "2026-12-24T00:55:23+09:00",
-   "last_seen": "2026-12-24T06:10:22+09:00",
+   "last_seen": "2026-12-24T06:25:42+09:00",
    "in_realtime": true
   },
   {
    "rank": 2,
    "keyword": "연세대",
-   "heat_score": 96,
+   "heat_score": 97,
    "peak_heat": 81,
-   "appearances": 21,
+   "appearances": 22,
    "best_rank": 2,
-   "total_heat": 1544.0,
+   "total_heat": 1610.0,
    "news_count": 100,
    "traffic": "100+",
-   "summary": "\"“전원을 꺼도 빛의 색을 기억한다”... 연세대, 차세대 비휘발성 발광 메모리…\" — 특허뉴스 등 100건이 함께 보도됐어요.",
+   "summary": "\"연세대 원주캠 학생들, ‘학력 부풀리기’ 한준호에 공식 사과 요구 추진\" — 경기일보 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "연세대학교",
     "연세대 미래캠퍼스",
@@ -998,17 +998,17 @@
     "탄핵"
    ],
    "first_seen": "2026-12-24T01:25:24+09:00",
-   "last_seen": "2026-12-24T06:10:22+09:00",
+   "last_seen": "2026-12-24T06:25:42+09:00",
    "in_realtime": true
   },
   {
    "rank": 3,
    "keyword": "알아흘리 사우디 대 알나스르",
-   "heat_score": 95,
+   "heat_score": 96,
    "peak_heat": 80,
-   "appearances": 20,
+   "appearances": 21,
    "best_rank": 1,
-   "total_heat": 1529.0,
+   "total_heat": 1603.0,
    "news_count": 10,
    "traffic": "2000+",
    "summary": "\"알나스르, 알아흘리 꺾고 3번째 슈퍼컵 우승\" — 재경일보 등 10건이 함께 보도됐어요.",
@@ -1019,7 +1019,7 @@
     "Al"
    ],
    "first_seen": "2026-12-24T01:40:25+09:00",
-   "last_seen": "2026-12-24T06:10:22+09:00",
+   "last_seen": "2026-12-24T06:25:42+09:00",
    "in_realtime": true
   },
   {
@@ -1027,12 +1027,12 @@
    "keyword": "심형탁",
    "heat_score": 93,
    "peak_heat": 78,
-   "appearances": 22,
+   "appearances": 23,
    "best_rank": 1,
-   "total_heat": 1491.0,
-   "news_count": 46,
+   "total_heat": 1558.0,
+   "news_count": 49,
    "traffic": "500+",
-   "summary": "\"`심형탁♥` 사야, 쌍둥이 품은 D라인 공개…子 하루도 찰싹\" — 마이데일리 등 46건이 함께 보도됐어요.",
+   "summary": "\"'심형탁♥' 사야, 쌍둥이 임신 소감 \"내년 봄 끝날 무렵 인사드리고 싶어\"…\" — OSEN 등 49건이 함께 보도됐어요.",
    "related_naver": [
     "심형탁 와이프",
     "심형탁 아기",
@@ -1044,51 +1044,17 @@
     "임신"
    ],
    "first_seen": "2026-12-24T01:10:23+09:00",
-   "last_seen": "2026-12-24T06:10:22+09:00",
+   "last_seen": "2026-12-24T06:25:42+09:00",
    "in_realtime": true
   },
   {
    "rank": 5,
-   "keyword": "이언주",
-   "heat_score": 76,
-   "peak_heat": 87,
-   "appearances": 15,
-   "best_rank": 1,
-   "total_heat": 1218.0,
-   "news_count": 92,
-   "traffic": "200+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-24T01:25:24+09:00",
-   "last_seen": "2026-12-24T04:55:23+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 6,
-   "keyword": "항공 승무원",
-   "heat_score": 76,
-   "peak_heat": 75,
-   "appearances": 20,
-   "best_rank": 1,
-   "total_heat": 1217.0,
-   "news_count": 33,
-   "traffic": "100+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-24T00:10:25+09:00",
-   "last_seen": "2026-12-24T04:55:23+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 7,
    "keyword": "국가보안법 폐지",
-   "heat_score": 74,
+   "heat_score": 75,
    "peak_heat": 87,
-   "appearances": 17,
+   "appearances": 18,
    "best_rank": 1,
-   "total_heat": 1187.0,
+   "total_heat": 1251.0,
    "news_count": 10,
    "traffic": "200+",
    "summary": "\"[이슈] 안보공백 우려에도 국보법 폐지 추진하는 범여권\" — 시사포커스 등 10건이 함께 보도됐어요.",
@@ -1103,13 +1069,47 @@
     "철도지하화"
    ],
    "first_seen": "2026-12-24T02:25:23+09:00",
-   "last_seen": "2026-12-24T06:10:22+09:00",
+   "last_seen": "2026-12-24T06:25:42+09:00",
    "in_realtime": true
+  },
+  {
+   "rank": 6,
+   "keyword": "이언주",
+   "heat_score": 73,
+   "peak_heat": 87,
+   "appearances": 15,
+   "best_rank": 1,
+   "total_heat": 1218.0,
+   "news_count": 92,
+   "traffic": "200+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-24T01:25:24+09:00",
+   "last_seen": "2026-12-24T04:55:23+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 7,
+   "keyword": "항공 승무원",
+   "heat_score": 73,
+   "peak_heat": 75,
+   "appearances": 20,
+   "best_rank": 1,
+   "total_heat": 1217.0,
+   "news_count": 33,
+   "traffic": "100+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-24T00:10:25+09:00",
+   "last_seen": "2026-12-24T04:55:23+09:00",
+   "in_realtime": false
   },
   {
    "rank": 8,
    "keyword": "제주대 학생회장",
-   "heat_score": 71,
+   "heat_score": 68,
    "peak_heat": 82,
    "appearances": 18,
    "best_rank": 5,
@@ -1126,7 +1126,7 @@
   {
    "rank": 9,
    "keyword": "허경영",
-   "heat_score": 62,
+   "heat_score": 60,
    "peak_heat": 65,
    "appearances": 19,
    "best_rank": 2,
@@ -1143,7 +1143,7 @@
   {
    "rank": 10,
    "keyword": "보육",
-   "heat_score": 58,
+   "heat_score": 56,
    "peak_heat": 82,
    "appearances": 14,
    "best_rank": 1,
@@ -1164,5 +1164,5 @@
   "news_count": 99,
   "at": "2026-12-23T23:55:26+09:00"
  },
- "daily_runs": 27
+ "daily_runs": 28
 }
