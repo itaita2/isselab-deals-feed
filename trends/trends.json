@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-23",
- "updated_at": "2026-12-23T13:25:23+09:00",
- "updated_at_unix": 1797999923,
+ "updated_at": "2026-12-23T13:40:26+09:00",
+ "updated_at_unix": 1798000826,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 624,
+   "total": 636,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,16 +33,16 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-23T13:25:23+09:00"
+  "fetched_at": "2026-12-23T13:40:26+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "토트넘 홋스퍼 fc",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "500+",
-   "heat_score": 78,
+   "prev_rank": 1,
+   "rank_change": "-",
+   "traffic": "1000+",
+   "heat_score": 81,
    "news_count": 17,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -132,15 +132,104 @@
   },
   {
    "rank": 2,
-   "keyword": "삼전닉스",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "1000+",
-   "heat_score": 89,
-   "news_count": 91,
-   "news_new_1h": 0,
+   "keyword": "문재인",
+   "prev_rank": 3,
+   "rank_change": "▲1",
+   "traffic": "200+",
+   "heat_score": 79,
+   "news_count": 60,
+   "news_new_1h": 4,
    "news_provider": "Google News",
-   "summary": "\"개미 9조원 몰렸던 '삼전닉스' 단일종목 레버리지 ETF…거래대금 98% 급감\" — 뉴스핌 등 91건이 함께 보도됐어요.",
+   "summary": "\"'뇌물 혐의' 문재인 측 국민참여재판 배제 수용…“재판지연 원치 않아”\" — 이데일리 등 60건이 함께 보도됐어요.",
+   "related_naver": [
+    "문재인 탈당",
+    "문재인 재판",
+    "문형배 문재인"
+   ],
+   "related_topics": [
+    {
+     "label": "국민참여재판",
+     "from": "news"
+    },
+    {
+     "label": "수용",
+     "from": "news"
+    },
+    {
+     "label": "포기",
+     "from": "news"
+    },
+    {
+     "label": "배제결정",
+     "from": "news"
+    },
+    {
+     "label": "문재인 리즈",
+     "from": "suggest"
+    },
+    {
+     "label": "문재인 임기",
+     "from": "suggest"
+    },
+    {
+     "label": "문재인 짜장면",
+     "from": "suggest"
+    },
+    {
+     "label": "문재인 재판",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "'뇌물 혐의' 문재인 측 국민참여재판 배제 수용…“재판지연 원치 않아”",
+     "source": "이데일리",
+     "published_at": "2026-12-23T13:35:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdGxxSTBEelRKcG52YTI0NU9TRHhlLWxvQks5YU1RTktWTENTQTMxLWZlLXB0NTFvb2Q5UVlsOHBLMTI2eWtFeGttX1BZVUxwUHc1V3laczQ0Yk9IaHBZZG9XS3NqTnRaRmt5QVFuaUhuajRpZkRzRVNiZHBkby10Mg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'뇌물 혐의' 문재인 측, 국민참여재판 배제결정 수용…\"재판지연 원치 않아\"",
+     "source": "신아일보",
+     "published_at": "2026-12-23T13:32:47+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VS1hNeHJPTktKellVb3hWLVZQYngzZ3JDQlhPWDd1R2V2V3U5UzJ6VFo3TDRRT0RPbkdvdU5hU3RVazJ2dlFqZDlRa0ZFVEVENTE5YWkzeVVXQ3VaMHNPaTg1OVlqUEh1VlROeXdYVW4?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "문재인 측, 국민참여재판 배제결정 수용…“재판 지연 원치 않아”",
+     "source": "아시아투데이",
+     "published_at": "2026-12-23T13:17:46+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkSmxuNFRVWHB5bHZQNmVYdnZlN2ZrakxWNkRidUl5Vk9SQUVYVndZZEVEeFhCblN2SnppdFVLeEpMdTdyZThjQXVTTVdHV1MyNXI5djBuNFRDcnlIY2hNWklWQmxaQlhCWUkzcA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'국민참여재판 무산' 문재인, 즉시항고 포기…\"기소 부당성 밝힐 것\"",
+     "source": "더팩트",
+     "published_at": "2026-12-23T12:57:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pSlNCaGVsUlV3dDAzbnpTTnQyc19aOWV6endnWDhUN3Ewb2FSeUN3ajJrVW42Y3ZkVEE3RFBWRXFTbjNZaE01V0kyekZpZ3l1LXZOTUdB0gFQQVVfeXFMTlNyVEhCZ0VrMm9WRE5EbmFYSkMtLTh2ODVqNkYwZ0V1YmlsZE9NRVVxSTdiZUhUb0FBQjd5OGJRRHFKQUhfdll0c0FoMnNjMEg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "문재인 측 “국민참여재판 배제결정 수용…재판 지연 원하지 않아” [세상&]",
+     "source": "헤럴드경제",
+     "published_at": "2026-12-23T12:29:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zRUZyeE1WcE85N0xuenZlWWhaUHVBYTR2WTJIaF96Z0ZYUFhodk02MnBSQkNIYlAzRVhnZ2xaREdvbHlKZExrZXdYXzdoWXA2LUc0aklB?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-23T12:10:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "삼전닉스",
+   "prev_rank": 2,
+   "rank_change": "▼1",
+   "traffic": "1000+",
+   "heat_score": 86,
+   "news_count": 92,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"'삼전닉스 1억→67억 수익' 해명한 소유...\"그랬으면 연예인 안 했지\"\" — 머니투데이 등 92건이 함께 보도됐어요.",
    "related_naver": [
     "삼전닉스주가",
     "삼전닉스 실시간",
@@ -187,6 +276,13 @@
    ],
    "articles": [
     {
+     "title": "'삼전닉스 1억→67억 수익' 해명한 소유...\"그랬으면 연예인 안 했지\"",
+     "source": "머니투데이",
+     "published_at": "2026-12-23T13:31:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vZUFnVE5Kd2N6TE1Sb2w3QzdELThySDB5U1BIcDhiR3dLVlZJOTRCRlA1Sm0ySWQ0OFFzRXpRZndTM1FoNmVHQ2ZXWWp6TFVHVV80RUJLTnNROWpPendXQ2NyOXR1ZFR4cWV5RlJpVk9KZkXSAXhBVV95cUxPWDBXal83b2VMOGlZZXlmaHBsSmZUeEIydFBwRDdfZGFldGxLckRoa2pUWlRKOHZxNlpYbGxtb2VHTlA0OUhUdzdFSXFTMVJiQjRpUTRWTmM2bHhJaHdwSEE0UFJvaV9saXFkUmQ5LWRmMEdvUjJPV3Y?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "개미 9조원 몰렸던 '삼전닉스' 단일종목 레버리지 ETF…거래대금 98% 급감",
      "source": "뉴스핌",
      "published_at": "2026-12-23T11:28:00+09:00",
@@ -208,13 +304,6 @@
      "provider": "google_news"
     },
     {
-     "title": "'삼전닉스 1억→67억 수익' 해명한 소유...\"그랬으면 연예인 안 했지\"",
-     "source": "머니투데이",
-     "published_at": "2026-12-23T10:28:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vZUFnVE5Kd2N6TE1Sb2w3QzdELThySDB5U1BIcDhiR3dLVlZJOTRCRlA1Sm0ySWQ0OFFzRXpRZndTM1FoNmVHQ2ZXWWp6TFVHVV80RUJLTnNROWpPendXQ2NyOXR1ZFR4cWV5RlJpVk9KZkXSAXhBVV95cUxPWDBXal83b2VMOGlZZXlmaHBsSmZUeEIydFBwRDdfZGFldGxLckRoa2pUWlRKOHZxNlpYbGxtb2VHTlA0OUhUdzdFSXFTMVJiQjRpUTRWTmM2bHhJaHdwSEE0UFJvaV9saXFkUmQ5LWRmMEdvUjJPV3Y?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "코스피, 美 반도체주 급락에도 1%대 상승...삼전·닉스 반등",
      "source": "M이코노미뉴스",
      "published_at": "2026-12-23T09:47:38+09:00",
@@ -225,101 +314,12 @@
    "pub_at": "2026-12-23T12:10:00+09:00"
   },
   {
-   "rank": 3,
-   "keyword": "문재인",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "200+",
-   "heat_score": 75,
-   "news_count": 50,
-   "news_new_1h": 4,
-   "news_provider": "Google News",
-   "summary": "\"문재인 측, 국민참여재판 배제결정 수용…“재판 지연 원치 않아”\" — 아시아투데이 등 50건이 함께 보도됐어요.",
-   "related_naver": [
-    "문재인 탈당",
-    "문재인 재판",
-    "문형배 문재인"
-   ],
-   "related_topics": [
-    {
-     "label": "국민참여재판",
-     "from": "news"
-    },
-    {
-     "label": "수용",
-     "from": "news"
-    },
-    {
-     "label": "포기",
-     "from": "news"
-    },
-    {
-     "label": "배제결정",
-     "from": "news"
-    },
-    {
-     "label": "문재인 리즈",
-     "from": "suggest"
-    },
-    {
-     "label": "문재인 짜장면",
-     "from": "suggest"
-    },
-    {
-     "label": "문재인 임기",
-     "from": "suggest"
-    },
-    {
-     "label": "문재인 usb",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "문재인 측, 국민참여재판 배제결정 수용…“재판 지연 원치 않아”",
-     "source": "아시아투데이",
-     "published_at": "2026-12-23T13:17:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkSmxuNFRVWHB5bHZQNmVYdnZlN2ZrakxWNkRidUl5Vk9SQUVYVndZZEVEeFhCblN2SnppdFVLeEpMdTdyZThjQXVTTVdHV1MyNXI5djBuNFRDcnlIY2hNWklWQmxaQlhCWUkzcA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'국민참여재판 무산' 문재인, 즉시항고 포기…\"기소 부당성 밝힐 것\"",
-     "source": "더팩트",
-     "published_at": "2026-12-23T12:57:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pSlNCaGVsUlV3dDAzbnpTTnQyc19aOWV6endnWDhUN3Ewb2FSeUN3ajJrVW42Y3ZkVEE3RFBWRXFTbjNZaE01V0kyekZpZ3l1LXZOTUdB0gFQQVVfeXFMTlNyVEhCZ0VrMm9WRE5EbmFYSkMtLTh2ODVqNkYwZ0V1YmlsZE9NRVVxSTdiZUhUb0FBQjd5OGJRRHFKQUhfdll0c0FoMnNjMEg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "문재인 측 “국민참여재판 배제결정 수용…재판 지연 원하지 않아” [세상&]",
-     "source": "헤럴드경제",
-     "published_at": "2026-12-23T12:29:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zRUZyeE1WcE85N0xuenZlWWhaUHVBYTR2WTJIaF96Z0ZYUFhodk02MnBSQkNIYlAzRVhnZ2xaREdvbHlKZExrZXdYXzdoWXA2LUc0aklB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'뇌물 혐의' 문재인, 국민참여재판 취소 수용…\"재판지연 원치 않아\"(종합)",
-     "source": "뉴스1",
-     "published_at": "2026-12-23T12:29:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hRGgxdmdPQktsQzd1aUc0X2dfYm1mU1A0STBuUXBvWFlIam9Wa2ZsdGhFRi1UT3M1c3lQUm5wRFBzanZpUkJxRXhPRnpPcUpOZnpkSjdkTnRJYndkenRPM0tCU3E?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "문재인, 3월 첫 공판..국민참여재판 배제 항고 포기",
-     "source": "이데일리",
-     "published_at": "2026-12-23T12:11:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbVdYZ0lJZWpKODdGRGRkLWZ5TUJOVUJnY05KUHBEODVpU01FbF9Mb3NnZndnWlVXM0I4S0NXdW50OGVRVm0tUnlJckpuTmtwUFB0NHNab1phRjFwUkYyanNmNmZULWxqSzlmVExlcnY5UGxtTmtkbEYza216bWszWg?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-23T12:10:00+09:00"
-  },
-  {
    "rank": 4,
    "keyword": "이재용",
-   "prev_rank": 1,
-   "rank_change": "▼3",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 75,
+   "heat_score": 74,
    "news_count": 79,
    "news_new_1h": 1,
    "news_provider": "Google News",
@@ -410,14 +410,14 @@
   {
    "rank": 5,
    "keyword": "전북 현대 모터스 fc",
-   "prev_rank": 2,
-   "rank_change": "▼3",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 70,
-   "news_count": 31,
-   "news_new_1h": 0,
+   "news_count": 32,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"전북 현대 이영재 선수, 그라운드 밖에서도 ‘어시스트’\" — 전북엔비전 등 31건이 함께 보도됐어요.",
+   "summary": "\"전북현대 이영재, 지역 나눔 실천 “큰 사랑 돌려드리고 싶었다”\" — 재경일보 등 32건이 함께 보도됐어요.",
    "related_naver": [
     "전북현대모터스fc"
    ],
@@ -435,7 +435,7 @@
      "from": "news"
     },
     {
-     "label": "올해",
+     "label": "이영재",
      "from": "news"
     },
     {
@@ -447,15 +447,22 @@
      "from": "suggest"
     },
     {
-     "label": "전북 현대 모터스 fc n 경기",
+     "label": "전북 현대 모터스 fc n",
      "from": "suggest"
     },
     {
-     "label": "전북 현대 모터스 fc n",
+     "label": "전북 현대 모터스 fc n 경기",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "전북현대 이영재, 지역 나눔 실천 “큰 사랑 돌려드리고 싶었다”",
+     "source": "재경일보",
+     "published_at": "2026-12-23T13:18:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1HNFgzQXpMZ0dIWlNIZllpUncxMnVTUWk3RzAxZm9jUllQbTZ0TEszaHN4NUhoSWhoTncwUXhtRHFrLThTRi05UFBOcw?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "전북 현대 이영재 선수, 그라운드 밖에서도 ‘어시스트’",
      "source": "전북엔비전",
@@ -483,13 +490,6 @@
      "published_at": "2026-12-22T12:42:22+09:00",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uenBDWUc3a1dlTnRCbVoxWXkwX254c1BwMDZLdEhvLWw5NTM0YUNNdzJUOWNVZVQ1bkg4X3NMOXdLUExEb003U1VZSS04dV9oQV85MUdfczdLOGJQbUx4MHppVQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "전북현대 이영재, 그라운드 밖에서도 빛났다…소외계층 정기후원",
-     "source": "뉴스1",
-     "published_at": "2026-12-22T12:39:40+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13R21uMWNwaWljaFJnNVMzNjJZY2pLUjRlQXJlajczRnQ0cm1pM25HRkx5anRMZzRNT1lEem9pamphanh3enlUVWt5NUdxN3hZU1A4NA?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-23T11:50:00+09:00"
@@ -497,14 +497,14 @@
   {
    "rank": 6,
    "keyword": "히 샬리 송",
-   "prev_rank": 3,
-   "rank_change": "▼3",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "5000+",
    "heat_score": 81,
-   "news_count": 54,
+   "news_count": 52,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"히샬리송 모델에 연락 의혹 제기…‘안부 메시지였다’ 해명\" — 재경일보 등 54건이 함께 보도됐어요.",
+   "summary": "\"히샬리송 모델에 연락 의혹 제기…‘안부 메시지였다’ 해명\" — 재경일보 등 52건이 함께 보도됐어요.",
    "related_naver": [
     "히샬리송",
     "히샬리송 나무위키",
@@ -587,14 +587,14 @@
   {
    "rank": 7,
    "keyword": "음식 배달",
-   "prev_rank": 4,
-   "rank_change": "▼3",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 63,
-   "news_count": 57,
+   "heat_score": 64,
+   "news_count": 62,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"[2027 플랫폼 전망] 음식 배달의 경계 허문다…배민·쿠팡이츠 새로운 승부수…\" — Investing.com 한국어 등 57건이 함께 보도됐어요.",
+   "summary": "\"[2027 플랫폼 전망] 음식 배달의 경계 허문다…배민·쿠팡이츠 새로운 승부수…\" — Investing.com 한국어 등 62건이 함께 보도됐어요.",
    "related_naver": [
     "홈파티 음식 배달",
     "부드러운 음식 배달",
@@ -615,11 +615,11 @@
      "from": "news"
     },
     {
-     "label": "무료배달",
+     "label": "갈등",
      "from": "news"
     },
     {
-     "label": "소비자",
+     "label": "무료배달",
      "from": "news"
     },
     {
@@ -681,14 +681,14 @@
   {
    "rank": 8,
    "keyword": "통장",
-   "prev_rank": 5,
-   "rank_change": "▼3",
-   "traffic": "1000+",
-   "heat_score": 71,
+   "prev_rank": 8,
+   "rank_change": "-",
+   "traffic": "2000+",
+   "heat_score": 74,
    "news_count": 93,
    "news_new_1h": 4,
    "news_provider": "Google News",
-   "summary": "\"태백시의회, 의정자문위·통장연합회와 간담회…시민 소통 강화\" — 신아일보 등 93건이 함께 보도됐어요.",
+   "summary": "\"연성동 통장협의회, 청소년 3명에 희망 나눔 장학금 전달\" — 시흥타임즈 등 93건이 함께 보도됐어요.",
    "related_naver": [
     "통장사본",
     "파킹통장",
@@ -735,6 +735,13 @@
    ],
    "articles": [
     {
+     "title": "연성동 통장협의회, 청소년 3명에 희망 나눔 장학금 전달",
+     "source": "시흥타임즈",
+     "published_at": "2026-12-23T13:31:13+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tZWxBcTFnZUVHLXlmM0lMNTExVFJTXzlGQVd3Sl9BWkszRk1jM00xaFNlVVhrYWtFaEhhOFFfVlhGOTYtLVdfRUFGSnlqVXhZeEwtY19HQWtNaWZQOVE?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "태백시의회, 의정자문위·통장연합회와 간담회…시민 소통 강화",
      "source": "신아일보",
      "published_at": "2026-12-23T13:10:50+09:00",
@@ -761,13 +768,6 @@
      "published_at": "2026-12-23T12:31:06+09:00",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rLXNVUXJlcnFxSDVsbTdVNHU2ZktMb25EcDlFRy1JSldLNW5BR1BDZm01RHVZMlZKcUhNeVptMzRrZDlnSURDanJSM3Z6TlFfUVRTb2ZnTVZwOVA3dWdVa3pCMldKcmc3ZGIw0gFwQVVfeXFMUFBvd1NKd1RMckwzQkhtZEx3cFVmTFlraFN0TWZ6X3lHUnZmVGxXNWdtZWhqclh2TGU5QVo4LXVuc19vUlJpS19hWXRjY29vMWVyS2lKYXBaWXIxVmhBTmpPUk1wYndyOFpXTGZXX2puMw?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "구리 수택3동 김영진 통장, 취약계층에 핫팩 1,000개 기탁",
-     "source": "더 데일리가드",
-     "published_at": "2026-12-23T11:37:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zUGJFVjFqbE1iYTdTZjFrZk9sSC1idnZnYVR6dWJaSHAtODFoa2RqUGFJd0VLYVdFR1ZlVEZ0TjQ3VHUtNUtnOUNNblBQRXNnLVlJdHh3OHVmdC0xUGlpM2NXZk5ldlJSZXliam1hWlc?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-23T11:30:00+09:00"
@@ -775,14 +775,14 @@
   {
    "rank": 9,
    "keyword": "농업협동조합",
-   "prev_rank": 6,
-   "rank_change": "▼3",
-   "traffic": "200+",
-   "heat_score": 57,
-   "news_count": 54,
+   "prev_rank": 9,
+   "rank_change": "-",
+   "traffic": "500+",
+   "heat_score": 61,
+   "news_count": 49,
    "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"\"우리가, 우리 가족이 짐짝이냐\"...농협중앙회 전북 이전 추진에 노조 총력투…\" — 소비자경제 등 54건이 함께 보도됐어요.",
+   "summary": "\"\"우리가, 우리 가족이 짐짝이냐\"...농협중앙회 전북 이전 추진에 노조 총력투…\" — 소비자경제 등 49건이 함께 보도됐어요.",
    "related_naver": [
     "농업협동조합법",
     "농업협동조합중앙회",
@@ -803,27 +803,27 @@
      "from": "news"
     },
     {
+     "label": "농협",
+     "from": "news"
+    },
+    {
      "label": "조합장",
      "from": "news"
-    },
-    {
-     "label": "새로운",
-     "from": "news"
-    },
-    {
-     "label": "농업협동조합법",
-     "from": "suggest"
     },
     {
      "label": "농업협동조합중앙회",
      "from": "suggest"
     },
     {
-     "label": "농업협동조합 농협 차이",
+     "label": "농업협동조합법",
      "from": "suggest"
     },
     {
      "label": "농업협동조합자산관리회사",
+     "from": "suggest"
+    },
+    {
+     "label": "농업협동조합 농협 차이",
      "from": "suggest"
     }
    ],
@@ -857,10 +857,10 @@
      "provider": "google_news"
     },
     {
-     "title": "공공기관도 아닌 농협중앙회 전북행…법 개정부터 '첩첩산중' [공공기관 이전]",
-     "source": "뉴시스",
-     "published_at": "2026-12-23T11:29:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBadEpHLV9MYkN0VWFlT0JOanI5VWZ5Z0s0RnlidHZxeVVYTk1fbUp5ckstLUpVQWVqUUZseDZHZE9Yb1NCRkRSejJTS3N4c1lmOWNVTmZqU3d4VlctbEpHZ9IBeEFVX3lxTFB5TWZTT24tQjNOczVfdlZ4TXdRVVM4QWM4S1RCWWhWcEJXaHlwOWZtLXUyZHp5S18ydU9FVzFDTEM0Z09QVlo5SGtVdzdWTkZHeXl4b3l5WVRNQXNoSUs5NWwxV0hKZ3ZWbTVLOUxYWDlXN2czMVNKOA?oc=5",
+     "title": "농협·수협 노조, 공공기관 이전 포함에 반발…\"계획 철회하라\"",
+     "source": "연합뉴스",
+     "published_at": "2026-12-23T11:29:13+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LbUR6SFNDSV9LcHNCRFkxSWFUUXF2bUZ0WVpFU2tCR0xORzh3ckg1OUMyTWZrakNUbjZPMXcycDhEY3h4d3VPRC00bTk4cnQtcXdaa1F3dERubzjSAWBBVV95cUxPVkJUODdFY3ZiSkpsbXNKb1Y2MGlCLV81NHhERGJ1OTFlNDU1eklyWndDQURXa053TUFhSldIeW9DcVVFZi01TlZLU1kwRHVvanM4VGkwWDFTYXR5STlWeXY?oc=5",
      "provider": "google_news"
     }
    ],
@@ -868,97 +868,97 @@
   },
   {
    "rank": 10,
-   "keyword": "구축함",
-   "prev_rank": 7,
-   "rank_change": "▼3",
-   "traffic": "2000+",
-   "heat_score": 69,
-   "news_count": 98,
-   "news_new_1h": 0,
+   "keyword": "러시아",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 55,
+   "news_count": 100,
+   "news_new_1h": 4,
    "news_provider": "Google News",
-   "summary": "\"HD현대중공업 이지스구축함 조기 인도…8200t급\" — 재경일보 등 98건이 함께 보도됐어요.",
+   "summary": "\"크렘린궁 \"우크라 크림대교 공격에도 성탄·새해 휴전 지킬 것\"\" — 뉴시스 등 100건이 함께 보도됐어요.",
    "related_naver": [
-    "구축함 뜻",
-    "캐나다 구축함",
-    "이지스 구축함",
-    "줌왈트급 구축함",
-    "구축함 순양함",
-    "구축함사업",
-    "구축함 프라모델",
-    "구축함 크기"
+    "러시아 우크라이나",
+    "러시아케익",
+    "러시아 전쟁",
+    "러시아 대통령",
+    "러시아 여행",
+    "러시아 환율",
+    "러시안블루",
+    "러시아어"
    ],
    "related_topics": [
     {
-     "label": "다산정약용함",
+     "label": "우크라",
      "from": "news"
     },
     {
-     "label": "인도",
+     "label": "북한군",
      "from": "news"
     },
     {
-     "label": "이지스구축함",
+     "label": "쿠르스크에",
      "from": "news"
     },
     {
-     "label": "HD현대중공업",
+     "label": "폭발",
      "from": "news"
     },
     {
-     "label": "구축함 순양함 차이",
+     "label": "러시아 우크라이나 전쟁",
      "from": "suggest"
     },
     {
-     "label": "구축함 뜻",
+     "label": "러시아어",
      "from": "suggest"
     },
     {
-     "label": "구축함 영어로",
+     "label": "러시안블루",
      "from": "suggest"
     },
     {
-     "label": "구축함 가격",
+     "label": "러시아어 번역기",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "HD현대중공업 이지스구축함 조기 인도…8200t급",
-     "source": "재경일보",
-     "published_at": "2026-12-23T12:20:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8tbHlXSl91SGNzTXNmTENJYm9RbFFWZklucl9IcDZyWGVPYlV1enJZdnV2RVFMYmJ5RGQ1Ymw3OElmRlk3dVd4a3ZKOA?oc=5",
+     "title": "크렘린궁 \"우크라 크림대교 공격에도 성탄·새해 휴전 지킬 것\"",
+     "source": "뉴시스",
+     "published_at": "2026-12-23T13:16:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXYWdLcUsyZkFvU0dQenQwSTJEcjFsWkdjbWVRNjhOYnFBM05CdWRTVmZnRDVpUEVFUjAxazAtajlVVldpMU1UTmlfQVNFcFQ2V0VUcHdYXy1xTTRTZkpvcdIBeEFVX3lxTFBYM2Vkcm9zakNTLTl1SFhGQXlQZThLM1ZUQUtXUlRQTDYwZDJ6OGwycjk4aTFPZDJTZXdhbFlLS2lmLWRqSS1pYlFhOC1tVE40QWdwTUNXQ3JlNXZJT3NLdWI4cmF6YjczY3E4MEZmeTN5OUx1WVFBWg?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "‘다산의 이름’ 품은 최첨단 이지스함… 남양주시, ‘다산정약용함’ 출항에 힘 보탰다",
-     "source": "경기일보",
-     "published_at": "2026-12-23T11:39:20+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9acUVlM0lqQmhMSzJ2Y04xa0lQQl8wSHV6d3pVQ0QxY2w2dzVoazdqa1YzUnpFTVIzTlJlaTI1MzhGakJnWDFEMEZOa0NZclAzM0FYMFY3OG13V3c?oc=5",
+     "title": "“두 아들만은 지킨다”… 러시아 난민 가장에 찾아온 성탄 기적",
+     "source": "스포츠동아",
+     "published_at": "2026-12-23T13:14:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKWWFVaTJxekJkb3hGNDFld1ZtdlVhX3FXY2xWUlBZa1pkcnl6alFIUTZjeHhJLVRoZURDdjZmbm5Sako3Y1RWeDA0VG1RcHBrVnV4QUNUQkk1UXlzUUhtcmhndEw2dlpUajdCeEVMN2hHdw?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "HD현대중공업, 최신예 이지스구축함 ‘다산정약용함’ 해군 인도",
-     "source": "경남신문",
-     "published_at": "2026-12-23T11:14:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96bjdaNHRXSVdYUmlPd2VpMk9SYmJISGYtX21OaFhiVEIzYmVCSDdob3UyRl9HT1hkb1o5bm92bUJoUlFWTDg1NG5iY0hoWDFpYUxLSnFEUnYyQQ?oc=5",
+     "title": "러시아가 크리스마스 휴전을 앞두고 키이우에 미사일 공격을 감행했다.",
+     "source": "Vietnam.vn",
+     "published_at": "2026-12-23T13:00:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVjQzdk53MWJEZllOX0ZYZVZvWDNOVkU2bjFESkl6bFBoNlVQQVNGMXhrV01GQ2ltX1NqbTFZVTNNM2VKOEwyS1RqNUtmWnFhbm10TktDdHRjYWxqZ29zQ0V4YW5WVlNhbmZObGFJeTdGNENkb3VMSjVEbW9PQmoxOGpLNGxTSTFzOVNuSGwxQW4?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "최현덕 남양주시장, 다산정약용함 ‘1호 명예승조원’ 위촉…정약용 영정 전달",
-     "source": "매일일보",
-     "published_at": "2026-12-23T10:47:12+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01UnRvZlM5VE5MNW1kRTlzR1cxY3N5NVB1SDFKYTBHWkFHYWdhRFJvRTN1VjgzWkctMnlkQjRQQXk2b2pDcGxmUXJJTmI1eTNQMUsyeVBqaUY1RldBbmpVUXVtTi0?oc=5",
+     "title": "'5년 사귄 남친 따로 있는데...' 11년 함께한 남사친과 빙판 위 격정 키스! 러시아 피겨 챔피언의 파격 엔딩",
+     "source": "미주중앙일보",
+     "published_at": "2026-12-23T12:42:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMYnVtVUV3VFI3UTFCcl9XZlVFTDlndTd6RUVqUWpfQk5BM2JmOUxxNzRTY0twQUttcUVDOVlvZUM1VkdFRHRoLUc4Y0lnSWRZY3FWcU5SRWpYOGxuMzlXT05R?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "캐나다 리버급 구축함 사업에 HD현대중공업 협력… 한·캐 조선 기술교류 확대",
-     "source": "유스연합",
-     "published_at": "2026-12-23T09:07:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HYUVRNUJiajgwa0hkUTY2OEpnMXF0c2Z6bjZ2RExITEc0ZTZTa0UtWk00T3lmV3BleDFTcmgtRnJ4amNNN18wYXNsMk5Ja2RqemNN?oc=5",
+     "title": "러시아 쿠르스크에 참전 북한군 기리는 첫 동상 섰다",
+     "source": "한국일보",
+     "published_at": "2026-12-23T12:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FOXIyZFBmSUpGM2t3SzNnR2RKaU5xX091UHp4dERnOTRqMFg4UURqanFBMVlad3dDQnRMQnhEdDNEbzVuV2Y4T2ozZXFkREdRUnRJYm5GN09fRmExQmVJeXFlNW4tbEhueW9NRDR30gFzQVVfeXFMUEVtdHpWcGJWLWtrZ1dIaE8xS2RFV2hDeEtTY2VTeDVxS25GYUF3Sk1LV1oyZ3JXenNLcnBCMERSMmlKaHZFMDlUV0hBbjFibEczM2FmN1Bha3lVRVN2bko0alFwQmE1RUJxX3JJMHZQT2xXSQ?oc=5",
      "provider": "google_news"
     }
    ],
-   "pub_at": "2026-12-23T11:10:00+09:00"
+   "pub_at": "2026-12-23T11:20:00+09:00"
   }
  ],
  "daily": [
@@ -967,32 +967,32 @@
    "keyword": "국내총생산",
    "heat_score": 100,
    "peak_heat": 81,
-   "appearances": 22,
+   "appearances": 21,
    "best_rank": 1,
-   "total_heat": 1662.0,
+   "total_heat": 1581.0,
    "news_count": 69,
    "traffic": "1000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-23T02:10:23+09:00",
+   "first_seen": "2026-12-23T02:25:31+09:00",
    "last_seen": "2026-12-23T07:10:21+09:00",
    "in_realtime": false
   },
   {
    "rank": 2,
    "keyword": "서천 지진",
-   "heat_score": 93,
+   "heat_score": 92,
    "peak_heat": 94,
-   "appearances": 18,
+   "appearances": 17,
    "best_rank": 3,
-   "total_heat": 1548.0,
+   "total_heat": 1456.0,
    "news_count": 99,
    "traffic": "10000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-23T02:10:23+09:00",
+   "first_seen": "2026-12-23T02:25:31+09:00",
    "last_seen": "2026-12-23T06:10:23+09:00",
    "in_realtime": false
   },
@@ -1001,22 +1001,22 @@
    "keyword": "일본 지진",
    "heat_score": 86,
    "peak_heat": 75,
-   "appearances": 21,
+   "appearances": 20,
    "best_rank": 2,
-   "total_heat": 1431.0,
+   "total_heat": 1356.0,
    "news_count": 77,
    "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-23T02:10:23+09:00",
+   "first_seen": "2026-12-23T02:25:31+09:00",
    "last_seen": "2026-12-23T06:55:25+09:00",
    "in_realtime": false
   },
   {
    "rank": 4,
    "keyword": "푸바오",
-   "heat_score": 59,
+   "heat_score": 62,
    "peak_heat": 67,
    "appearances": 16,
    "best_rank": 1,
@@ -1032,25 +1032,8 @@
   },
   {
    "rank": 5,
-   "keyword": "한국 지진",
-   "heat_score": 55,
-   "peak_heat": 66,
-   "appearances": 16,
-   "best_rank": 4,
-   "total_heat": 920.0,
-   "news_count": 9,
-   "traffic": "500+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-23T02:10:23+09:00",
-   "last_seen": "2026-12-23T05:55:39+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 6,
    "keyword": "서영교",
-   "heat_score": 54,
+   "heat_score": 56,
    "peak_heat": 79,
    "appearances": 13,
    "best_rank": 1,
@@ -1065,26 +1048,26 @@
    "in_realtime": false
   },
   {
-   "rank": 7,
-   "keyword": "재난문자",
-   "heat_score": 51,
-   "peak_heat": 63,
+   "rank": 6,
+   "keyword": "한국 지진",
+   "heat_score": 54,
+   "peak_heat": 64,
    "appearances": 15,
-   "best_rank": 5,
-   "total_heat": 855.0,
-   "news_count": 27,
-   "traffic": "200+",
+   "best_rank": 4,
+   "total_heat": 854.0,
+   "news_count": 9,
+   "traffic": "500+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-23T02:10:23+09:00",
-   "last_seen": "2026-12-23T05:40:24+09:00",
+   "first_seen": "2026-12-23T02:25:31+09:00",
+   "last_seen": "2026-12-23T05:55:39+09:00",
    "in_realtime": false
   },
   {
-   "rank": 8,
+   "rank": 7,
    "keyword": "정청래",
-   "heat_score": 49,
+   "heat_score": 52,
    "peak_heat": 80,
    "appearances": 11,
    "best_rank": 1,
@@ -1099,9 +1082,26 @@
    "in_realtime": false
   },
   {
+   "rank": 8,
+   "keyword": "재난문자",
+   "heat_score": 50,
+   "peak_heat": 63,
+   "appearances": 14,
+   "best_rank": 5,
+   "total_heat": 793.0,
+   "news_count": 27,
+   "traffic": "200+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-23T02:25:31+09:00",
+   "last_seen": "2026-12-23T05:40:24+09:00",
+   "in_realtime": false
+  },
+  {
    "rank": 9,
    "keyword": "청주",
-   "heat_score": 47,
+   "heat_score": 50,
    "peak_heat": 71,
    "appearances": 12,
    "best_rank": 4,
@@ -1118,7 +1118,7 @@
   {
    "rank": 10,
    "keyword": "x",
-   "heat_score": 46,
+   "heat_score": 49,
    "peak_heat": 83,
    "appearances": 10,
    "best_rank": 1,
