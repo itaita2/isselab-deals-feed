@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-23",
- "updated_at": "2026-12-23T09:10:37+09:00",
- "updated_at_unix": 1797984637,
+ "updated_at": "2026-12-23T09:25:23+09:00",
+ "updated_at_unix": 1797985523,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,31 +22,218 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": 503
-  },
-  "bing_news_rss": {
    "ok": 10,
-   "total": 112,
+   "total": 641,
    "http": 200
   },
-  "news_provider_last": "bing_news",
-  "news_provider": "Bing News",
-  "fetched_at": "2026-12-23T09:10:37+09:00"
+  "bing_news_rss": {
+   "ok": 0,
+   "total": 0,
+   "http": null
+  },
+  "news_provider_last": "google_news",
+  "news_provider": "Google News",
+  "fetched_at": "2026-12-23T09:25:23+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "ionq",
+   "keyword": "지방이전",
    "prev_rank": null,
    "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 96,
+   "news_count": 100,
+   "news_new_1h": 8,
+   "news_provider": "Google News",
+   "summary": "\"국토硏 \"지방 이전 공공기관 직원 59% 불만, 이전보단 정착이 관건\"\" — 조선일보 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "공공기관 지방이전",
+    "2차 지방이전 발표",
+    "지방이전 발표",
+    "2차 지방이전",
+    "농협 지방이전",
+    "한은 지방이전",
+    "한국은행 지방이전",
+    "코트라 지방이전"
+   ],
+   "related_topics": [
+    {
+     "label": "공공기관",
+     "from": "news"
+    },
+    {
+     "label": "발표",
+     "from": "news"
+    },
+    {
+     "label": "한은",
+     "from": "news"
+    },
+    {
+     "label": "정부",
+     "from": "news"
+    },
+    {
+     "label": "지방이전 공공기관",
+     "from": "suggest"
+    },
+    {
+     "label": "지방이전 찌라시",
+     "from": "suggest"
+    },
+    {
+     "label": "지방이전 발표",
+     "from": "suggest"
+    },
+    {
+     "label": "지방이전 공공기관 리스트",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "국토硏 \"지방 이전 공공기관 직원 59% 불만, 이전보단 정착이 관건\"",
+     "source": "조선일보",
+     "published_at": "2026-12-23T09:13:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORVR1d2Ixa3ZBem9NR1U1RzdGM0Y0dE9RamtXZkk0U1QxYmc0NDQ1SVBfZEFOQ1JUdjlaWU93UXUzNnpkUzhwTTJWckJHMnBJZGdCLTJQNDR3MlphVnFnNlV4dFJqZWNkWDhUS1JlQ1hXbU5FWUFNd3JzcXU3Z0p5WHJJWGpfQzZj?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "참여자치지역운동연대, 공공기관 지방이전 반발에 “기관 이기주의 벗어나야”",
+     "source": "한국NGO신문",
+     "published_at": "2026-12-23T09:02:37+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XWEU1dUV1Y2JyTU1LR3VTV1IyV2RsanhYUzNwLWx4TXhaYW1vUDNteEVtZUNHeS1yYzl0Sll5bW1aYTRjTEdkby0tSDZIQ2k2NHQzN2ZwTG1JZnViT0EzSFJIUUMwbi1i?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'지방이전 반대' 한국은행 로비에 놓인 직원들의 명패",
+     "source": "뉴시스",
+     "published_at": "2026-12-23T08:56:09+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11d2dPWE1OWFVhbzhfZklLLTFXSGpQcy0wSW1vSlJwUHR6blh1bFp0REtnelR5bGR5WHVHUnBFaGhmOVFDd2VtcU9NckUtNmhWY01PM184Mk5Jd2NnSXBWdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[2027년 눈여겨볼 이슈는] 신현송 체제 2년차 한은",
+     "source": "KB Think",
+     "published_at": "2026-12-23T08:50:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoYmhPUG9YZ3ZHTzBiNkRqWmhpTjQ0OVVkUVJyYW0xQUlURWNUNUFYTjNTTGx1cF9YUjhIT2lPYkFLNXFqeGZodEdYZ1BrSV9iendKRWxRN3VpT3ByLW5naWdUejJZSUhScXIxVnFESHhqdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "오늘 2차 공공기관 이전 발표…한국은행 포함 여부 촉각",
+     "source": "JTBC",
+     "published_at": "2026-12-23T08:49:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81NGpvQkNWQnZiRUxKci1aNUFwMHJUT3VrMWVfeW8wTzlmd3A4eDNuc29PWFR2REdjVnkzc3V0cEZzOEczZ2stb1V6d2tWZE90M293bg?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-23T08:20:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "강소휘",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 89,
+   "news_count": 51,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"김연경 이어 강소휘도 반발…여자배구 FA 규정 논란\" — 파이트타임즈 등 51건이 함께 보도됐어요.",
+   "related_naver": [
+    "강소휘 배구",
+    "강소휘 연봉",
+    "강소휘 인스타",
+    "배구 강소휘",
+    "강소휘 사복",
+    "여자배구 강소휘",
+    "배구선수 강소휘"
+   ],
+   "related_topics": [
+    {
+     "label": "모마",
+     "from": "news"
+    },
+    {
+     "label": "김영래",
+     "from": "news"
+    },
+    {
+     "label": "감독",
+     "from": "news"
+    },
+    {
+     "label": "GS칼텍스전",
+     "from": "news"
+    },
+    {
+     "label": "강소휘 연봉",
+     "from": "suggest"
+    },
+    {
+     "label": "강소휘 남편",
+     "from": "suggest"
+    },
+    {
+     "label": "강소휘 남친",
+     "from": "suggest"
+    },
+    {
+     "label": "강소휘 미드",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "김연경 이어 강소휘도 반발…여자배구 FA 규정 논란",
+     "source": "파이트타임즈",
+     "published_at": "2026-12-23T08:42:49+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IalFfVXl1X3otaDc2SkpXeWZoanVON0xWMmlvXzZkRXg1RXhnZWJaZGdZOGpTS2c2a2x1TWRTVElNdWJXeWhXcmI5aXdCVzEzRGZ3eVM5N0Y4bFNESnNVZlZ5YkMyQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김영래 감독 도로공사, GS칼텍스전 6연패 탈출…3-0 셧아웃으로 선두 질주",
+     "source": "제민일보",
+     "published_at": "2026-12-23T05:26:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FaUFwcEJjZVByZTZNZGdLTHJDZ1Y0Zlh5LWxXLUNJc1lzX0VJbmhXMXRFSHJ0ZnlvRG1oZDNIczFYcnNWazBOTlQzV2VMSEZ2SzdVbGZNTVg3UVBWME44QUJIS3p1NTg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "GS칼텍스만 만나면 꼬였는데 마침내 웃었다…12득점 강소휘의 달라진 마음가짐 “그냥 즐기면서 했다”",
+     "source": "머니투데이",
+     "published_at": "2026-12-23T01:23:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6MTRiX3QwenVfYUV5S2JOSEVFcUIweXVWVTJkdkZNVUM1UnEyZmJaNURHOWFqbktKRkxHOFNMRWM3NnZ1QVBVM2VIVWpsNUIwY0p1MWcyUWtBSlhucDdUdzZCdDlOekdXOHfSAW9BVV95cUxOZERKTEM5ZEoxWkVEZl9nYS16dXZLZ1E5ZGpWVC15TDc3N013NUl3YXNkQWxxdUxsUHB4QlJNVTlIQjd6ajN1Zjlock01eDdvNlVyYmF0M1E1S2NUdUk0QTJQM29uWFZONmV6ZmFSNWM?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "GS칼텍스만 만나면 꼬였는데 마침내 웃었다…12득점 강소휘의 달라진 마음가짐 “그냥 즐기면서 했다”",
+     "source": "미주중앙일보",
+     "published_at": "2026-12-23T01:23:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GODBvQnA2STBMODRmMHNhOEMzSFplZkxmejRBRm8wX0EwWGhiWG0zNllLeG04WXBxeTVSMV9XVzNnaXlSTnpTbWdfUmFlbExUdGlnQUlaNjdjRmJaQ1dzc1FB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "GS칼텍스만 만나면 꼬였는데 마침내 웃었다…12득점 강소휘의 달라진 마음가짐 “그냥 즐기면서 했다”",
+     "source": "Chosunbiz",
+     "published_at": "2026-12-23T01:23:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWkV3bTlwLXlfYWg0TXh3T0JHTmYyb1I5dW9JVTZ4bGRZU1JyTkZVaTloMDJDelBRNTBzSUd3U2FNQ1hKTDhJYUZXZHBEWkQ2cTN6OE83bW9GLXRsZkdvUW9yZkljdnRRai1rMzVVNTk1RW9LUXZhM2dfdllxM0k1MHpLQWNKanQyWDlhdW5pN3BlRmFuam1aVTVDV0thNzTSAZ8BQVVfeXFMUFpFd205cC15X2FoNE14d09CR05mMm9SOXVvSVU2eGxkWVNSck5GVWk5aDAyQ3pQUTUwc0lHd1NhTUNYSkw4SWFGV2RwRFpENnEzejhPN21vRi10bGZHb1FvcmZJY3Z0UWotazM1VTU5NUVvS1F2YTNnX3ZZcTNJNTB6S0FjSmp0Mlg5YXVuaTdwZUZhbmptWlU1Q1dLYTc0?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-23T08:10:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "ionq",
+   "prev_rank": 1,
+   "rank_change": "▼2",
    "traffic": "100+",
-   "heat_score": 87,
-   "news_count": 12,
+   "heat_score": 70,
+   "news_count": 19,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"IonQ Sinks 9% After Registering 3.45 Millio…\" — Yahoo Finance 등 12건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"IonQ Sinks 10% as U.S. AI Chip Export Bill…\" — TIKR.com 등 19건이 함께 보도됐어요.",
    "related_naver": [
     "ionq 주가",
     "ionq 종토방",
@@ -59,19 +246,19 @@
    ],
    "related_topics": [
     {
-     "label": "quantum",
+     "label": "xStock",
      "from": "news"
     },
     {
-     "label": "JPMorgan",
+     "label": "가격",
      "from": "news"
     },
     {
-     "label": "Quantum",
+     "label": "IONQX",
      "from": "news"
     },
     {
-     "label": "Stocks",
+     "label": "아이온큐",
      "from": "news"
     },
     {
@@ -93,54 +280,54 @@
    ],
    "articles": [
     {
-     "title": "IonQ Sinks 9% After Registering 3.45 Million Shares for Resale by an Existing Holder as Chip Curbs Weigh on Tech Stocks",
-     "source": "Yahoo Finance",
-     "published_at": "2026-12-22T20:58:00+09:00",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/ionq-sinks-9-registering-3-195718356.html",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Why IonQ shares are sliding today",
-     "source": "stockstory",
-     "published_at": "2026-12-22T20:25:00+09:00",
-     "url": "https://stockstory.org/us/stocks/nyse/ionq/news/why-up-down/why-ionq-shares-are-sliding-today",
-     "provider": "bing_news"
-    },
-    {
-     "title": "아이온큐, 한 달 새 75% 반등…양자보안 시장 공략 본격화",
-     "source": "더페어뉴스",
-     "published_at": "2026-12-22T20:25:00+09:00",
-     "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98522",
-     "provider": "bing_news"
-    },
-    {
      "title": "IonQ Sinks 10% as U.S. AI Chip Export Bill Drags Quantum Stocks Lower",
-     "source": "Yahoo Finance",
-     "published_at": "2026-12-22T19:18:00+09:00",
-     "url": "https://finance.yahoo.com/technology/ai/articles/ionq-sinks-10-u-ai-181804726.html",
-     "provider": "bing_news"
+     "source": "TIKR.com",
+     "published_at": "2026-12-23T04:17:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU1dsMWZnTjhvc21reTBzVTJlcDluTXo1czh4eDM2VWxkanNUdEFpbnpOb0txNV9ZZTZkc0FJdjRUMWUtbjFNdnpWa1NlOHROcjhDTGhUSjVQNFFjdC1TdEtBR0JibVZSR25xTGZHMm1xcUNkRHhtQ1ZUWFdtaTBmNHE3WlZvTDR3SzdSeDlHMW1GMjVoM0ZZbXpMWVg?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "IonQ Aktie: Weiterverkauf neuer Aktienpakete",
-     "source": "Finanztrends",
-     "published_at": "2026-12-22T12:44:00+09:00",
-     "url": "https://www.finanztrends.de/news/ionq-aktie-weiterverkauf-neuer-aktienpakete/",
-     "provider": "bing_news"
+     "title": "IonQ and Rigetti Soar 28% in a Week as Quantum Stocks Rally With Tech. Take Profits, or Buy More?",
+     "source": "TIKR.com",
+     "published_at": "2026-12-22T23:22:12+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qMzVMRWN2S0FWRW9VOWhhcmZDcEtIV0FhTk1BbVdTdEp2ZUJ1YmR2cHZzN1lBdkVDMHNsQmVKWGpxZFpGQTRNNGkyTlo1bFJ1X2piN2NXb1d4NkdZUHAwUkxUNnNyTWNWSmcwbUhRdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "IONQ, 기존 주주 보유 주식 345만179주 재매각 위한 투자설명서 보충서류 제출",
+     "source": "Investing.com 한국어",
+     "published_at": "2026-12-22T20:21:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Id0d4N1Z5Tll4Nm03bWE5dXg4NjZpakxaekhEZEJTNTYycHphdDBJcDB4SVJQOWtNTjE5U0djN1pHbXRkdlA0M1ZuZkFsV0FqajdGOFB5WkJURXJjakVOcnQwc25sc3VGN0Fpdk93UQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "아이온큐, 매도 주주 발행 보통주 최대 345만 주 재매각 등록",
+     "source": "데이터투자",
+     "published_at": "2026-12-22T20:06:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oTE8wRU9wSU9iQWVqVC0xTjZXQmpjUVhCY0VmTTFtbU9FRXlmSFVvU01WNWljSUhBZFdBcERnZnZsYXdIOV9ndTkwUjZsTnhjcE5ES2dBTVpRMm54RDNLbHFvcHMydmRaYlBIODVrVG5aVjg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "아이온큐(IONQ) 주가 전망 2026: 평균 목표가 54달러, 스카이워터 인수와 엔비디아 협업",
+     "source": "Mitrade",
+     "published_at": "2026-12-22T19:16:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM08zbU5qZ0ZVZ0JuTWZzYXFQVUQyLWZtYzFHMmVoT1FRRlg1VGRsVllYLXJpb0o5aDZsOC1wWGpjQmNaVk1JdE55Z1hrLUMyU0cxX012Q2JVdmtqa0JnTzZOQjhadUJ4ZGM2MXRBTkd5eS1zanRzU3dyVUFTYWxCbHNKSQ?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-23T08:00:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 4,
    "keyword": "보험",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 88,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"강원대병원, 건강보험 빅데이터 분석센터 개소…강원권 연구 거점 마련\" — 의학신문 등 12건이 함께 보도됐어요.",
+   "heat_score": 81,
+   "news_count": 95,
+   "news_new_1h": 16,
+   "news_provider": "Google News",
+   "summary": "\"악사손해보험, 보육 아동 지원 ‘크리스마스 온기 소원우체국’ 진행\" — 보험신보 등 95건이 함께 보도됐어요.",
    "related_naver": [
     "보험종류",
     "저축성연금보험",
@@ -152,19 +339,19 @@
    ],
    "related_topics": [
     {
-     "label": "DB손해보험",
+     "label": "건강보험",
      "from": "news"
     },
     {
-     "label": "실손보험",
+     "label": "내년",
+     "from": "news"
+    },
+    {
+     "label": "실손보험료",
      "from": "news"
     },
     {
      "label": "보험료",
-     "from": "news"
-    },
-    {
-     "label": "어쩌나",
      "from": "news"
     },
     {
@@ -186,54 +373,54 @@
    ],
    "articles": [
     {
-     "title": "강원대병원, 건강보험 빅데이터 분석센터 개소…강원권 연구 거점 마련",
-     "source": "의학신문",
-     "published_at": "2026-12-23T00:54:00+09:00",
-     "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3019553",
-     "provider": "bing_news"
+     "title": "악사손해보험, 보육 아동 지원 ‘크리스마스 온기 소원우체국’ 진행",
+     "source": "보험신보",
+     "published_at": "2026-12-23T09:20:41+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94c0JpMDBLOFc4NThjYVpCMFFFMlZFWlZSWGVYVEhqbU1ybFpESHZUY3EwNmI2S1BjYzhhYjlGa214Rm93UGcyZ01FUFNneE1kcGVoNnp2QTdBTVNkdEdHMHdsWGs1UndSNXlF?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "비싸진 실손보험, 갈아타기만 답은 아니다…보험료 절감법은",
-     "source": "투데이신문",
-     "published_at": "2026-12-23T00:21:00+09:00",
-     "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131896",
-     "provider": "bing_news"
+     "title": "“동료 보험설계사가 직접 가르친다”…인카금융서비스, 사내강사 지원자 4배 몰려",
+     "source": "디지털데일리",
+     "published_at": "2026-12-23T09:16:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YME9FLUdkR1JVWDV4WVkySDZpMndxWlc5ZzU1UmhvdEI5MDhSWVR6TGJRLUJtOVN1OW9ydzNxYUEtdFpNbWtxejVtUFJCZHVtZy1rVDNEMUxON2x1dGtmeUh3?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "서울중앙지법, 백내장 시술 미고지로 간편보험 해지한 생보사 무효 판결",
-     "source": "스페셜타임스",
-     "published_at": "2026-12-22T22:10:00+09:00",
-     "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=501350",
-     "provider": "bing_news"
+     "title": "꽉 막힌 금융권 인사…임기 끝난 생보·손보협회장, 후임 뽑을 위원회도 못 꾸려",
+     "source": "조선일보",
+     "published_at": "2026-12-23T09:15:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb3FnYnBEdmF6Z0piN2oydk55czJEdVk4NURXLWx6RGVJbS1IV0U4anFwcW1wUWliQ1dhX2tmVmExVmROMUFFVUpmUW14YkdlVHNzTE5vLWpSTGYyZVF2OEE2b0NDd2ZkSmVwU2w5VG1xd2l2aXNFU2Y2aFNCdTRPUHlZc3gzb0hmU2l5SVpn?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "“헤어졌는데 차는 어쩌나”… 공동명의 지분 이전부터 보험·할부 정리법",
-     "source": "twig24",
-     "published_at": "2026-12-22T22:02:00+09:00",
-     "url": "https://www.twig24.com/news/2026/12/22/20261222500207",
-     "provider": "bing_news"
+     "title": "롯데손해보험, 장애인 고용 아이디어 공모전 최우수상 수상",
+     "source": "보험신보",
+     "published_at": "2026-12-23T09:14:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYYzh6VWppT2N0SzlqRmNabHFxV3ZxbG53VDRUMGFTcTQtc2lvUW94Qk9fOU5RQW1XRlZqckxsM19jdXZIVGM3ekY5ZmtNZW9vYmFBNHdfRTJ5UnJlSU9SZFp1S3JPREZJYmJJ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "이틀 부족한 보험 혜택 기준…“보상 못 받으면 어쩌나”",
-     "source": "KBS 뉴스",
-     "published_at": "2026-12-22T20:22:00+09:00",
-     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745525",
-     "provider": "bing_news"
+     "title": "카카오페이손해보험, 임직원 유기동물 돌봄 봉사활동 실시",
+     "source": "전자신문",
+     "published_at": "2026-12-23T09:10:42+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KcWtTYmRWTFlUeWc4aWhNSVJjVTFQVEQ1RDNoa1NzYUFrX1ZFelN4dzZLMEFORGxpX19hWS0yb0dqdW9zeHE0YmNkMF93Zw?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-23T07:40:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 5,
    "keyword": "삼성sdi",
-   "prev_rank": 2,
-   "rank_change": "▼1",
+   "prev_rank": 3,
+   "rank_change": "▼2",
    "traffic": "500+",
-   "heat_score": 90,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"삼성SDI, 사이버 보안 힘 쏟는 이유…배터리 안전 새 기준\" — financialpost 등 12건이 함께 보도됐어요.",
+   "heat_score": 77,
+   "news_count": 35,
+   "news_new_1h": 7,
+   "news_provider": "Google News",
+   "summary": "\"DB證 \"삼성SDI, 전기차 배터리 회복 지연…목표가 70만원으로 하향\"\" — 아주경제 등 35건이 함께 보도됐어요.",
    "related_naver": [
     "삼성sdi 주가",
     "삼성sdi 채용",
@@ -250,15 +437,15 @@
      "from": "news"
     },
     {
-     "label": "타타대우",
+     "label": "이재용",
      "from": "news"
     },
     {
-     "label": "BYD",
+     "label": "GV90",
      "from": "news"
     },
     {
-     "label": "LG에너지솔루션",
+     "label": "ESS",
      "from": "news"
     },
     {
@@ -280,54 +467,54 @@
    ],
    "articles": [
     {
-     "title": "삼성SDI, 사이버 보안 힘 쏟는 이유…배터리 안전 새 기준",
-     "source": "financialpost",
-     "published_at": "2026-12-22T20:50:00+09:00",
-     "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308251",
-     "provider": "bing_news"
+     "title": "DB證 \"삼성SDI, 전기차 배터리 회복 지연…목표가 70만원으로 하향\"",
+     "source": "아주경제",
+     "published_at": "2026-12-23T09:12:57+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TRGNXb0lEM2FqM3hVd19TdWx3WXE3dnNSWEo5M1VXRzRHOXppN0pBLUFCNVlTTzBaSkpQTTZhZHlDRUJob3hlVjU4X2RuQWYzeEt6MGVqS2RLZw?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "[이넷뉴스 브랜드평판] 삼성SDI, 전력저장장치 ESS 상장기업 12월 1위···LG에너지솔루션·SK이노베이션 뒤이어",
-     "source": "이넷뉴스",
-     "published_at": "2026-12-22T13:55:00+09:00",
-     "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=57702",
-     "provider": "bing_news"
+     "title": "DB證 “삼성SDI, ESS 수주 늘었지만 전기차 배터리 부진⋯목표가↓”",
+     "source": "이투데이",
+     "published_at": "2026-12-23T09:07:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoZldVX1JQUUU3TmV1ZkxZVkY3LW9BWGVaRjBxa3NYUG0tSVhSaU5GM2NTVkpvV0lZWWI5Z3NmdHJXaUpTOWVYd2t6dmNSS3RCeGZwRw?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "삼성SDI 대체 왜 빠질까? 이구간 지지 확인이 핵심",
-     "source": "서울경제TV on MSN",
-     "published_at": "2026-12-22T12:12:42+09:00",
-     "url": "https://www.msn.com/ko-kr/news/other/%EC%82%BC%EC%84%B1sdi-%EB%8C%80%EC%B2%B4-%EC%99%9C-%EB%B9%A0%EC%A7%88%EA%B9%8C-%EC%9D%B4%EA%B5%AC%EA%B0%84-%EC%A7%80%EC%A7%80-%ED%99%95%EC%9D%B8%EC%9D%B4-%ED%95%B5%EC%8B%AC/vi-AA2k7p4Q",
-     "provider": "bing_news"
-    },
-    {
-     "title": "삼성SDI, 장중 5.5%대 하락하며 44만4000원 기록",
+     "title": "이재용 삼성 회장, GV90 계약…삼성SDI 배터리 탑재",
      "source": "재경일보",
-     "published_at": "2026-12-22T11:24:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1185441",
-     "provider": "bing_news"
+     "published_at": "2026-12-23T08:59:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tQVZ4a096MF9xRWpTNDJwU3JvU1NrNVNUUFRmX3dtanZwdGw3QUN2NkxyUUdRaFg3eU9ydFhuUnV2SXJ1dWFVbVFPcw?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "삼성SDI 주가 6% 급락…헝가리 공장 사용승인 절차 정지·공매도 잔고 반등",
-     "source": "톱스타뉴스 on MSN",
-     "published_at": "2026-12-22T07:17:58+09:00",
-     "url": "https://www.msn.com/ko-kr/money/%EA%B2%BD%EC%A0%9C/%EC%82%BC%EC%84%B1sdi-%EC%A3%BC%EA%B0%80-6-%EA%B8%89%EB%9D%BD-%ED%97%9D%EA%B0%80%EB%A6%AC-%EA%B3%B5%EC%9E%A5-%EC%82%AC%EC%9A%A9%EC%8A%B9%EC%9D%B8-%EC%A0%88%EC%B0%A8-%EC%A0%95%EC%A7%80-%EA%B3%B5%EB%A7%A4%EB%8F%84-%EC%9E%94%EA%B3%A0-%EB%B0%98%EB%93%B1/ar-AA2k6A4w",
-     "provider": "bing_news"
+     "title": "하트-하트재단, 15년째 이어온‘나눔트리 캠페인’으로 연말 나눔 확산",
+     "source": "웰페어뉴스",
+     "published_at": "2026-12-23T08:52:27+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42d3ZFbFdialh4TVlwRjlrRHA3X3dIRW9nM3h4eF9Kc3ZySmFjc182SnhlOUdNNGczR2paSjlvUFA0OHlxYTdDQjNIRWlHdDc4OHk4RGVqQ3g5YzVlTU9zTlVlQmNkbnBtbTVYSHRXRQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "삼성SDI 주가 44만원까지 하락…헝가리 공장 승인 절차 정지",
+     "source": "재경일보",
+     "published_at": "2026-12-23T08:48:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pU1VtMUFpWFM2bE4xTFNYNXFCYXVGbnZhVkRFM0p3S29zY2hNXzF5ZUV4eWtGV0xmRWZNQVdjWndTbFA4MlFPc3JDbw?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-23T07:30:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 6,
    "keyword": "불",
-   "prev_rank": 3,
-   "rank_change": "▼1",
-   "traffic": "100+",
-   "heat_score": 78,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"태안 해상 좌대 낚시터서 불…1시간여만에 꺼져\" — 연합뉴스 등 12건이 함께 보도됐어요.",
+   "prev_rank": 4,
+   "rank_change": "▼2",
+   "traffic": "200+",
+   "heat_score": 76,
+   "news_count": 100,
+   "news_new_1h": 3,
+   "news_provider": "Google News",
+   "summary": "\"태안 해상 좌대 낚시터서 불…1시간여만에 꺼져\" — 연합뉴스 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "불꽃야구",
     "불후의명곡",
@@ -340,23 +527,27 @@
    ],
    "related_topics": [
     {
-     "label": "스틸타카",
+     "label": "대피",
      "from": "news"
     },
     {
-     "label": "17년",
+     "label": "서울",
      "from": "news"
     },
     {
-     "label": "사령탑",
+     "label": "1명",
      "from": "news"
     },
     {
-     "label": "멜빈",
+     "label": "포항",
      "from": "news"
     },
     {
      "label": "붉은사막",
+     "from": "suggest"
+    },
+    {
+     "label": "붉은장미",
      "from": "suggest"
     },
     {
@@ -366,62 +557,58 @@
     {
      "label": "불닭볶음면",
      "from": "suggest"
-    },
-    {
-     "label": "불닭",
-     "from": "suggest"
     }
    ],
    "articles": [
     {
      "title": "태안 해상 좌대 낚시터서 불…1시간여만에 꺼져",
      "source": "연합뉴스",
-     "published_at": "2026-12-22T20:04:00+09:00",
-     "url": "https://www.yna.co.kr/view/AKR20261223032200063",
-     "provider": "bing_news"
+     "published_at": "2026-12-23T09:04:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BVXBqd0p5Q0hOc3NqbEt6NkxBM1pWNGEtVjBvUTZ4cXBGVEhNRFdpOWxtWHFJQkVmOXpJRVdYdzE3Y2lxWFlFOEZHRkhIUVgxU3hPanI5RFhnRTjSAWBBVV95cUxQUGdpUmJlUENRWGUwQ3J6SVVZbzl1RGlnZUVscTA5ZFAyeHNRN3phZWgxeFZscjRyRXJuSWNfelFOTkZuWUNlMzcyMC1IalBpN08taml6MmJTdkl1X01SRm4?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "경남도, 홍콩·태국 공략해 70만 불 수출 길 텄다",
-     "source": "뉴스경남",
-     "published_at": "2026-12-22T19:39:00+09:00",
-     "url": "https://www.newsgn.com/news/articleView.html?idxno=593063",
-     "provider": "bing_news"
+     "title": "이재용 주식만 39조원, 1년 새 14조 불었다…방시혁은 ‘반토막’",
+     "source": "서울신문",
+     "published_at": "2026-12-23T08:52:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FbGdjVFNsZnFTZk1PdC1KUHZiWWpBNjZiTDJhb1Y5VWVBSWJjWTNjbUg0SkxJU1duclczMW9RenRCTTV6UDM3OW1fOTllaS1LVjFFNzNiYnkwZndOSXlYMXBrcFlUM21zUFFpejN1T1hUYXh5S2JSMWlRUFY5UQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "포항스틸러스, 39세 멜빈 불 감독 선임…‘스틸타카’ 재건 맡긴다",
-     "source": "경북일보",
-     "published_at": "2026-12-22T19:35:00+09:00",
-     "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095340",
-     "provider": "bing_news"
+     "title": "칠곡 경부고속도로 양방향서 화재·추돌…차량정체 극심",
+     "source": "뉴시스",
+     "published_at": "2026-12-23T08:40:41+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XTldaQUZicURLUG5VM01YeEpPZjRJS083dGliUGRYczFwXy12b1VNV29YQ3diVHh0Vk5OMjhmajJLZmF4TS1kMnMyZ1dyanNiUVZUVk15dDZsd2l2WkVmUNIBeEFVX3lxTE95b0c4eE1oR25wbDVHVmhOZnJ3NnZqS1pCa21kd0l0RTd6TzhyVkFPUkxqR3VXcUxIWVBnVFVyUDhMR05NVFVlYkVFTmkyQjhNOGJJbTIxaDE4amRIaUpQaDMzT29RY2MyNHpaOEFrS3BOZnhjS05qOQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "[오피셜] 포항, 'K리그 최초 네덜란드 국적 감독' 멜빈 불 선임! 17년 만에 외인 사령탑→스틸타카 재건 나선다",
-     "source": "머니투데이",
-     "published_at": "2026-12-22T19:20:00+09:00",
-     "url": "https://www.mt.co.kr/sports/2026/12/22/2026122218120388441",
-     "provider": "bing_news"
+     "title": "서울 성동구 아파트서 불‥70명 대피",
+     "source": "MBC 뉴스",
+     "published_at": "2026-12-23T08:08:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1POEp1TmZQeERDZnY0VDdCUWlWMzVFaUlxSTVFRjJEc1hwZTEwakwzTGVyTDFOTWJVcjRYTlBaRWxmUld5dnlOM21EQkl5MXI5TU91NmpkR2NqNFAyRGxfRDFXcFBuMWRjbVZrWXRfbXF5YlJGTTlYVdIBeEFVX3lxTE5lWkhRSDVqaERBWGNNdndmeHJYM18wVHpUN01DX3VWNVBIUGJUeWJHT29tWnBKcXZfa25TOWpMUmZUUFJBRzI2Q0dyMktwY196b0NIeWpZVzRVa3hPUDhkMTJZN2Jqdk5ZWHJqbXMzYXR0WDFTVDdoeQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "‘대학 총궐기’ 불 떨어져서야… 김민석 “직접 소통”",
-     "source": "twig24",
-     "published_at": "2026-12-22T18:53:00+09:00",
-     "url": "https://www.twig24.com/news/2026/12/23/20261223001002",
-     "provider": "bing_news"
+     "title": "불 끄는 손길, 연탄 600장으로 온기",
+     "source": "양산신문",
+     "published_at": "2026-12-23T07:40:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1IbUhJRnJCSTFYeldJTWRnbUdoWUYxcTBHNHBBSWdWZG1xNDZsMUF6emxXWnRvZ0xxZUpiU3BtVmRFT2tZQVpXcjE1TWNvdk50ZXBmZjBaS2lreDc2UUpxOU51dkZvOTBjN3VDbWJfWQ?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-23T07:30:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 7,
    "keyword": "nvda",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "prev_rank": 5,
+   "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 78,
-   "news_count": 11,
+   "heat_score": 68,
+   "news_count": 49,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"Why did Nvidia stock crash today after S&P…\" — The Economic Times 등 11건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"[서학개미 레이더] 엔비디아 주가 4.6% 털렸다…비트코인은 8.5% 급등\" — 코인리더스 등 49건이 함께 보도됐어요.",
    "related_naver": [
     "nvda 주가",
     "nvda 토스",
@@ -434,19 +621,19 @@
    ],
    "related_topics": [
     {
-     "label": "Nvidia",
+     "label": "엔비디아",
      "from": "news"
     },
     {
-     "label": "AI",
+     "label": "GraniteShares",
      "from": "news"
     },
     {
-     "label": "China",
+     "label": "Daily",
      "from": "news"
     },
     {
-     "label": "Why",
+     "label": "ETF",
      "from": "news"
     },
     {
@@ -462,154 +649,60 @@
      "from": "suggest"
     },
     {
-     "label": "nvda per",
+     "label": "nvdausdt",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "Why did Nvidia stock crash today after S&P downgrade? Will Trump's decision on the US China chip export bill trigger another NVDA sell-off?",
-     "source": "The Economic Times",
-     "published_at": "2026-12-22T19:28:00+09:00",
-     "url": "https://economictimes.indiatimes.com/world/business/why-did-nvidia-stock-crash-today-after-sp-downgrade-will-trumps-decision-on-the-us-china-chip-export-bill-trigger-another-nvda-sell-off/articleshow/136959870.cms",
-     "provider": "bing_news"
+     "title": "[서학개미 레이더] 엔비디아 주가 4.6% 털렸다…비트코인은 8.5% 급등",
+     "source": "코인리더스",
+     "published_at": "2026-12-23T08:16:43+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE13clp1QlFRczZIRm80Z01MSXdTQXN6SmNERldPSEJoMmlWS3dwTk5hUnZyWGNCMlFQV3VVdXNlb1ZMQmZrdW1KSUFB?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "INTC, NVDA Stocks In Focus: Nvidia’s China Setback Reportedly Opens A $20B Door For Intel",
-     "source": "Yahoo Finance",
-     "published_at": "2026-12-22T10:26:00+09:00",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/intc-nvda-stocks-focus-nvidia-092725147.html",
-     "provider": "bing_news"
+     "title": "[오늘장특징주]엔비디아, 나이키, 길리어드 사이언스",
+     "source": "이데일리",
+     "published_at": "2026-12-23T07:11:54+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOY0RRcklsR3R1VVYzMWFHVEhaSTIxWDJaT3NXMl9LZVlHR0lRT2trYzJFY2ZIMEdNbl83eWNrSTJ2dUxZZmNhaDhMYXdfeTZsQWZweXVtMk9oMTVsZGhVcHBiVUxYRXRGT1JJVGltX2JjOW1iNERJRWQ4bmVVbTVtZA?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "MU, NVDA, AMD In Spotlight As Beth Kindig Warns Next-Gen AI Memory Could Worsen DRAM Shortage",
-     "source": "Yahoo Finance",
-     "published_at": "2026-12-22T08:33:00+09:00",
-     "url": "https://finance.yahoo.com/technology/ai/articles/mu-nvda-amd-spotlight-beth-073332612.html",
-     "provider": "bing_news"
+     "title": "[美특징주]이란산 드론서 엔비디아 칩 발견…하락했던 주가는 시간외서↑",
+     "source": "이데일리",
+     "published_at": "2026-12-23T06:59:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVmYzQjFENVZxZlpQc0hUdkVwTzFGazdLSEd1OGtGRWRkVkNBdTltcVd0VU8xWU05WGFWaHZpdUZvVENJRXdSTHdfckVPcG1PNXJNeFJENTVhVEhDNFg0U29XZDkxZTJpUGdhY1NFQTZkQ2Q5XzlOVFRSQ19CNk1Mdw?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "美股异动 | 芯片出口管制法案待众议院表决 英伟达(NVDA.US)开盘涨超2%",
-     "source": "搜狐",
-     "published_at": "2026-12-21T23:38:00+09:00",
-     "url": "https://www.sohu.com/a/1117935944_122135483",
-     "provider": "bing_news"
+     "title": "[美특징주]제프 킬버그 “엔비디아 주가 급락, 매력적 매수 기회”",
+     "source": "이데일리",
+     "published_at": "2026-12-23T05:31:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMnhEMm5UT1VLWWR4X3BRSTU5cWZfS3NSbV9EV2c1RVdmVmZ3dVByRmwyOXNUUTZVXzEtdHAyS0p4cXBiSnc5OHRPZ1BjdV9KbmpGdnZnYXE5bE5kMHNfdC1MWGZFanpFYjZyeVllRlFEWXBUMF9YR08tWVF6LXNzWg?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "NVDA",
-     "source": "Seeking Alpha",
-     "published_at": "2026-12-21T17:00:00+09:00",
-     "url": "https://seekingalpha.com/symbol/NVDA/momentum/performance",
-     "provider": "bing_news"
+     "title": "[오후장특징주]엔비디아, 스페이스X 샤크닌자",
+     "source": "이데일리",
+     "published_at": "2026-12-23T05:30:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYVJWa3htX05rWjRXcXdWOGMtRzhpazA2XzNEbDFhcDhrcmltNGMxa1BYNFQ1V1NoNzZrYkQxZno2eUR4bnVwWlZPeVJ1dGNMNElObFFYWjk3WW0yRnM0V3lDMmlnZEdZcnNTdHgwc1JmQjJKWmFRZVo2TUxDZmVhOQ?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-23T07:20:00+09:00"
   },
   {
-   "rank": 6,
-   "keyword": "오픈ai",
-   "prev_rank": 5,
+   "rank": 8,
+   "keyword": "환태평양 조산대",
+   "prev_rank": 7,
    "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 85,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"[Biz & Now] KB금융, 오픈AI와 ‘AI 전환’방안 논의\" — 중앙일보 등 12건이 함께 보도됐어요.",
-   "related_naver": [
-    "오픈ai 상장",
-    "오픈ai 주가",
-    "오픈ai 대표",
-    "오픈ai 뜻",
-    "오픈ai 종류",
-    "오픈ai 순위",
-    "오픈ai 주식",
-    "오픈ai 팝업"
-   ],
-   "related_topics": [
-    {
-     "label": "AI",
-     "from": "news"
-    },
-    {
-     "label": "KB금융",
-     "from": "news"
-    },
-    {
-     "label": "최첨단",
-     "from": "news"
-    },
-    {
-     "label": "전환",
-     "from": "news"
-    },
-    {
-     "label": "오픈ai 상장",
-     "from": "suggest"
-    },
-    {
-     "label": "오픈ai 주가",
-     "from": "suggest"
-    },
-    {
-     "label": "오픈ai api",
-     "from": "suggest"
-    },
-    {
-     "label": "오픈ai 코덱스",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "[Biz & Now] KB금융, 오픈AI와 ‘AI 전환’방안 논의",
-     "source": "중앙일보",
-     "published_at": "2026-12-23T01:01:00+09:00",
-     "url": "https://www.joongang.co.kr/article/25489978",
-     "provider": "bing_news"
-    },
-    {
-     "title": "살기 위해 요새를 짓는 억만장자들…AI 인류 종말 시나리오 돌입했나",
-     "source": "헤럴드경제",
-     "published_at": "2026-12-22T18:30:00+09:00",
-     "url": "https://biz.heraldcorp.com/article/10977515",
-     "provider": "bing_news"
-    },
-    {
-     "title": "“칩 최적화하랬더니 AI끼리 결혼식하고 딸까지 만들어”⋯오픈AI 실험용 모델 중단",
-     "source": "국민일보",
-     "published_at": "2026-12-22T18:29:00+09:00",
-     "url": "https://www.kmib.co.kr/article/20261222501716",
-     "provider": "bing_news"
-    },
-    {
-     "title": "\"99%는 과거에 산다\"…최첨단 AI에 빗장 거는 오픈AI·앤트로픽",
-     "source": "한국경제",
-     "published_at": "2026-12-22T18:01:00+09:00",
-     "url": "https://www.hankyung.com/article/202612236542i",
-     "provider": "bing_news"
-    },
-    {
-     "title": "결혼식 올리고 ‘딸’까지 만든 오픈AI 에이전트",
-     "source": "한국경제",
-     "published_at": "2026-12-22T13:52:00+09:00",
-     "url": "https://www.hankyung.com/article/202612225111i",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-23T07:10:00+09:00"
-  },
-  {
-   "rank": 7,
-   "keyword": "환태평양 조산대",
-   "prev_rank": 6,
-   "rank_change": "▼1",
-   "traffic": "500+",
-   "heat_score": 69,
+   "heat_score": 61,
    "news_count": 5,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"‘불의 고리’에서 잇따른 강진… 그럼에도 일본과 대만의 선택은 원자력이다\" — ainews1 등 5건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"일본·인도네시아·미국에서 동시에 지진... 불의 고리 대지진 예고일까\" — 조선일보 등 5건이 함께 보도됐어요.",
    "related_naver": [
     "환태평양 조산대 뜻",
     "환태평양 조산대 대만",
@@ -626,6 +719,10 @@
     },
     {
      "label": "고리",
+     "from": "news"
+    },
+    {
+     "label": "지진",
      "from": "news"
     },
     {
@@ -647,62 +744,152 @@
     {
      "label": "환태평양 조산대 범위",
      "from": "suggest"
-    },
-    {
-     "label": "환태평양 조산대 영어로",
-     "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "‘불의 고리’에서 잇따른 강진… 그럼에도 일본과 대만의 선택은 원자력이다",
-     "source": "ainews1",
-     "published_at": "2026-12-21T12:38:00+09:00",
-     "url": "https://www.ainews1.co.kr/news/articleView.html?idxno=40020",
-     "provider": "bing_news"
+     "title": "일본·인도네시아·미국에서 동시에 지진... 불의 고리 대지진 예고일까",
+     "source": "조선일보",
+     "published_at": "2026-12-22T17:51:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOE9rbnJYVVZpRnV3QW91WnZKTE93Y3RkbFVlNEdfNnJVODNwandaNzZMVVI0VzFkVTRqci1HcU8xS3U5VXNJblNzVXJDZDY2MHVORHBGWmJBb2VhcTR4Y1l2aURxTHRUdEZ0T01nZE13QkdxcWQ1b0s4akRnN0s4c2p2c2taT0d2WVRBZlg4TlNmRjh3ejFIQ1BoSk12eWgt?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "홋카이도 7.4 강진 5분 전 美에서도… ‘불의 고리’ 주목받는 이유",
      "source": "재경일보",
-     "published_at": "2026-12-21T11:06:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1182216",
-     "provider": "bing_news"
+     "published_at": "2026-12-21T10:06:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBScHcyVjU4M0xwVWk5T1dkY1BCUC1qN2d3WkdTV0swaEFOaXB6VXlCZElJZllqTFNxWlJkblN6UW9DM1lUUDczVEhuUQ?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "‘불의 고리’서 잇따라 지진... 대재앙의 전조인가",
-     "source": "조선일보 on MSN",
-     "published_at": "2026-12-20T07:19:33+09:00",
-     "url": "https://www.msn.com/ko-kr/news/world/%EB%B6%88%EC%9D%98-%EA%B3%A0%EB%A6%AC-%EC%84%9C-%EC%9E%87%EB%94%B0%EB%9D%BC-%EC%A7%80%EC%A7%84%EB%8C%80%EC%9E%AC%EC%95%99%EC%9D%98-%EC%A0%84%EC%A1%B0%EC%9D%B8%EA%B0%80/ar-AA2jYcmO",
-     "provider": "bing_news"
+     "source": "조선일보",
+     "published_at": "2026-12-20T15:25:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONUdxWUlYM014Yy01VnNneWlkdDlFOFA1Y2dVRGR4NjBzX0lxeUxEVU9VM3FsUnVJSTYwbGI0NmJtX2N0YjVJUURBSmt6eXZHRVZXS3o3N09yX1B5QTdrc0psLUtKMjhmMF9YOFg2OVF4elVZa0lYd0gwUTU0NDhhMDJsaVUwTjllMGs1cXpFNDc4MUtQdlFDYXRIdlMtQQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "아이슬란드 지열 에너지, 한 달 난방비 5만 원 가능하게 한 비결",
-     "source": "에프이타임스",
-     "published_at": "2026-12-19T23:50:00+09:00",
-     "url": "https://www.famtimes.co.kr/news/articleView.html?idxno=707160",
-     "provider": "bing_news"
+     "title": "‘불의 고리’ 불붙나…에콰도르 7.8 강진, 최소 28명 사망",
+     "source": "JTBC",
+     "published_at": "2026-12-19T23:24:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhd2Z2dUxaeTB0NFBHRjhDOFZTR2txNkhZTy02cFFDUzNOM1Z5aGxQR2lCWjhaRkU4NnVaQmN1clNsWEVIR3lfekxYelRxOVMzcDZIQw?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "환태평양 조산대 화산 75% 집중, 대도시 아래 숨겨진 분화 위험",
-     "source": "에프이타임스",
-     "published_at": "2026-12-19T00:34:00+09:00",
-     "url": "https://www.famtimes.co.kr/news/articleView.html?idxno=707103",
-     "provider": "bing_news"
+     "source": "팸타임스 FAM Times",
+     "published_at": "2026-12-19T08:34:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zUUpySDVLUXZxemtjM2p5MVVwRVBFWTY3ZTl0TXJDWVFDdGJxNE1lVWtpRDdRcXpIZ3paUmxkZ2VyaGZMWHRLZkxuY1pycERnUFlmNWVBcnhZSTg0Yms4Rm9sS2FnbmVVeUpYWk53?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-23T07:10:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
+   "keyword": "오픈ai",
+   "prev_rank": 6,
+   "rank_change": "▼3",
+   "traffic": "1000+",
+   "heat_score": 76,
+   "news_count": 96,
+   "news_new_1h": 4,
+   "news_provider": "Google News",
+   "summary": "\"오픈AI, '보이저·GPT-Ada' 제한 공개\" — 유스연합 등 96건이 함께 보도됐어요.",
+   "related_naver": [
+    "오픈ai 상장",
+    "오픈ai 주가",
+    "오픈ai 대표",
+    "오픈ai 뜻",
+    "오픈ai 종류",
+    "오픈ai 순위",
+    "오픈ai 주식",
+    "오픈ai 팝업"
+   ],
+   "related_topics": [
+    {
+     "label": "AI",
+     "from": "news"
+    },
+    {
+     "label": "KB금융",
+     "from": "news"
+    },
+    {
+     "label": "모델",
+     "from": "news"
+    },
+    {
+     "label": "오픈AI와",
+     "from": "news"
+    },
+    {
+     "label": "오픈ai 상장",
+     "from": "suggest"
+    },
+    {
+     "label": "오픈ai 주가",
+     "from": "suggest"
+    },
+    {
+     "label": "오픈ai api",
+     "from": "suggest"
+    },
+    {
+     "label": "오픈ai 코덱스",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "오픈AI, '보이저·GPT-Ada' 제한 공개",
+     "source": "유스연합",
+     "published_at": "2026-12-23T09:16:27+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LUlQySG9iN2V6TVBGWUhwYzBSZUgtNGlQZi0yWEJCT2c5bXR6bGlXa3RYZEFSRUxQdVIwODZEYnNkX3BhUlJIODZYalZZTUcwQnFB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "오픈AI 에이전트 통제 이탈…자체 목표 추구로 실험 중단",
+     "source": "재경일보",
+     "published_at": "2026-12-23T08:50:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LNVpNV0FaNHBSZHpVMWNaSE9SQmVtajBmTVlCd3MyOEVRTURCbXVRbmhON0N0cTlEUUVjeU9ZS2lFRVFDQVczZjJfQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "내년 상장 추진하는 오픈AI…투심 악화·실적 부진 이중고",
+     "source": "한국경제",
+     "published_at": "2026-12-23T08:40:40+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RWm0wNHVRdGFnVzVhSU1aS2h6Z1FkUHFTVlUxMEJmUG5pNUNrakIwNzZSMVVPUXFmSFlpU2oxY0xqQzR1Zkhnc1R0amVrUWpsXzN2M2pjQ1Rfdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "1400억 내야 쓰는 美 오픈AI 신모델, AI ‘폐쇄 카르텔’",
+     "source": "리드경제",
+     "published_at": "2026-12-23T08:33:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yNHJ5aHFGZllHTDVIQ3BNYy10ZFdJWVN1OTkxWG84NG82UGlacklNWGNQT21xZUVpanBBZlA1U3lzN1dnWkQ1M0FVQWlpWVRJUm53RXNuckdYbFR0YXBNdzQtRTFXakk4SDV1U2VXTUk?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "오픈AI, 미공개 최상위 AI 모델 기업에 유료 선공개…수익성 강화 전략",
+     "source": "알파경제",
+     "published_at": "2026-12-23T07:53:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HZnI4UjBzUU93eW1YeVFLMDRQMWdpc1Y2Ulg4ZkRsNFhEZXY0N1NLZEhXVEhQU20wSVNNdVEzUkVoYTFCMWd0XzUwZkRoSVlFSVZjdElYekcxV1ExQU4tbmNHMGJGZGlHS2hQd2h3?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-23T07:10:00+09:00"
+  },
+  {
+   "rank": 10,
    "keyword": "나스닥 100",
-   "prev_rank": 7,
-   "rank_change": "▼1",
+   "prev_rank": 8,
+   "rank_change": "▼2",
    "traffic": "500+",
-   "heat_score": 75,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"뉴욕증시, 4거래일 연속 상승세…앤트로픽 9% 급락\" — 더페어뉴스 등 12건이 함께 보도됐어요.",
+   "heat_score": 68,
+   "news_count": 91,
+   "news_new_1h": 2,
+   "news_provider": "Google News",
+   "summary": "\"한화자산운용, 'PLUS 미국나스닥100' ETF 신규 상장\" — 글로벌뉴스통신GNA 등 91건이 함께 보도됐어요.",
    "related_naver": [
     "나스닥 100 선물",
     "타이거 나스닥 100",
@@ -715,19 +902,19 @@
    ],
    "related_topics": [
     {
-     "label": "ETF",
-     "from": "news"
-    },
-    {
-     "label": "미국나스닥100",
-     "from": "news"
-    },
-    {
      "label": "나스닥100",
      "from": "news"
     },
     {
-     "label": "PLUS",
+     "label": "앤트로픽",
+     "from": "news"
+    },
+    {
+     "label": "편입",
+     "from": "news"
+    },
+    {
+     "label": "ETF",
      "from": "news"
     },
     {
@@ -739,240 +926,52 @@
      "from": "suggest"
     },
     {
-     "label": "나스닥 100 etf",
+     "label": "나스닥 100 종목",
      "from": "suggest"
     },
     {
-     "label": "나스닥 100 종목",
+     "label": "나스닥 100 etf",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "뉴욕증시, 4거래일 연속 상승세…앤트로픽 9% 급락",
-     "source": "더페어뉴스",
-     "published_at": "2026-12-22T20:41:00+09:00",
-     "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98426",
-     "provider": "bing_news"
+     "title": "한화자산운용, 'PLUS 미국나스닥100' ETF 신규 상장",
+     "source": "글로벌뉴스통신GNA",
+     "published_at": "2026-12-23T08:35:46+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMczZwQWJQVzkzelkzSTk5RWVMTGVKYUt1SlZNNXNnRV9uMldTWk9pVEVyRHNyWTNWck1vNG5WRzlDU1NnRjhVMWRqNXhHblFhU19HQ3FwUjhtcUNUVGVsckFTdDJFQlpPX21NTng2dGFMQ1Nm?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "[서울데이터랩] 미 증시 혼조 마감…반도체 급락에 나스닥 1% 넘게 하락",
-     "source": "서울신문",
-     "published_at": "2026-12-22T17:11:00+09:00",
-     "url": "https://www.seoul.co.kr/news/economy/2026/12/23/20261223500005",
-     "provider": "bing_news"
+     "title": "앤트로픽, 나스닥100 편입 첫날 8.47% 하락",
+     "source": "재경일보",
+     "published_at": "2026-12-23T08:33:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9sNG14d2V3N0U3Unk3OWZ6enpFMEFaYVNuZS03dm9FNm1Tb0g1YWRZZUFqNU00MDc3UzJsTmd1ODJJYkRHMjl2UkFvVQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "최저 보수 0.0055%…'PLUS 미국나스닥100' ETF 상장",
-     "source": "머니투데이",
-     "published_at": "2026-12-22T16:11:00+09:00",
-     "url": "https://www.mt.co.kr/stock/2026/12/22/2026122214521196442",
-     "provider": "bing_news"
+     "title": "앤트로픽, 나스닥100 편입 이후 이틀간 11% 급락…변동성 확대",
+     "source": "블루밍비트",
+     "published_at": "2026-12-23T07:11:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Ub0p1Nk9ZclBZUlJXU2VnbERVUngtaUthUEVpcGx2d0ozRXkyZGFmX00xdnVyWFpPX3BoQTF0SFIxRVVIVFQyNmJ2Q3pZYVE4?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "서학 초고수들, 엔비디아 하루만에 ‘팔자’…나스닥100 상승 추종에 베팅",
-     "source": "한국경제",
-     "published_at": "2026-12-22T15:08:00+09:00",
-     "url": "https://www.hankyung.com/article/202612225239i",
-     "provider": "bing_news"
+     "title": "‘국내 최저 보수’ 믿고 골랐더니…ETF투자비용, 실제론 60배 넘었다",
+     "source": "매일경제 마켓",
+     "published_at": "2026-12-23T07:02:49+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZT09oTm9MRjVFMEY5ZG9ReW9NaDZFSDFvQ2FIZGtRaXRSVUhJeGJWUlFaNDk5cnZrTUpOSWwyVUFmUmdkdGVKcjNMb05oU1VFS3c?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "[美특징주] 나스닥100 편입 차익 매물에 디클로드 악재까지…앤스로픽, 개장전↓",
-     "source": "이데일리 on MSN",
-     "published_at": "2026-12-22T12:32:12+09:00",
-     "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%E7%BE%8E%ED%8A%B9%EC%A7%95%EC%A3%BC-%EB%82%98%EC%8A%A4%EB%8B%A5100-%ED%8E%B8%EC%9E%85-%EC%B0%A8%EC%9D%B5-%EB%A7%A4%EB%AC%BC%EC%97%90-%EB%94%94%ED%81%B4%EB%A1%9C%EB%93%9C-%EC%95%85%EC%9E%AC%EA%B9%8C%EC%A7%80-%EC%95%A4%EC%8A%A4%EB%A1%9C%ED%94%BD-%EA%B0%9C%EC%9E%A5%EC%A0%84/ar-AA2k7wd7",
-     "provider": "bing_news"
+     "title": "앤트로픽 또 7% 급락… AI 안전성 논란까지",
+     "source": "IT조선",
+     "published_at": "2026-12-23T07:02:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FZFBzS216R1M1Y1FPVXhWdWZjMC1mc05SbGREOXdnNEVJSUJ4ZEtVQ19oZFEtcFotLVlpaTNBUGlmeWJBVzlFbUlhYnpobVBzMUhxOHgyZWtTQlBXeHQweTFLOUtvQjV1MWVYVTRjMlXSAXRBVV95cUxPLWNSNTdQN19xWFoyRmhnZnRJd0VqRndpMmtIemZxbkNMYVgwUldOY2Nrb1lmQ2VKQkFaTWEtM0hiZDJwelJWZVdpRjViY1o4SUlOeXNYVnVSNlBOeEpKdl9oeVBTeER0QVJ0S3h2TGVQNElCTQ?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-23T07:10:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "필라델피아 반도체 지수",
-   "prev_rank": 8,
-   "rank_change": "▼1",
-   "traffic": "1000+",
-   "heat_score": 76,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"뉴욕증시, 美 반도체 급락에 코스피도 긴장…금리·유가 부담\" — the-today.com 등 12건이 함께 보도됐어요.",
-   "related_naver": [
-    "미국 필라델피아 반도체 지수",
-    "미국 필라델피아 반도체 지수 실시간",
-    "필라델피아 반도체 지수 실시간 지수",
-    "필라델피아 반도체 지수 실시간",
-    "필라델피아 반도체 지수 뜻",
-    "필라델피아 반도체 지수 종목",
-    "필라델피아 반도체 지수 선물",
-    "필라델피아 반도체 지수 etf"
-   ],
-   "related_topics": [
-    {
-     "label": "반도체지수",
-     "from": "news"
-    },
-    {
-     "label": "뉴욕증시",
-     "from": "news"
-    },
-    {
-     "label": "하락",
-     "from": "news"
-    },
-    {
-     "label": "급락",
-     "from": "news"
-    },
-    {
-     "label": "필라델피아 반도체 지수 실시간",
-     "from": "suggest"
-    },
-    {
-     "label": "필라델피아 반도체 지수 전망",
-     "from": "suggest"
-    },
-    {
-     "label": "필라델피아 반도체 지수 etf",
-     "from": "suggest"
-    },
-    {
-     "label": "필라델피아 반도체 지수 (sox)",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "뉴욕증시, 美 반도체 급락에 코스피도 긴장…금리·유가 부담",
-     "source": "the-today.com",
-     "published_at": "2026-12-22T18:34:00+09:00",
-     "url": "https://www.the-today.com/news/articleView.html?idxno=95598",
-     "provider": "bing_news"
-    },
-    {
-     "title": "[글로벌 마켓 뷰] 美 반도체 규제·엔비디아 신용 강등에 뉴욕증시 하락…필라델피아 반도체지수 4.6% 급락",
-     "source": "moneystorm.kr",
-     "published_at": "2026-12-22T17:40:00+09:00",
-     "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9918",
-     "provider": "bing_news"
-    },
-    {
-     "title": "美 반도체지수 4.6% 급락…대중 수출 규제·엔비디아 신용등급 강등",
-     "source": "파이낸셜뉴스",
-     "published_at": "2026-12-22T17:30:00+09:00",
-     "url": "https://www.fnnews.com/news/202612230621462096",
-     "provider": "bing_news"
-    },
-    {
-     "title": "[서울데이터랩] 미 증시 혼조 마감…반도체 급락에 나스닥 1% 넘게 하락",
-     "source": "서울신문",
-     "published_at": "2026-12-22T17:11:00+09:00",
-     "url": "https://www.seoul.co.kr/news/economy/2026/12/23/20261223500005",
-     "provider": "bing_news"
-    },
-    {
-     "title": "미 기술주 휘청, 반도체지수 4.5%↓⋯ 뉴욕증시 일제 하락",
-     "source": "국민일보",
-     "published_at": "2026-12-22T17:07:00+09:00",
-     "url": "https://www.kmib.co.kr/article/20261223500049",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-23T07:00:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "농협",
-   "prev_rank": 9,
-   "rank_change": "▼1",
-   "traffic": "200+",
-   "heat_score": 64,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"사천 사남농협, 지역 어르신 주거환경 개선봉사\" — 농민신문 등 12건이 함께 보도됐어요.",
-   "related_naver": [
-    "농협은행",
-    "농협 고객센터",
-    "농협하나로마트",
-    "농협 영업시간",
-    "농협 atm",
-    "농협카드",
-    "농협 점검시간",
-    "농협인터넷뱅킹"
-   ],
-   "related_topics": [
-    {
-     "label": "김포고촌농협",
-     "from": "news"
-    },
-    {
-     "label": "농협중앙회",
-     "from": "news"
-    },
-    {
-     "label": "안철상",
-     "from": "news"
-    },
-    {
-     "label": "대법관",
-     "from": "news"
-    },
-    {
-     "label": "농협인터넷뱅킹",
-     "from": "suggest"
-    },
-    {
-     "label": "농협은행",
-     "from": "suggest"
-    },
-    {
-     "label": "농협카드",
-     "from": "suggest"
-    },
-    {
-     "label": "농협몰",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "사천 사남농협, 지역 어르신 주거환경 개선봉사",
-     "source": "농민신문",
-     "published_at": "2026-12-23T01:01:00+09:00",
-     "url": "https://www.nongmin.com/article/20261221500498",
-     "provider": "bing_news"
-    },
-    {
-     "title": "“우량암소 한마리서 수정란 여러개 생산”…농협, OPU로 한우개량 앞당긴다",
-     "source": "농민신문",
-     "published_at": "2026-12-23T00:20:00+09:00",
-     "url": "https://www.nongmin.com/article/20261222500622",
-     "provider": "bing_news"
-    },
-    {
-     "title": "농협, 최고경영진 감시 외부에 맡긴다…안철상 전 대법관 위원장 선임",
-     "source": "financialpost",
-     "published_at": "2026-12-22T22:50:00+09:00",
-     "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308210",
-     "provider": "bing_news"
-    },
-    {
-     "title": "고교 때 농협중앙회 합격, 40년 농협맨으로 ‘승승장구’",
-     "source": "제주일보",
-     "published_at": "2026-12-22T21:33:00+09:00",
-     "url": "https://www.jejunews.com/news/articleView.html?idxno=2229638",
-     "provider": "bing_news"
-    },
-    {
-     "title": "김포고촌농협 ‘연말 나눔’",
-     "source": "경인일보",
-     "published_at": "2026-12-22T20:23:00+09:00",
-     "url": "https://www.kyeongin.com/article/1777378",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-23T06:50:00+09:00"
   }
  ],
  "daily": [
@@ -1153,5 +1152,5 @@
   "news_count": 34,
   "at": "2026-12-22T23:55:25+09:00"
  },
- "daily_runs": 39
+ "daily_runs": 40
 }
