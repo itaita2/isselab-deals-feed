@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-23",
- "updated_at": "2026-12-23T12:55:25+09:00",
- "updated_at_unix": 1797998125,
+ "updated_at": "2026-12-23T13:10:23+09:00",
+ "updated_at_unix": 1797999023,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 654,
+   "total": 650,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,20 +33,20 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-23T12:55:25+09:00"
+  "fetched_at": "2026-12-23T13:10:23+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "이재용",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 84,
    "news_count": 79,
-   "news_new_1h": 0,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"이재용, 주식가치 60% 늘어 39조 1위...주식부호 100명 가치 18조…\" — 서울이코노미뉴스 등 79건이 함께 보도됐어요.",
+   "summary": "\"[카드뉴스] 주식도 반도체도 내가 1등 이재용\" — 신아일보 등 79건이 함께 보도됐어요.",
    "related_naver": [
     "이재용 와이프",
     "이재용 임세령",
@@ -87,11 +87,25 @@
      "from": "suggest"
     },
     {
-     "label": "이재용 나이",
+     "label": "이재용 gv90",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "[카드뉴스] 주식도 반도체도 내가 1등 이재용",
+     "source": "신아일보",
+     "published_at": "2026-12-23T13:01:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rRjNZLTg2MjNHYnh4UE51NGNnRlR6em8xVm1aX3N1cExLUk01OHR4UUVnUHZmSUJUc0l2MlB4bGdPZk9GYW9PcThnQnMtSHBvMHIybUhmelJVRUtCZk9aNC1ZWXMwUU9FWHVoVlBON1o?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘국내 주식부호’ 1위 삼성 이재용 39조…하이브 방시혁은 ‘반토막’ 2조",
+     "source": "한겨레",
+     "published_at": "2026-12-23T11:57:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ld3d4Mll2TzhyMEhuQWdfbVA3d1c4azc3ZVhxQ3lleW5iYTFkSEx0V0RfSEpJQldCLUREcW9QRGhwQ05ZYkRNY1NacEVKYmJOTDgzWVhLX2YxV0JyVlBmdlNabFJHNU9pQktUV1cxeDJhZw?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "이재용, 주식가치 60% 늘어 39조 1위...주식부호 100명 가치 18조 증가",
      "source": "서울이코노미뉴스",
@@ -112,20 +126,6 @@
      "published_at": "2026-12-23T11:20:15+09:00",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iMkFidVlaeEpVWHIwb2d6aDVJNWswcTZ5eUZxLV85T2R6QXMtZk9McVl5X1MtNjFjUUMzUG1JU2V2V2ZkdTlTb1ZONFFiRXRDNlViVDVUU2F1SThEZC0tMGMweExWemxyemFQMVN3?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "“1년 새 14조원 늘었다”…이재용 회장 주식가치 39조원 ‘압도적 1위’",
-     "source": "서울경제",
-     "published_at": "2026-12-23T11:13:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjWF95NVlhejF5dGs2VFI0c0ItS0JVVmduU281YzNWNVNWa0VEc1pOMi1hSGt4ald2NGZnTExDWmhkWFZXQUJRVjVWQ1pRek55NXfSAVNBVV95cUxQMGFhbFBwT2RwRXpzbTE4YjJzQzBaNkhYb2JVSTQwaHFEY2RhU3dkVWFsOTdaZ1FYNkxHQ1haa3A1cTM2MVF1a1VQLWJhNkhzNy1iWQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이재용 회장 주식가치 증가 1위…올해 14조원 불어",
-     "source": "코리아리포트",
-     "published_at": "2026-12-23T11:04:15+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLenpXLUFXU1czbGItVjlKb01QRHJUWnk5dzU5WGI3SThrZHE4V01OTGJQR1hCLTJFMUNDdEtFWElaMzNEOHd6U1dwYUEzYzM1OGZmdmY3dHVDdnc2YlBmanFMZ05qMmpxejhZTXR3RnU?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-23T11:50:00+09:00"
@@ -133,10 +133,10 @@
   {
    "rank": 2,
    "keyword": "전북 현대 모터스 fc",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "200+",
-   "heat_score": 75,
+   "prev_rank": 2,
+   "rank_change": "-",
+   "traffic": "500+",
+   "heat_score": 79,
    "news_count": 31,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -170,11 +170,11 @@
      "from": "suggest"
     },
     {
-     "label": "전북 현대 모터스 fc n 경기",
+     "label": "전북 현대 모터스 fc n",
      "from": "suggest"
     },
     {
-     "label": "전북 현대 모터스 fc n",
+     "label": "전북 현대 모터스 fc n 경기",
      "from": "suggest"
     }
    ],
@@ -220,14 +220,14 @@
   {
    "rank": 3,
    "keyword": "히 샬리 송",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "5000+",
    "heat_score": 90,
-   "news_count": 53,
+   "news_count": 54,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"히샬리송 모델에 연락 의혹 제기…‘안부 메시지였다’ 해명\" — 재경일보 등 53건이 함께 보도됐어요.",
+   "summary": "\"히샬리송 모델에 연락 의혹 제기…‘안부 메시지였다’ 해명\" — 재경일보 등 54건이 함께 보도됐어요.",
    "related_naver": [
     "히샬리송",
     "히샬리송 나무위키",
@@ -236,11 +236,11 @@
    ],
    "related_topics": [
     {
-     "label": "토트넘",
+     "label": "히샬리송",
      "from": "news"
     },
     {
-     "label": "히샬리송",
+     "label": "토트넘",
      "from": "news"
     },
     {
@@ -278,9 +278,9 @@
     },
     {
      "title": "손흥민이 찍은 오현규, 토트넘행 길 열리나! 1020억 공격수 사실상 방출 수순",
-     "source": "머니투데이",
+     "source": "Chosunbiz",
      "published_at": "2026-12-23T11:11:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2WFphb3pFRHB5aFhXQ1BBWFN3OUdZT0x2TkctX3JWQkVGUndlajhPY2gwUjhLM21zTkdzR2FSblJFeFBfalVCVWY5aWx2U2FhSmRXdk54QTkwZEtUNEVoV2x3T3J4bmJqZ0HSAW9BVV95cUxPdjE1Sk5OSjM3M056aVQxZS1vMUd2MjhFNV9mS0RRM3Y2Sk9YWHZXZDE1QmRBZVpjQ29wU0xIeHE2YUlVcFF5MzVyUXhkeTJmbzBEY1FwVUNIV29jLXdoOVlXcnc2SHhob2trYXpLTU0?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSUhleEtVNEFQWnQxSndac3RubE9jbUlaWWpqR0ZqT2xfVWljU2pYVlYxa2dqNmlMRVhORUwtM1FPWm13VmFPVG1vYV9MeVR2SnotVkh3YU9YT1dxWFVtb2szTHREc0NUVExveGo0ZkJzck00aGRkQi1zWEZCRXlpUzR6MNIBlwFBVV95cUxNTGpndXVOakhXZjNNMjREWmRSX2hUYmd5R2RxLTc3X0UyX1dNNGowM3o1cFhFLTYwRElxVkVtMFAwMGhnNDZWTFVHZDB6Nm5zVWFKOGV6SUZ2NVRRSXZVSlRCQ0ZySjFaUVZqSlB2em1nUC03Mm1zM3VOcW41ZXJuYTFJMzJTWWdLV0FpOEtJcjNCSW1MTktR?oc=5",
      "provider": "google_news"
     },
     {
@@ -310,14 +310,14 @@
   {
    "rank": 4,
    "keyword": "음식 배달",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 72,
-   "news_count": 57,
+   "news_count": 56,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"[2027 플랫폼 전망] 음식 배달의 경계 허문다…배민·쿠팡이츠 새로운 승부수…\" — Investing.com 한국어 등 57건이 함께 보도됐어요.",
+   "summary": "\"[2027 플랫폼 전망] 음식 배달의 경계 허문다…배민·쿠팡이츠 새로운 승부수…\" — Investing.com 한국어 등 56건이 함께 보도됐어요.",
    "related_naver": [
     "홈파티 음식 배달",
     "부드러운 음식 배달",
@@ -404,14 +404,14 @@
   {
    "rank": 5,
    "keyword": "통장",
-   "prev_rank": 1,
-   "rank_change": "▼4",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 80,
-   "news_count": 93,
-   "news_new_1h": 1,
+   "news_count": 90,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"대포통장 추적하니 '1조9000억 도박판'…필리핀 총책까지 검거\" — 프레시안 등 93건이 함께 보도됐어요.",
+   "summary": "\"평택시 서정동 통장협의회, 함께 나누는 따뜻한 '연말연시 불우이웃 돕기 쌀 나…\" — 경기핫타임뉴스 등 90건이 함께 보도됐어요.",
    "related_naver": [
     "통장사본",
     "파킹통장",
@@ -458,6 +458,13 @@
    ],
    "articles": [
     {
+     "title": "평택시 서정동 통장협의회, 함께 나누는 따뜻한 '연말연시 불우이웃 돕기 쌀 나눔' 행사",
+     "source": "경기핫타임뉴스",
+     "published_at": "2026-12-23T12:50:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UcU1oN18wN2NBdXotb1JlSmtzanZWX1l2Y2MtNGZONWp1cVNmMUpzSFBWLTJmUEFtOVlDWFZtZ2V0R195VW1yam9yRUYzd3ItajJkUnZncWpfd2Nkdmh4amloR2RTQmc?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "대포통장 추적하니 '1조9000억 도박판'…필리핀 총책까지 검거",
      "source": "프레시안",
      "published_at": "2026-12-23T12:40:34+09:00",
@@ -484,13 +491,6 @@
      "published_at": "2026-12-23T10:34:32+09:00",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuY2ptNnBrSGhrelFXU09teHpYSm9iaHJOSU42bl9QNzFRR3RRWTlFQm9kaTBmcEJ0MjBPMDJqblN6QlZSNUp3bndkN0Rkc29TV1Y5ZktsQmczc3fSAWBBVV95cUxOY1J0Tk8xbHdwRVZJSU1wMGh2Mmh3YXhOUjEwS0l1QmdxRVhGb1UtMFZGdEdMZ1hyMG0ycFhMSWszZFd1cXEtUWh2d1llNHY1ZHRGeS1maUJhM3lIaHhTRHY?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "괴산군, 내년부터 '걷다보니 통장부자' 인센티브 두 배로 상향",
-     "source": "중도일보",
-     "published_at": "2026-12-23T10:31:40+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96OWowa3VfbU01TTVtR0pEelFiNWFqQXVCQk5kbS1UdzNoTHBEajliY1hXNThQZEhSX3RsaDVQVDA1Zmo0LUh3WC14ZDF5SWhXREJ6VFBQbExIZDVzWFNTWkJldEI5WHpReVRFUw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-23T11:30:00+09:00"
@@ -498,8 +498,8 @@
   {
    "rank": 6,
    "keyword": "농업협동조합",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 66,
    "news_count": 52,
@@ -542,11 +542,11 @@
      "from": "suggest"
     },
     {
-     "label": "농업협동조합 농협 차이",
+     "label": "농업협동조합자산관리회사",
      "from": "suggest"
     },
     {
-     "label": "농업협동조합자산관리회사",
+     "label": "농업협동조합 농협 차이",
      "from": "suggest"
     }
    ],
@@ -592,8 +592,8 @@
   {
    "rank": 7,
    "keyword": "구축함",
-   "prev_rank": 2,
-   "rank_change": "▼5",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 74,
    "news_count": 98,
@@ -686,12 +686,12 @@
   {
    "rank": 8,
    "keyword": "clint eastwood",
-   "prev_rank": 3,
-   "rank_change": "▼5",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 60,
    "news_count": 15,
-   "news_new_1h": 4,
+   "news_new_1h": 3,
    "news_provider": "Google News",
    "summary": "\"‘황야의 무법자’·‘더티 해리’ 클린트 이스트우드 별세..향년 96세\" — 브레이크뉴스 등 15건이 함께 보도됐어요.",
    "related_naver": [],
@@ -771,14 +771,14 @@
   {
    "rank": 9,
    "keyword": "클린트 이스트우드",
-   "prev_rank": 4,
-   "rank_change": "▼5",
+   "prev_rank": 9,
+   "rank_change": "-",
    "traffic": "2000+",
    "heat_score": 71,
    "news_count": 92,
-   "news_new_1h": 14,
+   "news_new_1h": 10,
    "news_provider": "Google News",
-   "summary": "\"‘황야의 무법자’·‘더티 해리’ 클린트 이스트우드 별세..향년 96세\" — 브레이크뉴스 등 92건이 함께 보도됐어요.",
+   "summary": "\"클린트 이스트우드 96세 별세…'석양의 무법자'에서 인간의 존엄을 탐구한 거장…\" — 톱스타뉴스 등 92건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -786,20 +786,16 @@
      "from": "news"
     },
     {
-     "label": "향년",
+     "label": "96세",
      "from": "news"
     },
     {
-     "label": "96세",
+     "label": "향년",
      "from": "news"
     },
     {
      "label": "할리우드",
      "from": "news"
-    },
-    {
-     "label": "클린트 이스트우드 근황",
-     "from": "suggest"
     },
     {
      "label": "클린트 이스트우드 영화",
@@ -810,11 +806,36 @@
      "from": "suggest"
     },
     {
-     "label": "클린트 이스트우드 나이",
+     "label": "클린트 이스트우드 근황",
+     "from": "suggest"
+    },
+    {
+     "label": "클린트 이스트우드 사망 원인",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "클린트 이스트우드 96세 별세…'석양의 무법자'에서 인간의 존엄을 탐구한 거장으로",
+     "source": "톱스타뉴스",
+     "published_at": "2026-12-23T12:55:43+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE53MWVsdGRjZExZN3gtMXBiQVZfakpIMlRNWGo0MllSMDhJakUzSjViUkJEbk9FNnZJUWZUdG5aNDdybHk3NVZ3QXg2Y01rWnFBcThWM0NSSC00Um81SDhfb3RFU0RSbjF1MkQ2SmM3VEJ4dw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'할리우드 거장' 클린트 이스트우드 96세로 별세",
+     "source": "국제뉴스",
+     "published_at": "2026-12-23T12:51:49+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wdWxram4tQXpIYjZjSEpkcU5rbzRncGl5blJqT1FkRkRLaFZwM1dzd0c0YXVsYUxWQW80aHIzMUE3QnV3VlJzUlA0RnFDUko4SDVBV3R6TVg2cE1UcmRUMjFkSUw4bnZubU5OZUdR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "석양 너머로 떠난 할리우드의 ‘전설’…클린트 이스트우드 별세",
+     "source": "서울신문",
+     "published_at": "2026-12-23T12:49:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwR3pDeV9WMU1NZGR6MVJmZEpoMjVVQkRjTUw0dVlZOGk0eDRGSUJVajJYbThVVWRCTGgxbEZmVGwxWUdpZVRpSWQyalFXZ3JyclhiOW5POHU2QkFYaFpvSUtLQml1SFVtemdzc3Fod3VCc00?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "‘황야의 무법자’·‘더티 해리’ 클린트 이스트우드 별세..향년 96세",
      "source": "브레이크뉴스",
@@ -828,27 +849,6 @@
      "published_at": "2026-12-23T12:33:28+09:00",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQd0xtWTdwUXFfUGFrRTEzWGdVZjFKdHVnSmJNdDZ0b0RNR04zTVcyZEJIUHVsTkFDRFR4QlFTb0VGYWU0b1M2VUVXNlZ4M2M1QjBTQUZ5d2VXU2pYczNFSFVPQTlWWXVSSWJ0OA?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "클린트 이스트우드 별세…62세 첫 오스카, 94세에도 카메라를 놓지 않았던 거장",
-     "source": "데일리25",
-     "published_at": "2026-12-23T12:26:10+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tTmZkWmV1aFV5VFRVeHYtR1Z4b0swQlotUU85WS1jUDIyTFhPeTlaT1NQZ2wwc2lCZTZKYThIYUtRWWotc1REVml6YUw3bm9NODY1ZTFUR0dyVUJ6c3hnS2VFNEd3bDhNbC1YWUJn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "황야를 넘어 전설로, '영원한 현역' 클린트 이스트우드 별세",
-     "source": "월요신문",
-     "published_at": "2026-12-23T12:25:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EYXBFT0x4bUY4SkdKanFGUlc0WTRaZWwtZFI1eERxRWxtdkpGYjZhZGV5MnlubXdtWEZXZWJtYUJaVU5qbXd6Vld6cjlQQ1VrbXJfcmhwTDIyNS1MbWFwNlVXSDNDNm8tNFE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "\"할리우드의 전설이 지다\"…클린트 이스트우드, 별세",
-     "source": "디스패치",
-     "published_at": "2026-12-23T12:22:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE41SWROcmFwTmdhclNDMU5fTjFKNm5KU1hocUxzSkRwZkRoWm5RaXZRdW4wVENDaXZZdFdjSmM4Zkc1UHpKTlpNeWNR?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-23T10:40:00+09:00"
@@ -856,14 +856,14 @@
   {
    "rank": 10,
    "keyword": "롯데리아",
-   "prev_rank": 5,
-   "rank_change": "▼5",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 57,
-   "news_count": 84,
+   "news_count": 83,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"“믿었던 사람에 당했다” 7년간 찍힌 ‘롯데리아 몰카’…피해자의 눈물\" — www.twig24.com 등 84건이 함께 보도됐어요.",
+   "summary": "\"“믿었던 사람에 당했다” 7년간 찍힌 ‘롯데리아 몰카’…피해자의 눈물\" — www.twig24.com 등 83건이 함께 보도됐어요.",
    "related_naver": [
     "롯데리아 메뉴",
     "롯데리아 착한점심",
@@ -892,19 +892,19 @@
      "from": "news"
     },
     {
-     "label": "롯데리아 포켓몬",
-     "from": "suggest"
-    },
-    {
      "label": "롯데리아 메뉴",
      "from": "suggest"
     },
     {
-     "label": "롯데리아 포켓몬 열차 키링",
+     "label": "롯데리아 신메뉴",
      "from": "suggest"
     },
     {
-     "label": "롯데리아 포켓몬 열차",
+     "label": "롯데리아 쿠폰",
+     "from": "suggest"
+    },
+    {
+     "label": "롯데리아 메뉴 추천",
      "from": "suggest"
     }
    ],
@@ -969,34 +969,34 @@
   {
    "rank": 2,
    "keyword": "서천 지진",
-   "heat_score": 99,
+   "heat_score": 94,
    "peak_heat": 94,
-   "appearances": 20,
-   "best_rank": 2,
-   "total_heat": 1734.0,
+   "appearances": 19,
+   "best_rank": 3,
+   "total_heat": 1640.0,
    "news_count": 99,
    "traffic": "10000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-23T01:40:25+09:00",
+   "first_seen": "2026-12-23T01:55:26+09:00",
    "last_seen": "2026-12-23T06:10:23+09:00",
    "in_realtime": false
   },
   {
    "rank": 3,
    "keyword": "일본 지진",
-   "heat_score": 91,
-   "peak_heat": 78,
-   "appearances": 23,
-   "best_rank": 1,
-   "total_heat": 1584.0,
+   "heat_score": 86,
+   "peak_heat": 75,
+   "appearances": 22,
+   "best_rank": 2,
+   "total_heat": 1506.0,
    "news_count": 77,
    "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-23T01:40:25+09:00",
+   "first_seen": "2026-12-23T01:55:26+09:00",
    "last_seen": "2026-12-23T06:55:25+09:00",
    "in_realtime": false
   },
@@ -1019,23 +1019,6 @@
   },
   {
    "rank": 5,
-   "keyword": "재난문자",
-   "heat_score": 57,
-   "peak_heat": 68,
-   "appearances": 17,
-   "best_rank": 3,
-   "total_heat": 985.0,
-   "news_count": 27,
-   "traffic": "200+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-23T01:40:25+09:00",
-   "last_seen": "2026-12-23T05:40:24+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 6,
    "keyword": "푸바오",
    "heat_score": 56,
    "peak_heat": 67,
@@ -1052,24 +1035,24 @@
    "in_realtime": false
   },
   {
-   "rank": 7,
-   "keyword": "두번째 시그널",
-   "heat_score": 51,
-   "peak_heat": 71,
-   "appearances": 15,
-   "best_rank": 4,
-   "total_heat": 897.0,
-   "news_count": 94,
-   "traffic": "100+",
+   "rank": 6,
+   "keyword": "재난문자",
+   "heat_score": 53,
+   "peak_heat": 63,
+   "appearances": 16,
+   "best_rank": 5,
+   "total_heat": 917.0,
+   "news_count": 27,
+   "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-23T01:40:25+09:00",
-   "last_seen": "2026-12-23T05:10:22+09:00",
+   "first_seen": "2026-12-23T01:55:26+09:00",
+   "last_seen": "2026-12-23T05:40:24+09:00",
    "in_realtime": false
   },
   {
-   "rank": 8,
+   "rank": 7,
    "keyword": "서영교",
    "heat_score": 51,
    "peak_heat": 79,
@@ -1083,6 +1066,23 @@
    "related_topics": [],
    "first_seen": "2026-12-23T04:55:23+09:00",
    "last_seen": "2026-12-23T07:40:23+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 8,
+   "keyword": "두번째 시그널",
+   "heat_score": 47,
+   "peak_heat": 65,
+   "appearances": 14,
+   "best_rank": 6,
+   "total_heat": 826.0,
+   "news_count": 94,
+   "traffic": "100+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-23T01:55:26+09:00",
+   "last_seen": "2026-12-23T05:10:22+09:00",
    "in_realtime": false
   },
   {
