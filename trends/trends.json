@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-23",
- "updated_at": "2026-12-23T19:40:44+09:00",
- "updated_at_unix": 1798022444,
+ "updated_at": "2026-12-23T19:55:24+09:00",
+ "updated_at_unix": 1798023324,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 10,
+   "ok": 9,
    "total": 10
   },
   "google_suggest": {
@@ -22,31 +22,456 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 9,
-   "total": 505,
-   "http": 429
-  },
-  "bing_news_rss": {
-   "ok": 1,
-   "total": 12,
+   "ok": 10,
+   "total": 515,
    "http": 200
   },
-  "news_provider_last": "bing_news",
-  "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-23T19:40:44+09:00"
+  "bing_news_rss": {
+   "ok": 0,
+   "total": 0,
+   "http": null
+  },
+  "news_provider_last": "google_news",
+  "news_provider": "Google News",
+  "fetched_at": "2026-12-23T19:55:24+09:00"
  },
  "realtime": [
   {
    "rank": 1,
+   "keyword": "고양 소노 대 대구 한국가스공사",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 64,
+   "news_count": 1,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"'고양황태자' 이정현 vs '슈퍼루키' 이주영, 맞대결 성사! 소노 손창환 감…\" — 마이데일리 보도로 순위에 올랐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "감독",
+     "from": "news"
+    },
+    {
+     "label": "고양 소노 대 대구 한국가스공사 경기",
+     "from": "suggest"
+    },
+    {
+     "label": "고양 소노 대 대구 한국가스공사 순위",
+     "from": "suggest"
+    },
+    {
+     "label": "고양 소노 대 대구 한국가스공사 통계",
+     "from": "suggest"
+    },
+    {
+     "label": "고양 소노 대 대구 한국가스공사 방송 채널",
+     "from": "suggest"
+    },
+    {
+     "label": "고양 소노 대 대구 한국가스공사 경기 티켓",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "'고양황태자' 이정현 vs '슈퍼루키' 이주영, 맞대결 성사! 소노 손창환 감독 \"그래도 정현이죠\"...한국가스공사 강혁 감독 \"붙어서 이길 수도 있죠\" [MD고양]",
+     "source": "마이데일리",
+     "published_at": "2026-12-23T18:54:47+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zWkpmRFFDV05lTVEtZk5iV1p6VkRueUFPTHp1SnpRT1lPMUNVLUNZenh6c2NsaWRWdVROSWpkeFBNZDFhS19iTjJKemhBWWVLZGNGY0JlRmEtUm41RjRIYkd3LXk3dw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-23T18:50:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "목사",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 82,
+   "news_count": 100,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"공소청, '공천 대가 금품 요구 혐의' 전광훈 목사 징역 5년 구형\" — 아시아경제 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "목사 월급",
+    "목살",
+    "닭목살",
+    "오목사",
+    "조용기목사",
+    "듀록 목살",
+    "강씨목삼",
+    "목살 김치찜"
+   ],
+   "related_topics": [
+    {
+     "label": "징역",
+     "from": "news"
+    },
+    {
+     "label": "문익환",
+     "from": "news"
+    },
+    {
+     "label": "중형",
+     "from": "news"
+    },
+    {
+     "label": "12년",
+     "from": "news"
+    },
+    {
+     "label": "목사 영어로",
+     "from": "suggest"
+    },
+    {
+     "label": "목살",
+     "from": "suggest"
+    },
+    {
+     "label": "목살 요리",
+     "from": "suggest"
+    },
+    {
+     "label": "목살 스테이크",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "공소청, '공천 대가 금품 요구 혐의' 전광훈 목사 징역 5년 구형",
+     "source": "아시아경제",
+     "published_at": "2026-12-23T18:46:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VTmlLTW1jMmJHdWg5UUNIV2tFYWFlTFp5VHMtOUxZSGZLTklmekhuVUh2U3NLdXM0eUN4NGhWVS1lTERWVks5NzB4TlZNU0RfQUVqUFNEN3Nhc2ZvcVN0Rw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "공소청, 전광훈 목사에 징역 5년 구형…총선 공천 대가로 금품 요구한 혐의",
+     "source": "news.sbs.co.kr",
+     "published_at": "2026-12-23T18:01:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUG5ZN0NLWW5FYjZKRzhoTHRON051UWxHTU5SUHR5YzFkOGZRS2FRXzBTMWxoV3U3UW9TczRPbEZkX01yQTBOVk1sQkNEZEZNSjRhNmJSUnhfT1BXZDJHdWVDcjQweUFxbTZfZzh0b1I0cWlzQ3h3MGFEcEZ0THZSaU5GaWRDQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "제5영도교회, 청학2동에 『사랑의 선물 나눔』 라면 80박스 기탁",
+     "source": "국제신문",
+     "published_at": "2026-12-23T17:47:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUWR4MXdwMzdCVWZaRWFjN1lodm5BUUpMcDNBS0F2Q1RLS2ttZ1lNTVYxd0MxRldrS0hVUGh3bFhfbEpGbVAyaThYU0hjMGdmMDlDb3A3aFR5STRoX2lRUE14bUppLTdkZHppNktLcjU3alZWVm43cElUaGVyM3JOSXZLTkdDQjhDMFJv?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'공천대가 금품요구 혐의' 전광훈 목사에 징역 5년 구형",
+     "source": "싱글리스트",
+     "published_at": "2026-12-23T17:27:35+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZRjlLZmI1SUJsQ0FubVl1UDFiM09TY0ZhSFJlX3ZwVlRMaWhSdkt1Vm1PTTl4emFSZTQzVXFUNGRmakMzakRaSWhoUndUQzNCM2pvQ3NBVGVfNzNFdmtSNDQ2WUhOdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "공소청, '비례대표 공천헌금 의혹' 전광훈 목사에 징역 5년 구형",
+     "source": "머니투데이",
+     "published_at": "2026-12-23T17:14:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jd29LbmU4akxmbnU4b3hkYXozSmJlLVQxNGg5M0stdl9RbjFUUVVNZ1lpQnRiLUNGYnBtM1pMTFRscUJOOHV1Xy1RVVhRNWV2Qk1Tb2YtWjlBcFAwaG9VV3ZsbGk0d1I5U1JZ0gFwQVVfeXFMTTZfeF9uN0l5ODVULVcwUC1mdlhiNF9kRmVQMjdDbGo1b3lwZ2hmRVNsTzJIODRoR09KQnQyZVJpeG85ZXhJUTZYMmxpbDdCV01IMUdOSk5GbENiVERXLXAtaTFVSFRBU0tia2wtelRtYg?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-23T18:50:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "중앙그룹",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 70,
+   "news_count": 24,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"'다우·CJ 체제' 중앙일보 24일 첫 이사회… 새 대표이사 선임\" — 한국기자협회 등 24건이 함께 보도됐어요.",
+   "related_naver": [
+    "중앙그룹 채용",
+    "중앙그룹 매각",
+    "중앙그룹 인수",
+    "중앙그룹 나무위키",
+    "중앙그룹사",
+    "중앙그룹 계열사",
+    "중앙그룹 구조",
+    "중앙그룹 주식"
+   ],
+   "related_topics": [
+    {
+     "label": "중앙일보",
+     "from": "news"
+    },
+    {
+     "label": "다우",
+     "from": "news"
+    },
+    {
+     "label": "인수",
+     "from": "news"
+    },
+    {
+     "label": "공정위",
+     "from": "news"
+    },
+    {
+     "label": "중앙그룹 부도",
+     "from": "suggest"
+    },
+    {
+     "label": "중앙그룹 계열사",
+     "from": "suggest"
+    },
+    {
+     "label": "중앙그룹 채용",
+     "from": "suggest"
+    },
+    {
+     "label": "중앙그룹 인수",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "'다우·CJ 체제' 중앙일보 24일 첫 이사회… 새 대표이사 선임",
+     "source": "한국기자협회",
+     "published_at": "2026-12-23T18:44:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XT2tkbGtHRmotYXZuM1p0MmlJNVVEUlNwYVV6amczX1dwdHRJWHl5Rm80dmFnY3JwOURlSDhlNkdya1lqV293NDJQVXpZcDhyOWRMMU1RQkgxclBXd2VPN0xaT04?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "중앙일보 인수 마무리 수순…이석준 대표이사 선임 추진",
+     "source": "재경일보",
+     "published_at": "2026-12-23T17:18:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzVTFVMGhsY3BQV21xSW9yaUc4MDN3dXJ6UTJnZmFVeDhqU2hDOWhiNFJzNnI4akFxYVJrOG9HMklQOUlOeDFoX1pTZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "중앙일보, 워크아웃 6개월 '새주인' 맞는다...고용 및 편집권 독립은?",
+     "source": "세정일보",
+     "published_at": "2026-12-23T14:57:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsYkFmODU3RVA4dFF2X3NHTmxxOW9PTTlPZXVaZGlTTjNSWjRJVGdWaGd0akZTaTZPV2ZoMW9VYno5NUZqdVB6M2lSZU5MbmE3UGF3X1ZfbzBNV2FCZF9aLTJJTUdQWTNkeGMwSA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "다우·CJ, 중앙일보 인수 공정위 문턱 넘었다…5200억원 투입",
+     "source": "더퍼블릭",
+     "published_at": "2026-12-23T13:56:41+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51a2U4a3ZQYUJtSzBHNkNBQ2J1amJYS2JBWTU1cXZPd0ktMGVfUjZLT1J2YkZvcEtxVW9wZmxUeUNuVmFTY0ZBWUlxSlp3Y2RrT1o3SkhWaE5OTURLamlhZzVmZmk5WVp6V1ZF0gFvQVVfeXFMT0FNSFRjaWJmc2xJaXZhWkZmQlV0dHhvcW5lcE5kSjJmV2YzdnlmOTZiR0ZKLWtnN2prVzV5ZzMyUUJvVUhLUTM1cUdSc3Vqc3dCQjYxcm5fYVBlUmZIMEt5S1MxQnoyQy12M05oMFlJ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "중앙일보 5200억에 새 주인 맞았다…홍석현 27년 경영 막 내려",
+     "source": "ABC뉴스",
+     "published_at": "2026-12-23T13:39:09+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBGbGdjR1k5NG9vQzE2RmJ5X0VuQW9aVzBpdlJKcUFpNldiR2R5cGV1amhTNWhKYjlrVDlPUDBIT0F5elFPUWZFbXc4QzJpUk1EaWl6ektiTUIwU0pRZGRoYjNXZ9IBZ0FVX3lxTE90MFBRUjRYWG1NWlhSTEFRa0p2Y2daWHlocllaRnd4WTFGY3lGT2FVUE40Mjl3MElHbEZGNUJDeHJIRjdoQXpPMEdFNFBNc3NNQWlIUU9vZnFqNHFYUktQWVFnWmhpUlk?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-23T18:50:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "이재 시",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "1000+",
+   "heat_score": 68,
+   "news_count": 8,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"이재시 이승훈 관심 표시…최상문 “조금 당황했다”\" — 재경일보 등 8건이 함께 보도됐어요.",
+   "related_naver": [
+    "이재시",
+    "이재시 이재아",
+    "이재시 나무위키",
+    "이재시 슈돌",
+    "이재시 어릴때",
+    "이재식국어학원",
+    "이재식",
+    "이재시 대학교"
+   ],
+   "related_topics": [
+    {
+     "label": "이재시",
+     "from": "news"
+    },
+    {
+     "label": "데이트",
+     "from": "news"
+    },
+    {
+     "label": "최상문",
+     "from": "news"
+    },
+    {
+     "label": "공개",
+     "from": "news"
+    },
+    {
+     "label": "이재 시 논란",
+     "from": "suggest"
+    },
+    {
+     "label": "이재 시 남친",
+     "from": "suggest"
+    },
+    {
+     "label": "이재 시광대리인",
+     "from": "suggest"
+    },
+    {
+     "label": "이재 시 미드 디시",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "이재시 이승훈 관심 표시…최상문 “조금 당황했다”",
+     "source": "재경일보",
+     "published_at": "2026-12-23T18:33:25+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QZVFRY0hHWkxrTHVNMEZUdW44MlJ6VEFtUXl0QVM0YXMxYlc5aE55dmpmcWl4eEh4eG5VcmNBLTV2UDZkVEhyTEdlWQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이재시 속마음 고백에 최상문 당황…그룹 데이트 시작",
+     "source": "재경일보",
+     "published_at": "2026-12-23T18:21:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QTFpKM3JjdjAyRjc4MVgwbXJyTGtxTW5jWlpGUFBpblVDcC1CUFR1M1N2clZXa1JXYS10UEZMNkZTNnlFQXJBLTc4WQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이재시, 이승훈에게 대화 원했던 속마음 공개→최상문 “좀 당황했어요” (내연애)",
+     "source": "픽콘",
+     "published_at": "2026-12-23T15:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14bnJOMU1EcF9zYS0xRnNDVmY0S3R6clVXeE8yNDl5V2VsSnI2VU1XcWJDcEpEemRrUmo3NzlGN0hCSFNidlNzME5Gb2pLWnl5SHJWUjc1VWhzNzUweGxOZmlGTTlLcWpUVzBZZHFpcFl6eWNfUWdlVHVB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "역대급 메기녀 이동국 딸 이재시, 이승훈에 관심…난리 (내새끼의연애3)",
+     "source": "스포츠동아",
+     "published_at": "2026-12-23T09:04:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPMHlzS1RZTEp5N2Y3MmgxUjZ1bVl4dlRMdFFlT0VPVEg0aDZCd25EUHE0ZktwRk40aWJYdjB5UGdlUm1NemR4WlJFMEZxcEg4bDRCS3BMYWliOFgya0FqOU0tMGhENGlwMm5hOWZB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "메기남 이승훈에 세 여자 몰렸다…‘내 새끼의 연애3’ 사각 데이트 예고",
+     "source": "제민일보",
+     "published_at": "2026-12-22T23:03:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EUFZGZ2xockVUUmlIbllLSV8xaHJKVWF6QmE2bDBucmdNSGQxRjVyMS11TXZjMmVNZ2NzVlItNjVCbE0yNF9UZXZtZWY0bWk3OXU2d2Y4Q0pzeXhwVGtaS1c0dGs0YkU?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-23T18:40:00+09:00"
+  },
+  {
+   "rank": 5,
+   "keyword": "대탈출 도시괴담",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 62,
+   "news_count": 28,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"대탈출 시즌 6, 저택 도시괴담 공개일\" — bnt뉴스 등 28건이 함께 보도됐어요.",
+   "related_naver": [
+    "대탈출 도시괴담 몇부작",
+    "대탈출 도시괴담 편성표",
+    "대탈출 도시괴담 시간",
+    "대탈출 도시괴담 고경표",
+    "대탈출 도시괴담 강호동",
+    "대탈출 도시괴담 나무위키",
+    "대탈출 도시괴담 3화",
+    "대탈출 도시괴담 기본정보"
+   ],
+   "related_topics": [
+    {
+     "label": "1위",
+     "from": "news"
+    },
+    {
+     "label": "티빙",
+     "from": "news"
+    },
+    {
+     "label": "김종민",
+     "from": "news"
+    },
+    {
+     "label": "공포",
+     "from": "news"
+    },
+    {
+     "label": "대탈출 도시괴담 디시",
+     "from": "suggest"
+    },
+    {
+     "label": "대탈출 도시괴담 고경표",
+     "from": "suggest"
+    },
+    {
+     "label": "대탈출 도시괴담 강호동",
+     "from": "suggest"
+    },
+    {
+     "label": "대탈출 도시괴담 방영일",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "대탈출 시즌 6, 저택 도시괴담 공개일",
+     "source": "bnt뉴스",
+     "published_at": "2026-12-23T17:55:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04d25IbGh3RmRPNm1MdGxFdlZMb2JEVEo2TU1Jb2lDMHMyaU9faUNiMWJ6Wm1jZm5GMG9OMm9rT2dCOC1TSE5qOURKaUcyaThKbWp1TWxJbWlNaXl2U2syOXRyX2M?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'대탈출' 시즌6 7화, '저택 도시괴담' 공개일 D-day",
+     "source": "비즈엔터",
+     "published_at": "2026-12-23T17:45:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aSllDWFFXWXNvbUx0enNXWG9KOG5WNDI0TmpaenhqSmZJNTVLQUUzYXMtVzFwR1pDeDJxZXpwaS1aYUFWM0VIX1p6Wm1xTzVqeFdsYVdR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김종민 “오늘 최고조다”…‘대탈출 : 도시괴담’ 7, 8회 입구부터 심상치 않다",
+     "source": "일간스포츠",
+     "published_at": "2026-12-23T16:10:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PYzZDRjJJWUlqeWRTX2doYnZpZmJITXBPOHFFdUpzQ3NtZlhlREFRMVhoU0JrSTk0Vml3ZEJtdFozMHBFWHBiVXB1SzdQbUZ1WTZsNEMyS0ltb0U?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김종민, 의문의 저택서 극한 공포 “그 어느 때보다 무서워” (대탈출)",
+     "source": "스포츠동아",
+     "published_at": "2026-12-23T09:27:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zYkY0T1ZiUm1Ba29IUlNpbUxibld5RGVtWDZOWmYyeG9vS3Y5M1o2cHZnYnFsVHNQWl9pc0lZOURGZDdJbElIby1oRHl3N2poeVlOcjB0eDZNdUNBaGlBWGFELWZKVlJ4NGU2aG53?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘대탈출’ 강호동 하차 후 신동 대장 컴백 “대장 노릇 제대로 했다”",
+     "source": "뉴스엔",
+     "published_at": "2026-12-23T09:04:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1INTgtX2VtT0s5X1NhQzF2Tm03Y0Y2ckR0enB1RHZHQkFqSW1La201R0UzcFd4ZC04bVZwNm0tS1FLMUZxVk1ZNzM0bWRiWlFOUWRZTGpjZjBkT0s0dEJyUHluWmJwQ2Rsd0hv?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-23T18:40:00+09:00"
+  },
+  {
+   "rank": 6,
    "keyword": "휴머노이드 로봇",
    "prev_rank": 1,
-   "rank_change": "-",
+   "rank_change": "▼5",
    "traffic": "200+",
-   "heat_score": 85,
-   "news_count": 95,
+   "heat_score": 70,
+   "news_count": 94,
    "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"\"휴머노이드 400대, 5분마다 집단학습!\"…피규어AI, 실세계 강화학습 시설…\" — 인공지능신문 등 95건이 함께 보도됐어요.",
+   "summary": "\"\"휴머노이드 400대, 5분마다 집단학습!\"…피규어AI, 실세계 강화학습 시설…\" — 인공지능신문 등 94건이 함께 보도됐어요.",
    "related_naver": [
     "휴머노이드 로봇 주식",
     "휴머노이드 로봇주가",
@@ -131,14 +556,14 @@
    "pub_at": "2026-12-23T18:20:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 7,
    "keyword": "렉스턴",
    "prev_rank": 2,
-   "rank_change": "-",
+   "rank_change": "▼5",
    "traffic": "5000+",
-   "heat_score": 96,
+   "heat_score": 81,
    "news_count": 92,
-   "news_new_1h": 5,
+   "news_new_1h": 4,
    "news_provider": "Google News",
    "summary": "\"[현장] 렉스턴 PHEV 옆에 웬 자전거?…KGM의 새로운 도전\" — 뉴스투데이 등 92건이 함께 보도됐어요.",
    "related_naver": [
@@ -225,16 +650,16 @@
    "pub_at": "2026-12-23T18:10:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 8,
    "keyword": "이진숙",
    "prev_rank": 3,
-   "rank_change": "-",
+   "rank_change": "▼5",
    "traffic": "100+",
-   "heat_score": 74,
-   "news_count": 79,
+   "heat_score": 59,
+   "news_count": 80,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"이진숙 “헌재, 존재 가치 있나… 448일 만에 내린 ‘지연된 부정의’”\" — 이데일리 등 79건이 함께 보도됐어요.",
+   "summary": "\"이진숙 “헌재, 존재 가치 있나… 448일 만에 내린 ‘지연된 부정의’”\" — 이데일리 등 80건이 함께 보도됐어요.",
    "related_naver": [
     "이진숙의원",
     "이진숙소아과",
@@ -267,11 +692,11 @@
      "from": "suggest"
     },
     {
-     "label": "이진숙 나이",
+     "label": "이진숙 남편 직업",
      "from": "suggest"
     },
     {
-     "label": "이진숙 남편 직업",
+     "label": "이진숙 나이",
      "from": "suggest"
     }
    ],
@@ -315,14 +740,14 @@
    "pub_at": "2026-12-23T17:50:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 9,
    "keyword": "유강남",
    "prev_rank": 4,
-   "rank_change": "-",
+   "rank_change": "▼5",
    "traffic": "2000+",
-   "heat_score": 72,
+   "heat_score": 57,
    "news_count": 10,
-   "news_new_1h": 1,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"롯데 FA 침묵 속 유강남 등 170억 투자 실패 부각\" — 재경일보 등 10건이 함께 보도됐어요.",
    "related_naver": [
@@ -409,16 +834,16 @@
    "pub_at": "2026-12-23T17:30:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 10,
    "keyword": "청년문화예술패스",
    "prev_rank": 5,
-   "rank_change": "-",
+   "rank_change": "▼5",
    "traffic": "500+",
-   "heat_score": 76,
-   "news_count": 80,
+   "heat_score": 61,
+   "news_count": 78,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"청년문화예술패스 보은군 “문화예술 경험 기회 놓치지 않도록”\" — 재경일보 등 80건이 함께 보도됐어요.",
+   "summary": "\"청년문화예술패스 보은군 “문화예술 경험 기회 놓치지 않도록”\" — 재경일보 등 78건이 함께 보도됐어요.",
    "related_naver": [
     "청년문화예술패스 2027",
     "청년문화예술패스 도서",
@@ -472,6 +897,13 @@
      "provider": "google_news"
     },
     {
+     "title": "[경북제일신문]",
+     "source": "경북제일신문",
+     "published_at": "2026-12-22T22:32:53+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMS0tdHFRVV9nTlZ4bDJjeW5OQ0JhVUlnSk5uNzktUVdLNVg1OVBEclBMc3VNaXZzS3pENGxpcm1rdmwtdmc1S3k0RmpZX2p1bllBN0NadVRYaTZQaDJRVEQxNWY1SkxXSTdkWDNOTDBoSUdOMGJ3NmkwcG9BeExVdQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "보은군 청년문화예술패스 운영 전국 3곳에…‘이용률 높인 행정’ 인정",
      "source": "공뉴스",
      "published_at": "2026-12-22T21:57:39+09:00",
@@ -491,482 +923,9 @@
      "published_at": "2026-12-22T17:35:38+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TRmFzYzV0UEpsYWoxbzB0bmRULTBtQ2dpV1FLVkVFZDhYdng2VzJ1Ykp4azIzb0dwX0tLemM1MzJxanBTVkgxUTFtUXZmZjQ0aWpQMNIBWEFVX3lxTE9wR1ZIZWdEb0NyQlZsZDUySk5yTFR4Ui1oc01Qanl4RWRxWW9EMmlWWnFCMHV2RTVkM1JYSFl0SFhuQVdNZVpGbU1RT3dDZXgzNHhpOVE0Wl8?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "보은군, 청년문화예술패스 우수기관 뽑혀",
-     "source": "문화투데이",
-     "published_at": "2026-12-22T15:33:12+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pVnhqWm1NRG5HTmtCZlNmWi1aV3JjbTY5QUJKS0NVZ1VFbVFXVXliNHBZdW1xZmRLLTJ6dlNuUE5sTWJiQk9sdW9vYklLNnJINkJSQ2tMd1B4NTc0bnpfaWdmeGNOWmEw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-23T17:20:00+09:00"
-  },
-  {
-   "rank": 6,
-   "keyword": "이재시",
-   "prev_rank": 6,
-   "rank_change": "-",
-   "traffic": "500+",
-   "heat_score": 60,
-   "news_count": 11,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"이재시 이승훈 관심 표시…최상문 “조금 당황했다”\" — 재경일보 등 11건이 함께 보도됐어요.",
-   "related_naver": [
-    "이재시 이재아",
-    "이재시 나무위키",
-    "이재시 슈돌",
-    "이재시 어릴때",
-    "이재식국어학원",
-    "이재식",
-    "이재시 대학교",
-    "이재아 이재시"
-   ],
-   "related_topics": [
-    {
-     "label": "데이트",
-     "from": "news"
-    },
-    {
-     "label": "공개",
-     "from": "news"
-    },
-    {
-     "label": "최상문",
-     "from": "news"
-    },
-    {
-     "label": "새끼의",
-     "from": "news"
-    },
-    {
-     "label": "이재시 나이",
-     "from": "suggest"
-    },
-    {
-     "label": "이재시 이재아",
-     "from": "suggest"
-    },
-    {
-     "label": "이재식",
-     "from": "suggest"
-    },
-    {
-     "label": "이재시 미드",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "이재시 이승훈 관심 표시…최상문 “조금 당황했다”",
-     "source": "재경일보",
-     "published_at": "2026-12-23T18:33:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QZVFRY0hHWkxrTHVNMEZUdW44MlJ6VEFtUXl0QVM0YXMxYlc5aE55dmpmcWl4eEh4eG5VcmNBLTV2UDZkVEhyTEdlWQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이재시 속마음 고백에 최상문 당황…그룹 데이트 시작",
-     "source": "재경일보",
-     "published_at": "2026-12-23T18:21:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QTFpKM3JjdjAyRjc4MVgwbXJyTGtxTW5jWlpGUFBpblVDcC1CUFR1M1N2clZXa1JXYS10UEZMNkZTNnlFQXJBLTc4WQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이재시, 이승훈에게 대화 원했던 속마음 공개→최상문 “좀 당황했어요” (내연애)",
-     "source": "픽콘",
-     "published_at": "2026-12-23T15:20:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14bnJOMU1EcF9zYS0xRnNDVmY0S3R6clVXeE8yNDl5V2VsSnI2VU1XcWJDcEpEemRrUmo3NzlGN0hCSFNidlNzME5Gb2pLWnl5SHJWUjc1VWhzNzUweGxOZmlGTTlLcWpUVzBZZHFpcFl6eWNfUWdlVHVB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "역대급 메기녀 이동국 딸 이재시, 이승훈에 관심…난리 (내새끼의연애3)",
-     "source": "스포츠동아",
-     "published_at": "2026-12-23T09:04:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPMHlzS1RZTEp5N2Y3MmgxUjZ1bVl4dlRMdFFlT0VPVEg0aDZCd25EUHE0ZktwRk40aWJYdjB5UGdlUm1NemR4WlJFMEZxcEg4bDRCS3BMYWliOFgya0FqOU0tMGhENGlwMm5hOWZB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "메기남 이승훈에 세 여자 몰렸다…‘내 새끼의 연애3’ 사각 데이트 예고",
-     "source": "제민일보",
-     "published_at": "2026-12-22T23:03:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EUFZGZ2xockVUUmlIbllLSV8xaHJKVWF6QmE2bDBucmdNSGQxRjVyMS11TXZjMmVNZ2NzVlItNjVCbE0yNF9UZXZtZWY0bWk3OXU2d2Y4Q0pzeXhwVGtaS1c0dGs0YkU?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-23T17:10:00+09:00"
-  },
-  {
-   "rank": 7,
-   "keyword": "푸바 오",
-   "prev_rank": 7,
-   "rank_change": "-",
-   "traffic": "2000+",
-   "heat_score": 61,
-   "news_count": 7,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"죽순에 찐빵까지 ‘뚝딱’…중국 간 푸바오 동생들의 첫 일주일\" — 동아일보 등 7건이 함께 보도됐어요.",
-   "related_naver": [
-    "푸바오",
-    "푸바오 근황",
-    "푸바오 나무위키",
-    "푸바오 동생",
-    "푸바오 중국",
-    "푸바오 사육사",
-    "푸바오 사랑해",
-    "푸바왕족발"
-   ],
-   "related_topics": [
-    {
-     "label": "푸바오",
-     "from": "news"
-    },
-    {
-     "label": "중국",
-     "from": "news"
-    },
-    {
-     "label": "후이바오",
-     "from": "news"
-    },
-    {
-     "label": "루이",
-     "from": "news"
-    },
-    {
-     "label": "푸바 오 사망 이유",
-     "from": "suggest"
-    },
-    {
-     "label": "푸바 오 임신",
-     "from": "suggest"
-    },
-    {
-     "label": "푸바 오 근황",
-     "from": "suggest"
-    },
-    {
-     "label": "푸바 오 사망",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "죽순에 찐빵까지 ‘뚝딱’…중국 간 푸바오 동생들의 첫 일주일",
-     "source": "동아일보",
-     "published_at": "2026-12-23T09:50:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HbkhrZVlRZnpLaFVEVWx2X3pSNzJyQlVaNER6MGh1Q0VzWjlHS3A5alRHS21xU2ZTVEJsRXgwekpsc0l5NGhSN3lwUjZ5ZUM3RlF2TmNaRHRoM3hrcGpFekgxTHlpREY4d3pJatIBYkFVX3lxTE1NTHpwYkFfcVpMdUVza3huYXNZdlhTVjM3Z1ZCakxGeURRQng0dDh4VmRFV0gtSy1oUFNvRmFiM0VjbU5TX0hzMUJzdENwSmEwYm15NDFfZTJkSEQ5Y2N2aXBB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "중국 돌아간 푸바오 동생들, 아기판다 슈바오도 눈길",
-     "source": "시사매거진",
-     "published_at": "2026-12-23T07:10:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1pNXYtdHluSTVjdlRLRWp1QVI4eFVaTWo1cUljdjJ3X0s0ZW9HeTUyelRUVV93d3ZCdzZuaVV0aUwxSE0yN0tzZk4xc1RZc3Q0S3U2NlNHOVJUOGtpNkRnRWZJMk5EQW50cHVQUTRsalVIV3dERGF1dFFTSQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "중국, 푸바오 쌍둥이 동생 영상 공개…“안정 찾아”",
-     "source": "KBS 뉴스",
-     "published_at": "2026-12-23T06:46:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwYW5lLXhkb3NubW1DSG80aEo5SjZydi02MXNMZHg1RVZicEZqdllvVXlfMEo5MjVvbkkzZHhGUzJUWFU0QzlhbElIVXU5SG1ZZGpaRTFwQWJSU2s?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "연하 판다 푸바오 실리콘 무드등, 화이트, 1개",
-     "source": "toss.im",
-     "published_at": "2026-12-22T07:55:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5UR1lTV2NvanlPOUV2Q0l5UFZoRldWRXJDRmVWT3hYcHRCbU90U0szZ2lxeDhMQ3Uxb0JSMERnRHo?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "푸바오 동생들도 중국으로... 루이·후이바오 작별 인사하려 팬 3000명 모였어요",
-     "source": "조선일보",
-     "published_at": "2026-12-18T17:33:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcGdZd0VHTHNNcHM2YURqZWhqMUVTR3J1ZFg3RjR0bVZrcW1oY1drcFdudWdieUduTFFnZEZ5XzdmSVNfUFV1NnNmcTZtNGlFSy0tS05hSHA5TU5qOE1WRjcyS0MxUmNVODVBZzdseGdud2JmX25qN1RCaGZ1eHBhOHZhbUxkZFozRUw0U2hvSVhxSDNJ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-23T17:10:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "거창군",
-   "prev_rank": 8,
-   "rank_change": "-",
-   "traffic": "5000+",
-   "heat_score": 79,
-   "news_count": 100,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"거창군, AI·드론·로봇 융합 신산업 육성 본격화\" — 경남일보 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "거창군청",
-    "거창군 인구",
-    "거창군 날씨",
-    "거창군청 홈페이지",
-    "거창군수",
-    "거창군 맛집",
-    "거창군의회",
-    "거창군청 맛집"
-   ],
-   "related_topics": [
-    {
-     "label": "조성",
-     "from": "news"
-    },
-    {
-     "label": "AI",
-     "from": "news"
-    },
-    {
-     "label": "드론",
-     "from": "news"
-    },
-    {
-     "label": "로봇",
-     "from": "news"
-    },
-    {
-     "label": "거창군청",
-     "from": "suggest"
-    },
-    {
-     "label": "거창군 의회",
-     "from": "suggest"
-    },
-    {
-     "label": "거창군 날씨",
-     "from": "suggest"
-    },
-    {
-     "label": "거창군 인구",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "거창군, AI·드론·로봇 융합 신산업 육성 본격화",
-     "source": "경남일보",
-     "published_at": "2026-12-23T19:19:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00QUQ0al9haVkxOUhHYlcyb3BxeWUtdURTY0ZZaEVyZ2VTZ3h0ZmlDMjcxU1JfLUotaktiZWVCLTRWQVoyWnB4YVBuNURWN2FUNGFZSWxUc3JFNERDTmZnT3ZNR212TWtiTDYw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "거창군, AI·드론·로봇 산업 실증수도 조성 '본격화'",
-     "source": "프레시안",
-     "published_at": "2026-12-23T18:36:07+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WLUdyeVdMYjNtbEhrMmNadTdiWmUxTWJLbWg0Y3VVUjR6c2lHZE5BU2trZjM1UElUWUR6dEpBdTJuX0JhOUx4ZkR1ZzkycXFhNlNEN295UmtTTlExYktST2JMa1hUck9TMVFR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "거창 기본소득 1인당 연 40만원… 내년 3월 목표",
-     "source": "경남신문",
-     "published_at": "2026-12-23T18:21:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pS0swbEh5aUd2RlRDMUdjanhnSlFrX1ZYaTlDalNOZmFiODRuMUlWdFl5emZRaWd3MU4wTWs2cmRNR0RjVk81dnltUlBkYXhQR2xtcUhrMnN5UQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "거창 유인환·함양 안병명· 산청 권희성·합천 유달형… 모두 재선 성공",
-     "source": "서부경남신문",
-     "published_at": "2026-12-23T18:16:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wREhpTVVJSWYtNTIxcl9CVVF1U1dXcmM3Ny1jZk5kZmktVFdHU1Mwak9GQkZOb2djTC1yZ19pTjY1c3NfVEhOOEpqRFQzdW1abUhhQVE0SFpLSW5ua2QtWmVDTllVa2RSYmc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "유인환 거창군체육회장 재선 성공",
-     "source": "경남도민일보",
-     "published_at": "2026-12-23T17:56:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pcEMyQ3BTa1FQRG1sR0ZnWkFSV3o5c3A3aVk1RlpWUzBVMi1BTVFKYmJQdGFWOG9fMkFmOWE0ODhPNi1KdEJIMENnSmhpZGY4ZHk2Zjh5NFhmSUJSZFEzNHNua2hWdlFOR2c?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-23T17:00:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "005930",
-   "prev_rank": 9,
-   "rank_change": "-",
-   "traffic": "2000+",
-   "heat_score": 64,
-   "news_count": 31,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"자사주 매입 100조 중 38조는 삼전닉스 직원용…주주환원 ‘글쎄’\" — 이데일리 등 31건이 함께 보도됐어요.",
-   "related_naver": [
-    "005930주가",
-    "005930지수",
-    "005930 특별배당금",
-    "005930 뜻",
-    "005930 배당",
-    "005930imwon"
-   ],
-   "related_topics": [
-    {
-     "label": "삼성전자",
-     "from": "news"
-    },
-    {
-     "label": "반도체",
-     "from": "news"
-    },
-    {
-     "label": "삼전닉스",
-     "from": "news"
-    },
-    {
-     "label": "특징주",
-     "from": "news"
-    },
-    {
-     "label": "005930 주가",
-     "from": "suggest"
-    },
-    {
-     "label": "005930 stock",
-     "from": "suggest"
-    },
-    {
-     "label": "005930 tradingview",
-     "from": "suggest"
-    },
-    {
-     "label": "005930 stock price",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "자사주 매입 100조 중 38조는 삼전닉스 직원용…주주환원 ‘글쎄’",
-     "source": "이데일리",
-     "published_at": "2026-12-23T17:33:16+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSWN6QWZrZmNuaDZhZW0wV0U0cWZQa00zRkdzTmU1ZDJrQ3diSDVuaUQyTl93SHRzQTJkSUplSXAxVUlzNHRLWnBfLUhGaEk1SS16SktmUkVBMEQwM0hRYjBrME1WRFU3UlZMS01YSWZfbmhQVGtMOUVWLXVGb25BQg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "삼전, 美반도체 급락에도 1%대 상승마감…SK하이닉스는 0.4%↓(종합)",
-     "source": "연합뉴스",
-     "published_at": "2026-12-23T15:48:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2QWtZV1E5bWt5UjU1LU9EZUlDZUJ6S0FBQ2NOdnFQZzdZMW9CRmxaYzdEMjdBOWt0UkxXQldocE1oamV1T2lpSDRNWWVYTms3XzlpLVBmUGQ5cDDSAWBBVV95cUxPNEkwa3VsZU41cHE0QzlsV2luY1dGdnVZUE9jNWJIWHJBaExnS214TjA0Q1pMYm03aXlYbDRHd180QWFzbk9EbEpSZmpZdkZ2dURJR3czdklxUzBpeVBQRUY?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘국민주’ 삼성전자 배당 받으려면 언제까지 사야 하나",
-     "source": "이데일리",
-     "published_at": "2026-12-23T14:00:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeVpRLVBCYWVQdmlEYnZoRmFCNzFiekltU1JPbU5QU3hLbXlERU9pSGQ2ZV92Nl9sRm9CZHA3MndoYVlHR2NIN0Q0YU5mdF9fdUlhdllJT0hnVGxpanJFOU1lT09jdGZBR1ppQUI0WmpveDBHZlJYaVlIejFRZXo0aQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "삼성전자, 시청자 인식 AI TV 준비 가속",
-     "source": "데일리바이트",
-     "published_at": "2026-12-23T11:43:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSm80a3lBV25acFpaVzZIOWRNS1o4U2ltV2hCQTdUVS0xaHM0SC1wZU9jekx6RnllbGFkSXdSazdwQzMyRTFhN1hMZ0podzMybjFPODR1V3NVSGxKcFpTbE1LOHpCMlpzdE03ZEdwZ1ItVDNreE4yQ1hvQldwVFI3ME9rMDN4RkNaZG1NQ0tIX2NsNE1vNVE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[분석] \"지금 사면 2배?…삼전 목표價 35만원 유지\"",
-     "source": "경제타임스",
-     "published_at": "2026-12-23T10:38:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rMGhOd1hFWnAyVnVGdXl1RG5UVXRNRkV6b2d3NzJtVG80QmN3RkZhOFpNR0ZHV2NldExNUlVlM1JQRE5qRms2MHRYa19aSG5kOTQ0?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-23T16:50:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "이찬진",
-   "prev_rank": 10,
-   "rank_change": "-",
-   "traffic": "500+",
-   "heat_score": 49,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"이찬진 금감원장 ''주식 장기투자 稅혜택 F4서 검토''vs \"구체방안 논의안…\" — 일간 NTN 등 12건이 함께 보도됐어요.",
-   "related_naver": [
-    "이찬진 금감원장",
-    "김희애 이찬진",
-    "이찬진 김희애",
-    "이찬진 재산",
-    "이찬진 레버리지",
-    "이찬진 etf"
-   ],
-   "related_topics": [
-    {
-     "label": "금감원장",
-     "from": "news"
-    },
-    {
-     "label": "레버리지",
-     "from": "news"
-    },
-    {
-     "label": "ETF",
-     "from": "news"
-    },
-    {
-     "label": "검토",
-     "from": "news"
-    },
-    {
-     "label": "이찬진 금감원 장",
-     "from": "suggest"
-    },
-    {
-     "label": "이찬진 김희애",
-     "from": "suggest"
-    },
-    {
-     "label": "이찬진 금융감독원장",
-     "from": "suggest"
-    },
-    {
-     "label": "이찬진 김희애 집 공개",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "이찬진 금감원장 ''주식 장기투자 稅혜택 F4서 검토''vs \"구체방안 논의안해\"",
-     "source": "일간 NTN",
-     "published_at": "2026-12-22T21:05:00+09:00",
-     "url": "https://www.intn.co.kr/news/articleView.html?idxno=3001154",
-     "provider": "bing_news"
-    },
-    {
-     "title": "｢이찬진“단일종목 레버리지 ETF 일부는 상폐 검토”｣ vs 구체방안 검토안해",
-     "source": "일간 NTN",
-     "published_at": "2026-12-22T21:05:00+09:00",
-     "url": "https://www.intn.co.kr/news/articleView.html?idxno=3001155",
-     "provider": "bing_news"
-    },
-    {
-     "title": "NH농협금융 차기 회장 인선 예고된 후폭풍, 이찬진 '소설' 일축에도 이미 드리워진 관치 그림자",
-     "source": "비즈니스포스트",
-     "published_at": "2026-12-22T16:27:00+09:00",
-     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455069",
-     "provider": "bing_news"
-    },
-    {
-     "title": "이찬진 \"단일종목 레버리지 ETF, 차라리 도입 막았어야 했다\"",
-     "source": "뉴스로드",
-     "published_at": "2026-12-22T16:00:00+09:00",
-     "url": "https://www.newsroad.co.kr/news/articleView.html?idxno=69979",
-     "provider": "bing_news"
-    },
-    {
-     "title": "\"금감원장도 물렸다\" … 집 팔아 주식 산 이찬진 \"계좌 안 보려 해\"",
-     "source": "뉴데일리 경제",
-     "published_at": "2026-12-22T15:52:00+09:00",
-     "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250252.html",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-23T16:40:00+09:00"
   }
  ],
  "daily": [
@@ -1031,20 +990,12 @@
    "total_heat": 613.0,
    "news_count": 31,
    "traffic": "2000+",
-   "summary": "\"자사주 매입 100조 중 38조는 삼전닉스 직원용…주주환원 ‘글쎄’\" — 이데일리 등 31건이 함께 보도됐어요.",
-   "related_naver": [
-    "005930주가",
-    "005930지수",
-    "005930 특별배당금"
-   ],
-   "related_topics": [
-    "삼성전자",
-    "반도체",
-    "삼전닉스"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2026-12-23T17:55:23+09:00",
    "last_seen": "2026-12-23T19:40:44+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
    "rank": 5,
@@ -1073,20 +1024,12 @@
    "total_heat": 607.0,
    "news_count": 100,
    "traffic": "5000+",
-   "summary": "\"거창군, AI·드론·로봇 융합 신산업 육성 본격화\" — 경남일보 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "거창군청",
-    "거창군 인구",
-    "거창군 날씨"
-   ],
-   "related_topics": [
-    "조성",
-    "AI",
-    "드론"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2026-12-23T18:10:24+09:00",
    "last_seen": "2026-12-23T19:40:44+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
    "rank": 7,
