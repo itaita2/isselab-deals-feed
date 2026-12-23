@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-23",
- "updated_at": "2026-12-23T17:10:24+09:00",
- "updated_at_unix": 1798013424,
+ "updated_at": "2026-12-23T17:25:36+09:00",
+ "updated_at_unix": 1798014336,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 9,
+   "ok": 8,
    "total": 10
   },
   "google_suggest": {
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 490,
+   "total": 496,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,20 +33,101 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-23T17:10:24+09:00"
+  "fetched_at": "2026-12-23T17:25:36+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "hd현대중공업",
+   "keyword": "닛케이 평균주가",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "500+",
-   "heat_score": 95,
-   "news_count": 89,
+   "traffic": "100+",
+   "heat_score": 75,
+   "news_count": 24,
    "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"KR-HD현대重-HD한국조선해양 FNPP 개념승인\" — 머니투데이 등 89건이 함께 보도됐어요.",
+   "summary": "\"日 증시, 반도체주 약세에 일제히 하락…닛케이 1.34%↓\" — 뉴시스 등 24건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "증시",
+     "from": "news"
+    },
+    {
+     "label": "하락",
+     "from": "news"
+    },
+    {
+     "label": "일본",
+     "from": "news"
+    },
+    {
+     "label": "상승",
+     "from": "news"
+    },
+    {
+     "label": "닛케이 평균주가 비교",
+     "from": "suggest"
+    },
+    {
+     "label": "닛케이 평균주가가 장중 사상 처음으로 6만6000엔대에 진입했습니다",
+     "from": "suggest"
+    },
+    {
+     "label": "닛케이 평균주가 계산",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "日 증시, 반도체주 약세에 일제히 하락…닛케이 1.34%↓",
+     "source": "뉴시스",
+     "published_at": "2026-12-23T16:39:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wbmZTUElETGNzYXJaUXhoM19lOEFpVENiV0VkX0VrbXZlRGhqdHl1aXFpLUk3b0pYQVRkYWZ1VFdLQ05nOVV6RWNMa2VzNnNfcWlOd01KZ2pRMVc3TlFxUdIBeEFVX3lxTE9ETEZMeVFpWjI2Rl9CVGdsc21tM0otaTNJUGFURHVwVHdFVVJTZ1BEaU91S0EtM19EQ1BodmRBLWVFM0pOQXQxc0R1WkZJbUJFdzlPdU1WQVRuNDFjUmdVNG9FQ0dvc0VBRWZ1d0lpRmo3aDJUVko2bA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[일본 증시] 닛케이, 반도체주 매도에 1.34% 하락...6만선은 지켜",
+     "source": "뉴스핌",
+     "published_at": "2026-12-23T16:37:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkdFAzVE1sQjlCU3hiRDVXMVI5ck40bWMzMVFwX1A5Wk02TkQ1c2VXWWFvSzIwSllJNmVTS08xejlhY2h0RGt5ZmYyeUp4ejRBM21udG9XTktWWEtu?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "日증시, AI·반도체주 약세에 하락 출발…에너지주는 강세",
+     "source": "뉴시스",
+     "published_at": "2026-12-23T10:07:23+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8ybFZaUEJGMlIwRlZjRkNCVXZPS2pJMjExQjd2Z3RwdmhrMXJlZ3Z0aHB5N2h3NTFzalVLcXBIMnZ5aG5qeWI4MjlhcVptOGVDNHBzR194SVk1MGRtZ1pKeNIBeEFVX3lxTE14OUJrSUJmUXdPcHZNRjBWS2s0VFhTMXJQQzdCMkp3N3ktcDJFdHhGaDdCWTlaNzVFN1JKdGFzcUlLdU5HQmZnb3hra2g4T0xyYWVUN2ZiTVVXeTJrWE83QTNZam9kSm1nZGxRSXp0S0pjZ0ZfbFlGcQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "일본 JX금속 주가 2.80% 하락… 1912엔에 장 마감",
+     "source": "재경일보",
+     "published_at": "2026-12-22T21:17:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Nd0hrcW05SGRZWlptdUl1ajRVYVRFeTA3TnAtdEVsb0Y5YUNNNy1SY0llUmpfbGljLWpBQmV3MmRIdVoxLURIOHp6QQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[일본 증시] 스미토모금속광산 2.81% 하락 마감…목표주가 하향 보도 등 영향",
+     "source": "재경일보",
+     "published_at": "2026-12-22T21:07:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1WQ2wtZjJtNjJzNk9neDdRVEVFZVpVYTl3N0ktSnJGU2dtUkFOU2tFVnFPYURMOVkycEo2Q1p6NHhXdTRqUUUzSEdyYw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-23T16:20:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "hd현대중공업",
+   "prev_rank": 1,
+   "rank_change": "▼1",
+   "traffic": "1000+",
+   "heat_score": 93,
+   "news_count": 89,
+   "news_new_1h": 3,
+   "news_provider": "Google News",
+   "summary": "\"HD현대중공업, 외국인 근로자에 500억 성과·격려금…기본급도 인상\" — 이지경제 등 89건이 함께 보도됐어요.",
    "related_naver": [
     "HD현대중공업 주가",
     "hd현대중공업 연봉",
@@ -79,19 +160,33 @@
      "from": "suggest"
     },
     {
-     "label": "hd현대중공업 주가 전망",
-     "from": "suggest"
-    },
-    {
      "label": "hd현대중공업 채용",
      "from": "suggest"
     },
     {
-     "label": "hd현대중공업 주가 하락 이유",
+     "label": "hd현대중공업 주가 전망",
+     "from": "suggest"
+    },
+    {
+     "label": "hd현대중공업 연봉",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "HD현대중공업, 외국인 근로자에 500억 성과·격려금…기본급도 인상",
+     "source": "이지경제",
+     "published_at": "2026-12-23T17:08:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hbmhtQjN1UXMxWGlGcmJudDBNNFE3VGdvMEZxend6T2NCUXI4YkwzSVI5dVQ0Sms4R1N2cHVxSVBCYjh2UXlReVhKQi1uTjRWMy1qYnBMWnh4dU5FUzdEMmlRWThUZXhPQXhDSllB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "HD현대중공업 외국인 근로자에 성과급 500억원 지급",
+     "source": "재경일보",
+     "published_at": "2026-12-23T17:04:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5YZ3hMZGR2RE13TFZoakNBYzR3WU5vdVVvM2ZqWk4tWUJhaHVVVlY2OGNud0VTZnlFWHNvbi1ZNEVZT0FDR09relVxbw?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "KR-HD현대重-HD한국조선해양 FNPP 개념승인",
      "source": "머니투데이",
@@ -112,35 +207,21 @@
      "published_at": "2026-12-23T16:02:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcWhubHo4VnV5T19WVzBxdTdMYzkwalJRYmlTQkF5NWZmb3pIMnAtbnZ2Z1FrODYxS053R1hYdjJQVGY2QkZVWjhJbG92eThEOHZ2NkwxMFBzaDBJQ21mZVptVmNIUW82eFBfTVVOd0NiU014TzRfWGoteGhEN1RNNFhVZ2l3RG9MWUJDZHZn?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "HD현대, 14兆 순차입금 털었다…핵심 3사 등급 상향 '청신호' [fn마켓워치]",
-     "source": "파이낸셜뉴스",
-     "published_at": "2026-12-23T15:46:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LM0MxN1l2UVVycmF5eVhXWUU2VThDaDBNaFU1RXYzVGN6a2JmcUxESUJnSWVIQUZsRm5sMUpoRTV2U1NOOVQ1dGVXVlRsY3dTS0tFT0dzUlBudw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "HD현대重, 외국인 근로자 처우 개선…성과·격려금 500억원",
-     "source": "시사저널",
-     "published_at": "2026-12-23T15:36:40+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QTVBDUnVVbFY0Nlp0ZnlOOVM1S1MtbTRIZ2VFMlRhOG1NTVhYSnJGMGhJTk0yOEhUTVZ3ZEh1ZE9Id0RmbGt5N3U0cHFRV1IxWXRlcXpKN2lsSDdaUnhPRm0xMW5nb3NHTVRKM3FaY9IBc0FVX3lxTE9ZMEFocWlLS253cWdhdDZkS3VnYmlqNVJUb3hQQll0MFFURlRJQ1NfSUhxVmFoQW5qYnFiMEVNZ3NwaXBaMG9BNmxWa1RMdjRYdExYWjcxSXBCNHAwWVYzUjVOWTJBZ2xUR0lNcXp2QkUzQzQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-23T16:00:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "강동윤",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "200+",
-   "heat_score": 84,
-   "news_count": 53,
-   "news_new_1h": 1,
+   "prev_rank": 2,
+   "rank_change": "▼1",
+   "traffic": "500+",
+   "heat_score": 83,
+   "news_count": 54,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"세계대회 우승 경험 강동윤·오유진 9단 결혼…‘챔피언 부부’ 탄생\" — 한겨레 등 53건이 함께 보도됐어요.",
+   "summary": "\"바둑뉴스 보도자료\" — 한국기원 등 54건이 함께 보도됐어요.",
    "related_naver": [
     "강동윤 오유진",
     "강동윤 바둑",
@@ -187,6 +268,13 @@
    ],
    "articles": [
     {
+     "title": "바둑뉴스 보도자료",
+     "source": "한국기원",
+     "published_at": "2026-12-23T17:25:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOdk9lQ0RBQ2xXaTMwbXdWZENTTEZKMUc5WTYzYlN6dFFPbS1aQ0dLa1FmcVB3RkNFVV9JZ1BDSGlucmh0MVFtRE82R0s1RXo4OVZMUVBqQ0JRMXEtRm1QczV3?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "세계대회 우승 경험 강동윤·오유진 9단 결혼…‘챔피언 부부’ 탄생",
      "source": "한겨레",
      "published_at": "2026-12-23T16:43:00+09:00",
@@ -213,118 +301,17 @@
      "published_at": "2026-12-23T13:48:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yQklTVWQtRFQ2ZjJPMjRkT0FLSjBua0RvdDRUcXVnUk9XNE5KMkJzMl9QbGU4UG5xUUNiRGwyRFJ1SzFLcWVHZkcyUWptUXJBdGY4Sg?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "강동윤·오유진, 바둑으로 맺은 인연…내년 2월 부부 된다",
-     "source": "메디컬투데이",
-     "published_at": "2026-12-23T13:30:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JbWdKVngzUjFzaWlleHNTZF9SV2I3Wi1wUUhUdy1xdEhkNXZaR3hKTGNLa1R3LWRkV1VBZVdfM3I5dGprdms5R0Q1REFUeFpHNW12MXMtMnJmWm9kZkNiV2JFLXZZZGJGSllINw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-23T16:00:00+09:00"
   },
   {
-   "rank": 3,
-   "keyword": "서울고등법원",
-   "prev_rank": 2,
-   "rank_change": "▼1",
-   "traffic": "500+",
-   "heat_score": 80,
-   "news_count": 21,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"曺대법원장 탄핵소추 여파?…법관 '줄사직' 우려 솔솔\" — 이데일리 등 21건이 함께 보도됐어요.",
-   "related_naver": [
-    "서울고등법원장",
-    "서울고등법원 방청",
-    "서울고등법원가는길",
-    "서울고등법원 인천",
-    "서울고등법원 등기",
-    "서울고등법원 서관",
-    "서울고등법원 주차장",
-    "서울고등법원 주차"
-   ],
-   "related_topics": [
-    {
-     "label": "서울고법",
-     "from": "news"
-    },
-    {
-     "label": "탄핵소추",
-     "from": "news"
-    },
-    {
-     "label": "사직",
-     "from": "news"
-    },
-    {
-     "label": "판사",
-     "from": "news"
-    },
-    {
-     "label": "서울고등법원 판사 명단",
-     "from": "suggest"
-    },
-    {
-     "label": "서울고등법원장",
-     "from": "suggest"
-    },
-    {
-     "label": "서울고등법원 사건검색",
-     "from": "suggest"
-    },
-    {
-     "label": "서울고등법원 인천재판부",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "曺대법원장 탄핵소추 여파?…법관 '줄사직' 우려 솔솔",
-     "source": "이데일리",
-     "published_at": "2026-12-23T16:49:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMmVVNmQ1MGxubm1nTElNeEVrdTRjckJmcHhKZlVYSDJBMHlUWnV6QThFV09WRkJrNDFLeWRxTnkzT3VlVE5jRWFQRG1pbm11bDVGYnczRVpQR2hlcUd4SlVWYkE0endaX3BHZXJ5T3JIczR0Ymg2X0hHTGtkSjktYw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "조희대 탄핵소추 이후 서울고법 판사 첫 사표…법관 사직 이어지나",
-     "source": "뉴스1",
-     "published_at": "2026-12-23T15:54:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qU2pkdW5yVC1TU3RDZG15dF9yTDZKN3hXSW5YdVVZSlBmSk1yT0d0UHktaE1JZFVjdGs0RzFpamZIWWNCNW41UndMeV9FbVhHYTFmdnBrck9HQXhRMHJuS01fWms?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "조희대 탄핵소추 뒤 서울고법 첫 사직…올해 법관 69명 퇴직",
-     "source": "스페셜타임스",
-     "published_at": "2026-12-23T15:50:37+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5laVJNN1M2aEl4WEhIS1AtM21aclU2N2lScXI0bXFXSjVRbkc4X0xneGZGUEFFWHBCRHVRQ2FkbmYyMUpVS2ZnMkNIOGNoSVRkMVVSdzFRM3dkWmhCY2RfZ0VYTTNWY2l0ZDVEbG04V1FtUlk?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "법원, 2인 방통위가 추천한 KBS 이사 7명 임명 취소 유지",
-     "source": "재경일보",
-     "published_at": "2026-12-23T15:15:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBaUXNoaTVtWS1QTFhiM3BmQ04xc0VQN21GeFo0TU95bHNBeVFseWR2YTN4TV90aEVZQkJnYm1jUjduTHJNUzJ1V0pGQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "대법원장 탄핵소추 이후 서울고법서도 사직…“줄사표 이제 시작”",
-     "source": "중앙일보",
-     "published_at": "2026-12-23T14:57:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aZ0VXeVlab0E5cURMY3hER3MyMEFSZGNBTC14dGhSdmVXWGJoMFZKSEFRcW9aZHJSbTJiOWJpbXNUN0xUS0xnQnJnVGZJbG9rRXRyem9R?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-23T15:50:00+09:00"
-  },
-  {
    "rank": 4,
    "keyword": "이부진",
-   "prev_rank": 1,
-   "rank_change": "▼3",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 71,
+   "heat_score": 68,
    "news_count": 18,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -414,11 +401,105 @@
   },
   {
    "rank": 5,
-   "keyword": "chuyển khoản",
-   "prev_rank": 3,
-   "rank_change": "▼2",
+   "keyword": "입원",
+   "prev_rank": 6,
+   "rank_change": "▲1",
    "traffic": "100+",
-   "heat_score": 60,
+   "heat_score": 71,
+   "news_count": 87,
+   "news_new_1h": 6,
+   "news_provider": "Google News",
+   "summary": "\"홍콩 반중인사 지미 라이 입원, 영미는 ‘석방’ 촉구\" — 서울신문 등 87건이 함께 보도됐어요.",
+   "related_naver": [
+    "병원 입원 준비물",
+    "독감 입원",
+    "폐렴 입원",
+    "rsv 입원",
+    "입원실",
+    "장염 입원",
+    "보호입원",
+    "행정입원"
+   ],
+   "related_topics": [
+    {
+     "label": "입원환자",
+     "from": "news"
+    },
+    {
+     "label": "양산부산대병원",
+     "from": "news"
+    },
+    {
+     "label": "모바일",
+     "from": "news"
+    },
+    {
+     "label": "지미",
+     "from": "news"
+    },
+    {
+     "label": "입원 준비물",
+     "from": "suggest"
+    },
+    {
+     "label": "입원 영어로",
+     "from": "suggest"
+    },
+    {
+     "label": "입원하다 영어로",
+     "from": "suggest"
+    },
+    {
+     "label": "입원 보험료 청구 시 필요한 서류",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "홍콩 반중인사 지미 라이 입원, 영미는 ‘석방’ 촉구",
+     "source": "서울신문",
+     "published_at": "2026-12-23T17:11:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uTlp4bEgtRkk5ZU0yTURjakdvdW16VlBQMkVzOG9hSk1xNmd5ZmpJLVNGTmdIS3FTSlFZdEhSZ0xZazNKMEZEZm5pVHdBQnQzbmlUeldRcEdldG5UbG5ob3JVbWFUVURWSHhJS2JCVjBtcWNiaWpJ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "건강보험 일산병원, 간호·간병통합서비스 성과평가 ‘S등급’...8년 연속 최고등급",
+     "source": "데일리메디팜",
+     "published_at": "2026-12-23T17:05:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VT01mYTFJR3B1VlB3ajd6RExUci1RVDFYaWVYeng4Zk5BaVpsSUQzbGtIaGVRV0t1LTRrNGdHbG8xQk1NSVVPeVF4YU11VXdYLVphV0F5TWxEelVGWm5QQWZ6YVAxX1hZWFdibURn?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "홍콩 당국 확인 거부 속 지미 라이 입원 보도…미·영 석방 촉구",
+     "source": "재경일보",
+     "published_at": "2026-12-23T16:55:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9VWk1EUy1aYWFNVHBnRWlLUW9NamZJUi05TWJGY0lhaFNOUEc1cWw0eDBhZFphaURHUWxCVUF6ek8tUnkwaWF1ZFd5MA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "홍콩 민주화 인사 지미 라이 입원…英 총리 친중 행보 논란",
+     "source": "뉴시스",
+     "published_at": "2026-12-23T16:38:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FME9IdmxPd3Q5ZVplbEJNRndWMktwcjJabTdUX0xFUTVwNWZuODNfbVY1NHlOVUJpX04yVDZ4Zmk3VUNZWTlkVk95bVlpUWZ6N2U2Y0pNSDZNWHFkT1hGV9IBeEFVX3lxTE95UWJ1V2EtT2hBTDhWQVAtOEV4U2FmbXlqSk51bW0tN3ZGLWRpcXZGOVJxVWJuWWNYX05ucEtvSUVWN1F0aHhnN0FxeGtmMDFJMU1leFhodjFjNUhOQmZudjlhTHFndnZQYTN4alRyY0JKV1d5TkJJbg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'징역 20년' 홍콩 반중인사 지미 라이 입원…美·英 \"석방해야\"(종합2보)",
+     "source": "연합뉴스",
+     "published_at": "2026-12-23T16:30:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByYjJzYXBNU2RYMVRBMHR1cFM1RnQzSDdiTVFQNTVnU3RtYXBObmxtSkN5ZFQ0eUVObFBYd2RxQTVhRFpiTXV5TE05M2NUWW9XSm1icUJBbTNyUWfSAWBBVV95cUxPZmF6RjZ3czM1aW1OZHVmSXlybElZZ05scjVadTRFOVNnNmx0ZXhlZENmSlR4Q2N3N2tKR2NIcWZMVDhSMjNNckJVU0xEc0hudTEwcDliRmpFRVpuTi1kcXI?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-23T15:30:00+09:00"
+  },
+  {
+   "rank": 6,
+   "keyword": "chuyển khoản",
+   "prev_rank": 5,
+   "rank_change": "▼1",
+   "traffic": "100+",
+   "heat_score": 54,
    "news_count": 9,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -498,110 +579,16 @@
    "pub_at": "2026-12-23T15:30:00+09:00"
   },
   {
-   "rank": 6,
-   "keyword": "입원",
-   "prev_rank": 4,
-   "rank_change": "▼2",
-   "traffic": "100+",
-   "heat_score": 71,
-   "news_count": 87,
-   "news_new_1h": 6,
-   "news_provider": "Google News",
-   "summary": "\"건강보험 일산병원, 간호·간병통합서비스 성과평가 ‘S등급’...8년 연속 최고…\" — 데일리메디팜 등 87건이 함께 보도됐어요.",
-   "related_naver": [
-    "병원 입원 준비물",
-    "독감 입원",
-    "폐렴 입원",
-    "rsv 입원",
-    "입원실",
-    "장염 입원",
-    "보호입원",
-    "행정입원"
-   ],
-   "related_topics": [
-    {
-     "label": "입원환자",
-     "from": "news"
-    },
-    {
-     "label": "양산부산대병원",
-     "from": "news"
-    },
-    {
-     "label": "모바일",
-     "from": "news"
-    },
-    {
-     "label": "선물",
-     "from": "news"
-    },
-    {
-     "label": "입원 준비물",
-     "from": "suggest"
-    },
-    {
-     "label": "입원 영어로",
-     "from": "suggest"
-    },
-    {
-     "label": "입원하다 영어로",
-     "from": "suggest"
-    },
-    {
-     "label": "입원확인서",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "건강보험 일산병원, 간호·간병통합서비스 성과평가 ‘S등급’...8년 연속 최고등급",
-     "source": "데일리메디팜",
-     "published_at": "2026-12-23T17:05:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VT01mYTFJR3B1VlB3ajd6RExUci1RVDFYaWVYeng4Zk5BaVpsSUQzbGtIaGVRV0t1LTRrNGdHbG8xQk1NSVVPeVF4YU11VXdYLVphV0F5TWxEelVGWm5QQWZ6YVAxX1hZWFdibURn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "홍콩 당국 확인 거부 속 지미 라이 입원 보도…미·영 석방 촉구",
-     "source": "재경일보",
-     "published_at": "2026-12-23T16:55:59+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9VWk1EUy1aYWFNVHBnRWlLUW9NamZJUi05TWJGY0lhaFNOUEc1cWw0eDBhZFphaURHUWxCVUF6ek8tUnkwaWF1ZFd5MA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "홍콩 민주화 인사 지미 라이 입원…英 총리 친중 행보 논란",
-     "source": "뉴시스",
-     "published_at": "2026-12-23T16:38:59+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FME9IdmxPd3Q5ZVplbEJNRndWMktwcjJabTdUX0xFUTVwNWZuODNfbVY1NHlOVUJpX04yVDZ4Zmk3VUNZWTlkVk95bVlpUWZ6N2U2Y0pNSDZNWHFkT1hGV9IBeEFVX3lxTE95UWJ1V2EtT2hBTDhWQVAtOEV4U2FmbXlqSk51bW0tN3ZGLWRpcXZGOVJxVWJuWWNYX05ucEtvSUVWN1F0aHhnN0FxeGtmMDFJMU1leFhodjFjNUhOQmZudjlhTHFndnZQYTN4alRyY0JKV1d5TkJJbg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'징역 20년' 홍콩 반중인사 지미 라이 입원…美·英 \"석방해야\"(종합2보)",
-     "source": "연합뉴스",
-     "published_at": "2026-12-23T16:30:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByYjJzYXBNU2RYMVRBMHR1cFM1RnQzSDdiTVFQNTVnU3RtYXBObmxtSkN5ZFQ0eUVObFBYd2RxQTVhRFpiTXV5TE05M2NUWW9XSm1icUJBbTNyUWfSAWBBVV95cUxPZmF6RjZ3czM1aW1OZHVmSXlybElZZ05scjVadTRFOVNnNmx0ZXhlZENmSlR4Q2N3N2tKR2NIcWZMVDhSMjNNckJVU0xEc0hudTEwcDliRmpFRVpuTi1kcXI?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“퇴원 앞두고 감염돼 일주일 더 입원”…18세 환자가 국회에 보낸 편지",
-     "source": "위클리서울",
-     "published_at": "2026-12-23T16:30:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uUzZWWlMzanNHWmZIWC02aURoU3E1akEtTlNUVjVBSTRqSWJwal9zQ3Z2dnNfNUMwS0JrNWVSWEljYkhXa3pZMHB6T1V6TVNURDhlRTkzZ3V2SGtPdlo3VFZkdzdYN3NhdXhzSg?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-23T15:30:00+09:00"
-  },
-  {
    "rank": 7,
    "keyword": "대통령",
-   "prev_rank": 5,
-   "rank_change": "▼2",
-   "traffic": "1000+",
+   "prev_rank": 7,
+   "rank_change": "-",
+   "traffic": "2000+",
    "heat_score": 82,
    "news_count": 100,
-   "news_new_1h": 6,
+   "news_new_1h": 7,
    "news_provider": "Google News",
-   "summary": "\"불붙은 대학가 시국선언…길어지는 대통령 '침묵'\" — 뉴스토마토 등 100건이 함께 보도됐어요.",
+   "summary": "\"대한항공, ‘대테러 업무 유공’ 대통령 표창…단체 부문 유일 최고 훈격\" — 에너지경제신문 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "역대 대통령 순서",
     "대통령 임기",
@@ -648,6 +635,27 @@
    ],
    "articles": [
     {
+     "title": "대한항공, ‘대테러 업무 유공’ 대통령 표창…단체 부문 유일 최고 훈격",
+     "source": "에너지경제신문",
+     "published_at": "2026-12-23T17:10:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9PazJEeVUtdTNpbFZLYnJoTjh2UFJlMGpKbVcwMENQUDNsSU5pLUdTSHB3aXM0ZHNWQnpacW55ZnFlbm9yWHZDYmw5UlJPOFYxYkJDa2g2LUNPa1ZuUWxmTFR4OA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이 대통령 “국민통합은 시대적 과제”…국민통합위 성과 보고회",
+     "source": "경향신문",
+     "published_at": "2026-12-23T17:09:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBYmg4elN2NWhveE9oSXppSWxNbVpFX3VwaXBaLU1NLVlST29nRnp0eFd6OU1meFNseXZRbl9ILU5RaDRTVEpOZXBpY2FzMVJ0Q25LWVdibEpDZ9IBX0FVX3lxTE1zTnI1bGdONHdKLWRJWE1zaGIzX0pqSXg5eFg5c3NkN1lfY1dleUlNbjVGczVBZnJtT0lhT0ctMEFXeDN0dUxMNEJjNW11U2RxNTI1ZnVsdnJCc25BZHF3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "李대통령, 최전방 부대 찾아 \"청춘 바친 헌신, 당연하지 않아…성장의 시간 되도록\"",
+     "source": "머니투데이",
+     "published_at": "2026-12-23T17:03:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XTzVWV0VHemQtU2Y2a3N4ZGZCcDVSVk90X2p6WHlDREFCbWxzSDNVc0o1LVJjOEpwS2FWTDUzanMyVm5MZDFqa2tyVW9lZzdwbl9fYkZEOXlJYVdYOV9vV1A5RGRRSEc2OWlJX9IBckFVX3lxTE8xNENXcnlQTE1XQzhkdzhjUDJlQlhZSDM4SmMzQmpHc3pGdjVlRTIyWGFyRnRCUEhvWTlJMTNBQ3BnZGFRSlNkS29hR1g3Y3U4Nkg5VXJRY2hScXdIdUwyWjZmZk5QUHduRWdjbnlkaS05QQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "불붙은 대학가 시국선언…길어지는 대통령 '침묵'",
      "source": "뉴스토마토",
      "published_at": "2026-12-23T16:59:27+09:00",
@@ -660,27 +668,6 @@
      "published_at": "2026-12-23T16:58:16+09:00",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FZjBxVWVKY1ZHa21yZ29QZnVXNDlKaXpJTHNTSE5MSFd0UWNOMmlmanhhcm9Ddms1MlpQWkFPY2NfREk2UXE2QzNlbG03WWluRUZQR3FhR3d6WXI2MGhtSQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "李대통령, 연말 안보 행보…“군복무가 자부심되는 군대 만들 것”",
-     "source": "대한경제",
-     "published_at": "2026-12-23T16:46:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WeVZWVmxQQVNpY3dFNXlSaElpcXFEc3RJNURmMk5TMmh4RlFfeEpRaXRIbjN3M3EzczlFeEVCX1R3aUQ0RUhhWE9wak5GQkl3bnoycVB6WVI2TG9KNFlsM2Rkekxid0d0TkdDZEk4cm5QeFdE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "병사에게 ‘하트’ 선물 받은 이 대통령…\"건강하게 복무 잘하라\" 격려",
-     "source": "JTBC",
-     "published_at": "2026-12-23T16:43:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JOGQ5TTgxOW01U2hYUjhDZHMxVnh5T1lNX25MUkxaRU1wOWZXNVp4UUtQTVpkMUJVSWRmYVNnanhuaE41VURqTTZ4c052eDRDdWRxcw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "민주평통 문경시협의회, 의장(대통령) 표창 수상",
-     "source": "데일리대구경북뉴스",
-     "published_at": "2026-12-23T16:16:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YakZRSDlVUjdRcnlIVmZxbDRPOU52MzBoUDBKZFVSY0U4b0Y1c2dCdTZENi1fcjVmejQ2Tmd1akYxTVJpOGNCenJKVUNXM1RrUVhNdFNwTHVvSHBOeEkxN2F6dGpwZw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-23T15:20:00+09:00"
@@ -688,14 +675,14 @@
   {
    "rank": 8,
    "keyword": "충남 혁신 도시",
-   "prev_rank": 6,
-   "rank_change": "▼2",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "1000+",
-   "heat_score": 74,
-   "news_count": 49,
+   "heat_score": 71,
+   "news_count": 51,
    "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"홍성군, 충남 공공기관 12곳 배정에 아쉬움…추가 유치 계속\" — www.gukjenews.com 등 49건이 함께 보도됐어요.",
+   "summary": "\"홍성군, 충남 공공기관 12곳 배정에 아쉬움…추가 유치 계속\" — www.gukjenews.com 등 51건이 함께 보도됐어요.",
    "related_naver": [
     "충남혁신도시",
     "충남 혁신도시 위치",
@@ -749,6 +736,13 @@
      "provider": "google_news"
     },
     {
+     "title": "2차 공공기관 이전 대상지 내포신도시…신규 아파트 공급도",
+     "source": "파이낸셜뉴스",
+     "published_at": "2026-12-23T16:55:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jX29UMWhkVWVfYVRjc3V3UnYzYUhKcXg1NmhxVVgtSm5ITXJweV8yTFphdTVXdEZsbGpNczYtZ1N4SHBCOGFrRTFlSEtNUVFCeTlrcVhPWmF2UQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "충남 공공기관 이전, 환경·가족친화 중심",
      "source": "대전일보",
      "published_at": "2026-12-23T16:53:00+09:00",
@@ -768,13 +762,6 @@
      "published_at": "2026-12-23T15:59:42+09:00",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4yc0xnMG1KSXFHS0hxZ0NFanFLR0pXdHFGYVcyeDJUdlJCMHdxYUlpUmpmNlEyd1ZiTDd0dDduZWMtYXpUUWU0TVNTSVpKaWhyX1ZKTVp0VzJxcFZhaFhNQnhJLURPQ3VCcE1jWEgwTFVHQdIBdkFVX3lxTE50YWszaS16ZEVYZ2hCQkRWdS1WQlFyZkZReXNUbFlURGJxX041aU92RUhVZkpDUjJyakRlS1NmcjVhcWpqbmhnaDE5ZHliZnAxWE81MjVib25HZmZhV2xjalFRZFhIZXZwMVNVeGhxUHZ5R2p5VHc?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "충남도, 공공기관 12곳 유치…21년 기다린 혁신도시엔 9곳",
-     "source": "농수축산신문",
-     "published_at": "2026-12-23T15:24:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kRUFXNkNjVXNHNGt2dGNxR1otWVVCTU43QTRnS2FZNmo1UUtzeEhaVU9UNk42dURic2lFT3FLY0wyYmx0TjFfUHpXYW9NQUp4aW9FQ3RDXzlBNzRWY1JXeVVhcmZHOWFwZGJoRg?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-23T15:10:00+09:00"
@@ -782,12 +769,12 @@
   {
    "rank": 9,
    "keyword": "김수현",
-   "prev_rank": 7,
-   "rank_change": "▼2",
+   "prev_rank": 9,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 65,
+   "heat_score": 61,
    "news_count": 32,
-   "news_new_1h": 2,
+   "news_new_1h": 1,
    "news_provider": "Google News",
    "summary": "\"김수현·김혜윤 남녀배우 1위…박은빈 1만9020표 차·변우석 반등\" — 톱스타뉴스 등 32건이 함께 보도됐어요.",
    "related_naver": [
@@ -876,10 +863,10 @@
   {
    "rank": 10,
    "keyword": "그랜드 테프트 오토 vi",
-   "prev_rank": 8,
-   "rank_change": "▼2",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 62,
+   "heat_score": 58,
    "news_count": 32,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -964,25 +951,8 @@
  "daily": [
   {
    "rank": 1,
-   "keyword": "인테르 대 라치오",
-   "heat_score": 100,
-   "peak_heat": 82,
-   "appearances": 9,
-   "best_rank": 1,
-   "total_heat": 650.0,
-   "news_count": 19,
-   "traffic": "1000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-23T06:05:48+09:00",
-   "last_seen": "2026-12-23T07:55:21+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 2,
    "keyword": "스페이스x 주가",
-   "heat_score": 96,
+   "heat_score": 100,
    "peak_heat": 91,
    "appearances": 8,
    "best_rank": 1,
@@ -997,9 +967,9 @@
    "in_realtime": false
   },
   {
-   "rank": 3,
+   "rank": 2,
    "keyword": "파면",
-   "heat_score": 94,
+   "heat_score": 98,
    "peak_heat": 96,
    "appearances": 7,
    "best_rank": 1,
@@ -1014,43 +984,9 @@
    "in_realtime": false
   },
   {
-   "rank": 4,
-   "keyword": "황성빈",
-   "heat_score": 93,
-   "peak_heat": 75,
-   "appearances": 9,
-   "best_rank": 2,
-   "total_heat": 607.0,
-   "news_count": 8,
-   "traffic": "2000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-23T06:05:48+09:00",
-   "last_seen": "2026-12-23T07:55:21+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 5,
-   "keyword": "x",
-   "heat_score": 93,
-   "peak_heat": 82,
-   "appearances": 8,
-   "best_rank": 3,
-   "total_heat": 604.0,
-   "news_count": 100,
-   "traffic": "200+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-23T06:05:48+09:00",
-   "last_seen": "2026-12-23T07:40:23+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 6,
+   "rank": 3,
    "keyword": "중앙일보",
-   "heat_score": 91,
+   "heat_score": 95,
    "peak_heat": 86,
    "appearances": 8,
    "best_rank": 2,
@@ -1065,26 +1001,26 @@
    "in_realtime": false
   },
   {
-   "rank": 7,
-   "keyword": "정청래",
-   "heat_score": 90,
-   "peak_heat": 79,
+   "rank": 4,
+   "keyword": "인테르 대 라치오",
+   "heat_score": 93,
+   "peak_heat": 82,
    "appearances": 8,
-   "best_rank": 4,
-   "total_heat": 587.0,
-   "news_count": 95,
-   "traffic": "500+",
+   "best_rank": 1,
+   "total_heat": 580.0,
+   "news_count": 19,
+   "traffic": "1000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-23T06:05:48+09:00",
-   "last_seen": "2026-12-23T07:40:23+09:00",
+   "first_seen": "2026-12-23T06:10:23+09:00",
+   "last_seen": "2026-12-23T07:55:21+09:00",
    "in_realtime": false
   },
   {
-   "rank": 8,
+   "rank": 5,
    "keyword": "헌혈",
-   "heat_score": 88,
+   "heat_score": 91,
    "peak_heat": 93,
    "appearances": 7,
    "best_rank": 2,
@@ -1099,9 +1035,9 @@
    "in_realtime": false
   },
   {
-   "rank": 9,
+   "rank": 6,
    "keyword": "김용빈",
-   "heat_score": 86,
+   "heat_score": 90,
    "peak_heat": 92,
    "appearances": 7,
    "best_rank": 1,
@@ -1116,9 +1052,9 @@
    "in_realtime": false
   },
   {
-   "rank": 10,
+   "rank": 7,
    "keyword": "김주원",
-   "heat_score": 85,
+   "heat_score": 89,
    "peak_heat": 84,
    "appearances": 7,
    "best_rank": 1,
@@ -1130,6 +1066,65 @@
    "related_topics": [],
    "first_seen": "2026-12-23T14:25:24+09:00",
    "last_seen": "2026-12-23T15:55:27+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 8,
+   "keyword": "황성빈",
+   "heat_score": 87,
+   "peak_heat": 75,
+   "appearances": 8,
+   "best_rank": 2,
+   "total_heat": 540.0,
+   "news_count": 8,
+   "traffic": "2000+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-23T06:10:23+09:00",
+   "last_seen": "2026-12-23T07:55:21+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 9,
+   "keyword": "대통령",
+   "heat_score": 85,
+   "peak_heat": 96,
+   "appearances": 6,
+   "best_rank": 1,
+   "total_heat": 533.0,
+   "news_count": 100,
+   "traffic": "2000+",
+   "summary": "\"대한항공, ‘대테러 업무 유공’ 대통령 표창…단체 부문 유일 최고 훈격\" — 에너지경제신문 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "역대 대통령 순서",
+    "대통령 임기",
+    "대통령 지지율"
+   ],
+   "related_topics": [
+    "지지율",
+    "각하",
+    "재제청"
+   ],
+   "first_seen": "2026-12-23T16:23:01+09:00",
+   "last_seen": "2026-12-23T17:25:36+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 10,
+   "keyword": "x",
+   "heat_score": 84,
+   "peak_heat": 82,
+   "appearances": 7,
+   "best_rank": 3,
+   "total_heat": 527.0,
+   "news_count": 100,
+   "traffic": "200+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-23T06:10:23+09:00",
+   "last_seen": "2026-12-23T07:40:23+09:00",
    "in_realtime": false
   }
  ],
