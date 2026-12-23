@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-24",
- "updated_at": "2026-12-24T08:10:25+09:00",
- "updated_at_unix": 1798067425,
+ "updated_at": "2026-12-24T08:25:25+09:00",
+ "updated_at_unix": 1798068325,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 9,
+   "ok": 10,
    "total": 10
   },
   "google_suggest": {
@@ -22,31 +22,212 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 9,
-   "total": 732,
+   "ok": 10,
+   "total": 727,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 1,
-   "total": 12,
-   "http": 200
+   "ok": 0,
+   "total": 0,
+   "http": null
   },
-  "news_provider_last": "bing_news",
-  "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-24T08:10:25+09:00"
+  "news_provider_last": "google_news",
+  "news_provider": "Google News",
+  "fetched_at": "2026-12-24T08:25:25+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "nvda",
+   "keyword": "vix",
    "prev_rank": null,
    "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 70,
+   "news_count": 4,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"Charlie Bilello: VIX 52% 하락, 역사상 두 번째로 큰 변동…\" — Traders Union 등 4건이 함께 보도됐어요.",
+   "related_naver": [
+    "vix 지수",
+    "vix 연구원",
+    "VIX 지수란",
+    "vixy",
+    "vixy 가수",
+    "vixx",
+    "vixen",
+    "vixxo"
+   ],
+   "related_topics": [
+    {
+     "label": "뉴욕증시",
+     "from": "news"
+    },
+    {
+     "label": "하락",
+     "from": "news"
+    },
+    {
+     "label": "급락",
+     "from": "news"
+    },
+    {
+     "label": "상승",
+     "from": "news"
+    },
+    {
+     "label": "vix 지수",
+     "from": "suggest"
+    },
+    {
+     "label": "vixen",
+     "from": "suggest"
+    },
+    {
+     "label": "vix index",
+     "from": "suggest"
+    },
+    {
+     "label": "vix 지수 실시간",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "Charlie Bilello: VIX 52% 하락, 역사상 두 번째로 큰 변동성 급락",
+     "source": "Traders Union",
+     "published_at": "2026-12-19T10:13:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT1VzNHhjUlVodzZ0dGplRW5YUm9kU0FRRGxmc2g4aHdTa3gtQkVqNWtHWkVpX3cycHlyOTRBVUNrR09CZ0Z5YmdROUhDTi1xQXRuQnB0VGJVOU8xcDFOd3dOdmZRckdJQ2VXSlMwMzJUVlA1TjUtNkZ5TWRHcWt3YnhyQWxfOVJHLU5UTU13OUpsWVE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "톰 리, VIX 신호 주식 바닥 시사",
+     "source": "BeInCrypto",
+     "published_at": "2026-12-18T15:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jT3RJdXF1SXFoTHdFNXNmcm56WmVxRFk5ai1TazBmcmJSMURxemZaVlJmZmtJdFk5ckZONi1ib0VuNHJ2SnFtUGd0aUN4eVVCckFXdGpLXzktcklkamd4Y2ZPOEFPV1lrbnE0?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "뉴욕증시 주가 급락…VIX 지수 24.79로 상승",
+     "source": "재경일보",
+     "published_at": "2026-12-18T08:51:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5RWng5UXhuQzVFRklqM3RuN0JNcVdqWkZkRGNPTVVoRzJaMUI5cFNXcTI3Qi16cHRwM05JQjBoY0VFRV9ERmpJaU1Baw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[속보] 나스닥 2.25%·필라델피아 반도체 4.90% 상승…뉴욕증시 기술주 강세, VIX 하락",
+     "source": "CBC뉴스",
+     "published_at": "2026-12-18T00:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0ODN4T3ZsMGEwUl9GTUlQMkpxVUVOTWFEb2dtS1hyZERyTWpmYm5oRDYwRVRWUlBiajlLUk1UQjNieEhSQVg3WWdqdEk4OFZvNDR0cHozTW5fY1RpVWdZNFNPM2cxU1ZS?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-24T07:10:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "나스닥 100",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 85,
+   "news_count": 86,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"증시 약세에 美 지수 상품·‘파킹형 ETF’에 돈 몰려\" — 조선일보 등 86건이 함께 보도됐어요.",
+   "related_naver": [
+    "나스닥 100 선물",
+    "인베스코 나스닥 100 etf",
+    "s&p500 나스닥 100 차이",
+    "rise 나스닥 100",
+    "나스닥 100 선물 뜻",
+    "나스닥 100 뜻",
+    "나스닥 100 지수",
+    "나스닥 100 편입"
+   ],
+   "related_topics": [
+    {
+     "label": "나스닥100",
+     "from": "news"
+    },
+    {
+     "label": "앤트로픽",
+     "from": "news"
+    },
+    {
+     "label": "편입",
+     "from": "news"
+    },
+    {
+     "label": "ETF",
+     "from": "news"
+    },
+    {
+     "label": "나스닥 100 선물",
+     "from": "suggest"
+    },
+    {
+     "label": "나스닥 100 지수",
+     "from": "suggest"
+    },
+    {
+     "label": "나스닥 100 주가",
+     "from": "suggest"
+    },
+    {
+     "label": "나스닥 100 종목",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "증시 약세에 美 지수 상품·‘파킹형 ETF’에 돈 몰려",
+     "source": "조선일보",
+     "published_at": "2026-12-24T00:35:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdjEwRmhMMGZ2SlJNTm5QVmNzTlBCeFN6d1ZzRG5WeFNlOHNjdTJKS0ExOWVwa2lYNzVucnRrOFA4X1p0bUxBbm80RmFUM1pRbElIaEhTajh5bXl4azFkeGZ2dkdYTThydjdCLXlNVEFTdDVGcHBIcmdqejZ2NGRkMQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "앤트로픽, 나스닥100 편입 첫날 4% 하락…AI 사전학습에 클로드 이용 금지도 논란",
+     "source": "머니투데이",
+     "published_at": "2026-12-23T20:10:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GQVRWajlOdDN2a0JITUdWTXR5TVZ3eng2S052Y0lrZzU1WEwxSW44N0JIdldPV0ZPWXRPTUFrZGx6Rm9BanZhakoyMEpPamFsSHVZSWV4QVdNM2t6aUJqZFNSMU5FeTB00gFuQVVfeXFMTl9rbjUzaUNMRFJqS2lHbWdUaWpWeTdpeVJwUEgzNUhqMDVRM1pYZlctWDdERkpkSFhDdWlLbjQ0cEcxemo5YzZqZGo1QnJybHd0dkxzZmdBUFNtSHp1a0JQbW5Ja0wxSXZCSEgyOUE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘최저 보수’ 이면에 각종 비용이 더…모르면 당하는 ‘ETF 수수료’",
+     "source": "중앙일보",
+     "published_at": "2026-12-23T15:24:41+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpSGswS1gtUTVwdDRxS2RodDBybEc1cEg4U0pUa2w1QWtKMU0ydlZPaF9XSzczUXBkdktxa21CNXlFTUttdXdLV0Z5WUpWdXRqREVxdW5n?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "앤트로픽, 나스닥100 지수 편입 후 이틀째 내림세",
+     "source": "연합인포맥스",
+     "published_at": "2026-12-23T09:00:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQYkhXQzMtRi05cDVkMzRNaEpRTEFhalBLSldiT1o0YTZPcGJueGpaQWNFbmxGTFFpT0FJNVZkYmhNSktHb3RVcXU0bnl1RTI5NC1lTFUzOTZkRzZPTzRTV2RPUlpJakxRbzE1M2NTbG8?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "한화자산운용, 'PLUS 미국나스닥100' ETF 신규 상장",
+     "source": "글로벌뉴스통신GNA",
+     "published_at": "2026-12-23T08:35:46+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMczZwQWJQVzkzelkzSTk5RWVMTGVKYUt1SlZNNXNnRV9uMldTWk9pVEVyRHNyWTNWck1vNG5WRzlDU1NnRjhVMWRqNXhHblFhU19HQ3FwUjhtcUNUVGVsckFTdDJFQlpPX21NTng2dGFMQ1Nm?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-24T07:10:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "nvda",
+   "prev_rank": 1,
+   "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 81,
-   "news_count": 53,
+   "heat_score": 75,
+   "news_count": 51,
    "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"엔비디아(NVDA.O) 칩, 이란 드론에 탑재...美 수출규제 구멍\" — 알파경제 등 53건이 함께 보도됐어요.",
+   "summary": "\"엔비디아(NVDA.O) 칩, 이란 드론에 탑재...美 수출규제 구멍\" — 알파경제 등 51건이 함께 보도됐어요.",
    "related_naver": [
     "nvda 주가",
     "nvdausdt",
@@ -131,16 +312,16 @@
    "pub_at": "2026-12-24T07:00:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 4,
    "keyword": "전환사채",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 81,
-   "news_count": 84,
+   "heat_score": 75,
+   "news_count": 83,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"12월 24일 개장 전 주요 공시\" — 서울파이낸스 등 84건이 함께 보도됐어요.",
+   "summary": "\"12월 24일 개장 전 주요 공시\" — 서울파이낸스 등 83건이 함께 보도됐어요.",
    "related_naver": [
     "전환사채권 뜻",
     "전환사채권",
@@ -225,16 +406,16 @@
    "pub_at": "2026-12-24T06:50:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 5,
    "keyword": "신인감독 김연경 2",
-   "prev_rank": 2,
-   "rank_change": "▼1",
+   "prev_rank": 3,
+   "rank_change": "▼2",
    "traffic": "5000+",
-   "heat_score": 91,
-   "news_count": 66,
+   "heat_score": 85,
+   "news_count": 67,
    "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"신세계백화점, 부산 센텀시티에 '신인감독 김연경2' 팝업스토어 오픈\" — 베타뉴스 등 66건이 함께 보도됐어요.",
+   "summary": "\"신세계백화점, 부산 센텀시티에 '신인감독 김연경2' 팝업스토어 오픈\" — 베타뉴스 등 67건이 함께 보도됐어요.",
    "related_naver": [
     "신인감독 김연경2",
     "신인감독 김연경2 나무위키",
@@ -319,16 +500,16 @@
    "pub_at": "2026-12-24T06:40:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 6,
    "keyword": "현대카드",
-   "prev_rank": 3,
-   "rank_change": "▼1",
+   "prev_rank": 4,
+   "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 75,
-   "news_count": 81,
+   "heat_score": 68,
+   "news_count": 79,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"[단독] 고작 ‘F12’에 뚫린 현대카드…‘암호화’ 계좌번호도 풀렸다\" — KBS 뉴스 등 81건이 함께 보도됐어요.",
+   "summary": "\"[단독] 고작 ‘F12’에 뚫린 현대카드…‘암호화’ 계좌번호도 풀렸다\" — KBS 뉴스 등 79건이 함께 보도됐어요.",
    "related_naver": [
     "현대카드 고객센터",
     "현대카드 m포인트몰",
@@ -413,16 +594,16 @@
    "pub_at": "2026-12-24T06:40:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 7,
    "keyword": "청년",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "prev_rank": 5,
+   "rank_change": "▼2",
    "traffic": "100+",
-   "heat_score": 70,
+   "heat_score": 64,
    "news_count": 100,
    "news_new_1h": 5,
    "news_provider": "Google News",
-   "summary": "\"“여기선 살 만하다” 청년이 선택한 9개 도시\" — 더나은미래 등 100건이 함께 보도됐어요.",
+   "summary": "\"재외동포청, 국내 체류 동포청년 취업지원사업 추가모집 기간 연장..2027년…\" — EKW이코리아월드(동포세계신문) 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "청년미래적금",
     "청년다방",
@@ -439,11 +620,11 @@
      "from": "news"
     },
     {
-     "label": "청년의",
+     "label": "청년정책",
      "from": "news"
     },
     {
-     "label": "청년정책",
+     "label": "청년의",
      "from": "news"
     },
     {
@@ -469,6 +650,13 @@
    ],
    "articles": [
     {
+     "title": "재외동포청, 국내 체류 동포청년 취업지원사업 추가모집 기간 연장..2027년 1월 3일까지",
+     "source": "EKW이코리아월드(동포세계신문)",
+     "published_at": "2026-12-24T08:05:41+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xcE94Vk13ODZWRkdSX2FWV0tyQS1qODhXanZBMXdlMXYxajZ1SloyT28tYjBjenl5eHc3S0JIWHZ1VHZTSVNpYThGYjgtX2xLSFl3WktpbGNPU0NHdks1elYxMU02QQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "“여기선 살 만하다” 청년이 선택한 9개 도시",
      "source": "더나은미래",
      "published_at": "2026-12-24T08:00:00+09:00",
@@ -483,36 +671,29 @@
      "provider": "google_news"
     },
     {
+     "title": "알리바바서 엔비디아 최신칩 사용확증 찾은 청년…\"우연히 발견\"",
+     "source": "연합뉴스",
+     "published_at": "2026-12-24T07:51:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55a1pXOFE2MGxqb05QUkkyVW8zLUlNdDc3OTdIYWUtZ2VCcFRGV1B0X1FHVVdYYnhtSFI1d0U3QXpicXZYUk5ZeFYzNDVvcXBLQV93bGtPVWgwSVXSAWBBVV95cUxNNmJGVngyRl9Fc0htTzdLN0YwamtBcVZFTmNmaXJBU0ZYTXdWWnpadUZYWTJBUlNJZzBGZnJ1dmdKSnpVWmpkakVZS1gyM01NYkk4eW1uN3BCQWhxTkZEczM?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "안양시 청년활동가 한 해 활동 성과 공유",
      "source": "경기헤럴드",
      "published_at": "2026-12-24T07:48:08+09:00",
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VeXVxVFNIdEM1NHBZSE45T2NiRWx2ZFpBNm9DTUpidGVVTzEtUDZVR3FlWWRlMmlSV2VvWlpaejB1TTYwM2staXpLeXNxWmk0N3NZ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "청년 유출과 인력난…정읍시 향후 4년 일자리 정책 윤곽",
-     "source": "주간해피데이",
-     "published_at": "2026-12-24T07:13:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMnNHRlNwVklvMUdFY2hzMTgyeEdBd2p2aWNDUUlmemJvSDRYSXpKTWNIZXh0bVlXbUNsQ09HRFRCWF9ua0x6MHAtS0RxckFjYkxVcF9HdG1rVDRCU0FhdkZZdF85TWROMko5NDRRT3VxekVpOFZSb0ZMaUowdkE0dWFTbw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "경기북부 자치경찰 청년 서포터즈 제5기 수료…3명 경찰관 꿈 이뤄",
-     "source": "뉴스파이어",
-     "published_at": "2026-12-24T07:12:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RNlpycTZJUEk2VHVJZ3VVRlJQdHNoZFdjeGVOQllpc0Y1bUlOalVfRGo1TFRHbUEwUGJHckR0RUFqYXd4eFY4TEFoZ0YzTjVUX0VPcWU3TW1iN2ktYUJZcmRHVGNHSjN4dlh0Z280VQ?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T06:40:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 8,
    "keyword": "전기 자동차",
-   "prev_rank": 5,
-   "rank_change": "▼1",
-   "traffic": "200+",
-   "heat_score": 66,
+   "prev_rank": 6,
+   "rank_change": "▼2",
+   "traffic": "500+",
+   "heat_score": 65,
    "news_count": 58,
    "news_new_1h": 3,
    "news_provider": "Google News",
@@ -533,15 +714,15 @@
      "from": "news"
     },
     {
+     "label": "현대차",
+     "from": "news"
+    },
+    {
      "label": "지원",
      "from": "news"
     },
     {
      "label": "전기자동차",
-     "from": "news"
-    },
-    {
-     "label": "현대차",
      "from": "news"
     },
     {
@@ -601,16 +782,16 @@
    "pub_at": "2026-12-24T06:30:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 9,
    "keyword": "수익률",
-   "prev_rank": 6,
-   "rank_change": "▼1",
+   "prev_rank": 7,
+   "rank_change": "▼2",
    "traffic": "100+",
-   "heat_score": 64,
+   "heat_score": 58,
    "news_count": 100,
    "news_new_1h": 4,
    "news_provider": "Google News",
-   "summary": "\"교사·군인·경찰 노후 자금 굴리는 공제회도 지방행… 수익률 하락 우려\" — 조선일보 등 100건이 함께 보도됐어요.",
+   "summary": "\"AI가 굴리는 노후자금…은행권, 퇴직연금 수익률 시험대\" — 컨슈머타임스 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "수익률 계산기",
     "국채수익률",
@@ -631,11 +812,11 @@
      "from": "news"
     },
     {
-     "label": "목표주가",
+     "label": "상회",
      "from": "news"
     },
     {
-     "label": "상회",
+     "label": "목표주가",
      "from": "news"
     },
     {
@@ -657,9 +838,16 @@
    ],
    "articles": [
     {
+     "title": "AI가 굴리는 노후자금…은행권, 퇴직연금 수익률 시험대",
+     "source": "컨슈머타임스",
+     "published_at": "2026-12-24T08:05:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Zdk5NZDc3WWVDbmU3YlJQdE5uQUxZbUFPRUItNENHSmc4TnZlaTBKSW85QlFNWWpISU00V1ozaEdPbGF6YWNOQWV6Ymk1aW0xRDJkN0l6WldHT01URi1XV3pZWXZxeUZ4aGc?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "교사·군인·경찰 노후 자금 굴리는 공제회도 지방행… 수익률 하락 우려",
      "source": "조선일보",
-     "published_at": "2026-12-24T08:03:31+09:00",
+     "published_at": "2026-12-24T08:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM2dXOFR3b2tNM3IzTUItNlpNSHdpZEpuN3FaUmJUSUlnMExEWjVTQUJfcW1uaXdaTjJldW9HdkVGbnlKRTZNRV84RnpDR1czSmZwdy1TLW1xQjJhbEw4SHU4NUkyeUFLTE5RcmlnWjFwSjFWNlc5MmVnTGl2SzduZW54UE9OVWNiOXpUOVlB?oc=5",
      "provider": "google_news"
     },
@@ -683,28 +871,21 @@
      "published_at": "2026-12-24T07:20:13+09:00",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zTUhkdGI3X3FFN09UMXR2ci1sQlhzLU5GUE1VcmVOOGNCS3NLV3ZSbHEtcWY5dVdSLTRPZ2FaU0JSS0dvZjFZdkpsSjBZa3BXNHJHYktBbjRnWTNra2puSk1rZk1yVnBWQVVTbmswbjE?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "앤트로픽 담은 ETF '고공행진'…수익률은 천차만별?",
-     "source": "데일리안",
-     "published_at": "2026-12-24T07:01:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPNGhNdy1fc0c0Vnp5MWlXYW1iSkdqNk1HdkkwSzFiT2dKZjA4VmxtWjA4VjM0YWhhOXozWk5NWU9pYm84NDlON0g0UmVDMjYzNC1rX2V1ekdJQ2lwd0F2TVMyMjFQNkFYTTU4NXFRTkxZMHVIUDRuVGtabjNsVlVxLVJFQmV0ZERwZFF2b3RMby0xMUFudlk1czdBVnB3WmhkNzJieldRRGd2aWl1YVRjaU5TbzRiNVRIVHFsUXc4T01iRmZocmN2OWNScjY3eUJiZlhCS25NWElmRW52MkJnZF9yTmg3UGd5YjFlRXJKUUl3VUxBcEdWQ0ZiUkxkUVhNUWc?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T06:30:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 10,
    "keyword": "택시",
-   "prev_rank": 7,
-   "rank_change": "▼1",
+   "prev_rank": 8,
+   "rank_change": "▼2",
    "traffic": "2000+",
-   "heat_score": 75,
-   "news_count": 98,
-   "news_new_1h": 1,
+   "heat_score": 69,
+   "news_count": 99,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"증평군, 시골마을 행복택시 확대 농촌 주민 이동권 강화\" — 메가충청뉴스 등 98건이 함께 보도됐어요.",
+   "summary": "\"증평군, 행복택시 11개 마을로 확대…월 이용 지원 6회→8회\" — www.nsenior.co.kr 등 99건이 함께 보도됐어요.",
    "related_naver": [
     "택시 기본요금",
     "택시 할증시간",
@@ -751,10 +932,17 @@
    ],
    "articles": [
     {
-     "title": "증평군, 시골마을 행복택시 확대 농촌 주민 이동권 강화",
-     "source": "메가충청뉴스",
-     "published_at": "2026-12-24T07:27:12+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43U1d4Y0ZoYWFlWUYzcmEzU1pVMk4zTzBpb1RqM3ljU0tzSEppUlk3MndzWFBXQTlfXzlXZy03aWRSdF9tS04wODkyRld4UEs1T1NRU19mdjdrVEpXQjFLRGk4M3pXSEN0alJhcQ?oc=5",
+     "title": "증평군, 행복택시 11개 마을로 확대…월 이용 지원 6회→8회",
+     "source": "www.nsenior.co.kr",
+     "published_at": "2026-12-24T08:17:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nZGNKNC1sZFZSR3JUbFg0aklnSVdEX2hHNTRBdUQ2azJvaXNmRGw1aThlVlJJOFVKWmh5VlllTXpNc2wyVFRiM3NSTC0xak0tN0oxWUJpLTJNTEM3N1VScThzSQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "증평군, 시골마을 행복택시 확대... 농촌 주민 이동권 강화",
+     "source": "경기뉴스원",
+     "published_at": "2026-12-24T08:10:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zWkFrc0hHOS00OVhqMkFzbURPX3hOMHZGU3BZNS1LMlpkcGt1MVFpakdQVENvYl9SLUFrRjZ0UERhVlVJZHhQZ2lSSW5PX0FkSDBQM3FMaHNjM19EWDZmTmtnUQ?oc=5",
      "provider": "google_news"
     },
     {
@@ -777,187 +965,9 @@
      "published_at": "2026-12-24T03:48:17+09:00",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83b1FWZ1Rlb0VwM0JEQ190ZnFvTXRHZ0s3RWU0TDlabjdiRjFvM2FBLUlhRG1xSHUwNk1UR1lTaXpkVXVRdjI0empvZTJ4NUIyb1N6aG5OLVA5U2VJMllsTV9WZXhGME9xUDJPY1N0OWxHVTE2WEE?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "현대차그룹, 아틀라스·모셔널 로보택시 'CES 2027 캠페인' 티저 공개",
-     "source": "교통뉴스",
-     "published_at": "2026-12-24T03:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92SXV6eWJ0MzRPSkJwODRGZnFaT2N6QjlZUGpMN1FGZWVPS2R4d0RQOG1vdHhYM2pVRkJZNUNDSFkwWUpPUTk2SzZvQzU5bXBmMEpxQ25iY3BmRFpXcUZHbjAwZjA0WEhLQnBEWQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T06:10:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "인천광역시",
-   "prev_rank": 8,
-   "rank_change": "▼1",
-   "traffic": "200+",
-   "heat_score": 60,
-   "news_count": 92,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"인천시 '외로움' 1년의 기적\" — m.ctnews.kr 등 92건이 함께 보도됐어요.",
-   "related_naver": [
-    "인천광역시교육청",
-    "인천광역시청",
-    "인천광역시체육회",
-    "인천광역시 인구",
-    "인천광역시 지도",
-    "인천광역시의료원",
-    "인천광역시의회",
-    "인천광역시장"
-   ],
-   "related_topics": [
-    {
-     "label": "인천광역시교육청",
-     "from": "news"
-    },
-    {
-     "label": "개최",
-     "from": "news"
-    },
-    {
-     "label": "인천시",
-     "from": "news"
-    },
-    {
-     "label": "읽걷쓰AI",
-     "from": "news"
-    },
-    {
-     "label": "인천광역시청",
-     "from": "suggest"
-    },
-    {
-     "label": "인천광역시 날씨",
-     "from": "suggest"
-    },
-    {
-     "label": "인천광역시의회",
-     "from": "suggest"
-    },
-    {
-     "label": "인천광역시 인구",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "인천시 '외로움' 1년의 기적",
-     "source": "m.ctnews.kr",
-     "published_at": "2026-12-24T07:53:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0tb05fM2ptWTFpekdydzBhVDBQTk1LUlltRm9GdkFuVVNzYXF3RHFraG5kbVZuZkpqaWE2c0hwMEhiR3ZoV3czMXdjWi1nS19x?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[프로필] 남창신 신한은행 부행장…인천기관본부장 출신",
-     "source": "자본시장뉴스",
-     "published_at": "2026-12-24T06:45:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zdXZpek4tRnBqVWJIYm82c0J6dWtoRXMteE9VNTA3QXdPQmxiVUZ4enYxYVdaMlNCY0JuZ2kzbGJ6RDhETTZ0SF9KcEpnWnVnNmp6eG44LThXN05sVzI4M01ZRVliVVRu?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "인천시, 숭인지하차도 관리권 회수 추진…고가교·터널 통합관리",
-     "source": "기호일보",
-     "published_at": "2026-12-24T05:49:10+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14SXRZVEd3RjQ1bFFZdEdleENDNTVteDVYQ1hlQUVhR3dCNjZDSkRINUQwOElKRHlDeU9TYzZsSTh3dXBEXzUwYjljR2JLSjFTWURMcVhWbG5pODUzZGdNclExVWY2a2cwQXg4c3dRZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "인천시의회 양인모 의원, AI 커닝 방지 조례 전국 최초 발의",
-     "source": "경기도민일보 미디어",
-     "published_at": "2026-12-24T04:43:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yOWs3ck1Jc2NRa2VWYW5uZHJfVmlBOVdwLTNpZGdpcXBNazRMSzhvejZNV2ZVMEY0R2EyT2N4SmJsdGI5Si1hclRhajBhalZFZDR5bDFYZFhDdjRZaXNVa2Q1YXRwUklYZUE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "인천시, 서해구·검단구 재정 갈등 해결과 상생 협력 기반 마련",
-     "source": "경기도민일보 미디어",
-     "published_at": "2026-12-24T02:21:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qY2lhc1dUMl81ekhGRjJqd0lnaXZETHR1V2t1R2V3a2dUSmdLelQtMmZsMVc4d3hjVlVMMUI1dFFTM2RRMTg2eFMyNGRra0tIQnNyczk5MWhYQXpwTndmQ2pVU1lXbFVjeGc?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-24T06:00:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "al-ahli saudi đấu với al-nassr",
-   "prev_rank": 9,
-   "rank_change": "▼1",
-   "traffic": "100+",
-   "heat_score": 41,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"Ronaldo ghi bàn, giành danh hiệu thứ 3 cùng…\" — Báo Tiền Phong on MSN 등 12건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "Al",
-     "from": "news"
-    },
-    {
-     "label": "Nassr",
-     "from": "news"
-    },
-    {
-     "label": "Ronaldo",
-     "from": "news"
-    },
-    {
-     "label": "nh",
-     "from": "news"
-    },
-    {
-     "label": "al nassr đấu với al ahli saudi trực tiếp",
-     "from": "suggest"
-    },
-    {
-     "label": "al nassr đấu với al ahli saudi arabia",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "Ronaldo ghi bàn, giành danh hiệu thứ 3 cùng Al Nassr",
-     "source": "Báo Tiền Phong on MSN",
-     "published_at": "2026-12-23T23:25:41+09:00",
-     "url": "https://www.msn.com/vi-vn/sports/soccer/ronaldo-ghi-b%C3%A0n-gi%C3%A0nh-danh-hi%E1%BB%87u-th%E1%BB%A9-3-c%C3%B9ng-al-nassr/ar-AA2kejmk",
-     "provider": "bing_news"
-    },
-    {
-     "title": "BONGDAPLUS nhận định Al Ahli vs Al Nassr",
-     "source": "Báo",
-     "published_at": "2026-12-23T20:25:00+09:00",
-     "url": "https://bongdaplus.vn/bong-da-the-gioi/nhan-dinh-bong-da-al-ahli-vs-al-nassr-23h00-ngay-23-12-5334902612.html",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Trực tiếp bóng đá Al Ahli",
-     "source": "Tin tức 24h",
-     "published_at": "2026-12-23T19:26:00+09:00",
-     "url": "https://www.24h.com.vn/bong-da/truc-tiep-bong-da-al-ahli-al-nassr-ronaldo-san-sang-lay-cup-sieu-cup-saudi-arabia-c48a1821595.html",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Nhận định Al-Ahli vs Al Nassr (23h00 ngày 23/12): Ronaldo \"đòi nợ\" Chung kết",
-     "source": "Đài tiếng nói Nhân dân Thành phố Hồ Chí Minh",
-     "published_at": "2026-12-23T18:43:00+09:00",
-     "url": "https://voh.com.vn/lich-thi-dau/nhan-dinh-al-ahli-vs-al-nassr-23h00-ngay-2312-ronaldo-doi-no-chung-ket-687940.html",
-     "provider": "bing_news"
-    },
-    {
-     "title": "'Giấc mơ 1000 bàn' sắp thành hiện thực! Ronaldo lập kỷ lục 'tới' 992 bàn... Vô địch Siêu cúp Saudi",
-     "source": "Star News Korea",
-     "published_at": "2026-12-23T17:55:00+09:00",
-     "url": "https://www.starnewskorea.com/vi/sports/2026/12/24/2026122405575791898",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-24T06:00:00+09:00"
   }
  ],
  "daily": [
@@ -1138,5 +1148,5 @@
   "news_count": 99,
   "at": "2026-12-23T23:55:26+09:00"
  },
- "daily_runs": 35
+ "daily_runs": 36
 }
