@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-23",
- "updated_at": "2026-12-23T13:55:23+09:00",
- "updated_at_unix": 1798001723,
+ "updated_at": "2026-12-23T14:10:22+09:00",
+ "updated_at_unix": 1798002622,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 607,
+   "total": 664,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,20 +33,20 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-23T13:55:23+09:00"
+  "fetched_at": "2026-12-23T14:10:22+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "전남대",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "10000+",
    "heat_score": 100,
-   "news_count": 93,
-   "news_new_1h": 4,
+   "news_count": 95,
+   "news_new_1h": 10,
    "news_provider": "Google News",
-   "summary": "\"[포토] 조희대 대법원장 탄핵소추 논의 앞둔 전남대 학생들\" — 천지일보 등 93건이 함께 보도됐어요.",
+   "summary": "\"전남대어린이병원, 개원 9주년 심포지엄서 지역 소아의료 발전 방향 모색\" — 메디포뉴스 등 95건이 함께 보도됐어요.",
    "related_naver": [
     "전남대학교",
     "전남대학교병원",
@@ -67,19 +67,15 @@
      "from": "news"
     },
     {
+     "label": "대법원장",
+     "from": "news"
+    },
+    {
      "label": "조희대",
      "from": "news"
     },
     {
-     "label": "23일",
-     "from": "news"
-    },
-    {
      "label": "전남대 학생총회",
-     "from": "suggest"
-    },
-    {
-     "label": "전남대 포털",
      "from": "suggest"
     },
     {
@@ -89,42 +85,46 @@
     {
      "label": "전남대 총회",
      "from": "suggest"
+    },
+    {
+     "label": "전남대 총학생회",
+     "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "[포토] 조희대 대법원장 탄핵소추 논의 앞둔 전남대 학생들",
-     "source": "천지일보",
-     "published_at": "2026-12-23T13:41:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01d2Yzc21idmppbDBJS2dYWWw5YWNMa3FSVGVnM3R5RU1YZXNxX01yLWt6UW9PUnpjRkZ4SkxmZncya2dVTUp5UEdUY1BWcm9ydmpibDZ2QjhjLVZISG1LQnVmc09oRjdYWHc?oc=5",
+     "title": "전남대어린이병원, 개원 9주년 심포지엄서 지역 소아의료 발전 방향 모색",
+     "source": "메디포뉴스",
+     "published_at": "2026-12-23T14:07:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EVVAxbkk4Z29HdTRCOENKMFNGZDBabTRUQUlqc0JHSzk2cmdtdV81RkIxSzg4WXZaalBCWk05LXFpRm9KVENRRi1ZaVJpXzFjVTNuck9SUURkRUJWa2UyUGFBRW0?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "전남대학교 학생총회 시작...5·18 광장으로 속속 집결",
-     "source": "YTN",
-     "published_at": "2026-12-23T13:37:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0ZjQwRXNOY3NfaGFZeHdUQlhleXRGaDRHSlZ6ZjVOSlY0OU9XVU5EbG80SVdOallOZ2VtZHdya2RsTzFqd1pkTWxSUkw1YWFBQjhqdkIzT0xyT21qT1Q2LVYxdUhnSjgxUkJnTFRHOGR1RVhuRmc?oc=5",
+     "title": "전남대병원 김주완·전민 교수팀, 생성형 AI 언어 지표로 일상 스트레스 분석",
+     "source": "메디포뉴스",
+     "published_at": "2026-12-23T14:03:25+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FVGEtZ0RMT2E5aUN4cjhoRzkwWlFqVTBYNVBKOEx2X1hGalhhelhmT2tzWnZJaXJ1SzFSYkdJekVqVG1ieFJMNkdIUTFVUzdNaUJYN05LSi10WG40SUJTN0dsNWc?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "전남대, 曺탄핵소추 입장 논의 학생총회 소집",
-     "source": "연합뉴스",
-     "published_at": "2026-12-23T13:34:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rVnJSNmU0RFlmX0JHMEdYclNNeHRQQjJ4ZXNqU3R2RUFrdDJ0SUk0a0U0dHFWVzlGMkVuZGsxZGtNVF82MllOT0RHTjhxdXF5amY0ZjhVbmVSbEHSAWBBVV95cUxPUkdmQ3l5SjBtT1g3NG9takYzV2xTMUQ4ZU1hbktWemJoMjhqOWlkZ2hJMlJ3RlFfdms0VE1VaDVlb282Z1F1N0lSZU9kbFdrMWc2QklpcU5fNXdIaXJPU1A?oc=5",
+     "title": "전남대 학생총회 집결…탄핵소추 찬반 입장 결정",
+     "source": "연합뉴스TV",
+     "published_at": "2026-12-23T14:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11ZkJ3RUVCREpEVi1PeTZzejRXaUZUTzgtaFpRUnpSaDNPR29TdzNDSVhqSzYyQlJFZnl1OEEwN2JyS1IyWWpNaS1XTDNKS012em13UW5hUXpLTktDU3U1VEZ6Snp5aUk?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "전남대 학생들, 두꺼운 외투·돗자리 들고 학생총회로… 조희대 탄핵 찬반 입장 정한다",
-     "source": "조선일보",
-     "published_at": "2026-12-23T13:34:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVERQd0haOGpJamZGUnFEWGlLUmZNNVEtZmZHU3VDNE9MRHFLR3lUN2k4OXJ4RUplNl80bjc1VGVGR0JsZ2ZlT0hQa3ZQRi1IQl8zUDBlLVRxUF9NTmwzekdud1NHTlJXLVpzdl9RLTRtYWtZTVFMbS1zcjY1cDRPaTNpeGppY2dfNlVVRGttX3E?oc=5",
+     "title": "전남대 ‘조희대 대법원장 탄핵’ 학생총회… 정족수 확보 난항",
+     "source": "전남일보|진일보",
+     "published_at": "2026-12-23T13:57:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wc2VNOHB3TC1PSjJqMC1RenBOX2N4eDBmekNnNG1vWHFXeTA5NVhkbVlLUU1QWXZIX18tRGktcTU5aFYzcno5S09BSGhkeVhLemc4a3JYTk9GZmw5bU5ISnhyaWJHOEdvQ1RWSENhcw?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "전남대 학생총회 1523명 모일까…돗자리·담요 챙겨 5·18광장으로",
-     "source": "뉴스1",
-     "published_at": "2026-12-23T12:49:30+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fT0NQZTNUX1N4bEVIOVFNOE5FbWNaRDBiRkEyWE8zQWdRWEttYzZCZXVuaG1vcE5KdUhRbVJZS1kzVFZISzFac1I4YWlaMlZHeW5rQkM5OUYwbTRQbHZF?oc=5",
+     "title": "시립대도 ‘97% 찬성’ 曺 탄핵 규탄 가결…전남대는 “정치인 출입 금지”",
+     "source": "서울신문",
+     "published_at": "2026-12-23T13:55:57+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zUGd1UFpCY0hraW1uWGVRUTMxZmJ6ckR1S2l2V0RhOUJaYy1DZDJocTFZMzZQeGFKZ216emVibFlOeUtqd1AxV1ZyczQ0cGloNGpTYVhGYkhDUmZ2UmU1ZFMwLVR4TEIwXzNkM2xHVQ?oc=5",
      "provider": "google_news"
     }
    ],
@@ -133,12 +133,12 @@
   {
    "rank": 2,
    "keyword": "뮤즈",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 86,
    "news_count": 84,
-   "news_new_1h": 5,
+   "news_new_1h": 3,
    "news_provider": "Google News",
    "summary": "\"[AI 활용팁] 메타 뮤즈 처음 쓸 때 맡겨 볼 일 15가지와 요청문\" — AI 매터스 등 84건이 함께 보도됐어요.",
    "related_naver": [
@@ -165,7 +165,7 @@
      "from": "news"
     },
     {
-     "label": "네트워크",
+     "label": "피클",
      "from": "news"
     },
     {
@@ -177,11 +177,11 @@
      "from": "suggest"
     },
     {
-     "label": "뮤즈핑",
+     "label": "뮤즈스코어",
      "from": "suggest"
     },
     {
-     "label": "뮤즈스코어",
+     "label": "뮤즈핑",
      "from": "suggest"
     }
    ],
@@ -227,8 +227,8 @@
   {
    "rank": 3,
    "keyword": "김문수",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 64,
    "news_count": 12,
@@ -259,11 +259,11 @@
      "from": "news"
     },
     {
-     "label": "김문수 의원",
+     "label": "김문수 근황",
      "from": "suggest"
     },
     {
-     "label": "김문수 근황",
+     "label": "김문수 의원",
      "from": "suggest"
     },
     {
@@ -316,13 +316,102 @@
   },
   {
    "rank": 4,
-   "keyword": "트로트",
+   "keyword": "신상진",
    "prev_rank": null,
    "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 71,
+   "news_count": 96,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"안광환 성남시의원, 민주당 예산 삭감 비판…신상진 시장 재의요구 지지\" — 신아일보 등 96건이 함께 보도됐어요.",
+   "related_naver": [
+    "신상진 성남시장",
+    "신상진 교수",
+    "신상진고향"
+   ],
+   "related_topics": [
+    {
+     "label": "성남시장",
+     "from": "news"
+    },
+    {
+     "label": "재의",
+     "from": "news"
+    },
+    {
+     "label": "요구",
+     "from": "news"
+    },
+    {
+     "label": "예산안",
+     "from": "news"
+    },
+    {
+     "label": "신상진 성남시장",
+     "from": "suggest"
+    },
+    {
+     "label": "신상진 성남시장 프로필",
+     "from": "suggest"
+    },
+    {
+     "label": "신상진 민주당",
+     "from": "suggest"
+    },
+    {
+     "label": "신상진 교수",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "안광환 성남시의원, 민주당 예산 삭감 비판…신상진 시장 재의요구 지지",
+     "source": "신아일보",
+     "published_at": "2026-12-23T12:11:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1haTJmQmpURW1MY3EtYlNmbDR1VmhXVlJGd2xSWXRjcGR4SG9kUmRuZ2kxdG1YZHVSWUtsYTV6aERraVJUZ2dXeWRxeUxKbmo2QUZWUW56TW4teWNyQ08zNG1wTlZSQUp6VzNadmhRQzY?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "성남시의회 민주당, 신상진 시장에 본예산 재의요구 철회 촉구",
+     "source": "신아일보",
+     "published_at": "2026-12-23T12:09:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TU3kzUlhoWUxRMFJLdUJzSE01VzFtZk5Td2lZeWk4RnFXUl9MVkRCZ2lBZ1VLdk1sVWQtODBMTVBJcGhDYXRvbVVjUS1Nb0M5LXdZV1BhNEpPRDNIU1lEVThmaUVHOXdIdENEeGFoVFE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "성남시의회 민주당, 신상진 시장에 본예산 재의요구 철회 촉구",
+     "source": "전국매일신문",
+     "published_at": "2026-12-23T11:14:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4cHZWTk5xNlJxTTZ6RldBY05UZUJpWWpBSmthU21mcFRxdGROc1hvYzNaZTJaX0ZWUVVJMWRlS3plb2NlaVZUVWplYnVQaEY4NlZhWjFuQ1UydFRHYTY3UjdvNVlXVUNYR21BYzBR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "안광환 성남시의원, 민주당 예산 삭감 규탄…“신상진 시장 재의요구 적극 지지”",
+     "source": "매일타임즈",
+     "published_at": "2026-12-23T10:55:27+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PRjVnekxTZ3JER1FiTEpKT2ctVjVoWHhwYmkzeDd3bHQ1MURjWGN2OTE1YUtDSC13NVhudjRLdks5Ujl4VURHajNROHhhRUJZSHdPLTQwQjh6azdyU3E3aXJyQlMzWmxO?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "성남시의회 민주당, 신상진 시장 예산안 재의요구 규탄…“사업 보완·의회 협의 나서야”",
+     "source": "매일타임즈",
+     "published_at": "2026-12-23T10:48:12+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yMzFKNG9Dc1hvczBWYkVWWmVFcGVmbVh2UlNPRHNEM2ktRmNib0RiX3N5b1o2aTdCdDl6UHVza3Z1SkFzemFSM0pFY0dEb0RiWXk4Wm83WF8yWXQ3WjdaTGIxc2NVejRr?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-23T12:40:00+09:00"
+  },
+  {
+   "rank": 5,
+   "keyword": "트로트",
+   "prev_rank": 4,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 74,
+   "heat_score": 71,
    "news_count": 91,
-   "news_new_1h": 6,
+   "news_new_1h": 5,
    "news_provider": "Google News",
    "summary": "\"김다현, 비행기서 헤드폰 셀카\" — 톱스타뉴스 등 91건이 함께 보도됐어요.",
    "related_naver": [
@@ -357,15 +446,15 @@
      "from": "suggest"
     },
     {
-     "label": "트로트 노래",
-     "from": "suggest"
-    },
-    {
      "label": "트로트 가수",
      "from": "suggest"
     },
     {
-     "label": "트로트 모음 100곡",
+     "label": "트로트 노래",
+     "from": "suggest"
+    },
+    {
+     "label": "트로트 가수 스토킹",
      "from": "suggest"
     }
    ],
@@ -385,6 +474,13 @@
      "provider": "google_news"
     },
     {
+     "title": "2AM 창민, 트로트 도전한 이유…\"가수 은퇴 고민, 방문 판매까지\" (라스)",
+     "source": "iMBC 연예",
+     "published_at": "2026-12-23T13:16:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84eG5PbjBFMXBmRGRpQl83enlvMk9ZSEo0ZWk5NzRPZklnOU94d2hOVXFWVHJPSEhzVHBSeGZwdHk2ekdaSGhaZlVVTHRveXVuZUZpZzEwRFd4VUV3Z3UwQg?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "창민, 노래 안 돼 은퇴 고민…트로트 도전해 ‘TOP7’ 진입 (‘라스’)",
      "source": "MHN스포츠",
      "published_at": "2026-12-23T13:15:48+09:00",
@@ -397,28 +493,21 @@
      "published_at": "2026-12-23T13:10:38+09:00",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43R0lMYjhPbjdOY3JrZlgtMVYwOFJLai00VDhMQ25lX1dyVWRxVzFBeUN5YXE2VXpxNzVOVGE3Nzc5OFBudkRMVEtmTlliQTlXZmJiOUJHNXZFMnlTOHlaQWtBam4tTXFwZG9kVjU2WlpxUllya2ZUaFgxVQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "트로트 가수 배진아, ‘사랑나눔 종이비행기 후원의 밤’서 열창",
-     "source": "더퍼블릭",
-     "published_at": "2026-12-23T13:08:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KY2pxR3hqdTZFc21yVlpwQ2Q3cF95R00wZm9ONEVXc3RMRGR0bEVNOGZnOGJmWWdzbU1rWnJkeUpSZmFsWV9YOGJoMG8zSm9kemxPWUxFOXlYNkdZQUVHR1IwY0VQNmZPRWFj0gFvQVVfeXFMTnc4VWYyWFRjeWg5ajB4ZE5BNTlwLUVlMVhxWnVRaVpMYXdqdXl1bXFubGpubXNEMFlESG1zS0FUazdTZF9UU2xmRFJSWXprNWZjZF9LMm5iZFBVMmRCWWhjVDdlSV9lU3hBOFZyeU44?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-23T12:40:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "토트넘 홋스퍼 fc",
-   "prev_rank": 1,
-   "rank_change": "▼4",
+   "prev_rank": 5,
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 67,
-   "news_count": 18,
+   "heat_score": 65,
+   "news_count": 19,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"프리미어리그: 토트넘, 리버풀전 1-2 패배 후 솔란케 비판·손흥민 그리움\" — 懂球帝 등 18건이 함께 보도됐어요.",
+   "summary": "\"프리미어리그: 피에로 아우실리오, 맨유 제안 거절…토트넘 스포르팅 디렉터 합류…\" — 懂球帝 등 19건이 함께 보도됐어요.",
    "related_naver": [
     "토트넘 홋스퍼 FC",
     "토트넘 홋스퍼 FC 일정",
@@ -465,6 +554,13 @@
    ],
    "articles": [
     {
+     "title": "프리미어리그: 피에로 아우실리오, 맨유 제안 거절…토트넘 스포르팅 디렉터 합류 임박",
+     "source": "懂球帝",
+     "published_at": "2026-12-22T20:59:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9lQUJ1eExlNmdQY3cydGRqNVdhX0N2N24yM2JLMk5PM013X1RzR1QtLXZPRTFRWW5jSjdWTjcyTGFhNzBab0ZxdC01V0RSTGUzdU5yWG1fUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "프리미어리그: 토트넘, 리버풀전 1-2 패배 후 솔란케 비판·손흥민 그리움",
      "source": "懂球帝",
      "published_at": "2026-12-22T17:48:00+09:00",
@@ -491,28 +587,21 @@
      "published_at": "2026-12-22T06:03:46+09:00",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQODloQlRNb0tuMXdBT3hHZ0c1cmZReHM4VEZlVDlLR0stZlFwRkRDWVVsSloxZEM3Q1dqU1ZlM3NwYlFFYkx1bUwxZnFEQXdUdmtBQXRMYVpuaGRodU9ldWxMTm1NVzF1TzBnMF9yNnk3dUpqclhudWR4SzBTLTlfRG5iMTgzMXdCeDZfWENIWEdydTdrdGF6R3BqaWN3VmI4MTduNlp3dEtTQUk2NmNJbQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "복잡한 장식이 적은 토트넘 홋스퍼 FC 선수 부상 유형 살펴보기",
-     "source": "belpostel.com",
-     "published_at": "2026-12-22T06:03:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUUJDa25ZSmZWZ0t5eF9qRmdVOUlhOHhKMDUtY1BWSEpfV1o3cEpmcmhhV1Q2Q1J0aWo1M19FZ0Z5Q1VYY2EteGJGb3pLcmNxZGszRzU3ckRLc3JuR0pwdjljT0NkTGJJekRLcUhTRTVmYnNYNDllaEJNWW9WV3FZczBJNE56OHc2ekFyekdOVTVaUDVVM01oM0V2MjMzd1pjZjhhX3c4QWg?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-23T12:20:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "문재인",
-   "prev_rank": 2,
-   "rank_change": "▼4",
+   "prev_rank": 6,
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 68,
-   "news_count": 53,
-   "news_new_1h": 5,
+   "heat_score": 66,
+   "news_count": 62,
+   "news_new_1h": 7,
    "news_provider": "Google News",
-   "summary": "\"문재인 전 대통령, 양산 이웃돕기 성금 500만원…5년째 나눔\" — 연합뉴스 등 53건이 함께 보도됐어요.",
+   "summary": "\"문재인 측, '뇌물 수수' 국민참여재판 배제 결정 수용\" — OBS경인TV 등 62건이 함께 보도됐어요.",
    "related_naver": [
     "문재인 탈당",
     "문재인 재판",
@@ -540,11 +629,11 @@
      "from": "suggest"
     },
     {
-     "label": "문재인 짜장면",
+     "label": "문재인 임기",
      "from": "suggest"
     },
     {
-     "label": "문재인 임기",
+     "label": "문재인 짜장면",
      "from": "suggest"
     },
     {
@@ -553,6 +642,27 @@
     }
    ],
    "articles": [
+    {
+     "title": "문재인 측, '뇌물 수수' 국민참여재판 배제 결정 수용",
+     "source": "OBS경인TV",
+     "published_at": "2026-12-23T14:08:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tZksxczlBSkZ3U1dQVHdjNmdXSnBIeE83WUtTX08yeGNRMzV5N3QwRjFlelI4RUJMZy03RzJHZy1Jck5zNFlTZHZIcFFzVGVJRUpyVWtzVXlRVmtsOEhIMWtDNmYwbmp1alVMWDJR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "문재인 전 대통령, 양산 이웃돕기 성금 500만 원 기탁…5년째 나눔",
+     "source": "뉴스1",
+     "published_at": "2026-12-23T14:06:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qdEpHb0VfbmhnQnNnYXVHeFdZUlB5ZE1LY3ljNFZxNkg4NmNTUXhFc2xXUUFzcFc4Q2stYlJtbEl3U3E1b25mSjNOMEkwaTNVV01iSENDa1JVQnd6MU53?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“서로의 손 꼭 잡아주는 연말되길”… 5년간 2500만원 기부한 문재인 전 대통령",
+     "source": "동아일보",
+     "published_at": "2026-12-23T14:01:12+09:00",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SSUpOOUJrNGlCcmRoVzIyNWxEaHFUZmRfOTlwdk1rc1g5d3VlZTk1TjlGcEcxQ3pIYXZxaEl5NldKUTBKZVh0bllsa01jRWFadGk1SHlVLThzdEVDTDRicmNoOU80WEVNTk1jcE5fOGJMU19hVjg00gFmQVVfeXFMTTdETDRwTHdZS1Q0NEFhNjNyMWxHSGgyMlpoZ2QxUnNkRUtTVUV1Wnd6eW5OLXZQaG5nSW5CTFBPU2xvUG9FTnZEbUpTTjBYdjRBU1dYQWhSRnV5bkJWeTJfNGdmRlpn?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "문재인 전 대통령, 양산 이웃돕기 성금 500만원…5년째 나눔",
      "source": "연합뉴스",
@@ -566,42 +676,21 @@
      "published_at": "2026-12-23T13:35:58+09:00",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdGxxSTBEelRKcG52YTI0NU9TRHhlLWxvQks5YU1RTktWTENTQTMxLWZlLXB0NTFvb2Q5UVlsOHBLMTI2eWtFeGttX1BZVUxwUHc1V3laczQ0Yk9IaHBZZG9XS3NqTnRaRmt5QVFuaUhuajRpZkRzRVNiZHBkby10Mg?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "'뇌물 혐의' 문재인 측, 국민참여재판 배제결정 수용…\"재판지연 원치 않아\"",
-     "source": "신아일보",
-     "published_at": "2026-12-23T13:32:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VS1hNeHJPTktKellVb3hWLVZQYngzZ3JDQlhPWDd1R2V2V3U5UzJ6VFo3TDRRT0RPbkdvdU5hU3RVazJ2dlFqZDlRa0ZFVEVENTE5YWkzeVVXQ3VaMHNPaTg1OVlqUEh1VlROeXdYVW4?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "문재인 측, 국민참여재판 배제결정 수용…“재판 지연 원치 않아”",
-     "source": "아시아투데이",
-     "published_at": "2026-12-23T13:17:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkSmxuNFRVWHB5bHZQNmVYdnZlN2ZrakxWNkRidUl5Vk9SQUVYVndZZEVEeFhCblN2SnppdFVLeEpMdTdyZThjQXVTTVdHV1MyNXI5djBuNFRDcnlIY2hNWklWQmxaQlhCWUkzcA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'국민참여재판 무산' 문재인, 즉시항고 포기…\"기소 부당성 밝힐 것\"",
-     "source": "더팩트",
-     "published_at": "2026-12-23T12:57:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pSlNCaGVsUlV3dDAzbnpTTnQyc19aOWV6endnWDhUN3Ewb2FSeUN3ajJrVW42Y3ZkVEE3RFBWRXFTbjNZaE01V0kyekZpZ3l1LXZOTUdB0gFQQVVfeXFMTlNyVEhCZ0VrMm9WRE5EbmFYSkMtLTh2ODVqNkYwZ0V1YmlsZE9NRVVxSTdiZUhUb0FBQjd5OGJRRHFKQUhfdll0c0FoMnNjMEg?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-23T12:10:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "삼전닉스",
-   "prev_rank": 3,
-   "rank_change": "▼4",
-   "traffic": "2000+",
-   "heat_score": 75,
+   "prev_rank": 7,
+   "rank_change": "▼1",
+   "traffic": "500+",
+   "heat_score": 66,
    "news_count": 92,
-   "news_new_1h": 1,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"'삼전닉스 1억→67억 수익' 해명한 소유...\"그랬으면 연예인 안 했지\"\" — 머니투데이 등 92건이 함께 보도됐어요.",
+   "summary": "\"外人 vs 개인, 삼전·닉스 정반대 베팅…수급 '손바뀜' 뚜렷\" — 글로벌이코노믹 등 92건이 함께 보도됐어요.",
    "related_naver": [
     "삼전닉스주가",
     "삼전닉스 실시간",
@@ -648,6 +737,20 @@
    ],
    "articles": [
     {
+     "title": "外人 vs 개인, 삼전·닉스 정반대 베팅…수급 '손바뀜' 뚜렷",
+     "source": "글로벌이코노믹",
+     "published_at": "2026-12-23T14:02:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZUg4TDNOT29uSGZjMkFrMVFNSGJpRHRfMXRPRmJIUVZLaGdOTmU1VHlVbE1pMkhud09wTWZFdWpERHdjeC1scUJ0aFJLLTNaSlNhVG9wUkRoQmZkMndEVnktNmFHb0hjaEhadEZxRTlDal9yTXQ4WEFTVl9ZclVkRW5wVQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“삼전닉스 팔고 셀트리온·대한항공 샀다”… 외국인 골라 담은 주식은",
+     "source": "인사이트코리아",
+     "published_at": "2026-12-23T13:41:12+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzeFlfSExQV1BLM3RjODc4S1R0ajItLUF1ZXBZUnkwMFFkWFMwd1h0a0JrcnVBaTlZSUhIS1FpZkZtclFiNUtEU2F5VU52T1Nael9YT0lHWEVDaEtiemJ1NVUwV3R1c1kxMkxYR0VFdTN4UzjSAXdBVV95cUxQcHQ0ZmtJNTRFWVdPN1JqelhWVmRzT29qX1h6N1pja0pXWnd0UUZFdTNMY1dpZGhnZGYyR2hVT3VBMDZCN19TUDVDWjF3T2V3MmNxeGlDbTNodUpLT0lhUy1lZi1hQjI5VF9zaU83S1Y3WXQzcXJ5cw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "'삼전닉스 1억→67억 수익' 해명한 소유...\"그랬으면 연예인 안 했지\"",
      "source": "머니투데이",
      "published_at": "2026-12-23T13:31:01+09:00",
@@ -667,35 +770,21 @@
      "published_at": "2026-12-23T11:23:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5taEN2bmpfQkRra1lJWm5BNHZkd0dYc3Q1V1pGNjNENlBDc2FydjdyVWEzdG5xejI5VjRYeGVPVEZSWDhEWERkTTJJRWt0WDRoa25z0gFYQVVfeXFMTTYxa3dNM09VWW9aRFhEMXdtVFhlcEhoazBvRl9SRm1yWGI2M3ZoaG1TU0MtTWdReWs0MjFuNFM3Z3FjOGNxSUFweEZPUF9KMGV4VmZ2Y0pYXw?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "“피부 염증, 참담했다” 이정재 손잡은 회사, ‘삼전닉스’ 폭락할 때 160% 올랐다 [나만없어]",
-     "source": "서울신문",
-     "published_at": "2026-12-23T11:19:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6OVNwQ2dFc0RfQ2RMNzBmbXVpRktOTkRLUE03WkpLTU9paXNSRzczU1YweXpCOVd0elpfQ3hzdF9qZFNHb3Q2ZVp4dk1rcS1rVWUxMFlJa0l4SnZfNlNCQkRsS2lLdWlZcWlLQWVaa0JDV3JsTFRiaWp2TER5Zw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "코스피, 美 반도체주 급락에도 1%대 상승...삼전·닉스 반등",
-     "source": "M이코노미뉴스",
-     "published_at": "2026-12-23T09:47:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WSm9uM3RWS0JoWVZXakNfeEd6NmFnVHhvVnhQWXlLUmRTanNxUkU4UzdSV2VSUnRqak9Rc0hnU19TWC1mcng4cy1EY05xMlRuci01OUwxNXR6b0E5cTQzUDc4cXFxTk0?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-23T12:10:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "이재용",
-   "prev_rank": 4,
-   "rank_change": "▼4",
+   "prev_rank": 8,
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 65,
-   "news_count": 80,
+   "heat_score": 62,
+   "news_count": 81,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"[카드뉴스] 주식도 반도체도 내가 1등 이재용\" — 신아일보 등 80건이 함께 보도됐어요.",
+   "summary": "\"[영상]이재용 회장, 주식 가치 14조원 늘어…39조원으로 1위\" — 비즈니스플러스 등 81건이 함께 보도됐어요.",
    "related_naver": [
     "이재용 와이프",
     "이재용 임세령",
@@ -708,11 +797,11 @@
    ],
    "related_topics": [
     {
-     "label": "주식부호",
+     "label": "1위",
      "from": "news"
     },
     {
-     "label": "1위",
+     "label": "주식부호",
      "from": "news"
     },
     {
@@ -742,6 +831,13 @@
    ],
    "articles": [
     {
+     "title": "[영상]이재용 회장, 주식 가치 14조원 늘어…39조원으로 1위",
+     "source": "비즈니스플러스",
+     "published_at": "2026-12-23T13:52:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PNVgzZEJjcjZoeUxVYVRVbFlXTTJ5ekZTR1ZwQXZTenFtY0RxT1J2WVZwdTJoSmliUjdCQnJ6bnQ3N1dHWnE1bTFIOUlZTU9ldmtpUW5NNVVJTzh6UTJFYnpPd1JjRGNNWGM5eTR3?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "[카드뉴스] 주식도 반도체도 내가 1등 이재용",
      "source": "신아일보",
      "published_at": "2026-12-23T13:01:00+09:00",
@@ -768,24 +864,17 @@
      "published_at": "2026-12-23T11:47:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85TXdQNXh3c0twRG1pVWg1OUJERHZLZXcxNDZxWFNtenpjRDlTRWxRV1dQZUhJTjJtZ0hGRzhzdlBiYzFPcjJfbXJzOVRyaFNhVDBfVmtTOEhDM0dBZGdjVllGc3RGNnAzQVFxZFpR?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "이재용, 주식 자산 39조원으로 1위…최태원·조현준 ‘톱10’ 합류",
-     "source": "알파경제",
-     "published_at": "2026-12-23T11:33:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LekQzNC12QlFFOGFmRVRvaUxNaGhWaldPd05TOU1aSWtUUDRNTTk1ZDlibFhvdUc5enNvVWRxaUZWQnNKbEIwY04xdkxZMGI5TUw2TmU4TUtXVmhWSEdDVXIxc0tOYlpSQzZ1U0Z3?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-23T11:50:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "전북 현대 모터스 fc",
-   "prev_rank": 5,
-   "rank_change": "▼4",
+   "prev_rank": 9,
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 56,
+   "heat_score": 53,
    "news_count": 32,
    "news_new_1h": 1,
    "news_provider": "Google News",
@@ -819,11 +908,11 @@
      "from": "suggest"
     },
     {
-     "label": "전북 현대 모터스 fc n 경기",
+     "label": "전북 현대 모터스 fc n",
      "from": "suggest"
     },
     {
-     "label": "전북 현대 모터스 fc n",
+     "label": "전북 현대 모터스 fc n 경기",
      "from": "suggest"
     }
    ],
@@ -865,96 +954,6 @@
     }
    ],
    "pub_at": "2026-12-23T11:50:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "히 샬리 송",
-   "prev_rank": 6,
-   "rank_change": "▼4",
-   "traffic": "10000+",
-   "heat_score": 69,
-   "news_count": 52,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"히샬리송 모델에 연락 의혹 제기…‘안부 메시지였다’ 해명\" — 재경일보 등 52건이 함께 보도됐어요.",
-   "related_naver": [
-    "히샬리송",
-    "히샬리송 나무위키",
-    "히샬리송 맨유",
-    "히샬리송국적"
-   ],
-   "related_topics": [
-    {
-     "label": "토트넘",
-     "from": "news"
-    },
-    {
-     "label": "히샬리송",
-     "from": "news"
-    },
-    {
-     "label": "합의",
-     "from": "news"
-    },
-    {
-     "label": "손흥민",
-     "from": "news"
-    },
-    {
-     "label": "히 샬리 송 트라브존스포르",
-     "from": "suggest"
-    },
-    {
-     "label": "히 샬리 송 와이프",
-     "from": "suggest"
-    },
-    {
-     "label": "히 샬리 송 결혼",
-     "from": "suggest"
-    },
-    {
-     "label": "히 샬리 송 근황",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "히샬리송 모델에 연락 의혹 제기…‘안부 메시지였다’ 해명",
-     "source": "재경일보",
-     "published_at": "2026-12-23T12:50:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5vZWN6Z0NKTEQ1bkhCczYyRjZtRGFOMDBSNWhlQkNjWmxWY3I0UllKWWROQ1lHZ25CQU90NWpMbjNTM0pEQ0VPUFF6UQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "토트넘, 트라브존스포르와 히샬리송 이적 합의",
-     "source": "재경일보",
-     "published_at": "2026-12-23T10:50:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1TRmg3T2hqYkJhMjVVNE5YWXRDSFByZWloSUdValZjYUNLOEtlTlpFMHAyNnYtRWRxVDFjTFBVaUl2dEJnTGJ6UDNWYw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "공격수 히샬리송이 트라브존스포르에 합류할 예정이다.",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-23T10:22:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5CLWZnT19DLW9IMmc3bWVCaTZNUmoxWlNjdHpDXzZkLTZWV1YyT19GTC1kcHlyRTlqV1lEWUhud0xlQzFkRk5vdG9xVTc0d0prY0ZVbDhXMURvSE9tNFh0bVpyQU1xa2lrb0NBX3loRHdpUUZpWE52TWJmUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "히샬리송 튀르키예 트라브존스포르행…이적료 171억원",
-     "source": "재경일보",
-     "published_at": "2026-12-23T10:21:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjZi16TXZsT254cHBUVEpydnZXa1FUZlVZbDZlanZUcXdhTmhFc3J6b3RneEM5S0FRZ0JlbklNeDRGWjdkUldwcGF1RQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "히샬리송, 토트넘 떠나 트라브존스포르행 임박",
-     "source": "재경일보",
-     "published_at": "2026-12-23T10:19:10+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5YMGMwdENSWEdFeWNLS3VFaFRmMG5iS0l3SVEydjFpcm0wX0w2WTRPSHdUOFJmV3dVaGtIbzNobEVsc19vWlZFbGZNaw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-23T11:40:00+09:00"
   }
  ],
  "daily": [
@@ -963,32 +962,32 @@
    "keyword": "국내총생산",
    "heat_score": 100,
    "peak_heat": 81,
-   "appearances": 20,
+   "appearances": 19,
    "best_rank": 1,
-   "total_heat": 1500.0,
+   "total_heat": 1419.0,
    "news_count": 69,
    "traffic": "1000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-23T02:40:24+09:00",
+   "first_seen": "2026-12-23T02:55:24+09:00",
    "last_seen": "2026-12-23T07:10:21+09:00",
    "in_realtime": false
   },
   {
    "rank": 2,
    "keyword": "서천 지진",
-   "heat_score": 91,
+   "heat_score": 90,
    "peak_heat": 94,
-   "appearances": 16,
+   "appearances": 15,
    "best_rank": 3,
-   "total_heat": 1364.0,
+   "total_heat": 1271.0,
    "news_count": 99,
    "traffic": "10000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-23T02:40:24+09:00",
+   "first_seen": "2026-12-23T02:55:24+09:00",
    "last_seen": "2026-12-23T06:10:23+09:00",
    "in_realtime": false
   },
@@ -997,22 +996,22 @@
    "keyword": "일본 지진",
    "heat_score": 85,
    "peak_heat": 75,
-   "appearances": 19,
+   "appearances": 18,
    "best_rank": 2,
-   "total_heat": 1281.0,
+   "total_heat": 1206.0,
    "news_count": 77,
    "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-23T02:40:24+09:00",
+   "first_seen": "2026-12-23T02:55:24+09:00",
    "last_seen": "2026-12-23T06:55:25+09:00",
    "in_realtime": false
   },
   {
    "rank": 4,
    "keyword": "푸바오",
-   "heat_score": 65,
+   "heat_score": 69,
    "peak_heat": 67,
    "appearances": 16,
    "best_rank": 1,
@@ -1029,7 +1028,7 @@
   {
    "rank": 5,
    "keyword": "서영교",
-   "heat_score": 59,
+   "heat_score": 63,
    "peak_heat": 79,
    "appearances": 13,
    "best_rank": 1,
@@ -1046,7 +1045,7 @@
   {
    "rank": 6,
    "keyword": "정청래",
-   "heat_score": 55,
+   "heat_score": 58,
    "peak_heat": 80,
    "appearances": 11,
    "best_rank": 1,
@@ -1062,25 +1061,8 @@
   },
   {
    "rank": 7,
-   "keyword": "한국 지진",
-   "heat_score": 53,
-   "peak_heat": 64,
-   "appearances": 14,
-   "best_rank": 4,
-   "total_heat": 791.0,
-   "news_count": 9,
-   "traffic": "500+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-23T02:40:24+09:00",
-   "last_seen": "2026-12-23T05:55:39+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 8,
    "keyword": "청주",
-   "heat_score": 53,
+   "heat_score": 56,
    "peak_heat": 71,
    "appearances": 12,
    "best_rank": 4,
@@ -1095,9 +1077,9 @@
    "in_realtime": false
   },
   {
-   "rank": 9,
+   "rank": 8,
    "keyword": "x",
-   "heat_score": 51,
+   "heat_score": 54,
    "peak_heat": 83,
    "appearances": 10,
    "best_rank": 1,
@@ -1112,20 +1094,37 @@
    "in_realtime": false
   },
   {
-   "rank": 10,
-   "keyword": "재난문자",
-   "heat_score": 49,
-   "peak_heat": 63,
+   "rank": 9,
+   "keyword": "한국 지진",
+   "heat_score": 51,
+   "peak_heat": 64,
    "appearances": 13,
-   "best_rank": 5,
-   "total_heat": 734.0,
-   "news_count": 27,
-   "traffic": "200+",
+   "best_rank": 4,
+   "total_heat": 728.0,
+   "news_count": 9,
+   "traffic": "500+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-23T02:40:24+09:00",
-   "last_seen": "2026-12-23T05:40:24+09:00",
+   "first_seen": "2026-12-23T02:55:24+09:00",
+   "last_seen": "2026-12-23T05:55:39+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 10,
+   "keyword": "황성빈",
+   "heat_score": 47,
+   "peak_heat": 75,
+   "appearances": 10,
+   "best_rank": 1,
+   "total_heat": 673.0,
+   "news_count": 8,
+   "traffic": "2000+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-23T05:55:39+09:00",
+   "last_seen": "2026-12-23T07:55:21+09:00",
    "in_realtime": false
   }
  ],
