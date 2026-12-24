@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-24",
- "updated_at": "2026-12-24T20:55:21+09:00",
- "updated_at_unix": 1798113321,
+ "updated_at": "2026-12-24T21:10:23+09:00",
+ "updated_at_unix": 1798114223,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 549,
+   "total": 560,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,14 +33,14 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-24T20:55:21+09:00"
+  "fetched_at": "2026-12-24T21:10:23+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "김민",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 90,
    "news_count": 86,
@@ -71,7 +71,7 @@
      "from": "news"
     },
     {
-     "label": "나혼산",
+     "label": "진화",
      "from": "news"
     },
     {
@@ -100,13 +100,6 @@
      "provider": "google_news"
     },
     {
-     "title": "'나혼산' 김민, 도지사 표창에 '제야의 종' 타종까지⋯제대로 터진 전성기",
-     "source": "이투데이",
-     "published_at": "2026-12-24T19:55:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PZl9tMEVCT2JUMEpnMTJndU1oZVVvUjBIeE1Wb2VHZGpnTEZvb0lmeU1ralhTa28yNXJMemVDaTM0QWtxT2pJeTRYNkdYNy0zQUl4eg?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "'산불 막은' 김민, 표창 이어 새해 '제야의 종' 울린다..제대로 인생역전 [핫피플]",
      "source": "OSEN",
      "published_at": "2026-12-24T18:28:00+09:00",
@@ -126,115 +119,28 @@
      "published_at": "2026-12-24T17:47:18+09:00",
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zcWtnMkJaaVZZRVR2aXA2NjQzb3lPbjVXUG1SR3BQTjk3Z1pHTURxMGswcVFJYnB1QlhvV2FfenBNY1dfWG5XWmRZR0V4ODBU?oc=5",
      "provider": "google_news"
+    },
+    {
+     "title": "‘나혼자산다’ 김민, 보신각 타종",
+     "source": "톱스타뉴스",
+     "published_at": "2026-12-24T17:42:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE42T3JnZGVzTzV2Umx0OGZhNlhsbDUxOW1ZUnBwakJxUzhTTl9hYXQzdkhoV3lZQ0o3YnVObFdSS3ZvcGhDWEp6ZHlFMDU1d3hZRl9fVnRzaFdkWEZOOFZnYlM3NXFpeW5DN1JNVlR4QmZfZw?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T19:40:00+09:00"
   },
   {
    "rank": 2,
-   "keyword": "강남구",
-   "prev_rank": 1,
-   "rank_change": "▼1",
-   "traffic": "200+",
-   "heat_score": 88,
-   "news_count": 97,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"은마 30억 깨지고 강남 밖도 5억 '뚝'…서울 심상찮다\" — 한국경제 등 97건이 함께 보도됐어요.",
-   "related_naver": [
-    "강남구청",
-    "강남구 날씨",
-    "강남구청역",
-    "강남구도서관",
-    "강남구보건소",
-    "강남구립도서관",
-    "강남 국밥",
-    "강남구청인강"
-   ],
-   "related_topics": [
-    {
-     "label": "서울시",
-     "from": "news"
-    },
-    {
-     "label": "선정",
-     "from": "news"
-    },
-    {
-     "label": "우수기업",
-     "from": "news"
-    },
-    {
-     "label": "서울",
-     "from": "news"
-    },
-    {
-     "label": "강남구닷컴",
-     "from": "suggest"
-    },
-    {
-     "label": "강남구 보건소",
-     "from": "suggest"
-    },
-    {
-     "label": "강남구청",
-     "from": "suggest"
-    },
-    {
-     "label": "강남구청인강",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "은마 30억 깨지고 강남 밖도 5억 '뚝'…서울 심상찮다",
-     "source": "한국경제",
-     "published_at": "2026-12-24T19:51:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iYkFIbGg2Y3daWHRWQndZRlc4bXJHUUJHUmR1amlsbXhDbVhBcTMybDFJTndzdU9JcU9jWjF3SEh4LWpaa3A0RlZGaHFBMDNJMzNGTkkyU2F0Zw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "\"2년 뒤엔 10년 내 다시 못 볼 가격\"…강남 집값 하락세에도 '지금이 바닥'이라는 이유",
-     "source": "파이낸셜뉴스",
-     "published_at": "2026-12-24T19:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hcUk0NW1jYW9fNU1fYzhxY2lLQkJrWW9nQlktMWJIVm13SVhhSFg1cWpJY2pERS1YcWxsR0VDemU2cVAyQVdBZExxS21UTnZ0YTBPZU9Tak5SQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[포토] 김현기 강남구청장, ‘기억은 그리고 예술에 물들다’ 강남구치매안심센터 행사서 어르신·가족 격려",
-     "source": "시정일보",
-     "published_at": "2026-12-24T18:10:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPdXh3cndkU2tldTlOSlFubkM1WDUzUTNJRWhvazF0aGItWUZkaHRWUHozTERrWkZLcElyMTk1czgzQ1lXbkl6eWNpdGJ4UmI0QnVhVzdDZ0VaTURieklqRDBwZGFZcFJHWlNv?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "콤마 커뮤니케이션즈, ‘강남구 일자리창출 우수기업’ 선정",
-     "source": "미주중앙일보",
-     "published_at": "2026-12-24T17:45:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE01M1J3azVFQjgwNXFTaXBSRS1fLUMwR0s3WnpPSzRQaW1oR2JFb1dUNWRzS1JOYTJZS2lWWXdVQVlEbmVRU0o1cHhncEFneXhMS1VCMEVnMnYwT0ZjbHpSTkRn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "콤마 커뮤니케이션즈, ‘강남구 일자리창출 우수기업’ 선정",
-     "source": "중앙일보",
-     "published_at": "2026-12-24T17:45:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pUF9aNHBjcl9NWmZqdzhkR0RzbGIwNzRwQjBFalZWWW8yTVRPVE9iSjJkeXUwTGF0N3RVWXhDV0ZpQ3kybmhlWDhOM2JyREpXMDBVb3BR?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-24T19:30:00+09:00"
-  },
-  {
-   "rank": 3,
    "keyword": "농업협동조합",
-   "prev_rank": 2,
-   "rank_change": "▼1",
+   "prev_rank": 3,
+   "rank_change": "▲1",
    "traffic": "200+",
-   "heat_score": 84,
-   "news_count": 87,
+   "heat_score": 87,
+   "news_count": 94,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"농협중앙회, 겨울철 재해복구에 6,435억 원 추가 투입\" — www.knongnews.com 등 87건이 함께 보도됐어요.",
+   "summary": "\"농협중앙회, 겨울철 재해복구에 6,435억 원 추가 투입\" — www.knongnews.com 등 94건이 함께 보도됐어요.",
    "related_naver": [
     "농업협동조합중앙회",
     "농업협동조합법",
@@ -251,15 +157,15 @@
      "from": "news"
     },
     {
-     "label": "이전",
-     "from": "news"
-    },
-    {
      "label": "농협",
      "from": "news"
     },
     {
-     "label": "전북",
+     "label": "이전",
+     "from": "news"
+    },
+    {
+     "label": "반발",
      "from": "news"
     },
     {
@@ -271,11 +177,11 @@
      "from": "suggest"
     },
     {
-     "label": "농업협동조합자산관리회사",
+     "label": "농업협동조합 농협 차이",
      "from": "suggest"
     },
     {
-     "label": "농업협동조합 농협 차이",
+     "label": "농업협동조합자산관리회사",
      "from": "suggest"
     }
    ],
@@ -319,12 +225,12 @@
    "pub_at": "2026-12-24T19:30:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "keyword": "박성광",
-   "prev_rank": 3,
-   "rank_change": "▼1",
+   "prev_rank": 4,
+   "rank_change": "▲1",
    "traffic": "200+",
-   "heat_score": 75,
+   "heat_score": 78,
    "news_count": 35,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -413,16 +319,110 @@
    "pub_at": "2026-12-24T19:30:00+09:00"
   },
   {
+   "rank": 4,
+   "keyword": "강남구",
+   "prev_rank": 2,
+   "rank_change": "▼2",
+   "traffic": "200+",
+   "heat_score": 82,
+   "news_count": 99,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"강남구의회, 바르게살기운동 강남구협의회 평가보고대회 참석\" — 서울자치신문 등 99건이 함께 보도됐어요.",
+   "related_naver": [
+    "강남구청",
+    "강남구 날씨",
+    "강남구청역",
+    "강남구도서관",
+    "강남구보건소",
+    "강남구립도서관",
+    "강남 국밥",
+    "강남구청인강"
+   ],
+   "related_topics": [
+    {
+     "label": "선정",
+     "from": "news"
+    },
+    {
+     "label": "서울시",
+     "from": "news"
+    },
+    {
+     "label": "우수기업",
+     "from": "news"
+    },
+    {
+     "label": "서울",
+     "from": "news"
+    },
+    {
+     "label": "강남구닷컴",
+     "from": "suggest"
+    },
+    {
+     "label": "강남구청",
+     "from": "suggest"
+    },
+    {
+     "label": "강남구립도서관",
+     "from": "suggest"
+    },
+    {
+     "label": "강남구도서관",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "강남구의회, 바르게살기운동 강남구협의회 평가보고대회 참석",
+     "source": "서울자치신문",
+     "published_at": "2026-12-24T20:58:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00MFduVTZsQUJrdElLTFRRNFRmOHNxUFJEOThmUWc4Ul95VHZiYWN1NHNwY09zVjcwRG1xaE1BZ0VabTlhUVpwZklOWHZqQ3NTODhHWU1VMmVkaWlhcVNMX3BiMFVEOXpW?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "은마 30억 깨지고 강남 밖도 5억 '뚝'…서울 심상찮다",
+     "source": "한국경제",
+     "published_at": "2026-12-24T19:51:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iYkFIbGg2Y3daWHRWQndZRlc4bXJHUUJHUmR1amlsbXhDbVhBcTMybDFJTndzdU9JcU9jWjF3SEh4LWpaa3A0RlZGaHFBMDNJMzNGTkkyU2F0Zw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"2년 뒤엔 10년 내 다시 못 볼 가격\"…강남 집값 하락세에도 '지금이 바닥'이라는 이유",
+     "source": "파이낸셜뉴스",
+     "published_at": "2026-12-24T19:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hcUk0NW1jYW9fNU1fYzhxY2lLQkJrWW9nQlktMWJIVm13SVhhSFg1cWpJY2pERS1YcWxsR0VDemU2cVAyQVdBZExxS21UTnZ0YTBPZU9Tak5SQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[포토] 김현기 강남구청장, ‘기억은 그리고 예술에 물들다’ 강남구치매안심센터 행사서 어르신·가족 격려",
+     "source": "시정일보",
+     "published_at": "2026-12-24T18:10:53+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPdXh3cndkU2tldTlOSlFubkM1WDUzUTNJRWhvazF0aGItWUZkaHRWUHozTERrWkZLcElyMTk1czgzQ1lXbkl6eWNpdGJ4UmI0QnVhVzdDZ0VaTURieklqRDBwZGFZcFJHWlNv?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "콤마 커뮤니케이션즈, ‘강남구 일자리창출 우수기업’ 선정",
+     "source": "미주중앙일보",
+     "published_at": "2026-12-24T17:45:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE01M1J3azVFQjgwNXFTaXBSRS1fLUMwR0s3WnpPSzRQaW1oR2JFb1dUNWRzS1JOYTJZS2lWWXdVQVlEbmVRU0o1cHhncEFneXhMS1VCMEVnMnYwT0ZjbHpSTkRn?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-24T19:30:00+09:00"
+  },
+  {
    "rank": 5,
    "keyword": "수원 kt 대 안양 정관장",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 80,
-   "news_count": 55,
-   "news_new_1h": 14,
+   "heat_score": 81,
+   "news_count": 59,
+   "news_new_1h": 15,
    "news_provider": "Google News",
-   "summary": "\"[포토] 구민교, 수비도 철벽\" — 스타뉴스 등 55건이 함께 보도됐어요.",
+   "summary": "\"'야투율 83% 실화?' 박지훈 22점 대폭발! 정관장, '배스 29점' KT…\" — 머니투데이 등 59건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -460,6 +460,27 @@
    ],
    "articles": [
     {
+     "title": "'야투율 83% 실화?' 박지훈 22점 대폭발! 정관장, '배스 29점' KT 꺾고 3연패 탈출→단독 1위 복귀 [수원 현장리뷰]",
+     "source": "머니투데이",
+     "published_at": "2026-12-24T21:06:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sZ1VDdUtsY1RxZDgxVV9ObUJNR3dKVG0zSDJ2VWRGcmxQenR6WEE0dDNYTHdQaUcyZnZfakJ2enZYc1o5azdSVGZYcEF4b05MNEp1RThQdHdhSVV3Q2dlU2puZGVKLTVMRmfSAW9BVV95cUxOZXhPNHBtdXZYdGwtb2k5QnloWmVyRG52bUNqU3NKVHg1Y0g2dmVUWFR6X1BFdldMT2c0NTlRb0JZb0VzMUJWanJhOUlQak40M1ZjTlJQemhoUW14TXBHbTdiUmZOTkk4Tml0RFFpSXc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[BK 리뷰] ‘신입 외인 에르난데스+신인 구민교’ 정관장, KT 꺾고 3연패 탈출 … 다시 단독 선두",
+     "source": "바스켓코리아",
+     "published_at": "2026-12-24T20:58:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBvRWdVRUdXWEUwSkl1cEpyUktHU2pKSmk2NWRHXzMwRmZxWVVXOWRwamQzaWh6aTM4bEtSaGd6QWo5TlVLbDZfUHpEZEF3amxYOHhJQUFqSkhwRTdUYVY2Q24xb3BoYmlSWW5VWUxpbHJidWxWcTFB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[포토] 구민교, 수비도 철벽",
+     "source": "머니투데이",
+     "published_at": "2026-12-24T20:50:23+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xM2NGTHNqTkdEb1puS21CRktxQmFMaWg0bHZmVW5GbWdoc2RRdjdIeE9mZGVNTW9sZzJnR3JzMGZPaWxJNmc2ZnpnSnlUQTVDdVVjVVoyWV9namdMNDh4LUtjUmkzWmRJTEHSAW9BVV95cUxNbHRTelFjeGFYMHFMS2NRTjhrY25ndkZHblh3MjlyU1NJa0tnbkpvOTZUc0ZGeTNwVFY5RUFRMC1tcDIzS0tydW5ZbGFpUTFfOW5KM05haGluU3BnMEVfbWVRY3I1c0FUX3hfQTRWNWM?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "[포토] 구민교, 수비도 철벽",
      "source": "스타뉴스",
      "published_at": "2026-12-24T20:50:23+09:00",
@@ -468,30 +489,9 @@
     },
     {
      "title": "[포토] 구민교, 아름다운 쐐기 3점포",
-     "source": "머니투데이",
-     "published_at": "2026-12-24T20:49:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DQ0Y1T1dxTjRIVXNlbUdOLWRpX3ZMRGVRMU5oZGhtZXBVd2xEYmJXd0VCVmJxSU8zdXZJUDRJeVlQTEJobUF6X3pPbVFJOHNGODBxd29XZnhoSUVPV3I5aHV1aHd5VUdsV2fSAW9BVV95cUxPTVVpR2tqc1MzWFdNZ1VHRVFKV2l6UWNhR0Zwbkdtc3llSVp6M09wVHBpSjBiR2xONHFUVlQxdjIwSHJFeEg4OS1xWVc5S19WTHBUVzRaVXNZR1M4MnZUSkdKem1zS1NVMHd2SzNTLWc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[포토] 구민교, 아름다운 쐐기 3점포",
      "source": "스타뉴스",
      "published_at": "2026-12-24T20:49:19+09:00",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52WHJpSVliVm9GcU5ZNi1VcnVKVjZ1LVdhSzRoakRUNEZfN3VkSnBmc0Zkb2t2UXp1T1Jvd2lwaXV6LThxUEhWN0pKaGVacFdpZ3B4TjFEZmw5TzFRVTRocmNqN2F5Z1VDdnRpX3FMWlZNd25NNEE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[포토] 변준형, 깔끔한 3점슛",
-     "source": "머니투데이",
-     "published_at": "2026-12-24T20:47:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FOG5GU0twb0tUcjQ3bVRTWnNCbjlXRVBCYzdRQXNjV3I1ZWFxMkpnUjcyRzZoSEJRQmM2NG5menJ5V1MxeHhzMDR2c1hfRWNVSm0yQW1pZm1DX1hIbFpHTjhqalJQRnk3a1HSAW9BVV95cUxPbVZqQk5maGhNczhIc080c2hTZGl0QzRKRFE2WDJZUzFfenlqalFycHJrS2VQaWZLVURVaGV1ZFdBUUJVUjJMMEh0TW9IMklmaHIycXJFV2hfckJjR1VGaGgwTk0xek1sczJpTlhaYU0?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[포토] 에르난데스 vs 포터, 용호상박",
-     "source": "스타뉴스",
-     "published_at": "2026-12-24T20:44:24+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wMlppaC14YlI3TDNTcnRHOENXVmpYbERqVjRBMlZ2ZHg1MDkyMFhZWjlaUmlZSjl2aC1SX3k1eFNQdTFNa2U0UjE5cEg1Q1BQeVE0LXRPZy1XN256SzA2eUxTam44T0diSmdHQ1FVX09ncEwxblE?oc=5",
      "provider": "google_news"
     }
    ],
@@ -500,14 +500,14 @@
   {
    "rank": 6,
    "keyword": "김태규",
-   "prev_rank": 5,
-   "rank_change": "▼1",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 68,
-   "news_count": 54,
+   "news_count": 53,
    "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"여야 대립 격화 속 김태규 의원 제명 촉구안 발의\" — 재경일보 등 54건이 함께 보도됐어요.",
+   "summary": "\"여야 대립 격화 속 김태규 의원 제명 촉구안 발의\" — 재경일보 등 53건이 함께 보도됐어요.",
    "related_naver": [
     "김태규의원",
     "김태균",
@@ -594,14 +594,14 @@
   {
    "rank": 7,
    "keyword": "트로트",
-   "prev_rank": 6,
-   "rank_change": "▼1",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 78,
-   "news_count": 92,
+   "heat_score": 77,
+   "news_count": 90,
    "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"'미스터트롯4' 박선주 \"감히 제2의 임영웅 봤다\" 극찬 누구?\" — 국제뉴스 등 92건이 함께 보도됐어요.",
+   "summary": "\"'미스터트롯4' 박선주 \"감히 제2의 임영웅 봤다\" 극찬 누구?\" — 국제뉴스 등 90건이 함께 보도됐어요.",
    "related_naver": [
     "트로트 인기순위",
     "트로트 남자가수",
@@ -642,7 +642,7 @@
      "from": "suggest"
     },
     {
-     "label": "트로트 인기곡",
+     "label": "트로트 모음 100곡",
      "from": "suggest"
     }
    ],
@@ -688,10 +688,10 @@
   {
    "rank": 8,
    "keyword": "조영남",
-   "prev_rank": 7,
-   "rank_change": "▼1",
-   "traffic": "500+",
-   "heat_score": 63,
+   "prev_rank": 8,
+   "rank_change": "-",
+   "traffic": "1000+",
+   "heat_score": 67,
    "news_count": 15,
    "news_new_1h": 1,
    "news_provider": "Google News",
@@ -782,10 +782,10 @@
   {
    "rank": 9,
    "keyword": "santa tracker",
-   "prev_rank": 8,
-   "rank_change": "▼1",
-   "traffic": "100+",
-   "heat_score": 45,
+   "prev_rank": 9,
+   "rank_change": "-",
+   "traffic": "200+",
+   "heat_score": 49,
    "news_count": 6,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -867,14 +867,14 @@
   {
    "rank": 10,
    "keyword": "부산 kcc 대 원주 db",
-   "prev_rank": 9,
-   "rank_change": "▼1",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 64,
-   "news_count": 22,
-   "news_new_1h": 0,
+   "news_count": 23,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"[핌in부산] DB 만나는 KCC 이상민 감독 \"이기고 즐거운 크리스마스를\"\" — 뉴스핌 등 22건이 함께 보도됐어요.",
+   "summary": "\"[BK 리뷰] ′이상적인 삼각편대′ KCC, DB ′삼각편대′ 넘어 접전 끝…\" — 바스켓코리아 등 23건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -912,6 +912,13 @@
    ],
    "articles": [
     {
+     "title": "[BK 리뷰] ′이상적인 삼각편대′ KCC, DB ′삼각편대′ 넘어 접전 끝 승리... 2연패 탈출",
+     "source": "바스켓코리아",
+     "published_at": "2026-12-24T20:50:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wNWNsdVI0VXlONWY0N3JKM0ZhdUt2dkM2dzNQUzBockU4emF2QnFtbWVTWEM0azJhdUw3Y0FWUHNpWk1hbjFtbjBSVnhUTjdxTS14MW81MVB1M1UyczRsd054eXhyOU5ZNnJuUThzWEw3SHRLQmw0?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "[핌in부산] DB 만나는 KCC 이상민 감독 \"이기고 즐거운 크리스마스를\"",
      "source": "뉴스핌",
      "published_at": "2026-12-24T18:43:00+09:00",
@@ -937,13 +944,6 @@
      "source": "바스켓코리아",
      "published_at": "2026-12-24T11:13:34+09:00",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DYlppSmlwcFVoYmZ5bXB6YlBVbTROOU1hUlJudG9rX3FkaEsydVMyUU9SU0dRcUk1T3hpLXZrUVBaU1pFbVNaeUcteUpSdzItN2xfVDY1aUp5LU5TdktySVd0NDNheXF6blN2WlJHNlR6Zw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[AI프리뷰] 24일 KBL 부산 KCC-DB전, '최근 5경기 평균 90.6실점' KCC 반등할까",
-     "source": "뉴스핌",
-     "published_at": "2026-12-24T09:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE52YmtESUpLT2RXNXJWUWFDT0x3S19qRFR1SjhpTzFUSkdsdUtmTlBXSHFrNjhJNDNFa2NzX1JXX0ZQQWpRZmNEZ19rMGRqXzZsUFBtVjJhODhRYkto?oc=5",
      "provider": "google_news"
     }
    ],
