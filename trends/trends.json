@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-24",
- "updated_at": "2026-12-24T10:40:23+09:00",
- "updated_at_unix": 1798076423,
+ "updated_at": "2026-12-24T10:55:21+09:00",
+ "updated_at_unix": 1798077321,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,39 +14,149 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 10,
+   "ok": 9,
    "total": 10
   },
   "google_suggest": {
-   "ok": 10,
+   "ok": 9,
    "total": 10
   },
   "google_news_rss": {
-   "ok": 10,
-   "total": 688,
+   "ok": 9,
+   "total": 698,
    "http": 200
   },
   "bing_news_rss": {
    "ok": 0,
    "total": 0,
-   "http": null
+   "http": 200
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-24T10:40:23+09:00"
+  "fetched_at": "2026-12-24T10:55:21+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "디즈니",
+   "keyword": "필라데피아 대 휴스턴",
    "prev_rank": null,
    "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 64,
+   "news_count": 0,
+   "news_new_1h": 0,
+   "news_provider": "",
+   "summary": "아직 잡힌 기사가 없어요. 검색량 200+으로 TOP 10에 올랐어요.",
+   "related_naver": [],
+   "related_topics": [],
+   "articles": [],
+   "pub_at": "2026-12-24T09:50:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "대동",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 90,
+   "news_count": 87,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"대동, 회생 절차 개시〮자율 구조 조정지원 신청\" — 농업인신문 등 87건이 함께 보도됐어요.",
+   "related_naver": [
+    "대동 매각",
+    "대동 주가",
+    "대동기어",
+    "대동공업",
+    "대동 부도",
+    "대동병원",
+    "대동 트랙터",
+    "대동대학교"
+   ],
+   "related_topics": [
+    {
+     "label": "신청",
+     "from": "news"
+    },
+    {
+     "label": "농기계",
+     "from": "news"
+    },
+    {
+     "label": "회생절차",
+     "from": "news"
+    },
+    {
+     "label": "회생",
+     "from": "news"
+    },
+    {
+     "label": "대동기어",
+     "from": "suggest"
+    },
+    {
+     "label": "대동맥박리",
+     "from": "suggest"
+    },
+    {
+     "label": "대동 부도",
+     "from": "suggest"
+    },
+    {
+     "label": "대동법",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "대동, 회생 절차 개시〮자율 구조 조정지원 신청",
+     "source": "농업인신문",
+     "published_at": "2026-12-24T09:36:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qRXNrelZYU1lfWU9IMC1HUHJia2xkZGV0dEtZd3JKRGNWdmkxNE1razNzVjY2NlhyankzNENZQ1Fua3BKLUlxSUdkY0g2SFNTNnBwOEY2TGxkMUZpLTh2V0hsdEJWYUxBdmZTak1n?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "대동 회생신청 후폭풍⋯ NH농협·하나 1천억원대·은행권 위험 노출 6340억원",
+     "source": "엠투데이",
+     "published_at": "2026-12-24T09:05:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CMzh6MUxfbUt0Q1laaElDS2JiMU05ZGN5ZGFiNlE5ZkFzd2kwdHZ3dlhFNUVwUF9uU3lfa29QQ19fRVIxeHZTZlR4eUFJZExTWVV3bXZfX3I2d3BkempJTXU0X3JSYThIbXdJc3JMNA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'회생 신청' 대동, 매출 절반인 북미 거래처 이탈 막기 안간힘",
+     "source": "뉴스1",
+     "published_at": "2026-12-24T08:15:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53WVJOLUpQZ284anJyVHdaLTltS3J1cVE2ZmlnZ1FKbjR6QjkxT3BiVnpZc2QxT2dkMFVKem1XMUhzT25SLVdhb0c3YTR2elEtSXlsbnd5RTJqTFoyTm44?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "횡성군, 대동여자중·횡성중 학교 축제 연계 건강홍보 부스 운영",
+     "source": "한국소통투데이",
+     "published_at": "2026-12-24T08:10:37+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GQVpmRDlHMWl5am9fR1k1T18xU2dFTkRFYks5X0RRdXhzWXA4X1h4WUpReHR0U09JT0hCTUlwNkR0aXZhMnNMdi1oamQzM2IwN1J5TUk4eGdmOVE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "횡성군, 대동여자중·횡성중 학교 축제 연계 건강홍보 부스 운영",
+     "source": "더시그널뉴스",
+     "published_at": "2026-12-24T07:58:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wVzAzSnd2bEcyQ1paWXFseGI1SHlZUHVxd3BVcndKUkNvM2R6UDlsSVB3MGYtaURua3lTYVBHeE90dmJ4RDdzWGlncw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-24T09:50:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "디즈니",
+   "prev_rank": 1,
+   "rank_change": "▼2",
    "traffic": "100+",
-   "heat_score": 89,
-   "news_count": 96,
+   "heat_score": 83,
+   "news_count": 97,
    "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"디즈니·픽사 '가토' 2027년 3월 10일 국내 개봉 확정\" — 맥스무비 등 96건이 함께 보도됐어요.",
+   "summary": "\"디즈니+ \"'재혼 황후', 전 세계서 가장 많이 본 로컬 콘텐츠\"\" — 연합뉴스 등 97건이 함께 보도됐어요.",
    "related_naver": [
     "디즈니 플러스",
     "디즈니 플러스 할인",
@@ -93,17 +203,17 @@
    ],
    "articles": [
     {
+     "title": "디즈니+ \"'재혼 황후', 전 세계서 가장 많이 본 로컬 콘텐츠\"",
+     "source": "연합뉴스",
+     "published_at": "2026-12-24T10:47:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IYmdJa0NsM3lHUHdQbDhKV0p0TjMtRzZnVTJiYUVyLWJ0MTlBUWRJcVZ6TlFPT3UxZkIxZE5URXp3cVRFZVJiS2dTY3RhVU1VSzhqWmY1ODRVaUnSAWBBVV95cUxPSGt6bEp5MWQ1MGxleHNYY1VhS3RHajBMWkw0OHhsendZcUxjWlRmdUppUExoTmxPdTRrR2J1bUtnVngxbll0SFpSS05RVm9LM0xRRGoyYnV6YU5kVHFiZ3c?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "디즈니·픽사 '가토' 2027년 3월 10일 국내 개봉 확정",
      "source": "맥스무비",
      "published_at": "2026-12-24T10:10:45+09:00",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ib29WY25mOTRwenlpbmoteHV5RXBCR1pEY0hhdGIyTDVyUVloeVdkSDJvYXNEeWVRa2RWTU9uSFBDYUhKN2lSZTJYZVpoeUlRUGYyS0U0cUlZa0lzQTFNaE84MDNMOXlYaDJF?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "TV 시청자 뺏어간 OTT, 가입자 유치 홍보는 TV 광고로",
-     "source": "지디넷코리아",
-     "published_at": "2026-12-24T09:53:20+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hamk2dW52aWpoYWRwN0hXaHRobzdqRVpxSnpFMHFyc0kyd0Z5YldDRFJyc1NUS3g1TWtQZFRDZmlKUjdUbDg2SFlwQVE3VFV6NmhMQ2tB?oc=5",
      "provider": "google_news"
     },
     {
@@ -131,16 +241,16 @@
    "pub_at": "2026-12-24T09:30:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 4,
    "keyword": "제논",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 90,
-   "news_count": 88,
+   "heat_score": 85,
+   "news_count": 92,
    "news_new_1h": 11,
    "news_provider": "Google News",
-   "summary": "\"제논, 공모금액 140억8000만 원 규모 코스닥 상장\" — 비욘드포스트 등 88건이 함께 보도됐어요.",
+   "summary": "\"제논, 코스닥 입성 첫날 강세…공모가 대비 133% 상승\" — 이코노뉴스 등 92건이 함께 보도됐어요.",
    "related_naver": [
     "제논 공모주",
     "제논 수요예측",
@@ -187,54 +297,54 @@
    ],
    "articles": [
     {
+     "title": "제논, 코스닥 입성 첫날 강세…공모가 대비 133% 상승",
+     "source": "이코노뉴스",
+     "published_at": "2026-12-24T10:50:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rTWhpem5peHlpVnVSTENoVUM5cFdybUJKRkh5UXVHR0dFdTY5U1Ixdk5HYVJoT09RLWxqalozbGZjNTdnTS1yZWwyQ2NOY2Y0azJ6ZHNUS0JQX3Jad0w0dUpaa0NuMkJCTFBFVkM0cw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘올해 마지막 IPO’ 제논, 코스닥 상장 첫날 170%대 급등",
+     "source": "www.ksdaily.co.kr",
+     "published_at": "2026-12-24T10:47:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2OC1WQk0yd2hyZGlISVh1RllpT1FLd0xyVkFqSFNrUFBET1I2bXJIWVN4djk1UG5iZ0hCdGpzVEdIV1lrcmFBY1dRX3gxT0t5ekltTE1xSTNZMTQ3b1BJSkZ2M0VFUTdMTmNB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[특징주] 제논, 코스닥 상장 첫날 장 초반 급등…실적 기반 AI 경쟁력 부각",
+     "source": "kmjournal",
+     "published_at": "2026-12-24T10:44:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXcFYyaGt0emgwb1gxdUZtaXVsQnh6WmNVX21XcG1QLU9YYTJBMGxybE0yQ2JuZDUwY2tJMF9MejZaNFJoRmhfZ0ZBSElEcGVJNlRIcDlfM1JLRGZEQmEwcWhES1AzdWVzdnE4?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "제논, 24일 코스닥 시장 신규 상장… 공모가 8,000원·시가총액 약 1,112억 원",
+     "source": "디스커버리뉴스(DISCOVERYNEWS)",
+     "published_at": "2026-12-24T10:38:53+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Zd2tTWWR1cUJEVEVpbW80Qnl0NXo5QVlSX3dqdVBMVmJpb21HLVBEQkFrbm1EMk1yZUtWQmxOalljQUxxY1dxaHN2RXZVZnpMWE51SDJENldBVkxkdVd5YWN5LVZpeHprd1RSal90UThwdw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "제논, 공모금액 140억8000만 원 규모 코스닥 상장",
      "source": "비욘드포스트",
      "published_at": "2026-12-24T10:26:43+09:00",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BNV8tS2drYzE1QWVHdlZmN2ZaUHRzN01VTWpEYzRJbHo2WDZHQl9DTWZyOGJack0yczRHUDBUZy1VODFsVmE0WUswZnE2dlJPUk8yM2JXUnBESDhoNmhIQmYxXzI0dWFuRmNLWlVZVV9zV0xXOGcwMFMtYWc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[N2 증시 풍향계] 자동차·보안·지주사 테마 강세…올해 마지막 IPO 제논, 공모가 2배 웃돌아",
-     "source": "뉴스투데이",
-     "published_at": "2026-12-24T10:19:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LdkVwRWJzRDdfd29XRzNPRngzcHk3b3dTQ1ZOY0FjWHlWWWs2OXdocUFGWC1RVjF3R2VISlZBRThBMXVhZUdDZVVKQk10VUtVTWV5bGx0SXNDRjB2a0E?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "내 지갑 두둑해졌다…225% 폭등한 '이 주식' 이유는?",
-     "source": "위키트리",
-     "published_at": "2026-12-24T10:12:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3NGVLSzJURnZsemU0M1p1MlNtU0t6QnZTenV1THAyOVB4RXBUOTA3NVFkNTd6V1RIT2VXUTloVEU2U21LZHhSWTJPUWtJZnF0aTdSVHNB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[특징주] 올해 IPO 마지막 '제논', 코스닥 상장 첫날 128%대 '급등'",
-     "source": "글로벌이코노믹",
-     "published_at": "2026-12-24T10:05:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLV9fMlpOZFpZRTl2NVF0ck1pdEZzUGZndjRfT2k4QWlSMXhWQks3b0Q3SkpSUkZBQTYxenlCWXl4bV9aNW5jWkxwVW1iaU9tX0M3ZzNCVDRPZEZDdFBqeXZUQzE0bmlkc2pDUlRuQWEwdlVJLUNMcFh3LWdXcDRzT215aDU?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "제논, 증시 입성에 매수세 집중…AI 플랫폼 성장 기대 속 150%대 상승",
-     "source": "제민일보",
-     "published_at": "2026-12-24T10:03:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPczFXV0pzRWR2RHdFLWdrTjNqcDFkSzdSVnJUV0FRNGhlMTM2U3dsUnlQVTZ1N2dqZExkV2ZfY01TbVVGTDI1LVlmZVAtT3lKNUloaTBONWpZOTh3RWZVenVINTR5MjQ?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T09:20:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 5,
    "keyword": "하나은행",
-   "prev_rank": 2,
-   "rank_change": "▼1",
+   "prev_rank": 3,
+   "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 88,
+   "heat_score": 82,
    "news_count": 100,
    "news_new_1h": 9,
    "news_provider": "Google News",
-   "summary": "\"하나금융그룹, 조직개편·임원 인사 단행\" — CNB뉴스 등 100건이 함께 보도됐어요.",
+   "summary": "\"위버스마인드, 하나은행 '하나원큐'에 '뇌새김' 콘텐츠 공급\" — 디지털투데이 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "하나은행 고객센터",
     "하나은행 atm",
@@ -281,54 +391,54 @@
    ],
    "articles": [
     {
+     "title": "위버스마인드, 하나은행 '하나원큐'에 '뇌새김' 콘텐츠 공급",
+     "source": "디지털투데이",
+     "published_at": "2026-12-24T10:48:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0weDdpNWN4Y3hhVmMzcmZ5SVozZ24ybjlmRmhWeUwwcEdwSG5NZ2stWWpPNEQtNzVhMEhRYlcxV1k5UENua0NPaGw1TjBLcWlFYkk5NHZOcHdONnhkdVY3S3lVQ3V0Y2pzNm1fcVZwRjZXZmc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "하나금융그룹, 2027년 조직개편 단행…포용금융·AI 전환에 그룹 역량 집중",
+     "source": "나눔경제뉴스",
+     "published_at": "2026-12-24T10:44:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fa3lPbmhtelRPRFdlNXpRUUlzN0RkYzdZZDFlVmdxdFdjUGN2TEhDY2VQbDhReE50NTlkaEs5YkZCXzhhaGVfZE90ZUJrV1FTcGM1d3BqajFjZkZrVmJ2bU14TmJOYWZuNFRsVw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "하나금융, AI 전환 전담조직 강화…디지털금융 대전환 본격화",
+     "source": "이코노미사이언스",
+     "published_at": "2026-12-24T10:42:46+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XaG5qMERVdzdqa3puMXMyTWlscC0tX2NKQXRPLTh2S0tnQzVCWi1aRmRmZmE0T2FDUTNGX0tqRTNMSmRqeDF2RmdXVjVDazBjbEZCRXd1UmQ0RGMwcVdmdXJDdHBEUUVZUHhrNFl0WQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "하나은행·위버스마인드, 은행 앱에서 하루 한 문제…AI 영어학습 서비스",
+     "source": "이코노미사이언스",
+     "published_at": "2026-12-24T10:37:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zdmNtcV9ueUpSTUQ5T0VyNHZiN1RtdWFEd2ttTXJ0a2NndVJaUXZnd2l6YVowVDNHUjBHRVVvV0xEaW8zeWJid0tVUV9RcFRUdjV6U2ZBd1E2bzJQNzIyTHI1alFSWXhjWGZnV0RHRQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "하나금융그룹, 조직개편·임원 인사 단행",
      "source": "CNB뉴스",
      "published_at": "2026-12-24T10:23:14+09:00",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uRG5mOHpHVFlUZ1R2QjNvNkNsSFJBZWtfbWpqUmJuSFJ4d3Bmdklab2EyNTZwa0dIcE52MHZBSGtNclplYWtST2FLSDRqNlB3U0FZUjVWVDV4MEhac2VJQjFkWHl4bEZIelZB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "하나금융, ‘3총괄’ 체제 도입… 포용금융·AX 대전환 승부수",
-     "source": "비즈중앙",
-     "published_at": "2026-12-24T10:17:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91U2lEbkZ1a0NXRHRuVktueGRCTnhIUGpGdmNPd0J3SVVXSmZtYzFCUUpyYUxYS2xvTlVOb01pQTY4SGpIaWZqa0RzS1pmZDhLN0Zla25kQVNlcElWNG5WVVlrcExMMEVWQk5GV1kwRmk?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "하나금융그룹, ‘3총괄’ 체계 도입…ESG·포용금융본부 확대·그룹손님본부 신설",
-     "source": "공감신문",
-     "published_at": "2026-12-24T10:14:15+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xVTVlMi1vLS1yVXA5RDJzc25YUVBjbjhuMk9JOGdTbXJ2eWxaaXJfTFloOEdVeXJwbkp2bm9rWEpJOHRGam9TRzBMMDNGVEN1NGNyT0EyOVhNbVhGMEYwNWlscU1KY3M1?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[2026 결산] 하나은행, 자본수출 결실…해외법인 순익 73% 급증",
-     "source": "PRESS9",
-     "published_at": "2026-12-24T10:03:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPUkZKWGpMWURGMjhwMjNYMkpBSFphRlg5dm9UaW1HTTloR3N3T1h0SlV6RkV3bTdpenY3YWJxUmV5V2tGR1Y2bW4xTTFjRGRtVWxYU2U0N2QtTUh3UzNKSHU5eUNaUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "하나은행, 신분증 복사본 눈감고 고액 펀드 가입 '금융위 징계'",
-     "source": "파이낸셜포스트",
-     "published_at": "2026-12-24T09:56:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXSkRobzRDaU5qTnFrTVNGUlY4Y29sejhSdGNSMndNRmZEZDg3d3pJdkoyT0JFaDlPRXlOaFd0cEEtRGdaQ1FHWkF5WHR1SzlCdnFVRWh4c3FzdlhWOTJLWlY5eWRyR0lxdlBuN0lXZWFBanJH?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T09:20:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 6,
    "keyword": "김민수",
-   "prev_rank": 3,
-   "rank_change": "▼1",
+   "prev_rank": 4,
+   "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 84,
+   "heat_score": 78,
    "news_count": 89,
-   "news_new_1h": 4,
+   "news_new_1h": 5,
    "news_provider": "Google News",
-   "summary": "\"김민수 리그컵 결승 1골 1도움…레인저스 3년 만에 우승\" — 재경일보 등 89건이 함께 보도됐어요.",
+   "summary": "\"김민수 2경기 연속골…레인저스, 하츠 꺾고 선두 탈환\" — 재경일보 등 89건이 함께 보도됐어요.",
    "related_naver": [
     "김민수 축구선수",
     "김민수 최고위원",
@@ -353,7 +463,7 @@
      "from": "news"
     },
     {
-     "label": "시즌",
+     "label": "선두",
      "from": "news"
     },
     {
@@ -365,15 +475,29 @@
      "from": "suggest"
     },
     {
-     "label": "김민수 축구선수",
+     "label": "김민수 피식대학",
      "from": "suggest"
     },
     {
-     "label": "김민수 피식대학",
+     "label": "김민수 축구선수",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "김민수 2경기 연속골…레인저스, 하츠 꺾고 선두 탈환",
+     "source": "재경일보",
+     "published_at": "2026-12-24T10:53:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jN0JOVGZob3dPYjhkOXp2QVlWZ3NwN1hWUmhySjh5Uy15UWdkN2Z6NFdrdVVwQUZxdXJhcUVObTFYV1VCdF9Sb3BjSQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "레인저스 김민수 2경기 연속골…하츠 4-1 완파 선두 탈환",
+     "source": "재경일보",
+     "published_at": "2026-12-24T10:52:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9uZlZROUNKSU5nRUlqZW53aWlrWWpXX3Axd09YWHAtMkJacHlDc09DRWJSY1gwSHc0WDlHQlRkcFdJRWJpV0N2dm1Xaw?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "김민수 리그컵 결승 1골 1도움…레인저스 3년 만에 우승",
      "source": "재경일보",
@@ -394,35 +518,21 @@
      "published_at": "2026-12-24T10:06:48+09:00",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94dGR1dmduT1Y4MXB6OV9lQ254dGJ3QlEtekE2UDBobklHaGlSRHJUVjlEQnJFM2F1QXNrRVpNdUFNTlFtM2RoVm52Y0Q1YkFUb0hDMEFqYzE3bTFpRHRzRGRjb3VLWUNUVVFWNmVrbkxvOUxQNHc?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "레인저스 김민수, 3경기 연속골 도전!",
-     "source": "아시아뉴스통신",
-     "published_at": "2026-12-24T09:54:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxR1RYUHZ4NVRLTkpTYWZrdjRTby14SUdPOWwzWElHTmEwT01FbkxVbzE2QTJSdGJNMVlmem5kRnlTLWJ3RU9Ed19ucUk5WGVNeE54RWpVMXctZ0ZE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘레인저스 신성’ 김민수, 3경기 연속골 도전…선두 수성에도 힘 보탤까",
-     "source": "뉴시안",
-     "published_at": "2026-12-24T08:40:20+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BQ0lIdUFWa3NlVlA5S2JjMlhndllET0VxcVR0b1IwckVoQTMtbzhpNVZtX0plUjhNbkpza3ZjYTU1REVucVgxVzhWdExScXlzUnowTDFlOEN0Q1R4aXh6QnFyZmxnS0hERTNpUA?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T09:10:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 7,
    "keyword": "인천국제공항",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "prev_rank": 5,
+   "rank_change": "▼2",
    "traffic": "500+",
-   "heat_score": 85,
-   "news_count": 65,
-   "news_new_1h": 6,
+   "heat_score": 79,
+   "news_count": 67,
+   "news_new_1h": 5,
    "news_provider": "Google News",
-   "summary": "\"인천공항, 업무 연속성 국제표준 ISO 22301 인증 획득\" — 한국NGO신문 등 65건이 함께 보도됐어요.",
+   "summary": "\"인천공항공사, 국제표준 ‘ISO 22301’ 획득…관리 역량 공인\" — 인천일보 등 67건이 함께 보도됐어요.",
    "related_naver": [
     "인천국제공항 1터미널",
     "인천국제공항 2터미널",
@@ -443,11 +553,11 @@
      "from": "news"
     },
     {
-     "label": "여객",
+     "label": "대한항공",
      "from": "news"
     },
     {
-     "label": "대한항공",
+     "label": "획득",
      "from": "news"
     },
     {
@@ -468,6 +578,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "인천공항공사, 국제표준 ‘ISO 22301’ 획득…관리 역량 공인",
+     "source": "인천일보",
+     "published_at": "2026-12-24T10:43:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CZUxGWkNlUXAyRm83WTJ3VDNVTVBHaEJKaDJBOTFtUWwtM2pxSVotOC1lSkUzQnNwUFY1Y0taanA1Tl9ZaUN0bDB3ZHozNmNBd0VQOTR6cGxyWEplU2pmcnhQUlBiX1RSN1BWbzlrc0c?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "인천공항, 업무 연속성 국제표준 ISO 22301 인증 획득",
      "source": "한국NGO신문",
@@ -495,28 +612,21 @@
      "published_at": "2026-12-24T09:58:43+09:00",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50RDAyVmRLallhTjNHdGRwSnVqZTRvdDA3Z05QS1A5OEU3cU9naG9DMDU0dHBRU1FHWnBqbFFiNU00YkR3bnk2TlhhU2IzamIwNXE4WFRqa2dyQkdpYXZzUQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "[단독] 인천공항 이용 차량 절반이 ‘반값 주차’…“요금 인상·친환경차 할인 폐지 검토”",
-     "source": "경향신문",
-     "published_at": "2026-12-24T09:46:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pck1vMXRCUU1WQkdJZ1pWN2o1MFhObWJteEQ3bkVZRHA1OVh6R1lTOE9IalItMmxvb25qZC0zWmFtY0loM3MzbXZlbUc4M2dYRXBJS2dESUhyZ9IBX0FVX3lxTFBGZ3hFYmdXdjdYeUtPeHprZXZ0TS1FbGNxUF9rR2pMQnJDamFOMWNEUGEyLW9sdWc3X1UzNzZWOG5FYUUwRXZfUDZySVd2ZXRSd3N0NjNhUXAxdlJqd18w?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T09:00:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 8,
    "keyword": "루닛",
-   "prev_rank": 5,
-   "rank_change": "▼1",
+   "prev_rank": 6,
+   "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 73,
-   "news_count": 38,
+   "heat_score": 67,
+   "news_count": 41,
    "news_new_1h": 4,
    "news_provider": "Google News",
-   "summary": "\"[특징주] 루닛, 장중 19%대 하락하며 1만 4천 원대 거래\" — 재경일보 등 38건이 함께 보도됐어요.",
+   "summary": "\"루닛 경영진, 312억 원 규모 주식 매도…“유상증자 차입금 상환”\" — 바이오타임즈 등 41건이 함께 보도됐어요.",
    "related_naver": [
     "루닛 주가",
     "루닛 주가 전망",
@@ -553,15 +663,22 @@
      "from": "suggest"
     },
     {
-     "label": "루닛 채용",
+     "label": "루닛 하락 이유",
      "from": "suggest"
     },
     {
-     "label": "루닛 하락 이유",
+     "label": "루닛 채용",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "루닛 경영진, 312억 원 규모 주식 매도…“유상증자 차입금 상환”",
+     "source": "바이오타임즈",
+     "published_at": "2026-12-24T10:25:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FTWdXZUdWMlZfdHA5QUprdDczVHVqeUVHQjFuMUwzbHdtTGxydHZwSTBqNTlUQldtNVFUWFFzRWZIcGk4VURmcHZzNzBaZnRScW9EOWhJRHVGVl85MVRUMnFGd1huNm5YcmtLZA?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "[특징주] 루닛, 장중 19%대 하락하며 1만 4천 원대 거래",
      "source": "재경일보",
@@ -589,28 +706,21 @@
      "published_at": "2026-12-24T09:53:34+09:00",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uMEtZMkFzUUxHaDhndG1JMHcwNjZpSlIyUEtQTFN3OUJZTHZVeTlXNmRwZmItN08wendWbjBDSjRBdl9NdHlQOENxWW9oM2dBRllfMGVTdUZMU1R2VGlqTTFiSXFpTFZtRnc?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "지씨지놈 이어 루닛까지…대출 갚으려 지분 파는 코스닥 대주주들",
-     "source": "대한데일리",
-     "published_at": "2026-12-24T09:21:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTclBCR2ItR0RvOGJvNVdLZEhhX1dLcnBQdGJQc2czWlAySzVHcjN4QjUtMmc5ejltLXhoTjVRMnd1UUtXODUxM2pSYjBwWEpkVUlReWg5UF9xeVRveDZJa2luX0pVc3Z0REdz?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T09:00:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 9,
    "keyword": "배재대",
-   "prev_rank": 6,
-   "rank_change": "▼1",
+   "prev_rank": 7,
+   "rank_change": "▼2",
    "traffic": "100+",
-   "heat_score": 63,
-   "news_count": 24,
+   "heat_score": 57,
+   "news_count": 25,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"배재대 앵커사업단, ‘스포츠 격차 해소를 통한 지역 상생 방안 모색’ 심포지움…\" — 충청투데이 등 24건이 함께 보도됐어요.",
+   "summary": "\"배재대 앵커사업단, ‘스포츠 격차 해소를 통한 지역 상생 방안 모색’ 심포지움…\" — 충청투데이 등 25건이 함께 보도됐어요.",
    "related_naver": [
     "배재대학교",
     "배재대 통정시",
@@ -623,19 +733,19 @@
    ],
    "related_topics": [
     {
-     "label": "선정",
-     "from": "news"
-    },
-    {
      "label": "국제광고사진",
      "from": "news"
     },
     {
-     "label": "성인학습자",
+     "label": "공모전",
      "from": "news"
     },
     {
-     "label": "대학생활",
+     "label": "선정",
+     "from": "news"
+    },
+    {
+     "label": "광고사진영상학과",
      "from": "news"
     },
     {
@@ -643,15 +753,15 @@
      "from": "suggest"
     },
     {
-     "label": "배재대 lms",
-     "from": "suggest"
-    },
-    {
-     "label": "배재대 통정시",
-     "from": "suggest"
-    },
-    {
      "label": "배재대 입학처",
+     "from": "suggest"
+    },
+    {
+     "label": "배재대 학교 입학처",
+     "from": "suggest"
+    },
+    {
+     "label": "배재대 합격자 발표",
      "from": "suggest"
     }
    ],
@@ -695,12 +805,12 @@
    "pub_at": "2026-12-24T09:00:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 10,
    "keyword": "중앙대",
-   "prev_rank": 7,
-   "rank_change": "▼1",
+   "prev_rank": 8,
+   "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 73,
+   "heat_score": 67,
    "news_count": 100,
    "news_new_1h": 2,
    "news_provider": "Google News",
@@ -721,11 +831,11 @@
      "from": "news"
     },
     {
-     "label": "규탄",
+     "label": "모교",
      "from": "news"
     },
     {
-     "label": "모교",
+     "label": "규탄",
      "from": "news"
     },
     {
@@ -741,11 +851,11 @@
      "from": "suggest"
     },
     {
-     "label": "중앙대학교",
+     "label": "중앙대 학생총회",
      "from": "suggest"
     },
     {
-     "label": "중앙대 학생총회",
+     "label": "중앙대학교",
      "from": "suggest"
     }
    ],
@@ -772,205 +882,17 @@
      "provider": "google_news"
     },
     {
+     "title": "“버려지는 IT 기기도 자산” 정보 유출 막고 핵심광물은 살린다…한국아이태드산업협회·중앙대 맞손",
+     "source": "서울경제",
+     "published_at": "2026-12-24T09:25:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MLVc3ckFPSXpnUi12SFBNVThKYi1ZTGpWMzhqbjdzcDhYRFI3cl9VUUxKUThOUnF5d3BSckRXa3BoU19jeFJwTk9uX29XcUNFcUHSAVNBVV95cUxPcVBmd1g3MFdwUEV3SklWY3lxQVhQTnJiWUpuSGI2eDZCZU1nLUN6dHV6c3phMWp3Q0dpRTBOUUt3aWZqX2VnX1M2VkR5UFRDNjVPaw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "'IT 자산 처리 안전하게' 아이태드협회, 중앙대 보안대학원과 협력",
      "source": "전자신문",
      "published_at": "2026-12-24T09:19:55+09:00",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLbmxYcHhsNEl4QmVOMW9lZWRBdmhrYy1TZExKTnFrOFNOZzNXZVhaYXM2bzh2Um5VTV83eTVnWTdtUmpLeTZVcGZ2cmFkQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“이재명 장남, 카리나에 무릎 꿇어!”…탄핵과 무관한 학총 돌출발언 눈살",
-     "source": "한겨레",
-     "published_at": "2026-12-24T08:57:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE84RkZVX0FrVmVMbXM4aGZwZTQ2YzVTTVVvSnl0T1plVWJNVGFZVENQQkRTcFQxZzFTYkVKTzhZUzZ6UDVNTzhIRW1WSC1GeUU3aHNHSnpyVlZUcmx1VkE2cExYdVRpWC1HUkRWVFk3aUdOZw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-24T09:00:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "크리스마스 캐롤",
-   "prev_rank": 8,
-   "rank_change": "▼1",
-   "traffic": "200+",
-   "heat_score": 62,
-   "news_count": 30,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"[김상회의 사주속으로] 헬로 크리스마스\" — 메트로신문 등 30건이 함께 보도됐어요.",
-   "related_naver": [
-    "크리스마스 캐롤 영화",
-    "크리스마스 캐롤송",
-    "크리스마스 캐롤 뮤지컬",
-    "크리스마스 캐롤 악보",
-    "크리스마스 캐롤 추천",
-    "크리스마스 캐롤 노래",
-    "크리스마스 캐롤 lp",
-    "크리스마스 캐롤 가사"
-   ],
-   "related_topics": [
-    {
-     "label": "캐럴",
-     "from": "news"
-    },
-    {
-     "label": "연말",
-     "from": "news"
-    },
-    {
-     "label": "재즈",
-     "from": "news"
-    },
-    {
-     "label": "Christmas",
-     "from": "news"
-    },
-    {
-     "label": "크리스마스 캐롤 모음",
-     "from": "suggest"
-    },
-    {
-     "label": "크리스마스 캐롤 노래",
-     "from": "suggest"
-    },
-    {
-     "label": "크리스마스 캐롤 팝송",
-     "from": "suggest"
-    },
-    {
-     "label": "크리스마스 캐롤 영화",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "[김상회의 사주속으로] 헬로 크리스마스",
-     "source": "메트로신문",
-     "published_at": "2026-12-24T03:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HQnNJMElUbnUzVzdyRmZkZkdtd3RqTHBHdDVjNkRXNTZqdlU3eGtGME9MX1V2bi1CV3p4UWxfYlI3ZC1KejRLdkZFcUVGbDNobUh2eW1mMFNhejJuWm90bQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[아이커버] 에이티즈 종호가 전하는 크리스마스 선물, 캐롤 커버",
-     "source": "아이즈매거진 | eyesmag",
-     "published_at": "2026-12-23T21:00:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZjUtWHk4aGRSU2ZRSFhzbTZCdmFXX1UwWGZrVU1uMmV1SnpRTGRCNnRDcVpWSVlnX1BMWnBta3NhSVFLQkFXTUFYdTBKYkljYlBVenR4VFRrcDdNU195eVZiQXg2X0xDVnRzS3BjOG00ci1Ubl9nRFFDVlBnUXpVM1R6MktpLW8?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "에이티즈 종호가 전하는 크리스마스 선물, 캐롤 커버",
-     "source": "Howl.link",
-     "published_at": "2026-12-23T20:55:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBQY3g5S3dzcVJGSG1VVGVMcFdFMFpvUkcyTGVHQ2hYR1RUR2lNalJMaGx5Vzh5ekt5NHpZ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "프라모노, HI 터널의 크리스마스 캐롤 교통 체증 평가, 새해 밤 교통 조정 강화",
-     "source": "VOI.ID",
-     "published_at": "2026-12-23T20:10:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE11TWJMZnduelR2ZFNXNjhpeHZvdVp6WkFJUG04N2xJcE8xeHc3S1pwSDhYVTJZTG1Zbk51TWhBbzlJdjFvRGc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "프라모노, HI 터미널에서 크리스마스 캐롤로 교통 체증을 빚어 사과",
-     "source": "VOI.ID",
-     "published_at": "2026-12-23T20:09:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBrNW9fbTRFczhucDBJUDBobWM3MXlsQzFYcmFhc3ZiMm5oQ2J0ZkwtdkU3Rk5RakhFODRvVVRHdkVkd9IBQkFVX3lxTFBrNW9fbTRFczhucDBJUDBobWM3MXlsQzFYcmFhc3ZiMm5oQ2J0ZkwtdkU3Rk5RakhFODRvVVRHdkVkdw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-24T09:00:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "netflix",
-   "prev_rank": 9,
-   "rank_change": "▼1",
-   "traffic": "100+",
-   "heat_score": 59,
-   "news_count": 58,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"[TF리뷰] '크로스2', 속편도 비껴가지 못한 '넷플릭스 코미디 잔혹사' -…\" — 더팩트 등 58건이 함께 보도됐어요.",
-   "related_naver": [
-    "netflix.com/verifyage",
-    "netflix.com",
-    "netflix.com/tv2",
-    "Netflix",
-    "netflix verifyage",
-    "www,netflix,com",
-    "www netflix.com",
-    "netflix.com/account"
-   ],
-   "related_topics": [
-    {
-     "label": "넷플릭스",
-     "from": "news"
-    },
-    {
-     "label": "강렬하게",
-     "from": "news"
-    },
-    {
-     "label": "천천히",
-     "from": "news"
-    },
-    {
-     "label": "송혜교",
-     "from": "news"
-    },
-    {
-     "label": "netflix ranking",
-     "from": "suggest"
-    },
-    {
-     "label": "netflix verify",
-     "from": "suggest"
-    },
-    {
-     "label": "netflix korea",
-     "from": "suggest"
-    },
-    {
-     "label": "netflix login",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "[TF리뷰] '크로스2', 속편도 비껴가지 못한 '넷플릭스 코미디 잔혹사' - 연예 | 기사",
-     "source": "더팩트",
-     "published_at": "2026-12-24T10:00:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zRWhUMENhY0xtZEJGMktQYUZlMWxYWng1SGk0M2pDN3I3RUtZOHJfMWJnQW5pUnl1RjlnLVk4YmhtRlBFblNmbEtWWWdhNDBwU21ZUEJNLTlvTUh2?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "송혜교·공유 12월 넷플릭스 흥행 인연, '더 글로리'·'오겜'·'천강'",
-     "source": "www.newsq.co.kr",
-     "published_at": "2026-12-24T09:43:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55ZXVYdnVBbVIwWTBLUy1EMVAzSFRXMHRwRVQyTmtvRjF0OE9FeFVyS25mWlhwNjFlNEJScnlHTjVwbTRZTVF2Zl9zekdfY1BKSGRCWVRRWjVkWldOYmtqTzNTT25OcVVsLXc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘Tantara’ star Song Hye-kyo tops buzz rankings for second straight week",
-     "source": "스포츠경향",
-     "published_at": "2026-12-24T09:24:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aenlfaGdyVXk4cjd1Smcxdks4NkhPTUdMbC1GbVdvNzBjOGFPdjh6azBCbU1jQmlNN1RZdlZXdXFPaW1JQ21teEtYaXl5ZHB6a2JIY1kxeVlRWnZXQkFLc09B?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "넷플릭스의 월드컵 독점 중계에 미 의회 반발…“무료 시청 기회 보장해야”",
-     "source": "파이낸스투데이",
-     "published_at": "2026-12-24T08:46:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jNXdGWjk1THRHRk5yS1JDN2xTUHVOOHhEZXZhczlaYXpjZVVoMEVYRU1RRm4yQjZqZktKekRlTjQ5dVVCTmdYZTN2SURhTS04S1pqUHgtQ0RGbmpGd3FoT3FfdlJRZ3ZDTlllbg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "크리스마스 OTT 신작 라인업",
-     "source": "톱스타뉴스",
-     "published_at": "2026-12-24T08:10:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jMGhRYUVaRXpWSzBPeGRDY0xtLWdZY2ZPek1XRkNVUFNVS09XWl9kYmdMOWx6eGVWT1FJeU9PbkdqUkt3V1JJWEFQNldDdnlkcjE5bVlST0xkaUlOZDlWZEpBRjd1bmNuUDVCQzZHUjRGQQ?oc=5",
      "provider": "google_news"
     }
    ],
@@ -1155,5 +1077,5 @@
   "news_count": 99,
   "at": "2026-12-23T23:55:26+09:00"
  },
- "daily_runs": 46
+ "daily_runs": 47
 }
