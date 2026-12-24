@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-24",
- "updated_at": "2026-12-24T18:55:22+09:00",
- "updated_at_unix": 1798106122,
+ "updated_at": "2026-12-24T19:10:26+09:00",
+ "updated_at_unix": 1798107026,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 502,
+   "total": 583,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,20 +33,114 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-24T18:55:22+09:00"
+  "fetched_at": "2026-12-24T19:10:26+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "나솔",
+   "keyword": "시위",
    "prev_rank": null,
    "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 89,
+   "news_count": 100,
+   "news_new_1h": 8,
+   "news_provider": "Google News",
+   "summary": "\"서강대교 고공시위 50대 구속…\"도주·증거인멸 우려\"\" — SBS 뉴스 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "광화문 시위",
+    "대학생 시위",
+    "탄핵시위",
+    "시위 뜻",
+    "신촌 시위",
+    "프랑스 시위",
+    "서강대교 시위",
+    "파리 시위"
+   ],
+   "related_topics": [
+    {
+     "label": "서강대교",
+     "from": "news"
+    },
+    {
+     "label": "1인",
+     "from": "news"
+    },
+    {
+     "label": "50대",
+     "from": "news"
+    },
+    {
+     "label": "이전",
+     "from": "news"
+    },
+    {
+     "label": "시위 영어로",
+     "from": "suggest"
+    },
+    {
+     "label": "시위 이유",
+     "from": "suggest"
+    },
+    {
+     "label": "시위 하는 이유",
+     "from": "suggest"
+    },
+    {
+     "label": "시위 행진",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "서강대교 고공시위 50대 구속…\"도주·증거인멸 우려\"",
+     "source": "SBS 뉴스",
+     "published_at": "2026-12-24T18:51:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1WUN0a2hZeDBTeU1xX3VpUmZ6N3hVU3hiVU43cEtBNXhjMFhVLXo2T1BvT3NtNWNCNHFXMnlBMWdkVm5QT3REaTVOdTNVb0MxdFdUX2dpU1dqSzdjVllvUFRWOWRTM01EVXc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "박완수 경남지사, 청와대 앞 1인 시위 … \"경남 홀대한 공공기관 이전, 수용 못 해\"",
+     "source": "아시아경제",
+     "published_at": "2026-12-24T18:50:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LZGhmcjQ0aHBYQndndTk5ZlAzVThOLTA0MWM3V0lDRmdJeEJMcUgxLXRod1pteS1UZmNqVExFelFQM1hvMk5nblJONXRISGhpYWl0TENNb1p6MF8ySThncA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“국민명령서 발표” 서강대교 고공 시위 50대 男 구속",
+     "source": "서울신문",
+     "published_at": "2026-12-24T18:49:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0teFhUeHYzQXV2VlFEWTNXaktWd1g1VnpfTGs5NDhvY0pmNlBRc1o4RmdPUVlKem5kYTd1X3Nhb2xsbk9pSlJ6ZHB3RHNtelVCaWRrOW04YTN5NXZZb1FVTk00dHNLcjVPQjlPbDYtMA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'서강대교 고공시위' 50대 구속…\"도주·증거인멸 우려\"",
+     "source": "아시아경제",
+     "published_at": "2026-12-24T18:48:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nWFRCVGloWmd4czRBS2l1anhMRzlIYWRQWUVDS0pFZmtEcXAzTmRYb2N5TkVPNDJZcHhZdXU0a0Z4Njh5dXhvNHV2aWhCajJ0UHphOEFuQy1xOFBScDQxdQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[속보] '서강대교 고공시위' 50대 남성 구속…도주·증거인멸 우려",
+     "source": "이데일리",
+     "published_at": "2026-12-24T18:36:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa2JOZzRXcnZjV3ZibEtzTjk5alFhZlVhOTEtNWtDR2hRdS1RZ3N3cUg2WHE2NzdTYXpSYS1vcnJGMUhScmRvVTBYblVPbGUzVkJ3OEdnNk9IQ2V1blVGS3RLQUdESEJPX3JWVWZzTXhEUzdZS18xZzJpYTd4QTNfVw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-24T18:00:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "나솔",
+   "prev_rank": 1,
+   "rank_change": "▼1",
    "traffic": "2000+",
-   "heat_score": 94,
-   "news_count": 76,
+   "heat_score": 91,
+   "news_count": 78,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"한의사 ‘나솔’ 34기 영자, 악플 세례에 “맷집 생겨, 참신한 욕 아니면 괜…\" — 뉴스엔 등 76건이 함께 보도됐어요.",
+   "summary": "\"한의사 ‘나솔’ 34기 영자, 악플 세례에 “맷집 생겨, 참신한 욕 아니면 괜…\" — 뉴스엔 등 78건이 함께 보도됐어요.",
    "related_naver": [
     "나솔사계",
     "나솔갤",
@@ -87,7 +181,7 @@
      "from": "suggest"
     },
     {
-     "label": "나솔 35 기 영자",
+     "label": "나솔 32 기",
      "from": "suggest"
     }
    ],
@@ -131,16 +225,16 @@
    "pub_at": "2026-12-24T17:50:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "고경표",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 78,
-   "news_count": 55,
-   "news_new_1h": 4,
+   "heat_score": 75,
+   "news_count": 57,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"고경표, 음주운전하다 청소차 들이받았지만 법정 안 서고 벌금형\" — 뉴스엔 등 55건이 함께 보도됐어요.",
+   "summary": "\"고경표, 음주운전하다 청소차 들이받았지만 법정 안 서고 벌금형\" — 뉴스엔 등 57건이 함께 보도됐어요.",
    "related_naver": [
     "고경표 실종",
     "대탈출 고경표",
@@ -169,19 +263,19 @@
      "from": "news"
     },
     {
-     "label": "고경표 대탈출",
-     "from": "suggest"
-    },
-    {
      "label": "고경표 음주운전",
      "from": "suggest"
     },
     {
-     "label": "고경표 대 탈출 7 화",
+     "label": "고경표 논란",
      "from": "suggest"
     },
     {
-     "label": "고경표 대 탈출 하차",
+     "label": "고경표 결혼",
+     "from": "suggest"
+    },
+    {
+     "label": "고경표 실종",
      "from": "suggest"
     }
    ],
@@ -225,12 +319,12 @@
    "pub_at": "2026-12-24T17:50:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "kf-21 보라매",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "200+",
-   "heat_score": 64,
+   "prev_rank": 3,
+   "rank_change": "▼1",
+   "traffic": "500+",
+   "heat_score": 65,
    "news_count": 9,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -314,16 +408,16 @@
    "pub_at": "2026-12-24T17:50:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "경찰",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 4,
+   "rank_change": "▼1",
    "traffic": "5000+",
-   "heat_score": 91,
+   "heat_score": 88,
    "news_count": 100,
-   "news_new_1h": 6,
+   "news_new_1h": 4,
    "news_provider": "Google News",
-   "summary": "\"故 조석래 효성 명예회장 살해 의혹…경찰, 서울대병원 압수수색\" — 한국경제 등 100건이 함께 보도됐어요.",
+   "summary": "\"[단독] 30대 남성, 세종시에서 지인에 칼부림 후 도주…경찰 추적\" — 연합뉴스TV 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "경찰 계급",
     "경찰민원24",
@@ -370,6 +464,20 @@
    ],
    "articles": [
     {
+     "title": "[단독] 30대 남성, 세종시에서 지인에 칼부림 후 도주…경찰 추적",
+     "source": "연합뉴스TV",
+     "published_at": "2026-12-24T19:04:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mQmtXQk1uY3dpSC1FaEc1M3BlU0JzOFBiUzBZbWhLUk1yZ0VUdjBSYjRNMkdvT1ZjZmtCaXVRVDZPZ1I1Z3RhSzZIWHN3STRhckc5amVCWENCcWVwTjJRY3p4Y2NXN2s?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "싱가포르 버스기사, 2시간여 광란의 질주 끝 경찰에 사살…20여 명 다쳐",
+     "source": "KBS 뉴스",
+     "published_at": "2026-12-24T18:52:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5WWJ5RmJOMHhfNUxxNXlPTkFZMncwMkpnejItaEFRdWdfUDN6Zjg0aWhtZ1g5OVlpd1lITm40UGFKYmtLTjJQTk1aOFVLZUF4TGRhcFZPR3dCY2c?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "故 조석래 효성 명예회장 살해 의혹…경찰, 서울대병원 압수수색",
      "source": "한국경제",
      "published_at": "2026-12-24T18:38:43+09:00",
@@ -389,35 +497,21 @@
      "published_at": "2026-12-24T18:03:31+09:00",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wRFRZRXRPcm5WTlpmVjF4eHdXYjhEZk9HaDlSeUVyYUpSN2tZRHFPaWNMcHpGUWZWM2hWZTgzY0EyeGpmcnN1VllhOXc5WTF6V0htTzZVb1NUV0JWbFJoN2ZiNk1TZFFRQ05ycHl3?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "피해자에 이어폰 건넨 좋은 경찰, 피의자와 ‘단톡방’ 만든 나쁜 경찰",
-     "source": "시사저널",
-     "published_at": "2026-12-24T18:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1EVE50aDJTOEM2aEx2ZWNpeWJBcTI5WTlLd2M4aXptV1g5X2lESzZXNFd4ZVhEcXRSSjNfTDEzOURTU0NHOE43cmthamltSE5UTE5IWWUzQUJ6VFZQcmx6d0Z5YU1zQW1xNk1SX1pEd9IBc0FVX3lxTE9ZaFlURFc2V0EzeHdHalB5SElCamUtdHVJRXdfZWczRVB6cHg5V1VjLWFVaW43aGlfRkFvLWlQeEtKTUVJSExKTW9hQnNXRnVQUlNTNjRqQ2JaSlE5Yy1idi1oSXdDcS1uc1B5czFuWUs1aFU?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "숙환 별세 아니었나···경찰, ‘고 조석래 효성 명예회장 살인 혐의’ 서울대병원 의료진 압수수색",
-     "source": "경향신문",
-     "published_at": "2026-12-24T17:59:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UZEoxZG5GaWhaLUJXdDhtazlaMDM4MnBYTEtnX0Y3ZDkzd0d2WkdXOWpXM0V1OUdRVHVLY2ZHZXNfNGtRNjNnQkNYRTVRUjUtREFoeDFCeTU1UdIBX0FVX3lxTE5JSjFWcHJlMEpteXpfNFF1cWFjV3lHd3NBWGxPQUs3emJ6ZTVfMk1pQ1J3QVdvVU5OQ1FkaHlpaEdBanN4bTR1aThHclNhajFzLXcwS3pfdUxjcTVyYmJv?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T17:40:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "가비",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 5,
+   "rank_change": "▼1",
    "traffic": "2000+",
-   "heat_score": 79,
-   "news_count": 50,
-   "news_new_1h": 25,
+   "heat_score": 77,
+   "news_count": 55,
+   "news_new_1h": 21,
    "news_provider": "Google News",
-   "summary": "\"“마초 안 만나” 가비, 이상형 고백할 때도 열애 중…예비아빠는 ‘3세 연하’…\" — 스포츠서울 등 50건이 함께 보도됐어요.",
+   "summary": "\"댄서 가비, 3세 연하 가수와 결혼…임신까지 겹경사\" — 한국경제 등 55건이 함께 보도됐어요.",
    "related_naver": [
     "가비 나무위키",
     "가비 축구선수",
@@ -434,11 +528,11 @@
      "from": "news"
     },
     {
-     "label": "연하",
+     "label": "임신",
      "from": "news"
     },
     {
-     "label": "임신",
+     "label": "연하",
      "from": "news"
     },
     {
@@ -464,54 +558,54 @@
    ],
    "articles": [
     {
-     "title": "“마초 안 만나” 가비, 이상형 고백할 때도 열애 중…예비아빠는 ‘3세 연하’ 로브",
-     "source": "스포츠서울",
-     "published_at": "2026-12-24T18:48:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rRE83UGFLX3lBZ0hjQkFkZmduX1Q5MzRpN1hrYXl4SmVsZEl1VlllYmZxT2tQcl9fQm93bGN6ZDE4NS1XRTh2RGdCTHZSSjdpLUxzeW4zc3c?oc=5",
+     "title": "댄서 가비, 3세 연하 가수와 결혼…임신까지 겹경사",
+     "source": "한국경제",
+     "published_at": "2026-12-24T19:00:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rU2F5VEZTdEtpMzJfV3NfeFhuaVpJbWFuUHZHbU5SeGtMZkg0bWhkdUVhZ0FLaEVxdFFVSzN3Nmt5YWtPYWpBUTQyX1VxeFBHRHlPSnVmTHVSUQ?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "`임신` 가비, ♥예비신랑 뮤비 출연했었다…`3세 연하` 로브 누구? [MD이슈]",
-     "source": "마이데일리",
-     "published_at": "2026-12-24T18:47:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91bEY0OVRmOHU2MHlOZF82MHlyLXJMUDlGOGRtTVZZZzVPVlZqNi1VZlJZRVBjOUpYU05zbTJCWnprWkJyM0dLN0ZDNkRnU0FEQlBFcUxiX3JDVjNfOXdPTENKX3RWZw?oc=5",
+     "title": "'로브♥' 가비, 혼전임신·결혼 발표에 심경 고백 \"안 좋은 말은 아껴주시길\" [전문]",
+     "source": "스타뉴스",
+     "published_at": "2026-12-24T18:58:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pT2tKbE9JUHJUMTAwS1NkOWpOU1BDaGdRUkxGMEtxcmJ6dkNRVWk5cmxyNi14TFNPaXpfVi1rbFlOd3pqZjkzY0ZNUTNjd3ZCN3hmOTZrZDl4alhYcWg2MTVNSi03bTdFcjlpcXBkT2lpM0E?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "가비 “결혼 이야기하던 중 아이 찾아와”…내년 5월 출산",
-     "source": "재경일보",
-     "published_at": "2026-12-24T18:44:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9sMnQ0dV96NjNpd3VsdmdaR1NrbGVmZk9CUGh2cWw5UEtEZUVfS2IzUlV6andmZ3gwWUhNTm5qYXcyOElpWm04SzB2Yw?oc=5",
+     "title": "댄서 가비, 결혼·임신 깜짝 발표…\"그 어느 때보다 행복해\"",
+     "source": "더팩트",
+     "published_at": "2026-12-24T18:56:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsdkZpa0F5QmVSaWhtdEFLWl9YRFpJMGktanlqY3pCanNNTE1RMG02ajUzU2t4a2xjZ216QUdsVWEybW5DbHRyMGNraGZONk9sbWFWeUo0MnZaV05q0gFXQVVfeXFMTjdsM2tHczNJaTIySTYxOHdZa3hzWkpXVTBsTVdYbXluVHpDSXhvM2Q5dGJkdE1jSHI2V1hMOGVCVTBKUTlHcUFld2NIcS1mU05mY0dtSFlB?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "[전문] 가비, 혼전임신·결혼 발표 후 간곡한 부탁…\"♥예비 남편·아이에게 안 좋은 말 아껴주시길\"",
-     "source": "www.xportsnews.com",
-     "published_at": "2026-12-24T18:41:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aZXpfR1RMM1VhYUM5QnJ6U2Z4TkNlZXZDUk5la3dlTmM5UFpyRTExTWpWRktxNFM0MjR1d21adjNBVDk3a01RR1J1bHZMTFhfZ3FLVQ?oc=5",
+     "title": "댄서 가비, 임신과 결혼 발표…“예비신랑과 2년 만나” [자막뉴스]",
+     "source": "채널A",
+     "published_at": "2026-12-24T18:54:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50emN4Z3I4VHR1ZDRMbkVVTzljTTJ4VGJFTEo5N2FCNEdNVDZ0ZnJsZGtUSnlnV0MwMU1GR19acWtOMS1HWm04aVFGMjlrYnZWMnhURjFfQ1hzZ0RYemfSAWNBVV95cUxOdk40eVVFbDIza2g0Ym5XaW8yZzVCaTkzS1ZrUXlpUEVNazM4dXdBbDROWlpGVktqekowdzNUdHRQeXpTSG8xQ1BXR1M2UEFrS1RBTDJMekx4elZFYlNvNXNvSFU?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "‘결혼→임신 겹경사’ 가비, 예비 신랑 로브 얼굴 공개‥댄서들은 “난 이제 죽어도 돼” 눈물 파티",
-     "source": "뉴스엔",
-     "published_at": "2026-12-24T18:33:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1wSjlOSjFCZUdRTEd6YnczcVdyWjk2WGp6S2pDbXViUE9rYmktR2RVdFd5Q3hsRkZhemVUVWlYQTlEb0NpRHl5MGFyLTFQQmZsV1pKMU9yZ0t0ekkweks0bFV6dm9Mdkd4ZmVULTg1eWllQnVjX2s1c2NTQQ?oc=5",
+     "title": "허경환 이어 가비까지 혼전임신·결혼 겹경사..크리스마스 선물이네! [Oh!쎈 이슈]",
+     "source": "OSEN",
+     "published_at": "2026-12-24T18:54:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTWUROSkwtY3pCQWlOWkV1anB6Ym5HVksxMktrTlVqZ21kQ0hEU21Oc2xWT0hTWEJTdWtVTmhZd19jSld2cFpYQ2xZUWJWV2VZcy0tOQ?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T17:40:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "당진시",
-   "prev_rank": 1,
-   "rank_change": "▼5",
+   "prev_rank": 6,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 67,
+   "heat_score": 64,
    "news_count": 100,
    "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"당진시, 지방보조금 전용계좌 금융기관 신협·수협으로 확대\" — 웹이코노미 등 100건이 함께 보도됐어요.",
+   "summary": "\"물텀벙아구찜 당진점, 지역 청소년에 크리스마스 온정 전달\" — 중도일보 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "당진시청",
     "당진시 인구",
@@ -558,6 +652,13 @@
    ],
    "articles": [
     {
+     "title": "물텀벙아구찜 당진점, 지역 청소년에 크리스마스 온정 전달",
+     "source": "중도일보",
+     "published_at": "2026-12-24T19:04:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhVnREOUVZb1JMUU5tY0RSbHBtTUtFMmZoU2Q5a2RxUzBNRTRfRDZLU1JPaVk3X0d0d2VKWmd3NmRTRzNCUWxvZW5tMXZ0a0ZTQzRnNXVwdVRkN19CUE9GbWl3VTA?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "당진시, 지방보조금 전용계좌 금융기관 신협·수협으로 확대",
      "source": "웹이코노미",
      "published_at": "2026-12-24T18:44:32+09:00",
@@ -568,7 +669,7 @@
      "title": "당진시의회, 제132회 제2차 정례회 마무리",
      "source": "중도일보",
      "published_at": "2026-12-24T18:34:37+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FQ09QOUh0SC1iQTZpVHhObllPSzVmY09QcFJjajR0aElES3JaeEtid3BwaXR6ZGNoaERoWmdTN1A3bkNhUjZoa0kwa0FaZHByamRGa2dzc0QyV28wWnRRY0FnTjY?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Vbm1KRThQSDlZVWU5ZHJyVTcybWxDYkJ3RmJKUmhPd016QXBTR20yOHJmQXJZVkZDYm12RVRYUVVwTkFlNkNvV0xjallYOHZPb3lSaTF2bm1WQnlrZ0dhajRmT1FzS3piU0FRMg?oc=5",
      "provider": "google_news"
     },
     {
@@ -584,28 +685,21 @@
      "published_at": "2026-12-24T17:48:30+09:00",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13SWFzSUhpSFpyaFNfUk91YlpoYjFxSi14Y3lyZ1pRSHIwb3p3UEV1akV4ekRlQnpwUlpHaFlTRGl1NTlHSTkwODFiRFg5VzN2clJlcXpmaHMyVTJYdUhtSkNVUU5fdmF3TV9QSHYxUl8?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "당진시, 캄보디아와 계절근로자 도입 협력 강화",
-     "source": "충청일보",
-     "published_at": "2026-12-24T17:48:30+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kT1g5SUJFdXk2Mml1RUI4ZHI4RWotYXN3UWdUcW9qZkFXYUpMcjJmcDBKSlpIN0xsSmxBdzc2US1jMTB2WUs3RzgtY2R5MTU5QlF4NWdTcDdzaGgzRkJtR3dmWVpOSkFPTGFBMG1pZEU?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T17:20:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "고등법원 판사",
-   "prev_rank": 2,
-   "rank_change": "▼5",
+   "prev_rank": 7,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 63,
-   "news_count": 54,
+   "heat_score": 60,
+   "news_count": 55,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"[천지일보 이슈종합] 헌재 첫 재판소원 인용·2차 지방이전 반발·고법판사 잇단…\" — 천지일보 등 54건이 함께 보도됐어요.",
+   "summary": "\"[천지일보 이슈종합] 헌재 첫 재판소원 인용·2차 지방이전 반발·고법판사 잇단…\" — 천지일보 등 55건이 함께 보도됐어요.",
    "related_naver": [
     "고등법원 판사수",
     "고등법원 판사 몇명",
@@ -687,12 +781,12 @@
    "pub_at": "2026-12-24T17:10:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "대한민국의 전시작전권 전환",
-   "prev_rank": 3,
-   "rank_change": "▼5",
+   "prev_rank": 8,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 47,
+   "heat_score": 44,
    "news_count": 6,
    "news_new_1h": 1,
    "news_provider": "Google News",
@@ -748,16 +842,16 @@
    "pub_at": "2026-12-24T17:00:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "옌스 카스트로프",
-   "prev_rank": 4,
-   "rank_change": "▼5",
+   "prev_rank": 9,
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 56,
-   "news_count": 25,
+   "heat_score": 53,
+   "news_count": 23,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"김민재는 합격점, 황희찬은 막판 반등…엇갈린 한국 분데스리거 전반기\" — 뉴스1 등 25건이 함께 보도됐어요.",
+   "summary": "\"김민재는 합격점, 황희찬은 막판 반등…엇갈린 한국 분데스리거 전반기\" — 뉴스1 등 23건이 함께 보도됐어요.",
    "related_naver": [
     "옌스 카스트로프 최고속도",
     "옌스카스트로프 국가"
@@ -826,104 +920,10 @@
      "provider": "google_news"
     },
     {
-     "title": "독일 축구 역사상 초유의 불명예 막았다! '황소' 황희찬 완벽 부활+올 시즌 샬케 홈 첫 골의 주인공 등극→공식 MOM까지...2경기 연속골 폭발, 옌스와 코리안 더비서도 방긋",
-     "source": "SPOTV NEWS",
-     "published_at": "2026-12-21T10:45:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTM2d2Y2xVWEl6dzBsZW1OUmptUlJUaVhxVDlnOExJYnFRdHo0alVBMjhfVUlvZ1B2NU1oOFlYTmhJMVluOUNKeFZrdllJM1g4RDBWMldOUkE0WVladkhSSjA1Qkh6eFBpRFk0NzJVaGw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-24T16:50:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "divorce",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "100+",
-   "heat_score": 46,
-   "news_count": 27,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"‘11 years into living apart without divorce…\" — 스포츠경향 등 27건이 함께 보도됐어요.",
-   "related_naver": [
-    "divorce 뜻",
-    "divorced",
-    "divorced 뜻",
-    "divorce 발음",
-    "divorced from",
-    "divorced dad",
-    "divorced 국적",
-    "divorced couple"
-   ],
-   "related_topics": [
-    {
-     "label": "Ailee",
-     "from": "news"
-    },
-    {
-     "label": "이혼",
-     "from": "news"
-    },
-    {
-     "label": "Choi",
-     "from": "news"
-    },
-    {
-     "label": "Si",
-     "from": "news"
-    },
-    {
-     "label": "divorce 뜻",
-     "from": "suggest"
-    },
-    {
-     "label": "divorced",
-     "from": "suggest"
-    },
-    {
-     "label": "divorced 뜻",
-     "from": "suggest"
-    },
-    {
-     "label": "divorce 발음",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "‘11 years into living apart without divorce’ Baek Il-seob weighs selling both homes: “I feel lonely… I want to live with fewer burdens”",
-     "source": "스포츠경향",
-     "published_at": "2026-12-24T17:07:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9aVWwzTl92RUQwdm5oN3Y3Q0poZ25QanlqVWFWTDZwSjZEeDVaM0JVbFJoTzNYbktMdHEzcTd5UEtCWkc2VU5mSi04ak5tWlN1cmJ5Q1FLUDExUlprcmdzN3V3?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "최태원-노소영 재산분할 9440억 원 확정, 비자금 빼고도 ‘3분의 1 인정’ 이유",
-     "source": "비즈한국",
-     "published_at": "2026-12-24T13:59:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNGlDQlZHRHJsMm11bXBIOTNOLUR6NzVPeW1vVERLTUxuYzlzbS1yQTdkV3NXSjRmZ1IwdHVKelZxcEdTLWN0WjRxUFZ4eGEwbW5tVk1BQXI5RGtMWGxPWXB0Ul83OXJ5aUNRWVdqYWUwZHpkNmlxNk5iQy1BWHREZ0xiNE9KNzFY?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "대법, ‘세기의 이혼, 최태원은 노소영에 9,440억 원 지급‘ 최종 명령",
-     "source": "뉴스타운",
-     "published_at": "2026-12-24T12:11:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1yMmVRWlU3cTVuS0tVbU5IT3o4S3ZURnRIaE5USGVkS21IOHBMZldtX0ptdHVKaXdMMFdMdnlyajlMckRMRGx3LVRfSWdwdlc1NE5QUHphSkt1V2hZZlJJeGkwd1R6WFI4MndXSVZR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘Divorced from Choi Si-hun’ Ailee staying out of sight?…“I have been at home for 20 days”",
-     "source": "스포츠경향",
-     "published_at": "2026-12-24T11:11:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16X1p3T0xQdXJQWEJlTnEtMG1zWkJFVDQyeXNnckZHWm9FRDl6RnJoaEVIdjJxWUtMWnBXbVp2TlRUY1Azc2VBNURsWDJKVElhQlNqWlU3UWszSG43aWYxeHNB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'세기의 이혼' 최태원, 노소영에 9440억원 지급..9년 만에 종결",
-     "source": "브레이크뉴스",
-     "published_at": "2026-12-24T10:56:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAzYjBwNEExQ2cyLXF1ZDExSlpPY2J1dERNWTlGWWZBN3lVTWtmQnJvNXZsOGh3ZmZxdGFia3EydVZZTjdSX0s5Mw?oc=5",
+     "title": "'경기력'으로 말 많았는데… 연속 골·MOM 휩쓸며 신들린 실력 보여준 한국 선수",
+     "source": "위키트리",
+     "published_at": "2026-12-21T10:18:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yZ0tNZk9wUXRteERyUnpWN1hQNGo1aC00YklTbG1FSTZMX0JxdjdrM05yTmEzaDBnNzBDQlFOck51eVlpMlBEOEFsejJGZk1wRDNqTk1B?oc=5",
      "provider": "google_news"
     }
    ],
