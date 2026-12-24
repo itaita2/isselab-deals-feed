@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-25",
- "updated_at": "2026-12-25T01:40:24+09:00",
- "updated_at_unix": 1798130424,
+ "updated_at": "2026-12-25T01:55:22+09:00",
+ "updated_at_unix": 1798131322,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 9,
+   "ok": 8,
    "total": 10
   },
   "google_suggest": {
@@ -22,27 +22,206 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 10,
-   "total": 547,
+   "ok": 9,
+   "total": 577,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": null
+   "ok": 1,
+   "total": 11,
+   "http": 200
   },
   "news_provider_last": "google_news",
-  "news_provider": "Google News",
-  "fetched_at": "2026-12-25T01:40:24+09:00"
+  "news_provider": "Bing News · Google News",
+  "fetched_at": "2026-12-25T01:55:22+09:00"
  },
  "realtime": [
   {
    "rank": 1,
+   "keyword": "fc온라인",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 77,
+   "news_count": 39,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"FC온라인, 서비스 종료 우려에 운영진까지 나섰으나... 차가운 시선은 계속\" — 금강일보 등 39건이 함께 보도됐어요.",
+   "related_naver": [
+    "fc온라인 섭종",
+    "fc온라인 인벤",
+    "fc온라인 홈페이지",
+    "fc온라인 펨코",
+    "fc온라인 스쿼드",
+    "fc온라인 갤러리",
+    "펨코 fc온라인",
+    "fc온라인2"
+   ],
+   "related_topics": [
+    {
+     "label": "넥슨",
+     "from": "news"
+    },
+    {
+     "label": "FC",
+     "from": "news"
+    },
+    {
+     "label": "연장",
+     "from": "news"
+    },
+    {
+     "label": "파트너십",
+     "from": "news"
+    },
+    {
+     "label": "fc온라인 인벤",
+     "from": "suggest"
+    },
+    {
+     "label": "fc온라인 이벤트",
+     "from": "suggest"
+    },
+    {
+     "label": "fc온라인 스쿼드메이커",
+     "from": "suggest"
+    },
+    {
+     "label": "fc온라인 갤러리",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "FC온라인, 서비스 종료 우려에 운영진까지 나섰으나... 차가운 시선은 계속",
+     "source": "금강일보",
+     "published_at": "2026-12-24T18:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43U3ZWZVQ3dmhvUFJWX3MwcjR0VGY0OGdYRHMyTV9ucnlDZEVfUDlBRk5DOGUzQ3ZlRW1tQ080NzloS3h0cHJOWk1fYW5yRUNqZVVYWUdiS3VkQWFTeldYT0szaS1GZG51?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "기반 탄탄해진 넥슨, 2027년 '할 게임' 더 늘린다",
+     "source": "게임플",
+     "published_at": "2026-12-24T16:16:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sajc5NWF6bHRsNWNOUllQYWdpOUpyX2hicE9CZ0g2RnJBMDlqWGJmMks2WDJtV0pzbGpxdktQYlJwbHhycllGX2tjQXozX1FhX1UtTjJhOWNqTlhLMDZJVlh2YURfcHBKcXR6Zw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "올해 크리스마스 PC방 HOT 게임은? ‘FC 온라인’ 3년 만에 2위 노린다",
+     "source": "아이러브PC방",
+     "published_at": "2026-12-24T15:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82STBHTGxDUTRmUENXdkFxRi1vVHRsTWhWVm5XWVBvTmNva1BEXzh6ci0yUjVCYTdxMEk5UEViS1BEZS1CdEcyNDFHVXNOLTFFS1BCSWhZQWt4aDF6MFMtSFdnc2Z3eWhvYk5FcFBKQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "크리스마스 황금연휴, ‘FC 온라인’ 버닝 필두로 PC방 집객 기대감↑",
+     "source": "아이러브PC방",
+     "published_at": "2026-12-23T16:10:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qcjZEc2RaZXp0OFBKbnUzMnJ6c3VRZWRLZ2huczJCbTN5eXhSVnFhVjdBWHlRdDhMS1NMRWFIeGlWMGttV3hiS0NwSU01TXhET1llQVZHcXE3SGVvamh4SVhBZ0JYUnRpdnhfV2Qyaw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[단독]넥슨-EA, 'FC온라인' 배급계약 2028년 연말까지 연장...10년간 서비스 협업",
+     "source": "MTN 머니투데이방송",
+     "published_at": "2026-12-23T16:04:54+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5USl9jYjg3VlVmSkE5bkw2M193Unh0T2VFUmI4VkdkMVFWNnkyR0JVQndZVUhLVlhmbWhZUHFYMXBpVUZ2R3VCNXp1a2wzZl9Sd3I3RmFqMjdCVmdsSVFn?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-25T00:50:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "india national cricket team vs sri lanka national cricket team",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 70,
+   "news_count": 11,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"IND vs SL 2nd T20I: Ishan Kishan Smashes 82…\" — theopenpress 등 11건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "Live",
+     "from": "news"
+    },
+    {
+     "label": "2nd",
+     "from": "news"
+    },
+    {
+     "label": "T20I",
+     "from": "news"
+    },
+    {
+     "label": "SL",
+     "from": "news"
+    },
+    {
+     "label": "india national cricket team vs sri lanka national cricket team match scorecard",
+     "from": "suggest"
+    },
+    {
+     "label": "india national cricket team vs sri lanka national cricket team stats",
+     "from": "suggest"
+    },
+    {
+     "label": "india national cricket team vs sri lanka national cricket team timeline",
+     "from": "suggest"
+    },
+    {
+     "label": "india national cricket team vs sri lanka national cricket team matches",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "IND vs SL 2nd T20I: Ishan Kishan Smashes 82, India Set 192-Run Target for Sri Lanka in Cuttack",
+     "source": "theopenpress",
+     "published_at": "2026-12-24T17:32:00+09:00",
+     "url": "https://theopenpress.in/article/ind-vs-sl-2nd-t20i-live-score-ishan-kishan-82-runs",
+     "provider": "bing_news"
+    },
+    {
+     "title": "India vs Sri Lanka Live Score, 2nd T20I: Sri Lanka loses four wickets in PowerPlay while chasing 192",
+     "source": "Sportstar",
+     "published_at": "2026-12-24T17:22:00+09:00",
+     "url": "https://sportstar.thehindu.com/cricket/india-vs-sri-lanka-live-score-2nd-t20i-ind-sl-updates-highlights/article71852948.ece",
+     "provider": "bing_news"
+    },
+    {
+     "title": "India vs Sri Lanka Live Score",
+     "source": "India Today",
+     "published_at": "2026-12-24T17:20:00+09:00",
+     "url": "https://www.indiatoday.in/live-score/cricket/ind-sl-live-cricket-scorecard-270285",
+     "provider": "bing_news"
+    },
+    {
+     "title": "India vs Sri Lanka 2nd T20I: SL win toss, opt to bowl",
+     "source": "The Hindu",
+     "published_at": "2026-12-24T16:26:00+09:00",
+     "url": "https://www.thehindu.com/sport/cricket/india-sri-lanka-second-mens-t20i-cuttack-december-24-2026/article71853807.ece",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Who Is Vijayakanth Viyaskanth, Tamil Hindu Cricketer, From Jaffna Playing For Sri Lanka",
+     "source": "Free Press Journal",
+     "published_at": "2026-12-24T16:15:00+09:00",
+     "url": "https://www.freepressjournal.in/sports/who-is-vijayakanth-viyaskanth-tamil-hindu-cricketer-from-jaffna-playing-for-sri-lanka",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-25T00:30:00+09:00"
+  },
+  {
+   "rank": 3,
    "keyword": "천천히 강렬하게 파트3",
    "prev_rank": 1,
-   "rank_change": "-",
+   "rank_change": "▼2",
    "traffic": "100+",
-   "heat_score": 80,
+   "heat_score": 74,
    "news_count": 100,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -115,16 +294,16 @@
    "pub_at": "2026-12-24T23:50:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 4,
    "keyword": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
    "prev_rank": 2,
-   "rank_change": "-",
+   "rank_change": "▼2",
    "traffic": "500+",
-   "heat_score": 81,
-   "news_count": 61,
+   "heat_score": 75,
+   "news_count": 60,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"성시경 신곡 ‘사랑이 눈에 보이는 것보다 가까이 있음’ 공개\" — 재경일보 등 61건이 함께 보도됐어요.",
+   "summary": "\"성시경 신곡 ‘사랑이 눈에 보이는 것보다 가까이 있음’ 공개\" — 재경일보 등 60건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -162,8 +341,8 @@
     {
      "title": "'성발라' 성시경 감성 발라드 신곡, 크리스마스이브에 나온다…제목은?",
      "source": "노컷뉴스",
-     "published_at": "2026-12-24T16:12:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kZC1KYzN0YUZpVXl0STJkM0Y3WFZ3cTk5c01mMzFCUG5aSkVYRnlxenA1NDBON2xLV0d6OFh5bUlTamNKR3N0dExPc1RNb3lsYlE?oc=5",
+     "published_at": "2026-12-24T16:12:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qeHlFWjBTVHB0dGxibXRKdkNIdUJVRW1XM2puWVRwNmhWejkzTzlySFFDZlJfNDBIdTktUHZGUUdiTm5MOEV4ZjBsSTZSU0RveVlEVQ?oc=5",
      "provider": "google_news"
     },
     {
@@ -184,12 +363,12 @@
    "pub_at": "2026-12-24T23:40:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 5,
    "keyword": "에어버스 a321neo",
    "prev_rank": 3,
-   "rank_change": "-",
+   "rank_change": "▼2",
    "traffic": "100+",
-   "heat_score": 65,
+   "heat_score": 59,
    "news_count": 25,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -269,19 +448,19 @@
      "title": "대한항공, 인천~히로시마 신규 취항...주 7회 매일 난다",
      "source": "서울경제",
      "published_at": "2026-12-23T17:01:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03SWwzZWNtOHBtU2NPWTJLTFNleHRaeWxzRS1naGJLWDlaRDdPS3hrT05VN0x2N2ktT3c1Y3h6bWhkNHFIX2xMaVE4d1RYOUNPMlHSAVNBVV95cUxQa3NYbDJCTmFpdEtnUGxOR3puU21hNkk0QmNvYmxJWUUyTXBPV01wYUQ2ZThXV05wdVZMQ1F3eWFiTlE1UDF1amV4RTVxbUM0UEdHRQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBrc1hsMkJOYWl0S2dQbE5Hem5TbWE2STRCY29ibElZRTJNcE9XTXBhRDZlOFdXTnB1VkxDUXd5YWJOUTVQMXVqZXhFNXFtQzRQR0dF0gFTQVVfeXFMUGtzWGwyQk5haXRLZ1BsTkd6blNtYTZJNEJjb2JsSVlFMk1wT1dNcGFENmU4V1dOcHVWTENRd3lhYk5RNVAxdWpleEU1cW1DNFBHR0U?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T23:40:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 6,
    "keyword": "소방",
    "prev_rank": 4,
-   "rank_change": "-",
+   "rank_change": "▼2",
    "traffic": "100+",
-   "heat_score": 71,
+   "heat_score": 65,
    "news_count": 100,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -306,11 +485,11 @@
      "from": "news"
     },
     {
-     "label": "연말연시",
+     "label": "성탄절",
      "from": "news"
     },
     {
-     "label": "성탄절",
+     "label": "연말연시",
      "from": "news"
     },
     {
@@ -370,16 +549,16 @@
    "pub_at": "2026-12-24T23:30:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 7,
    "keyword": "서장훈",
    "prev_rank": 5,
-   "rank_change": "-",
+   "rank_change": "▼2",
    "traffic": "2000+",
-   "heat_score": 79,
-   "news_count": 71,
-   "news_new_1h": 0,
+   "heat_score": 73,
+   "news_count": 72,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"서장훈, 임신 중 외도한 남편에 분노…산후조리 중인 아내에 외도 상대 보고 싶…\" — MHN스포츠 등 71건이 함께 보도됐어요.",
+   "summary": "\"‘이혼숙려캠프’ 서장훈…출산 당일 외도 남편에 일침\" — 재경일보 등 72건이 함께 보도됐어요.",
    "related_naver": [
     "서장훈 와이프",
     "서장훈 나무위키",
@@ -426,6 +605,13 @@
    ],
    "articles": [
     {
+     "title": "‘이혼숙려캠프’ 서장훈…출산 당일 외도 남편에 일침",
+     "source": "재경일보",
+     "published_at": "2026-12-25T01:51:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1a281NDhmRGRRb3hlT1RaT2xQcXpiMk1BZVFxTmUwbGZPUmR4a09mUnZjUTVZd0kzSFU4OEFWNGdwSUxoVzAzaHk0dw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "서장훈, 임신 중 외도한 남편에 분노…산후조리 중인 아내에 외도 상대 보고 싶다고? ('이혼숙려캠프')",
      "source": "MHN스포츠",
      "published_at": "2026-12-25T00:13:22+09:00",
@@ -452,28 +638,21 @@
      "published_at": "2026-12-24T22:46:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5meXVDRkJaVUpMb0hDVldvZHFzdGJQYjMtTWhtT0dyTWw0akhhcUZWSS13VkJ0ajVHQUpERG0tT1RTQ29NZDFqZHdrUXhwcGs3ak5OdDBmYV9ZMlRBeEw5enVmcnNQYlZwT0E?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "서장훈 \"세면대에 소변을?\"…'규칙 부부' 남편에 경악",
-     "source": "뉴스1",
-     "published_at": "2026-12-24T22:35:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zMV9xQkVXd3c1Q3VWZ0pSVDJUVkdMdmxHSzJuc1FNc1BwUmtfS1RIOXVhNERHSk5ack94UmI0bDlUNmtHbm9NY2NnQjNlMzV2djh2a2tZSHYtS215SU1aUQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T23:00:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 8,
    "keyword": "유럽 중앙은행",
    "prev_rank": 6,
-   "rank_change": "-",
+   "rank_change": "▼2",
    "traffic": "500+",
-   "heat_score": 69,
-   "news_count": 67,
+   "heat_score": 64,
+   "news_count": 70,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"ECB, 다음 회의에서 금리 인상 중단 가능성 높아…스투르나라스 발언\" — Investing.com 한국어 등 67건이 함께 보도됐어요.",
+   "summary": "\"ECB, 다음 회의에서 금리 인상 중단 가능성 높아…스투르나라스 발언\" — Investing.com 한국어 등 70건이 함께 보도됐어요.",
    "related_naver": [
     "유럽 중앙은행 위치",
     "유럽 중앙은행 금리",
@@ -558,16 +737,16 @@
    "pub_at": "2026-12-24T22:50:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 9,
    "keyword": "중소벤처기업진흥공단",
    "prev_rank": 7,
-   "rank_change": "-",
+   "rank_change": "▼2",
    "traffic": "100+",
-   "heat_score": 57,
-   "news_count": 48,
+   "heat_score": 51,
+   "news_count": 49,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"중진공,새해 1월 한 달간 '공감연수원' 동계 집중개방\" — 국제뉴스 등 48건이 함께 보도됐어요.",
+   "summary": "\"중진공,새해 1월 한 달간 '공감연수원' 동계 집중개방\" — 국제뉴스 등 49건이 함께 보도됐어요.",
    "related_naver": [
     "중소벤처기업진흥공단 채용",
     "중소벤처기업진흥공단 연봉",
@@ -608,7 +787,7 @@
      "from": "suggest"
     },
     {
-     "label": "중소벤처기업진흥공단 정책자금",
+     "label": "중소벤처기업진흥공단 이사장",
      "from": "suggest"
     }
    ],
@@ -652,16 +831,16 @@
    "pub_at": "2026-12-24T22:20:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 10,
    "keyword": "이상민",
    "prev_rank": 8,
-   "rank_change": "-",
+   "rank_change": "▼2",
    "traffic": "10000+",
-   "heat_score": 76,
+   "heat_score": 70,
    "news_count": 62,
-   "news_new_1h": 0,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"이상민, 40억 대위변제 부인…이혜영 측 '확인 중'\" — 재경일보 등 62건이 함께 보도됐어요.",
+   "summary": "\"이상민 \"이혜영 빚 40억 대위변제 주장 사실 아냐\"\" — 비즈엔터 등 62건이 함께 보도됐어요.",
    "related_naver": [
     "이상민 와이프",
     "이상민 이혜영 빚",
@@ -686,7 +865,7 @@
      "from": "news"
     },
     {
-     "label": "확인",
+     "label": "사실",
      "from": "news"
     },
     {
@@ -707,6 +886,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "이상민 \"이혜영 빚 40억 대위변제 주장 사실 아냐\"",
+     "source": "비즈엔터",
+     "published_at": "2026-12-25T01:40:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xSTNmRXN3YkJRbHdET2FQbGwwWWlZVlRlMEdROVlKcl9sSmVVYk1WSFpfeDJXZGV5eEhYb0VzWUwzM1RpNGsxQThXQXZSR0k1Yjc2OHlB?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "이상민, 40억 대위변제 부인…이혜영 측 '확인 중'",
      "source": "재경일보",
@@ -734,196 +920,9 @@
      "published_at": "2026-12-24T21:37:59+09:00",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qcWEtbFZiTlpOdXFLS2tVbGNNbWlJS0VUYTVuZ0tGN1lvekJsaDRZWXBRNTV6cVVXbVkzQTZrSWFLRml1ZlBOZjIzZzlqNktMQWZDay1YZWt6RVRPQmlnczVLeHZCRVFsNVZuX3pobGk4dw?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "이상민 감독이 웃지 못한 이유 “허훈, 햄스트링 안 좋은 거 같다”",
-     "source": "점프볼",
-     "published_at": "2026-12-24T21:33:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxMExRSElaUEdVNnhZeG1SckFqRloyekE0dTlGNGxubTdYLWE0dGU4TUV5MHZfRnRSV1VNUjlncVFDanl1czN5Z0ZrdjlLV2VyelRDNnV6SzFhTGtoTEZTNkdNTHhCN2lJYzcyR3ROMXg?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T22:10:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "나홀로집에2",
-   "prev_rank": 10,
-   "rank_change": "▲1",
-   "traffic": "200+",
-   "heat_score": 42,
-   "news_count": 6,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"나홀로 집에 크리스마스 특집…OCN서 1~3편 연속 방송\" — 재경일보 등 6건이 함께 보도됐어요.",
-   "related_naver": [
-    "나홀로집에2 ott",
-    "나홀로집에2 트럼프",
-    "나홀로집에2 편성표",
-    "나홀로집에2 더빙",
-    "나홀로집에2 ost",
-    "나홀로집에2 호텔 지배인",
-    "나홀로집에2 줄거리",
-    "나홀로집에2 던컨"
-   ],
-   "related_topics": [
-    {
-     "label": "크리스마스",
-     "from": "news"
-    },
-    {
-     "label": "편성표",
-     "from": "news"
-    },
-    {
-     "label": "방송",
-     "from": "news"
-    },
-    {
-     "label": "특선영화",
-     "from": "news"
-    },
-    {
-     "label": "나홀로집에2 트럼프",
-     "from": "suggest"
-    },
-    {
-     "label": "나홀로집에2 다시보기",
-     "from": "suggest"
-    },
-    {
-     "label": "나홀로집에2 호텔 지배인",
-     "from": "suggest"
-    },
-    {
-     "label": "나홀로집에2 더빙",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "나홀로 집에 크리스마스 특집…OCN서 1~3편 연속 방송",
-     "source": "재경일보",
-     "published_at": "2026-12-24T19:49:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5CeUhlaVNMd3VnZkF3eVpCUTlOcFZnc2Fzdldtd1lNOVN1cDRNTVJhMWNPbGtJdHNsRU9YVng0NFEtZEh1ZGtlck9Hdw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "2026 크리스마스 특선영화 편성표",
-     "source": "bnt뉴스",
-     "published_at": "2026-12-24T15:10:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZdklpaWdkRnd2MmMwSTJyQUlLdmg0dWM0cGFjWG91eXJ0clNYZWNhbnlLV3NKdm80blRZNjVBQk9Wd2VMNG1IZGJ3bWxXOFh4Q0swVC0yRGZqM0wxek5aT015Rmk?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "2026 크리스마스 특선영화 시간표",
-     "source": "위키트리",
-     "published_at": "2026-12-24T15:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xalhTYW9JT2lTQmUwQ2R2MjIta001LXR5NXowbnlvSU1JYnlrbnlRcmwtOFBDTlRhSGk5MFFwQUVDYXFKbmRwdzhJTGxiUlpZZTZ2NGZR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "OCN 편성표…나홀로집에 방송",
-     "source": "bnt뉴스",
-     "published_at": "2026-12-24T10:15:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CVGFmMzVYLWtvWjhfMVlvSEx4REpvbl90RExsYWJxUElsQ0M3Qng3aEZLanQ0THRPLXdrUXFlTUJHNnR3bnpzQXpIU0F2RG90T3MzTXllTmFMbHFUbGRkOVlMamg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "나홀로집에 OCN 오늘 연속 방송…편성표?",
-     "source": "톱스타뉴스",
-     "published_at": "2026-12-24T10:02:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TQXk2R0pxMy12ZWk5TGlaZUMxQzFvVFBuQ0IxWHlOOU5pTzE1cU9VWnZIMmNEVnVBdnFNYVJvcEtRU3U0QVRiRlFZbUs0N0ZWWkM4N1UyNHI2Y2g1REdkWlpGVHUyUFVsTHVzS0hKMG1XZw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-24T22:10:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "단발",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "1000+",
-   "heat_score": 47,
-   "news_count": 7,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"치어리더 이서 ‘사랑스러운 단발 산타걸’ [MK포토]\" — 매일경제 등 7건이 함께 보도됐어요.",
-   "related_naver": [
-    "단발 헤어스타일",
-    "단발 레이어드컷",
-    "단발 펌",
-    "단발 c컬",
-    "단발 s컬펌",
-    "단발 태슬컷",
-    "단발 허쉬컷",
-    "단발 빈티지펌"
-   ],
-   "related_topics": [
-    {
-     "label": "단발펌",
-     "from": "suggest"
-    },
-    {
-     "label": "단발 레이어드컷",
-     "from": "suggest"
-    },
-    {
-     "label": "단발머리",
-     "from": "suggest"
-    },
-    {
-     "label": "단발 허쉬컷",
-     "from": "suggest"
-    },
-    {
-     "label": "단발령",
-     "from": "suggest"
-    },
-    {
-     "label": "단발 종류",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "치어리더 이서 ‘사랑스러운 단발 산타걸’ [MK포토]",
-     "source": "매일경제",
-     "published_at": "2026-12-24T19:52:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MU3JrYkhyeUpzZ0hLWTlxN2tkZUd3MG1nVHU4S0hhQXdDS2R0cU0wSGl4YWtybVFXYU9fY1VIczZzYkhPWFd2TGgtS0JkREFFZUtN?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[포토] 아이브 가을 ‘단발 미모’",
-     "source": "mhnse.com",
-     "published_at": "2026-12-24T19:25:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1GRnpnaVJWZjZZaWhwaEMtSTBudVQ2bjMyWDloOUpQN09USmJrOWFnRVB3R3d0MlR3MWl0djQzX2N2R0xBLTdnanAydF9FUFp2ZXRLMjZJeEtSZjl1MTZnX01pRQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“42세 맞아?” 유인영, 칼단발에 어깨 드러낸 블랙 드레스…나이 잊은 비주얼",
-     "source": "스포츠서울",
-     "published_at": "2026-12-22T21:27:10+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YWHNsRE1EX1FXenBHUVhUbWtHb1dXOEM2aFhHbEluZldybU5ZUC02QW92NmJvQnkxTUZFLUg1MkNKQlZtVnNoVVFra2w1TllMbnBselRGU08?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘천천히 강렬하게’ 어린 민자 정서연, 삭발 후 단발로 자란 근황…이하늬도 “숙녀 됐네”",
-     "source": "스포츠경향",
-     "published_at": "2026-12-22T15:37:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tOXFUV0pzTWJKZ1FCSVBsVVpVWDZodDlaZWdlSEVTZ0dkTlc1ZVh5aFpWVFdUUVBNSDd3U3g3RUpwZ1d4Z2tzU0ZjcGtHcnVDbU8wVjNXRmgwVTVUdWfSAWNBVV95cUxNTmtsMkRGQWZka09kX1dXQ2plSmw0ZjlHWEQ5YVRBaF9jS0dIUkR0bkxMcEc4eEMxMTRmbi1DMzlsOEdVZnpQVW54OEcxMEdmeUQ1S19ITDJhRi14MUVHWGp0TEE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "한그루, 서혜부 탈장 고백했는데…슬림 몸매에 반전 볼륨감 '단발 여신'",
-     "source": "픽콘",
-     "published_at": "2026-12-21T06:06:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Jb1hYV1J4cGR0bTltUE9SOEVyaG9uVlZEOEhCY3Z5QUtfNlNJMEtIUnhDZWJlQjhTVjEyT0QtcVlpa09pYm1ZYlpyNS0yYXdIQkJCU1J5dnNYTElNdDlKV1oxSTNsekhQWndxNGQ5MFZyODdKckFBUTN3?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-24T22:00:00+09:00"
   }
  ],
  "daily": [
@@ -932,12 +931,12 @@
    "keyword": "서장훈",
    "heat_score": 100,
    "peak_heat": 88,
-   "appearances": 7,
+   "appearances": 8,
    "best_rank": 1,
-   "total_heat": 574.0,
-   "news_count": 71,
+   "total_heat": 647.0,
+   "news_count": 72,
    "traffic": "2000+",
-   "summary": "\"서장훈, 임신 중 외도한 남편에 분노…산후조리 중인 아내에 외도 상대 보고 싶…\" — MHN스포츠 등 71건이 함께 보도됐어요.",
+   "summary": "\"‘이혼숙려캠프’ 서장훈…출산 당일 외도 남편에 일침\" — 재경일보 등 72건이 함께 보도됐어요.",
    "related_naver": [
     "서장훈 와이프",
     "서장훈 나무위키",
@@ -949,7 +948,7 @@
     "이어"
    ],
    "first_seen": "2026-12-25T00:10:23+09:00",
-   "last_seen": "2026-12-25T01:40:24+09:00",
+   "last_seen": "2026-12-25T01:55:22+09:00",
    "in_realtime": true
   },
   {
@@ -957,12 +956,12 @@
    "keyword": "이상민",
    "heat_score": 99,
    "peak_heat": 91,
-   "appearances": 7,
+   "appearances": 8,
    "best_rank": 3,
-   "total_heat": 571.0,
+   "total_heat": 641.0,
    "news_count": 62,
    "traffic": "10000+",
-   "summary": "\"이상민, 40억 대위변제 부인…이혜영 측 '확인 중'\" — 재경일보 등 62건이 함께 보도됐어요.",
+   "summary": "\"이상민 \"이혜영 빚 40억 대위변제 주장 사실 아냐\"\" — 비즈엔터 등 62건이 함께 보도됐어요.",
    "related_naver": [
     "이상민 와이프",
     "이상민 이혜영 빚",
@@ -974,20 +973,20 @@
     "대위변제"
    ],
    "first_seen": "2026-12-25T00:10:23+09:00",
-   "last_seen": "2026-12-25T01:40:24+09:00",
+   "last_seen": "2026-12-25T01:55:22+09:00",
    "in_realtime": true
   },
   {
    "rank": 3,
    "keyword": "중소벤처기업진흥공단",
-   "heat_score": 77,
+   "heat_score": 76,
    "peak_heat": 73,
-   "appearances": 7,
+   "appearances": 8,
    "best_rank": 2,
-   "total_heat": 441.0,
-   "news_count": 48,
+   "total_heat": 492.0,
+   "news_count": 49,
    "traffic": "100+",
-   "summary": "\"중진공,새해 1월 한 달간 '공감연수원' 동계 집중개방\" — 국제뉴스 등 48건이 함께 보도됐어요.",
+   "summary": "\"중진공,새해 1월 한 달간 '공감연수원' 동계 집중개방\" — 국제뉴스 등 49건이 함께 보도됐어요.",
    "related_naver": [
     "중소벤처기업진흥공단 채용",
     "중소벤처기업진흥공단 연봉",
@@ -999,20 +998,20 @@
     "이전"
    ],
    "first_seen": "2026-12-25T00:10:23+09:00",
-   "last_seen": "2026-12-25T01:40:24+09:00",
+   "last_seen": "2026-12-25T01:55:22+09:00",
    "in_realtime": true
   },
   {
    "rank": 4,
    "keyword": "유럽 중앙은행",
-   "heat_score": 61,
+   "heat_score": 64,
    "peak_heat": 73,
-   "appearances": 5,
+   "appearances": 6,
    "best_rank": 3,
-   "total_heat": 349.0,
-   "news_count": 67,
+   "total_heat": 413.0,
+   "news_count": 70,
    "traffic": "500+",
-   "summary": "\"ECB, 다음 회의에서 금리 인상 중단 가능성 높아…스투르나라스 발언\" — Investing.com 한국어 등 67건이 함께 보도됐어요.",
+   "summary": "\"ECB, 다음 회의에서 금리 인상 중단 가능성 높아…스투르나라스 발언\" — Investing.com 한국어 등 70건이 함께 보도됐어요.",
    "related_naver": [
     "유럽 중앙은행 위치",
     "유럽 중앙은행 금리",
@@ -1024,20 +1023,20 @@
     "금리"
    ],
    "first_seen": "2026-12-25T00:10:23+09:00",
-   "last_seen": "2026-12-25T01:40:24+09:00",
+   "last_seen": "2026-12-25T01:55:22+09:00",
    "in_realtime": true
   },
   {
    "rank": 5,
    "keyword": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
-   "heat_score": 56,
+   "heat_score": 62,
    "peak_heat": 81,
-   "appearances": 4,
+   "appearances": 5,
    "best_rank": 2,
-   "total_heat": 324.0,
-   "news_count": 61,
+   "total_heat": 399.0,
+   "news_count": 60,
    "traffic": "500+",
-   "summary": "\"성시경 신곡 ‘사랑이 눈에 보이는 것보다 가까이 있음’ 공개\" — 재경일보 등 61건이 함께 보도됐어요.",
+   "summary": "\"성시경 신곡 ‘사랑이 눈에 보이는 것보다 가까이 있음’ 공개\" — 재경일보 등 60건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     "신곡",
@@ -1045,42 +1044,17 @@
     "24일"
    ],
    "first_seen": "2026-12-25T00:55:23+09:00",
-   "last_seen": "2026-12-25T01:40:24+09:00",
+   "last_seen": "2026-12-25T01:55:22+09:00",
    "in_realtime": true
   },
   {
    "rank": 6,
-   "keyword": "나홀로집에2",
-   "heat_score": 56,
-   "peak_heat": 57,
-   "appearances": 7,
-   "best_rank": 4,
-   "total_heat": 321.0,
-   "news_count": 6,
-   "traffic": "200+",
-   "summary": "\"나홀로 집에 크리스마스 특집…OCN서 1~3편 연속 방송\" — 재경일보 등 6건이 함께 보도됐어요.",
-   "related_naver": [
-    "나홀로집에2 ott",
-    "나홀로집에2 트럼프",
-    "나홀로집에2 편성표"
-   ],
-   "related_topics": [
-    "크리스마스",
-    "편성표",
-    "방송"
-   ],
-   "first_seen": "2026-12-25T00:10:23+09:00",
-   "last_seen": "2026-12-25T01:40:24+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 7,
    "keyword": "천천히 강렬하게 파트3",
-   "heat_score": 56,
+   "heat_score": 61,
    "peak_heat": 80,
-   "appearances": 4,
+   "appearances": 5,
    "best_rank": 1,
-   "total_heat": 320.0,
+   "total_heat": 394.0,
    "news_count": 100,
    "traffic": "100+",
    "summary": "\"천천히 강렬하게 파트3…공개시간 몇시?\" — bnt뉴스 등 100건이 함께 보도됐어요.",
@@ -1095,17 +1069,17 @@
     "공개"
    ],
    "first_seen": "2026-12-25T00:55:23+09:00",
-   "last_seen": "2026-12-25T01:40:24+09:00",
+   "last_seen": "2026-12-25T01:55:22+09:00",
    "in_realtime": true
   },
   {
-   "rank": 8,
+   "rank": 7,
    "keyword": "소방",
-   "heat_score": 50,
+   "heat_score": 54,
    "peak_heat": 74,
-   "appearances": 4,
+   "appearances": 5,
    "best_rank": 3,
-   "total_heat": 287.0,
+   "total_heat": 352.0,
    "news_count": 100,
    "traffic": "100+",
    "summary": "\"세종소방, 포상금 1,000만 원으로 화재 사각지대 밝힌다\" — 충청뉴스 등 100건이 함께 보도됐어요.",
@@ -1117,53 +1091,70 @@
    "related_topics": [
     "소방산업대상",
     "제18회",
-    "연말연시"
+    "성탄절"
    ],
    "first_seen": "2026-12-25T00:55:23+09:00",
-   "last_seen": "2026-12-25T01:40:24+09:00",
+   "last_seen": "2026-12-25T01:55:22+09:00",
    "in_realtime": true
+  },
+  {
+   "rank": 8,
+   "keyword": "나홀로집에2",
+   "heat_score": 50,
+   "peak_heat": 57,
+   "appearances": 7,
+   "best_rank": 4,
+   "total_heat": 321.0,
+   "news_count": 6,
+   "traffic": "200+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-25T00:10:23+09:00",
+   "last_seen": "2026-12-25T01:40:24+09:00",
+   "in_realtime": false
   },
   {
    "rank": 9,
    "keyword": "단발",
-   "heat_score": 46,
+   "heat_score": 41,
    "peak_heat": 62,
    "appearances": 5,
    "best_rank": 5,
    "total_heat": 265.0,
    "news_count": 7,
    "traffic": "1000+",
-   "summary": "\"치어리더 이서 ‘사랑스러운 단발 산타걸’ [MK포토]\" — 매일경제 등 7건이 함께 보도됐어요.",
-   "related_naver": [
-    "단발 헤어스타일",
-    "단발 레이어드컷",
-    "단발 펌"
-   ],
-   "related_topics": [
-    "단발펌",
-    "단발 레이어드컷",
-    "단발머리"
-   ],
-   "first_seen": "2026-12-25T00:10:23+09:00",
-   "last_seen": "2026-12-25T01:40:24+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 10,
-   "keyword": "india national cricket team vs sri lanka national cricket team match scorecard",
-   "heat_score": 37,
-   "peak_heat": 62,
-   "appearances": 4,
-   "best_rank": 5,
-   "total_heat": 215.0,
-   "news_count": 12,
-   "traffic": "500+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-25T00:25:24+09:00",
-   "last_seen": "2026-12-25T01:25:25+09:00",
+   "first_seen": "2026-12-25T00:10:23+09:00",
+   "last_seen": "2026-12-25T01:40:24+09:00",
    "in_realtime": false
+  },
+  {
+   "rank": 10,
+   "keyword": "에어버스 a321neo",
+   "heat_score": 39,
+   "peak_heat": 65,
+   "appearances": 4,
+   "best_rank": 3,
+   "total_heat": 254.0,
+   "news_count": 25,
+   "traffic": "100+",
+   "summary": "\"국내 항공사, 좌석당 비용 낮추려 A321neo 도입 확대\" — Traders Union 등 25건이 함께 보도됐어요.",
+   "related_naver": [
+    "에어버스 A321neo",
+    "에어버스 a321neo 프레스티지",
+    "에어버스 a321neo 아시아나"
+   ],
+   "related_topics": [
+    "대한항공",
+    "히로시마",
+    "인천"
+   ],
+   "first_seen": "2026-12-25T01:10:23+09:00",
+   "last_seen": "2026-12-25T01:55:22+09:00",
+   "in_realtime": true
   }
  ],
  "yesterday": {
@@ -1172,5 +1163,5 @@
   "news_count": 53,
   "at": "2026-12-24T23:55:23+09:00"
  },
- "daily_runs": 7
+ "daily_runs": 8
 }
