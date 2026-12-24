@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-24",
- "updated_at": "2026-12-24T13:55:22+09:00",
- "updated_at_unix": 1798088122,
+ "updated_at": "2026-12-24T14:10:23+09:00",
+ "updated_at_unix": 1798089023,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 536,
+   "total": 535,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,20 +33,20 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-24T13:55:22+09:00"
+  "fetched_at": "2026-12-24T14:10:23+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "삼성중공업",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 88,
-   "news_count": 80,
-   "news_new_1h": 2,
+   "news_count": 81,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"삼성중공업 목표주가 2만7000원…고선가 효과 지속 전망\" — 재경일보 등 80건이 함께 보도됐어요.",
+   "summary": "\"삼성중공업 목표주가 2만7000원…고선가 효과 지속 전망\" — 재경일보 등 81건이 함께 보도됐어요.",
    "related_naver": [
     "삼성중공업 주가",
     "삼성중공업 배당금",
@@ -67,11 +67,11 @@
      "from": "news"
     },
     {
-     "label": "유출",
+     "label": "의혹",
      "from": "news"
     },
     {
-     "label": "압수수색",
+     "label": "유출",
      "from": "news"
     },
     {
@@ -83,11 +83,11 @@
      "from": "suggest"
     },
     {
-     "label": "삼성중공업 주가 떨어지는 이유",
+     "label": "삼성중공업 채용",
      "from": "suggest"
     },
     {
-     "label": "삼성중공업 전망",
+     "label": "삼성중공업 주가 떨어지는 이유",
      "from": "suggest"
     }
    ],
@@ -97,6 +97,13 @@
      "source": "재경일보",
      "published_at": "2026-12-24T13:50:52+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oZjdOWXN2WGZIdloyVnVuZGVrUGVGdkFZenY3aXhjYjEySXJfcFpVd29hSkY5Q1BxX3FwN1NjZnlLS2I2TUR1dmM5TQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "삼성중공업 FLNG 기술유출 의혹, 중국으로 향했나… 공정기술 적용사례 주목",
+     "source": "아시아경제",
+     "published_at": "2026-12-24T13:25:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GT2hKUFF4NWFHelNManVFaUtuMThGbGhXV1V4ckR5RlpodzVpZkJ6cjVEekpMUVBhTkRibWwtUWQtUmpOSjA3SURHUjZYZWZESUU4YkVOZ2h5Z29BeUNyNw?oc=5",
      "provider": "google_news"
     },
     {
@@ -119,13 +126,6 @@
      "published_at": "2026-12-24T11:28:41+09:00",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5hY0NPaW9paTktWEdaQlhIRjRxU2pkREZyLWZ3T1FHWlNVQ0JZbk1lTVRRSHJpNENEVk1fdDJFQ0F1NmhBWFM4Nmp6QWpMZ1lmZ28xV3VQLVVYeFJGQUpZdjVXNWxrTGlhbGxkUGVHUUZiaklC?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "고양시, 한국항공대·딥엑스·삼성중공업과 손잡고 ‘글로벌 AI 허브’ 유치 나선다",
-     "source": "세정포커스",
-     "published_at": "2026-12-24T11:28:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tQkV6RDN5cmdjd0tValdsdmF3eFJJUk43dHJDSTRDck9mZjZYa0xraGlmbko4TmxhakphYkFkbExENm91dGprcUdRcU5zeDdxakxkRXViMzdxR0V4eUdjUmp4TzhUSExHejFBMzln?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T12:40:00+09:00"
@@ -133,8 +133,8 @@
   {
    "rank": 2,
    "keyword": "광주광역시",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 81,
    "news_count": 38,
@@ -173,15 +173,15 @@
      "from": "suggest"
     },
     {
-     "label": "광주광역시 인구",
-     "from": "suggest"
-    },
-    {
      "label": "광주광역시청",
      "from": "suggest"
     },
     {
-     "label": "광주광역시교육청",
+     "label": "광주광역시 인구",
+     "from": "suggest"
+    },
+    {
+     "label": "광주광역시교육연수원",
      "from": "suggest"
     }
    ],
@@ -227,8 +227,8 @@
   {
    "rank": 3,
    "keyword": "대구 fc",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 69,
    "news_count": 31,
@@ -271,11 +271,11 @@
      "from": "suggest"
     },
     {
-     "label": "대구 fc 이적 시장",
+     "label": "대구 fc 선수",
      "from": "suggest"
     },
     {
-     "label": "대구 fc 선수",
+     "label": "대구 fc 이적 시장",
      "from": "suggest"
     }
    ],
@@ -321,8 +321,8 @@
   {
    "rank": 4,
    "keyword": "강성형",
-   "prev_rank": 1,
-   "rank_change": "▼3",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 68,
    "news_count": 26,
@@ -410,8 +410,8 @@
   {
    "rank": 5,
    "keyword": "chuyển khoản",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 57,
    "news_count": 8,
@@ -495,14 +495,14 @@
   {
    "rank": 6,
    "keyword": "kgm 렉스턴",
-   "prev_rank": 2,
-   "rank_change": "▼4",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "2000+",
    "heat_score": 80,
    "news_count": 86,
-   "news_new_1h": 2,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"[인사이트] KGM, '렉스턴'에 건 연간 8만대의 승부수\" — 데일리팝 등 86건이 함께 보도됐어요.",
+   "summary": "\"[영상]KGM, '렉스턴 PHEV' 사전 계약 개시…4390만원 부터\" — 비즈니스플러스 등 86건이 함께 보도됐어요.",
    "related_naver": [
     "KGM 렉스턴 PHEV",
     "KGM 렉스턴 PHEV 가격",
@@ -549,6 +549,13 @@
    ],
    "articles": [
     {
+     "title": "[영상]KGM, '렉스턴 PHEV' 사전 계약 개시…4390만원 부터",
+     "source": "비즈니스플러스",
+     "published_at": "2026-12-24T13:56:43+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ma0VpZ1VCbER5WExYRkFZc1RMWGprd3BxLVI0Szh4bXluWTBuR0hRQy1vNU9LWlNRYXB5MzQxbWwya3Rqc0JUVlJTcXQ1Z0xVWW1maWNELWRnbEJoS0dLZHV4OFJJU3ZJNmlTUm9n?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "[인사이트] KGM, '렉스턴'에 건 연간 8만대의 승부수",
      "source": "데일리팝",
      "published_at": "2026-12-24T13:31:00+09:00",
@@ -575,13 +582,6 @@
      "published_at": "2026-12-24T11:26:35+09:00",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mMlhSbFlwLV83dms4TTRHY041MVI1VFZtdl9Vd3g4M2JmT2JtZUk5NkQ1WXpnS3BDZnN2cU5uN2ZYUUVtV0lTeGNoRGhpdVlEUU8xSGJkNlk0Y3ByQmdlRVR0REhacWc5UEFpT1FfdU4?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "KGM 렉스턴 PHEV 공개 및 사전계약 개시 - 합산 최고출력 464마력에 순수 전기만으로 141km 주행, 4,390만 원부터",
-     "source": "Naver Blog",
-     "published_at": "2026-12-24T11:20:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSU9WRVgxVG1aYUNIYkMxWkw4MHlsaTFocW4xRndoaW9FVWdUazVEXzI2enVpQ2RDd3pxa0RObklKNGd0YkVjdFlLYmdzWmVnX29BV0txeEVhQTl3X2MtczN3VjA3Ml9xUFVNd2c0Smo1NGVwaFJkWEJqcEw1UTFKV09tdXpWVHd4cUtZZXpwcw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T12:20:00+09:00"
@@ -589,14 +589,14 @@
   {
    "rank": 7,
    "keyword": "장기 기증",
-   "prev_rank": 3,
-   "rank_change": "▼4",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "5000+",
-   "heat_score": 77,
-   "news_count": 40,
-   "news_new_1h": 0,
+   "heat_score": 76,
+   "news_count": 38,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"(사)대전장애인단체총연합회-(재)사랑의장기기증운동본부 대전충남지부, 업무협약…\" — 대한뉴스방송 등 40건이 함께 보도됐어요.",
+   "summary": "\"대전장애인단체총연합회, 장기기증 문화 확산·환우 가정 지원\" — 타임뉴스 등 38건이 함께 보도됐어요.",
    "related_naver": [
     "장기 기증자 혜택",
     "장기 기증 신청 어디서",
@@ -621,7 +621,7 @@
      "from": "news"
     },
     {
-     "label": "5명",
+     "label": "생명",
      "from": "news"
     },
     {
@@ -642,6 +642,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "대전장애인단체총연합회, 장기기증 문화 확산·환우 가정 지원",
+     "source": "타임뉴스",
+     "published_at": "2026-12-24T13:51:27+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5STEhUTGU0RXpjLU91Y1I0VlB6WG9hbXZOd2JoZ09yYW5HdHNGbDBvUGYxT2pod3E1ZjFTczZzakhSa3lLNkxrUzFKa3dTcmQ2VkQ5WQ?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "(사)대전장애인단체총연합회-(재)사랑의장기기증운동본부 대전충남지부, 업무협약 체결",
      "source": "대한뉴스방송",
@@ -669,13 +676,6 @@
      "published_at": "2026-12-24T12:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kS3FlQUo5akVWWmlwcmVySkRlTWZDdTFkVHp3RlM5OHJZZnlKMEFtM0ZpMEdIamx2S2JtWEx2N3hLVzVyMFBWTTZQaGg5MG5aeTlmaVowS0tXVnJyZVpON1hBdzVsYTNiUDhR?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "\"우주 최강만큼 사랑해\"…장기기증 아빠에게 전한 10살 아들의 작별 인사",
-     "source": "연합뉴스TV",
-     "published_at": "2026-12-24T11:16:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4za2xNLTZ3c0RPenBoM1lTaHJyaG5JMUo2QmdTMFNZY2FrWkhGVjNJMTQ4a2thZFEySDNGUTM2LTBDeXo0MXRTcUp3ZkwwMFYtMy15YlAyaThldHVFMzI0Z2hIQ1hUWUU?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T12:10:00+09:00"
@@ -683,8 +683,8 @@
   {
    "rank": 8,
    "keyword": "박영수",
-   "prev_rank": 4,
-   "rank_change": "▼4",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 68,
    "news_count": 54,
@@ -719,15 +719,15 @@
      "from": "news"
     },
     {
+     "label": "박영수 특검",
+     "from": "suggest"
+    },
+    {
      "label": "박영숙",
      "from": "suggest"
     },
     {
      "label": "박영순",
-     "from": "suggest"
-    },
-    {
-     "label": "박영수 특검",
      "from": "suggest"
     },
     {
@@ -751,13 +751,6 @@
      "provider": "google_news"
     },
     {
-     "title": "'금품수수' 박영수 전 특검, 벌금 1천만 원 확정",
-     "source": "MBC 뉴스",
-     "published_at": "2026-12-24T12:15:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3d0JKNHZlVmJZN216Tjg0dDBMdHpiSUV0cWZGTTRKVjYxZXpnZHJvaXl2X3ZudzlJWVRJMGM4ODN6MHVkbkhaZFhOdkw1NGlrQVRqa2M0OWsyUXZKRzBjcnd0TWswYXN0UC1tMXBwYUdOdDYtOUZhV2Vn0gF6QVVfeXFMUHBaYnBFRnFuRXNJWEk5MmtQQzJiWFFwcklXWDFOZUxjNTNic1JiZThGdmRlRG5kOWN0bzIyRzljX0N3Yl9OWDduYjBjX1JoMm85OFBiYWxrcy1nUnRLNlNBODdkZEl6aGt4MDhhbTVzdmdwVFk3UERQUVE?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "‘가짜 수산업자 금품수수’ 박영수 전 특검 벌금 1000만원 확정",
      "source": "문화일보",
      "published_at": "2026-12-24T11:55:41+09:00",
@@ -770,6 +763,13 @@
      "published_at": "2026-12-24T11:51:02+09:00",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnLVA1VUh6SmZhajMxeEtCVEZQOXUxaXRRY1JRQkZnMTR4T0o2R1JHOWUycGw3VTJvUmpJTkRWR2dyUjBMZ0tzdlhzaDNXWkZUbVI2WnZOMkVHZ01fdno3SWhEcS1BMEd4Z1Rn?oc=5",
      "provider": "google_news"
+    },
+    {
+     "title": "‘가짜 수산업자 금품수수’ 박영수 전 특검 벌금 1천만원 확정",
+     "source": "천지일보",
+     "published_at": "2026-12-24T11:50:35+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zR2IzaFAzUHdFd3YtSGZ5MkV2V1llZXEzWnFtMGNiSEVzYjNQYVZCVFA3ZWRPMTBvY1lHeFVtOVdVSmdKMjI4ZER4bTZhTXBEaGk2WjVxbGh0QXdZOG9CVUVRaGJBWHpPNkE?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T12:10:00+09:00"
@@ -777,14 +777,14 @@
   {
    "rank": 9,
    "keyword": "경찰관",
-   "prev_rank": 5,
-   "rank_change": "▼4",
+   "prev_rank": 9,
+   "rank_change": "-",
    "traffic": "2000+",
    "heat_score": 72,
    "news_count": 91,
    "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"전주덕진서, 피해자 안전조치 “맞춤형 순찰” 등 현장 역량강화\" — 경찰뉴스24 등 91건이 함께 보도됐어요.",
+   "summary": "\"의성경찰서, 여성자율방범대와 연말연시 합동순찰\" — 매일신문 등 91건이 함께 보도됐어요.",
    "related_naver": [
     "경찰관 계급",
     "경찰관 영어로",
@@ -831,6 +831,13 @@
    ],
    "articles": [
     {
+     "title": "의성경찰서, 여성자율방범대와 연말연시 합동순찰",
+     "source": "매일신문",
+     "published_at": "2026-12-24T14:03:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53SzVUSjRGVVlFNVVDekI1UElNM0paU2wwVGJmWHJ5NXFKY3pQaGVGM2pjc1hQY25YbDI3aXFkQWRLZkJGY195VVBKY3puQ2ZqeXBlemt1RF9sUHUyb3ZkRjVR?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "전주덕진서, 피해자 안전조치 “맞춤형 순찰” 등 현장 역량강화",
      "source": "경찰뉴스24",
      "published_at": "2026-12-24T13:41:55+09:00",
@@ -857,13 +864,6 @@
      "published_at": "2026-12-24T12:40:25+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pVHZScWM1bHVrVjlMa1lGaDE2R3JxZjl6RW11RmlFcHRPb0RQSlltQXJxODBlX1BxQ29EYmdVNnI5ZFlLQzhuRzNkcEFtQ05aZGVPcWU3ZVpDZw?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "[미담]생후 5개월 된 아이 소중한 생명 지켜낸 부산 경찰관",
-     "source": "로이슈",
-     "published_at": "2026-12-24T12:00:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jckZFQVNmNUIteFQ2dkNjeWlrOXhUWjV3NndwY1dGbHgtdDNMcFN3ODlyNFptNlROdlcwYk95U3NPUHo1RVVBVHpiczZzNHZxMWs1QmpHbFVrWUFIanNJaWs2Zkh4T2VLRlJpWWN3clpHOENKdGtydw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T12:10:00+09:00"
@@ -871,8 +871,8 @@
   {
    "rank": 10,
    "keyword": "안랩",
-   "prev_rank": 6,
-   "rank_change": "▼4",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 57,
    "news_count": 82,
@@ -919,7 +919,7 @@
      "from": "suggest"
     },
     {
-     "label": "안랩 주가 상승 이유",
+     "label": "안랩 채용",
      "from": "suggest"
     }
    ],
@@ -939,13 +939,6 @@
      "provider": "google_news"
     },
     {
-     "title": "신한금융, 자본시장·AI 보안에 힘 싣는다···KB증권·안랩 출신 전문가 전면 배치",
-     "source": "여성경제신문",
-     "published_at": "2026-12-24T10:59:12+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1STjFsZUlhUjAxc0FScWZvb01kQWJvUzBVaUxsQzZsQk1TemRpQlNlNXh3RWpPdmRldkdTRWNRWW1DY0x6dWFCVzU3M2JGYmxBRk03MDFxWFRpQ0JNSEI4ZFpqSV9kZVNJaEY2N3NfdV9IYnPSAXdBVV95cUxOSjBDYWw1cjJnc0RXZk5pZGcwbVVKcU1aNlRKc1ZNVlVFNnN6SXJ5dU1sZ1dhcUpQNWxPdEN6WDlVczY2NURZSFd4OEtXQkViWlRLVVVTQU1WaWJwS2RaeWdxYUdWQ2EyNUNKQjBnNnZ6WGc5OElHMA?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "안랩, 35만원대서 1.27% 오름세 기록",
      "source": "재경일보",
      "published_at": "2026-12-24T10:24:35+09:00",
@@ -958,6 +951,13 @@
      "published_at": "2026-12-23T21:21:31+09:00",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LeW1TY2hxdGdtMW9wa1g4bG5CU1NuUWJjWDA4NXpEcXlXRG16TnRiYjd4YjZrSlFHQ1ZFU0UzWnZZLVI5ODBycWZIclR2endWYVJybGhSNUs2MW1xMFMzVA?oc=5",
      "provider": "google_news"
+    },
+    {
+     "title": "신한금융, ‘자본시장’ ‘정보보호’ 강화한다…KB증권-안랩 출신 파트장 선임",
+     "source": "동아일보",
+     "published_at": "2026-12-23T18:55:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wQjA5emlNOUtZWnNFZW5rNEdlZkR3MVh4dmtLNFhwdkRHRDI1a1VGU1l4UFJuQ0RhTXVqVTFDYkt3UjNodGhjYU9KY3BLclZVbXJ4SW1xODM0VmZVTnZzX2lORzhLWUdXT0NwbjlKMFNKaW1MWlHSAWZBVV95cUxPcER5OGJlTUNOMm1rcWxnRGdyS3Z0bHgyaHl5ZGxPa3oyTk9GVWZYRDhZTnN0Vlk0cmZHN2ozWThjU1licnRvVkhOdk9hbndKaG1aVmVZSXdTcW9FdC1FSmdOQ3EyMnc?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T12:10:00+09:00"
@@ -969,15 +969,15 @@
    "keyword": "알아흘리 사우디 대 알나스르",
    "heat_score": 100,
    "peak_heat": 80,
-   "appearances": 19,
+   "appearances": 18,
    "best_rank": 2,
-   "total_heat": 1426.0,
+   "total_heat": 1349.0,
    "news_count": 10,
    "traffic": "2000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-24T02:40:25+09:00",
+   "first_seen": "2026-12-24T02:55:24+09:00",
    "last_seen": "2026-12-24T06:55:21+09:00",
    "in_realtime": false
   },
@@ -986,32 +986,32 @@
    "keyword": "국가보안법 폐지",
    "heat_score": 94,
    "peak_heat": 87,
-   "appearances": 20,
+   "appearances": 19,
    "best_rank": 1,
-   "total_heat": 1338.0,
+   "total_heat": 1269.0,
    "news_count": 10,
    "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-24T02:40:25+09:00",
+   "first_seen": "2026-12-24T02:55:24+09:00",
    "last_seen": "2026-12-24T07:10:23+09:00",
    "in_realtime": false
   },
   {
    "rank": 3,
    "keyword": "연세대",
-   "heat_score": 90,
+   "heat_score": 89,
    "peak_heat": 77,
-   "appearances": 18,
+   "appearances": 17,
    "best_rank": 4,
-   "total_heat": 1277.0,
+   "total_heat": 1202.0,
    "news_count": 100,
    "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-24T02:40:25+09:00",
+   "first_seen": "2026-12-24T02:55:24+09:00",
    "last_seen": "2026-12-24T06:40:24+09:00",
    "in_realtime": false
   },
@@ -1020,39 +1020,39 @@
    "keyword": "심형탁",
    "heat_score": 84,
    "peak_heat": 74,
-   "appearances": 18,
+   "appearances": 17,
    "best_rank": 5,
-   "total_heat": 1193.0,
+   "total_heat": 1127.0,
    "news_count": 50,
    "traffic": "500+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-24T02:40:25+09:00",
+   "first_seen": "2026-12-24T02:55:24+09:00",
    "last_seen": "2026-12-24T06:40:24+09:00",
    "in_realtime": false
   },
   {
    "rank": 5,
    "keyword": "김희애",
-   "heat_score": 80,
+   "heat_score": 79,
    "peak_heat": 75,
-   "appearances": 17,
+   "appearances": 16,
    "best_rank": 6,
-   "total_heat": 1135.0,
+   "total_heat": 1065.0,
    "news_count": 65,
    "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-24T02:40:25+09:00",
+   "first_seen": "2026-12-24T02:55:24+09:00",
    "last_seen": "2026-12-24T06:25:42+09:00",
    "in_realtime": false
   },
   {
    "rank": 6,
    "keyword": "al nassr",
-   "heat_score": 70,
+   "heat_score": 74,
    "peak_heat": 85,
    "appearances": 13,
    "best_rank": 1,
@@ -1069,7 +1069,7 @@
   {
    "rank": 7,
    "keyword": "김민석",
-   "heat_score": 67,
+   "heat_score": 71,
    "peak_heat": 96,
    "appearances": 11,
    "best_rank": 1,
@@ -1086,51 +1086,51 @@
   {
    "rank": 8,
    "keyword": "al-ahli vs al-nassr",
-   "heat_score": 65,
+   "heat_score": 63,
    "peak_heat": 81,
-   "appearances": 13,
+   "appearances": 12,
    "best_rank": 1,
-   "total_heat": 929.0,
+   "total_heat": 849.0,
    "news_count": 5,
    "traffic": "1000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-24T02:40:25+09:00",
+   "first_seen": "2026-12-24T02:55:24+09:00",
    "last_seen": "2026-12-24T07:25:23+09:00",
    "in_realtime": false
   },
   {
    "rank": 9,
    "keyword": "제주대 학생회장",
-   "heat_score": 57,
+   "heat_score": 55,
    "peak_heat": 82,
-   "appearances": 13,
+   "appearances": 12,
    "best_rank": 7,
-   "total_heat": 810.0,
+   "total_heat": 747.0,
    "news_count": 10,
    "traffic": "1000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-24T02:40:25+09:00",
+   "first_seen": "2026-12-24T02:55:24+09:00",
    "last_seen": "2026-12-24T05:40:24+09:00",
    "in_realtime": false
   },
   {
    "rank": 10,
    "keyword": "이언주",
-   "heat_score": 56,
+   "heat_score": 53,
    "peak_heat": 84,
-   "appearances": 10,
+   "appearances": 9,
    "best_rank": 3,
-   "total_heat": 795.0,
+   "total_heat": 714.0,
    "news_count": 92,
    "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-24T02:40:25+09:00",
+   "first_seen": "2026-12-24T02:55:24+09:00",
    "last_seen": "2026-12-24T04:55:23+09:00",
    "in_realtime": false
   }
