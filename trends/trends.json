@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-24",
- "updated_at": "2026-12-24T09:55:22+09:00",
- "updated_at_unix": 1798073722,
+ "updated_at": "2026-12-24T10:10:23+09:00",
+ "updated_at_unix": 1798074623,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 812,
+   "total": 633,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,20 +33,584 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-24T09:55:22+09:00"
+  "fetched_at": "2026-12-24T10:10:23+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "웨이브",
+   "keyword": "인천국제공항",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 86,
+   "news_count": 69,
+   "news_new_1h": 8,
+   "news_provider": "Google News",
+   "summary": "\"'無중단 인천공항'…인천공항공사, 업무 연속성 국제표준 인증 획득\" — 뉴시스 등 69건이 함께 보도됐어요.",
+   "related_naver": [
+    "인천국제공항 1터미널",
+    "인천국제공항 2터미널",
+    "인천국제공항 주차장 예약",
+    "인천국제공항공사",
+    "인천국제공항 장기주차장",
+    "인천국제공항 주차대행",
+    "인천국제공항보안",
+    "인천국제공항 주차장"
+   ],
+   "related_topics": [
+    {
+     "label": "인천공항",
+     "from": "news"
+    },
+    {
+     "label": "여객",
+     "from": "news"
+    },
+    {
+     "label": "인천공항공사",
+     "from": "news"
+    },
+    {
+     "label": "대한항공",
+     "from": "news"
+    },
+    {
+     "label": "인천국제공항공사",
+     "from": "suggest"
+    },
+    {
+     "label": "인천국제공항공사 채용",
+     "from": "suggest"
+    },
+    {
+     "label": "인천국제공항 제2여객터미널",
+     "from": "suggest"
+    },
+    {
+     "label": "인천국제공항 제1여객터미널",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "'無중단 인천공항'…인천공항공사, 업무 연속성 국제표준 인증 획득",
+     "source": "뉴시스",
+     "published_at": "2026-12-24T09:58:43+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50RDAyVmRLallhTjNHdGRwSnVqZTRvdDA3Z05QS1A5OEU3cU9naG9DMDU0dHBRU1FHWnBqbFFiNU00YkR3bnk2TlhhU2IzamIwNXE4WFRqa2dyQkdpYXZzUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[단독] 인천공항 이용 차량 절반이 ‘반값 주차’…“요금 인상·친환경차 할인 폐지 검토”",
+     "source": "경향신문",
+     "published_at": "2026-12-24T09:46:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pck1vMXRCUU1WQkdJZ1pWN2o1MFhObWJteEQ3bkVZRHA1OVh6R1lTOE9IalItMmxvb25qZC0zWmFtY0loM3MzbXZlbUc4M2dYRXBJS2dESUhyZ9IBX0FVX3lxTFBGZ3hFYmdXdjdYeUtPeHprZXZ0TS1FbGNxUF9rR2pMQnJDamFOMWNEUGEyLW9sdWc3X1UzNzZWOG5FYUUwRXZfUDZySVd2ZXRSd3N0NjNhUXAxdlJqd18w?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"어떤 위기에도 멈추지 않는 공항\"...인천국제공항, ISO 22301 국제인증 획득",
+     "source": "소비자경제",
+     "published_at": "2026-12-24T09:35:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qVVRkUWVSRnE2dVlfTHBIMXpjem1OWVpxWTE3UUVpNmZ4SzFYa2dDVGU1SU1TR1d6YXdNMTFiOTlHLXktSkZRaXNCcUpNOG1rTFpzVEhveE81U1Jidk0wbFpEWTFmMWFQd0E?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "인천공항, 개항 이후 '무중단 운영'... 재난 대응 역량 국제인증 획득",
+     "source": "파이낸셜뉴스",
+     "published_at": "2026-12-24T09:31:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VUGlxbWpScVF3cTRJSjlaMHZHVHZ1QnBNaHBrbjRIY2VwdnJqbGpJcW5YUE85SlFkZm9NVENjc1ZKR2JSUWdGX2pnS0lVUzAyLUdNZ1YySTdqUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "트리니티항공, 인천~시드니 취항 4주년…누적 탑승객 45만명 돌파",
+     "source": "뉴스투데이",
+     "published_at": "2026-12-24T09:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8tMGRDekRFVWJxb0tMem1pckpUZC1qXzdzRTNlcGktQXFsNHp3RnhKWkpJNUNQb05VOFdwaEhlbzhKeEpXNWhDVUlrVTZzM2VFd3RVZldDbmthOUhPcHc?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-24T09:00:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "루닛",
    "prev_rank": null,
    "rank_change": "NEW",
    "traffic": "100+",
-   "heat_score": 82,
-   "news_count": 74,
-   "news_new_1h": 1,
+   "heat_score": 76,
+   "news_count": 44,
+   "news_new_1h": 7,
    "news_provider": "Google News",
-   "summary": "\"티빙·웨이브 12월 4주 볼거리 총정리\" — 톱스타뉴스 등 74건이 함께 보도됐어요.",
+   "summary": "\"[특징주] 루닛, 경영진 312억 주식 매도.. 17%대 '급락'\" — 글로벌이코노믹 등 44건이 함께 보도됐어요.",
+   "related_naver": [
+    "루닛 주가",
+    "루닛 주가 전망",
+    "반디앤루니스",
+    "루니스",
+    "루니스 발난로",
+    "루닛 채용",
+    "루니사진관",
+    "발난로 루니스"
+   ],
+   "related_topics": [
+    {
+     "label": "주식",
+     "from": "news"
+    },
+    {
+     "label": "매도",
+     "from": "news"
+    },
+    {
+     "label": "백승욱",
+     "from": "news"
+    },
+    {
+     "label": "서범석",
+     "from": "news"
+    },
+    {
+     "label": "루닛 주가",
+     "from": "suggest"
+    },
+    {
+     "label": "루닛 주가 전망",
+     "from": "suggest"
+    },
+    {
+     "label": "루닛 채용",
+     "from": "suggest"
+    },
+    {
+     "label": "루닛 하락 이유",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "[특징주] 루닛, 경영진 312억 주식 매도.. 17%대 '급락'",
+     "source": "글로벌이코노믹",
+     "published_at": "2026-12-24T10:03:46+09:00",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcEk1Q1VtY1Zvbm9RRkthR2JOaWk5cDJaQVNvTVRFVzhUVGVaU2JsMUxOT0xOTWJqTzJ5UUdJLWpwUTk0b2k0UkxxQ2NNNEMwMWIxTFh3aEEwdHBRb1J4bjhCNTA0aURaY0Y0RHUyVzdRUFZxY1JXZlNsWE1oVHVDbWxfc1I?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[특징주] 루닛, 경영진 312억원 규모 주식 매각 소식에 '급락'",
+     "source": "컨슈머타임스",
+     "published_at": "2026-12-24T09:53:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uMEtZMkFzUUxHaDhndG1JMHcwNjZpSlIyUEtQTFN3OUJZTHZVeTlXNmRwZmItN08wendWbjBDSjRBdl9NdHlQOENxWW9oM2dBRllfMGVTdUZMU1R2VGlqTTFiSXFpTFZtRnc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "루닛, 경영진 자사주 매도 계획에 급락…\"채무 상환 때문\" [종목+]",
+     "source": "한국경제",
+     "published_at": "2026-12-24T09:44:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vRU9JX1lNYm91UDVIRldwR0lPc2tiek1OUnp3cXFwaEpNcDkwWGlDS3hPYUxtbFNyV2k3YkktMmxyX21CbWZVaEJGYzg2Y3NfTG01cjR5a1VxUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[특징주] 루닛, 경영진 312억원 규모 주식 매각 소식에 17%대 ↓",
+     "source": "뉴스핌",
+     "published_at": "2026-12-24T09:43:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fN1Z5cExKQ09QUmJLc3hNSEdGYm9TUTVka1MwbVpwWV9nVDZmV0wyWGx5RjBlSHVjZVZsbTlUTFl1clpiMFpKRDdzSEdqTmRKdjV2VThya2g1emZQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[특징주] 루닛, 경영진 312억원 규모 주식 매도 예고에 16% 급락",
+     "source": "브릿지경제",
+     "published_at": "2026-12-24T09:25:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01bnNwblpWWFhSaUpCNTZrRXIyU1R5OElHUE4ySjZMUEt2dm1oUjg4UHlYNWhwVHZSNWloOHhSNV9vT0dLWVNsRmE0Ry12Q2lwQ3ExNko0WVV4dw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-24T09:00:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "중앙대",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 82,
+   "news_count": 100,
+   "news_new_1h": 2,
+   "news_provider": "Google News",
+   "summary": "\"“IT 자산 처리도 보안이 핵심”…아이태드산업협회, 중앙대와 맞손\" — 마이데일리 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "중앙대학교",
+    "중앙대 입학처",
+    "중앙대학교병원",
+    "중앙대 광명병원",
+    "중앙대 학생총회",
+    "중앙대 다빈치",
+    "중앙대 안성캠퍼스",
+    "중앙대 포탈"
+   ],
+   "related_topics": [
+    {
+     "label": "학생총회",
+     "from": "news"
+    },
+    {
+     "label": "규탄",
+     "from": "news"
+    },
+    {
+     "label": "모교",
+     "from": "news"
+    },
+    {
+     "label": "탄핵",
+     "from": "news"
+    },
+    {
+     "label": "중앙대 입학처",
+     "from": "suggest"
+    },
+    {
+     "label": "중앙대 포탈",
+     "from": "suggest"
+    },
+    {
+     "label": "중앙대 학생총회",
+     "from": "suggest"
+    },
+    {
+     "label": "중앙대학교",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "“IT 자산 처리도 보안이 핵심”…아이태드산업협회, 중앙대와 맞손",
+     "source": "마이데일리",
+     "published_at": "2026-12-24T09:30:49+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEd1RCdFhFcjNqSXN3M0ZqVy1hV3FYQmo1ZlA0ZDN2b0hpQlNBdnhhZ1QwTWhtVU4wZVF3WlJqdmROU2s0eWVNU2dIcEVOTHcxdVBNX1NJSml6dTEwNUk0dA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'IT 자산 처리 안전하게' 아이태드협회, 중앙대 보안대학원과 협력",
+     "source": "전자신문",
+     "published_at": "2026-12-24T09:19:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLbmxYcHhsNEl4QmVOMW9lZWRBdmhrYy1TZExKTnFrOFNOZzNXZVhaYXM2bzh2Um5VTV83eTVnWTdtUmpLeTZVcGZ2cmFkQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“이재명 장남, 카리나에 무릎 꿇어!”…탄핵과 무관한 학총 돌출발언 눈살",
+     "source": "한겨레",
+     "published_at": "2026-12-24T08:57:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE84RkZVX0FrVmVMbXM4aGZwZTQ2YzVTTVVvSnl0T1plVWJNVGFZVENQQkRTcFQxZzFTYkVKTzhZUzZ6UDVNTzhIRW1WSC1GeUU3aHNHSnpyVlZUcmx1VkE2cExYdVRpWC1HUkRWVFk3aUdOZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이재명 장남 발언 논란에 중앙대 총학 “반복 전화 자제”",
+     "source": "재경일보",
+     "published_at": "2026-12-24T07:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCMUd0RGhtdFc1V1N3TTYxWi1mTl9QWlN3bmlPQlJQWWwxanYzbGN4UkdPRFVhZ2x5NUNqUldEM0dVWTltR000UDAzbw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[2027 정시특집] 중앙대, 2112명 선발…채용조건형 특별전형 신설",
+     "source": "아시아투데이",
+     "published_at": "2026-12-24T06:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01ckJfSU93eGlxQXlEa0RvaV9xVWhqX2dYZnJhM19vU2ZVSWZmZUhRaU9DckNOSWRCajhCU1I5dXA3cEwtSjRmRWZlZEQ1MmlIQVZTVkJldGIyVHBjT2dLa0xnLXRxTWphbHpsR3lR?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-24T09:00:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "배재대",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 66,
+   "news_count": 25,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"배재대 앵커사업단, ‘스포츠 격차 해소를 통한 지역 상생 방안 모색’ 심포지움…\" — 충청투데이 등 25건이 함께 보도됐어요.",
+   "related_naver": [
+    "배재대학교",
+    "배재대 통정시",
+    "배재대 lms",
+    "배재대 기숙사",
+    "배재대 생활관",
+    "배재대 포털",
+    "배재대 입학처",
+    "배재대 학식"
+   ],
+   "related_topics": [
+    {
+     "label": "공모전",
+     "from": "news"
+    },
+    {
+     "label": "선정",
+     "from": "news"
+    },
+    {
+     "label": "국제광고사진",
+     "from": "news"
+    },
+    {
+     "label": "성인학습자",
+     "from": "news"
+    },
+    {
+     "label": "배재대학교",
+     "from": "suggest"
+    },
+    {
+     "label": "배재대 입학처",
+     "from": "suggest"
+    },
+    {
+     "label": "배재대 학교 입학처",
+     "from": "suggest"
+    },
+    {
+     "label": "배재대 합격자 발표",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "배재대 앵커사업단, ‘스포츠 격차 해소를 통한 지역 상생 방안 모색’ 심포지움 개최",
+     "source": "충청투데이",
+     "published_at": "2026-12-24T09:06:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPSnFrOWkxdi1KVXUzMGlfWnF4WHV0RjNfU1lOdEdVMnFpa3ZFMjgzT2d2OXRMb3BWOHZ0ZHZLdzFMaUV2c0w4aU5WY1NBb3FROGh5Qm9uMkJoXzdVUXJSVUprcndWM3U5N0xxQzJ3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[포토뉴스] 배재대 성인학습자 3년 대학생활 사진전...배움과 성장의 순간 기록",
+     "source": "데일리한국",
+     "published_at": "2026-12-23T17:06:53+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YM0ota0dxTkMtX1c1cnRkcDlkQWx5OVZCMVVjTThBYkF6cG5TNWJNXzVCTldNQnNxYnJpSkZoYmhRejNRU09BYUhneFV0VUIyeWY1ZUVVRTBJcDB0UU1NdlliMUtuc2VWNm84V050c9IBc0FVX3lxTFBuN1doVmZueGdBZkljQzU0WHVwZkRCQzQta2UzQlJJVjJVY19iQnZrb3AzLXZkZ0RMNWxOalZLVmpLSERxTWNQTVN1cTBQOS00MzBldThYMHBNbUZ2MFlxUzhrMnEzdmZhRXQ0eFpvOE5KTXM?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[교육소식]배재대, 성인학습자 대학생활 사진전 개막식 등",
+     "source": "뉴시스",
+     "published_at": "2026-12-23T13:29:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84VERxWFR1OGJMUThzMGQwWHpRb3lTRFk1NmJCdEJkeWpmYW9IZy1YYS1wb1hxbHk0ZUlha05kOXhKWGs4cHVZbElCSjhrelg2QW1kS0o4NTlRWXhuMFpPQtIBeEFVX3lxTFBBY1pzd0tSVkxLR3RkTTNMa3ctekkxb2gyaEVsTTBtdV9FZVlEdWNvTDF3WHNTQ0pId3NTWjJSbWxpNlVhNkZCR1Z6NUthNFV2M3FkYkF4SkJFOVVMMko0ZDVRdXFVdXk5NW9kbHNSUmIzNTJ6OW90eQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "배재대, 성인학습자 대학생활 사진전… 배움과 성장의 순간 기록",
+     "source": "충남일보",
+     "published_at": "2026-12-23T13:23:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9uNDJSTWtqb2VyaldhMnRuQ2lKZDJoa21USWJvQkZBbmtIZU90UHJXbG1IMEhiejA3VzBzTThSMmctdW40S2VnbFpzQWlzOEx0RlFlWUVMWlktcGNycUt3ZUc2cFUwd1JYNGduUjZqT0JBRzA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "배재대, 사진으로 담아낸 성인학습자 대학생활 전시",
+     "source": "금강일보",
+     "published_at": "2026-12-23T13:13:13+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSWmhOTWtQQzVVUV94QXp2OE5VeXdJeU9sNllOVXpybElhQ1VkY3NVMFNrX2tRcFkzUGVIWkxVS0EwZ1dwbWlrcnlHRDVGYVowRG9hQzNzMldoY3BKelpkejBONlUwY2Z3b3c?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-24T09:00:00+09:00"
+  },
+  {
+   "rank": 5,
+   "keyword": "크리스마스 캐롤",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 68,
+   "news_count": 30,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"[김상회의 사주속으로] 헬로 크리스마스\" — 메트로신문 등 30건이 함께 보도됐어요.",
+   "related_naver": [
+    "크리스마스 캐롤 영화",
+    "크리스마스 캐롤송",
+    "크리스마스 캐롤 뮤지컬",
+    "크리스마스 캐롤 악보",
+    "크리스마스 캐롤 추천",
+    "크리스마스 캐롤 노래",
+    "크리스마스 캐롤 lp",
+    "크리스마스 캐롤 가사"
+   ],
+   "related_topics": [
+    {
+     "label": "캐럴",
+     "from": "news"
+    },
+    {
+     "label": "연말",
+     "from": "news"
+    },
+    {
+     "label": "재즈",
+     "from": "news"
+    },
+    {
+     "label": "Christmas",
+     "from": "news"
+    },
+    {
+     "label": "크리스마스 캐롤 모음",
+     "from": "suggest"
+    },
+    {
+     "label": "크리스마스 캐롤 팝송",
+     "from": "suggest"
+    },
+    {
+     "label": "크리스마스 캐롤 노래",
+     "from": "suggest"
+    },
+    {
+     "label": "크리스마스 캐롤 영화",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "[김상회의 사주속으로] 헬로 크리스마스",
+     "source": "메트로신문",
+     "published_at": "2026-12-24T03:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HQnNJMElUbnUzVzdyRmZkZkdtd3RqTHBHdDVjNkRXNTZqdlU3eGtGME9MX1V2bi1CV3p4UWxfYlI3ZC1KejRLdkZFcUVGbDNobUh2eW1mMFNhejJuWm90bQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[아이커버] 에이티즈 종호가 전하는 크리스마스 선물, 캐롤 커버",
+     "source": "아이즈매거진 | eyesmag",
+     "published_at": "2026-12-23T21:00:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZjUtWHk4aGRSU2ZRSFhzbTZCdmFXX1UwWGZrVU1uMmV1SnpRTGRCNnRDcVpWSVlnX1BMWnBta3NhSVFLQkFXTUFYdTBKYkljYlBVenR4VFRrcDdNU195eVZiQXg2X0xDVnRzS3BjOG00ci1Ubl9nRFFDVlBnUXpVM1R6MktpLW8?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "에이티즈 종호가 전하는 크리스마스 선물, 캐롤 커버",
+     "source": "Howl.link",
+     "published_at": "2026-12-23T20:55:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBQY3g5S3dzcVJGSG1VVGVMcFdFMFpvUkcyTGVHQ2hYR1RUR2lNalJMaGx5Vzh5ekt5NHpZ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "프라모노, HI 터널의 크리스마스 캐롤 교통 체증 평가, 새해 밤 교통 조정 강화",
+     "source": "VOI.ID",
+     "published_at": "2026-12-23T20:10:25+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE11TWJMZnduelR2ZFNXNjhpeHZvdVp6WkFJUG04N2xJcE8xeHc3S1pwSDhYVTJZTG1Zbk51TWhBbzlJdjFvRGc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "프라모노, HI 터미널에서 크리스마스 캐롤로 교통 체증을 빚어 사과",
+     "source": "VOI.ID",
+     "published_at": "2026-12-23T20:09:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBrNW9fbTRFczhucDBJUDBobWM3MXlsQzFYcmFhc3ZiMm5oQ2J0ZkwtdkU3Rk5RakhFODRvVVRHdkVkd9IBQkFVX3lxTFBrNW9fbTRFczhucDBJUDBobWM3MXlsQzFYcmFhc3ZiMm5oQ2J0ZkwtdkU3Rk5RakhFODRvVVRHdkVkdw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-24T09:00:00+09:00"
+  },
+  {
+   "rank": 6,
+   "keyword": "netflix",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 66,
+   "news_count": 56,
+   "news_new_1h": 3,
+   "news_provider": "Google News",
+   "summary": "\"[TF리뷰] '크로스2', 속편도 비껴가지 못한 '넷플릭스 코미디 잔혹사' -…\" — 더팩트 등 56건이 함께 보도됐어요.",
+   "related_naver": [
+    "netflix.com/verifyage",
+    "netflix.com",
+    "netflix.com/tv2",
+    "Netflix",
+    "netflix verifyage",
+    "www,netflix,com",
+    "www netflix.com",
+    "netflix.com/account"
+   ],
+   "related_topics": [
+    {
+     "label": "넷플릭스",
+     "from": "news"
+    },
+    {
+     "label": "강렬하게",
+     "from": "news"
+    },
+    {
+     "label": "천천히",
+     "from": "news"
+    },
+    {
+     "label": "송혜교",
+     "from": "news"
+    },
+    {
+     "label": "netflix ranking",
+     "from": "suggest"
+    },
+    {
+     "label": "netflix verify",
+     "from": "suggest"
+    },
+    {
+     "label": "netflix korea",
+     "from": "suggest"
+    },
+    {
+     "label": "netflix login",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "[TF리뷰] '크로스2', 속편도 비껴가지 못한 '넷플릭스 코미디 잔혹사' - 연예 | 기사",
+     "source": "더팩트",
+     "published_at": "2026-12-24T10:00:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zRWhUMENhY0xtZEJGMktQYUZlMWxYWng1SGk0M2pDN3I3RUtZOHJfMWJnQW5pUnl1RjlnLVk4YmhtRlBFblNmbEtWWWdhNDBwU21ZUEJNLTlvTUh2?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "송혜교·공유 12월 넷플릭스 흥행 인연, '더 글로리'·'오겜'·'천강'",
+     "source": "www.newsq.co.kr",
+     "published_at": "2026-12-24T09:43:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55ZXVYdnVBbVIwWTBLUy1EMVAzSFRXMHRwRVQyTmtvRjF0OE9FeFVyS25mWlhwNjFlNEJScnlHTjVwbTRZTVF2Zl9zekdfY1BKSGRCWVRRWjVkWldOYmtqTzNTT25OcVVsLXc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘Tantara’ star Song Hye-kyo tops buzz rankings for second straight week",
+     "source": "스포츠경향",
+     "published_at": "2026-12-24T09:24:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aenlfaGdyVXk4cjd1Smcxdks4NkhPTUdMbC1GbVdvNzBjOGFPdjh6azBCbU1jQmlNN1RZdlZXdXFPaW1JQ21teEtYaXl5ZHB6a2JIY1kxeVlRWnZXQkFLc09B?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "넷플릭스의 월드컵 독점 중계에 미 의회 반발…“무료 시청 기회 보장해야”",
+     "source": "파이낸스투데이",
+     "published_at": "2026-12-24T08:46:42+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jNXdGWjk1THRHRk5yS1JDN2xTUHVOOHhEZXZhczlaYXpjZVVoMEVYRU1RRm4yQjZqZktKekRlTjQ5dVVCTmdYZTN2SURhTS04S1pqUHgtQ0RGbmpGd3FoT3FfdlJRZ3ZDTlllbg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "크리스마스 OTT 신작 라인업",
+     "source": "톱스타뉴스",
+     "published_at": "2026-12-24T08:10:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jMGhRYUVaRXpWSzBPeGRDY0xtLWdZY2ZPek1XRkNVUFNVS09XWl9kYmdMOWx6eGVWT1FJeU9PbkdqUkt3V1JJWEFQNldDdnlkcjE5bVlST0xkaUlOZDlWZEpBRjd1bmNuUDVCQzZHUjRGQQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-24T09:00:00+09:00"
+  },
+  {
+   "rank": 7,
+   "keyword": "웨이브",
+   "prev_rank": 1,
+   "rank_change": "▼6",
+   "traffic": "100+",
+   "heat_score": 64,
+   "news_count": 75,
+   "news_new_1h": 2,
+   "news_provider": "Google News",
+   "summary": "\"티빙·웨이브 12월 4주 볼거리 총정리\" — 톱스타뉴스 등 75건이 함께 보도됐어요.",
    "related_naver": [
     "웨이브 한달무료",
     "웨이브 요금제",
@@ -87,7 +651,7 @@
      "from": "suggest"
     },
     {
-     "label": "웨이브실크",
+     "label": "웨이브 투 어스 사랑으로 가사",
      "from": "suggest"
     }
    ],
@@ -97,6 +661,13 @@
      "source": "톱스타뉴스",
      "published_at": "2026-12-24T09:37:03+09:00",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9fQUtWNEpfaEczdV9nUkV5OVB6QVdMX0JGYnI0N2thdEFLZ1ZkcnM1MWJvUTNHNFpnWnpWemVSVlF1LXlSSGNBWHB5RHhNQUxUd2tVRlFMaWlfQlM4bGNPdHBwOWt0b1VwLTdJUmZkak9OUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘연애남매2’ 밤샘 데이트 후 오전 7시 귀가…러브라인 흔들",
+     "source": "매일경제",
+     "published_at": "2026-12-24T09:27:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fb0pNWmpYZ1JqZmhjVVd2NkdHT1NfRV9ScEoyTE1lR0IwV0o5M0FibEVlMzg4NDNodVB4UHhNenVGNXBwbVJFX1Y5dkZsSmhEYmJNWG1sMHU?oc=5",
      "provider": "google_news"
     },
     {
@@ -119,28 +690,21 @@
      "published_at": "2026-12-23T21:31:47+09:00",
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRQjZtZllvM1h0T0xjOFZ1Z19jVjN3dnBwWm1xeV9uTXl5V0c5aUQwakVKTW5rN2lCVFROdHdUSGplNl95cVBwbkZKcUl4X3NES0hF?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "최은주 감독이 이끈 「세자의 밤」 AI 연출, 주식회사 필름뉴웨이브 41부작 완성의 중심",
-     "source": "유스연합",
-     "published_at": "2026-12-23T21:31:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8teEx6emVwd09IendIREdFWjhYbmltYlFSQzhkSTQtc3dkRTM1ZHJRUFEzWUV3WHh5N09sQ0tOSTRVVGg1VjFIU3ppWnJFQ3Q2M3NB?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T08:50:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 8,
    "keyword": "넷플릭스",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "▼6",
    "traffic": "2000+",
-   "heat_score": 96,
+   "heat_score": 78,
    "news_count": 86,
-   "news_new_1h": 6,
+   "news_new_1h": 8,
    "news_provider": "Google News",
-   "summary": "\"[공식] 송혜교, 화제성 2주 연속 1위…`천천히 강렬하게`도 통합 1위\" — 마이데일리 등 86건이 함께 보도됐어요.",
+   "summary": "\"[TF리뷰] '크로스2', 속편도 비껴가지 못한 '넷플릭스 코미디 잔혹사'\" — 더팩트 등 86건이 함께 보도됐어요.",
    "related_naver": [
     "넷플릭스 요금제",
     "넷플릭스 성인인증",
@@ -181,16 +745,30 @@
      "from": "suggest"
     },
     {
-     "label": "넷플릭스 순위",
+     "label": "넷플릭스 요금제",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "[공식] 송혜교, 화제성 2주 연속 1위…`천천히 강렬하게`도 통합 1위",
-     "source": "마이데일리",
-     "published_at": "2026-12-24T09:51:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xa3RlZDZ2N0ZHQnNYSnh2dzdjdHlOZFI1VTBPY25haUZVc002eTV1eHktMUo5ZEVSdlBCcktpa2IyYmxvWnd1S1hJblFyWnh0ZEl4WW5aODItMnVXYlNISFd3WWE5Zw?oc=5",
+     "title": "[TF리뷰] '크로스2', 속편도 비껴가지 못한 '넷플릭스 코미디 잔혹사'",
+     "source": "더팩트",
+     "published_at": "2026-12-24T10:00:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zRWhUMENhY0xtZEJGMktQYUZlMWxYWng1SGk0M2pDN3I3RUtZOHJfMWJnQW5pUnl1RjlnLVk4YmhtRlBFblNmbEtWWWdhNDBwU21ZUEJNLTlvTUh20gFXQVVfeXFMTXNSS2lHSXRsNTE5bHlHMll6MUlWclZVelpXLTJWcHlGNFdyZ3hqMlFiNUgwTmJ0Y21MOUxId2pRUm1fc0FFWXJ1UkIwV2oyUmVyY2FhZWR3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "송혜교, 2주 연속 화제성 1위…’천천히 강렬하게’ 통합 정상 (‘천천히 강렬하게’)",
+     "source": "MHN스포츠",
+     "published_at": "2026-12-24T09:56:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wTHhacnlrYlVVXzFtWTNRaXZfUGhiVEV3TjZLNmNqQ3NwLWxFOUxQdmtqR29UQlhPWDZVakpCblJjOTJNVHBLd09rRjF1SkpOeU5OZ1ZTZE9DbEpNc2ZjZXdtcw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "넷플릭스, 2030·2034 월드컵 미국 독점 중계",
+     "source": "재경일보",
+     "published_at": "2026-12-24T09:48:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1nWXAxUFBOVzYtcFR3YkxMRlZhR0M4NWZGbl8zV0dXdmVsOUFVeGpBUEZwdlUzZzhjWjQxMmQyUEdXbWJqYTYxZElSVQ?oc=5",
      "provider": "google_news"
     },
     {
@@ -201,40 +779,26 @@
      "provider": "google_news"
     },
     {
-     "title": "김설현, 가창법부터 시대 고증까지… “익숙한 창법 벗어나 연습 많이 했다” (‘천천히 강렬하게’)",
-     "source": "MHN스포츠",
-     "published_at": "2026-12-24T09:40:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zMnM4TnJGTnZxV1Y2a0ZDbEZTSlk1ZDVqcm9LclVSMXdObktUM1VkbVFZTTFDMEFuQklNaTZiSzVHZVA0WF84RHdlVlkydWtObkhRU2I5MlFNcTVFRkN4N1JKWQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "넷플릭스, '케데헌' 발판삼아 라이선싱 시장 공략에 베팅",
-     "source": "연합뉴스",
-     "published_at": "2026-12-24T09:30:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JeDBGQzQ5bURGQWtoOTlSTXVZQWNuYk4yQlViMzY5RjhiaWo2SHRnZTh4WG1pQnFMbmJwbUxsNmxCWjY4aHhRQjl2dUlHcno4X0xiTFdZUmtHSk3SAWBBVV95cUxPenluN05OQVBmRnNOQUFIcm9Gc0l6SnFBOWxMOW94VGxTak11OGxxa3VqLXFBX3k5ZjJXSTJsOTJtMGJUMXQ3RzNJLVVGNXNKTHlIVFNUNGZHcmcwVWlYSzg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "송혜교, 2주 연속 화제성 1위…’천천히 강렬하게’ 통합 정상 (‘천천히 강렬하게’)",
-     "source": "MHN스포츠",
-     "published_at": "2026-12-24T09:25:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wTHhacnlrYlVVXzFtWTNRaXZfUGhiVEV3TjZLNmNqQ3NwLWxFOUxQdmtqR29UQlhPWDZVakpCblJjOTJNVHBLd09rRjF1SkpOeU5OZ1ZTZE9DbEpNc2ZjZXdtcw?oc=5",
+     "title": "‘케데헌’ 흥행에 넷플릭스, 라이선싱 사업 키운다",
+     "source": "재경일보",
+     "published_at": "2026-12-24T09:42:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yMnNUeTNaUkNVT1dWVTQ1VER1bUp2NnhTSGFHM0tVNG5YcHZYUEV2T1kwS0dlUktOS1VDUjhGYTN0WmI4d0dCU09JNA?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T08:40:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 9,
    "keyword": "의령군",
-   "prev_rank": 2,
-   "rank_change": "▼1",
+   "prev_rank": 3,
+   "rank_change": "▼6",
    "traffic": "100+",
-   "heat_score": 78,
-   "news_count": 92,
+   "heat_score": 60,
+   "news_count": 93,
    "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"의령군, 남북6축 고속도로 국가계획 반영 기념 선포식 개최\" — 미디어팜 등 92건이 함께 보도됐어요.",
+   "summary": "\"의령군, 남북6축 고속도로 국가계획 반영 기념 선포식 개최\" — 미디어팜 등 93건이 함께 보도됐어요.",
    "related_naver": [
     "의령군청",
     "의령군 인구",
@@ -275,7 +839,7 @@
      "from": "suggest"
     },
     {
-     "label": "의령군청 홈페이지",
+     "label": "의령군수",
      "from": "suggest"
     }
    ],
@@ -319,14 +883,14 @@
    "pub_at": "2026-12-24T08:40:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 10,
    "keyword": "cj그룹",
-   "prev_rank": 3,
-   "rank_change": "▼1",
+   "prev_rank": 4,
+   "rank_change": "▼6",
    "traffic": "100+",
-   "heat_score": 71,
+   "heat_score": 53,
    "news_count": 55,
-   "news_new_1h": 4,
+   "news_new_1h": 3,
    "news_provider": "Google News",
    "summary": "\"CJ, 연말 성금 20억원 기탁…'꿈지기' 철학으로 상생경영 실천\" — 위키리크스한국 등 55건이 함께 보도됐어요.",
    "related_naver": [
@@ -361,15 +925,15 @@
      "from": "suggest"
     },
     {
-     "label": "cj그룹 인사",
-     "from": "suggest"
-    },
-    {
      "label": "cj그룹 조직도",
      "from": "suggest"
     },
     {
      "label": "cj그룹 계열사",
+     "from": "suggest"
+    },
+    {
+     "label": "cj그룹 회장",
      "from": "suggest"
     }
    ],
@@ -411,565 +975,6 @@
     }
    ],
    "pub_at": "2026-12-24T08:40:00+09:00"
-  },
-  {
-   "rank": 5,
-   "keyword": "고현정",
-   "prev_rank": 4,
-   "rank_change": "▼1",
-   "traffic": "2000+",
-   "heat_score": 84,
-   "news_count": 50,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"고현정 시사회 참석 “영화 ‘신병’ 시사회! 민호 파이팅”\" — 재경일보 등 50건이 함께 보도됐어요.",
-   "related_naver": [
-    "고현정별세",
-    "고현정 하객룩",
-    "고현정 자녀",
-    "고현정 나무위키",
-    "고현정 다이어트",
-    "고현정 롱샴",
-    "고현정 리즈",
-    "고현정 가방"
-   ],
-   "related_topics": [
-    {
-     "label": "55세",
-     "from": "news"
-    },
-    {
-     "label": "신병",
-     "from": "news"
-    },
-    {
-     "label": "미모",
-     "from": "news"
-    },
-    {
-     "label": "독보적",
-     "from": "news"
-    },
-    {
-     "label": "고현정 근황",
-     "from": "suggest"
-    },
-    {
-     "label": "고현정 나이",
-     "from": "suggest"
-    },
-    {
-     "label": "고현정 정용진",
-     "from": "suggest"
-    },
-    {
-     "label": "고현정 전남편",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "고현정 시사회 참석 “영화 ‘신병’ 시사회! 민호 파이팅”",
-     "source": "재경일보",
-     "published_at": "2026-12-24T09:34:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mdGJ5OHE5Tm9ja2FCMzhiUkw0QUloWElSb0V1MnpQUG53Y0xyeE05RVdDSHVHc3FJYng2YUx0bFc2ZUFiWHJhMUs0Zw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "미스코리아가 대체 몇 명이야…하정우♥차정원 결혼식 한 컷에 4명, ‘솔로지옥5’엔 3명",
-     "source": "매일경제",
-     "published_at": "2026-12-24T07:38:07+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBsNEw2UHRoZUhzTUU5MWlzRjhVZElXc3psNDdJcllIUUpERlZmWHR4THg3b090VWlMRFptUXQ5ZjB6QjNncjNwSnVtLUFIc01iTEVyX2wxOA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "`55세` 고현정, 대체 얼마나 어려진 거야…한상진도 감탄한 미모",
-     "source": "마이데일리",
-     "published_at": "2026-12-24T05:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PaWpGQ0YwdlFwNDFiWmVqbXFONVhYMnk4NURiOGNsYlZuN0U4d3FWazFTeGRNWnJCSUtTLUVHOXY3LU5IZDhjdG5tbDhLa0ZNR29GbDJlS1pFMlhqcXAxZg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "고현정, 시사회룩 보니...브라운 스웨이드 자켓+명품백으로 시크미 폭발",
-     "source": "조이뉴스24",
-     "published_at": "2026-12-22T22:14:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE96Ml9ET1FtU3BuZFY5R18xMmNTcVMtVzZEanY2YjhELW5uV3EzcG5INXdtdE1pQndLc0k3NWRRbi0xMFFKZ18xTld1TVh6NFk?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "55세라니 믿기질 않네…영화 시사회서 근황 포착된 '여자 연예인'",
-     "source": "위키트리",
-     "published_at": "2026-12-22T21:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZNWtYWFlDTTA5SlYwWlo1Qmgxd3A1UlowNE5SNHRRRlpsUmFmTk1xN0dRTXp6TGR0S3pYUU4wRmdmTEFfNzlGZXI4Q1F3OUJGUTFvVmlR?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-24T08:30:00+09:00"
-  },
-  {
-   "rank": 6,
-   "keyword": "주주",
-   "prev_rank": 5,
-   "rank_change": "▼1",
-   "traffic": "200+",
-   "heat_score": 73,
-   "news_count": 96,
-   "news_new_1h": 8,
-   "news_provider": "Google News",
-   "summary": "\"TBH GLOBAL, 최대주주 우종완 등 주식 1만397주 증가…금강레저산업…\" — 디지털투데이 등 96건이 함께 보도됐어요.",
-   "related_naver": [
-    "주줌",
-    "주주 뜻",
-    "주주동물원",
-    "주중",
-    "주중 뜻",
-    "귀주주중주",
-    "이번주 주말 날씨",
-    "주주헤어"
-   ],
-   "related_topics": [
-    {
-     "label": "주주환원",
-     "from": "news"
-    },
-    {
-     "label": "확대",
-     "from": "news"
-    },
-    {
-     "label": "최대주주",
-     "from": "news"
-    },
-    {
-     "label": "자사주",
-     "from": "news"
-    },
-    {
-     "label": "주주명부",
-     "from": "suggest"
-    },
-    {
-     "label": "주주총회",
-     "from": "suggest"
-    },
-    {
-     "label": "주주 당비 디시",
-     "from": "suggest"
-    },
-    {
-     "label": "주주클럽",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "TBH GLOBAL, 최대주주 우종완 등 주식 1만397주 증가…금강레저산업 장내매수 영향",
-     "source": "디지털투데이",
-     "published_at": "2026-12-24T09:41:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZS3BMNnNzV3B2bWtRSDBlRjF0MGppcG1ZekQxZkJfdmJfZGtQRzF1NllkUDFlS3E2WTBDVVRLZmtGTkJiS3BQa21uQXh5bW5tZ3luVkVWeFpiUEFPbjQ1WmJRb1ZoU0gzWVppMkFtc0Y1RUowZkVjd0RmTQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "주주제안 문턱 높이는 일본...한국 상법 개정과 엇갈린 이유",
-     "source": "더 이코노미",
-     "published_at": "2026-12-24T09:33:43+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PbUtRQUw3eGgzWmhJUDh2eDhxUWxXYlJDOEJBRS1HdVNMX0hHNnVBVlNidW1yNUVzOVhyTkpmYnJOb0lyUmMwOWNaX0VVWkFLMzFubWhWdlZ2VmpheDVxTC1qYTNMb25PaWxJOEFEVdIBc0FVX3lxTE92cE0ycEpPc2hXQUNaSVZuY1lQUW5hMUpEZTZSbzlFOF8tUm5MVkxXdFFuWVdBcklMbnlJWFFwSEI3Z3EtamxBeGIycW5wUlRrUGlXekx2N1pDdHM5Z2ZJWVdEbTVObmdEMFQxczdhdkVheDA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "티비에이치글로벌 최대주주 등 지분 10,569,954주로 증가…비율 51.62%에서 51.67%로",
-     "source": "파이낸스투데이",
-     "published_at": "2026-12-24T09:32:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94WjR4ZjcxUHNPZXotWUplUzUwTnc0SkYzaFQySUVyeDl0SGxDNEQ1YmR0bVd2WG5tSmFsUlpXeEdtb1llaVJGT25xMHdoMmVUeGdfT1hNLWkzSlliMW51N2o1ZHpxVXQ5YmRaUA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "日, 회사법 개정 추진…주주제안 요건 강화·실질주주 공개 제도 신설",
-     "source": "알파경제",
-     "published_at": "2026-12-24T09:24:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mTFJFTk9JWVpxR1dTb21YLWVTSENBa2hrS2VYNS1paTVXaWhwWUNnQ1UwbXAtLVc5T0hLWlRUdEdzWXEyNTMzdGxLNFJRTDdCWUpsQzBKeWhrWkhscDFuckFtaXI1T1FMOE5JSUdR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[특징주] 루닛, 최대주주 312억 매도 소식에 17% 급락",
-     "source": "Chosunbiz",
-     "published_at": "2026-12-24T09:18:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYjBtYW44RDJmU3BkRkRfMWZmNHUtU3pTSkloV244dHpQcEE5a2pMbko4SnE4WVZGeVBYUVJiNWhwWXdOSUNrVUJ5YkQ4TWtjSXdQakdoQ3R3dFFHOXdOZFQxYjh0Ujdra05rRG5pMUZSQW9RQ3ZHMUJOcTA2anFaY1EzT3lxVDdm?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-24T08:20:00+09:00"
-  },
-  {
-   "rank": 7,
-   "keyword": "원자력 잠수함",
-   "prev_rank": 6,
-   "rank_change": "▼1",
-   "traffic": "200+",
-   "heat_score": 68,
-   "news_count": 74,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"996억 쏟는 ‘장보고 N사업’…핵잠 확보 첫걸음 [Focus 인사이드]\" — 미주중앙일보 등 74건이 함께 보도됐어요.",
-   "related_naver": [
-    "원자력 잠수함 한국",
-    "원자력 잠수함 관련주",
-    "원자력 잠수함 있는 나라"
-   ],
-   "related_topics": [
-    {
-     "label": "핵잠",
-     "from": "news"
-    },
-    {
-     "label": "핵잠수함",
-     "from": "news"
-    },
-    {
-     "label": "내년",
-     "from": "news"
-    },
-    {
-     "label": "핵추진잠수함",
-     "from": "news"
-    },
-    {
-     "label": "원자력 잠수함 한국",
-     "from": "suggest"
-    },
-    {
-     "label": "원자력 잠수함 보유국",
-     "from": "suggest"
-    },
-    {
-     "label": "원자력 잠수함 반대",
-     "from": "suggest"
-    },
-    {
-     "label": "원자력 잠수함 단점",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "996억 쏟는 ‘장보고 N사업’…핵잠 확보 첫걸음 [Focus 인사이드]",
-     "source": "미주중앙일보",
-     "published_at": "2026-12-24T05:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QLUk1RFpDNWNPYjBtZTZyLThjM2U5VWN2VzQtbUtjQ2VOWTJtZjJxb29rLW9ZNl9NMVdzVjlMQmJKZmxQU0UwM0NOcVQ1WEhRNEdrSGJJNGNFOFVvbkFsQjJR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "일본, 새 안보 전략으로 방위력 강화…재원·핵잠수함 논란 과제",
-     "source": "토큰포스트",
-     "published_at": "2026-12-24T02:12:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vRlhMeThOTTBYNzRqZzNKcWN1a1VZUkJsc3ZmSFNiRGVnMHc5c3lQekc3NHpIX1RhVGdxa29wRk4zOUtESUl1VXZ1MDJKVlNWa2JXR3hBY9IBXEFVX3lxTE1EcTVCdmpSSnZWNzE4OUxWTGJtOFFNTURlb2QtbzA3Qy1RY0o2OHpTbWlPZ18wU1l2Vm5zMEI2RkhKdGVnTjk0aGpybGllWDJwNUdjY2prLWxRZUpj?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "정부, 핵잠 확보·운영 방안 논의…핵잠 범정부TF 3차회의 개최",
-     "source": "세계일보",
-     "published_at": "2026-12-23T23:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zNHZGNzJ6TVprLUZlMXJaRUtVY285OE5LRFNYR2N0VGRYekxGZmRXUTlhWWQtZF9tQnBET1dZTGlEVVRBeHhIVm5Id3pDNEtCZXRyWWNEQ0I?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "\"특수선 키워야 조선소 산다… 이젠 한국형 핵잠에 도전\" [논설실의 뉴스 진단]",
-     "source": "파이낸셜뉴스",
-     "published_at": "2026-12-23T18:17:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTdlhDN3BUdGFGVkZhT19GaC15bG1NbXRIYTB0aUhTaW1qMEpJbUxCd1NVdnY0Q1U2b0RpNjE5TERJenVpSVZVQ0ZoeGp3OHYtQnRqVWlZQjF6dw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "핵추진잠수함 내년 건조 착수…한미 협의·특별법 제정 속도",
-     "source": "포쓰저널",
-     "published_at": "2026-12-23T17:50:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hamhaZzJYeF9rRjdVM21mZ2lmVXViN3NBODZPeF9QbGpRaXN3WUl5Q0JJajJNa0VuUDcyZTFhN2xnUEpqVTBqb0M0NURhbnBnd3lCV0l0a0RybjFHZFhrRVhUTzY?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-24T08:20:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "용인시",
-   "prev_rank": 7,
-   "rank_change": "▼1",
-   "traffic": "200+",
-   "heat_score": 67,
-   "news_count": 100,
-   "news_new_1h": 11,
-   "news_provider": "Google News",
-   "summary": "\"용인시, 수지~판교 잇는 경기 편하G버스 P6900번 운행\" — 기호일보 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "용인시청",
-    "용인시장",
-    "용인시 날씨",
-    "용인시 평생학습관",
-    "용인시 처인구",
-    "용인시 인구",
-    "용인시 지도",
-    "용인시장 맛집"
-   ],
-   "related_topics": [
-    {
-     "label": "통과",
-     "from": "news"
-    },
-    {
-     "label": "용인시의회",
-     "from": "news"
-    },
-    {
-     "label": "의원",
-     "from": "news"
-    },
-    {
-     "label": "조례안",
-     "from": "news"
-    },
-    {
-     "label": "용인시청",
-     "from": "suggest"
-    },
-    {
-     "label": "용인시 날씨",
-     "from": "suggest"
-    },
-    {
-     "label": "용인시도서관",
-     "from": "suggest"
-    },
-    {
-     "label": "용인시 처인구 날씨",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "용인시, 수지~판교 잇는 경기 편하G버스 P6900번 운행",
-     "source": "기호일보",
-     "published_at": "2026-12-24T09:44:24+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLRHZHZG4zOHpVRXpTUUxhTUxIa3ZhU3ZuQWJFZW1wT2Q3U1d0MW92T2lYbUtELU9pbmV4NmJSMklMdFM1NXJNOW1TZVhsYTV3WlJ3VUduT09JRTZfdVotaEk1QzBVUnNpU2xxUk1WYw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "오산~용인 고속도로 뚫리는데…용인~서울 정체 해소는 숙제",
-     "source": "아시아투데이",
-     "published_at": "2026-12-24T09:31:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZZlhIbFVtcFBzMUtjeXRaWHd5eHdxb3hBd2d0QzlpU0U2cmI4VkQ4clUta2JsdDZWclk3dzl4OGJjUXdoWXNrYWdkTG51WVphS3o5NmxzWG5TbU54dFNuMGo1Z1czZ0p0N05FTy13?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "용인시, 수지~판교 직행버스 운행···출근길 혼잡 완화",
-     "source": "이뉴스투데이",
-     "published_at": "2026-12-24T09:20:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFcnVqWVZUVXNUdjVxODVFdWtpX08waFhEZHZNVnVjcExodENHRENBV2dBVmxSMzJyUHBBSnczSWItVW81aXZCcEpVNjg5LWFJRUtjN1RPS09KRE85UEdaQkR3NzdhYXFWZ0xEaERUcznSAXRBVV95cUxQaDFrdE5STTFkeGxvaE5fR2FOSDlUOGtGcVMzdVA5T25nNU9oUUgxVDBJS0s0M2Yta0FsWl9uRTRIWU1lSnFVc1RHTzN0MV9jX3VJTVVCNFZkZXkzR01ldHlyMjBpb01OOW5KSjl6aHZWWE9tSA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "용인시·UNIST, 제6기 반도체 AI 최고위과정 수료식 개최",
-     "source": "국제뉴스",
-     "published_at": "2026-12-24T09:14:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52VUpabWlBVkVTdTh2dFdfUnl6NVl3M0JtX1plT1J0d0pKYV9wSVFvcFRUdXNsNDgxb3F3dVpLUTV2NTRuMkcwLUhHaFppR256MjJnUUFoa2U1ZEpvbzAxaFQxaHQ0WVAwTFFSTXZ3?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "용인시, 제9차 자살예방회의 열고 관계기관 공동 대응 논의",
-     "source": "국제뉴스",
-     "published_at": "2026-12-24T09:13:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Zc29JS2FvemdDeVZBMWRpMldfU3VTdmNyWEVMNHNFY0R0aVVKTWRpSkE5LXdDOHhwYkpjVU00ZHQtc0RyNFpwa05hNUFjZ1FjR0JyUHlnb1pFSHV1YXQwRWdpS21fbERIeHhQbHJ3?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-24T08:20:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "이현중",
-   "prev_rank": 8,
-   "rank_change": "▼1",
-   "traffic": "1000+",
-   "heat_score": 72,
-   "news_count": 89,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"이현중, G리그 쇼케이스 마쳐…NBA 계약 정조준\" — 재경일보 등 89건이 함께 보도됐어요.",
-   "related_naver": [
-    "농구 이현중",
-    "이현중 g리그",
-    "이현중 g리그 일정",
-    "이현중 nba",
-    "이현중 경기일정",
-    "이현중 나무위키",
-    "이현중 일정",
-    "이현주 에이프릴"
-   ],
-   "related_topics": [
-    {
-     "label": "NBA",
-     "from": "news"
-    },
-    {
-     "label": "쇼케이스",
-     "from": "news"
-    },
-    {
-     "label": "윈터",
-     "from": "news"
-    },
-    {
-     "label": "경기서",
-     "from": "news"
-    },
-    {
-     "label": "이현중 키",
-     "from": "suggest"
-    },
-    {
-     "label": "이현중 nba",
-     "from": "suggest"
-    },
-    {
-     "label": "이현중 경기 일정",
-     "from": "suggest"
-    },
-    {
-     "label": "이현중 nba 가능성",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "이현중, G리그 쇼케이스 마쳐…NBA 계약 정조준",
-     "source": "재경일보",
-     "published_at": "2026-12-24T09:49:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxUnhDaTJjNXM5a1FiM1dCTnZyaGJUeUNSU3QySXBsUmJBVFgzY1NQTzExU2d0c3FKMUhxdFJCSnZ5UnppcTFCXzUzTQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이현중, G리그 쇼케이스 12점…팀 패배",
-     "source": "재경일보",
-     "published_at": "2026-12-24T09:20:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1VQXBHNkVFNzVZSVB4UnJCVFRhMmQtcWowSmJNRnJJdTRDaTJmR2FneHhZb01QV3pFekJpNHY2S1VHMjhaV2hjZXpqVQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "\"현중이는 무조건 NBA 갈 거라 생각한다!\" 미국 대신 일본에서 도전하는 절친 최준용의 응원 메시지",
-     "source": "머니투데이",
-     "published_at": "2026-12-24T07:51:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tcHozN1NwX2ZHb0Z2dURxV1FwVVVGY3pOdmZIREdBQVAxNi04TkRfNFZqckNyODFocXo1Z1BldllzdmtrQUFFQ3lIc2VhWVpDUjM2NVZENWhVa0dINFBKcDUwVHFpUjhiVWfSAW9BVV95cUxNYWlheDJydjU3ZmNrTGZTSjlaaEhiNUxjaUl3YTBFeGZiX3BqWEx4R2dMZWF6T1BGTXVpektUVU45dXJFSFdzUzkyWEJBd3hxRHRqdEt5QzIycnhmRHdRbV9JZHlGNk55LW5OY3hLakk?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "\"현중이는 무조건 NBA 갈 거라 생각한다!\" 미국 대신 일본에서 도전하는 절친 최준용의 응원 메시지",
-     "source": "OSEN",
-     "published_at": "2026-12-24T07:51:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82QUxTZzZ0cjluR1F2aXRoS1l3NXJCb2Q2SHNac3BaN0tOcU1Wd1lMdk5lTmFYT3RkelFKOHlHV3MtSF9wR1JtelRhUzZwU0YwZm1aaQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이현중이 썼던 나가사키의 신화, 이제는 최준용이 이어간다…이적 후 최다 출전 시간 속 3점슛 3개 포함 12득점→EASL 플레이오프 진출 견인",
-     "source": "인터풋볼",
-     "published_at": "2026-12-24T07:03:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1RejBWbDVqOFBpQ1p2dnEta1ZMVE14TVI5bVVHNFdESnI5N04tLUdlaE9lUzdKTW00ZGROWGZhR25wLVVvTWFpMnVCM01FWnFRT21QTVJnYzJGR3Q4MWozd1N0S3VHRFplUUpXRkxla056ejFU?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-24T08:10:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "이더리움",
-   "prev_rank": 9,
-   "rank_change": "▼1",
-   "traffic": "500+",
-   "heat_score": 65,
-   "news_count": 96,
-   "news_new_1h": 3,
-   "news_provider": "Google News",
-   "summary": "\"이더리움(ETH) 시세 2000달러 도달 가능성은?…양자컴퓨터 대응 업그레이드…\" — CBC뉴스 등 96건이 함께 보도됐어요.",
-   "related_naver": [
-    "이더리움 시세",
-    "이더리움 전망",
-    "이더리움 클래식",
-    "이더리움네임서비스",
-    "이더리움 2배 etf",
-    "이더리움 가격",
-    "이더리움 업비트",
-    "업비트 이더리움"
-   ],
-   "related_topics": [
-    {
-     "label": "비트코인",
-     "from": "news"
-    },
-    {
-     "label": "양자",
-     "from": "news"
-    },
-    {
-     "label": "비트마인",
-     "from": "news"
-    },
-    {
-     "label": "ETH",
-     "from": "news"
-    },
-    {
-     "label": "이더리움 시세",
-     "from": "suggest"
-    },
-    {
-     "label": "이더리움 달러",
-     "from": "suggest"
-    },
-    {
-     "label": "이더리움 차트",
-     "from": "suggest"
-    },
-    {
-     "label": "이더리움 전망",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "이더리움(ETH) 시세 2000달러 도달 가능성은?…양자컴퓨터 대응 업그레이드 '눈길'",
-     "source": "CBC뉴스",
-     "published_at": "2026-12-24T09:39:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0YmhpY1k5RVVDX0daSDI0Uzg2Vlg5R3Flckx4S196dFV2ekhac0V1YmJxUHNibXc3bUhTU2hSUXVfbmVTdEJHc0dmVU5zOU5jTXM1eGJGLXJwRTlBRF9JY25idnRuYThK?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "거래자 熬鹰, 이더리움 644만달러 매수 포지션",
-     "source": "토큰포스트",
-     "published_at": "2026-12-24T09:36:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IenVXUzAyVVpMY29Hc0RweGNtMGJtQlQxaTJTem03OG8tLU1oalVzTm1xNDIwVE5lNW1UaGF5Q0Y1SHBDOURMb2pSSElxY3dnalZaMm9IUnYtcE43VGd4ZtIBZkFVX3lxTE53cDR2OHktWlJuWVNzTHFMcVlXRG4wSlk4RW9qRE5paHlFRndEQnk3UkhTRHZPaEJNZHFEekp3MnpOeEFMNXhHNUhERFJJa1g2dEpPMHVJS3ZPYjJ5amdWemxBS0VmZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[시세] 이더리움(ETH) 1.26% 밀렸다…1,525.33달러 시험대",
-     "source": "코인리더스",
-     "published_at": "2026-12-24T09:09:31+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE16MkgtTGx2eHJVUm1sSWxFdUkxbXZkRHN3SmE1cnZmbUFXM3pkZVFNWDhhTTFIXzB0M3h6SE1xcG0zZld3cVdRak5n?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "모건스탠리 \"비트코인, 양자컴퓨터 대응 뒤처져\"…이더리움·솔라나는?",
-     "source": "디지털투데이",
-     "published_at": "2026-12-24T08:52:12+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBER0VrZm9DcUE3bGs4YnFrZ3NCVFlkZGJZUFlqQmw4bEJtczFaZHFacVZzN1U2SGpfenQ4dXBQV2lRU29uV0dOWEU2cjdJdHRSeVczeUk5bDhRenIyVDc3dWJCRnZKeVVBQWVDcmtrRHdEdnM?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "비트코인·이더리움 선물 ETF, 분배 뒤 1월 청산",
-     "source": "코인리더스",
-     "published_at": "2026-12-24T08:47:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBPcUMtWkJKQVVNMVQ2Zkgtdmc2VHI2bThMVm9ROFJTLWhsU2RfSUpZU3RWLUpyYS1WeWZVcVdSWWFxczhmMHpySkFB?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-24T08:10:00+09:00"
   }
  ],
  "daily": [
@@ -1150,5 +1155,5 @@
   "news_count": 99,
   "at": "2026-12-23T23:55:26+09:00"
  },
- "daily_runs": 43
+ "daily_runs": 44
 }
