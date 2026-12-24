@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-25",
- "updated_at": "2026-12-25T07:40:34+09:00",
- "updated_at_unix": 1798152034,
+ "updated_at": "2026-12-25T07:55:24+09:00",
+ "updated_at_unix": 1798152924,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 6,
+   "ok": 8,
    "total": 10
   },
   "google_suggest": {
@@ -22,27 +22,591 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 8,
-   "total": 347,
+   "ok": 9,
+   "total": 580,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 2,
-   "total": 22,
+   "ok": 1,
+   "total": 12,
    "http": 200
   },
   "news_provider_last": "google_news",
   "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-25T07:40:34+09:00"
+  "fetched_at": "2026-12-25T07:55:24+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "สภาพอากาศ",
+   "keyword": "날씨",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "50000+",
+   "heat_score": 100,
+   "news_count": 92,
+   "news_new_1h": 12,
+   "news_provider": "Google News",
+   "summary": "\"[오늘날씨] 크리스마스 날씨, 전라서해안 30㎝ 눈…주말 영하 16도 한파\" — 공감신문 등 92건이 함께 보도됐어요.",
+   "related_naver": [
+    "오늘날씨",
+    "잔잔한 파도에, 부부의 화창한 날씨 시즌2",
+    "서울 날씨",
+    "부산 날씨",
+    "날씨예보",
+    "전국날씨",
+    "대구날씨",
+    "내일날씨"
+   ],
+   "related_topics": [
+    {
+     "label": "성탄절",
+     "from": "news"
+    },
+    {
+     "label": "한파",
+     "from": "news"
+    },
+    {
+     "label": "연휴",
+     "from": "news"
+    },
+    {
+     "label": "서해안",
+     "from": "news"
+    },
+    {
+     "label": "날씨예보",
+     "from": "suggest"
+    },
+    {
+     "label": "날씨누리",
+     "from": "suggest"
+    },
+    {
+     "label": "날씨 서울",
+     "from": "suggest"
+    },
+    {
+     "label": "날씨의 아이",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "[오늘날씨] 크리스마스 날씨, 전라서해안 30㎝ 눈…주말 영하 16도 한파",
+     "source": "공감신문",
+     "published_at": "2026-12-25T07:45:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40Uk5JNTBEMTdBWTEyV0JzYjlCb0JpTy05SHFCemR4dWd0alZ5Mm1Tb05Dc3M0OEtDdC1NVF9uTDI3Q0kxOHYyUkpyWTB3bHc0U0VXQUpmSUV6VGpVNnYwWG90cHJJWW4t?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[오늘날씨] 크리스마스 오후 한파 시작…전라·제주 30cm 이상 폭설",
+     "source": "톱스타뉴스",
+     "published_at": "2026-12-25T07:33:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkVXhIVzc2RFg5Y0owem1SUlpQUVNlYWJ5c2hrOHh6RXJEUU53RVoyZnA4bDYxemxKYllnSExJZHVLYWF6c29mSzB4Sm05d3Vrd00xRjJybU9CaVpsVTZhOXZLU3dhQTdSM1lwSmJ1N1ZRUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[오늘 날씨] 크리스마스 이브, 추위 대신 미세먼지 '나쁨'",
+     "source": "머니투데이",
+     "published_at": "2026-12-25T07:29:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iVW11NTUxYVEycmdTUFBjbl84c2hBUFhZV01TQ3VNNU1BMkJDTWxxeF9HLU1qY1dEd3YwTV9MS0p6R0s2ZVg0V0JuSU55YUF5Rkc3Z0FQSVpoWkhYcmxfLVRvMl9ZZ0t6dGxr0gFwQVVfeXFMTzN6V2ZVS0RoUG1BazNveEo2MGotR1NLcmlySTFEN0pvcVNhMGJ1ZWpSemcwclVxRzM1QWlCR0RHWWhEdVp2SHg3QUpnOHREcGotbDhjX1VjbV9ZQkhHZDFFX2tkcmdZSkRyZm5KS2RqUA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[기상청 강원 오늘날씨] 흐리다가 차차 맑아져…낮 최고 9도",
+     "source": "핀포인트뉴스",
+     "published_at": "2026-12-25T07:28:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vTllHTjdtdnpHd29XOWRQNkVFRnJKM20tVHFSLVpFY3R1VUk3SXhGbV93cXVud2VSRU45TEN6ZS1oTnJIaHJnWXZWQWlYUFNKVDItZnpYOEtwZ2tJeVhHMG9WemIwRDRwY0FSYzNxVFJQZ1XSAXdBVV95cUxOQ0ZXc1FGcmxVblJDNWI3dW10WHNZTnMxaTgzdk1aT3F3WWlYTThpU19oSGZfTjRGNm1vd2wtUDZ3SlMzWTlZRmRhYmxOcmtXZDg1RkZkTWY4UEtETzZ6UVpwQzVuQUJwdmNCR3E2cU5DaFZHbFlaVQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[기상청 대구·경북 오늘날씨] 흐리고 비 또는 눈 내려…낮 기온 3~9도",
+     "source": "핀포인트뉴스",
+     "published_at": "2026-12-25T07:27:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95X01kT2JiNkFBdTR2empKQmhEeEw3ODBzRC1DNGV2S3Y1M2tTUnh2YUc1MU5SRW1QQUdBZmUwemVjczJuWktMUl94MkdOMGNUUGd3M2FIRFNYQVQzY0J3SkVDVlFwZnB1WDFKVFo3X3NmZWvSAXdBVV95cUxNV2FDSS1kVnZ4NmNJZWhTT2RWN2p6ODdEc3VVUFBNa1VRU1UtSWVGdndtcnVyTVdIdnFjeVdxcGJyMFF3cFZsYy1DWWJEaGxxVjlyd1pPeDk2WlNGRktsYUJrWDcwN3VIVGJZY3pnQU4yY0ZNNE11Yw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-25T06:50:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "weather",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "2000+",
+   "heat_score": 85,
+   "news_count": 92,
+   "news_new_1h": 8,
+   "news_provider": "Google News",
+   "summary": "\"[오늘 날씨] 크리스마스 이브, 추위 대신 미세먼지 '나쁨'\" — 머니투데이 등 92건이 함께 보도됐어요.",
+   "related_naver": [
+    "weather 뜻",
+    "bbc weather",
+    "Rockfish Weatherwear",
+    "under the weather",
+    "weathered",
+    "bom weather",
+    "weather vane",
+    "weathering"
+   ],
+   "related_topics": [
+    {
+     "label": "날씨",
+     "from": "news"
+    },
+    {
+     "label": "성탄절",
+     "from": "news"
+    },
+    {
+     "label": "한파",
+     "from": "news"
+    },
+    {
+     "label": "연휴",
+     "from": "news"
+    },
+    {
+     "label": "weather aurora il",
+     "from": "suggest"
+    },
+    {
+     "label": "weather today",
+     "from": "suggest"
+    },
+    {
+     "label": "weather 뜻",
+     "from": "suggest"
+    },
+    {
+     "label": "weather tomorrow",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "[오늘 날씨] 크리스마스 이브, 추위 대신 미세먼지 '나쁨'",
+     "source": "머니투데이",
+     "published_at": "2026-12-25T07:29:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iVW11NTUxYVEycmdTUFBjbl84c2hBUFhZV01TQ3VNNU1BMkJDTWxxeF9HLU1qY1dEd3YwTV9MS0p6R0s2ZVg0V0JuSU55YUF5Rkc3Z0FQSVpoWkhYcmxfLVRvMl9ZZ0t6dGxr0gFwQVVfeXFMTzN6V2ZVS0RoUG1BazNveEo2MGotR1NLcmlySTFEN0pvcVNhMGJ1ZWpSemcwclVxRzM1QWlCR0RHWWhEdVp2SHg3QUpnOHREcGotbDhjX1VjbV9ZQkhHZDFFX2tkcmdZSkRyZm5KS2RqUA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[기상청 대구·경북 오늘날씨] 흐리고 비 또는 눈 내려…낮 기온 3~9도",
+     "source": "핀포인트뉴스",
+     "published_at": "2026-12-25T07:27:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95X01kT2JiNkFBdTR2empKQmhEeEw3ODBzRC1DNGV2S3Y1M2tTUnh2YUc1MU5SRW1QQUdBZmUwemVjczJuWktMUl94MkdOMGNUUGd3M2FIRFNYQVQzY0J3SkVDVlFwZnB1WDFKVFo3X3NmZWvSAXdBVV95cUxNV2FDSS1kVnZ4NmNJZWhTT2RWN2p6ODdEc3VVUFBNa1VRU1UtSWVGdndtcnVyTVdIdnFjeVdxcGJyMFF3cFZsYy1DWWJEaGxxVjlyd1pPeDk2WlNGRktsYUJrWDcwN3VIVGJZY3pnQU4yY0ZNNE11Yw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[기상청 전북 오늘날씨] 오후부터 눈…내일까지 최대 30㎝",
+     "source": "핀포인트뉴스",
+     "published_at": "2026-12-25T07:25:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3al8zVW85NUt3UzZIbTJ0LWk2QXVoeUdPQUJZTi1WVkViT2h0S3o4SmtnMVlrazNOVHlUT0k0YXkwVW9kbGFDSDNLbDRMM3JvRE5Sak9aZ01PdEttdXlYN0VwRHlxSGItb1o0OTR1a005SVnSAXdBVV95cUxPbm1KSUhYbFRGbGI5eDdEXzV2Y1lFWTg4TVladkRYeURsTnlHOVRCQndKRmJQd0NqdGI1Zk5wUUd3V09pQWNRLWhqeFNQOTBOUzRLYWF3RWFKSTlFeHNqeW1WOTk1a3pKdy1yTjV5aTZDVzJscHp2bw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[기상청 전남광주 오늘날씨] '화이트 크리스마스'…최대 30㎝ 이상 눈",
+     "source": "핀포인트뉴스",
+     "published_at": "2026-12-25T07:16:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KdkM5bGNrSEJNNWJLRU9JRGptUjhFbVY1WTgtWFY2T3Fkc19VWE5IR0dwRFVFTzV6Sk9UX2hvM1VuMWthUm1CcmJzS0d3OVBqeVNkMDV4MHphZGtpb2ZmSDJfb3hFZTFHZmI4d0QzS1VvMGPSAXdBVV95cUxQVC00ZkFiaTNyTDF0RWlVeUhmNFdodlpQMUFHbkRyNmJOUko2cVNaX1pNMHhocVhoeTdFaDdORTJkcTdDTFdGOS1pZTdCclBDbmh5S1pHZ0pCa2JMVjRraWg2UkNNS1Q1bUxRTktMQXF3OWFlUGoxTQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[기상청 대전 세종 충남 오늘날씨] 오후부터 눈…서해안 시간당 1∼3㎝",
+     "source": "핀포인트뉴스",
+     "published_at": "2026-12-25T07:15:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RTWlTZEh6UGJLekpuSzRRYktqMWdrQUczZ0ZzTzg0ZlNwS284ajlDeDZSaloxWG9fYkVydzB2RHFPWFlXSlZOTUFTVG82SmxZSk9HUGV3aXJ1MlpRdTlkZVpEaHVCMnQ5SmJxR0ttRU9DVHPSAXdBVV95cUxOa3ZZbzNKOWQ4RVVjaUJnbThZMmpDUUhNOTRrVFpUbURLdDYtaFBUUmZ4NmpZYXUyTTVGc01ZbVlSakV4bWpsSEVjQTZLRldSRmg5T2Z1VzJQdzROd0lUWFJSbnZnX1VxQkNtNm1OR2dxSlNEdWhzYw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-25T06:50:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "schd",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 56,
+   "news_count": 6,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"SCHD 배당금 0.77% 증가, 100주 보유자는 얼마나 더 받았을까\" — EBC Financial Group 등 6건이 함께 보도됐어요.",
+   "related_naver": [
+    "schd 배당금",
+    "schd 주가",
+    "schd etf",
+    "schd 배당일",
+    "schd 배당락일",
+    "schd 배당률",
+    "schd갤",
+    "schd 배당"
+   ],
+   "related_topics": [
+    {
+     "label": "시즌3",
+     "from": "news"
+    },
+    {
+     "label": "성채의",
+     "from": "news"
+    },
+    {
+     "label": "무기고",
+     "from": "news"
+    },
+    {
+     "label": "schd 주가",
+     "from": "suggest"
+    },
+    {
+     "label": "schd 배당률",
+     "from": "suggest"
+    },
+    {
+     "label": "schd stock",
+     "from": "suggest"
+    },
+    {
+     "label": "schd 배당금",
+     "from": "suggest"
+    },
+    {
+     "label": "schd etf",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "SCHD 배당금 0.77% 증가, 100주 보유자는 얼마나 더 받았을까",
+     "source": "EBC Financial Group",
+     "published_at": "2026-12-24T16:53:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qNWlSVWg4YUVWM2gzS2xGbFp1X0lUM2ExWTFNVm1tOEJfY29KOWdFQ20wb3BYMGdULU9JcmYxTFF5REpMMDVxMGhKV0xSUVFzc2tsMnlIalN0Y3FxMGc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "SCHD, 배당 ETF로 투자자 자금 유입 지속",
+     "source": "데일리바이트",
+     "published_at": "2026-12-22T15:37:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOEVEZXRCbmY1TkhsWkotSTlVMTRMeDRFb09HM003Mk9CdTBEU1ZNcVlSMGI5NC0xZEE5Z1NubmJOVFo4SkxPc3hEV0pic0NTZG1Ba1dsb3k5dEJsdkVoOHJFODZoWVdCLU1sNHBkX3lpQWRvRE5JQTZiSGdfT0lTSExVV1Y5WmFZQWFTWlp5amt3RklkcUNpUg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[2027 ETF 전략] ⑦ 세가지 사례로 확인된 SCHD 방어력의 조건",
+     "source": "뉴스핌",
+     "published_at": "2026-12-22T15:37:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIb1ExLUlIekV1dFJMZUpLQlJPNFBEWF9pSlo3ZTQ1RW1oTkhBWWdPQnU3MldVaXk2b2Vfd2xnbElUUlpNUy1ZR1gxWUtyUVNpNHNMcVV2MGhWd3BC?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[시즌3: 성채의 무기고 - 15] 커버드콜의 진화",
+     "source": "브런치",
+     "published_at": "2026-12-20T02:39:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE50WkxQczZBZFY5NEJWZE1Bczd3RzdkdUJyMWo5d3lmU1hlTU15Sy1YOEZaOHc5T3JjbUwxR29sUHlYWDZ3OXVRSzJn?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "SCHD vs JEPI 5년 성적표",
+     "source": "브런치",
+     "published_at": "2026-12-19T11:00:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE42bS05VWZncnR1UHRSMGo5UWQ3RTdYaG5FYzdZcEU5RW1vU3JjWWtfR0ZMMFpmY3NpVFMxa1FuV1lVYW05aWhjMmZn?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-25T06:50:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "s&p 500",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 69,
+   "news_count": 77,
+   "news_new_1h": 3,
+   "news_provider": "Google News",
+   "summary": "\"뉴욕증시 산타랠리 첫날 상승…다우 5만539, 반도체지수는 0.9% 하락\" — www.issueon.co.kr 등 77건이 함께 보도됐어요.",
+   "related_naver": [
+    "S&P 500",
+    "s&p 500 etf",
+    "SPDR S&P 500 ETF",
+    "Vanguard S&P 500 ETF",
+    "s&p 500 사는법",
+    "ace 미국 s&p 500",
+    "s&p 500 인덱스",
+    "s&p 500 배당"
+   ],
+   "related_topics": [
+    {
+     "label": "상승",
+     "from": "news"
+    },
+    {
+     "label": "P500",
+     "from": "news"
+    },
+    {
+     "label": "뉴욕증시",
+     "from": "news"
+    },
+    {
+     "label": "산타랠리",
+     "from": "news"
+    },
+    {
+     "label": "s&p 500 주가",
+     "from": "suggest"
+    },
+    {
+     "label": "s&p 500 etf",
+     "from": "suggest"
+    },
+    {
+     "label": "s&p 500 etf 추천",
+     "from": "suggest"
+    },
+    {
+     "label": "s&p 500 뜻",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "뉴욕증시 산타랠리 첫날 상승…다우 5만539, 반도체지수는 0.9% 하락",
+     "source": "www.issueon.co.kr",
+     "published_at": "2026-12-25T07:38:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00NmV6c3FjSmUyZXktWE15Tm14ZUhlYTdFcEdOQ2hKNnJfQ3F0dWh5ZXltUzF5NTdqMnByUG10b0NrMU9tVGJkYU02Sm1Ic1VjaEZLcVdrS2xOOEppTFVNeWtMaG9RaG1ESGln?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[오늘의 글로벌마켓] 뉴욕증시, 산타랠리 지속...3대지수 상승세",
+     "source": "오피니언뉴스",
+     "published_at": "2026-12-25T07:36:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sNjBVV09QQzQ4UGZQc3VjTXhPRm5sZ3VKRnJaTmdsU2ptLUlwaUMyRVlaa282SkRTcUFwdzUwMER0SF95WC02ajgtQ2RkUUVaYmswZmdKcHVQajBFMGhMRDJXbElYMmFvSFFpQ3RCYnM?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[뉴욕증시] 미·중 무역휴전 호재에 ‘연말 훈풍’… 3대 지수 동반 상승",
+     "source": "데일리톱텐",
+     "published_at": "2026-12-25T07:23:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XRDRrbVVzSGlCNmxTbXRVejBrUW1OWThKX2s1Q0MyeDJrQlRvc0JuMTRMVGJLSWE3bHV4YXJual9hQTdKeUp5VVdvQkRVbFJYY255bUNlODl2NWhISHRUNlBFODhpdFE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "산타랠리 문턱서 美증시 한주간 반도체만 뒷걸음",
+     "source": "매일경제 마켓",
+     "published_at": "2026-12-25T06:25:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wNlNiZEs4VkVNSW51bzFSOWRhS2pyZExpeTVuRmFtanRaMUZqLXZLQzZQS2hFSUhCeHdDVWpBYzQ2ZXRZS18yekxpQ2s5WVBWdVE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "뉴욕증시, 성탄절 앞두고 동반 상승…나스닥 2만 5,187선 마감",
+     "source": "제민일보",
+     "published_at": "2026-12-25T06:15:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LR1NGMWl0YjRXN2ZQZFU5dy1rZ0hIN21mQ3plUnAyYWNZWTh4UHNLZk9CZDJoVHEyd01PUzZSekhpeEY5alJuY0MtODc5RFF6b09RQk1DampmSENYeVlsRDVBd29qRXc?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-25T06:50:00+09:00"
+  },
+  {
+   "rank": 5,
+   "keyword": "skhy",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 49,
+   "news_count": 5,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"[美특징주]SK하이닉스, AI 펀드 100억달러 투자 계획에 약보합\" — 이데일리 등 5건이 함께 보도됐어요.",
+   "related_naver": [
+    "skhy주가",
+    "skhyv",
+    "sk hy five",
+    "ssm.skhynix.com",
+    "welcome.skhynix.com",
+    "sk hynix",
+    "skhyv 주가",
+    "sk hynix adr"
+   ],
+   "related_topics": [
+    {
+     "label": "청산",
+     "from": "news"
+    },
+    {
+     "label": "SK하이닉스",
+     "from": "news"
+    },
+    {
+     "label": "주가",
+     "from": "news"
+    },
+    {
+     "label": "상승",
+     "from": "news"
+    },
+    {
+     "label": "skhy 주가",
+     "from": "suggest"
+    },
+    {
+     "label": "skhy stock",
+     "from": "suggest"
+    },
+    {
+     "label": "skhynix",
+     "from": "suggest"
+    },
+    {
+     "label": "skhy adr 주가",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "[美특징주]SK하이닉스, AI 펀드 100억달러 투자 계획에 약보합",
+     "source": "이데일리",
+     "published_at": "2026-12-25T00:00:35+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdXNPeHhQWHVwQmtOSzhsREtoYkhvRmFybUV3dm9yelZMOFRHRFppSzI2TGFRNlFCUDNrQ005bFpkN3p4UU1DeTBsTnNqWXA1dUloLThId2swN2x0UXVwbk1teTRpSUJpWFdDZS1EUHpKWU4tSUlhYTN5ZnljaG1CcA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "SK하이닉스 미국 상장(SKHY) 주가 전망 2026: 목표주가 $253.07, 본주 대비 프리미엄의 의미",
+     "source": "Mitrade",
+     "published_at": "2026-12-23T17:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdGc4VW4yZXRWWllhSVhHcmtIdTBhdk9wNXNVa1pXcFkwZjVPZ2pHNFdQTkRPTmUwZjg4bUtzU2RJc05INUgzaW10TEJ2d3VObDY4eVpOdXQyT2laZk5STjdBb05KVFkwNTUwdTZBQnlYRXJOWm5qa0NDUW5TRVB3SUhZQkxwQlMyMGRTMGhqQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "코스피 장 후반 반등해 1% 가까이 상승 마감, 닛케이 225는 60,000선 간신히 유지하며 한일 증시 엇갈려",
+     "source": "TradingKey",
+     "published_at": "2026-12-22T23:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQmZPbzZOTjNqMDhFT1laMVpELVo0bm5EMzZEUTFlWnRtQnd1UjBkWU9vYWhhME5TbmdLcE9BUzVzNnRUX0NFdjNsM1VlZ1hpZF9ITGpGRVRybDFGZ0RjMDV2RnpEMFNwdWVlTTNWQk4yZWlZaV9hcTg2MDE5RjFtS0ROb04tT016VlB3bWR1VnRaRVVldG1ITkVDUlFSYloxX0xobVZDcGZ1MTY1SXlJR1ZuVHd0NTQwTFJHVFV4eDNfTDk2S0V4bG80aEt5ZlAtdXFNUXhDS3ktRERwc1VpUWY3cw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "SKHY 청산 수준, 청산 수준선, 청산 가격, 청산 분포",
+     "source": "CoinGlass",
+     "published_at": "2026-12-22T14:40:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0TDI4RnN0NWdwdk1pMnphRk1kMEJDNFotakp2R0JHWEV1blI3dE1pbXdZQTlBUDNKcUJ6SmZLTjFxZHpta05FZkJkMlpJU3JsMkVuNFBzTjUwbzB1TWJLY0hR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "SK하이닉스 주가, 메모리 랠리 연장으로 상승",
+     "source": "FinanceFeeds",
+     "published_at": "2026-12-18T21:35:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GMUkta3YzY1BBR1JmUk5EdHdTOFEyd0E4ZVhnLVFYb05mT1VDbjZmRkNBdktaZ2ZDSVBQajQ2WjNKRW5VNDFvWGtvMW5WbW9NMWUwV19fcExFdmNzYXlaTTdNNDVrNTFtZ0I2cUJlb2RydVJQVVJ2ZA?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-25T06:50:00+09:00"
+  },
+  {
+   "rank": 6,
+   "keyword": "키움 히어로즈",
    "prev_rank": null,
    "rank_change": "NEW",
    "traffic": "1000+",
-   "heat_score": 83,
+   "heat_score": 71,
+   "news_count": 92,
+   "news_new_1h": 3,
+   "news_provider": "Google News",
+   "summary": "\"김호령 키움 이적…4년 55억원에 FA 계약 체결\" — 재경일보 등 92건이 함께 보도됐어요.",
+   "related_naver": [
+    "키움 히어로즈 갤러리",
+    "키움 히어로즈 샵",
+    "키움 히어로즈 갤",
+    "키움 히어로즈 선수",
+    "키움 히어로즈 나무위키",
+    "키움 히어로즈 유니폼",
+    "키움 히어로즈 fa",
+    "키움 히어로즈 매각"
+   ],
+   "related_topics": [
+    {
+     "label": "4년",
+     "from": "news"
+    },
+    {
+     "label": "FA",
+     "from": "news"
+    },
+    {
+     "label": "김호령",
+     "from": "news"
+    },
+    {
+     "label": "55억",
+     "from": "news"
+    },
+    {
+     "label": "키움 히어로즈 갤러리",
+     "from": "suggest"
+    },
+    {
+     "label": "키움 히어로즈 트레이드",
+     "from": "suggest"
+    },
+    {
+     "label": "키움 히어로즈 선수",
+     "from": "suggest"
+    },
+    {
+     "label": "키움 히어로즈 2027",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "김호령 키움 이적…4년 55억원에 FA 계약 체결",
+     "source": "재경일보",
+     "published_at": "2026-12-25T07:50:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBmNHczRkJ3eUdwVHgwRUF2ZVpJQnlHcDRkd1dyd0lCV1Y0Z3hEbGpnMTA4aDhvSnpfM3YwRkI5RW8xSWlyNDg5NzJMMA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "키움 히어로즈 김호령 영입…4년 55억 외부 FA 최대 계약",
+     "source": "재경일보",
+     "published_at": "2026-12-25T07:48:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBpQ29zcVNSZzN5OHRqUE5pZzR1TURMM1NNYWZ0TFFPM3VNWUJRZUdrWWFtN3p6eXdQcnVkbjB4VlJHVk1TOUZqV1YxVQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "200승·200홀드·200안타…새해 프로야구 달굴 '200'의 도전",
+     "source": "뉴시스",
+     "published_at": "2026-12-25T07:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8weXJOYVRLVG9BRnRIdk1OZlVxcEJmalh2UTZhLUppamtYMFFzd0dFYVVLRXY2V1pjZGNlY0hkeV93aURRd1dITG9BYVBlVmlUaGZCN3B3NWZ2MjFOdVFVT9IBeEFVX3lxTFBmWU9SVWF6emkzUGlTV0J0NXUtMkdMdE4yMWFka01kSlFDaUMybUhHMFBCQ0ZISTlSNS1DN2tpdnhDSVhaM1lzQjNOVGlrQlVaUTNGLXpnZWg4MmJSUjlDQTAwVGhZX2ZBckxVMjFSemNLQ25FMUlGVw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이정후-송성문도 가했던 일침…더 이상 당연한 1군 없다, 55억 김호령 영입의 의미 \"쉽게 올리지 않는다\"",
+     "source": "SPOTV NEWS",
+     "published_at": "2026-12-25T06:32:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13d1ZWTC1WLXlCVnVQd09lbXRZZVc4eGxuT3dFeDZ1NWhOXzRBSUNDTTFfbVBfeVJ5SmFDS3c3RWZVaTgwUFZoamMwTnNCQ1dCazc5eFJfRnR2eUpVSzBwUk9Va3g1UmFndV9PdnFxZF8?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "300억은 아니지만, 55억도 우리에겐 그만큼 큰 돈이다...그래서, 탈꼴찌 가능할까",
+     "source": "조선일보",
+     "published_at": "2026-12-25T06:17:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORmJuTS1GeXpGbEs2MHJCZDJYdHdjek5zVjVMeUlicU1vckJpenpsdVNKMWZUSG42QWlGNzZEcVgzeWRuUFRPLVNlZGpKVUM5NUZtVUp5NlMwbnFNNF9pdUxyeENEUF9tNi1lZEdjTXZWU2xyQi1feGtiQUhaemlOWTFYdw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-25T06:40:00+09:00"
+  },
+  {
+   "rank": 7,
+   "keyword": "สภาพอากาศ",
+   "prev_rank": 1,
+   "rank_change": "▼6",
+   "traffic": "1000+",
+   "heat_score": 55,
    "news_count": 12,
    "news_new_1h": 0,
    "news_provider": "Bing News",
@@ -114,16 +678,16 @@
    "pub_at": "2026-12-25T06:30:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 8,
    "keyword": "thời tiết",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "▼6",
    "traffic": "1000+",
-   "heat_score": 89,
-   "news_count": 49,
+   "heat_score": 60,
+   "news_count": 46,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"내일 12월 25일 전국 날씨 예보\" — Laodong.vn 등 49건이 함께 보도됐어요.",
+   "summary": "\"내일 12월 25일 전국 날씨 예보\" — Laodong.vn 등 46건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -151,11 +715,11 @@
      "from": "suggest"
     },
     {
-     "label": "thời tiết seoul",
+     "label": "thời tiết 대구",
      "from": "suggest"
     },
     {
-     "label": "thời tiết 대구",
+     "label": "thời tiết đà nẵng tháng 12",
      "from": "suggest"
     }
    ],
@@ -189,26 +753,26 @@
      "provider": "google_news"
     },
     {
-     "title": "장암리 날씨 – 시간별 예보, 실시간 기상위성 영상 · 15일 예보",
-     "source": "SpaceRef",
-     "published_at": "2026-12-24T11:20:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWFdCd3NycW0zeFZlLWxfSVB1cGNWVEJ5bXJWN1BMTWZJb3BkVGhGUXhGUlVGdWpSTXRBbl9GQXF6eGVFNjdfTzQtaWpwTTkzRUNabFllWmFYejdFNzMzb2ZHQVVvNmo5WGhwTVYtQVE5M0h1eFZjTXFicF9qeEQybVhIb183MktlSzhLdDNTbWZJSEd3MmQ2RUZxOXZuMllNNWkzZThLN21xUVFYX1RiSjh3?oc=5",
+     "title": "강력한 찬 공기로 인해 곧 폭우가 내릴 것으로 예상되는 6개 성 및 도시, 일부 지역은 200mm 이상",
+     "source": "Laodong.vn",
+     "published_at": "2026-12-24T11:09:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNHNON1cwa0ZxNnBOMk01MFgwNTlJanhJREtRQzIxMTZ5VXVVMDlxM1FTdWVOaGNHN3k1WmFuX2dWNG03d0hSU2lma25TT1lLNW5NS2E3YjhNdUxRZVZhNzlhRlJVM1BDbXZXNEdXUnpQbE5kQUVDbEUtYzdXTndQYUdlTGYwWk1iZGd5Tno0UzN5RHNmZGl3d2lLR1FxNHEyQkk5ZWQzOXpMQ2dLekgxYnlibi1JSWs?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-25T06:30:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 9,
    "keyword": "스페이스x 주가",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "▼6",
    "traffic": "100+",
-   "heat_score": 77,
-   "news_count": 78,
+   "heat_score": 52,
+   "news_count": 79,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"2026년, 2027년, 2028년~2030년 스페이스X(SPCX) 주가 전망…\" — LiteFinance 등 78건이 함께 보도됐어요.",
+   "summary": "\"'산타'가 된 머스크?...'26조' 쏜 진짜 이유\" — YTN 등 79건이 함께 보도됐어요.",
    "related_naver": [
     "스페이스X 주가",
     "스페이스x 주가전망",
@@ -255,6 +819,13 @@
    ],
    "articles": [
     {
+     "title": "'산타'가 된 머스크?...'26조' 쏜 진짜 이유",
+     "source": "YTN",
+     "published_at": "2026-12-25T02:50:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sSTVkcml6WnIxNzRZM0FLZFZNZ2lmdXFvRWU4bFkxekxhZUFRTmdEaUNFRDJxZDloV0xCeTNqaVJXaFU0U1J6U25xSDU1RzN0SUJabzRQYVNlUVFiMlE?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "2026년, 2027년, 2028년~2030년 스페이스X(SPCX) 주가 전망·예측",
      "source": "LiteFinance",
      "published_at": "2026-12-25T01:15:21+09:00",
@@ -281,105 +852,21 @@
      "published_at": "2026-12-24T22:11:19+09:00",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFNkJoRFJCV0poLVgtX0EtdkdpNS1yOVUweWhNd3ZmalJQOWlyaGJiZ0k5V3o3dFNja3hzQjU3RWhHZFhIMHJTZ1diR3VXTXVPQXZ2QmFlc05sb0xrY0g2dWsyLXlPZHpzb1V2M2lXQUJHbUk?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "스페이스X, 내년 엔비디아 AI 칩 334조 원 규모 구매 추진",
-     "source": "위런치",
-     "published_at": "2026-12-24T21:59:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uYnpRTUlNTXAwU0Q5RVNHSGVZdjJJM05OYloxY1oxemFpNXFyUExaeEhja2FaUXZpSHlOUzRKM19oTkpFRlA2dHRiSGdraE9CbUdFLWhWdVliREtlRWhJUFh0Uno?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-25T06:30:00+09:00"
   },
   {
-   "rank": 4,
-   "keyword": "погода",
-   "prev_rank": 1,
-   "rank_change": "▼3",
-   "traffic": "1000+",
-   "heat_score": 73,
-   "news_count": 10,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"Петербург встретит Рождество совсем не так,…\" — Neva.Today 등 10건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "погода сеул",
-     "from": "suggest"
-    },
-    {
-     "label": "погода завтра",
-     "from": "suggest"
-    },
-    {
-     "label": "погода пусан",
-     "from": "suggest"
-    },
-    {
-     "label": "погода в ташкенте",
-     "from": "suggest"
-    },
-    {
-     "label": "погода в инчхоне",
-     "from": "suggest"
-    },
-    {
-     "label": "погода в сеуле на месяц",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "Петербург встретит Рождество совсем не так, как хотелось бы: что готовит погода 25 декабря",
-     "source": "Neva.Today",
-     "published_at": "2026-12-24T22:41:00+09:00",
-     "url": "https://neva.today/news/2026/12/24/817716",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Главное за день 24 декабря 2026 года: погода на Рождество, курсы и талоны",
-     "source": "Белновости",
-     "published_at": "2026-12-24T21:34:00+09:00",
-     "url": "https://www.belnovosti.by/obshchestvo/glavnoe-za-den-24-dekabrya-2026-goda-pogoda-na-rozhdestvo-kursy-i-talony",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Стало известно, какой будет погода в Кировской области 24 декабря",
-     "source": "prochepetsk",
-     "published_at": "2026-12-24T20:30:00+09:00",
-     "url": "https://prochepetsk.ru/news/94380",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Погода в Петербурге в пятницу, 25 декабря: аномальное тепло, циклоны с Атлантики, когда морозы?",
-     "source": "info24",
-     "published_at": "2026-12-24T19:22:00+09:00",
-     "url": "https://info24.ru/news/pogoda-v-peterburge-v-pyatnicu-25-dekabrya-anomalnoe-teplo-ciklony-s-atlantiki-kogda-morozy.html",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Погода в Бельцах 25 декабря 2026 года: прогноз на пятницу",
-     "source": "СП",
-     "published_at": "2026-12-24T18:04:00+09:00",
-     "url": "https://esp.md/ru/kaleydoskop/2026/12/24/pogoda-v-belcah-25-dekabrya-2026-goda-prognoz-na-pyatnicu",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-25T06:20:00+09:00"
-  },
-  {
-   "rank": 5,
+   "rank": 10,
    "keyword": "이마트",
-   "prev_rank": 2,
-   "rank_change": "▼3",
+   "prev_rank": 5,
+   "rank_change": "▼5",
    "traffic": "500+",
-   "heat_score": 81,
-   "news_count": 90,
+   "heat_score": 56,
+   "news_count": 91,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"이마트, 창립 33주년 행사 이어간다…먹거리·선물 할인 판매\" — 핀포인트뉴스 등 90건이 함께 보도됐어요.",
+   "summary": "\"이마트, 창립 33주년 행사 이어간다…먹거리·선물 할인 판매\" — 핀포인트뉴스 등 91건이 함께 보도됐어요.",
    "related_naver": [
     "이마트 트레이더스",
     "이마트몰",
@@ -412,11 +899,11 @@
      "from": "suggest"
     },
     {
-     "label": "이마트 트레이더스",
+     "label": "이마트 전단지",
      "from": "suggest"
     },
     {
-     "label": "이마트 전단지",
+     "label": "이마트 트레이더스",
      "from": "suggest"
     },
     {
@@ -462,445 +949,6 @@
     }
    ],
    "pub_at": "2026-12-25T06:20:00+09:00"
-  },
-  {
-   "rank": 6,
-   "keyword": "표승주",
-   "prev_rank": 3,
-   "rank_change": "▼3",
-   "traffic": "200+",
-   "heat_score": 60,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"[사진]표승주, 승리에 환하게\" — Chosunbiz 등 12건이 함께 보도됐어요.",
-   "related_naver": [
-    "배구선수 표승주",
-    "표승주 연봉",
-    "표승주 나무위키",
-    "표승주 자녀",
-    "표승주 연제권",
-    "배구 표승주",
-    "표승주 복귀",
-    "표승주 원더독스"
-   ],
-   "related_topics": [
-    {
-     "label": "승리에",
-     "from": "news"
-    },
-    {
-     "label": "SOOP전",
-     "from": "news"
-    },
-    {
-     "label": "스파이크",
-     "from": "news"
-    },
-    {
-     "label": "MK포토",
-     "from": "news"
-    },
-    {
-     "label": "표승주 나이",
-     "from": "suggest"
-    },
-    {
-     "label": "표승주 연봉",
-     "from": "suggest"
-    },
-    {
-     "label": "표승주 복귀",
-     "from": "suggest"
-    },
-    {
-     "label": "표승주 키",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "[사진]표승주, 승리에 환하게",
-     "source": "Chosunbiz",
-     "published_at": "2026-12-24T21:32:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV0hQOW1wTTVXZFdXZGdHdTN3b1h0WVNqYmtUUzBwV2hoelFZLWtaa2ZIOTJPRE9tT3VuM0FjalFpY2g3LXk5X1g4cWZzMUVXSk1jOGJKNUxtYWJfRU5oa18zcTA3Q3A0Z1lHMDFrS25SMk4xaFdCRFpLdFRoU1lKMUdoRzljY1BH0gGcAUFVX3lxTE5pSjE0WFhBcUJxY0xZZUx6Wlp6NTU1Z3dKOHpMemNiVzU1SnBqTHNkbTY0VWxMV0dJNWRiaU9QTllNSlU1Skk0SXJ2NjY2QVlrSmo0V2xuclNmOHBleGFDQU9LaFlLWVotMUxweUFIblVaTl8xY1dtaUhiMkN6R0dFQmNRc1JIZ1hLTGZBQWZGdUlxcEJpdE9tUjVFdg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[사진]표승주-김수지, '승리에 신난다'",
-     "source": "머니투데이",
-     "published_at": "2026-12-24T21:32:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nRnEtLUdZcnowSFJaTkpBbG43UmpfUngxcUJzRFZfdTJGaTgtR3A3cGdUanI4VUxXZXJMdDdSbVZIbEw2MnFfQlJsNTdOT3JXanFlangxMWxsSEdHeEN2WlpvXzEycHF2MWfSAW9BVV95cUxPdFNBbEJWN0hfMDVVZHNlODRvb3RRMFNEaUw5Y3lIRVlBS3FCN2dfcWl0NElzV0EwcEQ4U1NnM0pMbDBSUGdKUmwxS1lKcVVGYjNhQ2k5UlRaVXQwSjNCVHBNM3J5bnJnc19Pa2stSGs?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[사진]표승주, 승리에 환하게",
-     "source": "머니투데이",
-     "published_at": "2026-12-24T21:31:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GelBaN3k2Ri0weGpTa3kwRmNXdV9CcVlyakQ2T1d1eFZkRnlKdGV6c2x5c3p1LXFPdmNTdFlRdVAtT20wd0o1cjJyVlBhRUVLaXNWaDQtdHU1eFF5RU5nQnYxd0RZVTVEcGfSAW9BVV95cUxPM3ZEbzRycl9ycE5lWTVubEtZbXJKcnBqRFpaNk0wS3ZVNHFSNkpmS1V0SlZscnZxRWRGQVNoYllPdEQtNGlpd3c1YmVFbzkzcG1CalZXV1pkbnU3Q2tLS1lfZ1BDaE1kMndCNzFIMEE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[사진]표승주-김수지, '나가라'",
-     "source": "머니투데이",
-     "published_at": "2026-12-24T21:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhcnpvLXFSSWVyVlhyeTFrZEpIT2NvYWNhQ2NKd3pCWU93S05na2I2SlF0WjROcFNNMTFmLVpmRGY5SEc4NE9RbzkzZDJHaXcwR2IxMExfOHppZjFvNGlBNndWRi1JV1Z6alHSAW9BVV95cUxNZV9ZQURaU3lFc3R3SGpDbEhjRmhyVVVXYlhMSkY1bzlxS3dwLVdmOUVpOVRFMTNFb091cm5RZ0VDM0FDSzhBbHNKT0tpdldCc0xUaVE2N2d4aU5xSGN6TGtOcmRfNXdWb3lxOW1PV1U?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[사진]표승주-박수연, 좋아",
-     "source": "머니투데이",
-     "published_at": "2026-12-24T20:53:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5haVZSVEVEZm8tQ2RsWm0tYUcyM283eDh5ZmVubnV3X1dFWkJCWVAyd1Z1N0RxVldKS2g3Yjg1TmwzNEc0WnZGVlVkX1RnNUgzV2ZMWXd1R2FDS1VHMDlsdWY0c0FZakg2dGfSAW9BVV95cUxPT2FIRUFjUG5OR3Y0bHBOTDE5ZVlYRmtsMkFkb0pIZElQVGpMRDVSWm5Pc203bXRnQmozcGozVllWWUk2akU4b2c1cmNwdC1sWkpfbXNWWVlKR1plY0pZTU9XSVFjb2tlMmVZdHFLVGM?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-25T06:10:00+09:00"
-  },
-  {
-   "rank": 7,
-   "keyword": "대구날씨",
-   "prev_rank": 4,
-   "rank_change": "▼3",
-   "traffic": "500+",
-   "heat_score": 70,
-   "news_count": 44,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"[기상청 대구·경북 오늘날씨] 흐리고 비 또는 눈 내려…낮 기온 3~9도\" — 핀포인트뉴스 등 44건이 함께 보도됐어요.",
-   "related_naver": [
-    "대구 날씨",
-    "오늘대구날씨",
-    "내일 대구 날씨",
-    "이번주 대구날씨",
-    "대구날씨예보",
-    "대구 날씨 오늘",
-    "다음주 대구 날씨",
-    "어제 대구 날씨"
-   ],
-   "related_topics": [
-    {
-     "label": "경북",
-     "from": "news"
-    },
-    {
-     "label": "아침",
-     "from": "news"
-    },
-    {
-     "label": "기온",
-     "from": "news"
-    },
-    {
-     "label": "성탄절",
-     "from": "news"
-    },
-    {
-     "label": "대구날씨예보",
-     "from": "suggest"
-    },
-    {
-     "label": "대구날씨 실시간",
-     "from": "suggest"
-    },
-    {
-     "label": "대구날씨 강수량",
-     "from": "suggest"
-    },
-    {
-     "label": "대구날씨 한달",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "[기상청 대구·경북 오늘날씨] 흐리고 비 또는 눈 내려…낮 기온 3~9도",
-     "source": "핀포인트뉴스",
-     "published_at": "2026-12-25T07:27:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95X01kT2JiNkFBdTR2empKQmhEeEw3ODBzRC1DNGV2S3Y1M2tTUnh2YUc1MU5SRW1QQUdBZmUwemVjczJuWktMUl94MkdOMGNUUGd3M2FIRFNYQVQzY0J3SkVDVlFwZnB1WDFKVFo3X3NmZWvSAXdBVV95cUxNV2FDSS1kVnZ4NmNJZWhTT2RWN2p6ODdEc3VVUFBNa1VRU1UtSWVGdndtcnVyTVdIdnFjeVdxcGJyMFF3cFZsYy1DWWJEaGxxVjlyd1pPeDk2WlNGRktsYUJrWDcwN3VIVGJZY3pnQU4yY0ZNNE11Yw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[오늘 날씨] '성탄절' 대구·경북 오후부터 기온 뚝...낮 최고 9도",
-     "source": "경북신문",
-     "published_at": "2026-12-25T07:11:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Pa0x5bW1vWnFfeWtBQTJMSTJVY3Ewa2RGbFZjMGZSbnotNG9GWEU5TGhHZWE4cnVnMjFrYk1JQkQzWEdpSE1td1N5Z2ZVcXplQ0tWTXRrWjY?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[대구·경북 날씨예보] 성탄절 오후부터 강추위…울릉도·독도 최대 30㎝ 폭설",
-     "source": "더페어",
-     "published_at": "2026-12-25T05:45:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hMkJiVGZ4ZjVhaUprSUtRWDZaWERRY1FSRGhZSlNUX0Y4bWxZU2thNDlDdzljMlhTbnFyR05Ybi1qUlNJWmwzU3A5VlN6WmxzN3RNcDIxMnQtRGxTSHN6ZmFnOFVhZklLWWw2Mk4zZjbSAXRBVV95cUxPVTc2czZoSkdWdDVkN01LTG96LVJwSFFCWW9tc1d3S3VzcE51RjlESTMwX1g5TndnZGt1Tk5Yb1BJLUNBSXg0bC03UVFja1NZVDVuSGNreDJPUTZXQWlkTngzMzFLZnh4MVktZGg3YnRBVkhYMQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[오늘의 날씨] 대구·경북(25일, 금)…성탄절 오후부터 찬공기, 낮 4~9도",
-     "source": "뉴스1",
-     "published_at": "2026-12-25T05:00:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aQzdQaUU0SnpGWFZScUR2MHpLZ29zVENFaUJBLVlzcHBVTWUySkZpazcwdmxXZXRQRGJaLXJsS3duaXVwNmtnV0hMXzVhZlFpUWhCUWdTNDFQR005a0lR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[날씨] 대구/경북, 울릉도, 독도 30cm이상 폭설· · ·도로 살얼음판",
-     "source": "국제뉴스",
-     "published_at": "2026-12-25T00:05:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HdjI5N21mQk9EUmswdW1BS2l4WDYyOGhOWGdvUGZ0ZHJ6Q3BnOEdOM2Via0MtZHlOXzBfdUFKZnZsN1V0all3eDMtUzRYR0tZek1iUDNKU1RHdmtQV1IxdFBpVUIwVmRPdDZYaXdn?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-25T05:50:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "roblox",
-   "prev_rank": 5,
-   "rank_change": "▼3",
-   "traffic": "100+",
-   "heat_score": 56,
-   "news_count": 30,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"Fight in a Town 2026년 12월 코드 목록 및 코드 현황\" — games.gg 등 30건이 함께 보도됐어요.",
-   "related_naver": [
-    "roblox replay",
-    "roblox.com/redeem",
-    "roblox.com",
-    "roblox studio",
-    "roblox.com/support",
-    "roblox 게임",
-    "roblox 주가",
-    "roblox 뜻"
-   ],
-   "related_topics": [
-    {
-     "label": "코드",
-     "from": "news"
-    },
-    {
-     "label": "2026년",
-     "from": "news"
-    },
-    {
-     "label": "12월",
-     "from": "news"
-    },
-    {
-     "label": "Shinobi",
-     "from": "news"
-    },
-    {
-     "label": "roblox com redeem",
-     "from": "suggest"
-    },
-    {
-     "label": "roblox replay",
-     "from": "suggest"
-    },
-    {
-     "label": "roblox studio",
-     "from": "suggest"
-    },
-    {
-     "label": "roblox download",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "Fight in a Town 2026년 12월 코드 목록 및 코드 현황",
-     "source": "games.gg",
-     "published_at": "2026-12-24T17:57:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdkNDVzhKMnA2MnlYV2UzQmE2VHNPcWVWT19UcUx3eEhtLV84b1VGdS1uNHBPcUx3OGxTeV9FcFE2SWs3eUhMVDl3b1NaajZYQm9MX19CMTN1RjhTWk53SjBIUWRDQW1Bc2FuV3BPQWxLaXpJaGVlTjYyNnM3d2FWTWFUYVpyMFJNTzJQdHRIXzBUXzhhak5FSGVITQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Fisch Cosmic Relic 획득 방법과 두 번째 인챈트 추가 방법",
-     "source": "games.gg",
-     "published_at": "2026-12-24T14:56:24+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNclctTU5sVFdvZTFlZWdBdEl0bVBtcEZpYmJURXVxWkN2N29YdUo2R2kxTHdEdzlxV2Rhb3UwOFhXQ05scGRDUHRyQkdrQWhFUlRBU2p5dHZEbnQ2Z3JKYXBHRnBqMHhDLWJ1am16bzgxR2tBNFZyUXhZb0haTWx2Xzd0VXlBTV82Y2dZRmlOVjdIczZDMjh1SFozREdPaHRva29QYzRUR2F0ZklTb3BxNHUyeWdEclV1blpzZC1EWms4UkhiZFFjNUpFTTVEVXc5Sm9aYmtFNlpwWEEwUnh2UXg2RnpMWV9XZEk5eE1nYnJqblRFNDFHeHY1RmppYnZtYkMyQ0VUbm0?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "美 정부, 아동 안전·개인정보 보호법 위반 혐의로 로블록스 제소",
-     "source": "스타트업레시피",
-     "published_at": "2026-12-24T11:00:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvb2pHazBCN0dVZmlQU0thbElxdGlLWnNhX3FBRW5VU2VsQ2FKNFRqaVpNTkk0b3Q4ak5OS2VxOGNOWkFkQ1JMcGtuREtHUVpaejRwcFktNnZudC1YNUE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Trump’s FTC Sues Roblox and Its CEO Over Child Safety. That’s a Big Risk to Its Holiday Engagement Boom",
-     "source": "TIKR.com",
-     "published_at": "2026-12-23T22:05:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNk9VVXFCd01Td1F5YVRxczRnTmtibkJYbkVRV2w0Rmk0bUpvNm9xTF94bGZxZmctbzJBQnlaQWZESlZvN3JiRFpROVBValBESHJ3aV9RYm1TVTNra0ZJRWotVWFVaGZLbG1mbTAzbFp2MjdJWUhfeFhyMThzQUJvUUtpVmVTM0dYRGhlTlZtYlhKbkRhVmlXQjBWS25FS0hBRzZ3V1hLc2FCbWZVOHluUlQ5UXdTSWJWMFNjaC1XeF9aZkVzbHV2MQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Bitrue, 12월 23일 Fortinet 및 Roblox USDT 무기한 선물 페어 출시",
-     "source": "Traders Union",
-     "published_at": "2026-12-23T16:59:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNek5TR1IyQ2tJdWtZdUJ6VHFaLThDX3NPcHh3cUdDVlBLUnhjOGtGNXVxdnRIMzNqQ3Exb25DUVlrU0FBU0dXVUZISUY3MWcyUzJyWkhkUkJRTS13OTdZejlkM3c1M1VEZ2JtaUZjYUROY1dvT29PYmpVdHl3LXhuUjAza2R0X2gyOWtoZnRPVUJRZGs?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-25T01:40:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "엘레나 리바키나",
-   "prev_rank": 6,
-   "rank_change": "▼3",
-   "traffic": "100+",
-   "heat_score": 55,
-   "news_count": 41,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"세계적 여자 테니스 선수들 한국 방문, 설레는 성탄\" — 시사매거진 등 41건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "테니스",
-     "from": "news"
-    },
-    {
-     "label": "세계",
-     "from": "news"
-    },
-    {
-     "label": "여자",
-     "from": "news"
-    },
-    {
-     "label": "한국",
-     "from": "news"
-    },
-    {
-     "label": "엘레나 리바키나 라켓",
-     "from": "suggest"
-    },
-    {
-     "label": "엘레나 리바키나 국적",
-     "from": "suggest"
-    },
-    {
-     "label": "엘레나 리바키나 키",
-     "from": "suggest"
-    },
-    {
-     "label": "엘레나 리바키나 코치",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "세계적 여자 테니스 선수들 한국 방문, 설레는 성탄",
-     "source": "시사매거진",
-     "published_at": "2026-12-25T07:20:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1NmtpTmo1QlIzMlJLY3I4NDB3bDBDQTdXblRhbF9QOEVyRXNJSFVvZmhhelZOUVktdFAzSkIwQU10QWZtR0tZUUw0dXY3UHNrUDU4ZW4wVGVUY2FKVWtVcTVLak54czg2NjJPSjF5aUc1dEdzTGctdTFKUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "여자 테니스 최강자들 한국에… 설레는 크리스마스",
-     "source": "조선일보",
-     "published_at": "2026-12-25T00:33:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNkxDN1FCTDkyWTd3S2VoZ3J6SmEtR0d2dDZVZDhvY0RTRWpGTUNvcU10UGk5cS1jYVdicG9MS2d0MzdlSmRwZGVRNG8zYkQ3bFRSWnQzRnU1NjdBY2hWdnpObWF2M1JCUk5UZW9ZYnlTdk9EcF9reFB1R0p0QVJKNFI2SG9sQU1IT0ZzWnBMNmRUNjdDZXJfdV9xQzEtZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "성탄절에 여자 테니스 별 쏟아진다",
-     "source": "서울신문",
-     "published_at": "2026-12-24T23:35:07+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yVFVVanM5Z2VDRW9ydDZyZ2hxT0NPcERMSG5EeUNJWGoybXNjVnpmSXhZOVdacndBY2FKSndxdEFqaHozRWtIQU9CVmNQWEtFeWtaRHYyTjlmVUxJVlpEUjdLSENtcnB5S3BOemp6blpPOUR5RFE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "성탄절 뜨거운 여자 테니스 축제 펼칠 별들이 떴다!",
-     "source": "KBS 뉴스",
-     "published_at": "2026-12-24T21:52:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tX054RkIxUnJscmZCV2EwSXV4dEwyYW03WGRENUl3aWFsRkM4ZDhpN3hzdkkzTWxoWGo3cTdLQVVWemZDVXVhV1BlaTUyY0t0eXQ3NHU2N0s4UlE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "리바키나·안드레예바·사발렌카 등 세계 최강자 6인 집결...‘더 식스’ 크리스마스 빅매치 예고",
-     "source": "테니스코리아",
-     "published_at": "2026-12-24T21:51:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HMU51LWM2SHR4cEVVQzJIOGVlMzExd1pNdnViX0d6QWpEMkFBN0JrMS16SXJUQ1F0TXN1Z2FEX0dnd3ZHNE5fbHZpOUYwakFVQW5OQlBhTDd0R3hoZ1IteWpBcHZPaUhHWkE?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-25T00:50:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "피파",
-   "prev_rank": 7,
-   "rank_change": "▼3",
-   "traffic": "2000+",
-   "heat_score": 52,
-   "news_count": 3,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"피파, 회원협회 연간 지원금 최대 2천500만달러\" — 재경일보 등 3건이 함께 보도됐어요.",
-   "related_naver": [
-    "피파온라인4",
-    "피파4 인벤",
-    "피파 전적검색",
-    "피파 홈페이지",
-    "피파4",
-    "피파랭킹",
-    "피파 섭종",
-    "피파 인벤"
-   ],
-   "related_topics": [
-    {
-     "label": "피파온라인4",
-     "from": "suggest"
-    },
-    {
-     "label": "피파4",
-     "from": "suggest"
-    },
-    {
-     "label": "피파인벤",
-     "from": "suggest"
-    },
-    {
-     "label": "피파온라인",
-     "from": "suggest"
-    },
-    {
-     "label": "피파인포",
-     "from": "suggest"
-    },
-    {
-     "label": "피파 홈페이지",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "피파, 회원협회 연간 지원금 최대 2천500만달러",
-     "source": "재경일보",
-     "published_at": "2026-12-25T06:48:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB6MmJpWWFwdHd5Qmc2bzJMcURiQUFrdFlnMjRhUFltQWFQMkUwZUtDMkZpb0g4a3JpOHBiVy1aQU9MM1JVbEN6SHhrYw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "피파온라인4, 2027년 7개 클래스 출시 일정 공개",
-     "source": "재경일보",
-     "published_at": "2026-12-25T06:19:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qakp0M3NfUWFkVzNFcUxUN2ZOUnQwR1lnQS1ScnZadkY2c3NDN1ZTaUJPemRCdll4cmRVWnR6ZlhiY0tVY3JyVG9oRQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[단독]넥슨-EA, 'FC온라인' 배급계약 2028년 연말까지 연장...10년간 서비스 협업",
-     "source": "MTN 머니투데이방송",
-     "published_at": "2026-12-23T16:04:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5USl9jYjg3VlVmSkE5bkw2M193Unh0T2VFUmI4VkdkMVFWNnkyR0JVQndZVUhLVlhmbWhZUHFYMXBpVUZ2R3VCNXp1a2wzZl9Sd3I3RmFqMjdCVmdsSVFn?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-25T00:20:00+09:00"
   }
  ],
  "daily": [
@@ -1050,20 +1098,12 @@
    "total_heat": 1513.0,
    "news_count": 30,
    "traffic": "100+",
-   "summary": "\"Fight in a Town 2026년 12월 코드 목록 및 코드 현황\" — games.gg 등 30건이 함께 보도됐어요.",
-   "related_naver": [
-    "roblox replay",
-    "roblox.com/redeem",
-    "roblox.com"
-   ],
-   "related_topics": [
-    "코드",
-    "2026년",
-    "12월"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2026-12-25T02:55:22+09:00",
    "last_seen": "2026-12-25T07:40:34+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
    "rank": 10,
@@ -1089,5 +1129,5 @@
   "news_count": 53,
   "at": "2026-12-24T23:55:23+09:00"
  },
- "daily_runs": 32
+ "daily_runs": 33
 }
