@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-24",
- "updated_at": "2026-12-24T10:55:21+09:00",
- "updated_at_unix": 1798077321,
+ "updated_at": "2026-12-24T11:10:22+09:00",
+ "updated_at_unix": 1798078222,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,25 +22,25 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 9,
-   "total": 698,
+   "ok": 8,
+   "total": 598,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 0,
-   "total": 0,
+   "ok": 1,
+   "total": 10,
    "http": 200
   },
   "news_provider_last": "google_news",
-  "news_provider": "Google News",
-  "fetched_at": "2026-12-24T10:55:21+09:00"
+  "news_provider": "Bing News · Google News",
+  "fetched_at": "2026-12-24T11:10:22+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "필라데피아 대 휴스턴",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 64,
    "news_count": 0,
@@ -54,11 +54,105 @@
   },
   {
    "rank": 2,
-   "keyword": "대동",
+   "keyword": "충남대",
    "prev_rank": null,
    "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 97,
+   "news_count": 97,
+   "news_new_1h": 7,
+   "news_provider": "Google News",
+   "summary": "\"충남대병원, 복지부 ‘상급종합병원’ 6회 연속 24일 재지정\" — 서울뉴스통신 등 97건이 함께 보도됐어요.",
+   "related_naver": [
+    "충남대학교",
+    "충남대학교병원",
+    "충남대 입학처",
+    "충남대 공주대 통합",
+    "충남대 입결",
+    "충남대 수시등급",
+    "세종충남대병원",
+    "충남대 기숙사"
+   ],
+   "related_topics": [
+    {
+     "label": "학생총회",
+     "from": "news"
+    },
+    {
+     "label": "대법원장",
+     "from": "news"
+    },
+    {
+     "label": "충남대병원",
+     "from": "news"
+    },
+    {
+     "label": "탄핵소추",
+     "from": "news"
+    },
+    {
+     "label": "충남대 입학처",
+     "from": "suggest"
+    },
+    {
+     "label": "충남대 학생총회",
+     "from": "suggest"
+    },
+    {
+     "label": "충남대학교",
+     "from": "suggest"
+    },
+    {
+     "label": "충남대 사이버캠퍼스",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "충남대병원, 복지부 ‘상급종합병원’ 6회 연속 24일 재지정",
+     "source": "서울뉴스통신",
+     "published_at": "2026-12-24T10:50:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4OXlaZmRNT29oX1g2UVRLVWVyS01YNnEtVmhOU19DbTVvLTg4YjRicG1zTGEwQndFWUN2ajI0N01WYXk2c1FMM2c5Uno5T1lYWkJPRlY3RnR4MFVFUEFFTzBMQ1JZclFUQXdN?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "충남대-콜마바이오텍, 차세대 ADC 약물분석 서비스 추진",
+     "source": "충남일보",
+     "published_at": "2026-12-24T10:49:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LblcwNjhPM0FiSllod2s0MzQ0VDh0aWJ1RWFoazBkTmVDdjk1aXZSdWpQczZPRko3S1pPLVZ2RWxjaGVSSzU2UzdySVVGR2ZIdmFYaTZybURJZzJZQnlnQlUwckx2X1JzRFYxQlh5ZnJXejg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "콜마바이오텍, 충남대 약대와 ADC 공동 프로젝트 추진 협약",
+     "source": "약업닷컴",
+     "published_at": "2026-12-24T10:46:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1KU0xMSUZWVXgtQ1k1UGw1NUYxWml2QnhnSi00Ump1SXVDVk85cHVmXzh5UzhHUDE3bVdqM29GVzFycXZQdll1emJxaVNTR3JscW04SDdMNFBETXNsSHBYdlJibXNLTVFnaDhNWUdHYTNuWVB6c3c4?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "충남대·충북대·한밭대도 학생총회…충청권은 29일이 ‘수퍼데이’",
+     "source": "중앙일보",
+     "published_at": "2026-12-24T10:43:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNQXFQT2ZiVlJYZDhxazVDSHc0ZDNrTW1iOS1sNUdSVk1TLU95Ri1hNlJxY1llY3FySEo1OVBCdUhPdU10WDU2RThCSXVHSXllQTlqbUhR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[BioS]콜마바이오텍, 충남대약대와 ADC 프로젝트 추진협약",
+     "source": "이투데이",
+     "published_at": "2026-12-24T10:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4td3VOaS1aNG9LYkZUSmZaTVpzTGloQXJOV04yQklkOU1ubW5wVkltRjhxdFhHMWxZT0lEMk1zNjdMRlY3SVR4Q1dUMDlQVDhxYWVNUg?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-24T09:50:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "대동",
+   "prev_rank": 2,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 90,
+   "heat_score": 87,
    "news_count": 87,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -147,16 +241,16 @@
    "pub_at": "2026-12-24T09:50:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "디즈니",
-   "prev_rank": 1,
-   "rank_change": "▼2",
+   "prev_rank": 3,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 83,
-   "news_count": 97,
-   "news_new_1h": 2,
+   "heat_score": 81,
+   "news_count": 96,
+   "news_new_1h": 5,
    "news_provider": "Google News",
-   "summary": "\"디즈니+ \"'재혼 황후', 전 세계서 가장 많이 본 로컬 콘텐츠\"\" — 연합뉴스 등 97건이 함께 보도됐어요.",
+   "summary": "\"‘재혼 황후’, 디즈니+ 역대 로컬 콘텐츠 시청 1위...글로벌 흥행\" — 더쎈뉴스 등 96건이 함께 보도됐어요.",
    "related_naver": [
     "디즈니 플러스",
     "디즈니 플러스 할인",
@@ -203,6 +297,27 @@
    ],
    "articles": [
     {
+     "title": "‘재혼 황후’, 디즈니+ 역대 로컬 콘텐츠 시청 1위...글로벌 흥행",
+     "source": "더쎈뉴스",
+     "published_at": "2026-12-24T11:04:57+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QY2xsZXp1d3dyaUZpR1M1TVNaLUI3cjd1aGplVGdjcW4xaHRUaldsT0x5dUVfcnE4LWs1clh1aHRKYUJRTjdaakVKNTMyTWlsS2l5SllPdllJSDdmXzUtbGJoMXhJNlU?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘재혼 황후’ 글로벌 흥행…디즈니+ 역대 로컬 콘텐츠 최다 시청",
+     "source": "재경일보",
+     "published_at": "2026-12-24T11:00:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjWktZcWR3cTZoa0NSeW94ZTN6NHQ2aVluejVoZENuQXpuaEYzVEYxWmR4Z0lrcnZrdEpkN3E4djdGZk9MR2ZTTzE2Yw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "디즈니+ '재혼 황후'…역대 현지 콘텐츠 최다 시청",
+     "source": "재경일보",
+     "published_at": "2026-12-24T11:00:23+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5vbFo0X3I0NHRVTV9IT3A5S1hmTEkxNDFpRmYtY0VzXzR4NkR5TzJCb3JPM1dCNDlDUjVUVnlJZUY4ZTFVeXRjZnVwQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "디즈니+ \"'재혼 황후', 전 세계서 가장 많이 본 로컬 콘텐츠\"",
      "source": "연합뉴스",
      "published_at": "2026-12-24T10:47:36+09:00",
@@ -215,42 +330,21 @@
      "published_at": "2026-12-24T10:10:45+09:00",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ib29WY25mOTRwenlpbmoteHV5RXBCR1pEY0hhdGIyTDVyUVloeVdkSDJvYXNEeWVRa2RWTU9uSFBDYUhKN2lSZTJYZVpoeUlRUGYyS0U0cUlZa0lzQTFNaE84MDNMOXlYaDJF?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "수지·김선호 '현혹', 설레고 애틋한 멜로 스틸 공개",
-     "source": "더팩트",
-     "published_at": "2026-12-24T09:39:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WV1dEbnRnQ3hRd05GMURncjVqdVNPOGFfai11S0paZ1J3OVJTd2ZiV1pTdVBMWm9QQnpyTWQ5d1FDZnVLeUxNMnRCRGVrNWUwYktNQy0yWFpfVUU10gFXQVVfeXFMTVJCQ2loS0NaYk1JUkhKVktoSGd4ZEhySEZyazlBSDFFT3BUb1BnRDZNV004TncycWpwVW5tUkpTVGFkb3pEVmc1WmhqbHpZOGNQRGVLemVr?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[디즈니+] “사랑인가, 현혹인가”…'현혹', 수지·김선호 멜로 스틸 공개",
-     "source": "entersia.net",
-     "published_at": "2026-12-24T09:35:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81VFNQYzM5MWdPMmNwX2d5dW9la0F0VW9pNXdQZEpFQmUzUFYzLVhUVXFxSmlibnNYalNGWVlGWVNyVUpIWFJxLUFmRkhzZlpac3NF?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'재혼 황후', 디즈니+ 로컬 오리지널 역대 최다 시청",
-     "source": "bnt뉴스",
-     "published_at": "2026-12-24T09:25:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45VTB5SG1fTzJ4WE1veWszNmZBYVoxZ2d6Qm9mQ1ZSeXJ1RnpSRkdiYm1hczJ1Y1pRYVZuY09XV25tcWFYV0dhOFlaUGxDcFV6RTkyODU4ZXpkbVZwdzdFZVlRNU8?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T09:30:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "제논",
-   "prev_rank": 2,
-   "rank_change": "▼2",
+   "prev_rank": 4,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 85,
-   "news_count": 92,
-   "news_new_1h": 11,
+   "heat_score": 82,
+   "news_count": 96,
+   "news_new_1h": 12,
    "news_provider": "Google News",
-   "summary": "\"제논, 코스닥 입성 첫날 강세…공모가 대비 133% 상승\" — 이코노뉴스 등 92건이 함께 보도됐어요.",
+   "summary": "\"코스닥 입성한 제논, AI 플랫폼 확대·수익성 강화 속도\" — 지디넷코리아 등 96건이 함께 보도됐어요.",
    "related_naver": [
     "제논 공모주",
     "제논 수요예측",
@@ -297,54 +391,54 @@
    ],
    "articles": [
     {
-     "title": "제논, 코스닥 입성 첫날 강세…공모가 대비 133% 상승",
-     "source": "이코노뉴스",
-     "published_at": "2026-12-24T10:50:07+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rTWhpem5peHlpVnVSTENoVUM5cFdybUJKRkh5UXVHR0dFdTY5U1Ixdk5HYVJoT09RLWxqalozbGZjNTdnTS1yZWwyQ2NOY2Y0azJ6ZHNUS0JQX3Jad0w0dUpaa0NuMkJCTFBFVkM0cw?oc=5",
+     "title": "코스닥 입성한 제논, AI 플랫폼 확대·수익성 강화 속도",
+     "source": "지디넷코리아",
+     "published_at": "2026-12-24T10:57:10+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0SzRLUzVtZ1FzS0VOWnlhWFZpajhSaVQ5R0VsaDFVX1BGODJxdzhMdktlY29oUW9OQ0xDWlBDZklReU5lSkh2U3hOT2lCb251dEgtaFh3?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "‘올해 마지막 IPO’ 제논, 코스닥 상장 첫날 170%대 급등",
-     "source": "www.ksdaily.co.kr",
-     "published_at": "2026-12-24T10:47:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2OC1WQk0yd2hyZGlISVh1RllpT1FLd0xyVkFqSFNrUFBET1I2bXJIWVN4djk1UG5iZ0hCdGpzVEdIV1lrcmFBY1dRX3gxT0t5ekltTE1xSTNZMTQ3b1BJSkZ2M0VFUTdMTmNB?oc=5",
+     "title": "제논, 코스닥 상장…\"글로벌 엔터프라이즈 AX 기업 도약\"",
+     "source": "아이티비즈",
+     "published_at": "2026-12-24T10:56:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YaE9TRDVaWVo0UUgyb1dmTUc5emduc0NkMkJDRVotQWZvNncxTnlKQ190MnpteDViZG10TlY2UGRJejN4V3Jyb1hwT2Zoa25TWG8tTml0ME1GYk1UbW9xQnhzTS16V00?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "[특징주] 제논, 코스닥 상장 첫날 장 초반 급등…실적 기반 AI 경쟁력 부각",
-     "source": "kmjournal",
-     "published_at": "2026-12-24T10:44:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXcFYyaGt0emgwb1gxdUZtaXVsQnh6WmNVX21XcG1QLU9YYTJBMGxybE0yQ2JuZDUwY2tJMF9MejZaNFJoRmhfZ0ZBSElEcGVJNlRIcDlfM1JLRGZEQmEwcWhES1AzdWVzdnE4?oc=5",
+     "title": "“AI 플랫폼 사업 확대·수익성 강화”…제논, 24일 코스닥 상장",
+     "source": "Chosunbiz",
+     "published_at": "2026-12-24T10:54:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRmdQTTVTZE1OQUhNckN4clNHX1pWV2FqTHZ5aWJiMUpWMF9BOTNqRmo0Wm9KYTdMMkVmbmI3NGs5c2VvME15Qk00ODVyNnFOd0xqcThDSVhETUNuN2o1aG1BdTZQaXIyR2N5b29tOFA0WklUREd4OEJRamxMY0l3cGd30gGWAUFVX3lxTE8tZklQcDZUYWNGa2l1YTZpdmh6d05nY0tydmltWnp4RXp5MjlLNER6bEtPeTNFbHpJR21Wejg4Yjh3TnAzanFJUVRBNVloclNjV01MRDNhSGFlblppeERoLVR3QmtBb3pDam84QWQwQkFvSXgtOHNhU1hvLVBwY3Q0Mm90b20ybDVvV2UxVF8tUWhHTExBQQ?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "제논, 24일 코스닥 시장 신규 상장… 공모가 8,000원·시가총액 약 1,112억 원",
-     "source": "디스커버리뉴스(DISCOVERYNEWS)",
-     "published_at": "2026-12-24T10:38:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Zd2tTWWR1cUJEVEVpbW80Qnl0NXo5QVlSX3dqdVBMVmJpb21HLVBEQkFrbm1EMk1yZUtWQmxOalljQUxxY1dxaHN2RXZVZnpMWE51SDJENldBVkxkdVd5YWN5LVZpeHprd1RSal90UThwdw?oc=5",
+     "title": "[상승주10] 제논 140.9%↑…E8·이글루 사이버보안株 급등",
+     "source": "뉴스티앤티",
+     "published_at": "2026-12-24T10:53:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xRlRxTlRDTnVteHJ5cUtBcUdpOUFSeHZ3dWZmVE1Cai1BREJidkZOVGxEMkYwMjk4UHdXd3JPNHlXRWE1amlFbEQ4OTIxbEp1ZGkxbkhvZGpaZE1JOUdMeVRyb0N5SmZDbUE?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "제논, 공모금액 140억8000만 원 규모 코스닥 상장",
-     "source": "비욘드포스트",
-     "published_at": "2026-12-24T10:26:43+09:00",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BNV8tS2drYzE1QWVHdlZmN2ZaUHRzN01VTWpEYzRJbHo2WDZHQl9DTWZyOGJack0yczRHUDBUZy1VODFsVmE0WUswZnE2dlJPUk8yM2JXUnBESDhoNmhIQmYxXzI0dWFuRmNLWlVZVV9zV0xXOGcwMFMtYWc?oc=5",
+     "title": "제논, 코스닥 상장…피지컬 AI·AX 플랫폼·에이전트 사업 확대",
+     "source": "전자신문",
+     "published_at": "2026-12-24T10:51:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPc1U3Mlg2aGZETlV2MW5lZ0VWb2lfMC1YMnV0N2xrOXhyYlBpdGJjcXhHY2JsdWZvVzBVMEtxR21NaXZWRTJwZlRHVmNaZw?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T09:20:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "하나은행",
-   "prev_rank": 3,
-   "rank_change": "▼2",
+   "prev_rank": 5,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 82,
-   "news_count": 100,
-   "news_new_1h": 9,
-   "news_provider": "Google News",
-   "summary": "\"위버스마인드, 하나은행 '하나원큐'에 '뇌새김' 콘텐츠 공급\" — 디지털투데이 등 100건이 함께 보도됐어요.",
+   "heat_score": 65,
+   "news_count": 10,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"한화생명은 937명에 추심 통지 오발송…하나은행, 실명확인 의무 위반 제재\" — 국민일보 on MSN 등 10건이 함께 보도됐어요.",
    "related_naver": [
     "하나은행 고객센터",
     "하나은행 atm",
@@ -361,15 +455,15 @@
      "from": "news"
     },
     {
-     "label": "3총괄",
-     "from": "news"
-    },
-    {
      "label": "부행장",
      "from": "news"
     },
     {
-     "label": "포용금융",
+     "label": "3총괄",
+     "from": "news"
+    },
+    {
+     "label": "체제",
      "from": "news"
     },
     {
@@ -391,52 +485,52 @@
    ],
    "articles": [
     {
-     "title": "위버스마인드, 하나은행 '하나원큐'에 '뇌새김' 콘텐츠 공급",
-     "source": "디지털투데이",
-     "published_at": "2026-12-24T10:48:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0weDdpNWN4Y3hhVmMzcmZ5SVozZ24ybjlmRmhWeUwwcEdwSG5NZ2stWWpPNEQtNzVhMEhRYlcxV1k5UENua0NPaGw1TjBLcWlFYkk5NHZOcHdONnhkdVY3S3lVQ3V0Y2pzNm1fcVZwRjZXZmc?oc=5",
-     "provider": "google_news"
+     "title": "한화생명은 937명에 추심 통지 오발송…하나은행, 실명확인 의무 위반 제재",
+     "source": "국민일보 on MSN",
+     "published_at": "2026-12-24T02:47:25+09:00",
+     "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%ED%95%9C%ED%99%94%EC%83%9D%EB%AA%85%EC%9D%80-937%EB%AA%85%EC%97%90-%EC%B6%94%EC%8B%AC-%ED%86%B5%EC%A7%80-%EC%98%A4%EB%B0%9C%EC%86%A1-%ED%95%98%EB%82%98%EC%9D%80%ED%96%89-%EC%8B%A4%EB%AA%85%ED%99%95%EC%9D%B8-%EC%9D%98%EB%AC%B4-%EC%9C%84%EB%B0%98-%EC%A0%9C%EC%9E%AC/ar-AA2keIGP",
+     "provider": "bing_news"
     },
     {
-     "title": "하나금융그룹, 2027년 조직개편 단행…포용금융·AI 전환에 그룹 역량 집중",
-     "source": "나눔경제뉴스",
-     "published_at": "2026-12-24T10:44:34+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fa3lPbmhtelRPRFdlNXpRUUlzN0RkYzdZZDFlVmdxdFdjUGN2TEhDY2VQbDhReE50NTlkaEs5YkZCXzhhaGVfZE90ZUJrV1FTcGM1d3BqajFjZkZrVmJ2bU14TmJOYWZuNFRsVw?oc=5",
-     "provider": "google_news"
+     "title": "[프로필] 김영호 하나은행 부행장…리테일사업본부장 출신",
+     "source": "jabon",
+     "published_at": "2026-12-23T21:52:00+09:00",
+     "url": "https://www.jabon.co.kr/news/articleView.html?idxno=10442",
+     "provider": "bing_news"
     },
     {
-     "title": "하나금융, AI 전환 전담조직 강화…디지털금융 대전환 본격화",
-     "source": "이코노미사이언스",
-     "published_at": "2026-12-24T10:42:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XaG5qMERVdzdqa3puMXMyTWlscC0tX2NKQXRPLTh2S0tnQzVCWi1aRmRmZmE0T2FDUTNGX0tqRTNMSmRqeDF2RmdXVjVDazBjbEZCRXd1UmQ0RGMwcVdmdXJDdHBEUUVZUHhrNFl0WQ?oc=5",
-     "provider": "google_news"
+     "title": "[2026 결산] 하나은행, 자본수출 결실…해외법인 순익 73% 급증",
+     "source": "프레스나인",
+     "published_at": "2026-12-23T21:03:00+09:00",
+     "url": "https://www.press9.kr/news/articleView.html?idxno=90931",
+     "provider": "bing_news"
     },
     {
-     "title": "하나은행·위버스마인드, 은행 앱에서 하루 한 문제…AI 영어학습 서비스",
-     "source": "이코노미사이언스",
-     "published_at": "2026-12-24T10:37:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zdmNtcV9ueUpSTUQ5T0VyNHZiN1RtdWFEd2ttTXJ0a2NndVJaUXZnd2l6YVowVDNHUjBHRVVvV0xEaW8zeWJid0tVUV9RcFRUdjV6U2ZBd1E2bzJQNzIyTHI1alFSWXhjWGZnV0RHRQ?oc=5",
-     "provider": "google_news"
+     "title": "[프로필] 김창현 하나은행 부행장…홍보본부장 출신",
+     "source": "jabon",
+     "published_at": "2026-12-23T20:35:00+09:00",
+     "url": "https://www.jabon.co.kr/news/articleView.html?idxno=10443",
+     "provider": "bing_news"
     },
     {
-     "title": "하나금융그룹, 조직개편·임원 인사 단행",
-     "source": "CNB뉴스",
-     "published_at": "2026-12-24T10:23:14+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uRG5mOHpHVFlUZ1R2QjNvNkNsSFJBZWtfbWpqUmJuSFJ4d3Bmdklab2EyNTZwa0dIcE52MHZBSGtNclplYWtST2FLSDRqNlB3U0FZUjVWVDV4MEhac2VJQjFkWHl4bEZIelZB?oc=5",
-     "provider": "google_news"
+     "title": "하나금융, 3총괄 체제로 재편… 하나은행 부행장 4명 승진",
+     "source": "IT 조선",
+     "published_at": "2026-12-23T20:31:00+09:00",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004066",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-24T09:20:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "김민수",
-   "prev_rank": 4,
-   "rank_change": "▼2",
+   "prev_rank": 6,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 78,
+   "heat_score": 76,
    "news_count": 89,
-   "news_new_1h": 5,
+   "news_new_1h": 3,
    "news_provider": "Google News",
    "summary": "\"김민수 2경기 연속골…레인저스, 하츠 꺾고 선두 탈환\" — 재경일보 등 89건이 함께 보도됐어요.",
    "related_naver": [
@@ -523,16 +617,16 @@
    "pub_at": "2026-12-24T09:10:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "인천국제공항",
-   "prev_rank": 5,
-   "rank_change": "▼2",
+   "prev_rank": 7,
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 79,
+   "heat_score": 77,
    "news_count": 67,
    "news_new_1h": 5,
    "news_provider": "Google News",
-   "summary": "\"인천공항공사, 국제표준 ‘ISO 22301’ 획득…관리 역량 공인\" — 인천일보 등 67건이 함께 보도됐어요.",
+   "summary": "\"인천공항 전용기 터미널 사업, 3파전 압축…FBO가 갖는 의미는?\" — 파이낸셜리뷰 등 67건이 함께 보도됐어요.",
    "related_naver": [
     "인천국제공항 1터미널",
     "인천국제공항 2터미널",
@@ -553,11 +647,11 @@
      "from": "news"
     },
     {
-     "label": "대한항공",
+     "label": "여객",
      "from": "news"
     },
     {
-     "label": "획득",
+     "label": "대한항공",
      "from": "news"
     },
     {
@@ -578,6 +672,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "인천공항 전용기 터미널 사업, 3파전 압축…FBO가 갖는 의미는?",
+     "source": "파이낸셜리뷰",
+     "published_at": "2026-12-24T10:58:41+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4SWJFZGpPU2ZNZEV2bVZTQS1acnR1NWtxWmJBbWc5TVZoNjRmSjgtaVJBUjlvNnZkZDljXzFwS2xNdzM5ZkI0MkZUeHdreFpEb1pkZ1NwSERnWDZ6Y3NoQXZ0MUl5Zy1ONEc3WDlSOE9IZWlB?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "인천공항공사, 국제표준 ‘ISO 22301’ 획득…관리 역량 공인",
      "source": "인천일보",
@@ -605,26 +706,19 @@
      "published_at": "2026-12-24T10:20:55+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1RLU10M0FXS1pFTmRpcnlOVTdKU0k4bUZwZTQyR3VQY1ptNkFjODdZWEZjYk9HQjlFaEFXam9mbVZDN050RVhpUkVNMA?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "'無중단 인천공항'…인천공항공사, 업무 연속성 국제표준 인증 획득",
-     "source": "뉴시스",
-     "published_at": "2026-12-24T09:58:43+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50RDAyVmRLallhTjNHdGRwSnVqZTRvdDA3Z05QS1A5OEU3cU9naG9DMDU0dHBRU1FHWnBqbFFiNU00YkR3bnk2TlhhU2IzamIwNXE4WFRqa2dyQkdpYXZzUQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T09:00:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "루닛",
-   "prev_rank": 6,
-   "rank_change": "▼2",
+   "prev_rank": 8,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 67,
+   "heat_score": 65,
    "news_count": 41,
-   "news_new_1h": 4,
+   "news_new_1h": 3,
    "news_provider": "Google News",
    "summary": "\"루닛 경영진, 312억 원 규모 주식 매도…“유상증자 차입금 상환”\" — 바이오타임즈 등 41건이 함께 보도됐어요.",
    "related_naver": [
@@ -711,12 +805,12 @@
    "pub_at": "2026-12-24T09:00:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "배재대",
-   "prev_rank": 7,
-   "rank_change": "▼2",
+   "prev_rank": 9,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 57,
+   "heat_score": 54,
    "news_count": 25,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -799,100 +893,6 @@
      "source": "금강일보",
      "published_at": "2026-12-23T13:13:13+09:00",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSWmhOTWtQQzVVUV94QXp2OE5VeXdJeU9sNllOVXpybElhQ1VkY3NVMFNrX2tRcFkzUGVIWkxVS0EwZ1dwbWlrcnlHRDVGYVowRG9hQzNzMldoY3BKelpkejBONlUwY2Z3b3c?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-24T09:00:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "중앙대",
-   "prev_rank": 8,
-   "rank_change": "▼2",
-   "traffic": "200+",
-   "heat_score": 67,
-   "news_count": 100,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"음식 삼키기 어려운 환자들…중앙대광명병원, 식사 관리법 안내\" — 간호사신문 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "중앙대학교",
-    "중앙대 입학처",
-    "중앙대학교병원",
-    "중앙대 광명병원",
-    "중앙대 학생총회",
-    "중앙대 다빈치",
-    "중앙대 안성캠퍼스",
-    "중앙대 포탈"
-   ],
-   "related_topics": [
-    {
-     "label": "학생총회",
-     "from": "news"
-    },
-    {
-     "label": "모교",
-     "from": "news"
-    },
-    {
-     "label": "규탄",
-     "from": "news"
-    },
-    {
-     "label": "탄핵",
-     "from": "news"
-    },
-    {
-     "label": "중앙대 입학처",
-     "from": "suggest"
-    },
-    {
-     "label": "중앙대 포탈",
-     "from": "suggest"
-    },
-    {
-     "label": "중앙대 학생총회",
-     "from": "suggest"
-    },
-    {
-     "label": "중앙대학교",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "음식 삼키기 어려운 환자들…중앙대광명병원, 식사 관리법 안내",
-     "source": "간호사신문",
-     "published_at": "2026-12-24T10:26:10+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qb2tkNlZmVUhUZU9SQ000MEdsaWJHQTFVZ2xCY2t0cmRaaDczY3RyY1BYVnd6bFd1MmcwbzNrQlVYemdZdzBFNXNhbHg2eHhYaEQ2Zzl0OHBwQXlYTHlEY2laRVl1N3laMmdNTERn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "산사태·지반침하 막는 말뚝 연구…홍원표 중앙대 명예교수 별세",
-     "source": "연합뉴스",
-     "published_at": "2026-12-24T10:21:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QSVRRVXZpeHk0d2FqajFJQUlOQVd6ZWVmS2pvRE5IWFkyWVlteWxlbHU3VThqS0lmZkZ6QVF4V2VFWDlNNUJ3Y2JBSU9zWjQ4bWZBRlduUy13SjjSAWBBVV95cUxOaFEzakpzVnl5czk1UnFFZ3FSVkVHclVpQkFfX2hzUlhwdFFYMU5JWmJVY2VVbjM3Tnh5NkkzYk5GZGo4UG5LR19oV2tnVlptQ2tXdVpNV1NLWnUzSUxQTXI?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“IT 자산 처리도 보안이 핵심”…아이태드산업협회, 중앙대와 맞손",
-     "source": "마이데일리",
-     "published_at": "2026-12-24T09:30:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEd1RCdFhFcjNqSXN3M0ZqVy1hV3FYQmo1ZlA0ZDN2b0hpQlNBdnhhZ1QwTWhtVU4wZVF3WlJqdmROU2s0eWVNU2dIcEVOTHcxdVBNX1NJSml6dTEwNUk0dA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“버려지는 IT 기기도 자산” 정보 유출 막고 핵심광물은 살린다…한국아이태드산업협회·중앙대 맞손",
-     "source": "서울경제",
-     "published_at": "2026-12-24T09:25:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MLVc3ckFPSXpnUi12SFBNVThKYi1ZTGpWMzhqbjdzcDhYRFI3cl9VUUxKUThOUnF5d3BSckRXa3BoU19jeFJwTk9uX29XcUNFcUHSAVNBVV95cUxPcVBmd1g3MFdwUEV3SklWY3lxQVhQTnJiWUpuSGI2eDZCZU1nLUN6dHV6c3phMWp3Q0dpRTBOUUt3aWZqX2VnX1M2VkR5UFRDNjVPaw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'IT 자산 처리 안전하게' 아이태드협회, 중앙대 보안대학원과 협력",
-     "source": "전자신문",
-     "published_at": "2026-12-24T09:19:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLbmxYcHhsNEl4QmVOMW9lZWRBdmhrYy1TZExKTnFrOFNOZzNXZVhaYXM2bzh2Um5VTV83eTVnWTdtUmpLeTZVcGZ2cmFkQQ?oc=5",
      "provider": "google_news"
     }
    ],
@@ -1077,5 +1077,5 @@
   "news_count": 99,
   "at": "2026-12-23T23:55:26+09:00"
  },
- "daily_runs": 47
+ "daily_runs": 48
 }
