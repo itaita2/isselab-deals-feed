@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-24",
- "updated_at": "2026-12-24T09:40:21+09:00",
- "updated_at_unix": 1798072821,
+ "updated_at": "2026-12-24T09:45:55+09:00",
+ "updated_at_unix": 1798073155,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,31 +22,313 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 10,
-   "total": 892,
-   "http": 200
+   "ok": 7,
+   "total": 543,
+   "http": 429
   },
   "bing_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": null
+   "ok": 3,
+   "total": 34,
+   "http": 200
   },
-  "news_provider_last": "google_news",
-  "news_provider": "Google News",
-  "fetched_at": "2026-12-24T09:40:21+09:00"
+  "news_provider_last": "bing_news",
+  "news_provider": "Bing News · Google News",
+  "fetched_at": "2026-12-24T09:45:55+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "고현정",
+   "keyword": "넷플릭스",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "2000+",
-   "heat_score": 95,
-   "news_count": 49,
-   "news_new_1h": 0,
+   "traffic": "1000+",
+   "heat_score": 96,
+   "news_count": 85,
+   "news_new_1h": 5,
    "news_provider": "Google News",
-   "summary": "\"미스코리아가 대체 몇 명이야…하정우♥차정원 결혼식 한 컷에 4명, ‘솔로지옥5…\" — 매일경제 등 49건이 함께 보도됐어요.",
+   "summary": "\"김설현, 가창법부터 시대 고증까지… “익숙한 창법 벗어나 연습 많이 했다” (…\" — MHN스포츠 등 85건이 함께 보도됐어요.",
+   "related_naver": [
+    "넷플릭스 요금제",
+    "넷플릭스 성인인증",
+    "넷플릭스 추천",
+    "넷플릭스 영화 추천",
+    "넷플릭스 19",
+    "넷플릭스 드라마 추천",
+    "넷플릭스 순위",
+    "넷플릭스 영화"
+   ],
+   "related_topics": [
+    {
+     "label": "강렬하게",
+     "from": "news"
+    },
+    {
+     "label": "천천히",
+     "from": "news"
+    },
+    {
+     "label": "송혜교",
+     "from": "news"
+    },
+    {
+     "label": "글로벌",
+     "from": "news"
+    },
+    {
+     "label": "넷플릭스 홈페이지",
+     "from": "suggest"
+    },
+    {
+     "label": "넷플릭스 영화",
+     "from": "suggest"
+    },
+    {
+     "label": "넷플릭스 주가",
+     "from": "suggest"
+    },
+    {
+     "label": "넷플릭스 순위",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "김설현, 가창법부터 시대 고증까지… “익숙한 창법 벗어나 연습 많이 했다” (‘천천히 강렬하게’)",
+     "source": "MHN스포츠",
+     "published_at": "2026-12-24T09:40:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zMnM4TnJGTnZxV1Y2a0ZDbEZTSlk1ZDVqcm9LclVSMXdObktUM1VkbVFZTTFDMEFuQklNaTZiSzVHZVA0WF84RHdlVlkydWtObkhRU2I5MlFNcTVFRkN4N1JKWQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "넷플릭스, '케데헌' 발판삼아 라이선싱 시장 공략에 베팅",
+     "source": "연합뉴스",
+     "published_at": "2026-12-24T09:30:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JeDBGQzQ5bURGQWtoOTlSTXVZQWNuYk4yQlViMzY5RjhiaWo2SHRnZTh4WG1pQnFMbmJwbUxsNmxCWjY4aHhRQjl2dUlHcno4X0xiTFdZUmtHSk3SAWBBVV95cUxPenluN05OQVBmRnNOQUFIcm9Gc0l6SnFBOWxMOW94VGxTak11OGxxa3VqLXFBX3k5ZjJXSTJsOTJtMGJUMXQ3RzNJLVVGNXNKTHlIVFNUNGZHcmcwVWlYSzg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "송혜교, 2주 연속 화제성 1위…’천천히 강렬하게’ 통합 정상 (‘천천히 강렬하게’)",
+     "source": "MHN스포츠",
+     "published_at": "2026-12-24T09:25:49+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wTHhacnlrYlVVXzFtWTNRaXZfUGhiVEV3TjZLNmNqQ3NwLWxFOUxQdmtqR29UQlhPWDZVakpCblJjOTJNVHBLd09rRjF1SkpOeU5OZ1ZTZE9DbEpNc2ZjZXdtcw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘천천히 강렬하게’ 송혜교, 화제성 2주연속 1위",
+     "source": "스포츠경향",
+     "published_at": "2026-12-24T09:23:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwdE1VRnNZcjc5aEtENmFLc0s2SGNCcHRxR3JCTThxVzlJSXpLS0pzazAtYnNJdm9BdTVxRlVOS2RXVy1qSjZIVl9NeXlpSVBKQW5LV0R3aDM0RWVvZkE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "넷플릭스의 월드컵 독점 중계에 미 의회 반발…“무료 시청 기회 보장해야”",
+     "source": "파이낸스투데이",
+     "published_at": "2026-12-24T08:46:42+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jNXdGWjk1THRHRk5yS1JDN2xTUHVOOHhEZXZhczlaYXpjZVVoMEVYRU1RRm4yQjZqZktKekRlTjQ5dVVCTmdYZTN2SURhTS04S1pqUHgtQ0RGbmpGd3FoT3FfdlJRZ3ZDTlllbg?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-24T08:40:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "의령군",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 68,
+   "news_count": 11,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"‘고가 패딩 선물‘ 전 의령군의원 항소심도 징역형 집유\" — 경남신문 등 11건이 함께 보도됐어요.",
+   "related_naver": [
+    "의령군청",
+    "의령군 인구",
+    "의령군 날씨",
+    "의령군수",
+    "의령군장학회",
+    "의령군의회",
+    "의령군청 홈페이지",
+    "의령군체육회"
+   ],
+   "related_topics": [
+    {
+     "label": "의령군의원",
+     "from": "news"
+    },
+    {
+     "label": "패딩",
+     "from": "news"
+    },
+    {
+     "label": "고속도로",
+     "from": "news"
+    },
+    {
+     "label": "김창호",
+     "from": "news"
+    },
+    {
+     "label": "의령군청",
+     "from": "suggest"
+    },
+    {
+     "label": "의령군 날씨",
+     "from": "suggest"
+    },
+    {
+     "label": "의령군 인구",
+     "from": "suggest"
+    },
+    {
+     "label": "의령군청 홈페이지",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "‘고가 패딩 선물‘ 전 의령군의원 항소심도 징역형 집유",
+     "source": "경남신문",
+     "published_at": "2026-12-23T22:44:00+09:00",
+     "url": "https://knnews.co.kr/news/articleView.php?idxno=1558303",
+     "provider": "bing_news"
+    },
+    {
+     "title": "의령군체육회장에 김상규 전 군의원 당선",
+     "source": "파이낸셜뉴스",
+     "published_at": "2026-12-23T20:14:00+09:00",
+     "url": "https://www.fnnews.com/news/202612231914360072",
+     "provider": "bing_news"
+    },
+    {
+     "title": "동료의원에 고가 패딩 전 의령군의원, 항소심도 집유",
+     "source": "뉴시스",
+     "published_at": "2026-12-23T20:10:00+09:00",
+     "url": "https://www.newsis.com/view/NISX20261223_0003921949",
+     "provider": "bing_news"
+    },
+    {
+     "title": "의령군, 고속도로 시대 개막 선포",
+     "source": "쿠키뉴스",
+     "published_at": "2026-12-23T20:10:00+09:00",
+     "url": "https://www.kukinews.com/article/view/kuk202612230184",
+     "provider": "bing_news"
+    },
+    {
+     "title": "'고가 패딩 선물' 김창호 전 의령군의원 2심도 집유·벌금형",
+     "source": "스포탈코리아",
+     "published_at": "2026-12-23T18:56:00+09:00",
+     "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553809814",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-24T08:40:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "cj그룹",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 74,
+   "news_count": 53,
+   "news_new_1h": 2,
+   "news_provider": "Google News",
+   "summary": "\"젊은이의 ‘꿈지기’ CJ, 올해도 나눔 이어간다\" — 이뉴스투데이 등 53건이 함께 보도됐어요.",
+   "related_naver": [
+    "cj그룹 채용",
+    "cj그룹 회장",
+    "cj 그룹 계열사",
+    "cj그룹 채용 사이트",
+    "cj그룹 본사",
+    "cj그룹 매출",
+    "cj그룹 재계순위",
+    "cj그룹 가계도"
+   ],
+   "related_topics": [
+    {
+     "label": "CJ",
+     "from": "news"
+    },
+    {
+     "label": "20억원",
+     "from": "news"
+    },
+    {
+     "label": "성금",
+     "from": "news"
+    },
+    {
+     "label": "기탁",
+     "from": "news"
+    },
+    {
+     "label": "cj그룹 채용",
+     "from": "suggest"
+    },
+    {
+     "label": "cj그룹 조직도",
+     "from": "suggest"
+    },
+    {
+     "label": "cj그룹 계열사",
+     "from": "suggest"
+    },
+    {
+     "label": "cj그룹 회장",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "젊은이의 ‘꿈지기’ CJ, 올해도 나눔 이어간다",
+     "source": "이뉴스투데이",
+     "published_at": "2026-12-24T09:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81RHEwRnlyeUhNNmZfbTNacHpLOG9ub3lmRUxXc2FEYkx2bWxJQk9nLVVYOHF3RFBtN2JMVF9PeFQtWXZuZnVuXzJmZ1Zpb1RFSXc0bEcwYVJ2cWxXQmJJS3VzQXRiZ21Cc19pTE94c3PSAXRBVV95cUxQZU5ySGVuWWdEWVJ1MTZtV1ZhZlhFZ0tzUGFUdTRCTzVUR1RmTmI2TkNKdEpEMkI1N2F0S1BQamVGYUFmNGZCQWVSM1BheFhnZU4yMzJrb2h0LThlQkJlcjBQYVFOZV90dlk1bm5zdHV4TEdXSw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "CJ올리브영 활로는 결국 글로벌, 북미 성과에 박차",
+     "source": "딜사이트",
+     "published_at": "2026-12-24T09:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE96dFhqY2RtQzNrYlZ3QXNhQmhycUl5OWdnQnJDMmVKTWZYcXY0a2gwVGFESUhCODRlak95WHp5OGRXTnN4ZzJuR1QxWENPU2c?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "CJ포디플렉스…국민성장펀드 대기 속 고금리 단기채로 연명",
+     "source": "딜사이트",
+     "published_at": "2026-12-24T07:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5uRG1maFZtV1ViTkpEdXc3d1NoTWE2aWE4enAyUjEtLXBOdGdVZEM5Vm1GQTktNFRDclBJcHFzMHJ4SlljZ3pwN1NkdkFZX3M?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[Who Is ?] 이선영 CJENM 커머스부문 대표이사",
+     "source": "비즈니스포스트",
+     "published_at": "2026-12-24T07:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KWFlJek83NEttVFJiRlJnX1hNcFBCZTI4UXlRWFM1Q2RSMGtYdS1pTTFfTUJpc21HNFJtNVVsTnJuNlRSYkJJYlpUVEdpVVowcGJTS3Vaamoxc2FmSkFQbHBIc0hWSHdsMnZrTzFoNjBfczg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "CJ, 연말 이웃사랑 성금 20억 기탁…12년간 누적 240억",
+     "source": "뉴스웍스",
+     "published_at": "2026-12-23T22:56:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTbGpwbF9naU50ZlNYbXlGX1pUaTVlN00xaFAwSUpEdlZXa0xHdldDcXpLaldpemF6Z25BSFFPSVFBMGhFakZLZGlyckVOZEt3aFBFZDhZZFpQcmJpeExDWkpOU3VuNXZhMTFxdE9pb9IBc0FVX3lxTE9NSExiQkRRR2VYRHk2eENNQjJWaklVU2tFeDdMRlZFN3ZWVVZsNmJZUG1yajg3UkE0WmNXd2wwaTZ2RzgyYlduekJCVzNOYWtRSzl3T2lqaXM3R3M5TFVLVkNvbUdTdGRZWjZHYmF2ZkM0X28?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-24T08:40:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "고현정",
+   "prev_rank": 1,
+   "rank_change": "▼3",
+   "traffic": "2000+",
+   "heat_score": 87,
+   "news_count": 51,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"고현정 시사회 참석 “영화 ‘신병’ 시사회! 민호 파이팅”\" — 재경일보 등 51건이 함께 보도됐어요.",
    "related_naver": [
     "고현정별세",
     "고현정 하객룩",
@@ -59,11 +341,11 @@
    ],
    "related_topics": [
     {
-     "label": "미모",
+     "label": "55세",
      "from": "news"
     },
     {
-     "label": "55세",
+     "label": "미모",
      "from": "news"
     },
     {
@@ -87,11 +369,18 @@
      "from": "suggest"
     },
     {
-     "label": "고현정 전남편",
+     "label": "고현정 투병 병명",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "고현정 시사회 참석 “영화 ‘신병’ 시사회! 민호 파이팅”",
+     "source": "재경일보",
+     "published_at": "2026-12-24T09:34:41+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mdGJ5OHE5Tm9ja2FCMzhiUkw0QUloWElSb0V1MnpQUG53Y0xyeE05RVdDSHVHc3FJYng2YUx0bFc2ZUFiWHJhMUs0Zw?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "미스코리아가 대체 몇 명이야…하정우♥차정원 결혼식 한 컷에 4명, ‘솔로지옥5’엔 3명",
      "source": "매일경제",
@@ -119,26 +408,19 @@
      "published_at": "2026-12-22T21:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZNWtYWFlDTTA5SlYwWlo1Qmgxd3A1UlowNE5SNHRRRlpsUmFmTk1xN0dRTXp6TGR0S3pYUU4wRmdmTEFfNzlGZXI4Q1F3OUJGUTFvVmlR?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "고현정, 55세 나이 누가 믿어…방부제 넘어 역주행 얼굴 수준 “20대 같아 정말”",
-     "source": "뉴스엔",
-     "published_at": "2026-12-22T18:48:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xU3BNbVQyZ21Lb0ZVMklzaHBXUEJtUmpnN0taQzdJVFQ5WFYxSzI2WFJVVm9PaE5sSVFfLWxpSWRfMFRienQzZlR1NzBfMGhZeGdqZlRSc0pkcVZKcEloY0xoaXVCeWVWY2ZJ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T08:30:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 5,
    "keyword": "주주",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "▼3",
    "traffic": "200+",
-   "heat_score": 85,
+   "heat_score": 76,
    "news_count": 96,
-   "news_new_1h": 10,
+   "news_new_1h": 8,
    "news_provider": "Google News",
    "summary": "\"주주제안 문턱 높이는 일본...한국 상법 개정과 엇갈린 이유\" — 더 이코노미 등 96건이 함께 보도됐어요.",
    "related_naver": [
@@ -225,106 +507,12 @@
    "pub_at": "2026-12-24T08:20:00+09:00"
   },
   {
-   "rank": 3,
-   "keyword": "용인시",
-   "prev_rank": 2,
-   "rank_change": "▼1",
-   "traffic": "200+",
-   "heat_score": 82,
-   "news_count": 100,
-   "news_new_1h": 11,
-   "news_provider": "Google News",
-   "summary": "\"오산~용인 고속도로 뚫리는데…용인~서울 정체 해소는 숙제\" — 아시아투데이 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "용인시청",
-    "용인시장",
-    "용인시 날씨",
-    "용인시 평생학습관",
-    "용인시 처인구",
-    "용인시 인구",
-    "용인시 지도",
-    "용인시장 맛집"
-   ],
-   "related_topics": [
-    {
-     "label": "통과",
-     "from": "news"
-    },
-    {
-     "label": "용인시의회",
-     "from": "news"
-    },
-    {
-     "label": "조례안",
-     "from": "news"
-    },
-    {
-     "label": "의원",
-     "from": "news"
-    },
-    {
-     "label": "용인시청",
-     "from": "suggest"
-    },
-    {
-     "label": "용인시 날씨",
-     "from": "suggest"
-    },
-    {
-     "label": "용인시도서관",
-     "from": "suggest"
-    },
-    {
-     "label": "용인시 처인구 날씨",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "오산~용인 고속도로 뚫리는데…용인~서울 정체 해소는 숙제",
-     "source": "아시아투데이",
-     "published_at": "2026-12-24T09:31:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZZlhIbFVtcFBzMUtjeXRaWHd5eHdxb3hBd2d0QzlpU0U2cmI4VkQ4clUta2JsdDZWclk3dzl4OGJjUXdoWXNrYWdkTG51WVphS3o5NmxzWG5TbU54dFNuMGo1Z1czZ0p0N05FTy13?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "용인시·UNIST, 제6기 반도체 AI 최고위과정 수료식 개최",
-     "source": "국제뉴스",
-     "published_at": "2026-12-24T09:14:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52VUpabWlBVkVTdTh2dFdfUnl6NVl3M0JtX1plT1J0d0pKYV9wSVFvcFRUdXNsNDgxb3F3dVpLUTV2NTRuMkcwLUhHaFppR256MjJnUUFoa2U1ZEpvbzAxaFQxaHQ0WVAwTFFSTXZ3?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "용인시, 제9차 자살예방회의 열고 관계기관 공동 대응 논의",
-     "source": "국제뉴스",
-     "published_at": "2026-12-24T09:13:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Zc29JS2FvemdDeVZBMWRpMldfU3VTdmNyWEVMNHNFY0R0aVVKTWRpSkE5LXdDOHhwYkpjVU00ZHQtc0RyNFpwa05hNUFjZ1FjR0JyUHlnb1pFSHV1YXQwRWdpS21fbERIeHhQbHJ3?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "용인시, 특별법 시행 앞두고 특례사무 이양 준비 점검",
-     "source": "국제뉴스",
-     "published_at": "2026-12-24T09:13:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01bEZwNnJwRlh1blJDenV3SjViZWxZTzR2ZmhfTXhwcG9LWGhIc3djLWg0b3dnZGtkQ0U0ZEVQR2VZZlE3YnVWVzlZYzZBTWlBR2U3VDhqelozQ0tkY3RMXzhGZlh6akFUSWNWUzRB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[금주의 용인특례시] 11년 만에 구제역 발생…긴급방역 돌입 外",
-     "source": "중부일보",
-     "published_at": "2026-12-24T09:13:15+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IR1l5UWhNRWlZTms2OVI4UDNjVEl5T3Jpc0stOF93X2JLWVY0cHRacE5KcEhSYS10MmpXLTVTdFBHZkZCcDVUVGN4N3dDX2t1cHB0WXVOM0FkSVZ1amxhS0FkbkVTYkhTZ3paUlA4cw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-24T08:20:00+09:00"
-  },
-  {
-   "rank": 4,
+   "rank": 6,
    "keyword": "원자력 잠수함",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 4,
+   "rank_change": "▼2",
    "traffic": "100+",
-   "heat_score": 73,
+   "heat_score": 68,
    "news_count": 74,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -348,7 +536,7 @@
      "from": "news"
     },
     {
-     "label": "핵추진잠수함",
+     "label": "한미",
      "from": "news"
     },
     {
@@ -408,12 +596,106 @@
    "pub_at": "2026-12-24T08:20:00+09:00"
   },
   {
-   "rank": 5,
-   "keyword": "이현중",
+   "rank": 7,
+   "keyword": "용인시",
    "prev_rank": 3,
-   "rank_change": "▼2",
-   "traffic": "500+",
-   "heat_score": 80,
+   "rank_change": "▼4",
+   "traffic": "200+",
+   "heat_score": 57,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"용인시체육회장에 정채근 후보 당선\" — 파이낸셜뉴스 등 12건이 함께 보도됐어요.",
+   "related_naver": [
+    "용인시청",
+    "용인시장",
+    "용인시 날씨",
+    "용인시 평생학습관",
+    "용인시 처인구",
+    "용인시 인구",
+    "용인시 지도",
+    "용인시장 맛집"
+   ],
+   "related_topics": [
+    {
+     "label": "통과",
+     "from": "news"
+    },
+    {
+     "label": "용인특례시의회",
+     "from": "news"
+    },
+    {
+     "label": "대표발의",
+     "from": "news"
+    },
+    {
+     "label": "정채근",
+     "from": "news"
+    },
+    {
+     "label": "용인시청",
+     "from": "suggest"
+    },
+    {
+     "label": "용인시 날씨",
+     "from": "suggest"
+    },
+    {
+     "label": "용인시도서관",
+     "from": "suggest"
+    },
+    {
+     "label": "용인시 처인구 날씨",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "용인시체육회장에 정채근 후보 당선",
+     "source": "파이낸셜뉴스",
+     "published_at": "2026-12-23T22:50:00+09:00",
+     "url": "https://www.fnnews.com/news/202612232149590485",
+     "provider": "bing_news"
+    },
+    {
+     "title": "오산~용인 고속도로 정부 심의 통과…용인시 \"제2용서 조기 추진해야\"",
+     "source": "ppss",
+     "published_at": "2026-12-23T20:52:00+09:00",
+     "url": "https://www.ppss.kr/news/articleView.html?idxno=328359",
+     "provider": "bing_news"
+    },
+    {
+     "title": "51층 이상 건축 허가…특례시 사무이양 대비하는 용인시",
+     "source": "파이낸셜뉴스",
+     "published_at": "2026-12-23T19:58:00+09:00",
+     "url": "https://www.fnnews.com/news/202612240858353846",
+     "provider": "bing_news"
+    },
+    {
+     "title": "경강선 연장 반영 촉구⋯경기 광주시·용인시 공동 건의",
+     "source": "국민일보",
+     "published_at": "2026-12-23T18:54:00+09:00",
+     "url": "https://www.kmib.co.kr/article/20261223501749",
+     "provider": "bing_news"
+    },
+    {
+     "title": "[체육회장 선거] 정채근 용인시체육회장 당선",
+     "source": "경인일보",
+     "published_at": "2026-12-23T18:43:00+09:00",
+     "url": "https://www.kyeongin.com/article/1777467",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-24T08:20:00+09:00"
+  },
+  {
+   "rank": 8,
+   "keyword": "이현중",
+   "prev_rank": 5,
+   "rank_change": "▼3",
+   "traffic": "1000+",
+   "heat_score": 75,
    "news_count": 88,
    "news_new_1h": 1,
    "news_provider": "Google News",
@@ -502,16 +784,16 @@
    "pub_at": "2026-12-24T08:10:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 9,
    "keyword": "이더리움",
-   "prev_rank": 4,
-   "rank_change": "▼2",
+   "prev_rank": 6,
+   "rank_change": "▼3",
    "traffic": "500+",
-   "heat_score": 77,
+   "heat_score": 69,
    "news_count": 96,
-   "news_new_1h": 3,
+   "news_new_1h": 5,
    "news_provider": "Google News",
-   "summary": "\"[시세] 이더리움(ETH) 1.26% 밀렸다…1,525.33달러 시험대\" — 코인리더스 등 96건이 함께 보도됐어요.",
+   "summary": "\"이더리움(ETH) 시세 2000달러 도달 가능성은?…양자컴퓨터 대응 업그레이드…\" — CBC뉴스 등 96건이 함께 보도됐어요.",
    "related_naver": [
     "이더리움 시세",
     "이더리움 전망",
@@ -558,6 +840,20 @@
    ],
    "articles": [
     {
+     "title": "이더리움(ETH) 시세 2000달러 도달 가능성은?…양자컴퓨터 대응 업그레이드 '눈길'",
+     "source": "CBC뉴스",
+     "published_at": "2026-12-24T09:39:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pNVQ4ekVXVnllQ2VNNUlqaHZDQnBtbENBZ1FkX0RGVTdmdEY2eURaaDI3ZWFKTmtiel9yZFFHWXFXN3FmMkxlOGpiRUFHX282Zl9QTDFPaXlyakNmbFNBVjRBSEpLOGc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "거래자 熬鹰, 이더리움 644만달러 매수 포지션",
+     "source": "토큰포스트",
+     "published_at": "2026-12-24T09:36:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IenVXUzAyVVpMY29Hc0RweGNtMGJtQlQxaTJTem03OG8tLU1oalVzTm1xNDIwVE5lNW1UaGF5Q0Y1SHBDOURMb2pSSElxY3dnalZaMm9IUnYtcE43VGd4ZtIBZkFVX3lxTE53cDR2OHktWlJuWVNzTHFMcVlXRG4wSlk4RW9qRE5paHlFRndEQnk3UkhTRHZPaEJNZHFEekp3MnpOeEFMNXhHNUhERFJJa1g2dEpPMHVJS3ZPYjJ5amdWemxBS0VmZw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "[시세] 이더리움(ETH) 1.26% 밀렸다…1,525.33달러 시험대",
      "source": "코인리더스",
      "published_at": "2026-12-24T09:09:31+09:00",
@@ -577,35 +873,21 @@
      "published_at": "2026-12-24T08:47:48+09:00",
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBPcUMtWkJKQVVNMVQ2Zkgtdmc2VHI2bThMVm9ROFJTLWhsU2RfSUpZU3RWLUpyYS1WeWZVcVdSWWFxczhmMHpySkFB?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "유럽 은행 도난 자금, 디파이 담보로 이더리움 차입…크라켄 \"ETH는 동결할 수 없다\"",
-     "source": "제민일보",
-     "published_at": "2026-12-24T08:15:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90T3hEd3lxS05HaHRSdEpUOGVCcS1SM3RnNGZnbi1BRWJYSWMwRF8tLXpZbXAtM09sb3RTNGZsSlRWWEZlNGxVaUxCRnl1QnFwR2RZeFEyWC1ycVR5TmN4TWpINUFKb0U?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "보바네트워크, 독자 L2 운영 종료…내년 2월까지 자산 인출 권고",
-     "source": "블루밍비트",
-     "published_at": "2026-12-24T08:10:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yVkdRRVczSXFmRlo5bGhvdXl0dGh4bWpxQ1JlOXFkUUZ4TXZESk9tUUJQenVMMGR5elJiemJ2UXloUHlKLWRYVHF4OVNoTENm?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-24T08:10:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 10,
    "keyword": "미세먼지",
-   "prev_rank": 6,
-   "rank_change": "▼1",
+   "prev_rank": 7,
+   "rank_change": "▼3",
    "traffic": "100+",
-   "heat_score": 66,
-   "news_count": 100,
-   "news_new_1h": 5,
-   "news_provider": "Google News",
-   "summary": "\"[오늘 날씨] '성탄절 이브' 비교적 포근...미세먼지 주의\" — 뉴스포스트 등 100건이 함께 보도됐어요.",
+   "heat_score": 44,
+   "news_count": 11,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"[오늘 날씨] 크리스마스이브 아침 영하권 추위…수도권 미세먼지 '나쁨'\" — 경기일보 등 11건이 함께 보도됐어요.",
    "related_naver": [
     "미세먼지정화식물",
     "초미세먼지",
@@ -614,19 +896,19 @@
    ],
    "related_topics": [
     {
-     "label": "나쁨",
-     "from": "news"
-    },
-    {
      "label": "날씨",
      "from": "news"
     },
     {
-     "label": "추위",
+     "label": "나쁨",
      "from": "news"
     },
     {
-     "label": "초미세먼지",
+     "label": "크리스마스",
+     "from": "news"
+    },
+    {
+     "label": "추위",
      "from": "news"
     },
     {
@@ -642,330 +924,48 @@
      "from": "suggest"
     },
     {
-     "label": "미세먼지 예보",
+     "label": "미세먼지 경보단계 조치에 해당하지 않는 것",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "[오늘 날씨] '성탄절 이브' 비교적 포근...미세먼지 주의",
-     "source": "뉴스포스트",
-     "published_at": "2026-12-24T09:17:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLN2xkeW1mN2s5ZWtLVTRXbXBfTkhuUnBueGpCajJXdE5vc1NGb3BMb01jemcxT0taOVlwZFBoWHpkZFJleDR2bkc0SENTR08wZE5KQV9QWUxvSndzTkh5VEdCcUViQTM1?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[오늘날씨] 성탄절 이브 미세먼지 기승…25일 오후부터 영하 16도 한파",
-     "source": "nbn 시사경제",
-     "published_at": "2026-12-24T09:09:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80Rk5DOG9Ra0Q4YlYzUTVLbk8zZEdtbTRwQ3NjV040X3JOX2NBTld4RGFVemRUeGE1WDVUSDJSTUN1RE1jc2VNSW9qU0tLLXNQNEtLakpPRVZrcW02ZXlPbVY3bktHdmotaVE?oc=5",
-     "provider": "google_news"
+     "title": "[오늘 날씨] 크리스마스이브 아침 영하권 추위…수도권 미세먼지 '나쁨'",
+     "source": "경기일보",
+     "published_at": "2026-12-24T01:00:00+09:00",
+     "url": "https://www.kyeonggi.com/article/20261223580345",
+     "provider": "bing_news"
     },
     {
      "title": "한화 건설부문 직원, 서울형 친환경 공사장 유공자 선정… 미세먼지 저감·친환경 도료 사용",
-     "source": "Chosunbiz",
-     "published_at": "2026-12-24T08:55:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZUJUQUFlbWxsYy1uYW1jZ3dKM3FoV0VVd3FFYVFyV0dUeWRBV2VodkQ1RzNhOWt5WWt0clhfR2p1YjRaUjUzOHdTZE5TYzlzWjJRcFBiLUlvWVRYdmt4WmZXTFgwNjlNdlRNOFJTdV9NUjZGdlpZZEJZckYySkg4VWNNSzRDbUxUb0w2dm9VZkxtMlVlNlVNLdIBrAFBVV95cUxPN0RjeFJEbF9WZXJMYXUxN3NmVWlzZ3hSZy1VRURzVXFDenQtX2hIOEV4NWk2b0M4VlpEemllLXhKQmg3cDlTZ1J4TTA1NzhiMV9GUDJGZDVCaU1JRG9ERkUtcDRlemdjTkY3QzZPQUtLOFNLMHpUT2UwQVhfUF90aXM5TTBCZkY4Z3pMZDJWSU9iOC1peGstdlVhUGpFMnQ4a3dITmUzVXI2VHZG?oc=5",
-     "provider": "google_news"
+     "source": "조선비즈 on MSN",
+     "published_at": "2026-12-24T00:55:51+09:00",
+     "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%ED%95%9C%ED%99%94-%EA%B1%B4%EC%84%A4%EB%B6%80%EB%AC%B8-%EC%A7%81%EC%9B%90-%EC%84%9C%EC%9A%B8%ED%98%95-%EC%B9%9C%ED%99%98%EA%B2%BD-%EA%B3%B5%EC%82%AC%EC%9E%A5-%EC%9C%A0%EA%B3%B5%EC%9E%90-%EC%84%A0%EC%A0%95-%EB%AF%B8%EC%84%B8%EB%A8%BC%EC%A7%80-%EC%A0%80%EA%B0%90-%EC%B9%9C%ED%99%98%EA%B2%BD-%EB%8F%84%EB%A3%8C-%EC%82%AC%EC%9A%A9/ar-AA2keG6U",
+     "provider": "bing_news"
     },
     {
-     "title": "[굿모닝 날씨]어제보다 기온 올라...대구 초미세먼지 '나쁨'",
-     "source": "Tbc.co.kr",
-     "published_at": "2026-12-24T08:45:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMENPSFlTYjVQS0dVMHdHNXZwc3BhdnZGUDhqbkhNa1R0N0pYSjZLX0IwZE41dEo2VEpBYTNBdVJiUlFZblZkLXU4SmUtVnllb1YtOG1nLUtBQWdpZjZFenpFdWFrVEdWanp3TW00TEREa3JGM1lGenN5WGFNUTV2N05iNmFkZw?oc=5",
-     "provider": "google_news"
+     "title": "[굿모닝 날씨] 어제보다 기온 올라... 대구 초미세먼지 '나쁨'",
+     "source": "TBC 티비씨 on MSN",
+     "published_at": "2026-12-24T00:45:26+09:00",
+     "url": "https://www.msn.com/ko-kr/weather/%EA%B8%B0%EC%83%81%ED%95%99/%EA%B5%BF%EB%AA%A8%EB%8B%9D-%EB%82%A0%EC%94%A8-%EC%96%B4%EC%A0%9C%EB%B3%B4%EB%8B%A4-%EA%B8%B0%EC%98%A8-%EC%98%AC%EB%9D%BC-%EB%8C%80%EA%B5%AC-%EC%B4%88%EB%AF%B8%EC%84%B8%EB%A8%BC%EC%A7%80-%EB%82%98%EC%81%A8/ar-AA2keLaS",
+     "provider": "bing_news"
     },
     {
-     "title": "겨울철 초미세먼지 24㎍/㎥ 목표, 배출원 집중관리",
-     "source": "용인시민신문",
-     "published_at": "2026-12-24T08:45:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1SzFWdXpiUi1OakRlcGk3alBaX1d0cHVsX0FycGYtVExHc00xTnV0X3VYaWdSRmpmS1ZVeHJSMFJyWXZzRlVRdjNLQzMyd0RvNFptYjZScWFyVlBqaktqWnVyYXgxbG53UXpwaA?oc=5",
-     "provider": "google_news"
+     "title": "[날씨/XR] 내일 초미세먼지…성탄절 서해안 중심 눈",
+     "source": "SBS 뉴스",
+     "published_at": "2026-12-23T22:12:00+09:00",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907337",
+     "provider": "bing_news"
+    },
+    {
+     "title": "포근한 크리스마스 이브…낮 최고 13도, 미세먼지는 ‘나쁨’",
+     "source": "한겨레",
+     "published_at": "2026-12-23T19:45:00+09:00",
+     "url": "https://www.hani.co.kr/arti/science/science_general/1293463.html",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-24T08:10:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "결혼식",
-   "prev_rank": 5,
-   "rank_change": "▼3",
-   "traffic": "100+",
-   "heat_score": 63,
-   "news_count": 100,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"하정우 이름값, 와인 150만 병 팔았다…결혼식 샴페인까지 편의점으로\" — 뉴스프리존 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "결혼식 하객룩",
-    "결혼식 축의금",
-    "결혼식 복장",
-    "결혼식 답례품",
-    "결혼식 비용",
-    "결혼식 시간",
-    "지예은 결혼식",
-    "결혼식 화환"
-   ],
-   "related_topics": [
-    {
-     "label": "AI",
-     "from": "news"
-    },
-    {
-     "label": "공개",
-     "from": "news"
-    },
-    {
-     "label": "오픈AI",
-     "from": "news"
-    },
-    {
-     "label": "이유진",
-     "from": "news"
-    },
-    {
-     "label": "결혼식 하객 복장",
-     "from": "suggest"
-    },
-    {
-     "label": "결혼식 축의금",
-     "from": "suggest"
-    },
-    {
-     "label": "결혼식 복장",
-     "from": "suggest"
-    },
-    {
-     "label": "결혼식 하객룩",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "하정우 이름값, 와인 150만 병 팔았다…결혼식 샴페인까지 편의점으로",
-     "source": "뉴스프리존",
-     "published_at": "2026-12-24T09:22:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBITldMZHhhYmQ4dHd2dGZZSTh2R3RlS3hqRER1NE5kaTNsOFVsbjNVSDVFeHhDTklNNGJIcjhSUVRhbzZyc3MxTVRidWZBbVlTdXM4R1NUVXlycks4dllSY29LS09HeG9mZU5abVp6NGp4a3fSAXdBVV95cUxOTm5Zb3QwcHgxMkd0WW9GZGFHSGhMVlB4eUg1M1NVVHVlazZQQ2hPb0VKNlNYU2xadUFkVVJRb1dkMUtjVXhaRzNoZjNFeGFFaS1MVE5WNGtrRHNuc2d3V0lZT2Itemk3eE9QTFdUanpUc205cUNoRQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "하정우 결혼식 답례품 와인, 편의점에 나왔다…세븐일레븐 '마키키' 신제품 출시",
-     "source": "키즈맘",
-     "published_at": "2026-12-24T09:12:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KVWtTUUM0ZGVFX3NjNzU1UTNUR21vbUxQcEx0SUVIeVhHcFhTRjR4Mmx6ODNtb194dnVXSkd0ZWd3WW5pdTlBSmJ3S2NKY1J2NUlwRDVMUUdaZl85WWFjMzhyNDAwMzJo?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "\"하정우 결혼식 답례품 풀렸다\"…세븐일레븐, '마키키' 신제품 2종 출시",
-     "source": "한국경제",
-     "published_at": "2026-12-24T08:40:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEMW92czJWZFdWSVplbkVaelBSRzQ4ZlBIZGwwRzdrXzNIOGdtTVRMME9tSVN6aVBMQWs5cGtWTUppOFVfeFV0THM0SGZPY1pvenMzZUxIaDVlUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "하정우 결혼식 답례품이 편의점에…한 병에 얼마길래?",
-     "source": "세계일보",
-     "published_at": "2026-12-24T08:36:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yS0ZGdHJaNDFzSnZINlZScjd4VkpibmhieWhsWXRzcmtKVng5Y3JmOTZsYVJ5TExySWhacHBWbjJMajNxZGl5bmJ1dlBOa1pSbV9GVmNhT2RSMFpTakptN1lNLTl1WEFxNkVj?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "하정우 결혼식 샴페인 편의점서 만난다…세븐일레븐, 전국 출시",
-     "source": "뉴스1",
-     "published_at": "2026-12-24T08:24:37+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlLVozZGFYaWIwSHZveFJ1dklVc0pNbGdqQmtyaVpiVFlaQlR3NHpKYkZCUTFlTDVqdXFCLUNpOEEtYzhSaUpHeDVlSEN4a2I4Z0IweklRM01NdndsVzRv?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-24T08:10:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "항공사",
-   "prev_rank": 7,
-   "rank_change": "▼2",
-   "traffic": "200+",
-   "heat_score": 63,
-   "news_count": 89,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"대한항공·에어부산, 상반기 국내·국제선 운항신뢰성 '매우 우수'\" — 아시아경제 등 89건이 함께 보도됐어요.",
-   "related_naver": [
-    "항공사 순위",
-    "항공사 종류",
-    "국내항공사",
-    "항공사 채용",
-    "제주항공 사고",
-    "저가항공사",
-    "대한항공 사장",
-    "심효정 항공사"
-   ],
-   "related_topics": [
-    {
-     "label": "대한항공",
-     "from": "news"
-    },
-    {
-     "label": "에어부산",
-     "from": "news"
-    },
-    {
-     "label": "운항",
-     "from": "news"
-    },
-    {
-     "label": "신뢰성",
-     "from": "news"
-    },
-    {
-     "label": "항공사진",
-     "from": "suggest"
-    },
-    {
-     "label": "항공사 순위",
-     "from": "suggest"
-    },
-    {
-     "label": "항공사고",
-     "from": "suggest"
-    },
-    {
-     "label": "항공사 채용",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "대한항공·에어부산, 상반기 국내·국제선 운항신뢰성 '매우 우수'",
-     "source": "아시아경제",
-     "published_at": "2026-12-24T09:28:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2S1VLSUU1WFpwYXh2clVTYnlKWWMtM2QyRXdxSjExa1NMejdOdHN4dmFxeDZ0SVhaTlNlckdBcnZHbzNHZUxqcEtDR01VZk9ua1FmLTF4Q0s0MDlvaFVCcw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "대한항공·아시아나 번갈아 탔다면…마일리지 합쳐 ‘모닝캄’ 승급 기회",
-     "source": "녹색경제신문",
-     "published_at": "2026-12-24T08:27:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40cTdmY1FQbW1YN2U4V2lLaWs3STllMnpSejExNnlhelVaVGk4UHBPRTBEVkhZMjFLTzJaYkRYUVJoQ25qSWdXVVRabkdOYlIyZC1wSlJVMk1jV2JhMzJfZWdOalFMN2No?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[데스크칼럼] 6년 인고 끝 '비상'…'통합 대한항공'이 쓸 새 역사",
-     "source": "뉴스투데이",
-     "published_at": "2026-12-24T08:11:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ONW5zcWVGUnlCV2tyUDNlOS1xZTNlVi1qdVZDbGE2c2pHb0U1bG5fTWtDWnJKQ0JySnpPakNHam85YlVTbmV5X21VbENSVjhrbXBLeHJHdFFZSHY1ckE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "비행기 늦었을 때 위자료 받으려면…판결 3건 보니",
-     "source": "일간투데이",
-     "published_at": "2026-12-24T07:44:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqNXVxMW1vcThnc0o1bkdzTWhWZ0dyazVsby05enBVN0k4ZDZHVV9lOFRBTkFxWE1WVnJZRDZTbElHN2dhanVDMkVpOWY3UXcyTjJNb1VEdS0tbFlnUGlWWlFsMVlsTGt5dURJ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[클릭 e종목]\"통합 시너지가 기대되는 내년\"…대한항공 목표가 ↑",
-     "source": "아시아경제",
-     "published_at": "2026-12-24T07:39:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sOUJUSlc4SnFTSG9yMDE1elNld3FESFVWLUc4ekVTUmh2Y0dXM1RrcmkzOXNBQ0tfV1FLQVQ3elJmVHV1LURaSC1pMGIzVmwxV3R3WlZVbDdtUXhVWkpHbQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-24T08:00:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "산타",
-   "prev_rank": 8,
-   "rank_change": "▼2",
-   "traffic": "200+",
-   "heat_score": 61,
-   "news_count": 100,
-   "news_new_1h": 14,
-   "news_provider": "Google News",
-   "summary": "\"마을이 산타가 된 날…세종 전동초에 도착한 성탄 선물\" — 충청일보 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "산타 카리나",
-    "산타페",
-    "산타 코스튬",
-    "산타마을",
-    "산타아울렛",
-    "산타걸",
-    "산타할아버지",
-    "산타 피규어"
-   ],
-   "related_topics": [
-    {
-     "label": "크리스마스",
-     "from": "news"
-    },
-    {
-     "label": "선물",
-     "from": "news"
-    },
-    {
-     "label": "산타랠리",
-     "from": "news"
-    },
-    {
-     "label": "산타가",
-     "from": "news"
-    },
-    {
-     "label": "산타 카리나",
-     "from": "suggest"
-    },
-    {
-     "label": "산타추적기",
-     "from": "suggest"
-    },
-    {
-     "label": "산타할아버지",
-     "from": "suggest"
-    },
-    {
-     "label": "산타클로스",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "마을이 산타가 된 날…세종 전동초에 도착한 성탄 선물",
-     "source": "충청일보",
-     "published_at": "2026-12-24T09:31:09+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IVV9MU1dacXFhV0NMTWZZYk1oSTZxc3V5QlZ3MHh5SkhKQTVLMDk2cnNPOVJpa3BPem53VmtfR2JiT29BQ0JDQ3ZoWFZWenZDQ0ZHZklKTkNGT0h6MzZiXy1FVk9WUnpqYkRGbzNNd0Q?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "\"루돌프는 어디 두고\"…수인분당선에 나타난 산타 할아버지",
-     "source": "뉴시스",
-     "published_at": "2026-12-24T09:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EbDlLUnlONzF2Z3VkdUw4andhcWdhbjRJNHFBdWY4blFPVTAyTVh4R1h0eDVHamNER1VPcGJoWk9hNV84Mk0zM2ZNbzV1d0RyTHk5RlM2em1YLU1UWXBvWTRBZmYwRUNXODJFX3d0UWxRMDDSAXhBVV95cUxNTFZZQXJPbUxZNGRkTkRrb3NkeURDX2RBN01PNThQMjRMNWo4WFJtUEFrbDFKcllVeV80T2NFSUdJZk5DbW96NEpuZXA2RWpSREtuLXRBZGh1S3M4Ymo4MWVUMEYwZGxfZkVDVzN1QUpheHFLSnRKNkE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[사진으로 본 현장] 산타복 입은 서강석 송파구청장, 청소년 산타들과 율동·손하트·모자 던지기",
-     "source": "시정일보",
-     "published_at": "2026-12-24T09:28:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBudG41V21YV3dsdk1YWkE1NWpjUkNhMnFOMHZ0dURGWUdDUnEyYXJaTU50Qm95NjFHX0xIM0NhWmhNdW8tQ19LbmUwRXZuTERmbkYybW50d2k3SUppYUE1NW1ObEE2dUdxSTk0?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "서강석 송파구청장, 산타복 입고 청소년 산타 80명 격려…“나눔이 곧 포용의 사회”",
-     "source": "시정일보",
-     "published_at": "2026-12-24T09:19:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HQlpyb29MMVA1OHFiLWVZbVppWG1DYkZ4UlpKZ3J5MXhiWW5xUTVOUjBMaTZEUHRZQlMzblNEZmt6Ynd5WkVXbWpXU3ZLZlJrSGkweXY5dUdjTFFsWWRIb0cwaEpmSzREWG1F?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "코스피, ‘이브’에 산타 찾아올까···5290선 출발",
-     "source": "이뉴스투데이",
-     "published_at": "2026-12-24T09:13:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LbE9sbGl5TWR3V000bnN5TlEyYllWOUpRLVc3aWpBZGpXRGVOT21nUFJWTDE3RmFxcERqMFp6cjhDZXZkc1UzOGxESUZ4eGQ0MThud2NjNzZJTnk3R19YVUUzOWlHTHZQWFpUZTgwbWbSAXRBVV95cUxOOEw1WTM4cTI4ZExMYVQwRXJ3OUtTX3NicVZ2SERwVndyX19udGxyZVV6bERIY2FNVW1DVVNyWnFncHVYYXQ3Z1R3anBCRk54eVhQZTEtbXpldERMRDQtNnBTNTFrYjU5NFYxTEdrbk5FMnhMbg?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-24T07:50:00+09:00"
   }
  ],
  "daily": [
@@ -1146,5 +1146,5 @@
   "news_count": 99,
   "at": "2026-12-23T23:55:26+09:00"
  },
- "daily_runs": 41
+ "daily_runs": 42
 }
