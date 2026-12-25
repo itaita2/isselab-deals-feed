@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-25",
- "updated_at": "2026-12-25T21:40:24+09:00",
- "updated_at_unix": 1798202424,
+ "updated_at": "2026-12-25T21:55:27+09:00",
+ "updated_at_unix": 1798203327,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 10,
+   "ok": 7,
    "total": 10
   },
   "google_suggest": {
@@ -22,31 +22,257 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 10,
-   "total": 560,
+   "ok": 9,
+   "total": 381,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": null
+   "ok": 1,
+   "total": 10,
+   "http": 200
   },
   "news_provider_last": "google_news",
-  "news_provider": "Google News",
-  "fetched_at": "2026-12-25T21:40:24+09:00"
+  "news_provider": "Bing News · Google News",
+  "fetched_at": "2026-12-25T21:55:27+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "cl",
-   "prev_rank": 1,
-   "rank_change": "-",
-   "traffic": "200+",
+   "keyword": "weather tomorrow",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "2000+",
    "heat_score": 73,
-   "news_count": 21,
+   "news_count": 2,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"CL×타잔×우찬 - Hello Bi+ches (2026 가요대전 Ver.)🎵\" — YouTube 등 21건이 함께 보도됐어요.",
+   "summary": "\"[날씨] 츄와 함께 미리 메리 크리스마스…\"출근길 쌀쌀, 낮 기온 12도\" /…\" — Howl.link 등 2건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "weather tomorrow seoul",
+     "from": "suggest"
+    },
+    {
+     "label": "weather tomorrow busan",
+     "from": "suggest"
+    },
+    {
+     "label": "weather tomorrow nyc",
+     "from": "suggest"
+    },
+    {
+     "label": "weather tomorrow sydney",
+     "from": "suggest"
+    },
+    {
+     "label": "weather tomorrow hourly",
+     "from": "suggest"
+    },
+    {
+     "label": "weather tomorrow vancouver",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "[날씨] 츄와 함께 미리 메리 크리스마스…\"출근길 쌀쌀, 낮 기온 12도\" / JTBC 아침&",
+     "source": "Howl.link",
+     "published_at": "2026-12-24T08:09:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9oNFdrQnRqS0hDWkdvT3RlRkZGcU05ZlFDRExDbExZeWdfUUNQWUczLVo3aUFxN1FWOVI0?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "오늘 동쪽 지역을 중심으로 비 또는 눈이 내리겠습니다. 강풍 및 풍랑 유의. (기상청 예보 26년 12월 20일 05시 기준)",
+     "source": "YouTube",
+     "published_at": "2026-12-20T07:36:30+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9fX25nNHB4U3pQdmNwVWNvY3IxbklxNW9WOWNHTXQzSndPaEhKcndVNTczVUlJZ0JSdWxUbUNMS2tWZw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-25T20:50:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "cuaca besok",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 72,
+   "news_count": 10,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"Prakiraan Cuaca Bali Besok 26 Desember 2026…\" — Tribun Bali 등 10건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "Prakiraan",
+     "from": "news"
+    },
+    {
+     "label": "Desember",
+     "from": "news"
+    },
+    {
+     "label": "Hujan",
+     "from": "news"
+    },
+    {
+     "label": "Sabtu",
+     "from": "news"
+    },
+    {
+     "label": "cuaca besok cikupa",
+     "from": "suggest"
+    },
+    {
+     "label": "cuaca besok sore",
+     "from": "suggest"
+    },
+    {
+     "label": "cuaca besok di bali",
+     "from": "suggest"
+    },
+    {
+     "label": "cuaca besok di jakarta",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "Prakiraan Cuaca Bali Besok 26 Desember 2026, Sejumlah Wilayah Kabupaten Berpotensi Hujan Ringan",
+     "source": "Tribun Bali",
+     "published_at": "2026-12-25T11:42:00+09:00",
+     "url": "https://bali.tribunnews.com/bali/611910/prakiraan-cuaca-bali-besok-26-desember-2026-sejumlah-wilayah-kabupaten-berpotensi-hujan-ringan",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Prakiraan cuaca Jabodetabek besok Sabtu, 26 Desember 2026: Bekasi dan Depok berawan",
+     "source": "TribunNews.com on MSN",
+     "published_at": "2026-12-25T11:35:56+09:00",
+     "url": "https://www.msn.com/id-id/berita/other/prakiraan-cuaca-jabodetabek-besok-sabtu26-desember-2026-bekasi-dan-depok-berawan/ar-AA2kjEGU",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Prakiraan Cuaca Sulut Besok Sabtu 26 Desember 2026, Info BMKG 13 Wilayah Diperkirakan Berawan",
+     "source": "Tribun Manado",
+     "published_at": "2026-12-25T06:08:00+09:00",
+     "url": "https://manado.tribunnews.com/sulawesi-utara/1905079/prakiraan-cuaca-sulut-besok-sabtu-26-desember-2026-info-bmkg-13-wilayah-diperkirakan-berawan",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Prakiraan Cuaca Kota Manado Besok Sabtu 26 Desember 2026, Info BMKG Semua Bakal Berawan",
+     "source": "Tribun Manado",
+     "published_at": "2026-12-25T05:45:00+09:00",
+     "url": "https://manado.tribunnews.com/manado/1905078/prakiraan-cuaca-kota-manado-besok-sabtu-26-desember-2026-info-bmkg-semua-bakal-berawan",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Prakiraan Cuaca Makassar Besok, 26 Desember 2026: Hujan Sepanjang Hari",
+     "source": "detikcom",
+     "published_at": "2026-12-25T05:40:00+09:00",
+     "url": "https://www.detik.com/sulsel/makassar/d-8813794/prakiraan-cuaca-makassar-besok-26-desember-2026-hujan-sepanjang-hari",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-25T20:40:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "thời tiết ngày mai",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "2000+",
+   "heat_score": 71,
+   "news_count": 5,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"오늘 밤과 내일 12월 25일 날씨 예보\" — Laodong.vn 등 5건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "12월",
+     "from": "news"
+    },
+    {
+     "label": "밤과",
+     "from": "news"
+    },
+    {
+     "label": "날씨",
+     "from": "news"
+    },
+    {
+     "label": "예보",
+     "from": "news"
+    },
+    {
+     "label": "thời tiết ngày mai hà nội",
+     "from": "suggest"
+    },
+    {
+     "label": "thời tiết ngày mai mặc gì",
+     "from": "suggest"
+    },
+    {
+     "label": "thời tiết ngày mai thế nào",
+     "from": "suggest"
+    },
+    {
+     "label": "thời tiết ngày mai hà nội có mưa không",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "오늘 밤과 내일 12월 25일 날씨 예보",
+     "source": "Laodong.vn",
+     "published_at": "2026-12-24T21:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTzJxNnRra2VUcVAxSEN2dVBPcGNDNGY0ckZHTlNlT29MMXg2am8tNGVlWmJZQ19IQWJnX283Rmx6cmxYQ2tZNWxTSjZJNlVwS2lvQkY2SlJqQ2xpNG1WVzJVbjJHT2gxODNkcDN6bHlyaHRxUUpLcVptdksta1F0Tl9ITklHNlFoSVgyT2dTRFFodWs?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[영상] 2026년 12월 23일 오늘 밤과 내일 날씨 예보: 찬 공기 덩어리가 약해지면서 북부 지역의 추위가 누그러지고 중부 지역의 강우량이 감소합니다.",
+     "source": "Vietnam.vn",
+     "published_at": "2026-12-22T23:47:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRVNJcHhRQUo4cFhNZ1ZncFF5b21vblpraktJN0UyRTg0dHE5TmNhZlU4TUhIS1ZOT0VfRUEwMlotakl5aUFaMjlmS2M4eFR0QlRWSHRQUHJTSTgyaDFhQmltSktaOS11SWtfV3FINkZEUDhUS0RRVjRhakpwT0VlUjNLUUpRNUs0SFRrZUhaVEc0WGJ1R2JOX014QnVDYUt2ZXhjUzA0aHJ0RWZxdko5SUMxWUI4ZkRPYW9qbnlBY3lWWGpEb29TXzlEenRCUmR6N2xRYXp3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "오늘 밤과 내일 12월 23일 날씨 예보",
+     "source": "Laodong.vn",
+     "published_at": "2026-12-22T21:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZlhYQ1ZiZXR3M2xUMXU5SXRGSEk1bTJCTldaWmI0cndJY1VHelBaaFRITHJtNmhaNkphbU52M2VUQThBTFBDeHBkQjhqRjBhRW41RGx1UWxzQlJHZklqWWNwR3BLWTBMSnJSUWcyUnJYbHdEVU5VQm9JSjZydmU5S2hxbXJsdjJMRG1QODZfb2RrdFZxcUtPTXNqRHk?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[영상] 2026년 12월 22일 오늘 밤과 내일 날씨 예보: 베트남 북부는 계속해서 강한 추위가 이어지고 있으며, 중부 베트남의 강우량은 급격히 감소하고 있습니다.",
+     "source": "Vietnam.vn",
+     "published_at": "2026-12-22T00:52:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeHNRS1NGX2tYQXhoOVRPTXM5UG9ZMGlkN0UwNmpMNkhBMkdzdzZnMWJlNjJVT0JNczh4X1pibU5FRDBaOW9SNTJEM1JCQzRaLUUwZ3NoaHllMWJNanoyMHBsVUpfVUFtVUtiWkUzR3FVT0k0b1JsSWpWbFJ0a3U3ZUotQU5ETzJYNVNjemxQbFF0c2Q3UGhYWDZabXJtdG4wNHcyX09uaDV3RTI5eFNnWXdKZWl5dUtSbkdiNUlGM3FCUFN2NlE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "오늘 밤과 내일 12월 22일 날씨 예보",
+     "source": "Laodong.vn",
+     "published_at": "2026-12-21T21:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWDdYNHEtX201NU1aYlQ5VXB6VUZaMS1mNVZPaENwbDR0am9Bb3AwcWF3Yl9SOGRldG90anJkcjBSSWdkNXpqQkU3RHhOZzAzWnNsamlXV3o5N1pnem1BX0Q1QkdTWE9lcWF1enlfak1Lbm1RclQ5S3NRdXN4cmlVVHhKZnJpMlNMTFE1LWFvYmJ6UE9wWkpEZEExeXA?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-25T20:40:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "cl",
+   "prev_rank": 1,
+   "rank_change": "▼3",
+   "traffic": "200+",
+   "heat_score": 66,
+   "news_count": 20,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"미야오 가요대전 레드카펫, 신곡 ‘고 하드’는 어떤 곡?\" — 재경일보 등 20건이 함께 보도됐어요.",
    "related_naver": [
     "claude",
     "Cliff",
@@ -93,13 +319,6 @@
    ],
    "articles": [
     {
-     "title": "CL×타잔×우찬 - Hello Bi+ches (2026 가요대전 Ver.)🎵",
-     "source": "YouTube",
-     "published_at": "2026-12-25T19:52:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yTko5ZEl1UXBNMnNQLUs1WndnMTZXZWE4RUUwcXBhd2c3ampBY2xySkFjcVBmazRKajNqODQ2VkU5ZmRYOGpIS0Q2cTJubldzSkViUUFYRGx4NG41?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "미야오 가요대전 레드카펫, 신곡 ‘고 하드’는 어떤 곡?",
      "source": "재경일보",
      "published_at": "2026-12-25T19:03:00+09:00",
@@ -126,17 +345,24 @@
      "published_at": "2026-12-25T13:25:38+09:00",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4RmU3eG1XVDJPeE42dUZvdzVzajU1OXpQaDBHZ2Z6X3BmVDJwcG1SS0FHdGZZLURMZVh6S0NrYUN3ZXFqZGRlUHhSakZReEo0T3Q1SGRDRzVKV25RbUZFQUlTWXZrSXE2b295akpB?oc=5",
      "provider": "google_news"
+    },
+    {
+     "title": "\"무슨 조합이지?\"..CL, 이병헌♥이민정→이영애와 초호화 송년회..역대급 인맥 자랑",
+     "source": "스포츠조선",
+     "published_at": "2026-12-25T06:25:53+09:00",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcFI5TlNmV1NaSUNma0dqY1JqZVdHRTZkVEx3MUFjNGVnREw1VDYxSnN4aDB2MlR6RzhmVWhrWEk5WWpKYktHaTFzZnJQMDVjbm5qZDdPUm9PS2haTWJ2QWM4MTVFUmpsSDJyUWY1TEFnVk5TaEVQV2ZvdGNiZi1hY25kanc?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-25T20:20:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 5,
    "keyword": "해커",
    "prev_rank": 2,
-   "rank_change": "-",
+   "rank_change": "▼3",
    "traffic": "1000+",
-   "heat_score": 86,
+   "heat_score": 80,
    "news_count": 86,
    "news_new_1h": 2,
    "news_provider": "Google News",
@@ -225,12 +451,12 @@
    "pub_at": "2026-12-25T20:10:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 6,
    "keyword": "거점국립대학교",
    "prev_rank": 3,
-   "rank_change": "-",
+   "rank_change": "▼3",
    "traffic": "200+",
-   "heat_score": 61,
+   "heat_score": 54,
    "news_count": 8,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -256,19 +482,19 @@
      "from": "news"
     },
     {
-     "label": "거점국립대학교 순위",
-     "from": "suggest"
-    },
-    {
      "label": "거점국립대학교 학점교류",
      "from": "suggest"
     },
     {
-     "label": "거점국립대학교 학점교류시스템",
+     "label": "거점국립대학교 순위",
      "from": "suggest"
     },
     {
      "label": "거점국립대학교 등록금",
+     "from": "suggest"
+    },
+    {
+     "label": "거점국립대학 이공계 신규 공급 박사의 특성 분석",
      "from": "suggest"
     }
    ],
@@ -312,110 +538,16 @@
    "pub_at": "2026-12-25T20:10:00+09:00"
   },
   {
-   "rank": 4,
-   "keyword": "지수",
-   "prev_rank": 4,
-   "rank_change": "-",
-   "traffic": "1000+",
-   "heat_score": 81,
-   "news_count": 100,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"[E포토] 블랙핑크 지수, '가요대전 밝히는 우아한 미소'\" — SBS연예뉴스 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "블랙핑크 지수",
-    "코스피지수",
-    "다우지수",
-    "나스닥지수",
-    "코스닥지수",
-    "지수 친오빠",
-    "주가지수",
-    "종합주가지수"
-   ],
-   "related_topics": [
-    {
-     "label": "상승",
-     "from": "news"
-    },
-    {
-     "label": "3대",
-     "from": "news"
-    },
-    {
-     "label": "블랙핑크",
-     "from": "news"
-    },
-    {
-     "label": "뉴욕증시",
-     "from": "news"
-    },
-    {
-     "label": "지수함수",
-     "from": "suggest"
-    },
-    {
-     "label": "지수원",
-     "from": "suggest"
-    },
-    {
-     "label": "지수함수 미분",
-     "from": "suggest"
-    },
-    {
-     "label": "지수 나이",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "[E포토] 블랙핑크 지수, '가요대전 밝히는 우아한 미소'",
-     "source": "SBS연예뉴스",
-     "published_at": "2026-12-25T20:56:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wck1YdW02QU1Wd09CM0tpQ3I2LWMySkZvQWZBbHRwWFU0ZUNFYnZQam1rNTFHMFNxMHNRYWNYWFpJbGZBTmI1eGVCY1NnVlZmNUpCMWNXM3RMUnNDWFF5ZTREVEhvaHFQeEtVM05yV1M2S3A2Y09USFBpb1fSAWxBVV95cUxNa0JpNTJsNGFxYTdDNmE4Q1EzcC1teE84VXRNbjFGd0drQnBlZy05bDRabm1aaDlqcE5UZkItaHpuQ3kzcmpiN3ZzUDNtZzFTSUNGTVdDWU1OXzUxZTJ3STZwOWdMUmR3Y0Y4d2s?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "지수, 국내 팬 위해 ‘SBS 가요대전’ MC부터 애교 5종 세트까지",
-     "source": "MHN스포츠",
-     "published_at": "2026-12-25T20:52:24+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwRVJpUnZTWlpuMnBIbW1TVVFJTENud215el9yVk8xQ1JKQU03bFc2T0xsb0tENG5jaU9FOTFROTRlU3Z2TTExZzZDOEM5em42N2I3Y1MwWVB6bEdCYnFlR0lQaw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[ET포토] 블랙핑크 지수, '글로벌 스타의 팬 서비스'",
-     "source": "전자신문",
-     "published_at": "2026-12-25T20:28:16+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2WFM0alhJdHdwRDN5X0RkNnZtMFYyOTJlWk4xLUVjM3ZtTDZqR09TV2FTRVJsYjFaNnd1R1oyandXQnlkTGV0R0J5Z0lQQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "블랙핑크 지수 '빠져들고 싶은 자신감'(sbs가요대전) [포토]",
-     "source": "bnt뉴스",
-     "published_at": "2026-12-25T20:26:16+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1sSmNsNW9qNHBQZTkyNHFnLXZ5MUk0eElDY2QxUUlDWTZlOGNMSWdvTTA1a1ZleXNZbEx2UlFZdUlIVUV6XzdENnZqc2ZmRjNRMDNXZnJFa1IxVU44Vl9aaEloZlo?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "블랙핑크 지수 '매혹이 한껏 깃든 카리스마'(sbs가요대전) [포토]",
-     "source": "bnt뉴스",
-     "published_at": "2026-12-25T20:23:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56QXF6Nm1SS1V0QmpyaTA3bF9Zd3lhN3I5TzhObGh5OUFnVC1FVDY3MUNRQlJDeTAwMWEzRzJ1eXBqQmZvell5cFNTZHd4QVZhZU0wV1V5TE9OVnc3OVhOcUtmX0M?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-25T20:10:00+09:00"
-  },
-  {
-   "rank": 5,
+   "rank": 7,
    "keyword": "필릭스",
    "prev_rank": 5,
-   "rank_change": "-",
+   "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 65,
-   "news_count": 40,
+   "heat_score": 60,
+   "news_count": 36,
    "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"스트레이 키즈 필릭스·에이티즈 종호, 독감으로 가요대전 불참\" — 재경일보 등 40건이 함께 보도됐어요.",
+   "summary": "\"스트레이 키즈 필릭스·에이티즈 종호, 독감으로 가요대전 불참\" — 재경일보 등 36건이 함께 보도됐어요.",
    "related_naver": [
     "필릭스 국적",
     "필릭스 나무위키",
@@ -428,7 +560,7 @@
    ],
    "related_topics": [
     {
-     "label": "독감",
+     "label": "불참",
      "from": "news"
     },
     {
@@ -436,7 +568,7 @@
      "from": "news"
     },
     {
-     "label": "불참",
+     "label": "독감",
      "from": "news"
     },
     {
@@ -444,7 +576,11 @@
      "from": "news"
     },
     {
-     "label": "필릭스 독감",
+     "label": "필릭스 가요대전",
+     "from": "suggest"
+    },
+    {
+     "label": "필릭스 나이",
      "from": "suggest"
     },
     {
@@ -452,11 +588,7 @@
      "from": "suggest"
     },
     {
-     "label": "필릭스 국적",
-     "from": "suggest"
-    },
-    {
-     "label": "필릭스 공차",
+     "label": "필릭스 독감",
      "from": "suggest"
     }
    ],
@@ -500,16 +632,16 @@
    "pub_at": "2026-12-25T20:00:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 8,
    "keyword": "netflix",
    "prev_rank": 6,
-   "rank_change": "-",
+   "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 65,
-   "news_count": 58,
+   "heat_score": 60,
+   "news_count": 56,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"XO 팬들과 키티는 넷플릭스의 \"크리스마스 선물\"에 충격을 받았습니다. 시즌…\" — Vietnam.vn 등 58건이 함께 보도됐어요.",
+   "summary": "\"XO 팬들과 키티는 넷플릭스의 \"크리스마스 선물\"에 충격을 받았습니다. 시즌…\" — Vietnam.vn 등 56건이 함께 보도됐어요.",
    "related_naver": [
     "netflix.com/verifyage",
     "netflix.com",
@@ -534,7 +666,7 @@
      "from": "news"
     },
     {
-     "label": "드라마",
+     "label": "글로벌",
      "from": "news"
     },
     {
@@ -546,11 +678,11 @@
      "from": "suggest"
     },
     {
-     "label": "netflix.com verifyage",
+     "label": "netflix korea",
      "from": "suggest"
     },
     {
-     "label": "netflix korea",
+     "label": "netflix.com verifyage",
      "from": "suggest"
     }
    ],
@@ -594,14 +726,14 @@
    "pub_at": "2026-12-25T20:00:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 9,
    "keyword": "무안군",
    "prev_rank": 7,
-   "rank_change": "-",
+   "rank_change": "▼2",
    "traffic": "5000+",
-   "heat_score": 79,
+   "heat_score": 76,
    "news_count": 99,
-   "news_new_1h": 6,
+   "news_new_1h": 2,
    "news_provider": "Google News",
    "summary": "\"무안군의회, “원칙도 공정도 없는 제2차 공공기관 지방이전 규탄”\" — 전남인터넷신문 등 99건이 함께 보도됐어요.",
    "related_naver": [
@@ -628,7 +760,7 @@
      "from": "news"
     },
     {
-     "label": "토지행정",
+     "label": "이전",
      "from": "news"
     },
     {
@@ -636,15 +768,15 @@
      "from": "suggest"
     },
     {
-     "label": "무안군 메이커 스페이스",
-     "from": "suggest"
-    },
-    {
      "label": "무안군 날씨",
      "from": "suggest"
     },
     {
-     "label": "무안군 체육 회장",
+     "label": "무안군 메이커 스페이스",
+     "from": "suggest"
+    },
+    {
+     "label": "무안군 인구",
      "from": "suggest"
     }
    ],
@@ -688,286 +820,98 @@
    "pub_at": "2026-12-25T19:10:00+09:00"
   },
   {
-   "rank": 8,
-   "keyword": "hbo",
+   "rank": 10,
+   "keyword": "야구선수",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "200+",
-   "heat_score": 56,
-   "news_count": 36,
-   "news_new_1h": 4,
+   "traffic": "100+",
+   "heat_score": 52,
+   "news_count": 69,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"네티즌들은 새로운 해리 포터 소년의 모습을 보고 \"이럴 줄은 몰랐다!\"라며 감…\" — Vietnam.vn 등 36건이 함께 보도됐어요.",
+   "summary": "\"‘1박 2일’ 2006년생 루키 박재현, 딘딘에 디스전…야구선수 8인 속초 출격\" — 위키트리 등 69건이 함께 보도됐어요.",
    "related_naver": [
-    "HBO 해리포터",
-    "hbo 드라마 명작",
-    "hbo 드라마",
-    "hbo max",
-    "hbo ott",
-    "해리포터 hbo",
-    "hbo 보는법",
-    "hbo max 한국"
+    "잘생긴 야구선수",
+    "야구선수 순위",
+    "야구선수 키우기",
+    "1박2일 야구선수",
+    "야구선수 김도영",
+    "박성웅 야구선수",
+    "야구선수 이대석",
+    "박민 야구선수"
    ],
    "related_topics": [
     {
-     "label": "공개",
+     "label": "이용규",
      "from": "news"
     },
     {
-     "label": "해리",
+     "label": "프로야구",
      "from": "news"
     },
     {
-     "label": "해리포터",
+     "label": "만취",
      "from": "news"
     },
     {
-     "label": "포터",
+     "label": "징역형",
      "from": "news"
     },
     {
-     "label": "hbo 해리포터",
+     "label": "야구선수 맞추기",
      "from": "suggest"
     },
     {
-     "label": "hbo harry potter",
+     "label": "야구선수 연봉",
      "from": "suggest"
     },
     {
-     "label": "hbo max",
+     "label": "야구선수 김도영",
      "from": "suggest"
     },
     {
-     "label": "hbo 해리포터 쿠팡 플레이",
+     "label": "야구선수 이상형 월드컵",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "네티즌들은 새로운 해리 포터 소년의 모습을 보고 \"이럴 줄은 몰랐다!\"라며 감탄했다.",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-25T21:20:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcmhYNGg4WngyMU82LXFvTjdSZGJreE15eDc0Nl8tT0dfN0dwRmgzXzJYMnh2QVp0bGJteklZZUF0Z0RjUFR5cW54clhHMGRoNkk4azliNHdUbk5kOThnR1V5RWd3bkx2Z3NsNk5FQzAwb0FIQUJmY0VlVEtRb1pROWN6LTJNUy1TU0ZNckNlOEwyaTFaTTBpcWpMZnJfT3hIUHNObg?oc=5",
+     "title": "‘1박 2일’ 2006년생 루키 박재현, 딘딘에 디스전…야구선수 8인 속초 출격",
+     "source": "위키트리",
+     "published_at": "2026-12-25T20:26:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LcXN3RjBCLXhZSXJiR19oNXY2NXQtajkweWdSeGJCRmtnQXZ4bFAzbnluZ1NyMUNEY04xc0NyWHVDVi1EU2k2eG4xc1NBV1pCTm5ZUWN3?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "‘1만 대 1’ 뚫은 새 해리 포터 온다…HBO 오리지널 시리즈, 크리스마스 전격 공개",
-     "source": "MHN스포츠",
-     "published_at": "2026-12-25T20:52:24+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sNmJySzRhMkt0NEdwa01YeW5YSlBKQlowMk9qZFJ2eG5XNmYteWRUMDV4QVFoVTBDd25FRURqZHoyM3g0ZGVjMkpKZHpWZHVvMzRrNEJWX09MWm9TQ3NqdjkzZw?oc=5",
+     "title": "류현진X이대호 출격 '런닝맨', 10분 확대 편성(공식)",
+     "source": "조이뉴스24",
+     "published_at": "2026-12-25T17:17:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE85c0VDOUgxTGNERENqWG5iY3hFT0dYSWttUTdHY1cyN0N2ZDVUc1ZsQUlNc2xEaTNWOXE2QjluSlVkajVhZXVCSg?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "쿠팡플레이, HBO '해리포터' 시리즈 25일 첫 공개",
-     "source": "재경일보",
-     "published_at": "2026-12-25T20:50:09+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAybE1keGZ5MEQyanVmMkMyR1BvRVNVSzZfWXpKb0tUaXhTMUN3bEU3WHJ6d1ktaE1mQnF1MHlLSjRCS2hVYm5TQkxPSQ?oc=5",
+     "title": "'야구 레전드' 류현진·이대호 동반 출격에…'런닝맨', 10분 확대 편성",
+     "source": "이데일리",
+     "published_at": "2026-12-25T15:49:41+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNci1NbVUyaTIzTEJrLVhLSEhxYU1lQjA1c1NLdXdhSWxUMXNEM0tDTTZqcWZEYjR3bHVTUnBYbHFEX2dKRG93cDYzVkZVWW9SU3BJTFpZbTQ2S0ZVZ0VubXNMZWw4eGl0YnBLbFBVcHN4Ykh5blprSzloTDlhZkVtZw?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "쿠팡플레이 해리 포터 드라마 공개…첫날 1·2화 동시 공개",
-     "source": "재경일보",
-     "published_at": "2026-12-25T20:48:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0T0E3ZUdUZndac29uVFNjZjB4UVB5RHVteTAzOW84T21zYWxlM0xXQ01wZlpUdkxWNFBRT1FwZ3g4OWtZUFZRY0FKRQ?oc=5",
+     "title": "어쩐지 남다르더라…11년간 야구선수 생활하다 배우 된 휘문고 출신 '기프트' 배우",
+     "source": "위키트리",
+     "published_at": "2026-12-25T13:24:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83N09rWlZ2UXgzOE5iSWdkamttcDFCR2JoTE1YNUZ1Y3JaMFFJYmYyU2V1WHJzR081RmVvU3V5c29wRDFYTjRmRFZ4cExGMURoN1VydlBR?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "HBO 새 해리 포터 시리즈 25일 첫 공개",
-     "source": "재경일보",
-     "published_at": "2026-12-25T20:20:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FZjFtNzZWa3Z5Vl93VEh4R1VKR1ZKeThkTTFVV2dtSnNSRUpkYktURXk2VjZrcEhaejR0VFpuMkxtQ3llMjVRR3JRaw?oc=5",
+     "title": "사비로 배팅장갑 후원… 여자 한국 야구대표팀 김현아, 유소녀 선수들 향한 따뜻한 나눔 실천",
+     "source": "스포츠월드",
+     "published_at": "2026-12-25T10:56:13+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ONXNtZ2ZLdXY4bEpIUFJnaDgwVTA3UTNFWk1MczFSeTBYbnNpTHp0bk4zRFRlSTNPZEJNaHVxQm1EZFdoRkxRbkJVVFJKQUpHemdSdXh6TmEyZU96MEt4M0V3?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-25T19:00:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "민생회복 소비쿠폰",
-   "prev_rank": 8,
-   "rank_change": "▼1",
-   "traffic": "10000+",
-   "heat_score": 63,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"민생회복 소비쿠폰 또 지급할까…민생지원금 검색 급증, 2027년 지원 정책은\" — 톱스타뉴스 등 12건이 함께 보도됐어요.",
-   "related_naver": [
-    "민생회복 소비쿠폰 4차",
-    "민생회복 소비쿠폰 2차",
-    "민생회복 소비쿠폰 잔액조회",
-    "민생회복 소비쿠폰 3차",
-    "민생회복 소비쿠폰 신청",
-    "민생회복 소비쿠폰 기간",
-    "민생회복 소비쿠폰 신청기간",
-    "민생회복 소비쿠폰 받는법"
-   ],
-   "related_topics": [
-    {
-     "label": "고유가",
-     "from": "news"
-    },
-    {
-     "label": "집행",
-     "from": "news"
-    },
-    {
-     "label": "피해지원금",
-     "from": "news"
-    },
-    {
-     "label": "확보",
-     "from": "news"
-    },
-    {
-     "label": "민생회복 소비쿠폰 2026",
-     "from": "suggest"
-    },
-    {
-     "label": "민생회복 소비쿠폰 3차 대상 확인",
-     "from": "suggest"
-    },
-    {
-     "label": "민생회복 소비쿠폰 신청 기간",
-     "from": "suggest"
-    },
-    {
-     "label": "민생회복 소비쿠폰 2026 신청",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "민생회복 소비쿠폰 또 지급할까…민생지원금 검색 급증, 2027년 지원 정책은",
-     "source": "톱스타뉴스",
-     "published_at": "2026-12-25T20:08:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JTVZaZjFwQ0lHMk1Ud0J2TUtQRnNfRnBPYXpKeUl0WlZfaURPSC1QdFctZlZtMlU0Q2lkRl9FWlR4ZXM2aFBuOFBtWW9VOUlqdk5NMDlwYXVwbXNTNlJlYnRPaW5WOE85M0E1VkNFeVlzQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "담양군, 고유가 피해지원금 집행 평가 최고등급 … 1억 5천만 원 확보",
-     "source": "목포타임즈",
-     "published_at": "2026-12-25T19:49:09+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WaVdLTTIxLUhrckV2QWZ3Z1lNTXZ4VElvOThMekh4T29XdXhDamZ3QjlyM18tQ3YyN0ZGQ2sxT0htVEZlUDhONm9pWlgwanM3dzRGblRXaDdZTEpGSFl3c3NGcnRYTnZD?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "대전 서구, 고유가 피해지원금 집행 우수…특교세 1억 확보",
-     "source": "굿모닝충청",
-     "published_at": "2026-12-24T22:59:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4bUJTUmJJZzdrVmotb2xBUy1maU9PT1pRS2JsVS1FSUEyWWYxSnFEejh1ZW1FX2VlLUp2c0JBRHVfNWE1OHI3c0htUm1hRUxEYzl2d0JvSGIydk9yU2FYNlY1S1dJVkM5TGY4clJKeU9GQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "담양군, 고유가 피해지원금 집행 우수…재정 인센티브 1억 5천만 원 확보",
-     "source": "시사의창",
-     "published_at": "2026-12-24T22:50:29+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RS1lUd3c4c1dqZ1BJa1FrOFUwNEk2UnlGQjVJYkpRTkVXMUlsb3FWNTdpN0NnbXpyRmxCLUhob0EzS1lvT0xBcjJxSlVUZ09KaEhnNg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "담양군, 고유가 피해지원금 집행 평가 최고등급… 인센티브 1억5천만원 확보",
-     "source": "일등방송",
-     "published_at": "2026-12-24T19:12:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5XaGtXZGNxTk1iRlJWc3JsVk5sUzg5Vk9ZOWJMX0FwRXVFck0tVTlfMmFxMUZQX0J5cWN6WkFsZXF6LWRF?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-25T18:50:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "크로스2",
-   "prev_rank": 10,
-   "rank_change": "-",
-   "traffic": "200+",
-   "heat_score": 56,
-   "news_count": 100,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"윤경호, '크로스2' 미워할 수 없는 빌런\" — 스포츠한국 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "영화 크로스2",
-    "넷플릭스 크로스2",
-    "크로스 2 나무위키",
-    "크로스2 영화",
-    "크로스 2 평점",
-    "크로스2 김강민",
-    "크로스 2 정보",
-    "크로스2 개봉시간"
-   ],
-   "related_topics": [
-    {
-     "label": "황정민",
-     "from": "news"
-    },
-    {
-     "label": "염정아",
-     "from": "news"
-    },
-    {
-     "label": "윤경호",
-     "from": "news"
-    },
-    {
-     "label": "넷플릭스",
-     "from": "news"
-    },
-    {
-     "label": "크로스2 공개일",
-     "from": "suggest"
-    },
-    {
-     "label": "크로스2 영화",
-     "from": "suggest"
-    },
-    {
-     "label": "크로스2 넷플릭스",
-     "from": "suggest"
-    },
-    {
-     "label": "크로스21",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "윤경호, '크로스2' 미워할 수 없는 빌런",
-     "source": "스포츠한국",
-     "published_at": "2026-12-25T20:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByQk1tZzNuSGJnNHZ3TVZteGJ6X0diQlRQQkhzTm9NYmhDXzNqcGVlR2hJT0Y4d1hwM1JGUWg3OXNBcnNQVDdkTjVjOWstcW9paEpsMTh4TU1wVmVGZ19VVUNfa3NiRzN5VThLa3gtNXHSAXRBVV95cUxNNGVDWXYyZlBLRldFenNBeDl5TFdHZHl1SUR2VjV1VTFmb0xWT3NIOUpJTU1yNjU2QVdDc1BmUGZxUS1fbVFOcXUybVpoLXMwc2VvdEllYnNPYXBmVTBFU0FEM0FnRzVZTkxtQkxSWVk5ejI3dg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "염정아, '크로스2' 에이스 형사",
-     "source": "스포츠한국",
-     "published_at": "2026-12-25T19:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ud3pqRE4wUXpMbmthTVJROS1VblNMb1ZtMVRzQ3VNYWtISERFVUV6cmlwRncyMlozaVpVN2Q2bml2eUY5TkxiejVTc1ROVVFHR01HTjQwTEZTaEVSVkRDcDBDVk53YlRpajZWMkFXZnHSAXRBVV95cUxOTFFYR1Q1VTJBcVprMjZvTmZNSE52aHRQdDhnZnFxZGpyZlVBTzdJeVloOXlOLWJ5X0NtUjBIdlRvcElMY193Nm1QSUI1LUt3RmdYcDJYLXJRNV9iSk8zbjhLLUJWNFNNVHo5TUpMa3hpVjRkNQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "염정아, 넷플릭스 영화 '크로스 2'로 복귀",
-     "source": "재경일보",
-     "published_at": "2026-12-25T18:19:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxOEtiekR2UlplZTJ4T0VjbWVRSHNyYlUxeFhSMmRDTGRPRjNvNzYxRlNmRXFlalhoZ0JkcE9IMzhNemN3Qmdhb1hCNA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘크로스 2’ 개봉일 D-day, 국보급 문화재 환수 작전",
-     "source": "비즈엔터",
-     "published_at": "2026-12-25T17:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUd2hRMjZDQnlsQTk0QV9LLWloQ2hVUDlHYU15blFWS1JCWEVvVm5PblJwTFJUMW1WZDAxMmxZQUlkSGVhbWJSeS1TTi0xNUdRamU2SFJ3?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "넷플릭스 ‘크로스 2’, 앞치마 두른 전직 요원과 형사 아내가 도난당한 국보급 문화재를 쫓는다",
-     "source": "Martin Cid Magazine",
-     "published_at": "2026-12-25T17:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOdjhGTE95YjRMMENaTjZwMzVYMFNBRUQtMXVYeVF2ZUptVzNLcnREUTQ1Z1Q3QjAwVDlMckxISGU4WmdzY2MtYkhvVGVTN1JvS0JKLUdvSFRXNlljWlNMVEpDLUM0MFR2Qy1xQVFRYkpKcllvVVJuU1BNcjlTTGZ6VXdLVllRa1E0eHliRmZPR0ZrbC04UEE3OGF6ODlMZk9MTGpzT0xoek10QlVENm5yeUliajBMdi12RjE5aXZyb0JmbktSNXdTUmNUN2RpcHNvLXE2QVYyWWF0bjhialo4NnJoTi1RR2RMM1FPSzdoX1VnZ3NMNDVXRVowWlBhdzdjSkViMmJkVUVSTkwwRjFlVVNMbmFRLVoyV0lpU3puc3V6ZmlzYmV0Yk5Hb04ySlNXQXN0eEE0RkhlSlk?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-25T18:30:00+09:00"
   }
  ],
  "daily": [
@@ -1117,20 +1061,12 @@
    "total_heat": 618.0,
    "news_count": 12,
    "traffic": "10000+",
-   "summary": "\"민생회복 소비쿠폰 또 지급할까…민생지원금 검색 급증, 2027년 지원 정책은\" — 톱스타뉴스 등 12건이 함께 보도됐어요.",
-   "related_naver": [
-    "민생회복 소비쿠폰 4차",
-    "민생회복 소비쿠폰 2차",
-    "민생회복 소비쿠폰 잔액조회"
-   ],
-   "related_topics": [
-    "고유가",
-    "집행",
-    "피해지원금"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2026-12-25T19:55:22+09:00",
    "last_seen": "2026-12-25T21:40:24+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
    "rank": 10,
