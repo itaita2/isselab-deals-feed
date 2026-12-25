@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-25",
- "updated_at": "2026-12-25T15:36:23+09:00",
- "updated_at_unix": 1798180583,
+ "updated_at": "2026-12-25T15:40:24+09:00",
+ "updated_at_unix": 1798180824,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -33,14 +33,14 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-25T15:36:23+09:00"
+  "fetched_at": "2026-12-25T15:40:24+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "두산 베어스",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 88,
    "news_count": 97,
@@ -133,8 +133,8 @@
   {
    "rank": 2,
    "keyword": "땅집고",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "2000+",
    "heat_score": 95,
    "news_count": 68,
@@ -227,26 +227,30 @@
   {
    "rank": 3,
    "keyword": "고양 소노 대 울산 현대모비스",
-   "prev_rank": 2,
-   "rank_change": "▼1",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 70,
-   "news_count": 7,
-   "news_new_1h": 0,
+   "heat_score": 71,
+   "news_count": 8,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"아쉬운 패배 돌아본 양동근 감독 “두고두고 아쉬웠다”\" — 루키 등 7건이 함께 보도됐어요.",
+   "summary": "\"대박! '크리스마스 분위기 물씬' 고양 소노, 현대모비스전 6200명 만원 관…\" — 머니투데이 등 8건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
+     "label": "현대모비스전",
+     "from": "news"
+    },
+    {
+     "label": "크리스마스",
+     "from": "news"
+    },
+    {
+     "label": "분위기",
+     "from": "news"
+    },
+    {
      "label": "양동근",
-     "from": "news"
-    },
-    {
-     "label": "소노전",
-     "from": "news"
-    },
-    {
-     "label": "감독",
      "from": "news"
     },
     {
@@ -264,13 +268,16 @@
     {
      "label": "고양 소노 대 울산 현대모비스 피버스 순위",
      "from": "suggest"
-    },
-    {
-     "label": "고양 소노 대 울산 현대모비스 경기",
-     "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "대박! '크리스마스 분위기 물씬' 고양 소노, 현대모비스전 6200명 만원 관중→시즌 두 번째 전석 매진 달성 [고양 현장]",
+     "source": "머니투데이",
+     "published_at": "2026-12-25T15:33:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5SC1mLTUyUW9yUEFOZnJDSDdLY2JzNzk0dFhKbkpsR1RGRVN6bTg0Z0pmdkNaM2s3TW0tVFNxX2x5dGpOdlFzM0ZmM2EwQktHeWZrbXpTUVBvTi1tdDZRR1dHTVNhUi1mR0HSAW9BVV95cUxOSVNFU2V2N0ZBVnNiV0lZc2pQNlhfdnpKWFhITkR2QVIyRVowTmV1bkdxLVppdW5nQU5mN2JNdklxWG56MUJlbTlwUjJFNElyNFVQSGliNGV6bzBfV2pIMFIxV2JWbmxVVWttQWlhOHc?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "아쉬운 패배 돌아본 양동근 감독 “두고두고 아쉬웠다”",
      "source": "루키",
@@ -282,7 +289,7 @@
      "title": "[웜업터뷰] 소노전 연패 탈출 노리는 양동근 감독 “분위기 올리는 데 최선”",
      "source": "점프볼",
      "published_at": "2026-12-25T13:42:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JbTZhNkJDcXhSRWhGZ09FTlR6Rnk5VFl0M1pKaTNqR0kxYTFPOERZWFpwc2I3c1ZHYTdkOHRoZDN3SjA5T29XY0x1TXJibVhXT2Y4a0xOTWRTeWdoWXBWMnp5Z29lN1IwRkF4UHVVUlI?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mdHJseVVPQUhCRVFRREpFVW9YRWZvcHZVTTdRZDByMGV2R0tEOWwwcFBJZjV6aXhYeEVCajAxVVBQS0xYWW5SdzB3b0xraE84YnRfS0kwZ1VBbnE1VkJ6c3gwNTNmY2lsdWplcE1Lb25jbVBu?oc=5",
      "provider": "google_news"
     },
     {
@@ -298,13 +305,6 @@
      "published_at": "2026-12-25T13:41:07+09:00",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tcWE5X05zbmZ1YXBrUGZpbWlQTnMtaVdiem9zYnNyRExlLU1ESW4xM0xVcnlFNTlmTUh2Y3NSc1B4VjVCaUtoc0NQeTZJMWZpb3BveXdQVWFjZmNwS1Y2STVXODBZR2NnVnc?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "[AI프리뷰] 25일 KBL 고양 소노-현대모비스전, 이정현과 스펠맨의 외곽 화력 대결",
-     "source": "뉴스핌",
-     "published_at": "2026-12-25T09:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1paF9qOGJ3XzZvUFNPNzZjUHhfeDA2N2Q1OGNHdWNIbmhXZm1VanRjLWVzMk9OeWMwYnp2a05XMmlCeVNRR2RlRUx0ZXNnSWcwdUpOckxSV2NfUkNx?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-25T14:00:00+09:00"
@@ -312,14 +312,14 @@
   {
    "rank": 4,
    "keyword": "오픈ai",
-   "prev_rank": 3,
-   "rank_change": "▼1",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 87,
-   "news_count": 92,
-   "news_new_1h": 5,
+   "news_count": 90,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"결혼식 올린 오픈AI 에이전트, 다른 연구서도 10건 중 4건 ‘딴짓’\" — 한겨레 등 92건이 함께 보도됐어요.",
+   "summary": "\"오픈AI, 첫 AI 기기 출시 준비 속도… 한국서도 마케팅 인력 채용\" — 천지일보 등 90건이 함께 보도됐어요.",
    "related_naver": [
     "오픈ai 상장",
     "오픈ai 대표",
@@ -366,13 +366,6 @@
    ],
    "articles": [
     {
-     "title": "결혼식 올린 오픈AI 에이전트, 다른 연구서도 10건 중 4건 ‘딴짓’",
-     "source": "한겨레",
-     "published_at": "2026-12-25T15:24:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaR2hiX2EzZXoybjFrWERMM243SC1jblF5anJJVGhZV3BXMmE4MndHcy1DTzlRYjlaNHJycTlkcFBybkZqaGdJV2xhRVFsYXNvMG1Nd3ZzRWoyWDVDUUVqcQ?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "오픈AI, 첫 AI 기기 출시 준비 속도… 한국서도 마케팅 인력 채용",
      "source": "천지일보",
      "published_at": "2026-12-25T15:05:00+09:00",
@@ -399,6 +392,13 @@
      "published_at": "2026-12-25T14:39:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41U3M2U0ZXWklmQmJOWDZRMkc1OHFOeXoxeXhHcmVCVVdNMFhUYm1jd3Z1WGktMUFvb05LeDlCOWptRC1qaTVkY3pIcEZYTVJ3dnl1Q0tTWEtMVm8?oc=5",
      "provider": "google_news"
+    },
+    {
+     "title": "기업용 AI 앞세운 앤트로픽, 글로벌 LLM 시장 1위",
+     "source": "IT조선",
+     "published_at": "2026-12-25T14:25:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SRzNybGRDWmw1MVRfQTBJYmVTcFp1U3pnOXpxZzVmSEV1M092MExSSVV1aEhMQUhwR3pVNGkyeDZFWkxGblFsZVpSMDdqejlVV0ZaNE92bmVQd3hCZmpYbGVibEFjYWdWc2JmT0JTTEPSAXRBVV95cUxObE5uT2J1dGFqeFEyQXZPaEhQTWdNUGxOLWRUSG1lYWdrOFVzR2hwcV9UaXZfeGlDX1FJNjJVRTJDNUgycG0xZWNsMVdmLWlHb2hUWHhhQzltVWY5UVVvUzhxaDJmU082Yk1KdXMzNGY5M0V0Uw?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-25T13:50:00+09:00"
@@ -406,8 +406,8 @@
   {
    "rank": 5,
    "keyword": "창원 lg 대 대구 한국가스공사",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 66,
    "news_count": 9,
@@ -491,14 +491,14 @@
   {
    "rank": 6,
    "keyword": "마라톤",
-   "prev_rank": 5,
-   "rank_change": "▼1",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 71,
-   "news_count": 67,
+   "news_count": 68,
    "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"마라톤 완주 로봇개·누리호…올해 10대 과학기술 뉴스\" — 재경일보 등 67건이 함께 보도됐어요.",
+   "summary": "\"마라톤 완주 로봇개·누리호…올해 10대 과학기술 뉴스\" — 재경일보 등 68건이 함께 보도됐어요.",
    "related_naver": [
     "2027 마라톤 일정",
     "마라톤 온라인",
@@ -519,11 +519,11 @@
      "from": "news"
     },
     {
-     "label": "런트립",
+     "label": "독서마라톤",
      "from": "news"
     },
     {
-     "label": "독서마라톤",
+     "label": "런트립",
      "from": "news"
     },
     {
@@ -585,8 +585,8 @@
   {
    "rank": 7,
    "keyword": "예금보험",
-   "prev_rank": 6,
-   "rank_change": "▼1",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 70,
    "news_count": 93,
@@ -617,7 +617,7 @@
      "from": "news"
     },
     {
-     "label": "세종",
+     "label": "AI",
      "from": "news"
     },
     {
@@ -679,8 +679,8 @@
   {
    "rank": 8,
    "keyword": "금오산케이블카",
-   "prev_rank": 7,
-   "rank_change": "▼1",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 56,
    "news_count": 4,
@@ -758,8 +758,8 @@
   {
    "rank": 9,
    "keyword": "라이엇",
-   "prev_rank": 8,
-   "rank_change": "▼1",
+   "prev_rank": 9,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 47,
    "news_count": 11,
@@ -852,8 +852,8 @@
   {
    "rank": 10,
    "keyword": "여자 야구",
-   "prev_rank": 9,
-   "rank_change": "▼1",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 44,
    "news_count": 12,
@@ -950,66 +950,66 @@
    "keyword": "roblox",
    "heat_score": 100,
    "peak_heat": 77,
-   "appearances": 15,
+   "appearances": 14,
    "best_rank": 1,
-   "total_heat": 1072.0,
+   "total_heat": 1000.0,
    "news_count": 30,
    "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-25T04:25:22+09:00",
+   "first_seen": "2026-12-25T04:40:24+09:00",
    "last_seen": "2026-12-25T07:40:34+09:00",
    "in_realtime": false
   },
   {
    "rank": 2,
    "keyword": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
-   "heat_score": 98,
+   "heat_score": 97,
    "peak_heat": 78,
-   "appearances": 14,
+   "appearances": 13,
    "best_rank": 3,
-   "total_heat": 1047.0,
+   "total_heat": 974.0,
    "news_count": 63,
    "traffic": "1000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-25T04:25:22+09:00",
+   "first_seen": "2026-12-25T04:40:24+09:00",
    "last_seen": "2026-12-25T07:25:41+09:00",
    "in_realtime": false
   },
   {
    "rank": 3,
    "keyword": "서장훈",
-   "heat_score": 88,
+   "heat_score": 87,
    "peak_heat": 77,
-   "appearances": 13,
+   "appearances": 12,
    "best_rank": 6,
-   "total_heat": 945.0,
+   "total_heat": 874.0,
    "news_count": 71,
    "traffic": "2000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-25T04:25:22+09:00",
+   "first_seen": "2026-12-25T04:40:24+09:00",
    "last_seen": "2026-12-25T07:10:21+09:00",
    "in_realtime": false
   },
   {
    "rank": 4,
    "keyword": "천천히 강렬하게 파트3",
-   "heat_score": 87,
+   "heat_score": 86,
    "peak_heat": 88,
-   "appearances": 12,
+   "appearances": 11,
    "best_rank": 3,
-   "total_heat": 928.0,
+   "total_heat": 855.0,
    "news_count": 100,
    "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-25T04:25:22+09:00",
+   "first_seen": "2026-12-25T04:55:26+09:00",
    "last_seen": "2026-12-25T07:10:21+09:00",
    "in_realtime": false
   },
@@ -1018,32 +1018,32 @@
    "keyword": "소방",
    "heat_score": 78,
    "peak_heat": 67,
-   "appearances": 13,
+   "appearances": 12,
    "best_rank": 5,
-   "total_heat": 839.0,
+   "total_heat": 775.0,
    "news_count": 100,
    "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-25T04:25:22+09:00",
+   "first_seen": "2026-12-25T04:40:24+09:00",
    "last_seen": "2026-12-25T07:10:21+09:00",
    "in_realtime": false
   },
   {
    "rank": 6,
    "keyword": "에어버스 a321neo",
-   "heat_score": 76,
+   "heat_score": 75,
    "peak_heat": 61,
-   "appearances": 14,
+   "appearances": 13,
    "best_rank": 4,
-   "total_heat": 810.0,
+   "total_heat": 752.0,
    "news_count": 11,
    "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-25T04:25:22+09:00",
+   "first_seen": "2026-12-25T04:40:24+09:00",
    "last_seen": "2026-12-25T07:25:41+09:00",
    "in_realtime": false
   },
@@ -1052,22 +1052,22 @@
    "keyword": "유럽 중앙은행",
    "heat_score": 74,
    "peak_heat": 66,
-   "appearances": 13,
+   "appearances": 12,
    "best_rank": 7,
-   "total_heat": 797.0,
+   "total_heat": 739.0,
    "news_count": 62,
    "traffic": "500+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-25T04:25:22+09:00",
+   "first_seen": "2026-12-25T04:40:24+09:00",
    "last_seen": "2026-12-25T07:10:21+09:00",
    "in_realtime": false
   },
   {
    "rank": 8,
    "keyword": "영화",
-   "heat_score": 64,
+   "heat_score": 69,
    "peak_heat": 100,
    "appearances": 8,
    "best_rank": 1,
@@ -1083,25 +1083,8 @@
   },
   {
    "rank": 9,
-   "keyword": "fc온라인",
-   "heat_score": 57,
-   "peak_heat": 76,
-   "appearances": 8,
-   "best_rank": 2,
-   "total_heat": 608.0,
-   "news_count": 39,
-   "traffic": "500+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-25T04:25:22+09:00",
-   "last_seen": "2026-12-25T05:55:30+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 10,
    "keyword": "김민",
-   "heat_score": 54,
+   "heat_score": 57,
    "peak_heat": 95,
    "appearances": 7,
    "best_rank": 1,
@@ -1113,6 +1096,23 @@
    "related_topics": [],
    "first_seen": "2026-12-25T13:55:23+09:00",
    "last_seen": "2026-12-25T15:25:23+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 10,
+   "keyword": "티맵",
+   "heat_score": 57,
+   "peak_heat": 86,
+   "appearances": 8,
+   "best_rank": 2,
+   "total_heat": 574.0,
+   "news_count": 87,
+   "traffic": "100+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-25T12:55:22+09:00",
+   "last_seen": "2026-12-25T14:40:41+09:00",
    "in_realtime": false
   }
  ],
