@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-25",
- "updated_at": "2026-12-25T19:40:22+09:00",
- "updated_at_unix": 1798195222,
+ "updated_at": "2026-12-25T19:55:22+09:00",
+ "updated_at_unix": 1798196122,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 664,
+   "total": 610,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,20 +33,373 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-25T19:40:22+09:00"
+  "fetched_at": "2026-12-25T19:55:22+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "채소",
-   "prev_rank": 1,
-   "rank_change": "-",
-   "traffic": "200+",
-   "heat_score": 83,
-   "news_count": 69,
+   "keyword": "민생회복 소비쿠폰",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "1000+",
+   "heat_score": 80,
+   "news_count": 13,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"담양군, 고유가 피해지원금 집행 평가 최고등급 … 1억 5천만 원 확보\" — 호남타임즈 등 13건이 함께 보도됐어요.",
+   "related_naver": [
+    "민생회복 소비쿠폰 4차",
+    "민생회복 소비쿠폰 2차",
+    "민생회복 소비쿠폰 잔액조회",
+    "민생회복 소비쿠폰 3차",
+    "민생회복 소비쿠폰 신청",
+    "민생회복 소비쿠폰 기간",
+    "민생회복 소비쿠폰 신청기간",
+    "민생회복 소비쿠폰 받는법"
+   ],
+   "related_topics": [
+    {
+     "label": "고유가",
+     "from": "news"
+    },
+    {
+     "label": "집행",
+     "from": "news"
+    },
+    {
+     "label": "피해지원금",
+     "from": "news"
+    },
+    {
+     "label": "확보",
+     "from": "news"
+    },
+    {
+     "label": "민생회복 소비쿠폰 2026",
+     "from": "suggest"
+    },
+    {
+     "label": "민생회복 소비쿠폰 3차 대상 확인",
+     "from": "suggest"
+    },
+    {
+     "label": "민생회복 소비쿠폰 신청 기간",
+     "from": "suggest"
+    },
+    {
+     "label": "민생회복 소비쿠폰 2026 신청",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "담양군, 고유가 피해지원금 집행 평가 최고등급 … 1억 5천만 원 확보",
+     "source": "호남타임즈",
+     "published_at": "2026-12-25T19:47:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuOVJFQWM2WHpMdjcwRjBzSy00MDBFdGZPZFhuZGxFNVljdFMwaF9hOVY0NUNKVTB5MjBpV0VqZXBJVlRJTWcya3BwVVNTbFVmQ2RtakU4Qmd3aG93R2hYVjU3aXo2VmNIZUZSWA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"민생회복쿠폰, 소비 진작효과 예상보다 컸다\"",
+     "source": "TradingView",
+     "published_at": "2026-12-25T09:30:53+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DbGd1c1ZIamRsaHJhRmphNWxueVFmRTN3eWpuNS1CcXQxMnBvQ1R6dU9STDZNcGxBOGJFdEpuVVdVMVZRS0xFbFBncmpQSXZDX3JGRHFVeHBNOGJVNm9IVDNsX2FxOU5U?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "대전 서구, 고유가 피해지원금 집행 우수…특교세 1억 확보",
+     "source": "굿모닝충청",
+     "published_at": "2026-12-24T22:59:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4bUJTUmJJZzdrVmotb2xBUy1maU9PT1pRS2JsVS1FSUEyWWYxSnFEejh1ZW1FX2VlLUp2c0JBRHVfNWE1OHI3c0htUm1hRUxEYzl2d0JvSGIydk9yU2FYNlY1S1dJVkM5TGY4clJKeU9GQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "담양군, 고유가 피해지원금 집행 우수…재정 인센티브 1억 5천만 원 확보",
+     "source": "시사의창",
+     "published_at": "2026-12-24T22:50:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RS1lUd3c4c1dqZ1BJa1FrOFUwNEk2UnlGQjVJYkpRTkVXMUlsb3FWNTdpN0NnbXpyRmxCLUhob0EzS1lvT0xBcjJxSlVUZ09KaEhnNg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "담양군, 고유가 피해지원금 집행 평가 최고등급… 인센티브 1억5천만원 확보",
+     "source": "일등방송",
+     "published_at": "2026-12-24T19:12:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5XaGtXZGNxTk1iRlJWc3JsVk5sUzg5Vk9ZOWJMX0FwRXVFck0tVTlfMmFxMUZQX0J5cWN6WkFsZXF6LWRF?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-25T18:50:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "삼전동 화재",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 80,
+   "news_count": 36,
+   "news_new_1h": 7,
+   "news_provider": "Google News",
+   "summary": "\"송파구 삼전동 다세대주택 화재 2시간 만에 완진…7명 부상\" — 머니투데이 등 36건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "송파구",
+     "from": "news"
+    },
+    {
+     "label": "서울",
+     "from": "news"
+    },
+    {
+     "label": "1단계",
+     "from": "news"
+    },
+    {
+     "label": "대응",
+     "from": "news"
+    },
+    {
+     "label": "삼전동 화재 사건",
+     "from": "suggest"
+    },
+    {
+     "label": "삼전동 화재 위치",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "송파구 삼전동 다세대주택 화재 2시간 만에 완진…7명 부상",
+     "source": "머니투데이",
+     "published_at": "2026-12-25T19:35:27+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nd3R1WXNBaXQ2MjRKVXRCQVRrVjdUZzNnXzRPQko1dkZqeG1URXZyVF83TTk4TzVWMzBSM1p1Mm9HTGdQMkpxVjZZNEZ6WHgzTlR4SDE0aDFDdlNqZ01HVUtKUTM0RG5QTEd30gFwQVVfeXFMUFVsVExtLWVuRTJsNnRkVnVqYmFMekRhdnk4OTAwUEtlOTl6RnpjcEpBMUlMM1Z3RUJkLW9zd0VkSFJSYTZKNkFXa0tPbENPTGdxNEI0WW5YckFSTHExOXgzLXJVbUZKSWJRbV9RM3ZtZA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "오세훈 \"송파구 화재 피해주민 신속히 지원\"",
+     "source": "더팩트",
+     "published_at": "2026-12-25T19:30:37+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44UTV2OGJJX2hfbWpKd1JnaEh6QkJrM1BmMU05YlkyaTY0ajNVdnNLWVBqanA1dUpPUzVFam9yN1Q4a2Q1OHluSld1QkxocjItVFZudU5R0gFQQVVfeXFMUGFCT01xdFpLNjViWjRrWkdvQ1NncE5FUHZyVHFTSlFBYlJLZ2lVcG4yd3RYZU5HeE1iVDVCT3R6SWN3LXRWaTNsSlExYnZlTHc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "송파구 삼전동 다세대주택 화재…2명 병원 이송",
+     "source": "M이코노미뉴스",
+     "published_at": "2026-12-25T19:28:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Kb1FTTGk4U3pWcDRhQ1g2dzNWT0xYN0NOemt6LWZKYlpqUzY0RWpOdnZXRXZLWWUtTHlISUxEbWlBWVFzUUgyZEtUTzZZY2VVVV9IYS1IMWJ2QjZwMkxWWFk0OVlram8?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "서울 송파구 삼전동 빌라서 화재로 7명 병원 이송",
+     "source": "노컷뉴스",
+     "published_at": "2026-12-25T19:18:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10OEdmM3EzMmF1Sm1tczBDRGF3dHR4bU9UTzBocnVPQkNKTUIxMUVITDBrLXV6M2NZYWxvaTR1SERJR3BWTTh4OUFGSG5YMkc3Zmc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "삼전동 다세대주택 화재, 피해 규모는 어느 정도",
+     "source": "재경일보",
+     "published_at": "2026-12-25T19:03:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5DUi1qWTNKWVdlWmJ6cENadmFTd3JnUFdQNjNnRjBheFVIaEJBSDZtbW5mSW5taFc0R0lQc1BUWF8zQWRuMGhBRnl3WQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-25T18:40:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "harry potter",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 73,
+   "news_count": 62,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"샐러드 채소 손질, 겉잎 제거 기준은 종류마다 달라\" — 비건뉴스 등 69건이 함께 보도됐어요.",
+   "summary": "\"'해리 포터' 드라마판, 드디어 오늘(25일) 베일 벗는다…3인방 누구?\" — 조선일보 등 62건이 함께 보도됐어요.",
+   "related_naver": [
+    "Harry Potter x Flapper",
+    "Harry Potter and Quidditch"
+   ],
+   "related_topics": [
+    {
+     "label": "해리포터",
+     "from": "news"
+    },
+    {
+     "label": "출시",
+     "from": "news"
+    },
+    {
+     "label": "해리",
+     "from": "news"
+    },
+    {
+     "label": "빙그레",
+     "from": "news"
+    },
+    {
+     "label": "harry potter tv series",
+     "from": "suggest"
+    },
+    {
+     "label": "harry potter drama",
+     "from": "suggest"
+    },
+    {
+     "label": "harry potter and the philosopher's stone",
+     "from": "suggest"
+    },
+    {
+     "label": "harry potter 2026 review",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "'해리 포터' 드라마판, 드디어 오늘(25일) 베일 벗는다…3인방 누구?",
+     "source": "조선일보",
+     "published_at": "2026-12-25T17:47:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRzU2bTBhLWpXckxWQlVKcllSU192NXRBMTFEOTdmRl9uMlpZRFZYeVdFSWMxT0g4UEF0UVN3NE5KbjNMZWxWRWVlTHMxSVhGcWNpbVNXcGpIbWhkUXBXc0FUeGtEendLUVN6bGtoWDFROVRSRGJXejNTVV9iTXg5MDZPTkt6U3FVNXhLZWhFMTFRam4w?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "해리포터 마법에 빠진 K뷰티... 새해 한정판 출시 예고 눈길 [최기자의 화장품 털기]",
+     "source": "시장경제신문",
+     "published_at": "2026-12-25T13:24:47+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yRHYtQXJuSG9oTmEtV1FkM0JyYkxMSjdDMUhJQzJxeDVaU19XYTBnQjFVSjFTbTYzRjhsRE9pRFBES1ZOUElFZHZ6RTBHMFZaRURma2NtQ3JrdEx4Snl3cGFXMHdtNGplUXBVSUQwdFI?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "영화 ‘해리포터와 죽음의 성물 1·2부’ “사랑과 희생으로 완성한 위대한 여정! 다니엘 래드클리프, 엠마 왓슨 주연”",
+     "source": "한국강사신문",
+     "published_at": "2026-12-25T10:35:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85bnliekpkMGgzbmQyRnRpVkJRWkxzbW95b3FCd0xZb0NmcDA4Qld4WUtaeEdqbHBlYWZGeHE1WFlLa1k3MDk1VWpUa3dJaTlHQmlBT2lhaVhPMW8tSGZWMV9TcGk2YjFBbkxBZ2xXanE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "영화 ‘해리포터와 불의 잔’ “일생일대 최대 난관! 다니엘 래드클리프, 엠마 왓슨, 루퍼트 그린트 주연”",
+     "source": "한국강사신문",
+     "published_at": "2026-12-25T10:28:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuQ3J0YzlxbmFLOUNPb1k3RFNmS2lUakhHZ2dEcm1taVBDakxvbGhVNGxhZUNjZ2s4LVJ5OFlXS2ZXWC1UdVhwbFhjbDRYMmI3UWtULVBHdXg0Z2xmNzhxc2piN0lFUUl6ZU50OHlTSEc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "쿠팡플레이, '해리 포터와 마법사의 돌' 25일 독점 공개",
+     "source": "브레이크뉴스",
+     "published_at": "2026-12-25T08:35:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1xdTVNbEsyNzl5ckMwQjMwXzUyY1ZRTDRWeEVmM1pnSEtzeGY0TmpqaWpncF92QVZhbVhvRHYzeF8xUElZMDU0WA?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-25T18:40:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "크로스2",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 73,
+   "news_count": 100,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"염정아, '크로스2' 에이스 형사\" — 스포츠한국 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "영화 크로스2",
+    "넷플릭스 크로스2",
+    "크로스 2 나무위키",
+    "크로스2 영화",
+    "크로스 2 평점",
+    "크로스2 김강민",
+    "크로스 2 정보",
+    "크로스2 개봉시간"
+   ],
+   "related_topics": [
+    {
+     "label": "황정민",
+     "from": "news"
+    },
+    {
+     "label": "염정아",
+     "from": "news"
+    },
+    {
+     "label": "윤경호",
+     "from": "news"
+    },
+    {
+     "label": "넷플릭스",
+     "from": "news"
+    },
+    {
+     "label": "크로스2 공개일",
+     "from": "suggest"
+    },
+    {
+     "label": "크로스2 영화",
+     "from": "suggest"
+    },
+    {
+     "label": "크로스2 넷플릭스",
+     "from": "suggest"
+    },
+    {
+     "label": "크로스21",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "염정아, '크로스2' 에이스 형사",
+     "source": "스포츠한국",
+     "published_at": "2026-12-25T19:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ud3pqRE4wUXpMbmthTVJROS1VblNMb1ZtMVRzQ3VNYWtISERFVUV6cmlwRncyMlozaVpVN2Q2bml2eUY5TkxiejVTc1ROVVFHR01HTjQwTEZTaEVSVkRDcDBDVk53YlRpajZWMkFXZnHSAXRBVV95cUxOTFFYR1Q1VTJBcVprMjZvTmZNSE52aHRQdDhnZnFxZGpyZlVBTzdJeVloOXlOLWJ5X0NtUjBIdlRvcElMY193Nm1QSUI1LUt3RmdYcDJYLXJRNV9iSk8zbjhLLUJWNFNNVHo5TUpMa3hpVjRkNQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "염정아, 넷플릭스 영화 '크로스 2'로 복귀",
+     "source": "재경일보",
+     "published_at": "2026-12-25T18:19:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxOEtiekR2UlplZTJ4T0VjbWVRSHNyYlUxeFhSMmRDTGRPRjNvNzYxRlNmRXFlalhoZ0JkcE9IMzhNemN3Qmdhb1hCNA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘크로스 2’ 개봉일 D-day, 국보급 문화재 환수 작전",
+     "source": "비즈엔터",
+     "published_at": "2026-12-25T17:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUd2hRMjZDQnlsQTk0QV9LLWloQ2hVUDlHYU15blFWS1JCWEVvVm5PblJwTFJUMW1WZDAxMmxZQUlkSGVhbWJSeS1TTi0xNUdRamU2SFJ3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "넷플릭스 ‘크로스 2’, 앞치마 두른 전직 요원과 형사 아내가 도난당한 국보급 문화재를 쫓는다",
+     "source": "Martin Cid Magazine",
+     "published_at": "2026-12-25T17:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOdjhGTE95YjRMMENaTjZwMzVYMFNBRUQtMXVYeVF2ZUptVzNLcnREUTQ1Z1Q3QjAwVDlMckxISGU4WmdzY2MtYkhvVGVTN1JvS0JKLUdvSFRXNlljWlNMVEpDLUM0MFR2Qy1xQVFRYkpKcllvVVJuU1BNcjlTTGZ6VXdLVllRa1E0eHliRmZPR0ZrbC04UEE3OGF6ODlMZk9MTGpzT0xoek10QlVENm5yeUliajBMdi12RjE5aXZyb0JmbktSNXdTUmNUN2RpcHNvLXE2QVYyWWF0bjhialo4NnJoTi1RR2RMM1FPSzdoX1VnZ3NMNDVXRVowWlBhdzdjSkViMmJkVUVSTkwwRjFlVVNMbmFRLVoyV0lpU3puc3V6ZmlzYmV0Yk5Hb04ySlNXQXN0eEE0RkhlSlk?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "황정민·염정아 부부 컴백, '대세' 윤경호 합류...크리스마스 밥친구 '크로스2'",
+     "source": "뉴스컬처",
+     "published_at": "2026-12-25T14:37:47+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15OW1aSXB0S2NrZW9vdG1sX1JocGsxUXRBR3FUXzdfZ0k4aFdiVUM4dGg3MHlVRklBN05KQ1FkR2VjRkxMOE1rc2xJSUc1SmdEdWtUMGhfUXVweUZZanVPa1VzVFJsUQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-25T18:30:00+09:00"
+  },
+  {
+   "rank": 5,
+   "keyword": "채소",
+   "prev_rank": 1,
+   "rank_change": "▼4",
+   "traffic": "500+",
+   "heat_score": 75,
+   "news_count": 68,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"샐러드 채소 손질, 겉잎 제거 기준은 종류마다 달라\" — 비건뉴스 등 68건이 함께 보도됐어요.",
    "related_naver": [
     "채소 종류",
     "야채 채소 차이",
@@ -131,16 +484,110 @@
    "pub_at": "2026-12-25T18:10:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 6,
+   "keyword": "더불어민주당",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 67,
+   "news_count": 100,
+   "news_new_1h": 5,
+   "news_provider": "Google News",
+   "summary": "\"전남광주 목포 등 서남권 정치권 \"수협중앙회, 목포로 와야\" 촉구\" — 한국일보 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "더불어민주당 비대위갤",
+    "더불어민주당갤",
+    "더불어민주당 국회의원",
+    "더불어민주당 최고위원",
+    "더불어민주당 탈당",
+    "더불어민주당 갤러리",
+    "더불어민주당 당원가입",
+    "더불어민주당 당대표"
+   ],
+   "related_topics": [
+    {
+     "label": "탄핵",
+     "from": "news"
+    },
+    {
+     "label": "대화",
+     "from": "news"
+    },
+    {
+     "label": "조희대",
+     "from": "news"
+    },
+    {
+     "label": "의원",
+     "from": "news"
+    },
+    {
+     "label": "더불어민주당 갤러리",
+     "from": "suggest"
+    },
+    {
+     "label": "더불어민주당 비대위",
+     "from": "suggest"
+    },
+    {
+     "label": "더불어민주당 홈페이지",
+     "from": "suggest"
+    },
+    {
+     "label": "더불어민주당 당대표",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "전남광주 목포 등 서남권 정치권 \"수협중앙회, 목포로 와야\" 촉구",
+     "source": "한국일보",
+     "published_at": "2026-12-25T19:32:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9maGtpQjFrOGs3TnRiN1RSV0tfS3I4dFRsaFFNdmFkam5QdXZwSkN2aUdNUDF0Tlc5NW9aU3ozVWR1YVJSZ1dIT1hEWDBuUUw1ZGgzX3hFVFBzX1NGaldwRkRZRnItcjZScnhhM2hB0gFzQVVfeXFMT0s3RlQ4Z2xucTY5ZkIyeWxhVFE3TTBHc01RdzYxSjdlNTMxc2NwU0gtNzlqVkV1dnlOdzNBcm9QeFczR3BlMEpUTDBlTldmYks0TDNxRjFNbEZwUndxN2MxZEZvazhWcFBoeFg3WXI5THVHOA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "민주당 “연락을 주기로 한 만큼 기다릴 것”…대학생 대화 성사에 기대감",
+     "source": "공감신문",
+     "published_at": "2026-12-25T19:16:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5reHVwT0VTNEhFYTU0Tm81Z3dGY2VkTlYxNkJGU1J1VGNqQjBLY201UDVieUt0S1k4M21MeEUwb1NTbVpHMGROZzJndFJld0NrLXI3ZEoyU1AwLWNTakozV1VpNW5sakVh?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "운동권 선배 vs 대학생…여전히 평행선",
+     "source": "채널A",
+     "published_at": "2026-12-25T19:12:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wRFE1SHFxRzlMZ2VGVTdQanlNd0o0UGhad0JhOGE5M0dnaU9scEFvV3J4cnF0cUVvamJfTURITlBsWHZ6cG04YmFweWNzdEoyMEZNUWFubVlKX0JMVGfSAWNBVV95cUxOV0JrZUhmNllZOXV5Y3NXSnpEVHMzUzFNanRXeFJ0eTM4LS1VRFpsaXl1WGJzSjFtWDFHVGIyMnlGU2pRc1FqXzdkdnZrYmpvRGhBWFBQT2hlT3N3ZFZmX1JUbUk?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“민주당 상처 덜 받는 길은 ‘탄핵 취소’”",
+     "source": "채널A",
+     "published_at": "2026-12-25T19:08:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FS05HNkFaWXo3cXdQTWFPSXJBRENqMmtTcURmMEF2aUxqM21DbGZtMmJfQi1NTkFQX3JJbVpUTGVNdkJjaUtNSDJlTm9HVFQ0b3k4YXB4eklWQ0lJclHSAWNBVV95cUxPR0tSdWVyc3B1NTIwem85SWZhWHFxZlBiem1OUW1GbFZVU2tFR3RxVHF4US1lZVJhd083RWZpU0R2ejFDZzNQUVNuLWkxWmE4ejlncTFRbGVUX0pOX3lxT1RHMjA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김형남 누구? 프로필·나이·학력, 민주당에서 탄핵 철회 가능성까지 꺼낸 이유 : 네이버 블로그",
+     "source": "Howl.link",
+     "published_at": "2026-12-25T19:06:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5sd3JmZENFOU4tYXo1MWlZcTU1djBrTUhBYldCb2tZVi1KMy1XaS1tWkpFdElDSmJJRllJ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-25T18:10:00+09:00"
+  },
+  {
+   "rank": 7,
    "keyword": "제이크 폴",
    "prev_rank": 2,
-   "rank_change": "-",
+   "rank_change": "▼5",
    "traffic": "200+",
-   "heat_score": 74,
-   "news_count": 28,
+   "heat_score": 59,
+   "news_count": 27,
    "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"제이크 폴, 세드릭 둠베에 6라운드 KO패\" — 재경일보 등 28건이 함께 보도됐어요.",
+   "summary": "\"제이크 폴, 세드릭 둠베에 6라운드 KO패\" — 재경일보 등 27건이 함께 보도됐어요.",
    "related_naver": [
     "제이크폴 조슈아",
     "제이크폴 포켓몬 카드",
@@ -150,19 +597,19 @@
    ],
    "related_topics": [
     {
-     "label": "KO패",
-     "from": "news"
-    },
-    {
      "label": "세드릭",
      "from": "news"
     },
     {
-     "label": "유튜버",
+     "label": "KO패",
      "from": "news"
     },
     {
-     "label": "복서",
+     "label": "둠베",
+     "from": "news"
+    },
+    {
+     "label": "유튜버",
      "from": "news"
     },
     {
@@ -222,14 +669,14 @@
    "pub_at": "2026-12-25T17:50:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 8,
    "keyword": "가요대전 라인업",
    "prev_rank": 3,
-   "rank_change": "-",
-   "traffic": "200+",
-   "heat_score": 67,
+   "rank_change": "▼5",
+   "traffic": "500+",
+   "heat_score": 57,
    "news_count": 16,
-   "news_new_1h": 1,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"[포토] 신유·지수·운학, 가요대전 눈부신 라인업\" — 아주경제 등 16건이 함께 보도됐어요.",
    "related_naver": [
@@ -260,6 +707,10 @@
      "from": "news"
     },
     {
+     "label": "가요대전 라인업 2026",
+     "from": "suggest"
+    },
+    {
      "label": "가요대전 라인업 2025",
      "from": "suggest"
     },
@@ -269,10 +720,6 @@
     },
     {
      "label": "가요대전 라인업 순서",
-     "from": "suggest"
-    },
-    {
-     "label": "가요대전 라인업 2026",
      "from": "suggest"
     }
    ],
@@ -316,110 +763,16 @@
    "pub_at": "2026-12-25T17:30:00+09:00"
   },
   {
-   "rank": 4,
-   "keyword": "불",
-   "prev_rank": 4,
-   "rank_change": "-",
-   "traffic": "500+",
-   "heat_score": 80,
-   "news_count": 100,
-   "news_new_1h": 3,
-   "news_provider": "Google News",
-   "summary": "\"성탄절 송파 다세대주택 화재 2시간만 완진…7명 부상(종합)\" — 뉴시스 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "불후의명곡",
-    "불꽃야구",
-    "불 환율",
-    "불가리",
-    "불닭볶음면",
-    "불가리 목걸이",
-    "불 꿈",
-    "불가리 반지"
-   ],
-   "related_topics": [
-    {
-     "label": "송파구",
-     "from": "news"
-    },
-    {
-     "label": "성탄절",
-     "from": "news"
-    },
-    {
-     "label": "장흥",
-     "from": "news"
-    },
-    {
-     "label": "다세대주택서",
-     "from": "news"
-    },
-    {
-     "label": "붉은사막",
-     "from": "suggest"
-    },
-    {
-     "label": "붉은장미",
-     "from": "suggest"
-    },
-    {
-     "label": "붉은 노을",
-     "from": "suggest"
-    },
-    {
-     "label": "불닭볶음면",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "성탄절 송파 다세대주택 화재 2시간만 완진…7명 부상(종합)",
-     "source": "뉴시스",
-     "published_at": "2026-12-25T19:31:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBISkQyUHJUc2d5ZFExR0t6NUFlS0N0aVcxdndMN0pCTFJkcmI1QTExaEpkUnNQSUQ0dlQ0RXZTbW1WaVZTZG1INm9ZcDRJTXpjWUQ3QnVqZ3BjYlVwUzJsSQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "성탄절의 비극…어린 삼 남매 앗아간 불",
-     "source": "채널A",
-     "published_at": "2026-12-25T19:18:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lQkhGc0lyck9tVVpNY2FlWUNxazlXZzRzZ3I0SlhoMGt0MTJHc1lVVjc2NkNVVDFqRFliOTZ4dkpKYTdaUFFQaUJGYVhUZjFxT3ZMbWRQbnRYWHRBLUHSAWNBVV95cUxPYWRTV2c1WmJKbGtLRDRIYk9uQW5iWFpzeWJZMS0zcmp3VTJlU2kxR25qQVd3VkRySUcyaEhMdGxJaXRPeUMyUGZWY0lCYVNVSjczbG9CV3JqMTFHQV9qMDJZbG8?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[속보] 성탄절 어린 삼남매 앗아간 주택 화재…100년 된 목조 구조물 피해 키운 듯",
-     "source": "강원일보",
-     "published_at": "2026-12-25T18:49:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BckFwU18xQXpDSUNoSXRIQU9DR2liRUpaZmhDR2VRdnltMWM4eUl2Y2lCTkowYlRuMDhxa3AzbUFsUTVqVERWeHJtemdoYzFYcVBiRXNzdnJfMDQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "송파구 빌라 화재 불길 잡아… 7명 부상(종합)",
-     "source": "Chosunbiz",
-     "published_at": "2026-12-25T18:39:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM2hDcnprSmlCNG1pbVlxcVZUYS1VN0RJeGdYSFR5aXRyODlJWjQ3MWVxRDRaRHNPY3RKVmFaRkJ3WjRtRzlCdU9qM2EzQktDQUJaZXVFZTVyQ004UlJEWk56ZlN0R3BuM0c5MHJDT0gtdElpVHE0dWJoUElsZUplanQ3bm1yZXZwMGc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[속보]서울 송파구 화재 진화 완료…7명 경상",
-     "source": "경향신문",
-     "published_at": "2026-12-25T18:36:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXSkw5dVdxTFQ0dzI1M1NLemo2RjhQYVNZWmdoWkJORkpOTFhoOG5zcnNmOU9yQmZKNVJMTEdRLXFIWl9qODdDYXREbjFnc1AxZG03YWFITm1IQdIBX0FVX3lxTFB2VnZaWUdWZHNDSUM2RmF6UGUwdnRaeHNoNG9saDVQTHVpcXU0aXRIcTFsMWlReFNCeE9jU3lpcG95SVJjdXMwNnVKMXF2UFBKSTVFMU92WVNGZFBMWEpr?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-25T17:30:00+09:00"
-  },
-  {
-   "rank": 5,
+   "rank": 9,
    "keyword": "sbs",
    "prev_rank": 5,
-   "rank_change": "-",
+   "rank_change": "▼4",
    "traffic": "500+",
-   "heat_score": 77,
+   "heat_score": 65,
    "news_count": 100,
    "news_new_1h": 6,
    "news_provider": "Google News",
-   "summary": "\"중국 관영매체, 미국 반도체법에 \"중국 기술혁신의 디딤돌 될 것\"\" — SBS 뉴스 등 100건이 함께 보도됐어요.",
+   "summary": "\"교황, 성탄 미사서 AI 위험성 또 경고…전쟁도 비판\" — news.sbs.co.kr 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "sbs 가요대전",
     "sbs 편성표",
@@ -443,7 +796,7 @@
      "from": "news"
     },
     {
-     "label": "앵커",
+     "label": "30th",
      "from": "news"
     },
     {
@@ -465,6 +818,20 @@
    ],
    "articles": [
     {
+     "title": "교황, 성탄 미사서 AI 위험성 또 경고…전쟁도 비판",
+     "source": "news.sbs.co.kr",
+     "published_at": "2026-12-25T19:46:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeFdvdzMzalVLdlUyV0VtSEZKOHp1VkxfZXNZckp5M19mMkNaNnVPaUVrM19Eei1nWHZfVFpWdTZtQ2xfSkpsYjQ3eVdPZWdvVUNmLXFPdVM3c2NqaWNwVFNUOVRmaThzcHFIaHF6dFVHZmFid0trMlcxbVZOdzBuNzJ0RHA3QQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "송파구 빌라 화재로 7명 부상…이재민 숙소 마련",
+     "source": "SBS 뉴스",
+     "published_at": "2026-12-25T19:43:17+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HT1ZvMjMzQllWREdUNHhBRlNkWWRxQkNibU9ic2hiaWNyOXU5LWxiLXAwRV9qYjZBdG9pZ2ZfcS1Mb1FiOE1fNVYzQTBVdUllbk9LWU5hZnJPbVNpLXVhcTVKYmZNYVpMenc?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "중국 관영매체, 미국 반도체법에 \"중국 기술혁신의 디딤돌 될 것\"",
      "source": "SBS 뉴스",
      "published_at": "2026-12-25T19:24:01+09:00",
@@ -484,31 +851,17 @@
      "published_at": "2026-12-25T19:17:39+09:00",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NQlptczJZc25yZ1JLT2FCLWNiaC1Rd1laZHp5UElLcWFod3BlZVBkekJ3enQ3eUM1T2dOQUVHU0ZDTV9rMTFKVnN6R3NrVGdtT2tQcGN5Z2ZSdFV5Sjk0ZEpmYXUyeWZyODVLcnhYaFB6ckg0eEE?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "[레드카펫 현장포토] 에이투오 라이트 (A2O LITE) : PHOTO",
-     "source": "programs.sbs.co.kr",
-     "published_at": "2026-12-25T19:17:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZVRhdWczSUVMNEJUYkg4cVhxUUdUYk4td0JXYUdyQU5ZWDdHRkJ3a0wzNWh5TzYxcy1wT2t3d0w1UGhaaTcyWGh1TGpNQWhTX0VMeUxocFNsUEF5bXdncjA0Qmc0SGxJeHM4NkJwS1dkaFR2RUZsM1RGczJRRUlXRzVVa1c5TUMxZUVqR1BR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[포토] 샤이니, 2026 SBS 가요대전 레드카펫 참석",
-     "source": "아주경제",
-     "published_at": "2026-12-25T18:52:09+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wUnlVaG5tbG1yNkhocEk0T1lpM2ZyR0hYMzdBUkJvVUlYTVAtZDc5ZjdiSEI4bzM3MUh1Y1FSc3JSVmdqblZoN2xSZFk0VlIwUVRjekVGZFJXQQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-25T17:20:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 10,
    "keyword": "넷플릭스",
    "prev_rank": 6,
-   "rank_change": "-",
+   "rank_change": "▼4",
    "traffic": "5000+",
-   "heat_score": 84,
+   "heat_score": 72,
    "news_count": 88,
    "news_new_1h": 2,
    "news_provider": "Google News",
@@ -553,7 +906,7 @@
      "from": "suggest"
     },
     {
-     "label": "넷플릭스 연령인증",
+     "label": "넷플릭스 추천",
      "from": "suggest"
     }
    ],
@@ -595,369 +948,6 @@
     }
    ],
    "pub_at": "2026-12-25T17:00:00+09:00"
-  },
-  {
-   "rank": 7,
-   "keyword": "달",
-   "prev_rank": 7,
-   "rank_change": "-",
-   "traffic": "100+",
-   "heat_score": 64,
-   "news_count": 100,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"태안 '해광호' 실종 선원 시신, 한 달 만에 신안서 발견\" — YTN 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "달력",
-    "달러",
-    "달러 환율",
-    "달 모양",
-    "음력달력",
-    "월달 영어로",
-    "12월 달력",
-    "달바"
-   ],
-   "related_topics": [
-    {
-     "label": "다음",
-     "from": "news"
-    },
-    {
-     "label": "연속",
-     "from": "news"
-    },
-    {
-     "label": "내년",
-     "from": "news"
-    },
-    {
-     "label": "발견",
-     "from": "news"
-    },
-    {
-     "label": "달러 환율",
-     "from": "suggest"
-    },
-    {
-     "label": "달러 원 환율",
-     "from": "suggest"
-    },
-    {
-     "label": "달러",
-     "from": "suggest"
-    },
-    {
-     "label": "달성군",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "태안 '해광호' 실종 선원 시신, 한 달 만에 신안서 발견",
-     "source": "YTN",
-     "published_at": "2026-12-25T18:53:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJcU1vc014QTBPUVl2WThUbTdkWmVCWGoxeXpUdkRLazhCSFpwUnVIblhsbkI1cmdMaVF0M24tZmhLM2R6bjBIeFhjUHA4em9zMDU1T0NBMzNPam44RldxUTJEZFZuWU94VUhLOGNqTQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "\"접속 불가\" 연세대, 두 달 만에 또 해킹…경찰, 랜섬웨어 추정",
-     "source": "이데일리",
-     "published_at": "2026-12-25T17:20:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTjhrMDA4eV9kdHdPQnpwX3lobExNckR4eUVCUWlVYUstZUFrY0Z2T3ZzWmhmLU9FMzBfOVplaEprOGxjTXo5b2Y3d1lOYlpMVG9rTWpLbU8td1pidDdNZWhUcFBQU1JUeEZxVjM1TGtVeGRwVkEtaGFGWWxDNXQ3YQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[태어난 달(月)로 보는] 2026.12.26 오늘의 운세 · 내일의 운세",
-     "source": "뉴스티앤티",
-     "published_at": "2026-12-25T17:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5INmx5RXYwYkkwTlRPNVZoRHJ2SkQyQ0NuSmtZWGRteVJ4R2g4aEFuZGlyR2QtREd1U0xyYUhXSzB6RVd0bmVkTm9vd0doR3hIWUZ3SzhycDg0NExOS1NSRTNHV1ViTVowbVE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "케이에스넷, 카드번호·유효기간 3,066건 유출···한 달 만에 발견",
-     "source": "내외경제TV",
-     "published_at": "2026-12-25T16:58:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBMEVaZVBQRENRMnB4cnVqdGZTN0RRdFBaUEtPRW5RZUIwMDZndFV3QTJQU2hIMGJwSWNMSjljMnhsZTBNamNzaEY0TGVtT21RRXE0Mkc1cmlXTkkwRjIzMDE0dFpLcGhhZFFv?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "EU, 다음 달 20일부터 사이버 보안 강화한 MR 발효",
-     "source": "투데이에너지",
-     "published_at": "2026-12-25T16:30:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VbF9LS21xbk9acWhqcXlmXzhBMU81MHYwbURDZnRjNUJCXy13TndVbm9hUmpDQzYxLXBkaEl5WXVfUWZ6S0VFNF95bUNXWVE5RS1sR2ZRdlJHaUh4UVd1Vi1HeUpoVjFBWm1xOQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-25T16:50:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "닛케이 평균주가",
-   "prev_rank": 8,
-   "rank_change": "-",
-   "traffic": "100+",
-   "heat_score": 53,
-   "news_count": 32,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"日증시, AI·반도체주 약세에 하락 마감…닛케이지수 0.61%↓\" — 뉴시스 등 32건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "증시",
-     "from": "news"
-    },
-    {
-     "label": "마감",
-     "from": "news"
-    },
-    {
-     "label": "일본",
-     "from": "news"
-    },
-    {
-     "label": "하락",
-     "from": "news"
-    },
-    {
-     "label": "닛케이 평균주가 비교",
-     "from": "suggest"
-    },
-    {
-     "label": "닛케이 평균주가가 장중 사상 처음으로 6만6000엔대에 진입했습니다",
-     "from": "suggest"
-    },
-    {
-     "label": "닛케이 평균주가 계산",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "日증시, AI·반도체주 약세에 하락 마감…닛케이지수 0.61%↓",
-     "source": "뉴시스",
-     "published_at": "2026-12-25T16:29:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50Yk5aajZ0Uzdva1FqWGlkTXhJSlBBcDVibFZucFUtN0MyZnp6eWtoNEk3eXRWRnVzakNCUVJXVXN5ck5xT3VyenZtYkdwMFZTamZjdGs4R2p5c2phblAwY9IBeEFVX3lxTE9YcGtWdDlxakhNaUNMaUxOc0RiRE9wakN4Um1WU0FQREZudHlDbDZqRnBlUkJiQ2dVdHZvN0Iza0x5aGIwcURWcDQyeWVkTDMydUw1RTh5UW05ZEhFZDdFS1o3UEdfcERwb2xadnA5NVdycnBsQ0l3Vg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "日증시, 트럼프 칩통제법 서명 주목하며 하락 출발…닛케이지수 0.20%↓",
-     "source": "뉴시스",
-     "published_at": "2026-12-25T10:35:15+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WOGR5M29RX0pvRTd2SkM2bWYxQ2RCdUkzTE9CN1puVzVSZk9QQ1Bzd1k2TTRYcURJNzJKRDFDdHZ2LXFhUGhCV203cHhiZnJGcmdadmdxNlRreER0Wk95UtIBeEFVX3lxTFBla2RScTdiTkpjRWtjU21DY2JzcE0zZEpFOW5RNUx6RFdWV0ZfSGhZWmdMNlZHc3VyZjVqZjFhSnZTWXk4c0t4cHF5TlpXNkdLZ3ZFVi13ZFVIczZQdHlPQlM1bllFcXZDUlVRS0F6Yml0Mi1mNHZuag?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[일본 증시] 다이요유덴 반등, 1.44% 오른 7607엔에 장 마감",
-     "source": "재경일보",
-     "published_at": "2026-12-24T21:26:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aWVlRRDdBZm9KMzB5aGhKZFlfNDNkRHRJTHFFU053dUdHOGRXRy1ReGc0VUhXMFBWVndGQWFJVmVfNm4tYmxLY2dWNA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[일본 증시] 노무라종합연구소, 1.45% 오른 7412엔에 마감",
-     "source": "재경일보",
-     "published_at": "2026-12-24T21:20:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBKbV9XU3Frd3lRT0JZei0xeDk0SVJwVEtuZS1qd3V0Z3JPcW0zSnlfRlhhbFRKbkZXSnZISmxNUms2VDJhdEo2WldVUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[일본 증시] 에바라 1.60% 반등한 3743엔 마감…닛케이도 상승세",
-     "source": "재경일보",
-     "published_at": "2026-12-24T20:39:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE15aDVFaktlR1A4aGl3VTF1cVNYSVdVU1RBeW5MaHpKVVQ0eUZyWFZwajg0ek5KZFNwU2h4XzNKazUybmhsdlM1VWw5bw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-25T16:30:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "관세청",
-   "prev_rank": 9,
-   "rank_change": "-",
-   "traffic": "100+",
-   "heat_score": 57,
-   "news_count": 91,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"관세청도 뚫렸다…정부기관 개인정보 보호망 비상\" — 법치뉴스 등 91건이 함께 보도됐어요.",
-   "related_naver": [
-    "관세청 통관번호",
-    "관세청 유니패스",
-    "관세청 통관조회",
-    "관세청 홈페이지",
-    "관세청 전자상거래",
-    "관세청 공무원",
-    "관세청 채용",
-    "관세청장"
-   ],
-   "related_topics": [
-    {
-     "label": "세관신고",
-     "from": "news"
-    },
-    {
-     "label": "유출",
-     "from": "news"
-    },
-    {
-     "label": "추정",
-     "from": "news"
-    },
-    {
-     "label": "86만명",
-     "from": "news"
-    },
-    {
-     "label": "관세청 유니패스",
-     "from": "suggest"
-    },
-    {
-     "label": "관세청 해킹",
-     "from": "suggest"
-    },
-    {
-     "label": "관세청 ecos",
-     "from": "suggest"
-    },
-    {
-     "label": "관세청유니패스 카톡",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "관세청도 뚫렸다…정부기관 개인정보 보호망 비상",
-     "source": "법치뉴스",
-     "published_at": "2026-12-25T18:25:40+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0WmQ0UVM3V2R5YWR6RVZsV0NqelhFa0VYVzk4VjhJTTUzX2pYOFNNMllHY1FPQkNFQjE0NjFvbFNyaUc5M0FuTm1VNGdBd01VNU5sVGh0c0Z1M3NFcXV5NndlMTPSAWhBVV95cUxQMFg2S1ZfcjlLTnJCTVE5OWtuZ3lMZHJ4ejVnUTF2OGdfRmNXeFB0QXVNMFhGd3VNbDlKNjVJUGUxS3h0ZVBBM1F6T2xjVjBxR3k0RzhYMmFtN1h4c2U4QW5YY096dndXcw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "관세청마저 뚫렸다…여행자 86만명 개인정보 유출 추정",
-     "source": "https://www.ppss.kr/",
-     "published_at": "2026-12-25T18:18:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yVkhGV3JxcC1MT3F5Y1JNcUFXY2w2SEVFUjRpZGl1TkMwbENGXzJWR1lCbzJsNkN3LUJTMWR4ckhYLURZam9EZTRaczBfYzZjNndJVnV2OUdpblJSWUR1WktiXzk?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "관세청, 세관신고 웹 뚫렸다…86만 명 이름·생년월일 유출 추정",
-     "source": "내외경제TV",
-     "published_at": "2026-12-25T18:18:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14Zmo2eTdHM25DekVpMU5RSWxJWDlEeS1JN0FrLW04SlFvWmYwUjN5NllJVUxvZ3dzRXBRc0E4anJ0ZjgtRGhjWVViYTZOdHRzLV90dWh0bnlXOGh2Q1ZVcy1sM0tKZ0tSU3hj?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "관세청에 세관신고한 86만명 개인 정부 유출...세관신고 웹사이트 해킹",
-     "source": "BBS불교방송",
-     "published_at": "2026-12-25T17:56:34+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sckU1VkUxRWh2dUxNUlZSQWxKNmtUemJnMWEzOWE4cmlrbHpnNktQS3JQeXVONXNHbnF6aFI0YnlfalNUdWhPaTdjektYRE1USl84VWlGNzdXTnhWaENKenAxeE5PZjV4b3Uw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "관세청 여행자 휴대품 세관 신고 웹 해킹…약 86만 명 정보 유출",
-     "source": "한국사회복지저널",
-     "published_at": "2026-12-25T17:49:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tdXJleWZWdS1qaTVSTjRzUTdNSzMzaE95a0RDTzRIZl9yZWV1VEREeWtsYk5iZXpvWWVfT250aTY5aHlCMzd0MzFnQzM0cm5NSW1hdmU5eDRFbTdQTEJta1pNbU5fSE1WUGJj?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-25T16:20:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "세종역",
-   "prev_rank": 10,
-   "rank_change": "-",
-   "traffic": "500+",
-   "heat_score": 56,
-   "news_count": 40,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"충북도의회 “국토부, KTX세종역 불가 원칙 밝혀야”\" — KBS 뉴스 등 40건이 함께 보도됐어요.",
-   "related_naver": [
-    "ktx 세종역",
-    "세종여고",
-    "세종여고 급식",
-    "세종 여권사진",
-    "ktx 세종역 위치",
-    "세종 여권 발급",
-    "세종역 위치",
-    "세종 여권 발급 장소"
-   ],
-   "related_topics": [
-    {
-     "label": "KTX",
-     "from": "news"
-    },
-    {
-     "label": "세종연결선",
-     "from": "news"
-    },
-    {
-     "label": "오송역",
-     "from": "news"
-    },
-    {
-     "label": "충북도의회",
-     "from": "news"
-    },
-    {
-     "label": "세종여고",
-     "from": "suggest"
-    },
-    {
-     "label": "세종역 ktx",
-     "from": "suggest"
-    },
-    {
-     "label": "세종여고 급식",
-     "from": "suggest"
-    },
-    {
-     "label": "세종역 신설",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "충북도의회 “국토부, KTX세종역 불가 원칙 밝혀야”",
-     "source": "KBS 뉴스",
-     "published_at": "2026-12-24T10:56:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aMElib0ZLbTZEVWtGNU9yWUFXTUxWLThteS1BVkxETkJYR2JrUnB6cHB0X09weENNWm5xMFZvQXYxWDlocnRDSnRRTW5zNU13YlJnVkMwV3Q1cUNGLWJKUmlFUXptS0s2ZFFV?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "충북도의회 “KTX 세종역 신설 불가 원칙 밝히고, 오송역 행정수도 관문 지위 천명해야”",
-     "source": "충북뉴스",
-     "published_at": "2026-12-24T10:03:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDU1lYYnNlT3FIZHJIMUNtQ0U2RHVwMWsyQ19ORWtmTUozVmJFTndyWXZUVnZhOUUyZktKUEpHT09RckIxUFdWUUZOWnBCVDBZeV9oZk1VdUl1aFFvQ2Z4Zmt3bDZQQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "충북도의회 '국토부, 행정수도 관문은 오송역 천명하라'",
-     "source": "충청미디어",
-     "published_at": "2026-12-24T08:52:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xRW50ZnU1ZmtWaEg0TnBpdVpOTDJkekc2Sk9aUEdBblZZYVlzenlmaUFxSFdyV05WRlpvc2VXb0FtTU1icmU4Vm5pRUFwQWUzU0NCTmZfYTR5YnRSb0RmVE1OcEJad9IBakFVX3lxTFB3aHJIc3huaHN6eHRBTUxTckMyY2g5YUJrY1FWSmJoUUZlSDBpWXpYVzJ5ZFhyeHJ1Z01TYlhuSFBMdUVIYnI2U0N1NWFJdTlhR2x1djJjS1VJU19HZ3pQaTN0WS02RmFrOHc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“행정수도 관문은 오송역… 충북도의회, KTX 세종역 신설 불가 천명 촉구”",
-     "source": "타임뉴스",
-     "published_at": "2026-12-24T08:05:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jc2o2SWI2c09FRC1rV2pPVHJsdHJYT1ZveDlzWUFMUW9Jd081ZGhwZHRNeEhmNWxoMmxLdlJoQkcxLVV2b0RlQ04xQVlQaWRvZ3k4Vg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "도의회 “국토부, 행정수도 관문이 오송역임을 천명하라”",
-     "source": "세계타임즈",
-     "published_at": "2026-12-23T20:15:20+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4UEtkQjBjSUJOaUQ2NnVBMFhJOVcwTzI5VXVIRV9ZYUlQd1ExWF9QNE9DR3BzaW5sR0NndXpmV3MwMHVJSjYzbFdyUjBMaVl5MEJB0gFTQVVfeXFMUHhQS2RCMGNJQk5pRDY2dUEwWEk5VzBPMjlVdUhFX1lhSVB3UTFYX1A0T0NHcHNpbmxHQ2d1emZXczAwdUlKNjNsV3JSMExpWXkwQkE?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-25T15:40:00+09:00"
   }
  ],
  "daily": [
@@ -971,20 +961,12 @@
    "total_heat": 818.0,
    "news_count": 40,
    "traffic": "500+",
-   "summary": "\"충북도의회 “국토부, KTX세종역 불가 원칙 밝혀야”\" — KBS 뉴스 등 40건이 함께 보도됐어요.",
-   "related_naver": [
-    "ktx 세종역",
-    "세종여고",
-    "세종여고 급식"
-   ],
-   "related_topics": [
-    "KTX",
-    "세종연결선",
-    "오송역"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2026-12-25T16:55:22+09:00",
    "last_seen": "2026-12-25T19:40:22+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
    "rank": 2,
@@ -1057,11 +1039,11 @@
   {
    "rank": 6,
    "keyword": "넷플릭스",
-   "heat_score": 75,
+   "heat_score": 83,
    "peak_heat": 90,
-   "appearances": 7,
+   "appearances": 8,
    "best_rank": 1,
-   "total_heat": 611.0,
+   "total_heat": 683.0,
    "news_count": 88,
    "traffic": "5000+",
    "summary": "\"'사랑하라, 거짓된 천사들이여' 넷플릭스서 내년 4월 방영\" — Korearetro 등 88건이 함께 보도됐어요.",
@@ -1076,7 +1058,7 @@
     "크로스2"
    ],
    "first_seen": "2026-12-25T18:10:36+09:00",
-   "last_seen": "2026-12-25T19:40:22+09:00",
+   "last_seen": "2026-12-25T19:55:22+09:00",
    "in_realtime": true
   },
   {
@@ -1106,20 +1088,12 @@
    "total_heat": 596.0,
    "news_count": 91,
    "traffic": "100+",
-   "summary": "\"관세청도 뚫렸다…정부기관 개인정보 보호망 비상\" — 법치뉴스 등 91건이 함께 보도됐어요.",
-   "related_naver": [
-    "관세청 통관번호",
-    "관세청 유니패스",
-    "관세청 통관조회"
-   ],
-   "related_topics": [
-    "세관신고",
-    "유출",
-    "추정"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2026-12-25T17:40:23+09:00",
    "last_seen": "2026-12-25T19:40:22+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
    "rank": 9,
