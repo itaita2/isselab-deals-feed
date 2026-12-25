@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-25",
- "updated_at": "2026-12-25T16:10:32+09:00",
- "updated_at_unix": 1798182632,
+ "updated_at": "2026-12-25T16:25:22+09:00",
+ "updated_at_unix": 1798183522,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 8,
+   "ok": 9,
    "total": 10
   },
   "google_suggest": {
@@ -22,37 +22,229 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": 503
-  },
-  "bing_news_rss": {
    "ok": 10,
-   "total": 117,
+   "total": 673,
    "http": 200
   },
-  "news_provider_last": "bing_news",
-  "news_provider": "Bing News",
-  "fetched_at": "2026-12-25T16:10:32+09:00"
+  "bing_news_rss": {
+   "ok": 0,
+   "total": 0,
+   "http": null
+  },
+  "news_provider_last": "google_news",
+  "news_provider": "Google News",
+  "fetched_at": "2026-12-25T16:25:22+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "xrp 레저",
+   "keyword": "외야수",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "500+",
-   "heat_score": 93,
-   "news_count": 12,
+   "traffic": "5000+",
+   "heat_score": 100,
+   "news_count": 94,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"외야수 권희동 FA 시장 미계약…두 번째 신청\" — 재경일보 등 94건이 함께 보도됐어요.",
+   "related_naver": [
+    "외야수 뜻",
+    "두산 외야수",
+    "키움 외야수",
+    "기아 외야수",
+    "한화 외야수",
+    "롯데 외야수",
+    "kt 외야수",
+    "엘지 외야수"
+   ],
+   "related_topics": [
+    {
+     "label": "FA",
+     "from": "news"
+    },
+    {
+     "label": "계약",
+     "from": "news"
+    },
+    {
+     "label": "영입",
+     "from": "news"
+    },
+    {
+     "label": "키움",
+     "from": "news"
+    },
+    {
+     "label": "외야수 글러브",
+     "from": "suggest"
+    },
+    {
+     "label": "외야수 골든글러브",
+     "from": "suggest"
+    },
+    {
+     "label": "외야수 뜻",
+     "from": "suggest"
+    },
+    {
+     "label": "외야수 골글",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "외야수 권희동 FA 시장 미계약…두 번째 신청",
+     "source": "재경일보",
+     "published_at": "2026-12-25T16:21:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TeGVXSU1jTzNLLUtXZHFLREYyUFZockk2aVhyUFI0OGVsUUlKUGZjOUJGOXh0ZXQybGRaSUlPeXJoMEd1VUhDeEhiVQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "첫 FA 때는 미아 신세였는데…36세 외야수, 2번째 FA도 쉽지 않네, 팀 후배는 310억 초대박",
+     "source": "조선일보",
+     "published_at": "2026-12-25T12:41:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUXEybm9qNlV5eVlKZUNKWHlkR0dQNk5Uckl6bmJNZ1c2YVR6ektLd1NtaFBvaFRma24zWkFfQzF3Y3ZtVmJtTnJUTjY2NDBaRzJJenlHRW5POGZYRFB1cHBWMEMzV2NJRFRNbkZnUTI2N0J4MmxYVWRTWC1BWFRob3Q2NA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[오피셜] KBO 대신 빅리그 전격 도전!…'NL 신인왕 투표 3위 출신' 외야수, 세인트루이스 유니폼 입는다",
+     "source": "www.xportsnews.com",
+     "published_at": "2026-12-25T12:04:35+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12UTBYLTdrV3hvanpMNm10RDdGeWpwX1BGTUpCZkN2ZU5DamczTWZMb2xacDJ0UFV4V1VPRWRQdzFWMC1pRm9pRXNmZTBlNExnVjNMcQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "한화의 '외인 중견수 사랑', 내년에도 계속 된다",
+     "source": "오마이스타",
+     "published_at": "2026-12-25T11:44:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FRlk5c09kVWdhLXZWWTJCeE9tNm51c0pBRUpiTFZYTWh3VDk0N2hNb1Y0OVFneVdfYnd4ZFI0cTlMTWlfd01ONmM2RUxBR0FrM3pVYmdsNGMzbEd3WDJIc0JrQlZPWGRpaDA1MlN1SkhzZHpMRWtvdVpVUGFIQdIBdEFVX3lxTE93WWtMSWZFWlJmbGZTZUhidGpKcHBtdXlQS0stYUJIZWR4Z2ZPUzJJTElJRG1xTVN1a3piNGFKR2d6LTBRMmU2VldEQUhaRkNBb1FmenFyYXZCUUhUNHVHUXhmUzZ3T3VXMTMxZkFNQVFkRTlw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "홍창기 데려간 KIA는 A+, 떠나보낸 LG는 C…10구단 겨울 중간 성적표",
+     "source": "이데일리",
+     "published_at": "2026-12-25T11:25:57+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbzlDT3dHNHpsdERtbVRsWmY0cGNOaXQ3U01PdDhldF9ibG1xVG9weVdXYlNqUFdoZ3NidV95Z1BjQkd5eU1BTHl5MmM3cjdrRTJyMTY1dXhlRVFSbWZGVHp0dVcyQ2VGbk1IUTBiNnp2bzdvTXI5LU1uaVRnZjB4RQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-25T15:10:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "당구",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "1000+",
+   "heat_score": 81,
+   "news_count": 26,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"서틱 검증 결과 리플·재단·검증인은 XRP를 못 얼리고, 토큰 발행자는 동결…\" — 위키트리 등 12건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"“포켓볼에도 10대 기대주 등장” 당구 입문 1년6개월만에 전국대회 고등부 2…\" — mkbn.mk.co.kr 등 26건이 함께 보도됐어요.",
+   "related_naver": [
+    "당구장",
+    "당구 큐대",
+    "당구 정수빈",
+    "당구 장가연",
+    "당구 세계랭킹",
+    "당구 4구",
+    "당귀",
+    "당구선수 장가연"
+   ],
+   "related_topics": [
+    {
+     "label": "우승",
+     "from": "news"
+    },
+    {
+     "label": "드림투어",
+     "from": "news"
+    },
+    {
+     "label": "박광열",
+     "from": "news"
+    },
+    {
+     "label": "청풍호배",
+     "from": "news"
+    },
+    {
+     "label": "당구장",
+     "from": "suggest"
+    },
+    {
+     "label": "당구장 표시",
+     "from": "suggest"
+    },
+    {
+     "label": "당구 정수빈",
+     "from": "suggest"
+    },
+    {
+     "label": "당구 영어로",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "“포켓볼에도 10대 기대주 등장” 당구 입문 1년6개월만에 전국대회 고등부 2관왕 곽준경",
+     "source": "mkbn.mk.co.kr",
+     "published_at": "2026-12-25T12:33:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWSXlncnNiRzlaNkxOZUIweldwSm9SbTVVdEZoLVZRZnA5Nml4WVlUT0dSbFBRZkFGdFd5NU9YejdEajdfczZFQmFYd1owZnE4QXlUeg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "조명우, 허정한에 막판 뒤집기 랭킹1위로 올해 마감…女3쿠션 박세정 1위 지켜",
+     "source": "mkbn.mk.co.kr",
+     "published_at": "2026-12-24T11:20:13+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96b3A2VnVuMFhmRnZTUDFYS01jNzJ1eXotWHZYdWpWbmVvWEFTWE0zbk1HVEhtbUF3TDU5SDFnOHB1TmhqRk52R3A0WndwdEdaSUtlcA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "25화 당구를 통한 새로운 시각의 지적 즐거움",
+     "source": "브런치",
+     "published_at": "2026-12-24T10:14:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5remJoSjlNVGN2V2hiTWdHX1dWVDFGZFVuVE4ySFM3Vjd1U2NrY0duYWFZdGFHc2xwaXNTZ2VORzRaTTFzTkxZamh5TQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "3쿠션 ’16살 돌풍’ 김현우…“재밌게 오래 칠래요“",
+     "source": "연합뉴스TV",
+     "published_at": "2026-12-23T23:37:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JQndBNUFJc3U3dDR1czVJdFpicS1rc3g3ZERSZE52TzlXWHBFSTJwUldWVWQ2akRZa1BKY3p0cV92Rzg2QXFwNnhOeTQ3cHhVeDJpNk50R0FRSnd6UVdyWjlGVWZ4RmM?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "미모의 당구 스타 전애린, 3년 부진 딛고 부활",
+     "source": "파이트타임즈",
+     "published_at": "2026-12-23T20:21:37+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRTUwzbXNiMExpaGlIV0gzVmNIYXZCLVJFbjROUWRKVkM5N19FeFBrSHl2Wkp1dGVtTmIwTi01TmVFMExEVWcxM1lrRUFVWi05c2pzMHdMUV90OF95dFBsNUdaVWcxZw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-25T15:10:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "xrp 레저",
+   "prev_rank": 1,
+   "rank_change": "▼2",
+   "traffic": "1000+",
+   "heat_score": 80,
+   "news_count": 35,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"이더리움 스테이블코인 38조 빠졌는데…RLUSD는 2.3배\" — 코인리더스 등 35건이 함께 보도됐어요.",
    "related_naver": [
     "xrp 레저 뜻",
     "xrp레저",
     "XRP레저리플가격"
    ],
    "related_topics": [
+    {
+     "label": "리플",
+     "from": "news"
+    },
     {
      "label": "전환",
      "from": "news"
@@ -62,11 +254,7 @@
      "from": "news"
     },
     {
-     "label": "양자내성",
-     "from": "news"
-    },
-    {
-     "label": "리플",
+     "label": "1년",
      "from": "news"
     },
     {
@@ -82,60 +270,60 @@
      "from": "suggest"
     },
     {
-     "label": "xrp 레저 보안 취약점",
+     "label": "xrp 레저 xrp 차이",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "서틱 검증 결과 리플·재단·검증인은 XRP를 못 얼리고, 토큰 발행자는 동결 가능",
-     "source": "위키트리",
-     "published_at": "2026-12-25T04:02:00+09:00",
-     "url": "https://www.wikitree.co.kr/articles/1186285",
-     "provider": "bing_news"
+     "title": "이더리움 스테이블코인 38조 빠졌는데…RLUSD는 2.3배",
+     "source": "코인리더스",
+     "published_at": "2026-12-25T10:18:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE10YThQb25IUGFySnpMVVVxa2gtMWJaWVdMY3ZQSXNtM19NdENBM3VhaWFtTFNVZkN5MDE0Nnl5Wm90ZkRtdklRMXNn?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "XRP레저, 양자내성 전환 1년 앞당겨…내년 도입 추진(종합)",
-     "source": "블록미디어",
-     "published_at": "2026-12-24T23:55:00+09:00",
-     "url": "https://www.blockmedia.co.kr/archives/1183519",
-     "provider": "bing_news"
+     "title": "리플 RLUSD, 1년 예외 받을까…발행 ‘2배’ 상한",
+     "source": "코인리더스",
+     "published_at": "2026-12-25T08:46:53+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0zdXFDTHcydHl6S1RFaXJTUHE0aWhUQTZBaThtOUhLbFNCd1hZQjNGWTZzOEEtZWVqR1ZlNE1CTjlacllOYXp3Ym5R?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "XRP 레저, 2027년 양자 내성 전환 목표…이더리움과 나란히",
      "source": "Cryptopolitan",
-     "published_at": "2026-12-24T15:20:00+09:00",
-     "url": "https://www.cryptopolitan.com/ko/xrp-ledger-ethereum-quantum-switch-2027/",
-     "provider": "bing_news"
+     "published_at": "2026-12-25T06:30:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54STlYWTNGUjBudmJsbEItcU5Nb1pIanpubk10ZUhpTjNJenA2VXFHanFDTmNjYk5xTy1jdEZuYWVJX19Jb0pUaWZSaEg4bkY0clFPZ2tjQWlrcTBGOTR0TWVodWotSkVWQnFGWkZwZHRVU2dFQnpXTkRMRF9Qdw?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "XRP 레저, 양자내성 전환 앞당긴다…2027년 3월까지 검증자 투표",
-     "source": "디지털투데이",
-     "published_at": "2026-12-24T13:30:00+09:00",
-     "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725166",
-     "provider": "bing_news"
+     "title": "XRP레저, 양자내성 전환 1년 앞당겨…내년 도입 추진(종합)",
+     "source": "블록미디어",
+     "published_at": "2026-12-25T04:10:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ha1hTcm1NM3poTTRpOFhzczJjZWRzVVRuY1RsUk1meTR1b2ZOS0NPWkJ3a1ROTEx6YlZGc2VyNGZ4TlJmQjhIOUViaHJ0SkZQdjVycUMxVDc?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "리플·XRP 레저 재단, 양자컴퓨팅 대비 보안 전환 앞당긴다",
-     "source": "토큰포스트",
-     "published_at": "2026-12-24T12:29:00+09:00",
-     "url": "https://www.tokenpost.kr/news/blockchain/459940",
-     "provider": "bing_news"
+     "title": "서틱 검증 결과 리플·재단·검증인은 XRP를 못 얼리고, 토큰 발행자는 동결 가능",
+     "source": "위키트리",
+     "published_at": "2026-12-25T03:02:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YcGUxaS1SN3hhMnlrbWhSbzh4cGF4LV9XSXpnZ3FqSDVTd1BpNlNkLU5PYVk2T0ZDbEdmM3pHM0pCb2NFbmRPdGlJam5SOXB3UGpfeFJ3?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-25T15:00:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 4,
    "keyword": "진중권",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "▼2",
    "traffic": "500+",
-   "heat_score": 90,
-   "news_count": 12,
+   "heat_score": 78,
+   "news_count": 71,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"아이유에 몰려가 난리치는 인간들, 민주당과 똑같은 인민재판 마인드 진중권 일침\" — 매일신문 on MSN 등 12건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"“대학생 시위에 배후? 너희들이 전두환이다” [진중권의 시선]\" — 시사저널 등 71건이 함께 보도됐어요.",
    "related_naver": [
     "진중권 교수",
     "진중권 정치성향",
@@ -148,7 +336,11 @@
    ],
    "related_topics": [
     {
-     "label": "적당히들",
+     "label": "진보",
+     "from": "news"
+    },
+    {
+     "label": "강남",
      "from": "news"
     },
     {
@@ -156,11 +348,7 @@
      "from": "news"
     },
     {
-     "label": "인민재판",
-     "from": "news"
-    },
-    {
-     "label": "해라",
+     "label": "침묵",
      "from": "news"
     },
     {
@@ -182,54 +370,148 @@
    ],
    "articles": [
     {
-     "title": "아이유에 몰려가 난리치는 인간들, 민주당과 똑같은 인민재판 마인드 진중권 일침",
-     "source": "매일신문 on MSN",
-     "published_at": "2026-12-25T01:52:05+09:00",
-     "url": "https://www.msn.com/ko-kr/news/other/%EC%95%84%EC%9D%B4%EC%9C%A0%EC%97%90-%EB%AA%B0%EB%A0%A4%EA%B0%80-%EB%82%9C%EB%A6%AC%EC%B9%98%EB%8A%94-%EC%9D%B8%EA%B0%84%EB%93%A4-%EB%AF%BC%EC%A3%BC%EB%8B%B9%EA%B3%BC-%EB%98%91%EA%B0%99%EC%9D%80-%EC%9D%B8%EB%AF%BC%EC%9E%AC%ED%8C%90-%EB%A7%88%EC%9D%B8%EB%93%9C-%EC%A7%84%EC%A4%91%EA%B6%8C-%EC%9D%BC%EC%B9%A8/ar-AA2kiFst",
-     "provider": "bing_news"
-    },
-    {
-     "title": "진중권 \"아이유 SNS 몰려가 난리치는 인간들, 적당히들 해라\"",
-     "source": "뷰어스 on MSN",
-     "published_at": "2026-12-25T01:12:37+09:00",
-     "url": "https://www.msn.com/ko-kr/entertainment/%EC%9C%A0%EB%AA%85-%EC%9D%B8%EC%82%AC/%EC%A7%84%EC%A4%91%EA%B6%8C-%EC%95%84%EC%9D%B4%EC%9C%A0-sns-%EB%AA%B0%EB%A0%A4%EA%B0%80-%EB%82%9C%EB%A6%AC%EC%B9%98%EB%8A%94-%EC%9D%B8%EA%B0%84%EB%93%A4-%EC%A0%81%EB%8B%B9%ED%9E%88%EB%93%A4-%ED%95%B4%EB%9D%BC/ar-AA2kiQHr",
-     "provider": "bing_news"
-    },
-    {
-     "title": "진중권, 아이유 SNS 선결제 요구 비판 \"적당히들 해라\"",
-     "source": "재경일보",
-     "published_at": "2026-12-24T21:34:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1193929",
-     "provider": "bing_news"
-    },
-    {
-     "title": "진중권, 아이유 압박 누리꾼 겨냥 “인민재판 마인드”",
+     "title": "“대학생 시위에 배후? 너희들이 전두환이다” [진중권의 시선]",
      "source": "시사저널",
-     "published_at": "2026-12-24T18:56:00+09:00",
-     "url": "https://www.sisajournal.com/news/articleView.html?idxno=398806",
-     "provider": "bing_news"
+     "published_at": "2026-12-25T14:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKZFJhdnpVeE1vWVN4VE05cUtWMzRYUDVwUllIcmJ0MHU3LXNDSUU1LVl0N2d6RVRGN0NwSVB5ODRXVGYzeWYxRzJMTnhCSjVhMHFxd1ozckdqbFN3TWZuclJ3VGpyS01YdDZCR3Q3c9IBc0FVX3lxTFA2dW1JQmNzWGtCYTQ5SVZHRW9TeWJBZHB2aVVneWtNdUotQ21mUzVjaFhNY2RNQUpfOWJ6MUVmdkt4ZjhyUS1TLTRwaG54c1dVRkROMWx3TEhEdEZnUEhkQ0xUNzZHTXVKV0RicUgwRjBnQzQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "진중권 “아이유에 난리치는 인간들, 민주당과 똑같아” 일침",
-     "source": "매일경제",
-     "published_at": "2026-12-24T17:54:00+09:00",
-     "url": "https://www.mk.co.kr/news/society/12242415",
-     "provider": "bing_news"
+     "title": "\"아이유에 몰려가 난리치는 인간들, 민주당과 똑같은 인민재판 마인드\" 진중권 일침",
+     "source": "매일신문",
+     "published_at": "2026-12-25T09:52:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53YUR0bmRBUG1fTmIwRzlmN2Nva2R3QUd3T1BVRlJPUUtqcC1TQ2pMdU1HU0ZjbGR5R3h0bDM1cDVxczNEajR4NDY0NmJKcFltM24wM29QdkhHVHl3Z2FXb1BB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "진중권 \"적당히들 해라\"…아이유 옹호에 누리꾼도 \"이분법적인 사고서 벗어나자\" [MD이슈]",
+     "source": "마이데일리",
+     "published_at": "2026-12-24T20:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZMHJPamZFaE9wWUJmNmVsUUJqc08taUJUV19aUDVVSFVFWElYRURpSFVVZWdhRlNPazNMRXVjcWF5ZWZLSFBNUlQwMHNxQ2E1R3hXS25GMDk1ckh6dDV4VQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "아이유에 “국밥 보내라” 댓글 폭탄…진중권 “적당히들 해라” 일침",
+     "source": "데일리안",
+     "published_at": "2026-12-24T19:08:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQX0xFTVItQ2hyZlR0NFBOLWdwZ1NTUkQzV194WUtJZ3BWQzdXVnF3WG1oSWx1b1ZTektpLTdkOGJEeThDV2JLTUMzd1ZBdlFuTEp3U2RPZWRtR2Ewc2swVTNPVXV0YTlPc3gzbDljMHN1RGgyY1lIeTdhTE53eU5IRUlHaTZ3RTlLdjZVTHh5RkdVcnMyWGtrRGhQYkNrRjZiel9QNUNwcmJZUy1PNEl5a2psRUtQMEVZb3k3TklMZ1Q5TDUxbXJkRUNOaHBudU9UNkJ5dm8wTE43UTJteTcwUnNnRGhDV1BSb25BbTdpdTVCXzhPVThDQ0RMRGRRWktvTGJjV3pzb01odk9rTTlfNk9kZHZhNkpjbC00VnhhMFl2akU?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "호의 계속되면 권리인 줄 안다더니…아이유·박보영 향한 억지 공세에 진중권 일침 [Oh!쎈 이슈]",
+     "source": "미주중앙일보",
+     "published_at": "2026-12-24T18:48:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BaTBEQ08tOFJQZEpMOTdYQlFXSUgyYjNGQllySmNpTG5pdUdRYUdna2NxNmRMNE1ySUFNV3IzUlU1dG1WZ0h6ejJ5OXplNU9PR3NKZ3Y3cTN5SmxQSWlOQk5R?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-25T14:50:00+09:00"
   },
   {
-   "rank": 3,
-   "keyword": "홍대",
-   "prev_rank": 2,
-   "rank_change": "▼1",
-   "traffic": "200+",
-   "heat_score": 82,
-   "news_count": 12,
+   "rank": 5,
+   "keyword": "김제시",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 69,
+   "news_count": 95,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"윤형빈의 '로맨틱 크리스마스', 홍대 웃음으로 물들인다\" — 미디어펜 on MSN 등 12건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"김제시, 전북 투자유치 평가 첫 최우수상\" — 전라매일 등 95건이 함께 보도됐어요.",
+   "related_naver": [
+    "김제시청",
+    "김제시 인구",
+    "김제 시립도서관",
+    "김제 식당",
+    "김제시청 홈페이지",
+    "김제 신세계병원",
+    "김제시 보건소",
+    "김제시네마"
+   ],
+   "related_topics": [
+    {
+     "label": "최우수상",
+     "from": "news"
+    },
+    {
+     "label": "전북",
+     "from": "news"
+    },
+    {
+     "label": "기탁",
+     "from": "news"
+    },
+    {
+     "label": "2026년",
+     "from": "news"
+    },
+    {
+     "label": "김제시 날씨",
+     "from": "suggest"
+    },
+    {
+     "label": "김제시청",
+     "from": "suggest"
+    },
+    {
+     "label": "김제시 인구",
+     "from": "suggest"
+    },
+    {
+     "label": "김제시장",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "김제시, 전북 투자유치 평가 첫 최우수상",
+     "source": "전라매일",
+     "published_at": "2026-12-25T12:26:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02elFQVXVKTzh2cnVobXJxbEs0Wnk5Vk1USWdfMHcwUHpuc0ItZ2tsS2pJRGNmUktEckFKdHZjNkNFVmhBOGFPMlp4THhFbW14cTk0UDhRMXNQNFdmRGZRY2JNXzRDaU1rbEpET1UySWo0ZnhhaGlnTmlEaVRmZ0E?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김제시, 소상공인 경영안정에 35억원 투입",
+     "source": "전라매일",
+     "published_at": "2026-12-25T12:26:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xNGYzQVlvcVZ1bVRoZXZLTE5DQjJJbUZoaXJmSkwwVEdrdWpwZ05sNXNQdk1SMEhBZW1OTm9peUx6aWdNZ0JVeTE5S3pEdzQ0aGc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김제 대한민국마트, 성인 발달장애인의 자립 응원…후원금 100만원 전달",
+     "source": "더펜뉴스",
+     "published_at": "2026-12-25T09:43:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43N3FGcTBZV29HWXlOMXZnVFFRNV84UWZlTnpWNGdqVVE1R2NBZVBXM2g0a0dWVG9OZ1FzVm5paEpxNlc1Ym05NWQweVFZZy00NUlXMzFqVE0xcHlYXzZKUHMxNA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "한국나눔연맹, 김제시에 8730만원 상당 겨울나기 성품 전달",
+     "source": "더펜뉴스",
+     "published_at": "2026-12-25T09:37:10+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lY3ZXdHJpM1U2bWJGMGwtTlBnSzVzYWxEYVVib1Y5QnRwcjlpNzdtZzZ0VjdBMTl6ZVJTeVd2Ry04LWVLZnVIZy0tSzEtNV9XdFNrdG1qbE5IZlBsNWw5V0ZWOA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "탄소중립 실천이 이웃사랑으로…김제시그린리더협의회 상품권 기탁",
+     "source": "더펜뉴스",
+     "published_at": "2026-12-25T09:35:53+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TQnlGZWpPanBnaEwwTHIzZURxVHEzNEp4QXg5b3RSTVBOT1QtQXJ0RWk1RUl6Q0pINjdKbmR6cjVvZ0FpVm5KYWljMXlBRnluYWlad1Jsd2xKU2dyT3llNlgwcw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-25T14:50:00+09:00"
+  },
+  {
+   "rank": 6,
+   "keyword": "홍대",
+   "prev_rank": 3,
+   "rank_change": "▼3",
+   "traffic": "100+",
+   "heat_score": 65,
+   "news_count": 79,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"명동·홍대서 쓰레기통 어디 있나…스마트폰으로 찾는다\" — 매일일보 등 79건이 함께 보도됐어요.",
    "related_naver": [
     "홍대 맛집",
     "홍대 놀거리",
@@ -242,15 +524,11 @@
    ],
    "related_topics": [
     {
-     "label": "쓰레기통",
+     "label": "서장훈",
      "from": "news"
     },
     {
-     "label": "크리스마스",
-     "from": "news"
-    },
-    {
-     "label": "로맨틱",
+     "label": "무신사",
      "from": "news"
     },
     {
@@ -258,11 +536,15 @@
      "from": "news"
     },
     {
-     "label": "홍대 놀거리",
+     "label": "인파",
+     "from": "news"
+    },
+    {
+     "label": "홍대 크리스마스",
      "from": "suggest"
     },
     {
-     "label": "홍대 입학처",
+     "label": "홍대병",
      "from": "suggest"
     },
     {
@@ -270,60 +552,60 @@
      "from": "suggest"
     },
     {
-     "label": "홍대 맛집",
+     "label": "홍대 놀거리",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "윤형빈의 '로맨틱 크리스마스', 홍대 웃음으로 물들인다",
-     "source": "미디어펜 on MSN",
-     "published_at": "2026-12-25T01:00:46+09:00",
-     "url": "https://www.msn.com/ko-kr/entertainment/%EC%9C%A0%EB%AA%85-%EC%9D%B8%EC%82%AC/%EC%9C%A4%ED%98%95%EB%B9%88%EC%9D%98-%EB%A1%9C%EB%A7%A8%ED%8B%B1-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%ED%99%8D%EB%8C%80-%EC%9B%83%EC%9D%8C%EC%9C%BC%EB%A1%9C-%EB%AC%BC%EB%93%A4%EC%9D%B8%EB%8B%A4/ar-AA2kiHRk",
-     "provider": "bing_news"
+     "title": "명동·홍대서 쓰레기통 어디 있나…스마트폰으로 찾는다",
+     "source": "매일일보",
+     "published_at": "2026-12-25T14:02:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DZ3doMllHNFM3eXRJaDdsbUpVX2FiaUNZNVpNelVMbXVjdjRsYlR1azcxUU1uTjQtbTM0S2lUaVhQRnkzM0E2cWxsRGd3LWZOREdyMERleW1rSXZjd3RhSk1Na3U?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "뜨는 골목마다 쓰레기 몸살…쓰레기통 지도까지 나왔다",
-     "source": "중앙일보",
-     "published_at": "2026-12-25T01:00:00+09:00",
-     "url": "https://www.joongang.co.kr/article/25490823",
-     "provider": "bing_news"
-    },
-    {
-     "title": "케이팝의 나라에선 춤을 출 수 없다",
-     "source": "에스콰이어 코리아",
-     "published_at": "2026-12-25T01:00:00+09:00",
-     "url": "https://www.esquirekorea.co.kr/article/1915239",
-     "provider": "bing_news"
-    },
-    {
-     "title": "명동·홍대·성수동 쓰레기통 위치 한눈에…서울시, 지도 서비스 제공",
-     "source": "서울경제",
-     "published_at": "2026-12-24T22:15:00+09:00",
-     "url": "https://www.sedaily.com/article/20131033",
-     "provider": "bing_news"
+     "title": "명동·홍대 등 도심 쓰레기통 위치 ‘스마트서울맵’으로 찾아요",
+     "source": "KBS 뉴스",
+     "published_at": "2026-12-25T11:37:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDWWZSU2NXMzdZXzNVRUVPdUN5YW5oODVLTF9YSEZIbFN2WmFoOTNXcHp4Qjk2ZC1kMEo1NFE4Mk1xM2dYZFM3R2xCRjk5RF81S3l0cHN2ZVlvcU0?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "명동·홍대 등 도심 쓰레기통 위치 '스마트서울맵'에",
      "source": "연합뉴스",
-     "published_at": "2026-12-24T22:15:00+09:00",
-     "url": "https://www.yna.co.kr/view/AKR20261225023500004",
-     "provider": "bing_news"
+     "published_at": "2026-12-25T11:15:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vaTdQb0hqTlloQ1FMbVh0azVqdzlHdFhHWUI4RVhOcG1VSTJJYUFVQ0NOWm9KSFRJdU0xcEExWXFHRktHTDNqRnM3WDFJSVFPUVNRV084LWtLTU3SAWBBVV95cUxNTmt6MEV2UExGUk5OTHVKclNhQVBxc1RFMDJvZm9XRFgySWFnVmRwaWYyTE50WWNWcVRuMGtWZkVWdjBlWURRck5LRTkycm1yT2V1WjV2NmZhNmZyZ2R0aFk?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "명동·홍대·성수동 쓰레기통 위치 한눈에…서울시, 지도 서비스 제공",
+     "source": "서울경제",
+     "published_at": "2026-12-25T11:15:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80ZUUzdngwU2d1NURxd2Y3ZjNNazFmSVZyQS1SSUdTbzJmajdyempfYjVkY1Job1U4NEgzaVBmS2h4Wnl3aWpicGUwNmJXMkxtZWfSAVNBVV95cUxOQ2xlOHhwWFNKWkpfOUU3Qmlmd1F4VUU3a216Vm9aQlJjYk1Ha1JRTHFtSHMxcklHMkZpLUI1ejJVMmNzREU3UUx1SUxVS0twSE10Yw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"아이돌이세요?\"…트리플에스 '나서지유', 좌충우돌 홍대 섭외기",
+     "source": "전자신문",
+     "published_at": "2026-12-25T11:02:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XUU1VRjNpaE52WVdZLTM0emJkdnFfN2g0dE9UYmJYU293cWlad3ZqOXoxcFhQcFVGWkd5ZEdBZm9zWVhTZ2c5bXFJeXNEZw?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-25T14:40:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 7,
    "keyword": "두산 베어스",
-   "prev_rank": 3,
-   "rank_change": "▼1",
+   "prev_rank": 4,
+   "rank_change": "▼3",
    "traffic": "500+",
-   "heat_score": 83,
-   "news_count": 11,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"[오피셜] KBO 드래프트 탈락→바로 현역 입대→마침내 두산 유니폼 입었다!…\" — 스타뉴스 등 11건이 함께 보도됐어요.",
+   "heat_score": 71,
+   "news_count": 97,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"홍창기-박동원 떠났다고 LG 우승 포기? 너무 이른 평가인 것 같은데...\" — 스포츠조선 등 97건이 함께 보도됐어요.",
    "related_naver": [
     "두산 베어스 갤러리",
     "두산 베어스 선수",
@@ -344,11 +626,11 @@
      "from": "news"
     },
     {
-     "label": "비FA",
+     "label": "곽빈",
      "from": "news"
     },
     {
-     "label": "곽빈",
+     "label": "FA",
      "from": "news"
     },
     {
@@ -364,60 +646,60 @@
      "from": "suggest"
     },
     {
-     "label": "두산 베어스 선수 명단",
+     "label": "두산 베어스 대 lg 트윈스",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "[오피셜] KBO 드래프트 탈락→바로 현역 입대→마침내 두산 유니폼 입었다! '152㎞ 우완 파이어볼러' 전격 입단",
-     "source": "스타뉴스",
-     "published_at": "2026-12-25T07:08:00+09:00",
-     "url": "https://www.starnewskorea.com/sports/2026/12/25/2026122415564044112",
-     "provider": "bing_news"
+     "title": "홍창기-박동원 떠났다고 LG 우승 포기? 너무 이른 평가인 것 같은데...",
+     "source": "스포츠조선",
+     "published_at": "2026-12-25T16:07:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85eTZFVFF2TEhKbU1CWDFzLWJ0VFduamhwcUE0R2ZMV1pnZGdRNzY5TWp1OXEzb0V5S2dOMnZWemxLRTNCMVFyYmFTYk1hUWdJbUFYZmhuUVYyREJNcS1GNXdFV1lScERiWDFEOHdBQVNVMmFHMzkzQTdaTk1udw?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "\"함께한 8년의 시간보다 더 행복한 미래 같이\" 김용우 두산 트레이닝 코치, 12월 26일 미모의 재원 최수현 씨와 화촉",
-     "source": "머니투데이",
-     "published_at": "2026-12-25T01:29:00+09:00",
-     "url": "https://www.mt.co.kr/sports/2026/12/25/2026122415511612620",
-     "provider": "bing_news"
+     "title": "홍창기 놓쳐 박동원 잡은 것 아니었다…둘 다 잡는 게 목표였던 두산, FA 시장에 숨겨진 진짜 승부수",
+     "source": "mhnse.com",
+     "published_at": "2026-12-25T15:00:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XSjJlYjlhMm9YSFlDa2ZmMUtxZkp2TmJ1QXBTNUdYLTEtU1M5MzlUOThFdmtpeFM5R19fYWY4VzB3dlZyb1RlUXVzR0o1cWxtdnJ0QmYyTjNtMXduN2NGRlBRdw?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "독립야구단 '연천미라클' 투수 이병현, 두산베어스 입단 확정",
-     "source": "이로운넷",
-     "published_at": "2026-12-24T21:50:00+09:00",
-     "url": "https://www.eroun.net/news/articleView.html?idxno=100445",
-     "provider": "bing_news"
+     "title": "50억 충격의 옆집 이적, 이제 현실이다...어떤 곰이, 쌍둥이 유니폼을 입을 것인가",
+     "source": "조선일보",
+     "published_at": "2026-12-25T13:17:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVFR5eVphdE1JZnFzZXBaZzlvNWR1QjA0UGp4emlydEtqbW9IOUdzeEFHUXE5ZDhjS3BaajR0b241X1Fic1ZBc0ZtUjM3eERjd1RJWDV5bjBYYTdpWTdEY2R2NjNhTkdUUVNscjVPajFMalNPR2lmQU1JVlpja1FWTjlZMA?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "토종 선발 자존심 지킨 곽빈, 두산 연봉 역사 썼다…비FA 선수 최고액인 10억 원 계약 [공식발표]",
-     "source": "스포츠동아",
-     "published_at": "2026-12-24T12:54:00+09:00",
-     "url": "https://sports.donga.com/sports/article/all/20261224/135261359/1",
-     "provider": "bing_news"
+     "title": "두산 곽빈, 연봉 10억원 계약",
+     "source": "bnt뉴스",
+     "published_at": "2026-12-25T10:18:40+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aS29fU1E3Z19nd2c2M3k0Z0U5VzY2VFJINml0ZzRzTFd4SktDcVlTeW5YazdMV3h3bV9Gd3FwaW84Z0dUWXNacFJOOWFRV1dpd2w2Qlp3VC1tck0tbG5DeWVJemI?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "두산 에이스 곽빈, 2027시즌 연봉 '10억 원' 계약…227.9% 인상",
-     "source": "뉴스1",
-     "published_at": "2026-12-24T12:21:00+09:00",
-     "url": "https://www.news1.kr/sports/baseball/6397760",
-     "provider": "bing_news"
+     "title": "안현민은 445.5% 올랐다…'신인상·골든글러브 석권' 허인서의 연봉은 얼마나 뛸까",
+     "source": "일간스포츠",
+     "published_at": "2026-12-25T10:07:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GVThQWk1fU1hMUVVwNm96aXkweHBlS2JiUHQzQVVmLW03UzFPZG5BdXFLNXhsTURzVzktQ2ppQUNxSEx4ZzBBOTBnY0MybUthVm16LUl2NUZMb0k?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-25T14:30:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 8,
    "keyword": "제주시",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "prev_rank": 5,
+   "rank_change": "▼3",
    "traffic": "100+",
-   "heat_score": 72,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"[2026 결산] 제주시 복지예산 1조 시대…출생부터 노후까지 시민의 삶을 품다\" — 뉴스N제주 등 12건이 함께 보도됐어요.",
+   "heat_score": 61,
+   "news_count": 98,
+   "news_new_1h": 2,
+   "news_provider": "Google News",
+   "summary": "\"[의원동정] 장희순 의원, ‘2026 제주시체육인의 밤’ 행사 참석\" — 뉴스N제주 등 98건이 함께 보도됐어요.",
    "related_naver": [
     "제주시 날씨",
     "제주시 가볼만한곳",
@@ -430,7 +712,7 @@
    ],
    "related_topics": [
     {
-     "label": "골목형상점가",
+     "label": "추진",
      "from": "news"
     },
     {
@@ -438,11 +720,11 @@
      "from": "news"
     },
     {
-     "label": "주정차",
+     "label": "유예",
      "from": "news"
     },
     {
-     "label": "개최",
+     "label": "단속",
      "from": "news"
     },
     {
@@ -450,11 +732,11 @@
      "from": "suggest"
     },
     {
-     "label": "제주시청",
+     "label": "제주신화월드",
      "from": "suggest"
     },
     {
-     "label": "제주신화월드",
+     "label": "제주시청",
      "from": "suggest"
     },
     {
@@ -464,54 +746,54 @@
    ],
    "articles": [
     {
+     "title": "[의원동정] 장희순 의원, ‘2026 제주시체육인의 밤’ 행사 참석",
+     "source": "뉴스N제주",
+     "published_at": "2026-12-25T15:52:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsZkxrWVRZYmEtUWZLSmpKOUdtNXgzMm5rN3ZmeUhXWVdUdTVpVTB4TXJUaUwtSFdpSlc0dzlqeUx2bmI1ME5zcXd2YUdOQkNCaktIYzZGREtRSG9UZk9KQ1FNdHUtWnc4WW52SA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[오늘 제주 날씨] 성탄절 제주에 강풍경보…고산 순간풍속 시속 107㎞, 한파·대설까지",
+     "source": "뉴스N제주",
+     "published_at": "2026-12-25T15:39:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNd01RTTU4SmJBYjFKUjdBU0liV2FHSjVXRWRZbEtVSm1DdWwxaWZiS2xJRVZiY0RXTU9hZmkxYjkwMkF2OEdsQ2t3RmR3UHRYdUI2Z2hwcERheFRaQVlUMi05RHdwcTJsZF9ZYQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "[2026 결산] 제주시 복지예산 1조 시대…출생부터 노후까지 시민의 삶을 품다",
      "source": "뉴스N제주",
-     "published_at": "2026-12-25T01:04:00+09:00",
-     "url": "https://www.newsnjeju.com/news/articleView.html?idxno=307762",
-     "provider": "bing_news"
+     "published_at": "2026-12-25T13:11:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kb2xRRWc4NU5tRmgwWmJLa2puRThCMmE4emRRR196VFpHQk5Eem1RRkpuMlowVDNDYkcyT3ZISWpZZVJ6eGlIcEZpbUpKSUEwMU1maWNZV3hlWG9OM3p2TWhxWGt3OW02RmhUWA?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "제주시, 골목형상점가 육성 TF 성과공유회 개최",
-     "source": "dwbnews",
-     "published_at": "2026-12-24T18:41:00+09:00",
-     "url": "https://www.dwbnews.kr/news/articleView.html?idxno=127897",
-     "provider": "bing_news"
+     "title": "제주시여성단체協, 애월읍 이웃에 사랑의 계란 나눔",
+     "source": "제주환경일보",
+     "published_at": "2026-12-25T11:08:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80SXhGZENJcHFWWm9WcE9aWkZ4ZFNwM1M5UEpDVFk4amRnLVp4bTRvTVBmTl9FRHkxM0pvMU12REhISVE2N182VEVtREd3eGdTNDBMUnlvTHZobUd3cXRkZER3eDFObko3?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "제주시 여성단체협의회, 관내 어려운 이웃에 물품 기탁",
-     "source": "dwbnews",
-     "published_at": "2026-12-24T18:41:00+09:00",
-     "url": "https://www.dwbnews.kr/news/articleView.html?idxno=127896",
-     "provider": "bing_news"
-    },
-    {
-     "title": "주요 간선도로 '제외' 점심시간 제주시 불법 주정차 단속 유예",
-     "source": "제주의소리",
-     "published_at": "2026-12-24T18:03:00+09:00",
-     "url": "https://www.jejusori.net/news/articleView.html?idxno=509647",
-     "provider": "bing_news"
-    },
-    {
-     "title": "제주시 골목형상점가 상인 47% \"지정 후 고객 증가했어요\"",
-     "source": "헤드라인제주",
-     "published_at": "2026-12-24T16:45:00+09:00",
-     "url": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604404",
-     "provider": "bing_news"
+     "title": "아라동주민자치委,‘아라천사(1004)곳간’식료품 기부",
+     "source": "제주환경일보",
+     "published_at": "2026-12-25T11:06:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxRTYya05vMjJ0WWVQWUptRE81MDYxcXQyQ25wRjRkWlhRb0twN1R5MHR2NGEycmplWFR6SjNJd3Z1MnZraElwRkIxeUxXMGtUY2c5ZHlWaE10NXpmc2ZfSl9fYXJHUVhS?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-25T14:20:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 9,
    "keyword": "땅집고",
-   "prev_rank": 5,
-   "rank_change": "▼1",
+   "prev_rank": 6,
+   "rank_change": "▼3",
    "traffic": "2000+",
-   "heat_score": 83,
-   "news_count": 10,
+   "heat_score": 69,
+   "news_count": 68,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"전 구간 연결 GTX-A, 운정 10대 출발할 때 동탄은 4대뿐\" — 땅집고 등 10건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"땅집고 은마상가 재건축 갈등…금융비용 2410억원 쟁점\" — 재경일보 등 68건이 함께 보도됐어요.",
    "related_naver": [
     "땅집고옥션",
     "땅집고 뉴스",
@@ -524,19 +806,19 @@
    ],
    "related_topics": [
     {
-     "label": "한화포레나",
+     "label": "플랫폼",
      "from": "news"
     },
     {
-     "label": "디자인",
+     "label": "버는",
      "from": "news"
     },
     {
-     "label": "수주",
+     "label": "실전",
      "from": "news"
     },
     {
-     "label": "브랜드",
+     "label": "정보",
      "from": "news"
     },
     {
@@ -558,54 +840,54 @@
    ],
    "articles": [
     {
-     "title": "전 구간 연결 GTX-A, 운정 10대 출발할 때 동탄은 4대뿐",
+     "title": "땅집고 은마상가 재건축 갈등…금융비용 2410억원 쟁점",
+     "source": "재경일보",
+     "published_at": "2026-12-25T15:05:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBodzctdU9QVF9UNVJjanI0YUJQQkxvUjhlaDN5SWVBN0h0eGJ5LWxUZE5XeUJ2RTVtNGtmd0N5Y3NfcmE2M0VkUGVMdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "신당역 지하로 연결된 11평 복층 오피스텔…4인 단기임대 주 51만원",
      "source": "땅집고",
-     "published_at": "2026-12-25T07:00:00+09:00",
-     "url": "https://realty.chosun.com/site/data/html_dir/2026/12/24/2026122401590.html",
-     "provider": "bing_news"
+     "published_at": "2026-12-25T09:02:17+09:00",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QRGl0ck5jZ3RXaUVnZTFmcUhFaE1DTk1kQWRZd3BpVDVnQ0JvVGFZSmIwNm5qLTVGc3ZBdUJUeEsyanJoQjlNelBWbE44U0NqR3pKXy1lODlIN2RpbjVxbmEzejEyWGFVVDd1QUduNnBZWFRtM3JmTlJfMHNDdG_SAXNBVV95cUxOTzFSdWc0eHIzZHVhVmVBejRvYVRDdkVXNVVCS0VKTk9lV3NidHloSWIyelIxU2JGSWVOOTZxRGt4Uk1yX1FZTzNIZlRfR1diX0hrTTk3eDZJSGVyeTZuXzJWVUU0VXR2QV8xaUtkVlJRVHNB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "30가구 나홀로 주상복합이 27억?…강남 대치동 술렁인 아파트 정체",
+     "source": "땅집고",
+     "published_at": "2026-12-25T06:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Vc0FMN0NzMklXZFFFN3lTVmdkRms0NHFTRno0dDBzVWpXR1V4OW9YeDA1QWFTMVozYXJYVkRfTy02ZEo4M3VDa00ya1I3bjlKd1pTc1VRaF9ydmFIcms5X1hoS0xCSDJSWHl2bGpuZ3dUSlBSa3hmOXRGWXh6eG_SAXNBVV95cUxNZHdZSG9pakFSRVI1U2tVSXVSdGFKaTA3bE1aU1lidFBtOXZUdzZicllEclFJaTlzWEFyTzJBV0NncldoRlRIVGNlNlRrUE5GelBXaFh5V3dxV1NOZml6TDNad1dIdk11LUZXb1pCVV9iMDhZ?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "'찜질방'으로 8000억 자산가 된 경매의 신, 사기범으로 감옥살이",
      "source": "땅집고",
-     "published_at": "2026-12-25T07:00:00+09:00",
-     "url": "https://realty.chosun.com/site/data/html_dir/2026/12/24/2026122401682.html",
-     "provider": "bing_news"
+     "published_at": "2026-12-25T06:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04ZkEzOVFhdnN0NV9EdUtHb3BuQXB0bzQzY3dHV3dGLVlfTHg2azl0aVdMR1hMX2UxRGZfLW9aSUlxOE1DZ1NIc2RhaDRRNEMwSVpadHBnUW0wZndyeEc1V1FaT2lKa190ajY5Qk52b3dKNVZMSEgxX0I3NlFmd0XSAXNBVV95cUxPSFZyS0l1bENKbkpJZ3YwbVlIYUZaNVptcW1JczI4NHJ0ZmRhWmVGTWp5Yk94MUtid1M2ODV1eXk4VlhiZG10MnB4QUw4NWh6WGhmNllIT0hKZHJBT1ZkZTVwVGFjWGQ0QTFMRjBjQW0ydmxB?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "5차 철도망 추가 검토 35곳, 희망고문일까? 실제 부활 사례 3가지 #국가철도망 #추가검토 #달빛철도",
-     "source": "땅집고 on MSN",
-     "published_at": "2026-12-25T04:00:09+09:00",
-     "url": "https://www.msn.com/ko-kr/news/news/5%EC%B0%A8-%EC%B2%A0%EB%8F%84%EB%A7%9D-%EC%B6%94%EA%B0%80-%EA%B2%80%ED%86%A0-35%EA%B3%B3-%ED%9D%AC%EB%A7%9D%EA%B3%A0%EB%AC%B8%EC%9D%BC%EA%B9%8C-%EC%8B%A4%EC%A0%9C-%EB%B6%80%ED%99%9C-%EC%82%AC%EB%A1%80-3%EA%B0%80%EC%A7%80-%EA%B5%AD%EA%B0%80%EC%B2%A0%EB%8F%84%EB%A7%9D-%EC%B6%94%EA%B0%80%EA%B2%80%ED%86%A0-%EB%8B%AC%EB%B9%9B%EC%B2%A0%EB%8F%84/vi-AA2kirG9",
-     "provider": "bing_news"
-    },
-    {
-     "title": "히샤를리송, 토트넘 떠나 트라브존스포르로…내년 1월 합류",
-     "source": "재경일보",
-     "published_at": "2026-12-25T00:38:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1194938",
-     "provider": "bing_news"
-    },
-    {
-     "title": "뉴욕 닉스, 타운스와 4년 2934억원에 계약 연장 합의",
-     "source": "재경일보",
-     "published_at": "2026-12-25T00:20:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1195689",
-     "provider": "bing_news"
+     "title": "\"서장훈, 빌딩 팔아 잔금내나\"…지수, 수지도 입주하는 삼성동 400억 아파트",
+     "source": "땅집고",
+     "published_at": "2026-12-24T17:18:49+09:00",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wdU00YmIxN1RfaHkxUlRCM3Bpb0lRVU9hekozTTFyVjlxbmJBMk1iSkNwMExpRGFDbnNuQmxtQmJvbERfcmphenZ4dkRxM25jVlcyTkRZSk9IWXp2VjE0ZHUtT2hZNXJxenZQT3VpVlJTYmVlYVBmS055MlpWLW_SAXNBVV95cUxNYlB0ZThhUDRxM1NIb2poSnNxajhDYkdXX3RNT0Q2TWx1amxRYTR1ZWMwXzdQQS1qM2lGenBKZHV1Q3dpaEVUSlNlaGlkU3ZqcGQtU0lZNVVfblRBYjBSVlhkd3hPRmhxbjdfY0V0V242eEJn?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-25T14:00:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 10,
    "keyword": "고양 소노 대 울산 현대모비스",
-   "prev_rank": 6,
-   "rank_change": "▼1",
+   "prev_rank": 7,
+   "rank_change": "▼3",
    "traffic": "500+",
-   "heat_score": 75,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"소노전 6연패 이유? 양동근은 이유를 안다 \"결국 이정현 막아야→국가대표 에이…\" — 스타뉴스 on MSN 등 12건이 함께 보도됐어요.",
+   "heat_score": 48,
+   "news_count": 10,
+   "news_new_1h": 3,
+   "news_provider": "Google News",
+   "summary": "\"'켐바오·이정현 40점 합작' 소노, 현대모비스에 80-73 역전승→상대전 7…\" — OSEN 등 10건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -613,15 +895,15 @@
      "from": "news"
     },
     {
+     "label": "크리스마스",
+     "from": "news"
+    },
+    {
+     "label": "뒤집었다",
+     "from": "news"
+    },
+    {
      "label": "이정현",
-     "from": "news"
-    },
-    {
-     "label": "AI프리뷰",
-     "from": "news"
-    },
-    {
-     "label": "소노전",
      "from": "news"
     },
     {
@@ -643,315 +925,42 @@
    ],
    "articles": [
     {
-     "title": "소노전 6연패 이유? 양동근은 이유를 안다 \"결국 이정현 막아야→국가대표 에이스 아닌가\" [고양 현장]",
-     "source": "스타뉴스 on MSN",
-     "published_at": "2026-12-25T05:41:09+09:00",
-     "url": "https://www.msn.com/ko-kr/news/news/%EC%86%8C%EB%85%B8%EC%A0%84-6%EC%97%B0%ED%8C%A8-%EC%9D%B4%EC%9C%A0-%EC%96%91%EB%8F%99%EA%B7%BC%EC%9D%80-%EC%9D%B4%EC%9C%A0%EB%A5%BC-%EC%95%88%EB%8B%A4-%EA%B2%B0%EA%B5%AD-%EC%9D%B4%EC%A0%95%ED%98%84-%EB%A7%89%EC%95%84%EC%95%BC-%EA%B5%AD%EA%B0%80%EB%8C%80%ED%91%9C-%EC%97%90%EC%9D%B4%EC%8A%A4-%EC%95%84%EB%8B%8C%EA%B0%80-%EA%B3%A0%EC%96%91-%ED%98%84%EC%9E%A5/ar-AA2kj2VK",
-     "provider": "bing_news"
+     "title": "'켐바오·이정현 40점 합작' 소노, 현대모비스에 80-73 역전승→상대전 7연승 질주...가스공사는 17점 차 뒤집었다 (종합)",
+     "source": "OSEN",
+     "published_at": "2026-12-25T16:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYRDBMZVpUVzZsRGE4ZWE4ejJEX3BSRl84dmVraW5TU0lRVnk2ZzR4NHBvQ0JQR3NCbE9iTHF3ektZQXAwWTIxWWFMcHNaRDFReHZ4Yw?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "'전반 7점 차 뒤집었다!' 고양 소노, 현대모비스전 7연승 질주→'매진' 홈팬들 앞에서 2연승 [고양 현장리뷰]",
-     "source": "머니투데이",
-     "published_at": "2026-12-25T03:01:00+09:00",
-     "url": "https://www.mt.co.kr/sports/2026/12/25/2026122511124885691",
-     "provider": "bing_news"
+     "source": "스타뉴스",
+     "published_at": "2026-12-25T16:00:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4N0NTeGFuMEYxNW55ZVlzcTF4SERETGx5YVpZU0twdzNUQ3N1N0t2WUUyNzZ5NU82b0p6dUtmb3ota2ZYbkFxWFFRaS1wVE10RXFfY0MxbzZ2bjd0Rjl4TTBBanpoUmRES1ZBZjZzZkpwUjhnNXc?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "대박! '크리스마스 분위기 물씬' 고양 소노, 현대모비스전 6200명 만원 관중→시즌 두 번째 전석 매진 달성 [고양 현장]",
      "source": "머니투데이",
-     "published_at": "2026-12-25T02:33:00+09:00",
-     "url": "https://www.mt.co.kr/sports/2026/12/25/2026122511131667623",
-     "provider": "bing_news"
-    },
-    {
-     "title": "[AI프리뷰] 25일 KBL 고양 소노-현대모비스전, 이정현과 스펠맨의 외곽 화력 대결",
-     "source": "뉴스핌",
-     "published_at": "2026-12-25T01:00:00+09:00",
-     "url": "https://www.newspim.com/news/view/20261224000775",
-     "provider": "bing_news"
+     "published_at": "2026-12-25T15:33:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5SC1mLTUyUW9yUEFOZnJDSDdLY2JzNzk0dFhKbkpsR1RGRVN6bTg0Z0pmdkNaM2s3TW0tVFNxX2x5dGpOdlFzM0ZmM2EwQktHeWZrbXpTUVBvTi1tdDZRR1dHTVNhUi1mR0HSAW9BVV95cUxOSVNFU2V2N0ZBVnNiV0lZc2pQNlhfdnpKWFhITkR2QVIyRVowTmV1bkdxLVppdW5nQU5mN2JNdklxWG56MUJlbTlwUjJFNElyNFVQSGliNGV6bzBfV2pIMFIxV2JWbmxVVWttQWlhOHc?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "아쉬운 패배 돌아본 양동근 감독 “두고두고 아쉬웠다”",
-     "source": "ROOKIE",
-     "published_at": "2026-12-25T00:46:00+09:00",
-     "url": "http://www.rookie.co.kr/news/articleView.html?idxno=133146",
-     "provider": "bing_news"
+     "source": "루키",
+     "published_at": "2026-12-25T13:45:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zTlhfeDVhaklHeDFZNnRocEdSWUlsRVdfMlpacjVZcTNtSWs0VXlwNnhOcU55alVjZFdOMDREbnBpMUJMWERiX2RzaC1yZW43R1p1eGdzX0N6SzI5eldlOS1GbWtnWld3WElZ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[웜업터뷰] 소노전 연패 탈출 노리는 양동근 감독 “분위기 올리는 데 최선”",
+     "source": "점프볼",
+     "published_at": "2026-12-25T13:42:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mdHJseVVPQUhCRVFRREpFVW9YRWZvcHZVTTdRZDByMGV2R0tEOWwwcFBJZjV6aXhYeEVCajAxVVBQS0xYWW5SdzB3b0xraE84YnRfS0kwZ1VBbnE1VkJ6c3gwNTNmY2lsdWplcE1Lb25jbVBu?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-25T14:00:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "오픈ai",
-   "prev_rank": 7,
-   "rank_change": "▼1",
-   "traffic": "2000+",
-   "heat_score": 79,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"오픈AI, 첫 AI 기기 출시 앞두고 유통망 구축…한국서도 마케팅 인력 채용\" — 서울경제 on MSN 등 12건이 함께 보도됐어요.",
-   "related_naver": [
-    "오픈ai 상장",
-    "오픈ai 대표",
-    "오픈ai 주가",
-    "오픈ai 뜻",
-    "오픈ai 종류",
-    "오픈ai 순위",
-    "오픈ai 주식",
-    "오픈ai ceo"
-   ],
-   "related_topics": [
-    {
-     "label": "AI",
-     "from": "news"
-    },
-    {
-     "label": "기기",
-     "from": "news"
-    },
-    {
-     "label": "출시",
-     "from": "news"
-    },
-    {
-     "label": "인력",
-     "from": "news"
-    },
-    {
-     "label": "오픈ai 상장",
-     "from": "suggest"
-    },
-    {
-     "label": "오픈ai 주가",
-     "from": "suggest"
-    },
-    {
-     "label": "오픈ai api",
-     "from": "suggest"
-    },
-    {
-     "label": "오픈ai 코덱스",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "오픈AI, 첫 AI 기기 출시 앞두고 유통망 구축…한국서도 마케팅 인력 채용",
-     "source": "서울경제 on MSN",
-     "published_at": "2026-12-25T06:42:07+09:00",
-     "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EA%B8%B0%EC%88%A0-%ED%9A%8C%EC%82%AC/%EC%98%A4%ED%94%88ai-%EC%B2%AB-ai-%EA%B8%B0%EA%B8%B0-%EC%B6%9C%EC%8B%9C-%EC%95%9E%EB%91%90%EA%B3%A0-%EC%9C%A0%ED%86%B5%EB%A7%9D-%EA%B5%AC%EC%B6%95-%ED%95%9C%EA%B5%AD%EC%84%9C%EB%8F%84-%EB%A7%88%EC%BC%80%ED%8C%85-%EC%9D%B8%EB%A0%A5-%EC%B1%84%EC%9A%A9/ar-AA2kjaY5",
-     "provider": "bing_news"
-    },
-    {
-     "title": "오픈AI, 첫 AI 기기 출시 준비 본격화…서울·도쿄서도 인력 채용",
-     "source": "뉴시스 on MSN",
-     "published_at": "2026-12-25T03:45:44+09:00",
-     "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%EC%98%A4%ED%94%88ai-%EC%B2%AB-ai-%EA%B8%B0%EA%B8%B0-%EC%B6%9C%EC%8B%9C-%EC%A4%80%EB%B9%84-%EB%B3%B8%EA%B2%A9%ED%99%94-%EC%84%9C%EC%9A%B8-%EB%8F%84%EC%BF%84%EC%84%9C%EB%8F%84-%EC%9D%B8%EB%A0%A5-%EC%B1%84%EC%9A%A9/ar-AA2ki6Wm",
-     "provider": "bing_news"
-    },
-    {
-     "title": "오픈AI, 첫 AI 기기 출시 준비 본격화… 한국서도 관련 인력 채용",
-     "source": "한국일보",
-     "published_at": "2026-12-25T01:45:00+09:00",
-     "url": "https://www.hankookilbo.com/news/article/A2026122514380001604",
-     "provider": "bing_news"
-    },
-    {
-     "title": "애플 출신 디자이너가 만든 오픈AI 첫 기기 한국서 만나나",
-     "source": "한국경제",
-     "published_at": "2026-12-24T21:35:00+09:00",
-     "url": "https://www.hankyung.com/article/2026122519507",
-     "provider": "bing_news"
-    },
-    {
-     "title": "오픈AI, AI 기기 출시 준비 본격화…서울서 마케팅 인재 찾는다",
-     "source": "서울신문",
-     "published_at": "2026-12-24T21:34:00+09:00",
-     "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/25/20261225500060",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-25T13:50:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "창원 lg 대 대구 한국가스공사",
-   "prev_rank": 8,
-   "rank_change": "▼1",
-   "traffic": "1000+",
-   "heat_score": 72,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"[BK 리뷰] 17점 열세 뒤집은 한국가스공사, LG 6연승 저지\" — 바스켓코리아 등 12건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "6연승",
-     "from": "news"
-    },
-    {
-     "label": "마레이",
-     "from": "news"
-    },
-    {
-     "label": "이정현",
-     "from": "news"
-    },
-    {
-     "label": "27점",
-     "from": "news"
-    },
-    {
-     "label": "창원 lg 대 대구 한국가스공사 경기",
-     "from": "suggest"
-    },
-    {
-     "label": "창원 lg 대 대구 한국가스공사 순위",
-     "from": "suggest"
-    },
-    {
-     "label": "창원 lg 대 대구 한국가스공사 방송 채널",
-     "from": "suggest"
-    },
-    {
-     "label": "창원 lg 대 대구 한국가스공사 경기 티켓",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "[BK 리뷰] 17점 열세 뒤집은 한국가스공사, LG 6연승 저지",
-     "source": "바스켓코리아",
-     "published_at": "2026-12-25T02:37:00+09:00",
-     "url": "https://m.basketkorea.com/news/newsview.php?ncode=1065594974381395",
-     "provider": "bing_news"
-    },
-    {
-     "title": "대구 라건아 돌파",
-     "source": "연합뉴스",
-     "published_at": "2026-12-25T02:12:00+09:00",
-     "url": "https://www.yna.co.kr/view/PYH20261225033300052",
-     "provider": "bing_news"
-    },
-    {
-     "title": "창원-대구 성탄절 매치",
-     "source": "연합뉴스",
-     "published_at": "2026-12-25T01:50:00+09:00",
-     "url": "https://www.yna.co.kr/view/PYH20261225029200052",
-     "provider": "bing_news"
-    },
-    {
-     "title": "[AI프리뷰] 25일 KBL 창원 LG-한국가스공사전, 마레이 부상 속 6연승 도전 LG",
-     "source": "뉴스핌",
-     "published_at": "2026-12-25T01:00:00+09:00",
-     "url": "https://www.newspim.com/news/view/20261224000741",
-     "provider": "bing_news"
-    },
-    {
-     "title": "[웜업터뷰] ‘6연승 도전’ 조상현 감독 “마레이, 3경기 결장 예상”",
-     "source": "점프볼",
-     "published_at": "2026-12-25T00:55:00+09:00",
-     "url": "http://www.jumpball.co.kr/news/newsview.php?ncode=1065588914573656",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-25T13:50:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "마라톤",
-   "prev_rank": 9,
-   "rank_change": "▼1",
-   "traffic": "500+",
-   "heat_score": 66,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"韓인플루언서, 풀코스 완주했다더니…대만서 내년 마라톤 출전 금지 당했다\" — 전자신문 등 12건이 함께 보도됐어요.",
-   "related_naver": [
-    "2027 마라톤 일정",
-    "마라톤 온라인",
-    "2026 마라톤 일정",
-    "대구마라톤",
-    "2027 대구마라톤",
-    "마라톤 일정",
-    "315마라톤",
-    "경주벚꽃마라톤"
-   ],
-   "related_topics": [
-    {
-     "label": "인플루언서",
-     "from": "news"
-    },
-    {
-     "label": "완주",
-     "from": "news"
-    },
-    {
-     "label": "리버레인",
-     "from": "news"
-    },
-    {
-     "label": "런트립",
-     "from": "news"
-    },
-    {
-     "label": "마라톤온라인",
-     "from": "suggest"
-    },
-    {
-     "label": "마라톤 세계기록",
-     "from": "suggest"
-    },
-    {
-     "label": "마라톤 사망",
-     "from": "suggest"
-    },
-    {
-     "label": "마라톤 게임",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "韓인플루언서, 풀코스 완주했다더니…대만서 내년 마라톤 출전 금지 당했다",
-     "source": "전자신문",
-     "published_at": "2026-12-25T02:43:00+09:00",
-     "url": "https://www.etnews.com/20261225000057",
-     "provider": "bing_news"
-    },
-    {
-     "title": "韓 인플루언서, 대만마라톤 기록 취소 망신…‘수박자르기’ 걸렸다",
-     "source": "중앙일보",
-     "published_at": "2026-12-25T01:00:00+09:00",
-     "url": "https://www.joongang.co.kr/article/25490818",
-     "provider": "bing_news"
-    },
-    {
-     "title": "[축제] 2027 선양 맨몸마라톤",
-     "source": "스페셜타임스",
-     "published_at": "2026-12-24T23:51:00+09:00",
-     "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=502383",
-     "provider": "bing_news"
-    },
-    {
-     "title": "“이게 무슨 나라 망신” 韓인플루언서, 마라톤 절반 뛴 뒤 완주한 척…기념품까지 모조리 챙겼다 [월드픽]",
-     "source": "twig24",
-     "published_at": "2026-12-24T22:10:00+09:00",
-     "url": "https://www.twig24.com/news/world/global-topic/2026/12/25/20261225500067",
-     "provider": "bing_news"
-    },
-    {
-     "title": "내년 5월 한강서 아시아 마라톤수영 선수권 열린다",
-     "source": "뉴스1",
-     "published_at": "2026-12-24T22:04:00+09:00",
-     "url": "https://www.news1.kr/sports/general-sport/6398701",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-25T13:50:00+09:00"
   }
  ],
  "daily": [
@@ -960,15 +969,15 @@
    "keyword": "roblox",
    "heat_score": 100,
    "peak_heat": 77,
-   "appearances": 12,
+   "appearances": 11,
    "best_rank": 1,
-   "total_heat": 858.0,
+   "total_heat": 787.0,
    "news_count": 30,
    "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-25T05:10:21+09:00",
+   "first_seen": "2026-12-25T05:12:36+09:00",
    "last_seen": "2026-12-25T07:40:34+09:00",
    "in_realtime": false
   },
@@ -977,56 +986,22 @@
    "keyword": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
    "heat_score": 96,
    "peak_heat": 78,
-   "appearances": 11,
+   "appearances": 10,
    "best_rank": 4,
-   "total_heat": 825.0,
+   "total_heat": 752.0,
    "news_count": 63,
    "traffic": "1000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-25T05:10:21+09:00",
+   "first_seen": "2026-12-25T05:12:36+09:00",
    "last_seen": "2026-12-25T07:25:41+09:00",
    "in_realtime": false
   },
   {
    "rank": 3,
-   "keyword": "천천히 강렬하게 파트3",
-   "heat_score": 89,
-   "peak_heat": 88,
-   "appearances": 10,
-   "best_rank": 3,
-   "total_heat": 767.0,
-   "news_count": 100,
-   "traffic": "100+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-25T05:10:21+09:00",
-   "last_seen": "2026-12-25T07:10:21+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 4,
-   "keyword": "서장훈",
-   "heat_score": 85,
-   "peak_heat": 77,
-   "appearances": 10,
-   "best_rank": 7,
-   "total_heat": 729.0,
-   "news_count": 71,
-   "traffic": "2000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-25T05:10:21+09:00",
-   "last_seen": "2026-12-25T07:10:21+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 5,
    "keyword": "영화",
-   "heat_score": 80,
+   "heat_score": 87,
    "peak_heat": 100,
    "appearances": 8,
    "best_rank": 1,
@@ -1041,60 +1016,85 @@
    "in_realtime": false
   },
   {
-   "rank": 6,
-   "keyword": "소방",
-   "heat_score": 75,
-   "peak_heat": 66,
-   "appearances": 10,
-   "best_rank": 6,
-   "total_heat": 644.0,
+   "rank": 4,
+   "keyword": "천천히 강렬하게 파트3",
+   "heat_score": 86,
+   "peak_heat": 88,
+   "appearances": 9,
+   "best_rank": 3,
+   "total_heat": 679.0,
    "news_count": 100,
    "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-25T05:10:21+09:00",
+   "first_seen": "2026-12-25T05:12:36+09:00",
    "last_seen": "2026-12-25T07:10:21+09:00",
    "in_realtime": false
   },
   {
+   "rank": 5,
+   "keyword": "서장훈",
+   "heat_score": 84,
+   "peak_heat": 77,
+   "appearances": 9,
+   "best_rank": 7,
+   "total_heat": 659.0,
+   "news_count": 71,
+   "traffic": "2000+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-25T05:12:36+09:00",
+   "last_seen": "2026-12-25T07:10:21+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 6,
+   "keyword": "땅집고",
+   "heat_score": 79,
+   "peak_heat": 98,
+   "appearances": 7,
+   "best_rank": 1,
+   "total_heat": 624.0,
+   "news_count": 68,
+   "traffic": "2000+",
+   "summary": "\"땅집고 은마상가 재건축 갈등…금융비용 2410억원 쟁점\" — 재경일보 등 68건이 함께 보도됐어요.",
+   "related_naver": [
+    "땅집고옥션",
+    "땅집고 뉴스",
+    "땅집고헤엄치기"
+   ],
+   "related_topics": [
+    "플랫폼",
+    "버는",
+    "실전"
+   ],
+   "first_seen": "2026-12-25T15:10:23+09:00",
+   "last_seen": "2026-12-25T16:25:22+09:00",
+   "in_realtime": true
+  },
+  {
    "rank": 7,
-   "keyword": "에어버스 a321neo",
+   "keyword": "소방",
    "heat_score": 74,
-   "peak_heat": 61,
-   "appearances": 11,
-   "best_rank": 5,
-   "total_heat": 633.0,
-   "news_count": 11,
+   "peak_heat": 66,
+   "appearances": 9,
+   "best_rank": 6,
+   "total_heat": 580.0,
+   "news_count": 100,
    "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-25T05:10:21+09:00",
-   "last_seen": "2026-12-25T07:25:41+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 8,
-   "keyword": "유럽 중앙은행",
-   "heat_score": 72,
-   "peak_heat": 66,
-   "appearances": 10,
-   "best_rank": 8,
-   "total_heat": 622.0,
-   "news_count": 62,
-   "traffic": "500+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-25T05:10:21+09:00",
+   "first_seen": "2026-12-25T05:12:36+09:00",
    "last_seen": "2026-12-25T07:10:21+09:00",
    "in_realtime": false
   },
   {
-   "rank": 9,
+   "rank": 8,
    "keyword": "김민",
-   "heat_score": 67,
+   "heat_score": 73,
    "peak_heat": 95,
    "appearances": 7,
    "best_rank": 1,
@@ -1109,9 +1109,26 @@
    "in_realtime": false
   },
   {
+   "rank": 9,
+   "keyword": "에어버스 a321neo",
+   "heat_score": 73,
+   "peak_heat": 61,
+   "appearances": 10,
+   "best_rank": 5,
+   "total_heat": 575.0,
+   "news_count": 11,
+   "traffic": "100+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-25T05:12:36+09:00",
+   "last_seen": "2026-12-25T07:25:41+09:00",
+   "in_realtime": false
+  },
+  {
    "rank": 10,
    "keyword": "티맵",
-   "heat_score": 67,
+   "heat_score": 73,
    "peak_heat": 86,
    "appearances": 8,
    "best_rank": 2,
