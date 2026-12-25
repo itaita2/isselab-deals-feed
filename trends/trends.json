@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-25",
- "updated_at": "2026-12-25T16:55:22+09:00",
- "updated_at_unix": 1798185322,
+ "updated_at": "2026-12-25T17:10:23+09:00",
+ "updated_at_unix": 1798186223,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 679,
+   "total": 676,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,14 +33,14 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-25T16:55:22+09:00"
+  "fetched_at": "2026-12-25T17:10:23+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "세종역",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 77,
    "news_count": 41,
@@ -75,19 +75,19 @@
      "from": "news"
     },
     {
-     "label": "세종역 ktx",
-     "from": "suggest"
-    },
-    {
      "label": "세종여고",
      "from": "suggest"
     },
     {
-     "label": "세종역 신설",
+     "label": "세종역 ktx",
      "from": "suggest"
     },
     {
-     "label": "세종역 위치",
+     "label": "세종여고 급식",
+     "from": "suggest"
+    },
+    {
+     "label": "세종역 신설",
      "from": "suggest"
     }
    ],
@@ -133,14 +133,14 @@
   {
    "rank": 2,
    "keyword": "석유",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 76,
    "news_count": 84,
-   "news_new_1h": 2,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"석유 최고가격 2주 더 동결…국제유가 안정에 단계적 해제 검토\" — 디지털데일리 등 84건이 함께 보도됐어요.",
+   "summary": "\"진도 해역서 대형화물선 2척 충돌…벙커C유 해상 누출(종합2보)\" — 매일경제 마켓 등 84건이 함께 보도됐어요.",
    "related_naver": [
     "석유 최고가격제",
     "석유가격",
@@ -161,11 +161,11 @@
      "from": "news"
     },
     {
-     "label": "단계적",
+     "label": "14차",
      "from": "news"
     },
     {
-     "label": "14차",
+     "label": "단계적",
      "from": "news"
     },
     {
@@ -186,6 +186,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "진도 해역서 대형화물선 2척 충돌…벙커C유 해상 누출(종합2보)",
+     "source": "매일경제 마켓",
+     "published_at": "2026-12-25T16:58:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mclc0LXZ2NVZvSmc0TTJTTFdhNGRWRDJBZGhmNklidG0zNTJxVlNBTkhsbHE1N0lZQ1dRMWtHSE56Y1h3cWRPT1g4ZGRMRzc2M0E?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "석유 최고가격 2주 더 동결…국제유가 안정에 단계적 해제 검토",
      "source": "디지털데일리",
@@ -213,13 +220,6 @@
      "published_at": "2026-12-25T13:50:38+09:00",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsZWZqN3NUeThKRnFlUVBab2VrRlBZMWVpb2FfY2E0RXpDdlVNeGt4dW85cXd3TUNPSFkwcFoxeEY0b2ZVVV9FU2xzbWgtNzd3SF9HZnZjSTZZRjdxM3BYbnQ1X0VqNmc5?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "진도서 석유운반선 충돌로 기름 유출 … 정부 \"가용 자원 총동원\"",
-     "source": "뉴데일리",
-     "published_at": "2026-12-25T13:32:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJTDZFU1JzckRJSHZYTUw5MzZmblczU1ZZZTdsNGdHanZoRl9QZ2Z4OEFxcjd6MmhTWGVOYllhdmdvcG5SREJYdU16aWl6V3NFa1habHJmdWVaSlZRTVVReU9lcG55U0lRM0VKM0E0RVNXeWRpM2VHTDV1QdIBgAFBVV95cUxNRUpLTEpMWmpMXzJwdUxiUE9OakdtalZiMGhlcVE0a3hSdGlzRWotX2NhaXlIYlBpNXZIdjRtZ1NBSWRJWEVoanpGSWRpbFRJZHNMM3c2bHJ3VVUtMTBFRjlTVy1YTmEtSUMtR1pRVmZSbjRfUUprZG5nbGtLNkpTNQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-25T15:40:00+09:00"
@@ -227,8 +227,8 @@
   {
    "rank": 3,
    "keyword": "노화",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 79,
    "news_count": 43,
@@ -275,7 +275,7 @@
      "from": "suggest"
     },
     {
-     "label": "노화 영어로",
+     "label": "노화도",
      "from": "suggest"
     }
    ],
@@ -321,14 +321,14 @@
   {
    "rank": 4,
    "keyword": "조희대 대법원장 탄핵소추",
-   "prev_rank": 1,
-   "rank_change": "▼3",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 74,
    "news_count": 100,
-   "news_new_1h": 6,
+   "news_new_1h": 5,
    "news_provider": "Google News",
-   "summary": "\"與 탄핵소추단 “소추위원들 29일 수원에서 청년들 만날 것”\" — 중앙일보 등 100건이 함께 보도됐어요.",
+   "summary": "\"국회 범여권 조희대 탄핵소추단, 헌재에 ‘주 2~3회 집중심리’ 요청\" — 브릿지경제 등 100건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -366,6 +366,20 @@
    ],
    "articles": [
     {
+     "title": "국회 범여권 조희대 탄핵소추단, 헌재에 ‘주 2~3회 집중심리’ 요청",
+     "source": "브릿지경제",
+     "published_at": "2026-12-25T17:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xdTFST0VNamc2aXFJQUlWLUdPV3cxM1dtU2VSa0RvYkczVVNHVWVMaGZkUXhrWXJVSmdwQm42b0Q4Nld4TlppZkY2MF9hazItQ1BzZUFLbjVMdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“탄핵 나쁜 여론, 한준호 임명과 맞물려 증폭”···조국, 대통령에 책임 떠미나",
+     "source": "주간경향",
+     "published_at": "2026-12-25T16:54:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xTi1VVEdiaHlYRU1JX2dUWEtXSTloSGtQNy1NbjZoaXlDTHJDRnR3U0swQ0pPTE90ZGR6enRULWdQaHM4RVAyc3RmNHRkSjFTR0R2VGtyaU56aUxySFE?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "與 탄핵소추단 “소추위원들 29일 수원에서 청년들 만날 것”",
      "source": "중앙일보",
      "published_at": "2026-12-25T16:35:32+09:00",
@@ -373,10 +387,10 @@
      "provider": "google_news"
     },
     {
-     "title": "국회 조희대 탄핵소추단, 청년 만난다…\"29일 수원서 일정\"",
-     "source": "더팩트",
-     "published_at": "2026-12-25T16:26:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45cG95SVZLeHdPajB3cURlNjh4SDU3d18waHc5bWliRDlpdnV2NUwzVmJtOGpXVkhpNktwOC1iSmlQQkVSNEpRZEJmbzJka1E0cWhEQlRMUFHSAVNBVV95cUxPZ2xLVmkwN05xZnNBOXAwZExTY2J1UUxJQ3VDbzhxd2ExcDl3Yzc1MF94aHpIMXFwakZqMlYwdzREeG43VjJOZl9VVkI2Rngwa2l1MA?oc=5",
+     "title": "주진우, 曺 탄핵 규탄 청년 지킬 ‘법률 방패’ 세운다",
+     "source": "에너지경제신문",
+     "published_at": "2026-12-25T16:20:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JVTI4bnFsY3pkZjdab1JoY2FrM0Vsd2dyTGpva29MN18wb1FTa2hBOGtzUG1kaV9ZcnFtNF9uOVJ3Vy1qUUlBRW0xdmVJWjJHLUJSc3k5dm03c3pvdlRqbVlsWQ?oc=5",
      "provider": "google_news"
     },
     {
@@ -385,20 +399,6 @@
      "published_at": "2026-12-25T16:14:08+09:00",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfa0NfX3BIUXdfa0d1WjVwZDZMM2Rwbk9meU96UzMzcndYMlp6eXJHVEpKLWE0bzVza1hrUFdZTE56OF9aSXRyam1oQnBRN1ZxeVVKZl9sQUN1MGlnREYyQUJkeDhLRE8yUTc1WWlMSG1vSzA?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "'도보 투쟁 2일차' 장동혁 \"반드시 조희대 탄핵 기각될 수 있게 싸워야\"",
-     "source": "SBS 뉴스",
-     "published_at": "2026-12-25T16:08:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vc195NlJrSE1mMTdjdC13Z3JFd3hrRE45Y2xmT1lvVTFYVjVXaFdKMms2WjFFLW9WWERzdTNleW9fRDJFaHY2REJ0bC03WU1fVnpOeTlKYlVsT2pSRkk0M0VwR0o3c1RxZmc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "조희대 탄핵소추단 ‘임기 내 헌재 판단’ 추진…청년층과 소통도 나서",
-     "source": "에너지경제신문",
-     "published_at": "2026-12-25T16:04:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nVW43NnlvYkRaUTl4N2RtRkNEUm94Z3o1dTNsOTI2ZE41aWtOLTY0Qlhxb25xdWpmQmtlaEtBbDdjZnFEZG43M0p6OHdGVUw2RTM4aXkyLTI2d0NvaktMUjlYRQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-25T15:30:00+09:00"
@@ -406,14 +406,14 @@
   {
    "rank": 5,
    "keyword": "외야수",
-   "prev_rank": 2,
-   "rank_change": "▼3",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "5000+",
    "heat_score": 85,
-   "news_count": 94,
+   "news_count": 93,
    "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"외야수 권희동 FA 시장 미계약…두 번째 신청\" — 재경일보 등 94건이 함께 보도됐어요.",
+   "summary": "\"외야수 권희동 FA 시장 미계약…두 번째 신청\" — 재경일보 등 93건이 함께 보도됐어요.",
    "related_naver": [
     "외야수 뜻",
     "두산 외야수",
@@ -500,8 +500,8 @@
   {
    "rank": 6,
    "keyword": "당구",
-   "prev_rank": 3,
-   "rank_change": "▼3",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 67,
    "news_count": 29,
@@ -548,7 +548,7 @@
      "from": "suggest"
     },
     {
-     "label": "당구 영어로",
+     "label": "당구게임",
      "from": "suggest"
     }
    ],
@@ -594,14 +594,14 @@
   {
    "rank": 7,
    "keyword": "xrp 레저",
-   "prev_rank": 4,
-   "rank_change": "▼3",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 65,
    "news_count": 35,
-   "news_new_1h": 0,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"이더리움 스테이블코인 38조 빠졌는데…RLUSD는 2.3배\" — 코인리더스 등 35건이 함께 보도됐어요.",
+   "summary": "\"XRP 레저 양자내성암호 전환 조기화…“2027년 완료”\" — 재경일보 등 35건이 함께 보도됐어요.",
    "related_naver": [
     "xrp 레저 뜻",
     "xrp레저",
@@ -643,6 +643,13 @@
    ],
    "articles": [
     {
+     "title": "XRP 레저 양자내성암호 전환 조기화…“2027년 완료”",
+     "source": "재경일보",
+     "published_at": "2026-12-25T16:48:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10Q3lRUVVicEhHYzJwSmg3UTMzdXJ1dzFYblQ4ZnZmMHkwN0lxTFlWd2E5MFFLVFFpYjBCbkVnMzVMUTZWaWx1ZVphWQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "이더리움 스테이블코인 38조 빠졌는데…RLUSD는 2.3배",
      "source": "코인리더스",
      "published_at": "2026-12-25T10:18:38+09:00",
@@ -669,13 +676,6 @@
      "published_at": "2026-12-25T04:10:14+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ha1hTcm1NM3poTTRpOFhzczJjZWRzVVRuY1RsUk1meTR1b2ZOS0NPWkJ3a1ROTEx6YlZGc2VyNGZ4TlJmQjhIOUViaHJ0SkZQdjVycUMxVDc?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "서틱 검증 결과 리플·재단·검증인은 XRP를 못 얼리고, 토큰 발행자는 동결 가능",
-     "source": "위키트리",
-     "published_at": "2026-12-25T03:02:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YcGUxaS1SN3hhMnlrbWhSbzh4cGF4LV9XSXpnZ3FqSDVTd1BpNlNkLU5PYVk2T0ZDbEdmM3pHM0pCb2NFbmRPdGlJam5SOXB3UGpfeFJ3?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-25T15:00:00+09:00"
@@ -683,8 +683,8 @@
   {
    "rank": 8,
    "keyword": "이자",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "10000+",
    "heat_score": 78,
    "news_count": 88,
@@ -731,7 +731,7 @@
      "from": "suggest"
     },
     {
-     "label": "이자나기",
+     "label": "이자반 키",
      "from": "suggest"
     }
    ],
@@ -777,14 +777,14 @@
   {
    "rank": 9,
    "keyword": "진중권",
-   "prev_rank": 5,
-   "rank_change": "▼4",
+   "prev_rank": 9,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 61,
-   "news_count": 71,
+   "news_count": 69,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"\"아이유는 옳은 일 했다..적당히들 해라\" 진중권, 댓글 테러 직격탄[스타이슈]\" — 스타뉴스 등 71건이 함께 보도됐어요.",
+   "summary": "\"\"아이유는 옳은 일 했다..적당히들 해라\" 진중권, 댓글 테러 직격탄[스타이슈]\" — 스타뉴스 등 69건이 함께 보도됐어요.",
    "related_naver": [
     "진중권 교수",
     "진중권 정치성향",
@@ -871,8 +871,8 @@
   {
    "rank": 10,
    "keyword": "김제시",
-   "prev_rank": 6,
-   "rank_change": "▼4",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 53,
    "news_count": 94,
@@ -1000,40 +1000,6 @@
   },
   {
    "rank": 3,
-   "keyword": "roblox",
-   "heat_score": 93,
-   "peak_heat": 77,
-   "appearances": 9,
-   "best_rank": 1,
-   "total_heat": 645.0,
-   "news_count": 30,
-   "traffic": "100+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-25T05:40:22+09:00",
-   "last_seen": "2026-12-25T07:40:34+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 4,
-   "keyword": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
-   "heat_score": 88,
-   "peak_heat": 78,
-   "appearances": 8,
-   "best_rank": 4,
-   "total_heat": 606.0,
-   "news_count": 63,
-   "traffic": "1000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-25T05:40:22+09:00",
-   "last_seen": "2026-12-25T07:25:41+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 5,
    "keyword": "김민",
    "heat_score": 83,
    "peak_heat": 95,
@@ -1050,7 +1016,24 @@
    "in_realtime": false
   },
   {
-   "rank": 6,
+   "rank": 4,
+   "keyword": "roblox",
+   "heat_score": 83,
+   "peak_heat": 77,
+   "appearances": 8,
+   "best_rank": 1,
+   "total_heat": 574.0,
+   "news_count": 30,
+   "traffic": "100+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-25T05:55:30+09:00",
+   "last_seen": "2026-12-25T07:40:34+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 5,
    "keyword": "티맵",
    "heat_score": 83,
    "peak_heat": 86,
@@ -1064,6 +1047,23 @@
    "related_topics": [],
    "first_seen": "2026-12-25T12:55:22+09:00",
    "last_seen": "2026-12-25T14:40:41+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 6,
+   "keyword": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
+   "heat_score": 77,
+   "peak_heat": 78,
+   "appearances": 7,
+   "best_rank": 4,
+   "total_heat": 533.0,
+   "news_count": 63,
+   "traffic": "1000+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-25T05:55:30+09:00",
+   "last_seen": "2026-12-25T07:25:41+09:00",
    "in_realtime": false
   },
   {
@@ -1085,40 +1085,6 @@
   },
   {
    "rank": 8,
-   "keyword": "서장훈",
-   "heat_score": 75,
-   "peak_heat": 77,
-   "appearances": 7,
-   "best_rank": 7,
-   "total_heat": 519.0,
-   "news_count": 71,
-   "traffic": "2000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-25T05:40:22+09:00",
-   "last_seen": "2026-12-25T07:10:21+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 9,
-   "keyword": "천천히 강렬하게 파트3",
-   "heat_score": 75,
-   "peak_heat": 75,
-   "appearances": 7,
-   "best_rank": 3,
-   "total_heat": 518.0,
-   "news_count": 100,
-   "traffic": "100+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-25T05:40:22+09:00",
-   "last_seen": "2026-12-25T07:10:21+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 10,
    "keyword": "달성군",
    "heat_score": 75,
    "peak_heat": 94,
@@ -1132,6 +1098,40 @@
    "related_topics": [],
    "first_seen": "2026-12-25T12:55:22+09:00",
    "last_seen": "2026-12-25T14:10:24+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 9,
+   "keyword": "개",
+   "heat_score": 75,
+   "peak_heat": 94,
+   "appearances": 6,
+   "best_rank": 1,
+   "total_heat": 515.0,
+   "news_count": 100,
+   "traffic": "1000+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-25T11:10:35+09:00",
+   "last_seen": "2026-12-25T12:25:23+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 10,
+   "keyword": "마라톤",
+   "heat_score": 74,
+   "peak_heat": 86,
+   "appearances": 7,
+   "best_rank": 2,
+   "total_heat": 509.0,
+   "news_count": 12,
+   "traffic": "500+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-25T14:55:22+09:00",
+   "last_seen": "2026-12-25T16:10:32+09:00",
    "in_realtime": false
   }
  ],
