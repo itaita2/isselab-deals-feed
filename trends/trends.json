@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-25",
- "updated_at": "2026-12-25T19:10:22+09:00",
- "updated_at_unix": 1798193422,
+ "updated_at": "2026-12-25T19:25:27+09:00",
+ "updated_at_unix": 1798194327,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 636,
+   "total": 662,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,20 +33,114 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-25T19:10:22+09:00"
+  "fetched_at": "2026-12-25T19:25:27+09:00"
  },
  "realtime": [
   {
    "rank": 1,
+   "keyword": "채소",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 82,
+   "news_count": 68,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"샐러드 채소 손질, 겉잎 제거 기준은 종류마다 달라\" — 비건뉴스 등 68건이 함께 보도됐어요.",
+   "related_naver": [
+    "채소 종류",
+    "야채 채소 차이",
+    "채소 영어로",
+    "채솔",
+    "채송화",
+    "채소팜",
+    "시소 채소",
+    "쌈채소"
+   ],
+   "related_topics": [
+    {
+     "label": "과일",
+     "from": "news"
+    },
+    {
+     "label": "내년",
+     "from": "news"
+    },
+    {
+     "label": "제주",
+     "from": "news"
+    },
+    {
+     "label": "겨울채소",
+     "from": "news"
+    },
+    {
+     "label": "채소연",
+     "from": "suggest"
+    },
+    {
+     "label": "채소 영어로",
+     "from": "suggest"
+    },
+    {
+     "label": "채소 종류",
+     "from": "suggest"
+    },
+    {
+     "label": "채소 야채 차이",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "샐러드 채소 손질, 겉잎 제거 기준은 종류마다 달라",
+     "source": "비건뉴스",
+     "published_at": "2026-12-25T18:12:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kQmh2SThoVi02RVB3RjJIQURBOEdrMXhJRE5qZ1lhZjd3dTUzSmFxRmI2Tkp1Z0NuYkJaZ19FdGliQjhDX3dVdmR3Ymd1QU00bW51T282cXRkTXVyZkRidW1tb2c2QQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"안 먹던 채소 먹으니 가스\"…장 건강 망치는 최악 습관 [건강!톡]",
+     "source": "한국경제",
+     "published_at": "2026-12-25T17:06:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uUTA2dHdXUXFFYXI3b2Z5RTlORnpyR3VBQV80VU9rVFJoekFacnQxcGJEZE0zaEgyb1ZTbWswT2ZlT0dsSXQweGNpVmxrLTNoZzJub01XbjVzZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "채소 많이 먹으면 혈압 낮아지는 이유 찾았다",
+     "source": "지디넷코리아",
+     "published_at": "2026-12-25T14:00:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92WFEzRWpzeUtGVEJDMnV0V0g4Q0hIZjcwUGEyMzI3b3R0R05DSDJRelZ0NVVCZzE5UWdZMWthQnl6RkJXcUxHaktnWkdlbkRSS3hRZDVR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "세 지역이 함께 한 온실의 채소를 기른다 - www.cn-insight.kr",
+     "source": "www.cn-insight.kr",
+     "published_at": "2026-12-25T13:04:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hYjR5NjBUWE1ta2Y1aVR0YzNIUlNOWmFCeUFCM24ta0RvWDlGUFJwWU0yd29xckVrUEFGanF4enZtYUx2RWg1aEs0MzJ1YVplTXQ5QXI1WmItazhiMHk2YTF6QVY1STAzVnc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "짜지도 않은데 나트륨 폭탄? 의외로 소금 많은 음식들",
+     "source": "조세일보",
+     "published_at": "2026-12-25T10:45:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DbjlUM0NjemtBM1liTlpSZ2Q1WU9yRXRnbkJSbjZZNXpfUnBhRXVrai1FclFjSVpuY3p0Tm53ck9TOXRSWTRFbXhQaklfV0k5VlI2YmN1X3VHOElrV29vN2lFXzJvNkhLQTF6QWVpbw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-25T18:10:00+09:00"
+  },
+  {
+   "rank": 2,
    "keyword": "제이크 폴",
    "prev_rank": 1,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 79,
-   "news_count": 24,
+   "heat_score": 73,
+   "news_count": 25,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"제이크 폴, 세드릭 둠베에 6R KO패…2연속 쓰러져\" — 재경일보 등 24건이 함께 보도됐어요.",
+   "summary": "\"제이크 폴, 세드릭 둠베에 6R KO패…2연속 쓰러져\" — 재경일보 등 25건이 함께 보도됐어요.",
    "related_naver": [
     "제이크폴 조슈아",
     "제이크폴 포켓몬 카드",
@@ -55,6 +149,10 @@
     "제이크폴 포켓몬"
    ],
    "related_topics": [
+    {
+     "label": "둠베",
+     "from": "news"
+    },
     {
      "label": "세드릭",
      "from": "news"
@@ -65,10 +163,6 @@
     },
     {
      "label": "유튜버",
-     "from": "news"
-    },
-    {
-     "label": "복서",
      "from": "news"
     },
     {
@@ -128,12 +222,12 @@
    "pub_at": "2026-12-25T17:50:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "가요대전 라인업",
    "prev_rank": 2,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 73,
+   "heat_score": 67,
    "news_count": 16,
    "news_new_1h": 1,
    "news_provider": "Google News",
@@ -222,16 +316,16 @@
    "pub_at": "2026-12-25T17:30:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "불",
    "prev_rank": 3,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 87,
+   "heat_score": 80,
    "news_count": 100,
-   "news_new_1h": 7,
+   "news_new_1h": 8,
    "news_provider": "Google News",
-   "summary": "\"[속보] 성탄절 어린 삼남매 앗아간 주택 화재…100년 된 목조 구조물 피해…\" — 강원일보 등 100건이 함께 보도됐어요.",
+   "summary": "\"'성탄절 비극' 장흥 주택 화재로 초등생 3남매 사망(종합2보)\" — 뉴시스 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "불후의명곡",
     "불꽃야구",
@@ -278,6 +372,13 @@
    ],
    "articles": [
     {
+     "title": "'성탄절 비극' 장흥 주택 화재로 초등생 3남매 사망(종합2보)",
+     "source": "뉴시스",
+     "published_at": "2026-12-25T19:07:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53bUdIcmNOb1psbUZ0QWFwa05qWlo3aEcxMmxFRC15T2d3cTY3U1NXVHhYTkEtREFtaXpRcTBoYTRTTlMwV0VqS3l3YkpnTXJUWWdwdjhrSDQ0ck9FUW9BZNIBeEFVX3lxTE5pTlRITFc3SkZVMVpsdDd1ZmkzXzNjMXpWd1lGRmt6UFdpTlRWSU9mNmFyZUktVjlPZHlocUJnM2xJeVJNWkFiUzBYT3hjaFoxQ1Z6M19jWG91Qk9sUndsdlRDcndBMzFkZks1Ql90VnRIdHVMUWtwSw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "[속보] 성탄절 어린 삼남매 앗아간 주택 화재…100년 된 목조 구조물 피해 키운 듯",
      "source": "강원일보",
      "published_at": "2026-12-25T18:49:02+09:00",
@@ -304,28 +405,21 @@
      "published_at": "2026-12-25T18:36:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXSkw5dVdxTFQ0dzI1M1NLemo2RjhQYVNZWmdoWkJORkpOTFhoOG5zcnNmOU9yQmZKNVJMTEdRLXFIWl9qODdDYXREbjFnc1AxZG03YWFITm1IQdIBX0FVX3lxTFB2VnZaWUdWZHNDSUM2RmF6UGUwdnRaeHNoNG9saDVQTHVpcXU0aXRIcTFsMWlReFNCeE9jU3lpcG95SVJjdXMwNnVKMXF2UFBKSTVFMU92WVNGZFBMWEpr?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "’성탄절 비극’ 장흥서 주택 화재…어린 삼남매 숨져",
-     "source": "연합뉴스TV",
-     "published_at": "2026-12-25T18:35:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05Wi1USEJzYXktNE50S1IwenJUWVJMRng1R1Vtc2NHN3c0WmFSaFExWHg5amhzX3l2UFlRNU5MandSeFFrdGh4SFdNaUpMeWFyZks1R2JFa1FhbXZBalo3VzFZeGJGbFE?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-25T17:30:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "sbs",
    "prev_rank": 4,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 84,
+   "heat_score": 77,
    "news_count": 100,
-   "news_new_1h": 8,
+   "news_new_1h": 9,
    "news_provider": "Google News",
-   "summary": "\"[포토] 샤이니, 2026 SBS 가요대전 레드카펫 참석\" — 아주경제 등 100건이 함께 보도됐어요.",
+   "summary": "\"A2O LITE - NEON♬\" — programs.sbs.co.kr 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "sbs 가요대전",
     "sbs 편성표",
@@ -345,11 +439,11 @@
      "from": "news"
     },
     {
-     "label": "30th",
+     "label": "레드카펫",
      "from": "news"
     },
     {
-     "label": "레드카펫",
+     "label": "30th",
      "from": "news"
     },
     {
@@ -371,6 +465,20 @@
    ],
    "articles": [
     {
+     "title": "A2O LITE - NEON♬",
+     "source": "programs.sbs.co.kr",
+     "published_at": "2026-12-25T19:17:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NQlptczJZc25yZ1JLT2FCLWNiaC1Rd1laZHp5UElLcWFod3BlZVBkekJ3enQ3eUM1T2dOQUVHU0ZDTV9rMTFKVnN6R3NrVGdtT2tQcGN5Z2ZSdFV5Sjk0ZEpmYXUyeWZyODVLcnhYaFB6ckg0eEE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[레드카펫 현장포토] 에이투오 라이트 (A2O LITE) : PHOTO",
+     "source": "programs.sbs.co.kr",
+     "published_at": "2026-12-25T19:17:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZVRhdWczSUVMNEJUYkg4cVhxUUdUYk4td0JXYUdyQU5ZWDdHRkJ3a0wzNWh5TzYxcy1wT2t3d0w1UGhaaTcyWGh1TGpNQWhTX0VMeUxocFNsUEF5bXdncjA0Qmc0SGxJeHM4NkJwS1dkaFR2RUZsM1RGczJRRUlXRzVVa1c5TUMxZUVqR1BR?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "[포토] 샤이니, 2026 SBS 가요대전 레드카펫 참석",
      "source": "아주경제",
      "published_at": "2026-12-25T18:52:09+09:00",
@@ -390,35 +498,21 @@
      "published_at": "2026-12-25T18:39:51+09:00",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYU4yVm9LMGFhVlIzQnlRZTN3OEU0SjdYQ3ZvZzU1S2dSalFuc3lFbmdxVDFlS0pOaThVbWxqZkZTWDIzVkRGai1MZExHdHZqSkEzTzI4a3U4Wi1hUEFudjNLM0lzVm94VUczR1p6NFlONVp3eVdNNjFYY2JIWmNYMmVoSzVfNTVscnNpUnNiMA?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "성탄절 해운대서 택시 사고…일가족·외국인 등 8명 부상",
-     "source": "SBS 뉴스",
-     "published_at": "2026-12-25T18:38:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JRlFIRGs5cGM1bU5EbG4wd0tRUmR6SHNoT1NvWXY3NmVRUnRjTHdRYlpyVVZQRVl1MFBXd1VqRkhWUnpYZlpIT2x4b3otYXJBN1BZWGc5TzNyOUZNRWdueWZfeThOUGFNZ2c?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "여자농구 삼성생명, 신한은행 꺾고 공동 2위 도약",
-     "source": "news.sbs.co.kr",
-     "published_at": "2026-12-25T18:36:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYkVydlZnaDJER09aRlR6MjYxT0VsVjZ6c3BZZWppaGVVQTdQVlZoMlBIal8zZXQ5Z0VqMjBHSVZHS0s3blVEYXFwMUJpNTBSRlYwVHAtRVZLaWtPX25VQ25feWJZT0ZlYkN1ZmRkQUduRkVSLTZ1ZF9iNkpaQUFZRGVlcldyQVNaTGhkUnVpMA?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-25T17:20:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "넷플릭스",
    "prev_rank": 5,
-   "rank_change": "-",
-   "traffic": "2000+",
-   "heat_score": 87,
+   "rank_change": "▼1",
+   "traffic": "5000+",
+   "heat_score": 84,
    "news_count": 88,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"염정아, 넷플릭스 영화 '크로스 2'로 복귀\" — 재경일보 등 88건이 함께 보도됐어요.",
+   "summary": "\"공유 겨울 근황…주연작 넷플릭스 비영어 2위\" — 전남일보|진일보 등 88건이 함께 보도됐어요.",
    "related_naver": [
     "넷플릭스 요금제",
     "넷플릭스 성인인증",
@@ -439,11 +533,11 @@
      "from": "news"
     },
     {
-     "label": "글로벌",
+     "label": "크로스2",
      "from": "news"
     },
     {
-     "label": "크로스2",
+     "label": "글로벌",
      "from": "news"
     },
     {
@@ -464,6 +558,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "공유 겨울 근황…주연작 넷플릭스 비영어 2위",
+     "source": "전남일보|진일보",
+     "published_at": "2026-12-25T19:17:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56bFlyNkwwbVBWaEs2U3F2VDdUbDZXRkl0R3ktWUlSRkJjeF9mOXlRZTNRMGlMT0ljbjNLR0dIWUR2OHJ0bUVYenlYbzJiX0xJSHZmSkNrTWcwUHlTQ0gyb2VLQzFpWmRRai1nNlR2MA?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "염정아, 넷플릭스 영화 '크로스 2'로 복귀",
      "source": "재경일보",
@@ -491,24 +592,17 @@
      "published_at": "2026-12-25T15:22:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90SXo3ZW1DSVU3dEJPNHg2MkgtRG5GUV9LOWVzYzB3aXdtV3hNRnA5TEJ3dFlZVmc1a29BSk1KRUVJeUJ6dTNTbktwQXZBVkNNZTE2MlZB?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "이민호·김민하 ‘파친코’, 원작자 발언 논란 속 시즌3 넷플릭스行 불발",
-     "source": "뉴스엔",
-     "published_at": "2026-12-25T15:18:09+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iMmdjTWZhTjZyNlF5OEVnSElXVkxZZUJhVGhMdmg1WDhNRzdNbHdwc3VqUS10em5HOFlFVGJUY3Z2YUFOY1ZxZU5fY0FrRWRmdTZsZXpxWno4dndqZ1VFOHlNbV9LYkxkSFgwV1VZWThFQXJHNkJ3OTJVVQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-25T17:00:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "달",
    "prev_rank": 6,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 69,
+   "heat_score": 64,
    "news_count": 100,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -533,11 +627,11 @@
      "from": "news"
     },
     {
-     "label": "해킹",
+     "label": "내년",
      "from": "news"
     },
     {
-     "label": "내년",
+     "label": "해킹",
      "from": "news"
     },
     {
@@ -597,16 +691,16 @@
    "pub_at": "2026-12-25T16:50:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "닛케이 평균주가",
    "prev_rank": 7,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 59,
-   "news_count": 34,
+   "heat_score": 54,
+   "news_count": 33,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"日증시, AI·반도체주 약세에 하락 마감…닛케이지수 0.61%↓\" — 뉴시스 등 34건이 함께 보도됐어요.",
+   "summary": "\"日증시, AI·반도체주 약세에 하락 마감…닛케이지수 0.61%↓\" — 뉴시스 등 33건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -678,14 +772,14 @@
    "pub_at": "2026-12-25T16:30:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "관세청",
    "prev_rank": 8,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 63,
+   "heat_score": 57,
    "news_count": 91,
-   "news_new_1h": 3,
+   "news_new_1h": 1,
    "news_provider": "Google News",
    "summary": "\"관세청도 뚫렸다…정부기관 개인정보 보호망 비상\" — 법치뉴스 등 91건이 함께 보도됐어요.",
    "related_naver": [
@@ -728,7 +822,7 @@
      "from": "suggest"
     },
     {
-     "label": "관세청 유니 패스 카톡",
+     "label": "관세청유니패스 카톡",
      "from": "suggest"
     }
    ],
@@ -772,12 +866,12 @@
    "pub_at": "2026-12-25T16:20:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "세종역",
    "prev_rank": 9,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 63,
+   "heat_score": 56,
    "news_count": 41,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -864,100 +958,6 @@
     }
    ],
    "pub_at": "2026-12-25T15:40:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "노화",
-   "prev_rank": 10,
-   "rank_change": "-",
-   "traffic": "1000+",
-   "heat_score": 64,
-   "news_count": 42,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"먹으면 젊어진다는 NMN 식품, 항노화 광고부터 확인하세요\" — 뉴스N연합 등 42건이 함께 보도됐어요.",
-   "related_naver": [
-    "노화 뜻",
-    "노환",
-    "저속노화",
-    "노화도",
-    "노환 뜻",
-    "노화전당포",
-    "노환규",
-    "바이노화"
-   ],
-   "related_topics": [
-    {
-     "label": "노화설계",
-     "from": "news"
-    },
-    {
-     "label": "개발",
-     "from": "news"
-    },
-    {
-     "label": "운세",
-     "from": "news"
-    },
-    {
-     "label": "알츠하이머병",
-     "from": "news"
-    },
-    {
-     "label": "노화의 종말",
-     "from": "suggest"
-    },
-    {
-     "label": "노화 시작 나이",
-     "from": "suggest"
-    },
-    {
-     "label": "노화 원인",
-     "from": "suggest"
-    },
-    {
-     "label": "노화 영어로",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "먹으면 젊어진다는 NMN 식품, 항노화 광고부터 확인하세요",
-     "source": "뉴스N연합",
-     "published_at": "2026-12-25T15:53:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9OYnhaYVR3Umd0ZWwxbzVQQU9KUzhpMllzSHlnYnp6LW0wUzV6RS16QUJzcUo1X2kzSktJb2xialF4TVlyaFEtY3hVclZXWXM?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "추운 환경에서 수명 늘어나는 이유 찾았다…근육서 생성되는 물질이 노화 억제",
-     "source": "메디컬투데이",
-     "published_at": "2026-12-25T15:07:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05emg4ZnJuQTFKVFVWWG1ERktLM3VGczRvcXFIWjhfTlhlcnNMXzgySGF3b2MyN3dTTWNqX1hMczA2ZEQtUHhqSDZjNHlaUlpPeHpSbGFHSEpNZ3dROC0tQkhfdFM0Q2hmZDEtVA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“헬스만 40년” 66세 이미숙…나이 들수록 근력운동 해야 하는 이유 [노화설계]",
-     "source": "동아일보",
-     "published_at": "2026-12-25T13:45:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zV09DR1VORHRoN0lFc1Z4bzJQZGUxQmhHZEszdWFZQlhjRDFPbUQtVjVUQzIyUWhRUWdrMG9YOWtUX2pQQjY2R1R2b2hNU0IyaDJlOWdJUE9IN21jcUdVWGFBeGwxYmQtSnYwZm5kenEzUWhUWGfSAWZBVV95cUxPaUl0UlM2VEUyaFVORlZsU0JmQjBhakEzNmhuY0hhUTRQYUx3OTFZVmxlaWJwYmhnWnJkQlVxLTJkSnNmLTdDZTR5NDNKOXU1UFhrMEd2Vzk1dnlGdk51VUxCamhjUGc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "손주와 잘 놀아주는 할아버지, 사망 위험 줄어든대요",
-     "source": "헬스조선",
-     "published_at": "2026-12-25T11:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tZTRrN0N3eEpMV0R2ekZzMVJna25lS2VrQmNSaHlDUEY1b0hTam1oTVhhdS00R1JaTUp1UlhobjRMWjA3NGtJZFhWMG85dHBuT2VpVFh4TDZsZWVIRkhESGNpUWlkNWwwSS1FMTJrTnRWcjVHMjZxVU9sam9ycTg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "저속 노화를 가능하게 해주는 NAD 스킨케어 아이템 7",
-     "source": "보그 코리아 (Vogue Korea)",
-     "published_at": "2026-12-25T09:56:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOYWY0UHd4aGhVN0JYNXcxU1E4c0NuaXRrTHMwaWxHcTVJRS0xRUtTM291RjhtUXdraThDZkFHdlV5d25IRU52YmdpS2VLU1lpcjVRMUxvSlVWSWxXQ0t1U3kzTkM4cnRwdkx2Z0VUeGZrZ19MZ0JadnhQTlVkTVg4bjNpeTFKYVJyMzdsVFZmR1psU0QtcC1TY2RTWjFZVUxFZmRoMkQ4R09xMzFLU2UzWnZjbjdSRjFkMkVlcFBFMFE0d05waWxXOHEtSDBNUXdlS0YyNmdSd0RHNUI4OUtidF9XNWIwSVpqSlZ3YnJITGUyWGFrOVRBbzduSVlVRE1GNTFBd3pNMjlzNkIxRFJ6N0dUelpZdVB4eUtuNi1zQXFfLVRLWGZIQmdTUmdBUjk2aTVLMlhlOUU1aHpqUjZR?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-25T15:40:00+09:00"
   }
  ],
  "daily": [
@@ -980,37 +980,12 @@
   },
   {
    "rank": 2,
-   "keyword": "노화",
-   "heat_score": 94,
-   "peak_heat": 82,
-   "appearances": 10,
-   "best_rank": 2,
-   "total_heat": 722.0,
-   "news_count": 42,
-   "traffic": "1000+",
-   "summary": "\"먹으면 젊어진다는 NMN 식품, 항노화 광고부터 확인하세요\" — 뉴스N연합 등 42건이 함께 보도됐어요.",
-   "related_naver": [
-    "노화 뜻",
-    "노환",
-    "저속노화"
-   ],
-   "related_topics": [
-    "노화설계",
-    "개발",
-    "운세"
-   ],
-   "first_seen": "2026-12-25T16:55:22+09:00",
-   "last_seen": "2026-12-25T19:10:22+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 3,
    "keyword": "세종역",
-   "heat_score": 92,
+   "heat_score": 100,
    "peak_heat": 77,
-   "appearances": 10,
+   "appearances": 11,
    "best_rank": 1,
-   "total_heat": 706.0,
+   "total_heat": 762.0,
    "news_count": 41,
    "traffic": "500+",
    "summary": "\"충북도의회 “국토부, KTX세종역 불가 원칙 밝혀야”\" — KBS 뉴스 등 41건이 함께 보도됐어요.",
@@ -1025,8 +1000,25 @@
     "오송역"
    ],
    "first_seen": "2026-12-25T16:55:22+09:00",
-   "last_seen": "2026-12-25T19:10:22+09:00",
+   "last_seen": "2026-12-25T19:25:27+09:00",
    "in_realtime": true
+  },
+  {
+   "rank": 3,
+   "keyword": "노화",
+   "heat_score": 94,
+   "peak_heat": 82,
+   "appearances": 10,
+   "best_rank": 2,
+   "total_heat": 722.0,
+   "news_count": 42,
+   "traffic": "1000+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-25T16:55:22+09:00",
+   "last_seen": "2026-12-25T19:10:22+09:00",
+   "in_realtime": false
   },
   {
    "rank": 4,
