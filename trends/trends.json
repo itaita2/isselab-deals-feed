@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-27",
- "updated_at": "2026-12-27T05:10:24+09:00",
- "updated_at_unix": 1798315824,
+ "updated_at": "2026-12-27T05:25:23+09:00",
+ "updated_at_unix": 1798316723,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,17 +23,17 @@
   },
   "google_news_rss": {
    "ok": 9,
-   "total": 303,
+   "total": 308,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 0,
-   "total": 0,
+   "ok": 1,
+   "total": 1,
    "http": 200
   },
   "news_provider_last": "google_news",
-  "news_provider": "Google News",
-  "fetched_at": "2026-12-27T05:10:24+09:00"
+  "news_provider": "Bing News · Google News",
+  "fetched_at": "2026-12-27T05:25:23+09:00"
  },
  "realtime": [
   {
@@ -42,11 +42,11 @@
    "prev_rank": 1,
    "rank_change": "-",
    "traffic": "100+",
-   "heat_score": 52,
-   "news_count": 0,
+   "heat_score": 56,
+   "news_count": 1,
    "news_new_1h": 0,
-   "news_provider": "",
-   "summary": "아직 잡힌 기사가 없어요. 검색량 100+으로 TOP 10에 올랐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"브라이턴, 풀럼 원정서 4-0 승리…리그 2위 도약\" — 재경일보 보도로 순위에 올랐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -74,7 +74,15 @@
      "from": "suggest"
     }
    ],
-   "articles": [],
+   "articles": [
+    {
+     "title": "브라이턴, 풀럼 원정서 4-0 승리…리그 2위 도약",
+     "source": "재경일보",
+     "published_at": "2026-12-26T18:08:00+09:00",
+     "url": "https://news.jkn.co.kr/post/1199220",
+     "provider": "bing_news"
+    }
+   ],
    "pub_at": "2026-12-27T03:50:00+09:00"
   },
   {
@@ -84,22 +92,22 @@
    "rank_change": "-",
    "traffic": "100+",
    "heat_score": 69,
-   "news_count": 21,
-   "news_new_1h": 0,
+   "news_count": 23,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"Liverpool, Hull City전 Barcola·Gakpo 동반 결장…V…\" — 懂球帝 등 21건이 함께 보도됐어요.",
+   "summary": "\"Farke, Gruyev 자책골에 \"공 보지 않고 패스해선 안 돼\"… Leed…\" — 懂球帝 등 23건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
+    {
+     "label": "프리미어리그",
+     "from": "news"
+    },
     {
      "label": "리버풀",
      "from": "news"
     },
     {
      "label": "시티",
-     "from": "news"
-    },
-    {
-     "label": "프리미어리그",
      "from": "news"
     },
     {
@@ -124,6 +132,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "Farke, Gruyev 자책골에 \"공 보지 않고 패스해선 안 돼\"… Leeds United 27점 6위",
+     "source": "懂球帝",
+     "published_at": "2026-12-27T04:32:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRSWJhMllJcm5INVVKMmdUZWVuYnB6WURYWmNzTXJKLTUxQklpVzRvczV4a3lZUFp6Nnk1UGlSWFdKU29yZXBRWm5BU0JIUjQ?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "Liverpool, Hull City전 Barcola·Gakpo 동반 결장…Van Dijk도 무릎 부상으로 제외",
      "source": "懂球帝",
@@ -150,13 +165,6 @@
      "source": "懂球帝",
      "published_at": "2026-12-27T02:33:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lMWVpT3pmM0R6ci1ISFJKakRhN3NUaHRkdTFHbHdUVU5vSVhQYkxNMzZFenlhREVDaWRJTDl6dFdDQ3NuNWdiTEdWVTU1dzQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "프리미어리그: 브라이튼, 풀럼 원정 4-0 완승…무패 행진 7경기로 확대",
-     "source": "懂球帝",
-     "published_at": "2026-12-27T02:22:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82T0daNi1vbmRUMEdVcGJCSFQ5c1ptY3NzdjhBTTVvT3h5UjhodGVqUjhCNTg0S2NJSjgxenNxZjZWRTI3Y19ULUQ2YzAtdmVXUHl1dldINA?oc=5",
      "provider": "google_news"
     }
    ],
@@ -201,6 +209,10 @@
      "from": "news"
     },
     {
+     "label": "미오탱 디시",
+     "from": "suggest"
+    },
+    {
      "label": "미오탱 김민교",
      "from": "suggest"
     },
@@ -210,10 +222,6 @@
     },
     {
      "label": "미오탱 과거",
-     "from": "suggest"
-    },
-    {
-     "label": "미오탱 디시",
      "from": "suggest"
     }
    ],
@@ -330,8 +338,8 @@
    "keyword": "엄지성",
    "prev_rank": 5,
    "rank_change": "-",
-   "traffic": "100+",
-   "heat_score": 68,
+   "traffic": "200+",
+   "heat_score": 71,
    "news_count": 78,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -423,11 +431,11 @@
    "prev_rank": 6,
    "rank_change": "-",
    "traffic": "5000+",
-   "heat_score": 78,
-   "news_count": 35,
-   "news_new_1h": 1,
+   "heat_score": 79,
+   "news_count": 37,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"헐 시티, 리버풀과 1-1 무승부…홈 무패 이어가\" — 재경일보 등 35건이 함께 보도됐어요.",
+   "summary": "\"전 프리미어리그 부심 \"고메스 1분 퇴장 조치, 100% 옳았다\"\" — 懂球帝 등 37건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -465,10 +473,24 @@
    ],
    "articles": [
     {
+     "title": "전 프리미어리그 부심 \"고메스 1분 퇴장 조치, 100% 옳았다\"",
+     "source": "懂球帝",
+     "published_at": "2026-12-27T04:52:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8yQ2lEaFFidW9lTEhXcWRLWEcwXzh2UlJkZldrWGZ5WFVoRnhWN3kxY1JidDZ2OUtZZnBhSUYzaVMxRkZvbjZ4VS1oOVZ0Yzh6TlJnR004cw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "헐 시티, 리버풀과 1-1 무승부…홈 무패 이어가",
      "source": "재경일보",
      "published_at": "2026-12-27T04:33:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE16amwwdGVRbzRyOUlaZzRRdXhRaTdmbmpKQXJNZ0NRUXpQY09qRE9nS1FRQ1VsQkdyVWtxMnduOENoXzNnUUktc2tTYw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "Farke, Gruyev 자책골에 \"공 보지 않고 패스해선 안 돼\"… Leeds United 27점 6위",
+     "source": "懂球帝",
+     "published_at": "2026-12-27T04:32:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRSWJhMllJcm5INVVKMmdUZWVuYnB6WURYWmNzTXJKLTUxQklpVzRvczV4a3lZUFp6Nnk1UGlSWFdKU29yZXBRWm5BU0JIUjQ?oc=5",
      "provider": "google_news"
     },
     {
@@ -483,20 +505,6 @@
      "source": "懂球帝",
      "published_at": "2026-12-27T03:03:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9pbDVwd19ySXN5NVVQQ1NzVGtwSmFsd2x1VVFNWTdUeFlxSDBLRU9QSmtUTVFBbmxZbWR3d19WS3RaV29Dc0ptVDNZQUNsSGc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Alejandro Balde, Liverpool 이적 선호…Barcelona는 3000만 유로 직접 매각 원해",
-     "source": "懂球帝",
-     "published_at": "2026-12-27T03:03:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBONkZhOWdIU3hUU3RPd1VxV1dPZlpyTkdpNlVhNUFvWThOLWtYMTVXWTJ0eFRRTjc5TlQtS0VqQ0U2S0tEby03bEdZcGt6WXM?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Liverpool, Hull City전서 Gakpo·Barcola 결장… Iraola \"매일 누군가 열과 질병으로 빠졌다\"",
-     "source": "懂球帝",
-     "published_at": "2026-12-27T02:33:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lMWVpT3pmM0R6ci1ISFJKakRhN3NUaHRkdTFHbHdUVU5vSVhQYkxNMzZFenlhREVDaWRJTDl6dFdDQ3NuNWdiTEdWVTU1dzQ?oc=5",
      "provider": "google_news"
     }
    ],
@@ -520,11 +528,11 @@
      "from": "suggest"
     },
     {
-     "label": "레스터 시티 대 afc 윔블던 통계",
+     "label": "레스터 시티 대 afc 윔블던 순위",
      "from": "suggest"
     },
     {
-     "label": "레스터 시티 대 afc 윔블던 순위",
+     "label": "레스터 시티 대 afc 윔블던 통계",
      "from": "suggest"
     }
    ],
@@ -560,10 +568,10 @@
    "rank_change": "-",
    "traffic": "500+",
    "heat_score": 68,
-   "news_count": 97,
-   "news_new_1h": 3,
+   "news_count": 98,
+   "news_new_1h": 4,
    "news_provider": "Google News",
-   "summary": "\"충북 농업 기반 ‘물꼬’…1082억원 국비사업 확보\" — 공뉴스 등 97건이 함께 보도됐어요.",
+   "summary": "\"도민 10명 중 8명 “사회연대경제 필요”\" — 메가충청뉴스 등 98건이 함께 보도됐어요.",
    "related_naver": [
     "기상청 날씨누리",
     "기상청",
@@ -580,15 +588,15 @@
      "from": "news"
     },
     {
-     "label": "경찰에",
-     "from": "news"
-    },
-    {
      "label": "선물",
      "from": "news"
     },
     {
      "label": "비번",
+     "from": "news"
+    },
+    {
+     "label": "경찰에",
      "from": "news"
     },
     {
@@ -610,6 +618,20 @@
    ],
    "articles": [
     {
+     "title": "도민 10명 중 8명 “사회연대경제 필요”",
+     "source": "메가충청뉴스",
+     "published_at": "2026-12-27T05:04:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xXy1qS0ZzWnVmam1vODc4c0FpVGRQbXJGbnZhNlN3V2ROVy1JVDRYREFKVGFWbDNob3FlbzNuejRDWTJyZDRfXzdqeUItZzEyTkVKMHNLaHM3bWJjNnFSd01hdHRVbDBnVEl4Tg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "유권자 회귀본능에 기댔다가는 파산이 먼저 [김관옥의 퍼스펙티브]",
+     "source": "주간조선",
+     "published_at": "2026-12-27T05:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxbldRVmxOMjRyWDB6NDNWbF9scVJwSUMtcERsRmtqcVRwM3QwY0dna0lFc1ZVUVpFZkM2ZGNwZ3ZRNVlDbnNhUDZ6d0prcVl3ZXNWMXY0MG1xbXIxLUlZTlJVRnItV2FVR0Nr?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "충북 농업 기반 ‘물꼬’…1082억원 국비사업 확보",
      "source": "공뉴스",
      "published_at": "2026-12-27T05:00:00+09:00",
@@ -628,20 +650,6 @@
      "source": "제민일보",
      "published_at": "2026-12-27T04:21:25+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HdW1LZlJURmJMSmVFWlFNZmNCc1czd09naUUxTFJUQ1dwSVNNbU55a3JuOXFsa1N1aXV5Zk1GcnYtNFVOa08wRTVKQXpvWk53SDgxTmpUT1ZHaFpWRjVkZl95TVR3NWc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "남아공 이겼으면 韓 축구 달라졌을 것이란 착각",
-     "source": "주간조선",
-     "published_at": "2026-12-27T04:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IZ3RRNUFvanhXVWtUXzVzMU1ia1Z2cDV1NzJyLU0tRmdrWmI2VGF1bzcwN1F1dDY2UlNMVnRfU3dKNVRRT0E2OGhUbTVmeld0ajFwTXMtb2hKRE1iSnM5andlWXpBaU5pQXlR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘먼’ 그 무엇",
-     "source": "당당뉴스",
-     "published_at": "2026-12-27T03:09:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2eFR6WmNfOFJWeXk4RkNxV25ITWtBVUY3VXY0aG5wTmdyMzNLNFN2MlJpay1QdGtjd0taS3BtQXUzVGVLMkllcFNLY2pwV09FM2Q5cXp2dVdBWFlqNjBYZ3FlVkI4VjZlamxQeTlhYw?oc=5",
      "provider": "google_news"
     }
    ],
@@ -807,12 +815,12 @@
    "keyword": "기사",
    "heat_score": 100,
    "peak_heat": 93,
-   "appearances": 13,
+   "appearances": 14,
    "best_rank": 1,
-   "total_heat": 1065.0,
-   "news_count": 97,
+   "total_heat": 1133.0,
+   "news_count": 98,
    "traffic": "500+",
-   "summary": "\"충북 농업 기반 ‘물꼬’…1082억원 국비사업 확보\" — 공뉴스 등 97건이 함께 보도됐어요.",
+   "summary": "\"도민 10명 중 8명 “사회연대경제 필요”\" — 메가충청뉴스 등 98건이 함께 보도됐어요.",
    "related_naver": [
     "기상청 날씨누리",
     "기상청",
@@ -820,21 +828,21 @@
    ],
    "related_topics": [
     "버스기사",
-    "경찰에",
-    "선물"
+    "선물",
+    "비번"
    ],
    "first_seen": "2026-12-27T02:10:22+09:00",
-   "last_seen": "2026-12-27T05:10:24+09:00",
+   "last_seen": "2026-12-27T05:25:23+09:00",
    "in_realtime": true
   },
   {
    "rank": 2,
    "keyword": "군함",
-   "heat_score": 99,
+   "heat_score": 98,
    "peak_heat": 81,
-   "appearances": 16,
+   "appearances": 17,
    "best_rank": 1,
-   "total_heat": 1053.0,
+   "total_heat": 1107.0,
    "news_count": 29,
    "traffic": "500+",
    "summary": "\"미 해군 군함 쿠바 해안 인근 포착…긴장 고조\" — 재경일보 등 29건이 함께 보도됐어요.",
@@ -849,13 +857,13 @@
     "우려"
    ],
    "first_seen": "2026-12-27T01:38:00+09:00",
-   "last_seen": "2026-12-27T05:10:24+09:00",
+   "last_seen": "2026-12-27T05:25:23+09:00",
    "in_realtime": true
   },
   {
    "rank": 3,
    "keyword": "셀틱 대 머더웰",
-   "heat_score": 91,
+   "heat_score": 85,
    "peak_heat": 67,
    "appearances": 17,
    "best_rank": 2,
@@ -871,8 +879,29 @@
   },
   {
    "rank": 4,
+   "keyword": "헐 시티 대 리버풀",
+   "heat_score": 83,
+   "peak_heat": 93,
+   "appearances": 11,
+   "best_rank": 1,
+   "total_heat": 937.0,
+   "news_count": 37,
+   "traffic": "5000+",
+   "summary": "\"전 프리미어리그 부심 \"고메스 1분 퇴장 조치, 100% 옳았다\"\" — 懂球帝 등 37건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    "프리미어리그",
+    "경기",
+    "12월"
+   ],
+   "first_seen": "2026-12-27T02:55:24+09:00",
+   "last_seen": "2026-12-27T05:25:23+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 5,
    "keyword": "임종훈",
-   "heat_score": 88,
+   "heat_score": 82,
    "peak_heat": 78,
    "appearances": 15,
    "best_rank": 1,
@@ -887,9 +916,9 @@
    "in_realtime": false
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "spurs vs bournemouth",
-   "heat_score": 81,
+   "heat_score": 77,
    "peak_heat": 78,
    "appearances": 15,
    "best_rank": 1,
@@ -904,30 +933,9 @@
    "in_realtime": false
   },
   {
-   "rank": 6,
-   "keyword": "헐 시티 대 리버풀",
-   "heat_score": 81,
-   "peak_heat": 93,
-   "appearances": 10,
-   "best_rank": 1,
-   "total_heat": 858.0,
-   "news_count": 35,
-   "traffic": "5000+",
-   "summary": "\"헐 시티, 리버풀과 1-1 무승부…홈 무패 이어가\" — 재경일보 등 35건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    "프리미어리그",
-    "경기",
-    "12월"
-   ],
-   "first_seen": "2026-12-27T02:55:24+09:00",
-   "last_seen": "2026-12-27T05:10:24+09:00",
-   "in_realtime": true
-  },
-  {
    "rank": 7,
    "keyword": "입스위치 대 브렌트퍼드",
-   "heat_score": 74,
+   "heat_score": 70,
    "peak_heat": 68,
    "appearances": 13,
    "best_rank": 1,
@@ -946,9 +954,9 @@
    "keyword": "웨스트 햄 대 노리치 시티",
    "heat_score": 69,
    "peak_heat": 64,
-   "appearances": 14,
+   "appearances": 15,
    "best_rank": 1,
-   "total_heat": 740.0,
+   "total_heat": 780.0,
    "news_count": 3,
    "traffic": "200+",
    "summary": "\"링컨 시티 대 웨스트 브로미치 중계 – 챔피언십 실시간 무료 생중계 | All…\" — 懂球帝 등 3건이 함께 보도됐어요.",
@@ -959,13 +967,13 @@
     "웨스트 햄 대 노리치 시티 방송 채널"
    ],
    "first_seen": "2026-12-27T01:55:23+09:00",
-   "last_seen": "2026-12-27T05:10:24+09:00",
+   "last_seen": "2026-12-27T05:25:23+09:00",
    "in_realtime": true
   },
   {
    "rank": 9,
    "keyword": "박주민",
-   "heat_score": 67,
+   "heat_score": 63,
    "peak_heat": 74,
    "appearances": 11,
    "best_rank": 3,
@@ -982,7 +990,7 @@
   {
    "rank": 10,
    "keyword": "울브스 대 스완지 시티",
-   "heat_score": 66,
+   "heat_score": 62,
    "peak_heat": 64,
    "appearances": 13,
    "best_rank": 2,
@@ -1003,5 +1011,5 @@
   "news_count": 60,
   "at": "2026-12-26T23:55:23+09:00"
  },
- "daily_runs": 22
+ "daily_runs": 23
 }
