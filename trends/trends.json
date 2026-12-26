@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-26",
- "updated_at": "2026-12-26T13:25:41+09:00",
- "updated_at_unix": 1798259141,
+ "updated_at": "2026-12-26T13:40:21+09:00",
+ "updated_at_unix": 1798260021,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,31 +22,31 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": 503
-  },
-  "bing_news_rss": {
    "ok": 10,
-   "total": 117,
+   "total": 390,
    "http": 200
   },
-  "news_provider_last": "bing_news",
-  "news_provider": "Bing News",
-  "fetched_at": "2026-12-26T13:25:41+09:00"
+  "bing_news_rss": {
+   "ok": 0,
+   "total": 0,
+   "http": null
+  },
+  "news_provider_last": "google_news",
+  "news_provider": "Google News",
+  "fetched_at": "2026-12-26T13:40:21+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "류근",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "100+",
-   "heat_score": 82,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"조희대 탄핵 반대하면 부모님 배신인가... 전남대생들에 '극우 좀비' 비난한…\" — 인사이트 on MSN 등 12건이 함께 보도됐어요.",
+   "heat_score": 66,
+   "news_count": 8,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"류근 시인, 전남대 향해 \"10% 극우 좀비 난동\" 독설\" — 내외일보 등 8건이 함께 보도됐어요.",
    "related_naver": [
     "류근 시인",
     "류근일",
@@ -59,15 +59,15 @@
    ],
    "related_topics": [
     {
-     "label": "전남대",
-     "from": "news"
-    },
-    {
-     "label": "탄핵",
+     "label": "시인",
      "from": "news"
     },
     {
      "label": "조희대",
+     "from": "news"
+    },
+    {
+     "label": "전남대는",
      "from": "news"
     },
     {
@@ -93,39 +93,39 @@
    ],
    "articles": [
     {
-     "title": "조희대 탄핵 반대하면 부모님 배신인가... 전남대생들에 '극우 좀비' 비난한 류근 시인",
-     "source": "인사이트 on MSN",
-     "published_at": "2026-12-26T05:02:24+09:00",
-     "url": "https://www.msn.com/ko-kr/news/news/%EC%A1%B0%ED%9D%AC%EB%8C%80-%ED%83%84%ED%95%B5-%EB%B0%98%EB%8C%80%ED%95%98%EB%A9%B4-%EB%B6%80%EB%AA%A8%EB%8B%98-%EB%B0%B0%EC%8B%A0%EC%9D%B8%EA%B0%80-%EC%A0%84%EB%82%A8%EB%8C%80%EC%83%9D%EB%93%A4%EC%97%90-%EA%B7%B9%EC%9A%B0-%EC%A2%80%EB%B9%84-%EB%B9%84%EB%82%9C%ED%95%9C-%EB%A5%98%EA%B7%BC-%EC%8B%9C%EC%9D%B8/ar-AA2kllbT",
-     "provider": "bing_news"
+     "title": "류근 시인, 전남대 향해 \"10% 극우 좀비 난동\" 독설",
+     "source": "내외일보",
+     "published_at": "2026-12-26T13:33:47+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MaU9FQzVjQjdjVlJyc0VaMnJmV2ZsRXVCbng1VUVGUHNVdUtiSW9LMGJES25Sc09scWloRFpDRGh5dlo5MUt2MklLdUNwWFI5U1lIVEZXbmFTTVBHRVlRSmdNOWtzenNxaE1kdm15OA?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "李대통령, 국민의힘에 필버 철회 촉구…발단인 '曺 탄핵'엔 침묵",
-     "source": "데일리안 on MSN",
-     "published_at": "2026-12-26T03:50:00+09:00",
-     "url": "https://www.msn.com/ko-kr/news/other/%EF%A7%A1%EB%8C%80%ED%86%B5%EB%A0%B9-%EA%B5%AD%EB%AF%BC%EC%9D%98%ED%9E%98%EC%97%90-%ED%95%84%EB%B2%84-%EC%B2%A0%ED%9A%8C-%EC%B4%89%EA%B5%AC-%EB%B0%9C%EB%8B%A8%EC%9D%B8-%E6%9B%BA-%ED%83%84%ED%95%B5-%EC%97%94-%EC%B9%A8%EB%AC%B5/ar-AA2klX7L",
-     "provider": "bing_news"
+     "title": "'5·18' 내세워 전남대생 비난한 류근 시인에…한동훈 \"당신들이 진짜 배신자\"",
+     "source": "데일리안",
+     "published_at": "2026-12-26T12:06:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPeDJlTXBGMC1FeUtmalZyZDRfY2VIbDQ1RXNIZ0NyYUZKN3BONUtyV0xURjhibHZNRVhKNzkzbl9WSnpyOUJvekR6T0RQRklzVjRhb0hza1hmMWRWcFEya3lFU1h3blFtU3dIeHJRdXBwUU1YTHcwLVhMbVAyMjlIeGpZbmxnSDl6QVhxeFV2VTZHNnVVRVlZVFh1SjF1aHhGa0NEaHlseXBOYXgzQ1d1THlvLUNSdV8tNHM1cExETFpjZW42eXdWclN2cl94YS1vMDBXN0xuSzI2ZEpHR2EwZkM1alpGYUZmVnpaMHFHakhqSzBfQkxv?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "생각의 창｜'그리운 남쪽'이 묻는다, 광주의 기억은 누구 것인가",
-     "source": "OBC",
-     "published_at": "2026-12-26T00:00:00+09:00",
-     "url": "https://www.theonetv.kr/news/articleView.html?idxno=258397",
-     "provider": "bing_news"
+     "title": "류근 시인 “광주는, 전남대는 그러면 안 되는 거였다…잡범 조희대 지키려 선배·부모·형제 배신”",
+     "source": "주간경향",
+     "published_at": "2026-12-26T10:28:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yQzdJNkFBeTJkTERFUHZWZ1ppcjNxRWJaLVp2VW16N2xYMmJ2OHJhdzBDZzFlVk80bG11cll2QUlaWEVzTTc3MTR1azhPbmo2d3c5R3JfeEp1RExHeEE?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "류근, 전남대 학생들 탄핵 규탄에 “광주는 그러면 안 되는 거였다”",
-     "source": "스페셜타임스",
-     "published_at": "2026-12-25T23:20:00+09:00",
-     "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=502566",
-     "provider": "bing_news"
+     "title": "류근 “광주는, 전남대는 그러면 안 되는 거였다…선배·부모·형제들 배신”",
+     "source": "경기일보",
+     "published_at": "2026-12-26T09:05:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0ZndzWmlCNzhkQXhFR2FNTGhfT3p4WmdVM1JTdnJveGlSNDhuSFZIZUY5UFdKQktZUm9nUUhGV0NKWVhRanZMSXdYUVc3U0dWb21YRThWUTFIUHM?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "류근 전남대 비판, '광주는, 전남대는 그러면 안 되는 거였다'…곽재구 시인과 5·18",
-     "source": "베리타스",
-     "published_at": "2026-12-25T23:16:00+09:00",
-     "url": "https://veritas.kr/news/39610",
-     "provider": "bing_news"
+     "title": "류근 시인, 조희대 대법원장 탄핵 반대 움직임을 보이는 대학가를 향해 비판",
+     "source": "정경시사 FOCUS",
+     "published_at": "2026-12-26T08:33:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjM3h2eGtDZ2hQaTZjbTdJYzNUbTd3SC16ajFiSzdLZmVlaTMzNGp1QUlwTkpiQ2JpS1BtMThMcXg1Vk1uVkFQYnp4c1RYWnFCQkVsOVJYR1FxUXJXb0M1LVJaNVliN1h4?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-26T12:10:00+09:00"
@@ -133,16 +133,32 @@
   {
    "rank": 2,
    "keyword": "протест",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "100+",
-   "heat_score": 79,
-   "news_count": 12,
+   "heat_score": 64,
+   "news_count": 9,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"Радикальный протест в Сеуле\" — haqqin 등 12건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"[News Today] “Impeachment to protest ruling…\" — KBS 뉴스 등 9건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
+    {
+     "label": "protest",
+     "from": "news"
+    },
+    {
+     "label": "Impeachment",
+     "from": "news"
+    },
+    {
+     "label": "impeachment",
+     "from": "news"
+    },
+    {
+     "label": "Students",
+     "from": "news"
+    },
     {
      "label": "протестант",
      "from": "suggest"
@@ -158,51 +174,43 @@
     {
      "label": "протест или протэст",
      "from": "suggest"
-    },
-    {
-     "label": "протесты навального 2021",
-     "from": "suggest"
-    },
-    {
-     "label": "протестанты",
-     "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "Радикальный протест в Сеуле",
-     "source": "haqqin",
-     "published_at": "2026-12-25T21:17:00+09:00",
-     "url": "https://haqqin.az/newsarchive/402360",
-     "provider": "bing_news"
+     "title": "[News Today] “Impeachment to protest rulings”",
+     "source": "KBS 뉴스",
+     "published_at": "2026-12-24T03:49:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YU3AxT1RWY1NHMk8zRVY3MlB4UFJkeGhxQ3dxU3BRLTMtZW5DTGNIelNEcFNhRlZ6Y2tWYkNKVk12c0dSV19OVS02SkdaR0VyS1VWMUd5bWhEbDg?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "Серафимовски: До крајот на годината ќе бидат исплатени средствата за кочанските ...",
-     "source": "kurir",
-     "published_at": "2026-12-24T17:26:00+09:00",
-     "url": "https://kurir.mk/vesti/makedonija/serafimovski-do-krajot-na-godinata-ke-bidat-isplateni-sredstvata-za-kochanskite-orizoproizvoditeli-za-predadena-orizova-arpa/",
-     "provider": "bing_news"
+     "title": "Judges protest impeachment",
+     "source": "KBS 뉴스",
+     "published_at": "2026-12-24T01:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYSWpnaE9IZUg2akZ0RGU4QmlMTWNsNTduUmlaWlJ3RDJoa0NMazBNMHlZdWdveFN0cThEUlZ1andQRENjZGgwTUM1ZkJXZ1F4YWJzZzk3eVlCbWc?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "„Ако пламнем, кой ще бъде отговорен?“: 5 месеца теч на гореща вода в столичен блок, хората са ...",
-     "source": "bTV Новините",
-     "published_at": "2026-12-24T09:12:00+09:00",
-     "url": "https://btvnovinite.bg/predavania/tazi-sutrin/ako-plamnem-koj-shte-bade-otgovoren-5-meseca-tech-na-goreshta-voda-v-stolichen-blok-horata-sa-gotovi-za-protest.html",
-     "provider": "bing_news"
+     "title": "South Korean Students Protest Impeachment of Supreme Court Chief Justice",
+     "source": "Radio Seoul",
+     "published_at": "2026-12-24T00:29:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJTmVHbGFNR3VPU2Z4THdTakpTRm9IY0NFaWZuWEJBclViTU1qcmFTTUFvcjRPSlpjWkwzRG45TnVrcFlDd05iOFV0U0JKNnVCMzdPOGdlUG9pZw?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "Одесситы вышли на протест из-за затянувшегося блэкаута",
-     "source": "NEWS.ru",
-     "published_at": "2026-12-23T22:47:00+09:00",
-     "url": "https://news.ru/europe/odessity-vyshli-na-protest-iz-za-zatyanuvshegosya-blekauta",
-     "provider": "bing_news"
+     "title": "“Who is Lee Soo-man?”···Chinese A2O SOUL fans send protest truck [K-Pop Scene]",
+     "source": "스포츠경향",
+     "published_at": "2026-12-23T14:47:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mVDd5TEF4LUZWWjloRnVhc1p5UUl1b1dlc0oxUkp3bEpMRFNUdFptcU1adjkteEdJdGFsbnR4dzN6dmpTRDVodHFtU3ZiVnBsTnVmdk5MZDhydHhFNXd1ci1B?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "Працівники Клеванської лікарні знову вийшли на протест проти реорганізації закладу",
-     "source": "Суспільне",
-     "published_at": "2026-12-23T21:00:00+09:00",
-     "url": "https://suspilne.media/rivne/1469281-pracivniki-klevanskoi-likarni-znovu-vijsli-na-protest-proti-reorganizacii-zakladu/",
-     "provider": "bing_news"
+     "title": "강으로 흘러든 광산 오염수…분노한 칠레 시민들",
+     "source": "연합뉴스",
+     "published_at": "2026-12-23T05:45:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTlphaVVla0YzRDNqc3dNNkdRd1F2dUlBQjFMbktPeFBTUkoyQzJrWl9tTEY1TDhXY0pqdlRMQ3B6SS1OSURyTGFvbk1tVnhFTU5KcVBWUWt6QlVQMUFTeDRoa1U3Nkp1WEtMYU9VbzlQTmxYOFhJMk9KWjhJRmV3QV93?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-26T11:50:00+09:00"
@@ -210,14 +218,14 @@
   {
    "rank": 3,
    "keyword": "재건축",
-   "prev_rank": 2,
-   "rank_change": "▼1",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "1000+",
-   "heat_score": 86,
-   "news_count": 11,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"부천 중동 1기 신도시 재건축 본궤도…5개 구역 특별정비계획 심의 통과\" — 브릿지경제 on MSN 등 11건이 함께 보도됐어요.",
+   "heat_score": 85,
+   "news_count": 84,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"재건축 신속화합 프로젝트 성과 빛났다\" — 강남내일신문 등 84건이 함께 보도됐어요.",
    "related_naver": [
     "재건축 분담금",
     "재건축 절차",
@@ -234,15 +242,15 @@
      "from": "news"
     },
     {
-     "label": "중동",
-     "from": "news"
-    },
-    {
      "label": "통과",
      "from": "news"
     },
     {
-     "label": "확대",
+     "label": "구역",
+     "from": "news"
+    },
+    {
+     "label": "심의",
      "from": "news"
     },
     {
@@ -258,45 +266,45 @@
      "from": "suggest"
     },
     {
-     "label": "재건축 절차",
+     "label": "재건축 예정 아파트",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "부천 중동 1기 신도시 재건축 본궤도…5개 구역 특별정비계획 심의 통과",
-     "source": "브릿지경제 on MSN",
-     "published_at": "2026-12-26T02:16:22+09:00",
-     "url": "https://www.msn.com/ko-kr/news/other/%EB%B6%80%EC%B2%9C-%EC%A4%91%EB%8F%99-1%EA%B8%B0-%EC%8B%A0%EB%8F%84%EC%8B%9C-%EC%9E%AC%EA%B1%B4%EC%B6%95-%EB%B3%B8%EA%B6%A4%EB%8F%84-5%EA%B0%9C-%EA%B5%AC%EC%97%AD-%ED%8A%B9%EB%B3%84%EC%A0%95%EB%B9%84%EA%B3%84%ED%9A%8D-%EC%8B%AC%EC%9D%98-%ED%86%B5%EA%B3%BC/ar-AA2klxc6",
-     "provider": "bing_news"
+     "title": "재건축 신속화합 프로젝트 성과 빛났다",
+     "source": "강남내일신문",
+     "published_at": "2026-12-26T12:50:12+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00aGRyVW9CQndVWjNNOFAybzh1U2VscXU3a3JwbkRwV2ZTS2VOQXRvc1FTY2NDak1abFhYZkhCVGhMemRpOVdzX0s4d1U5bDZicXp3aXhaRlA2TnE1S1FJQWJ3WHFpOXBYTXo0?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "새 상가 말고 돈으로 달라니…은마 재건축 덮친 '9000억 복병' [이슬기의 새집다오]",
-     "source": "네이트 뉴스",
-     "published_at": "2026-12-26T01:01:00+09:00",
-     "url": "https://news.nate.com/view/20261226n02698",
-     "provider": "bing_news"
-    },
-    {
-     "title": "재개발 재건축 입주권 차이 총정리 자격 요건과 세금 비교",
-     "source": "재경일보",
-     "published_at": "2026-12-25T23:03:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1197069",
-     "provider": "bing_news"
+     "title": "끝난 재건축을 끝내지 않는 조합, 보고만으로는 부족하다",
+     "source": "고령자주택신문",
+     "published_at": "2026-12-26T10:46:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1SS0RzaWtUUDVVc2JWSlFZWTJYZFBuSHJUUEZ4TkNnUWdOUDR5TG1pT0VDVG8zZ3VGZExKUDZoOW5XYlZ0UkJOM1ZVb0VBamwtVV9EX1Q2MmI4d3ZkUk5yZ3lEbm5HTUxSN1FnUG5TOXJzUQ?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "부천시, 재개발·재건축 갈등 예방 나선다…'전문가지원단' 확대 운영",
-     "source": "파이낸셜뉴스",
-     "published_at": "2026-12-25T21:45:00+09:00",
-     "url": "https://www.fnnews.com/news/202612261045281966",
-     "provider": "bing_news"
+     "source": "뉴스1",
+     "published_at": "2026-12-26T10:44:40+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wTnZFeXNoR3ZpSm5BQThKcFgzWG4yQVFyQ2NENG9hRlNvTU8wNDRqbGpZM2p1azlPUzFSdWtONTUwNDZSekJ6YmRLWVZPUlV4TnRmOA?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "의정부시, 재개발·재건축 속도 높인다…전문가 10명 투입 지연 해소",
-     "source": "아시아경제",
-     "published_at": "2026-12-25T21:07:00+09:00",
-     "url": "https://www.asiae.co.kr/article/2026122520075858231",
-     "provider": "bing_news"
+     "title": "경남도, 재개발·재건축 표준정관 시행…“공사비 검증 결과 총회에 공개”",
+     "source": "고령자주택신문",
+     "published_at": "2026-12-26T10:37:37+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QekhRWW5RV1ZBZFVJWU5VZnMycXVEeGZaODlIQkg0ekhCQ1N6ZTdTS2xVc3YxUlRySnBCWGhUal9NMTVsWE1zQTI2b3dlM2FHTUFWUF9INXJaanVWRmxxNDZpbjlnT05SUjZaekZVbGJpdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "강남 재건축 매매가 하락 은마 29억 잠실주공 39억 거래",
+     "source": "기독일보",
+     "published_at": "2026-12-26T10:37:27+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53QzB3ZmlEVnlkRUZiVTFLakFkYU55T3A4eXRBRFlWOXE2aXhOcmpxa1BkTFJWSEtnZjVqQ29pdUNHSUZfV2dnV0ZHeFhFblVLT2RCOXBBONIBXEFVX3lxTE83ZTRKY1FlTExDZExyckhDZmhRR1Fsa1R5QXUxUGR2cmFUcFhxTkNqdVFvc2MzVTZzYWloQmp0UTRBNkc5Mm1ORnpmSGRnYWZvclhoVzZkYmN1YW1D?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-26T11:30:00+09:00"
@@ -304,14 +312,14 @@
   {
    "rank": 4,
    "keyword": "하정우",
-   "prev_rank": 3,
-   "rank_change": "▼1",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "2000+",
-   "heat_score": 86,
-   "news_count": 11,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"\"이거 '하정우 와인'이네\" 성수동에 긴 줄...작품·굿즈도 한눈에[리얼로그M]\" — 머니투데이 등 11건이 함께 보도됐어요.",
+   "heat_score": 84,
+   "news_count": 69,
+   "news_new_1h": 2,
+   "news_provider": "Google News",
+   "summary": "\"하정우·차정원 결혼식에 모인 역대 미스코리아 진·선\" — 재경일보 등 69건이 함께 보도됐어요.",
    "related_naver": [
     "하정우 차정원",
     "하정우 결혼식",
@@ -328,11 +336,11 @@
      "from": "news"
     },
     {
-     "label": "차정원",
+     "label": "마키키",
      "from": "news"
     },
     {
-     "label": "답례품",
+     "label": "샴페인",
      "from": "news"
     },
     {
@@ -344,11 +352,11 @@
      "from": "suggest"
     },
     {
-     "label": "하정우 와인",
+     "label": "하정우 아빠",
      "from": "suggest"
     },
     {
-     "label": "하정우 아빠",
+     "label": "하정우 와인",
      "from": "suggest"
     },
     {
@@ -358,39 +366,39 @@
    ],
    "articles": [
     {
+     "title": "하정우·차정원 결혼식에 모인 역대 미스코리아 진·선",
+     "source": "재경일보",
+     "published_at": "2026-12-26T12:52:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5BbkE3QUl5bTdZTXNkV0ZlSjBIakF5Q19aQ2NUWjQ2U0VLOVV0RXNqT3N1T3dmbHppVlgtQzZNTnIybUpkOVhZTlZadw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "성시경, 하정우 결혼식 축가 비화 공개…유명인 많아 긴장",
+     "source": "재경일보",
+     "published_at": "2026-12-26T12:40:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40Uk1QZ3V3M0Y5SUthbGdqaGJUdDZjTkZYWHNsVi0tODRmV1M1TWRuYXFJV29wOUd4QUtua28yc3dNdHQtbkgxWkZ6NA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "하정우 결혼식 답례품 와인, 전국 세븐일레븐서 판매",
+     "source": "재경일보",
+     "published_at": "2026-12-26T12:34:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9nNGpKOUd1cnJIaXlCcXhEZk1BVm1sWU94a09XTlBLb0lqSnFLamN0SzBGeEVnalRLeTIyMk1mUnRTZUt0dTBwbFBTbw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "스벅 건물로 46억, 집 팔아 23억 번 하정우…정몽준·싸이 사는 ‘120억 집’으로 [초고가 주택 그들이 사는 세상]",
+     "source": "헤럴드경제",
+     "published_at": "2026-12-26T07:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52eXNPM1BOVjVwM0c5RVlHVXZiREs0VXo4Q295RTFxZzNYSDQzdHJYa0xDMHpMelBMNWItTnU5cG40aXUwRG1aYzQ0VDBrSXFQS0xHc1dR?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "\"이거 '하정우 와인'이네\" 성수동에 긴 줄...작품·굿즈도 한눈에[리얼로그M]",
      "source": "머니투데이",
-     "published_at": "2026-12-25T17:59:00+09:00",
-     "url": "https://www.mt.co.kr/living/2026/12/26/2026122413485349041",
-     "provider": "bing_news"
-    },
-    {
-     "title": "다 아는 얼굴인데 왜 굳이?…‘강아지 부부’ 된 하정우♥차정원",
-     "source": "스포츠서울",
-     "published_at": "2026-12-25T17:22:00+09:00",
-     "url": "https://www.sportsseoul.com/news/read/1658785",
-     "provider": "bing_news"
-    },
-    {
-     "title": "하정우 결혼식 축가 부담됐다 토로…성시경, '더 시즌즈'서 지창욱과 비하인드 공개",
-     "source": "tenasia.co.kr",
-     "published_at": "2026-12-25T14:59:00+09:00",
-     "url": "https://www.tenasia.co.kr/article/2026122521104",
-     "provider": "bing_news"
-    },
-    {
-     "title": "하정우 결혼식 답례품 뭐길래…엿새 만에 4500명 몰렸다",
-     "source": "한국경제",
-     "published_at": "2026-12-25T12:01:00+09:00",
-     "url": "https://www.hankyung.com/article/202612241216i",
-     "provider": "bing_news"
-    },
-    {
-     "title": "성시경, 시상식 뺨쳤던 '하정우 결혼식' 축가 비화..\"유명인 너무 많아 긴장\" (고막남친)",
-     "source": "미주중앙일보",
-     "published_at": "2026-12-25T07:12:00+09:00",
-     "url": "https://www.koreadaily.com/article/20261225061335451",
-     "provider": "bing_news"
+     "published_at": "2026-12-26T07:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04QWZRZi1tbHdHMkJaXzNDMkp1VVpJeHJland6cE9ROWNjWnhHY1E0LTZzOGhRb0VUeU8wZDV0RlFyNU83V21yeG9NMF9POG11RkU5RHVVR2h4ZTh0UmxPVFppTENtYmpXUGfSAW9BVV95cUxNa1Z2YmViNXBhcGlZa2lUS2lFNGNYWmR4bUR2bkp3LTI2dVR3ajVxdHRtT1FVSG0zWERtQ2VBX29iS2ZKdWpLeC0yNV8tV2pOMzBkNVE0MW51eE5BekxtVE9qUmVxeFZBNjBxQjMtSms?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-26T11:30:00+09:00"
@@ -398,14 +406,14 @@
   {
    "rank": 5,
    "keyword": "총학생회",
-   "prev_rank": 4,
-   "rank_change": "▼1",
-   "traffic": "200+",
-   "heat_score": 73,
-   "news_count": 12,
+   "prev_rank": 5,
+   "rank_change": "-",
+   "traffic": "500+",
+   "heat_score": 77,
+   "news_count": 100,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"“정치 성향 떠나 후배들 기특” 대구대 학생총회 졸업생 후원 잇따라\" — 서울신문 등 12건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"과잠 벗어 단상에 건 부산대 총학생회장…‘남부대공’ 별명까지\" — 동아일보 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "전국대학총학생회",
     "총학생회 시국선언",
@@ -418,24 +426,20 @@
    ],
    "related_topics": [
     {
-     "label": "국민동의청원",
-     "from": "news"
-    },
-    {
-     "label": "전북대",
-     "from": "news"
-    },
-    {
-     "label": "서울대",
-     "from": "news"
-    },
-    {
-     "label": "10개",
+     "label": "탄핵",
      "from": "news"
     },
     {
      "label": "총학생회장",
-     "from": "suggest"
+     "from": "news"
+    },
+    {
+     "label": "학생총회",
+     "from": "news"
+    },
+    {
+     "label": "규탄",
+     "from": "news"
     },
     {
      "label": "총학생회 학생 총회",
@@ -448,58 +452,118 @@
     {
      "label": "총학생회 장 얼굴",
      "from": "suggest"
+    },
+    {
+     "label": "총학생회 학생 총회 차이",
+     "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "“정치 성향 떠나 후배들 기특” 대구대 학생총회 졸업생 후원 잇따라",
-     "source": "서울신문",
-     "published_at": "2026-12-25T23:34:00+09:00",
-     "url": "https://www.seoul.co.kr/news/society/2026/12/26/20261226500016",
-     "provider": "bing_news"
+     "title": "과잠 벗어 단상에 건 부산대 총학생회장…‘남부대공’ 별명까지",
+     "source": "동아일보",
+     "published_at": "2026-12-26T11:38:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QWmo0U0YzOGJtQl8yZzNsTGlId0xmNktqbEVsUHdDUzd6ZjE1WEcyMmU5eXF6Q1ZhSllzb1lQRG5hTFhGVE9CRmRzTjRRZDViQzgwbHFTdkFPcXdPRkltRXdvZTdOTGJKQmhrZkdxV0RpaV9fYVHSAWZBVV95cUxQRndMNEVfc29HY3o2UGxCUnlsOHNFSFZMY1E4bG1DYUdBVkZTQW12TWx3cVZRd0RWZXpHWnc0ckZnMlItMTI1amljc3VaY0JWbmxHbmxyMTNhN1UxeXlUN0FmOEJsc0E?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "전북대 총학생회, ‘서울대 10개 만들기’ 국민동의청원",
-     "source": "MTN 뉴스",
-     "published_at": "2026-12-24T23:14:00+09:00",
-     "url": "https://news.mtn.co.kr/article/2026122417325949773",
-     "provider": "bing_news"
+     "title": "대법원장 탄핵소추에 격동하는 대학가… KAIST 학부 총학생회, 28일 비상학생총회 개최",
+     "source": "카이스트신문",
+     "published_at": "2026-12-26T11:19:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tNkV3Q0Z2RUgxWlJCMVhJR29XamtYQWpUdk5oVmdKa1lPNk1rMndzZGVIS2N2aXZra0Q2ZkhkLUF6aUVOMGQ3Z2tYSHR1dzhKSTZ1OHNQdkFIdjkwRHFreUZQNEtjNl9LM0JF?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "'조희대 탄핵규탄' 총학생회 공동행동 \"정치권 책임 있는 응답 들을 때\"",
-     "source": "SBS 뉴스",
-     "published_at": "2026-12-24T21:44:00+09:00",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909196",
-     "provider": "bing_news"
+     "title": "전북대 이어 원광대도 '曺 탄핵 규탄' 학생총회…전북서 두 번째",
+     "source": "뉴시스",
+     "published_at": "2026-12-26T10:30:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DZlJTX2hkeXRDNUhtR1BhZmR2eUQtblktSEU0cXRQckNQQ2JtMjhOSWpBTDBXVlZ2Zld2UFplRVA3RzZoaUZNcWE3dWg4UEpkV0VUNG16T2VpMGMxNUZXadIBeEFVX3lxTE12ZklINFZsRGtiMXpPX3h0eDZNOW1PeWhzRWkxUUppZzJlOE1qcTZFbmpTYW9mc0ZaXzdVaUJtOFFzVXNDRWV2blI5VGMyamJpRl9mSkVjMTJnUjl0aFlMOWNaWUpPb295VWRWVWxlVDJnRkV6bjE0eQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "크리스마스까지 기다리겠습니다…어느 총학생회장의 눈물",
-     "source": "주간경향",
-     "published_at": "2026-12-24T20:58:00+09:00",
-     "url": "https://weekly.khan.co.kr/article/202612241959001",
-     "provider": "bing_news"
+     "title": "울산대·UNIST, 29일 동시 학생총회…탄핵소추 규탄 목소리 모은다",
+     "source": "뉴시스",
+     "published_at": "2026-12-26T10:10:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93eHI3VUtJOXdTQVRkaERCUDB5SlJsREc0NlIzcm9BZEZWWnZGcHFnbmJmNkpnOFgxSTNfaDZJTXM2V0FVOURaWlVJamYybWo2dnhhbGZTbUZYN2gyc3B1LdIBeEFVX3lxTE52Vmdyc24tX3hhYkMyaWFzOWRDSXlsTHhobGNXbk11WFlQSWx1dmxDcFMwbmFxako4ZUdyRVZWa2FoY0hhWlRvX0V4bHQzZE5QdjdiS3NyazBETG1GWDVuZGhSZ09nSDJZZ2ZLV0FUSF9VbW1ydlVVWg?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "전북대 총학생회, '서울대 10개 만들기' 추가 선정 국민동의청원… 목표 5만명",
-     "source": "edujb.com",
-     "published_at": "2026-12-24T20:34:00+09:00",
-     "url": "https://edujb.com/news/articleView.html?idxno=10379",
-     "provider": "bing_news"
+     "title": "21년 만의 학생총회 파행… 제주대 총학생회장 탄핵안 발의에 중운위 \"직무정지\"",
+     "source": "파이낸셜뉴스",
+     "published_at": "2026-12-26T07:42:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zQ282dl9idG9NTkw3d3R3TGFHVmdyU3RrZTJFWGZkZG84LUhSMk84STdoTWZXTXRVVmNjc3drVFQ0Y1NVNzU0eUU2T201bEV0ZE9hcVNQTHZYUQ?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-26T11:20:00+09:00"
   },
   {
    "rank": 6,
+   "keyword": "australia vs new zealand",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 47,
+   "news_count": 2,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"Latham 100번째 테스트, 뉴질랜드가 MCG에서 호주 4연속 무승 도전\" — 懂球帝 등 2건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "australia vs new zealand flag",
+     "from": "suggest"
+    },
+    {
+     "label": "australia vs new zealand 2026",
+     "from": "suggest"
+    },
+    {
+     "label": "australia vs new zealand rugby",
+     "from": "suggest"
+    },
+    {
+     "label": "australia vs new zealand rugby today",
+     "from": "suggest"
+    },
+    {
+     "label": "australia vs new zealand unemployment rate",
+     "from": "suggest"
+    },
+    {
+     "label": "australia vs new zealand comparison",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "Latham 100번째 테스트, 뉴질랜드가 MCG에서 호주 4연속 무승 도전",
+     "source": "懂球帝",
+     "published_at": "2026-12-26T10:03:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMRkk3c1h4bjBYdFJxcUhfcHNsSmF1dzkyWDZVZVIwekxvN3BnMUxFelBMRE5TT0xSNW5JaU5oN3ZVZFBwUW1wWjZENjRjZTQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "Australia vs New Zealand 0–1 | Esports Nations Cup 2026 SEA & OCE Qualifier Round 2",
+     "source": "Sheep Esports",
+     "published_at": "2026-12-22T22:22:10+09:00",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa25TeFhYUGpwTFZlRFZOcFBiTjJ6Sms3Z0dfUUFGc1pMZG0yMVlpamVFTkk0X29iRFZGSGNrem5GbFI0ZmZ3VlE1R0swbzBGcV9PQlF3UWNsQjdKYTdTU0FSU0JTZWdLUXRYajBQaXpndjV1ZkFkT3JfV3pMM002eDFQX1dIaGo3UTJCU29UYm8tbHBWS1BleVlTOXYtR3JNSmJCcEQxR1FVX2NSNFNKN2loQjJUendtTkdxdTBCcW02d3cxV3ZTQ21JMWFMMkRFQWxZ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-26T11:20:00+09:00"
+  },
+  {
+   "rank": 7,
    "keyword": "유승민",
    "prev_rank": 6,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 77,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"유승민 딸 유담, 1차 탈락할 성적에도 교수직 유지? 인천대생들 뿔났다\" — 매일신문 on MSN 등 12건이 함께 보도됐어요.",
+   "heat_score": 67,
+   "news_count": 32,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"축구협회장 선거 TF 첫 회의…유승민 회장 소통 창구 맡아\" — 재경일보 등 32건이 함께 보도됐어요.",
    "related_naver": [
     "유승민 나무위키",
     "유승민 유담",
@@ -516,15 +580,15 @@
      "from": "news"
     },
     {
-     "label": "임용",
-     "from": "news"
-    },
-    {
      "label": "인천대",
      "from": "news"
     },
     {
      "label": "학생들",
+     "from": "news"
+    },
+    {
+     "label": "임용",
      "from": "news"
     },
     {
@@ -546,54 +610,54 @@
    ],
    "articles": [
     {
-     "title": "유승민 딸 유담, 1차 탈락할 성적에도 교수직 유지? 인천대생들 뿔났다",
-     "source": "매일신문 on MSN",
-     "published_at": "2026-12-26T03:00:53+09:00",
-     "url": "https://www.msn.com/ko-kr/news/other/%EC%9C%A0%EC%8A%B9%EB%AF%BC-%EB%94%B8-%EC%9C%A0%EB%8B%B4-1%EC%B0%A8-%ED%83%88%EB%9D%BD%ED%95%A0-%EC%84%B1%EC%A0%81%EC%97%90%EB%8F%84-%EA%B5%90%EC%88%98%EC%A7%81-%EC%9C%A0%EC%A7%80-%EC%9D%B8%EC%B2%9C%EB%8C%80%EC%83%9D%EB%93%A4-%EB%BF%94%EB%82%AC%EB%8B%A4/ar-AA2klkNS",
-     "provider": "bing_news"
+     "title": "축구협회장 선거 TF 첫 회의…유승민 회장 소통 창구 맡아",
+     "source": "재경일보",
+     "published_at": "2026-12-26T13:20:30+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBmd0Iwc0w0b1hZY2xIcWVISkZHQ0wtakltZ3BaODhZdGdxay0tdUhYMVRVNGNlc0FMTGNpTVlpWVhDNlFUV2FHYlVtdw?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "인천대 학생총회, ‘유승민 딸’ 교수 임용 안건으로 다룬다",
-     "source": "주간경향",
-     "published_at": "2026-12-26T00:06:00+09:00",
-     "url": "https://weekly.khan.co.kr/article/202612252306001",
-     "provider": "bing_news"
+     "title": "인천대 학생총회 안건에 ‘유담 채용 규탄’",
+     "source": "채널A",
+     "published_at": "2026-12-25T19:15:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CM25rLW5uQWFDNElUVjBjR25LTXp5YWZkYWN1aGhmZTBKTHhZZl9BV2ZuV1FxbnN0dlBHUnFIYm5JUkNWaEV4N0RlbUVQQi13V3ZqaG9LYUI4VVhGRnfSAWNBVV95cUxOb3FIbnhOUG5jbnZWSEdRRTFpVURGRU02UlhnNWUyT2JkQnpZNk1QSXdqejBkSE42bFB3eVRkLXNyS0pLdU05V0ZGRllvVjhyVEFHOTZpUlB1WWhDd2lSYmVnSFE?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "인천대 총학, 학생총회에서 ‘유승민 딸’ 교수 임용 안건 다루기로",
-     "source": "경향신문",
-     "published_at": "2026-12-25T19:44:00+09:00",
-     "url": "https://www.khan.co.kr/article/202612260844001",
-     "provider": "bing_news"
+     "title": "‘유승민 딸’ 유담 교수직 유지에 발칵…학생들 서명운동 나섰다",
+     "source": "중앙일보",
+     "published_at": "2026-12-25T13:20:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xNXNOY0lUcERPb2ViUkNhdkxOMmxTWTc5S3NKVzRud2cwbzZMbXhSRU45Z1NoQjV1NzM2YmlMbW9LTWo0bVpMWnVpNkZqSmx5NFJnSWVB?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "“유승민 딸 유담, 기준대로면 1차 탈락” 인천대는 ‘임용 유지’…학생들 격분",
-     "source": "서울신문",
-     "published_at": "2026-12-25T18:45:00+09:00",
-     "url": "https://www.seoul.co.kr/news/society/2026/12/25/20261225500155",
-     "provider": "bing_news"
+     "title": "부정청탁 맞지만 임용은 그대로?…유담 교수직 유지에 인천대 ‘규탄 총회’ 소집",
+     "source": "JTBC",
+     "published_at": "2026-12-25T13:09:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96R3VocHFkTG5oeE0zMllRdUI5UU5ZYngwUFZTS1VUZGZPVHpfckxCQ0huTnIyZGw2M3JkUkpfRnVsRjBlcnFsRFQ5S2RFRnQwQi1VTA?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "‘부실 심사’ 유승민 딸 유담 임용 유지…인천대생들 반발",
      "source": "주간조선",
-     "published_at": "2026-12-25T13:36:00+09:00",
-     "url": "https://weekly.chosun.com/news/articleView.html?idxno=61062",
-     "provider": "bing_news"
+     "published_at": "2026-12-25T12:36:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tSWNvb0JvWmk4RGVIZ3hPWkZINWtid3JCZkpJcGIxUl9YN3NnX1lXZWNNaGpRTmpxNTNzYTZnS1YtTnB3RjJHT0FJd25mQ0F5NGY3ZXpicWJNZFN0Mjc2OU13dUNUTHpxbWpZ?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-26T11:00:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "미국 이민세관단속국",
    "prev_rank": 7,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 67,
+   "heat_score": 51,
    "news_count": 12,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"미국, 외국인 추방에 군용기·주방위군 동원 확대\" — 동포투데이 등 12건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"ICE, 미 시민권자 6,835명 체포\" — Radio Seoul 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "미국이민세관단속국"
    ],
@@ -603,15 +667,15 @@
      "from": "news"
     },
     {
-     "label": "감소에",
+     "label": "체포",
      "from": "news"
     },
     {
-     "label": "트럼프",
+     "label": "시민권자",
      "from": "news"
     },
     {
-     "label": "불법이민자",
+     "label": "835명",
      "from": "news"
     },
     {
@@ -621,54 +685,54 @@
    ],
    "articles": [
     {
-     "title": "미국, 외국인 추방에 군용기·주방위군 동원 확대",
-     "source": "동포투데이",
-     "published_at": "2026-12-25T10:29:00+09:00",
-     "url": "https://dspdaily.com/news/view.php?no=28541",
-     "provider": "bing_news"
+     "title": "ICE, 미 시민권자 6,835명 체포",
+     "source": "Radio Seoul",
+     "published_at": "2026-12-26T04:40:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OczA3dVlJYnR1UElkaklNSVBpcFJuY3c1TF9UczkzWk9zTTN0OUphcWNPS1lNTVdVSlRpMlBLY0J1c0trcmNBY0VHaVZWUG1VLWw0bDdDaWx0QQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "미국 위기 속 한국 제조업, '새로운 왕좌'를 노린다",
-     "source": "한국사회복지저널",
-     "published_at": "2026-12-23T21:10:00+09:00",
-     "url": "https://www.ksw-news.com/news/articleView.html?idxno=3080069",
-     "provider": "bing_news"
+     "title": "ICE,, 영장 대신 ‘하트 이모티콘’으로 체포 승인해 논란",
+     "source": "미주중앙일보",
+     "published_at": "2026-12-25T16:25:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rNGJITVQ0MFctOG1SUWhPU3pRRk9YQmItbWp0b0dlQWpTdWJzaC1CSjAyU2lBaFhZcnVQNk9keUpFYUhodEZLNGF4VURtbVJldXNTTmVDZDF5YmswaVFUZmZ3?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "미국 위기 속 한국 제조업, 새로운 기회로 전환",
-     "source": "스페셜타임스",
-     "published_at": "2026-12-23T18:27:00+09:00",
-     "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=501837",
-     "provider": "bing_news"
+     "title": "ICE에 구금됐던 대학 농구 선수, 크리스마스 이브에 풀려나",
+     "source": "매일경제",
+     "published_at": "2026-12-25T11:35:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE52bF9PTnY3Sm55RU0wUF9VWGYzZktoZm1GQW82SWZpa0RvZ3RvS0tkREt4aHo1eWhoOUlzekRtZmRyeDNpTnJNQklDRzB0MTl3S2ZZ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "차량 번호판까지 찍어 이민신분 추적… ICE 감시망 전방위 강화",
-     "source": "radioseoul1650",
-     "published_at": "2026-12-23T15:14:00+09:00",
-     "url": "https://www.radioseoul1650.com/archives/166680",
-     "provider": "bing_news"
+     "title": "ICE, 미 시민권자 6,835명 체포",
+     "source": "미주한국일보",
+     "published_at": "2026-12-25T00:05:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VeTFLUHBUck52cGxxOWlNdDB2dnZaUEdCZmlDb0pkLTd2SEpaYWdDeWxSRUxEMkZ4bExXLVJ0ZmFwQkJmQW9HSWpaVTFjbEozNjliNnZB?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "“이주민이라는 이유로 정치범이 됐다”… 미국 ICE 구금자들의 저항",
-     "source": "참세상",
-     "published_at": "2026-12-23T15:03:00+09:00",
-     "url": "https://newscham.net/130343/",
-     "provider": "bing_news"
+     "title": "50대 한인여성 2명 ICE에 체포",
+     "source": "미주조선일보",
+     "published_at": "2026-12-24T09:58:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Kd0dHRTU3T2tCX0JuZDVQR3R6LTZGMk5BN21kU0o0Rk0xY1lFRzlUVHl5Nkw3X0cwdWhzS0pCcVk0akRZUE10aVlnSnhIOTRhb3J0UHhFZ1dFeFRTN1I2Rmd4eEcxTnpZSjVmS1B2ZG9OeUJsMlE?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-26T11:00:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "충북혁신도시",
    "prev_rank": 8,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 67,
-   "news_count": 11,
+   "heat_score": 61,
+   "news_count": 51,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"[뉴스 분석] 충북에 공공기관 16곳 오는데 북부권은 ‘0’…충주·제천 폭발한…\" — 불교공뉴스 등 11건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"대한체육회 충북 이전 발표에 “깊은 유감”…정관·IOC 승인 변수로\" — 한국무예신문 등 51건이 함께 보도됐어요.",
    "related_naver": [
     "충북혁신도시 맛집",
     "충북혁신도시 cgv",
@@ -689,15 +753,15 @@
      "from": "news"
     },
     {
-     "label": "제천시의회",
+     "label": "환영",
      "from": "news"
     },
     {
-     "label": "제천",
+     "label": "2차",
      "from": "news"
     },
     {
-     "label": "충북혁신도시 cgv",
+     "label": "충북혁신도시 터미널",
      "from": "suggest"
     },
     {
@@ -705,149 +769,64 @@
      "from": "suggest"
     },
     {
-     "label": "충북혁신도시 터미널",
+     "label": "충북혁신도시 cgv",
      "from": "suggest"
     },
     {
-     "label": "충북혁신도시 cgv 상영시간표",
+     "label": "충북혁신도시 터미널 시간표",
      "from": "suggest"
     }
    ],
    "articles": [
     {
+     "title": "대한체육회 충북 이전 발표에 “깊은 유감”…정관·IOC 승인 변수로",
+     "source": "한국무예신문",
+     "published_at": "2026-12-26T09:22:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9kdTJvRVhsS2hpVkM5YklHOHlKR0xzWlFpS2lPNE13X0JtaGZoenVTVjZ5cjFGT1RsMGJCc013?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "[뉴스 분석] 충북에 공공기관 16곳 오는데 북부권은 ‘0’…충주·제천 폭발한 소외론",
-     "source": "불교공뉴스",
-     "published_at": "2026-12-25T14:10:00+09:00",
-     "url": "https://www.bzeronews.com/news/articleView.html?idxno=827238",
-     "provider": "bing_news"
+     "source": "공뉴스",
+     "published_at": "2026-12-25T09:26:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKckpGWHotbnRIOHZRSUhlTzV1OUZUaWstbWt3cTIwV2U2bFFuT3JGaDVIRTVnTUFaR1VMV1dMdmEtUDRTR1VReWEzbjVTYWRiNGhielFyQllteW4xYUNCbTIxbVZ5cUJ2UWtZTg?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "\"사람 좀 더 들온다고 뭐 바뀌겠습니꺼\" 공공기관 2차 이전, 시큰둥한 지역 민심 [르포]",
      "source": "한국일보",
-     "published_at": "2026-12-25T05:30:00+09:00",
-     "url": "https://www.hankookilbo.com/news/article/A2026122413060003223",
-     "provider": "bing_news"
+     "published_at": "2026-12-25T04:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMMkExZkVBdFJuSWVlNE0zUUxiY3RiOENCdGRpQjdjak0tS245T1dVbUY2YWFkZWVxWVRIb2ZVeHZySjlrb0kxUExfSFhIdmEwVk1QWlF4OEpGTEIwQS1ValM4ZklqNkNVU1lLY1Jn0gFzQVVfeXFMTXNZaUJPOXZ0dzM4R0w4aXh3OG13d0NKR2txSmQ4V096VV8wRm5DcVZuV1VNWnBpV1VBZmg1bC1YWURWY2h0NkN5c1lfMmU4NzFkRi1oQ0s4cXp6WWFFQ0REc0JDRDFqUjAzU2gzOUNjQmllMA?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "1차 공공이전 일부 성과⋯ 나주 ‘산업’·부산 ‘가족동반 이주’·충북 ‘인구’ 성장",
-     "source": "국민일보",
-     "published_at": "2026-12-25T01:11:00+09:00",
-     "url": "https://www.kmib.co.kr/article/20261224501924",
-     "provider": "bing_news"
+     "title": "[충북] 충북에 공공기관 16곳 이전...북부권은 소외 반발",
+     "source": "YTN",
+     "published_at": "2026-12-24T21:14:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6UUgzay1KX1VYcFBpcmhkbGtXbVFTY3J1SlY5VnN2cHAyR3ZBRDd0aHZUUzhYNDY4bDNPMzBidXZNaDE5Wjl4SGF2S0JBWDJjSk1aeGxUOVVkem02NGc?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "제천시의회, 2차 공공기관 이전 배제 반발 성명",
-     "source": "이뉴스투데이",
-     "published_at": "2026-12-25T00:03:00+09:00",
-     "url": "https://www.enewstoday.co.kr/news/articleView.html?idxno=2508667",
-     "provider": "bing_news"
-    },
-    {
-     "title": "‘이전 배제’ 이동석 충주시장 “북부권 또 소외...도청 이전 명분 더 분명”",
-     "source": "데일리안",
-     "published_at": "2026-12-24T21:31:00+09:00",
-     "url": "https://www.dailian.co.kr/news/view/1732015/%E2%80%98%EC%9D%B4%EC%A0%84-%EB%B0%B0%EC%A0%9C%E2%80%99-%EC%9D%B4%EB%8F%99%EC%84%9D-%EC%B6%A9%EC%A3%BC%EC%8B%9C%EC%9E%A5-%E2%80%9C%EB%B6%81%EB%B6%80-2026",
-     "provider": "bing_news"
+     "title": "진천·음성, 혁신도시 8개 공공기관 배치 … '지역 발전 탄력'",
+     "source": "충청미디어",
+     "published_at": "2026-12-24T16:34:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FV253dVN6NlhqTW12WXNfSjNvbXlELXhtN1hqTW5qc01aSGRaVG5PZGVMdjIxR3dJWDB4U011c1kyeVZuMzI2WXgyOHJWeXZqVUYybkF0Q0FHVld1a0prSXZlbHVEd9IBakFVX3lxTE91dkJJX3BlcVYwVzJlRVBVX1ZsZDBpZjYtRkF1QjRBekFMYXRwOFY0SXp3S2dSdmtuUmdsRnNMOEhaY1BxU3g2TkJmTnZ5YnVLajVtTUlHQlAzakFyVUxSdEhpSXV4Rzh4TFE?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-26T11:00:00+09:00"
   },
   {
-   "rank": 9,
-   "keyword": "aus vs nz",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "200+",
-   "heat_score": 61,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"Australia vs New Zealand, 3rd Test at Melbo…\" — cricinfo.com 등 12건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "Test",
-     "from": "news"
-    },
-    {
-     "label": "New",
-     "from": "news"
-    },
-    {
-     "label": "3rd",
-     "from": "news"
-    },
-    {
-     "label": "Australia",
-     "from": "news"
-    },
-    {
-     "label": "aud vs nzd",
-     "from": "suggest"
-    },
-    {
-     "label": "aus vs nz rlwc 2026",
-     "from": "suggest"
-    },
-    {
-     "label": "aus vs nz cricket watch",
-     "from": "suggest"
-    },
-    {
-     "label": "aus vs nz finals",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "Australia vs New Zealand, 3rd Test at Melbourne, AUS vs NZ, Dec 26 2026",
-     "source": "cricinfo.com",
-     "published_at": "2026-12-26T01:01:00+09:00",
-     "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-3rd-test-1528713/ball-by-ball-commentary",
-     "provider": "bing_news"
-    },
-    {
-     "title": "AUS vs NZ Dream11 Prediction, Dream11 Playing XI, Today 3rd Test, New Zealand tour of Australia 2026-27",
-     "source": "Khel Now",
-     "published_at": "2026-12-25T23:16:00+09:00",
-     "url": "https://khelnow.com/cricket/aus-vs-nz-dream11-prediction-3rd-test-202612",
-     "provider": "bing_news"
-    },
-    {
-     "title": "AUS vs NZ: Cummins and Hazlewood return as injured Starc misses out",
-     "source": "Mid-Day on MSN",
-     "published_at": "2026-12-25T16:42:10+09:00",
-     "url": "https://www.msn.com/en-in/news/other/aus-vs-nz-cummins-and-hazlewood-return-as-injured-starc-misses-out/ar-AA2kjpmP",
-     "provider": "bing_news"
-    },
-    {
-     "title": "AUS vs NZ Live Streaming – When and where to watch Australia vs New Zealand 3rd Test match?",
-     "source": "Crictoday",
-     "published_at": "2026-12-25T14:50:00+09:00",
-     "url": "https://crictoday.com/feature/aus-vs-nz-live-streaming-when-and-where-to-watch-australia-vs-new-zealand-3rd-test-match-12947951",
-     "provider": "bing_news"
-    },
-    {
-     "title": "AUS Vs NZ 3rd Test: When And Where To Watch Boxing Day Test Live On TV & Online In India",
-     "source": "News18 on MSN",
-     "published_at": "2026-12-25T05:41:05+09:00",
-     "url": "https://www.msn.com/en-in/sports/cricket/aus-vs-nz-3rd-test-when-and-where-to-watch-boxing-day-test-live-on-tv-online-in-india/ar-AA2kiJFo",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-26T10:50:00+09:00"
-  },
-  {
    "rank": 10,
    "keyword": "김송",
-   "prev_rank": 9,
-   "rank_change": "▼1",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "5000+",
-   "heat_score": 73,
-   "news_count": 12,
+   "heat_score": 64,
+   "news_count": 23,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"가수 김송 거상 수술 근황 공개 9시간 대수술\" — kpopstarz.co.kr 등 12건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"김송 안면 거상술 공개 “수술만 총 9시간”\" — 재경일보 등 23건이 함께 보도됐어요.",
    "related_naver": [
     "김소연",
     "김소유",
@@ -864,15 +843,15 @@
      "from": "news"
     },
     {
-     "label": "이물질",
-     "from": "news"
-    },
-    {
-     "label": "수술",
+     "label": "강원래",
      "from": "news"
     },
     {
      "label": "얼굴",
+     "from": "news"
+    },
+    {
+     "label": "수술",
      "from": "news"
     },
     {
@@ -894,39 +873,39 @@
    ],
    "articles": [
     {
-     "title": "가수 김송 거상 수술 근황 공개 9시간 대수술",
-     "source": "kpopstarz.co.kr",
-     "published_at": "2026-12-25T23:16:00+09:00",
-     "url": "https://www.kpopstarz.co.kr/post/191795",
-     "provider": "bing_news"
-    },
-    {
-     "title": "가수 김송 안면·목 거상 수술…이물질 제거로 9시간 소요",
-     "source": "재경일보",
-     "published_at": "2026-12-25T23:10:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1197870",
-     "provider": "bing_news"
-    },
-    {
      "title": "김송 안면 거상술 공개 “수술만 총 9시간”",
      "source": "재경일보",
-     "published_at": "2026-12-25T22:48:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1197851",
-     "provider": "bing_news"
+     "published_at": "2026-12-26T11:48:41+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02ZXYwQXlsYWV1aU4xLUlBTUUyRi1Ob1VjYUhPdUtFTzZDcmRfU2pyR1Z5cFNaR1U0Vk1iRTFIU056d2wtQlpJeXdEaw?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "“9시간 대수술 마쳤다” 김송, 퉁퉁 부은 얼굴…안면거상에 이물질 제거까지",
      "source": "코메디닷컴",
-     "published_at": "2026-12-25T19:05:00+09:00",
-     "url": "https://kormedi.com/2930838/",
-     "provider": "bing_news"
+     "published_at": "2026-12-25T18:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE53YmRGVVBIcDdpcjVVR24wRm5DU0pGN081WHpLYlJNaGdTcnVBbTl5S0psU3lHb3B1S3kyVkExeXh2Zw?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "김송, 9시간 안면·목거상 수술 후 근황 공개…\"이물질 유착 제거까지 진행\"",
-     "source": "newsbuzz",
-     "published_at": "2026-12-25T17:25:00+09:00",
-     "url": "https://www.newsbuzz.co.kr/news/articleView.html?idxno=28233",
-     "provider": "bing_news"
+     "source": "뉴스버즈",
+     "published_at": "2026-12-25T16:25:40+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TVlFGMjJUV2dOVUVlS09fNFBLRlRwOGJDM21NQjByV1V0OFppaUtRdUlXRm15UUtKMExFT2sxTkNhdzBNM0plbHFWUUF4X2tNU3YzMDVMUlR4YWNXV3EtaGdWSkpTTnBBY0RsZg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'♥강원래' 김송, 성형수술 직후 모습 공개… 9시간 걸린 '이 수술' 뭐길래",
+     "source": "위키트리",
+     "published_at": "2026-12-25T09:51:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JanZTRlpMLTFXSjc3aGZxMi1sUHdYUmxESVlLNmlha2lQbExPQy1wdjRqRzZVWXpCVWFWWkREWWluSUZ1N1h5Qm0tR3ptVWdrSU5lcmZB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"수술 시간만 총 9시간\" 김송, 안면 거상에 얼굴·목 이물질 제거까지 [헬스톡]",
+     "source": "파이낸셜뉴스",
+     "published_at": "2026-12-25T07:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wQkZQeThqdEFoZjVITEktcERtQlBaakI1U0NQUVZNNWh5bmNid25RS0FQRmNGSE5KYVZmNkNqQU5OM1g4Wnk3NjIyWkRNaXBtMm4tcTBrYVNEZw?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-26T10:40:00+09:00"
@@ -938,56 +917,22 @@
    "keyword": "대한민국",
    "heat_score": 100,
    "peak_heat": 85,
-   "appearances": 23,
+   "appearances": 22,
    "best_rank": 3,
-   "total_heat": 1784.0,
+   "total_heat": 1699.0,
    "news_count": 99,
    "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-26T02:25:34+09:00",
+   "first_seen": "2026-12-26T02:40:25+09:00",
    "last_seen": "2026-12-26T07:40:23+09:00",
    "in_realtime": false
   },
   {
    "rank": 2,
-   "keyword": "이선민",
-   "heat_score": 97,
-   "peak_heat": 80,
-   "appearances": 24,
-   "best_rank": 2,
-   "total_heat": 1728.0,
-   "news_count": 55,
-   "traffic": "100+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-26T02:25:34+09:00",
-   "last_seen": "2026-12-26T07:55:23+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 3,
-   "keyword": "삼성전기",
-   "heat_score": 96,
-   "peak_heat": 79,
-   "appearances": 24,
-   "best_rank": 1,
-   "total_heat": 1720.0,
-   "news_count": 32,
-   "traffic": "200+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-26T02:25:34+09:00",
-   "last_seen": "2026-12-26T07:55:23+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 4,
    "keyword": "리사",
-   "heat_score": 95,
+   "heat_score": 100,
    "peak_heat": 89,
    "appearances": 21,
    "best_rank": 4,
@@ -1002,9 +947,43 @@
    "in_realtime": false
   },
   {
+   "rank": 3,
+   "keyword": "이선민",
+   "heat_score": 97,
+   "peak_heat": 80,
+   "appearances": 23,
+   "best_rank": 2,
+   "total_heat": 1648.0,
+   "news_count": 55,
+   "traffic": "100+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-26T02:40:25+09:00",
+   "last_seen": "2026-12-26T07:55:23+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 4,
+   "keyword": "삼성전기",
+   "heat_score": 97,
+   "peak_heat": 79,
+   "appearances": 23,
+   "best_rank": 1,
+   "total_heat": 1641.0,
+   "news_count": 32,
+   "traffic": "200+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-26T02:40:25+09:00",
+   "last_seen": "2026-12-26T07:55:23+09:00",
+   "in_realtime": false
+  },
+  {
    "rank": 5,
    "keyword": "nba",
-   "heat_score": 81,
+   "heat_score": 85,
    "peak_heat": 91,
    "appearances": 17,
    "best_rank": 1,
@@ -1020,42 +999,8 @@
   },
   {
    "rank": 6,
-   "keyword": "배준호",
-   "heat_score": 76,
-   "peak_heat": 73,
-   "appearances": 21,
-   "best_rank": 5,
-   "total_heat": 1350.0,
-   "news_count": 41,
-   "traffic": "200+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-26T02:25:34+09:00",
-   "last_seen": "2026-12-26T07:10:40+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 7,
-   "keyword": "임혜인",
-   "heat_score": 75,
-   "peak_heat": 70,
-   "appearances": 22,
-   "best_rank": 4,
-   "total_heat": 1337.0,
-   "news_count": 17,
-   "traffic": "200+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-26T02:25:34+09:00",
-   "last_seen": "2026-12-26T07:25:23+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 8,
    "keyword": "뉴욕 대 샌안토니오",
-   "heat_score": 75,
+   "heat_score": 78,
    "peak_heat": 69,
    "appearances": 21,
    "best_rank": 1,
@@ -1070,9 +1015,43 @@
    "in_realtime": false
   },
   {
+   "rank": 7,
+   "keyword": "배준호",
+   "heat_score": 75,
+   "peak_heat": 73,
+   "appearances": 20,
+   "best_rank": 5,
+   "total_heat": 1277.0,
+   "news_count": 41,
+   "traffic": "200+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-26T02:40:25+09:00",
+   "last_seen": "2026-12-26T07:10:40+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 8,
+   "keyword": "임혜인",
+   "heat_score": 75,
+   "peak_heat": 69,
+   "appearances": 21,
+   "best_rank": 4,
+   "total_heat": 1267.0,
+   "news_count": 17,
+   "traffic": "200+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-26T02:40:25+09:00",
+   "last_seen": "2026-12-26T07:25:23+09:00",
+   "in_realtime": false
+  },
+  {
    "rank": 9,
    "keyword": "천천히 강렬 하게",
-   "heat_score": 65,
+   "heat_score": 69,
    "peak_heat": 73,
    "appearances": 18,
    "best_rank": 7,
@@ -1089,7 +1068,7 @@
   {
    "rank": 10,
    "keyword": "재난지원금",
-   "heat_score": 61,
+   "heat_score": 65,
    "peak_heat": 97,
    "appearances": 12,
    "best_rank": 1,
