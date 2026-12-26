@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-27",
- "updated_at": "2026-12-27T02:10:22+09:00",
- "updated_at_unix": 1798305022,
+ "updated_at": "2026-12-27T02:25:23+09:00",
+ "updated_at_unix": 1798305923,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,31 +22,31 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 10,
-   "total": 285,
+   "ok": 9,
+   "total": 284,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": null
+   "ok": 1,
+   "total": 2,
+   "http": 200
   },
   "news_provider_last": "google_news",
-  "news_provider": "Google News",
-  "fetched_at": "2026-12-27T02:10:22+09:00"
+  "news_provider": "Bing News · Google News",
+  "fetched_at": "2026-12-27T02:25:23+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "기사",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 93,
    "news_count": 97,
-   "news_new_1h": 1,
+   "news_new_1h": 4,
    "news_provider": "Google News",
-   "summary": "\"비트코인(BTC) 무기한 선물 펀딩비, 다시 약세 구간…주요 거래소 대부분 0…\" — 제민일보 등 97건이 함께 보도됐어요.",
+   "summary": "\"가평군, 대한민국 지방재정대상 ‘대통령상’ 수상\" — 일간투데이 등 97건이 함께 보도됐어요.",
    "related_naver": [
     "기상청 날씨누리",
     "기상청",
@@ -93,38 +93,38 @@
    ],
    "articles": [
     {
+     "title": "가평군, 대한민국 지방재정대상 ‘대통령상’ 수상",
+     "source": "일간투데이",
+     "published_at": "2026-12-27T02:04:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96aHg1TERMTEhpLVNmd0FfbVZobHVlYVFobFJaT3YzdWVKWXVidVVVN1M0cWkwVjhVYlJXc0ZWOUktc05RTmJVbHJJVVA4WnVPQkdSaE9FVFdEYTBiazBQa0Z4aTFQcUNZdkdB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "의정부시, 공사장 비산먼지‧소음 착공 전부터 잡는다",
+     "source": "일간투데이",
+     "published_at": "2026-12-27T02:04:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SRTlvamRGbHpfTXNpV2o1OUFUUURlTEctb2RmTkVSa1NibktaMEhGOXJUQnFWaDk5UFpTLUZwMU1CcVlMbE9uQkd2RlgxU2NNOVlEVTJ5TUVDZjRuWlAzQTNWTkFjVThoak9v?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "남이섬, 가평읍에 900만원 상당 성품 기탁",
+     "source": "일간투데이",
+     "published_at": "2026-12-27T02:04:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11TjdTMHUwTjg3dFI3MWZqSklQcklLSlBwMUt2Z1lQOEd4c3VUY1otUnFhdV9zUHNSak5oZ1JWcXppTUFaRFJFRlV4ZzJWbWJQNmZHUHRtR1d4WlQ0cEN2R1B4MEYxRFRjZm1v?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "연천군, ‘2026년 지방세 성실납세자’ 40명 선정",
+     "source": "일간투데이",
+     "published_at": "2026-12-27T02:04:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lTFZyYlNLZU1RNkp1YzJyNHNvakxVLUxzMnFhR0RVWVJmTTdyamZxbG5rVlhSdW14bjd4YjhxVmw5VUlKOWRUcDc3WXp5RDNhNWZhV25qd0dPYU1PVUFYWEVVYVFNUTJ3UVhN?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "비트코인(BTC) 무기한 선물 펀딩비, 다시 약세 구간…주요 거래소 대부분 0.005% 미만",
      "source": "제민일보",
      "published_at": "2026-12-27T01:22:53+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oQmFNandoS2tMaHVuV3VoWnN6YWp4OEI4OGltZFdVdUtmWXdlV3gwSVBDVGVpcV9VQ2hocWFKemJkVVVibWpNMFcydzV0THRieXJuVV96ZEY2cUVBRlRjME9LUF9zRFk?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "성장통이라던 탄핵, 동국대는 1703표로 되받았다",
-     "source": "OBC 뉴스",
-     "published_at": "2026-12-27T01:01:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94cGFOb0dHVl9OVHhhbGhZNkRXeExwQjFka1plTU9UV0JoN21iVXFqUWN4eDdoUWI0UVNIU2dETHJFRFFCZkJMcWwwMFlXMlB5VEdacmx0R3JqSmJjZ0tscE5YR1FzUnhVa2c?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "비트코인(BTC) 5,105개→이더리움(ETH) 16만4,145개 바꾼 고래…74%는 스테이킹",
-     "source": "제민일보",
-     "published_at": "2026-12-27T00:14:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mMlFaaExwdnhvSjRHc29ESU9CclZWc29EU0NxSXF5eHhXVWlQbGVGTEtYNHZlbVBveXhEa3lra200eFpGRGU2RzdjcU80YmJzRXZYcjFLTWpobmhtd3JHa1JPNlFWVEE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "고양이 사료 찾다 열린 남친 옷장 속 택시기사 시신…18살 연상 불륜녀도 숨졌다 [오늘의 그날]",
-     "source": "서울경제",
-     "published_at": "2026-12-27T00:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zZmN0Ynl6MGJPLVJpLWdxbERQV0lMNU9MaHJxcEdOVV9kM1FoeU5vV0pRLVRveEhObHdZUm1KMHJueDZMOFNraUdYX0kyWWJKdkHSAVNBVV95cUxNWExKQTV2ZE1SaWYyeEVtZlk3RmptQTBldk55cy1RLWhnWXZrOF9ETmYyajljem1yNGUzTzNobDhHdEJ5a3FJWFVvWkVmaVd2eW0ycw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "26조 원전해체 시장 선점한다…경북도, 첫 전문인력 10명 배출",
-     "source": "국제뉴스",
-     "published_at": "2026-12-26T23:51:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tRi01SG1CandmV3BVTlk2OXFveFJwM3B0SjVCVDdobVJuSDNQaXRfeFM2NnB3cFExT3VyMjNodVBnaWZVckpESHRYOVlNaXQ0bkZlZFhYNXNvbVVrRWxwVnUzLUxhOW1zZGZFOUtn?oc=5",
      "provider": "google_news"
     }
    ],
@@ -133,8 +133,8 @@
   {
    "rank": 2,
    "keyword": "웨스트 햄 대 노리치 시티",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 64,
    "news_count": 3,
@@ -188,8 +188,8 @@
   {
    "rank": 3,
    "keyword": "군함",
-   "prev_rank": 2,
-   "rank_change": "▼1",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 74,
    "news_count": 29,
@@ -282,10 +282,10 @@
   {
    "rank": 4,
    "keyword": "임종훈",
-   "prev_rank": 3,
-   "rank_change": "▼1",
-   "traffic": "100+",
-   "heat_score": 65,
+   "prev_rank": 4,
+   "rank_change": "-",
+   "traffic": "200+",
+   "heat_score": 69,
    "news_count": 20,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -370,14 +370,14 @@
   {
    "rank": 5,
    "keyword": "셀틱 대 머더웰",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 62,
-   "news_count": 5,
+   "heat_score": 63,
+   "news_count": 6,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"Martin O’Neill, 셀틱 마더웰전 선발 공개…Joel van den…\" — 懂球帝 등 5건이 함께 보도됐어요.",
+   "summary": "\"Martin O’Neill, 셀틱 마더웰전 선발 공개…Joel van den…\" — 懂球帝 등 6건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -390,6 +390,10 @@
     },
     {
      "label": "스코티시",
+     "from": "news"
+    },
+    {
+     "label": "생중계",
      "from": "news"
     },
     {
@@ -406,10 +410,6 @@
     },
     {
      "label": "머더웰 대 셀틱 fc 타임라인",
-     "from": "suggest"
-    },
-    {
-     "label": "머더웰 대 셀틱 fc",
      "from": "suggest"
     }
    ],
@@ -455,18 +455,22 @@
   {
    "rank": 6,
    "keyword": "spurs vs bournemouth",
-   "prev_rank": 5,
-   "rank_change": "▼1",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 59,
-   "news_count": 5,
-   "news_new_1h": 1,
+   "heat_score": 60,
+   "news_count": 6,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"James Maddison 선제골로 Tottenham 전반 1-0 리드, 시즌…\" — 懂球帝 등 5건이 함께 보도됐어요.",
+   "summary": "\"토트넘 대 본머스 경기 결과 (1-0): Maddison 득점\" — 懂球帝 등 6건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
      "label": "Wembanyama의",
+     "from": "news"
+    },
+    {
+     "label": "Maddison",
      "from": "news"
     },
     {
@@ -475,10 +479,6 @@
     },
     {
      "label": "Victor",
-     "from": "news"
-    },
-    {
-     "label": "Knicks",
      "from": "news"
     },
     {
@@ -499,6 +499,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "토트넘 대 본머스 경기 결과 (1-0): Maddison 득점",
+     "source": "懂球帝",
+     "published_at": "2026-12-27T02:23:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxcDU5aHcyLTFCb3pfMWc3TkNBVWlRM1Y0QUFQRnpJdlQwYUc3M3NSR0w5N2ppdFNsSjNPYUZPMk9kcklFaHplaVhET2pQTFpQV0JF?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "James Maddison 선제골로 Tottenham 전반 1-0 리드, 시즌 5호 골",
      "source": "懂球帝",
@@ -526,13 +533,6 @@
      "published_at": "2026-12-25T13:33:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE43ekw4Q0dqWUtFRW92UENxa1hEdjFEeC0xWXNueDhIa0lQRW9iWU04NDVybUxSSVp2QmFITkRLSXM4M0JIRHR2bnBzTWpRSFk?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "토트넘 대 본머스 중계 – 프리미어리그 실시간 무료 생중계 | All Football",
-     "source": "懂球帝",
-     "published_at": "2026-12-23T07:31:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9NZUNtNEZuY3Z0MUJyN3RpYmc3MmlOLVFLbHd1eTlZYkpmb2hHMzQ1M2dtdEFaMXNqZzJBei1rWVVTa1I1ZFI5T1g5X1JFcVlz?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-26T23:40:00+09:00"
@@ -540,26 +540,26 @@
   {
    "rank": 7,
    "keyword": "입스위치 대 브렌트퍼드",
-   "prev_rank": 6,
-   "rank_change": "▼1",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 60,
    "news_count": 9,
-   "news_new_1h": 0,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"입스위치 타운 대 브렌트포드 중계 – 프리미어리그 실시간 무료 생중계 | Al…\" — 懂球帝 등 9건이 함께 보도됐어요.",
+   "summary": "\"입스위치 타운, 브렌트퍼드와 0-0 무승부\" — 재경일보 등 9건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
-    {
-     "label": "프리미어리그",
-     "from": "news"
-    },
     {
      "label": "경기",
      "from": "news"
     },
     {
-     "label": "Football",
+     "label": "프리미어리그",
+     "from": "news"
+    },
+    {
+     "label": "타운",
      "from": "news"
     },
     {
@@ -568,6 +568,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "입스위치 타운, 브렌트퍼드와 0-0 무승부",
+     "source": "재경일보",
+     "published_at": "2026-12-27T02:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzQWxpQ254TjNoOHFic0hna2tTU3lSc3o0ZTRrcmhOcWRsVzBnRmptVmd3RjlfTHlxZXNOYUFCak55U05ua3NzOGNCbw?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "입스위치 타운 대 브렌트포드 중계 – 프리미어리그 실시간 무료 생중계 | All Football",
      "source": "懂球帝",
@@ -595,13 +602,6 @@
      "published_at": "2026-12-26T16:11:59+09:00",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUFE0a0h2SFcxaEhIUHc4bUJwbHl2MVpDdVB5bXRMUk1uSUF3ai1mRV9OaWtfMlVVOUF3Q25LRi1tSEU4alN6VG9ESWdfd0c1SHViZWdlWXFvOU5McTBFSFVETDEtTExHWXpJRUR4R3hEajJ5cHpscDVxNHc5ZUV2U09ULTlVRHhqdHgyeUxweUlpMzJCRlVmT2lvX2pqYzl6TERLeVFYY05YQzRsdDlR?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "맨체스터 유나이티드 대 선덜랜드 중계 – 프리미어리그 실시간 무료 생중계 | All Football",
-     "source": "懂球帝",
-     "published_at": "2026-12-26T01:44:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pd2x1dU8tNXp0TTdjS1BxT3V2RExseDZlN0JqRmZ4N3hnMlE1N3dXc0tqZnFFT2pNQ2hTVnlDZU5KbjZ0RzdReTV6QzVHWWQy?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-26T23:20:00+09:00"
@@ -609,23 +609,30 @@
   {
    "rank": 8,
    "keyword": "울브스 대 스완지 시티",
-   "prev_rank": 7,
-   "rank_change": "▼1",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "2000+",
-   "heat_score": 54,
-   "news_count": 1,
+   "heat_score": 56,
+   "news_count": 2,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"배준호·백승호·엄지성, 英 챔피언십 박싱데이 승격 경쟁 돌입\" — Dosya Haber 보도로 순위에 올랐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"엄지성 얼마나 잘하길래 英 현지 정밀 분석까지 나왔다... 4경기 4골에 \"몸…\" — 머니투데이 등 2건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [],
    "articles": [
     {
-     "title": "배준호·백승호·엄지성, 英 챔피언십 박싱데이 승격 경쟁 돌입",
-     "source": "Dosya Haber",
-     "published_at": "2026-12-26T00:02:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UTk5DMk12bFF5ZnR3LVBHWWRlcU1zVXBpWXJCRThPT2Joa1gySzJYUks3dTZYWEpSeklPeERVUkJ1ZHluNVdiWllocTU3eVE2LWhIUVNCWHNiVllod25RbkJXSDA?oc=5",
-     "provider": "google_news"
+     "title": "엄지성 얼마나 잘하길래 英 현지 정밀 분석까지 나왔다... 4경기 4골에 \"몸값도 오르는 중, 스완지 목표에 핵심 역할 할 것\"",
+     "source": "머니투데이",
+     "published_at": "2026-12-24T11:20:00+09:00",
+     "url": "https://www.mt.co.kr/sports/2026/12/24/2026122409164191169",
+     "provider": "bing_news"
+    },
+    {
+     "title": "심상치 않은 스완지 엄지성의 발, 2경기 연속골 폭발…시즌 6호골로 공격 포인트 두 자릿수",
+     "source": "스포츠동아",
+     "published_at": "2026-12-20T14:07:00+09:00",
+     "url": "https://sports.donga.com/sports/article/all/20261220/135231633/1",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-26T23:10:00+09:00"
@@ -633,14 +640,14 @@
   {
    "rank": 9,
    "keyword": "박주민",
-   "prev_rank": 8,
-   "rank_change": "▼1",
-   "traffic": "500+",
-   "heat_score": 61,
-   "news_count": 27,
+   "prev_rank": 9,
+   "rank_change": "-",
+   "traffic": "1000+",
+   "heat_score": 64,
+   "news_count": 26,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"박주민 “탄핵 기각 없을 것”…대법관 증인 채택 촉구\" — 재경일보 등 27건이 함께 보도됐어요.",
+   "summary": "\"박주민 “탄핵 기각 없을 것”…대법관 증인 채택 촉구\" — 재경일보 등 26건이 함께 보도됐어요.",
    "related_naver": [
     "박주민의원",
     "박주미 나무위키"
@@ -721,14 +728,14 @@
   {
    "rank": 10,
    "keyword": "xrp",
-   "prev_rank": 9,
-   "rank_change": "▼1",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 60,
-   "news_count": 89,
+   "news_count": 88,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"챗GPT 배분안, XRP 금액 두 배로 엇갈려\" — 토큰포스트 등 89건이 함께 보도됐어요.",
+   "summary": "\"챗GPT 배분안, XRP 금액 두 배로 엇갈려\" — 토큰포스트 등 88건이 함께 보도됐어요.",
    "related_naver": [
     "xrp 시세",
     "xrp 리플",
@@ -834,14 +841,14 @@
   {
    "rank": 2,
    "keyword": "박주민",
-   "heat_score": 87,
+   "heat_score": 97,
    "peak_heat": 74,
-   "appearances": 9,
+   "appearances": 10,
    "best_rank": 3,
-   "total_heat": 579.0,
-   "news_count": 27,
-   "traffic": "500+",
-   "summary": "\"박주민 “탄핵 기각 없을 것”…대법관 증인 채택 촉구\" — 재경일보 등 27건이 함께 보도됐어요.",
+   "total_heat": 643.0,
+   "news_count": 26,
+   "traffic": "1000+",
+   "summary": "\"박주민 “탄핵 기각 없을 것”…대법관 증인 채택 촉구\" — 재경일보 등 26건이 함께 보도됐어요.",
    "related_naver": [
     "박주민의원",
     "박주미 나무위키"
@@ -852,20 +859,20 @@
     "없을"
    ],
    "first_seen": "2026-12-27T00:25:29+09:00",
-   "last_seen": "2026-12-27T02:10:22+09:00",
+   "last_seen": "2026-12-27T02:25:23+09:00",
    "in_realtime": true
   },
   {
    "rank": 3,
    "keyword": "xrp",
-   "heat_score": 87,
+   "heat_score": 96,
    "peak_heat": 73,
-   "appearances": 9,
+   "appearances": 10,
    "best_rank": 4,
-   "total_heat": 577.0,
-   "news_count": 89,
+   "total_heat": 637.0,
+   "news_count": 88,
    "traffic": "200+",
-   "summary": "\"챗GPT 배분안, XRP 금액 두 배로 엇갈려\" — 토큰포스트 등 89건이 함께 보도됐어요.",
+   "summary": "\"챗GPT 배분안, XRP 금액 두 배로 엇갈려\" — 토큰포스트 등 88건이 함께 보도됐어요.",
    "related_naver": [
     "xrp 시세",
     "xrp 리플",
@@ -877,49 +884,70 @@
     "하락"
    ],
    "first_seen": "2026-12-27T00:25:29+09:00",
-   "last_seen": "2026-12-27T02:10:22+09:00",
+   "last_seen": "2026-12-27T02:25:23+09:00",
    "in_realtime": true
   },
   {
    "rank": 4,
    "keyword": "입스위치 대 브렌트퍼드",
-   "heat_score": 84,
+   "heat_score": 93,
    "peak_heat": 68,
-   "appearances": 9,
+   "appearances": 10,
    "best_rank": 1,
-   "total_heat": 557.0,
+   "total_heat": 617.0,
    "news_count": 9,
    "traffic": "500+",
-   "summary": "\"입스위치 타운 대 브렌트포드 중계 – 프리미어리그 실시간 무료 생중계 | Al…\" — 懂球帝 등 9건이 함께 보도됐어요.",
+   "summary": "\"입스위치 타운, 브렌트퍼드와 0-0 무승부\" — 재경일보 등 9건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
-    "프리미어리그",
     "경기",
-    "Football"
+    "프리미어리그",
+    "타운"
    ],
    "first_seen": "2026-12-27T00:25:29+09:00",
-   "last_seen": "2026-12-27T02:10:22+09:00",
+   "last_seen": "2026-12-27T02:25:23+09:00",
    "in_realtime": true
   },
   {
    "rank": 5,
    "keyword": "울브스 대 스완지 시티",
-   "heat_score": 74,
+   "heat_score": 82,
    "peak_heat": 64,
-   "appearances": 9,
+   "appearances": 10,
    "best_rank": 2,
-   "total_heat": 492.0,
-   "news_count": 1,
+   "total_heat": 548.0,
+   "news_count": 2,
    "traffic": "2000+",
-   "summary": "\"배준호·백승호·엄지성, 英 챔피언십 박싱데이 승격 경쟁 돌입\" — Dosya Haber 보도로 순위에 올랐어요.",
+   "summary": "\"엄지성 얼마나 잘하길래 英 현지 정밀 분석까지 나왔다... 4경기 4골에 \"몸…\" — 머니투데이 등 2건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [],
    "first_seen": "2026-12-27T00:25:29+09:00",
-   "last_seen": "2026-12-27T02:10:22+09:00",
+   "last_seen": "2026-12-27T02:25:23+09:00",
    "in_realtime": true
   },
   {
    "rank": 6,
+   "keyword": "spurs vs bournemouth",
+   "heat_score": 73,
+   "peak_heat": 66,
+   "appearances": 8,
+   "best_rank": 1,
+   "total_heat": 487.0,
+   "news_count": 6,
+   "traffic": "500+",
+   "summary": "\"토트넘 대 본머스 경기 결과 (1-0): Maddison 득점\" — 懂球帝 등 6건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    "Wembanyama의",
+    "Maddison",
+    "Antonio"
+   ],
+   "first_seen": "2026-12-27T00:55:22+09:00",
+   "last_seen": "2026-12-27T02:25:23+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 7,
    "keyword": "죽음",
    "heat_score": 72,
    "peak_heat": 77,
@@ -936,37 +964,16 @@
    "in_realtime": false
   },
   {
-   "rank": 7,
-   "keyword": "spurs vs bournemouth",
-   "heat_score": 64,
-   "peak_heat": 66,
-   "appearances": 7,
-   "best_rank": 1,
-   "total_heat": 427.0,
-   "news_count": 5,
-   "traffic": "500+",
-   "summary": "\"James Maddison 선제골로 Tottenham 전반 1-0 리드, 시즌…\" — 懂球帝 등 5건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    "Wembanyama의",
-    "Antonio",
-    "Victor"
-   ],
-   "first_seen": "2026-12-27T00:55:22+09:00",
-   "last_seen": "2026-12-27T02:10:22+09:00",
-   "in_realtime": true
-  },
-  {
    "rank": 8,
    "keyword": "셀틱 대 머더웰",
-   "heat_score": 62,
-   "peak_heat": 62,
-   "appearances": 7,
+   "heat_score": 71,
+   "peak_heat": 63,
+   "appearances": 8,
    "best_rank": 2,
-   "total_heat": 409.0,
-   "news_count": 5,
+   "total_heat": 472.0,
+   "news_count": 6,
    "traffic": "500+",
-   "summary": "\"Martin O’Neill, 셀틱 마더웰전 선발 공개…Joel van den…\" — 懂球帝 등 5건이 함께 보도됐어요.",
+   "summary": "\"Martin O’Neill, 셀틱 마더웰전 선발 공개…Joel van den…\" — 懂球帝 등 6건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     "프리미어십",
@@ -974,19 +981,19 @@
     "스코티시"
    ],
    "first_seen": "2026-12-27T00:55:22+09:00",
-   "last_seen": "2026-12-27T02:10:22+09:00",
+   "last_seen": "2026-12-27T02:25:23+09:00",
    "in_realtime": true
   },
   {
    "rank": 9,
    "keyword": "임종훈",
-   "heat_score": 49,
+   "heat_score": 60,
    "peak_heat": 69,
-   "appearances": 5,
+   "appearances": 6,
    "best_rank": 1,
-   "total_heat": 329.0,
+   "total_heat": 398.0,
    "news_count": 20,
-   "traffic": "100+",
+   "traffic": "200+",
    "summary": "\"한 해 두 번 정상 노린다… ‘세계 1위’ 임종훈-신유빈, 종합선수권 4강행\" — 스포츠월드 등 20건이 함께 보도됐어요.",
    "related_naver": [
     "탁구 임종훈",
@@ -998,17 +1005,17 @@
     "1위"
    ],
    "first_seen": "2026-12-27T01:25:23+09:00",
-   "last_seen": "2026-12-27T02:10:22+09:00",
+   "last_seen": "2026-12-27T02:25:23+09:00",
    "in_realtime": true
   },
   {
    "rank": 10,
    "keyword": "군함",
-   "heat_score": 44,
+   "heat_score": 55,
    "peak_heat": 74,
-   "appearances": 4,
+   "appearances": 5,
    "best_rank": 1,
-   "total_heat": 293.0,
+   "total_heat": 367.0,
    "news_count": 29,
    "traffic": "200+",
    "summary": "\"미국 군함들이 쿠바 해안에 나타났다.\" — Vietnam.vn 등 29건이 함께 보도됐어요.",
@@ -1023,7 +1030,7 @@
     "HD현대중공업"
    ],
    "first_seen": "2026-12-27T01:38:00+09:00",
-   "last_seen": "2026-12-27T02:10:22+09:00",
+   "last_seen": "2026-12-27T02:25:23+09:00",
    "in_realtime": true
   }
  ],
@@ -1033,5 +1040,5 @@
   "news_count": 60,
   "at": "2026-12-26T23:55:23+09:00"
  },
- "daily_runs": 10
+ "daily_runs": 11
 }
