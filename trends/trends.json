@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-27",
- "updated_at": "2026-12-27T02:55:24+09:00",
- "updated_at_unix": 1798307724,
+ "updated_at": "2026-12-27T03:10:23+09:00",
+ "updated_at_unix": 1798308623,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,25 +22,25 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 9,
-   "total": 206,
+   "ok": 10,
+   "total": 208,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 1,
-   "total": 2,
-   "http": 200
+   "ok": 0,
+   "total": 0,
+   "http": null
   },
-  "news_provider_last": "bing_news",
-  "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-27T02:55:24+09:00"
+  "news_provider_last": "google_news",
+  "news_provider": "Google News",
+  "fetched_at": "2026-12-27T03:10:23+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "헐 시티 대 리버풀",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "2000+",
    "heat_score": 93,
    "news_count": 32,
@@ -124,8 +124,8 @@
   {
    "rank": 2,
    "keyword": "레스터 시티 대 afc 윔블던",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 60,
    "news_count": 3,
@@ -179,12 +179,12 @@
   {
    "rank": 3,
    "keyword": "기사",
-   "prev_rank": 1,
-   "rank_change": "▼2",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 87,
    "news_count": 97,
-   "news_new_1h": 4,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"가평군, 대한민국 지방재정대상 ‘대통령상’ 수상\" — 일간투데이 등 97건이 함께 보도됐어요.",
    "related_naver": [
@@ -207,11 +207,11 @@
      "from": "news"
     },
     {
-     "label": "이스라엘",
+     "label": "대학생",
      "from": "news"
     },
     {
-     "label": "대학생",
+     "label": "경찰에",
      "from": "news"
     },
     {
@@ -273,8 +273,8 @@
   {
    "rank": 4,
    "keyword": "웨스트 햄 대 노리치 시티",
-   "prev_rank": 2,
-   "rank_change": "▼2",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 58,
    "news_count": 3,
@@ -328,8 +328,8 @@
   {
    "rank": 5,
    "keyword": "군함",
-   "prev_rank": 3,
-   "rank_change": "▼2",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 68,
    "news_count": 30,
@@ -422,8 +422,8 @@
   {
    "rank": 6,
    "keyword": "임종훈",
-   "prev_rank": 4,
-   "rank_change": "▼2",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 63,
    "news_count": 20,
@@ -510,8 +510,8 @@
   {
    "rank": 7,
    "keyword": "셀틱 대 머더웰",
-   "prev_rank": 5,
-   "rank_change": "▼2",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 57,
    "news_count": 6,
@@ -595,8 +595,8 @@
   {
    "rank": 8,
    "keyword": "spurs vs bournemouth",
-   "prev_rank": 6,
-   "rank_change": "▼2",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 54,
    "news_count": 6,
@@ -680,22 +680,22 @@
   {
    "rank": 9,
    "keyword": "입스위치 대 브렌트퍼드",
-   "prev_rank": 7,
-   "rank_change": "▼2",
+   "prev_rank": 9,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 54,
-   "news_count": 9,
-   "news_new_1h": 1,
+   "news_count": 10,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"입스위치 타운, 브렌트퍼드와 0-0 무승부\" — 재경일보 등 9건이 함께 보도됐어요.",
+   "summary": "\"입스위치 타운, 브렌트퍼드와 0-0 무승부\" — 재경일보 등 10건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
-     "label": "경기",
+     "label": "프리미어리그",
      "from": "news"
     },
     {
-     "label": "프리미어리그",
+     "label": "경기",
      "from": "news"
     },
     {
@@ -703,7 +703,7 @@
      "from": "news"
     },
     {
-     "label": "브렌트포드",
+     "label": "Football",
      "from": "news"
     }
    ],
@@ -749,39 +749,23 @@
   {
    "rank": 10,
    "keyword": "울브스 대 스완지 시티",
-   "prev_rank": 8,
-   "rank_change": "▼2",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "2000+",
-   "heat_score": 50,
-   "news_count": 2,
+   "heat_score": 48,
+   "news_count": 1,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"심상치 않은 스완지 엄지성의 발, 2경기 연속골 폭발…시즌 6호골로 공격 포인…\" — 스포츠동아 등 2건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"배준호·백승호·엄지성, 英 챔피언십 박싱데이 승격 경쟁 돌입\" — Dosya Haber 보도로 순위에 올랐어요.",
    "related_naver": [],
-   "related_topics": [
-    {
-     "label": "2경기",
-     "from": "news"
-    },
-    {
-     "label": "연속골",
-     "from": "news"
-    }
-   ],
+   "related_topics": [],
    "articles": [
     {
-     "title": "심상치 않은 스완지 엄지성의 발, 2경기 연속골 폭발…시즌 6호골로 공격 포인트 두 자릿수",
-     "source": "스포츠동아",
-     "published_at": "2026-12-20T14:07:00+09:00",
-     "url": "https://sports.donga.com/sports/article/all/20261220/135231633/1",
-     "provider": "bing_news"
-    },
-    {
-     "title": "엄지성, 2경기 연속골 터졌다…12월에만 4득점 미친 활약",
-     "source": "서울신문",
-     "published_at": "2026-12-20T10:10:00+09:00",
-     "url": "https://www.seoul.co.kr/news/sport/soccer/soccer-global/2026/12/20/20261220500003",
-     "provider": "bing_news"
+     "title": "배준호·백승호·엄지성, 英 챔피언십 박싱데이 승격 경쟁 돌입",
+     "source": "Dosya Haber",
+     "published_at": "2026-12-26T00:02:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UTk5DMk12bFF5ZnR3LVBHWWRlcU1zVXBpWXJCRThPT2Joa1gySzJYUks3dTZYWEpSeklPeERVUkJ1ZHluNVdiWllocTU3eVE2LWhIUVNCWHNiVllod25RbkJXSDA?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-26T23:10:00+09:00"
@@ -793,26 +777,26 @@
    "keyword": "입스위치 대 브렌트퍼드",
    "heat_score": 100,
    "peak_heat": 68,
-   "appearances": 12,
+   "appearances": 13,
    "best_rank": 1,
-   "total_heat": 737.0,
-   "news_count": 9,
+   "total_heat": 791.0,
+   "news_count": 10,
    "traffic": "500+",
-   "summary": "\"입스위치 타운, 브렌트퍼드와 0-0 무승부\" — 재경일보 등 9건이 함께 보도됐어요.",
+   "summary": "\"입스위치 타운, 브렌트퍼드와 0-0 무승부\" — 재경일보 등 10건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
-    "경기",
     "프리미어리그",
+    "경기",
     "타운"
    ],
    "first_seen": "2026-12-27T00:25:29+09:00",
-   "last_seen": "2026-12-27T02:55:24+09:00",
+   "last_seen": "2026-12-27T03:10:23+09:00",
    "in_realtime": true
   },
   {
    "rank": 2,
    "keyword": "박주민",
-   "heat_score": 97,
+   "heat_score": 90,
    "peak_heat": 74,
    "appearances": 11,
    "best_rank": 3,
@@ -828,8 +812,25 @@
   },
   {
    "rank": 3,
+   "keyword": "울브스 대 스완지 시티",
+   "heat_score": 90,
+   "peak_heat": 64,
+   "appearances": 13,
+   "best_rank": 2,
+   "total_heat": 708.0,
+   "news_count": 1,
+   "traffic": "2000+",
+   "summary": "\"배준호·백승호·엄지성, 英 챔피언십 박싱데이 승격 경쟁 돌입\" — Dosya Haber 보도로 순위에 올랐어요.",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-27T00:25:29+09:00",
+   "last_seen": "2026-12-27T03:10:23+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 4,
    "keyword": "xrp",
-   "heat_score": 95,
+   "heat_score": 88,
    "peak_heat": 73,
    "appearances": 11,
    "best_rank": 4,
@@ -844,9 +845,30 @@
    "in_realtime": false
   },
   {
-   "rank": 4,
+   "rank": 5,
+   "keyword": "spurs vs bournemouth",
+   "heat_score": 85,
+   "peak_heat": 78,
+   "appearances": 11,
+   "best_rank": 1,
+   "total_heat": 673.0,
+   "news_count": 6,
+   "traffic": "500+",
+   "summary": "\"토트넘 대 본머스 경기 결과 (1-0): Maddison 득점\" — 懂球帝 등 6건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    "Wembanyama의",
+    "Maddison",
+    "Antonio"
+   ],
+   "first_seen": "2026-12-27T00:55:22+09:00",
+   "last_seen": "2026-12-27T03:10:23+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 6,
    "keyword": "토트넘 대 본머스",
-   "heat_score": 90,
+   "heat_score": 84,
    "peak_heat": 90,
    "appearances": 9,
    "best_rank": 1,
@@ -861,54 +883,13 @@
    "in_realtime": false
   },
   {
-   "rank": 5,
-   "keyword": "울브스 대 스완지 시티",
-   "heat_score": 90,
-   "peak_heat": 64,
-   "appearances": 12,
-   "best_rank": 2,
-   "total_heat": 660.0,
-   "news_count": 2,
-   "traffic": "2000+",
-   "summary": "\"심상치 않은 스완지 엄지성의 발, 2경기 연속골 폭발…시즌 6호골로 공격 포인…\" — 스포츠동아 등 2건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    "2경기",
-    "연속골"
-   ],
-   "first_seen": "2026-12-27T00:25:29+09:00",
-   "last_seen": "2026-12-27T02:55:24+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 6,
-   "keyword": "spurs vs bournemouth",
-   "heat_score": 84,
-   "peak_heat": 78,
-   "appearances": 10,
-   "best_rank": 1,
-   "total_heat": 619.0,
-   "news_count": 6,
-   "traffic": "500+",
-   "summary": "\"토트넘 대 본머스 경기 결과 (1-0): Maddison 득점\" — 懂球帝 등 6건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    "Wembanyama의",
-    "Maddison",
-    "Antonio"
-   ],
-   "first_seen": "2026-12-27T00:55:22+09:00",
-   "last_seen": "2026-12-27T02:55:24+09:00",
-   "in_realtime": true
-  },
-  {
    "rank": 7,
    "keyword": "셀틱 대 머더웰",
-   "heat_score": 81,
+   "heat_score": 83,
    "peak_heat": 67,
-   "appearances": 10,
+   "appearances": 11,
    "best_rank": 2,
-   "total_heat": 596.0,
+   "total_heat": 653.0,
    "news_count": 6,
    "traffic": "500+",
    "summary": "\"Martin O’Neill, 셀틱 마더웰전 선발 공개…Joel van den…\" — 懂球帝 등 6건이 함께 보도됐어요.",
@@ -919,17 +900,17 @@
     "스코티시"
    ],
    "first_seen": "2026-12-27T00:55:22+09:00",
-   "last_seen": "2026-12-27T02:55:24+09:00",
+   "last_seen": "2026-12-27T03:10:23+09:00",
    "in_realtime": true
   },
   {
    "rank": 8,
    "keyword": "임종훈",
-   "heat_score": 73,
+   "heat_score": 76,
    "peak_heat": 78,
-   "appearances": 8,
+   "appearances": 9,
    "best_rank": 1,
-   "total_heat": 539.0,
+   "total_heat": 602.0,
    "news_count": 20,
    "traffic": "200+",
    "summary": "\"한 해 두 번 정상 노린다… ‘세계 1위’ 임종훈-신유빈, 종합선수권 4강행\" — 스포츠월드 등 20건이 함께 보도됐어요.",
@@ -943,17 +924,17 @@
     "1위"
    ],
    "first_seen": "2026-12-27T01:25:23+09:00",
-   "last_seen": "2026-12-27T02:55:24+09:00",
+   "last_seen": "2026-12-27T03:10:23+09:00",
    "in_realtime": true
   },
   {
    "rank": 9,
    "keyword": "군함",
-   "heat_score": 70,
+   "heat_score": 74,
    "peak_heat": 81,
-   "appearances": 7,
+   "appearances": 8,
    "best_rank": 1,
-   "total_heat": 516.0,
+   "total_heat": 584.0,
    "news_count": 30,
    "traffic": "200+",
    "summary": "\"쿠바 앞바다 미 군함 포착…트럼프, 공격 여부 수주 내 판단\" — 재경일보 등 30건이 함께 보도됐어요.",
@@ -968,13 +949,13 @@
     "HD현대중공업"
    ],
    "first_seen": "2026-12-27T01:38:00+09:00",
-   "last_seen": "2026-12-27T02:55:24+09:00",
+   "last_seen": "2026-12-27T03:10:23+09:00",
    "in_realtime": true
   },
   {
    "rank": 10,
    "keyword": "죽음",
-   "heat_score": 65,
+   "heat_score": 60,
    "peak_heat": 77,
    "appearances": 8,
    "best_rank": 2,
@@ -995,5 +976,5 @@
   "news_count": 60,
   "at": "2026-12-26T23:55:23+09:00"
  },
- "daily_runs": 13
+ "daily_runs": 14
 }
