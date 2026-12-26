@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-26",
- "updated_at": "2026-12-26T11:40:37+09:00",
- "updated_at_unix": 1798252837,
+ "updated_at": "2026-12-26T11:55:23+09:00",
+ "updated_at_unix": 1798253723,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,39 +14,321 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 9,
+   "ok": 10,
    "total": 10
   },
   "google_suggest": {
-   "ok": 9,
+   "ok": 10,
    "total": 10
   },
   "google_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": 503
-  },
-  "bing_news_rss": {
-   "ok": 9,
-   "total": 93,
+   "ok": 10,
+   "total": 553,
    "http": 200
   },
-  "news_provider_last": "bing_news",
-  "news_provider": "Bing News",
-  "fetched_at": "2026-12-26T11:40:37+09:00"
+  "bing_news_rss": {
+   "ok": 0,
+   "total": 0,
+   "http": null
+  },
+  "news_provider_last": "google_news",
+  "news_provider": "Google News",
+  "fetched_at": "2026-12-26T11:55:23+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "인천대학교 송도캠퍼스",
+   "keyword": "김송",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "2000+",
+   "heat_score": 91,
+   "news_count": 22,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"“9시간 대수술 마쳤다” 김송, 퉁퉁 부은 얼굴…안면거상에 이물질 제거까지\" — 코메디닷컴 등 22건이 함께 보도됐어요.",
+   "related_naver": [
+    "김소연",
+    "김소유",
+    "김소영",
+    "김소은",
+    "김소월",
+    "김송 강원래",
+    "가수김소유",
+    "김소연 가수"
+   ],
+   "related_topics": [
+    {
+     "label": "9시간",
+     "from": "news"
+    },
+    {
+     "label": "강원래",
+     "from": "news"
+    },
+    {
+     "label": "얼굴",
+     "from": "news"
+    },
+    {
+     "label": "수술",
+     "from": "news"
+    },
+    {
+     "label": "김소연",
+     "from": "suggest"
+    },
+    {
+     "label": "김소유",
+     "from": "suggest"
+    },
+    {
+     "label": "김소은",
+     "from": "suggest"
+    },
+    {
+     "label": "김소웅",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "“9시간 대수술 마쳤다” 김송, 퉁퉁 부은 얼굴…안면거상에 이물질 제거까지",
+     "source": "코메디닷컴",
+     "published_at": "2026-12-25T18:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE53YmRGVVBIcDdpcjVVR24wRm5DU0pGN081WHpLYlJNaGdTcnVBbTl5S0psU3lHb3B1S3kyVkExeXh2Zw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김송, 9시간 안면·목거상 수술 후 근황 공개…\"이물질 유착 제거까지 진행\"",
+     "source": "뉴스버즈",
+     "published_at": "2026-12-25T16:25:40+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TVlFGMjJUV2dOVUVlS09fNFBLRlRwOGJDM21NQjByV1V0OFppaUtRdUlXRm15UUtKMExFT2sxTkNhdzBNM0plbHFWUUF4X2tNU3YzMDVMUlR4YWNXV3EtaGdWSkpTTnBBY0RsZg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'♥강원래' 김송, 성형수술 직후 모습 공개… 9시간 걸린 '이 수술' 뭐길래",
+     "source": "위키트리",
+     "published_at": "2026-12-25T09:51:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JanZTRlpMLTFXSjc3aGZxMi1sUHdYUmxESVlLNmlha2lQbExPQy1wdjRqRzZVWXpCVWFWWkREWWluSUZ1N1h5Qm0tR3ptVWdrSU5lcmZB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"완벽하네\" 김송, 얼굴·목까지...9시간 걸려 받은 성형수술 뭐길래 '깜짝' [헬스톡]",
+     "source": "부산파이낸셜뉴스",
+     "published_at": "2026-12-25T06:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tejRRRTV6YllsTHVXRHZNSnZrWWJJdzJfRUpvdHRIQTJja0hJYnZmZlpZdExnWG9RYVRRNTVBTGJnYWtzeTJla0FZb1M2MFkwRWVNVHo5NTFLemc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "`강원래♥` 김송, 9시간 성형수술 감행…\"생존신고\" 확 달라진 얼굴 공개",
+     "source": "마이데일리",
+     "published_at": "2026-12-25T05:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CeldmeGticDZJcnV5VzBqa1VWVHpMZWpHUzVLRXpTSGNjSkNVb3FfWXFQeDRhUmRFUGNMd0VSSVNJMUN1dG90UzhIcnhtTm1URzlGY3J5TEhVMmtlREx5dw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-26T10:40:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "강남세브란스병원",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 88,
+   "news_count": 72,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"상급종합병원 지정…강남세브란스·이대목동 고배\" — 연합뉴스 등 72건이 함께 보도됐어요.",
+   "related_naver": [
+    "강남세브란스병원 맛집",
+    "강남세브란스병원 주차",
+    "강남세브란스병원 장례식장",
+    "강남세브란스병원 예약",
+    "강남세브란스병원 채용",
+    "강남세브란스병원 셔틀",
+    "강남세브란스병원 3차",
+    "강남세브란스병원 응급실"
+   ],
+   "related_topics": [
+    {
+     "label": "탈락",
+     "from": "news"
+    },
+    {
+     "label": "상급종합병원",
+     "from": "news"
+    },
+    {
+     "label": "이대목동",
+     "from": "news"
+    },
+    {
+     "label": "5곳",
+     "from": "news"
+    },
+    {
+     "label": "강남세브란스병원 채용",
+     "from": "suggest"
+    },
+    {
+     "label": "강남세브란스병원 홈페이지",
+     "from": "suggest"
+    },
+    {
+     "label": "강남세브란스병원 의료진",
+     "from": "suggest"
+    },
+    {
+     "label": "강남세브란스병원 예약",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "상급종합병원 지정…강남세브란스·이대목동 고배",
+     "source": "연합뉴스",
+     "published_at": "2026-12-25T10:41:17+09:00",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FOUVMYkpvWXZYN29lSkNSc2haMXc3UUJ4MGVZYlJnZ0RSTV9saUpjN2d3RUo3VklYTWVHSHlKLUxBdldPX29mdVNsU3FubEd5QkJVRXdfYUwyVGVSRTlmcHFnaU0wLVllZHQwNjl3SHJmeXBlNmRSMNIBYEFVX3lxTE5NUXBTVE81MHQ0WXViRkoyUzFxSjE2T2ZXY29jVTJaWHlKWllyRkZqenB4TFdGMTV4RTEwVHFPdXFta2FZb2ZfQUxTTEJXOHRFaTV2OC04aTQ1NlFIWkNFSQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "상급종합병원 지정…강남세브란스·이대목동 고배",
+     "source": "연합뉴스TV",
+     "published_at": "2026-12-25T10:41:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKUTVHZ1hFRzRiOTRDcHllY015SHVSYkl0aWxnYVQ5VVZ1dzRLNmxsSi1JWnVXMzhLYTMzZU5abGRWbUtyU3RwT0k3NTVleGVWS3YwdHE0N01SXzFyQlM4YXlrOFByVVU?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "강남세브란스·이대목동, 상급병원서 탈락했다…의정부성모·제주대 등 지정",
+     "source": "매일경제",
+     "published_at": "2026-12-25T06:21:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9RR2wzbnJFbGRZeTNUTHBNTEdsalJxbmxQT2NiMjBxS2F6MW1Jd0RiWlE0MHQ2d3VId0NhMDJYZnRJVWd1UjRwSzcyUFhsZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "강남세브란스·이대목동 탈락…6기 상급종병 판도 '지각변동'",
+     "source": "데일리팜",
+     "published_at": "2026-12-25T04:15:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zbnliSnp1Z19GR0tVdFAtekI4Q01Ba1BMUmltSndUa0Jfd0tVTE9sQUF1M0R1Q0F3ZWRVQ0pER1lQVTRRZ1RWUms1M2ZmYnND?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "강남세브란스·이대목동, 상급종합병원 탈락…제주 첫 지정",
+     "source": "중앙일보",
+     "published_at": "2026-12-25T00:16:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XTi1DUHFBcV9fbjNJSmZfbkt3MEpXOG5MUUJNQnQtTGdZV2N1cnZoVzVVbzE1a1RCMFBaMEEyd0NiRTNjLUM1WFU5OV81bVU5cEw4dlRB?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-26T10:40:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "부대",
    "prev_rank": null,
    "rank_change": "NEW",
    "traffic": "200+",
-   "heat_score": 87,
-   "news_count": 11,
+   "heat_score": 82,
+   "news_count": 94,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"병사 줄어 군부대 경비, 민간에 맡긴다\" — 한겨레 등 94건이 함께 보도됐어요.",
+   "related_naver": [
+    "부대찌개",
+    "부대찌개 레시피",
+    "땅스부대찌개",
+    "부대찌개 맛집",
+    "부대찌개 양념장",
+    "백마부대",
+    "백골부대",
+    "강철부대"
+   ],
+   "related_topics": [
+    {
+     "label": "대통령",
+     "from": "news"
+    },
+    {
+     "label": "전방부대",
+     "from": "news"
+    },
+    {
+     "label": "장병",
+     "from": "news"
+    },
+    {
+     "label": "방문",
+     "from": "news"
+    },
+    {
+     "label": "부대찌개",
+     "from": "suggest"
+    },
+    {
+     "label": "부대찌개 레시피",
+     "from": "suggest"
+    },
+    {
+     "label": "부대끼다",
+     "from": "suggest"
+    },
+    {
+     "label": "부대마크",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "병사 줄어 군부대 경비, 민간에 맡긴다",
+     "source": "한겨레",
+     "published_at": "2026-12-26T11:39:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhRHBPLUtQZkcwZDlEMXE5RFQ1ZTZzRVNIS0ptZVAxX1FqRllmQk1rdDVfdVd2Nk9abS1OMkEzY2hTcFlrSUMtQjctYnpHUkNFX2lqT1I2c0ZNTFZMUjNDOTdOX21ybHZl?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "민간인 군부대 경비, 2027년 시범 도입…2032년까지 80개 부대 확대 목표",
+     "source": "CBC뉴스",
+     "published_at": "2026-12-26T09:08:17+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tdnZUWldJXzB2QUduNDBhWU51TVRBQmFTVnRfMnNSeEZwclQ4T1pKWUNaQno3cUtDWFRqODkyNHBXYTN0YXdLTWVxQTBhMnVBUGVHQ3FJaFNfeXA1RFVabXJWY0s3RDdi?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"나무도 사람도 따뜻하게\"… 양림동 나무에 겨울옷 입힌 ‘트리니팅 부대’[핑거이슈]",
+     "source": "KBC광주방송",
+     "published_at": "2026-12-26T09:00:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rMWtNYld4RlBfR19kQ0UzMFUtbWlDQzQxcnkyUEV6dFpDSjV4VUdNNDhnVlpraVZfSkFNbm8xRkRLanR6dDh4YUM5RWF2MHhOTU9ENHA2ZFBfc0phcTd4Qg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "내년부터 군부대 경비에 민간 인력…‘병역자원 감소’ 육군 2곳 시범",
+     "source": "유스연합",
+     "published_at": "2026-12-26T08:52:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BU2l0cU9vZmVFckI4ZThvX1RiWlViZmtnZUFmMDYwaUtHR2xtaldSMDY5SVdueUxRVFNLM3Y0Nlg2Y3pZaW0ybmdxWFVZQnBzN2Iw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "글로벌 유망주들과 구슬땀… 성남 FC U-10 선수단, 일본 'UMBRO CUP 2026' 참가→ 국제 교류 및 부대 프로그램 참여",
+     "source": "베스트일레븐",
+     "published_at": "2026-12-26T08:52:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VT2thQXZzSmFTM01YQ3NxS0dhS05CY1dkaW5KZ1lVNE5oVGhYY1diZFpJaHB0eFplVXZNcEUtNTQ4TzVTcW91MlFCdzUyZUpSRTIxZjhTWDEtUzM0THZFd3hDamtlSmVLUnk3NzlB?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-26T10:40:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "인천대학교 송도캠퍼스",
+   "prev_rank": 1,
+   "rank_change": "▼3",
+   "traffic": "500+",
+   "heat_score": 78,
+   "news_count": 42,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"인천글로벌시티, 송도글로벌타운 3단계 IFEZ 경관어워드 대상 수상\" — 경인매일 등 11건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"인천대 유담 교수 임용 유지에 학생들 반발…재심의 촉구 서명 1000명 넘어\" — 더퍼블릭 등 42건이 함께 보도됐어요.",
    "related_naver": [
     "인천대학교 송도캠퍼스 주차",
     "인천대학교 송도캠퍼스 맛집",
@@ -59,27 +341,27 @@
    ],
    "related_topics": [
     {
-     "label": "1462명",
+     "label": "유담",
      "from": "news"
     },
     {
-     "label": "정시특집",
+     "label": "교수",
      "from": "news"
     },
     {
-     "label": "한국외대",
+     "label": "임용",
      "from": "news"
     },
     {
-     "label": "정시",
+     "label": "학생들",
      "from": "news"
-    },
-    {
-     "label": "인천대학교 송도캠퍼스 지도",
-     "from": "suggest"
     },
     {
      "label": "인천대학교 송도캠퍼스 사진",
+     "from": "suggest"
+    },
+    {
+     "label": "인천대학교 송도캠퍼스 지도",
      "from": "suggest"
     },
     {
@@ -93,148 +375,54 @@
    ],
    "articles": [
     {
-     "title": "인천글로벌시티, 송도글로벌타운 3단계 IFEZ 경관어워드 대상 수상",
-     "source": "경인매일",
-     "published_at": "2026-12-24T16:21:00+09:00",
-     "url": "https://www.kmaeil.com/news/articleView.html?idxno=663425",
-     "provider": "bing_news"
+     "title": "인천대 유담 교수 임용 유지에 학생들 반발…재심의 촉구 서명 1000명 넘어",
+     "source": "더퍼블릭",
+     "published_at": "2026-12-26T07:47:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DTkVGR3BpajlYYWFWdzUyQWIwSmlZT1FIYnVIclNYOVc2RWkzcVp0TWNNUWFpQ1Z0cG40U2lNVmU3U2FYNXllUGFndFFLbDZjVHRqQXFKbzBxVjhOeS1NUWI2MldYc2RvSnNj0gFvQVVfeXFMUGxYU0JCN2FraDJZbGJhSGZzVUo4cHd0Z011YmhyTVI2djVjVGZ5VnBybGtwX0RsQkdFYXJkd3lfbHBlMjdxMGt5MFhwYm1CanJnTjRCeEFIS0NEb1htWmZNV0VtWlQ1NG5UY25jcVJ3?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "인천경제청, 인천글로벌캠퍼스 2단계 유보···인천바이오과학기술원 검토",
-     "source": "인천투데이",
-     "published_at": "2026-12-24T13:45:00+09:00",
-     "url": "https://www.incheontoday.com/news/articleView.html?idxno=328294",
-     "provider": "bing_news"
-    },
-    {
-     "title": "[2027 정시특집] 한국외대, 정시 1462명 선발…송도캠퍼스 신설 학부 주목",
-     "source": "아시아투데이",
-     "published_at": "2026-12-24T07:00:00+09:00",
-     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261223010009546",
-     "provider": "bing_news"
-    },
-    {
-     "title": "[인천 공공기관 이전] 항공안전기술원은 경북, 한국폴리텍은 울산으로",
-     "source": "인천뉴스",
-     "published_at": "2026-12-23T20:46:00+09:00",
-     "url": "https://www.incheonnews.com/news/articleView.html?idxno=444799",
-     "provider": "bing_news"
-    },
-    {
-     "title": "인천 시민단체 \"유담 교수직 유지…납득할 수 없어\"",
-     "source": "조세일보",
-     "published_at": "2026-12-23T17:46:00+09:00",
-     "url": "https://www.joseilbo.com/news/htmls/2026/12/20261223582503.html",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-26T10:30:00+09:00"
-  },
-  {
-   "rank": 2,
-   "keyword": "관광객",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "500+",
-   "heat_score": 90,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"‘한국에서 피해야 할 사기는 광장시장’…외국인 관광객 사이에 퍼지는 악명\" — 주간경향 등 12건이 함께 보도됐어요.",
-   "related_naver": [
-    "관광객 영어로",
-    "외국인 관광객",
-    "일본 관광객",
-    "부산 관광객",
-    "한국 관광객 수",
-    "부산 외국인 관광객",
-    "일본인 관광객",
-    "일본 관광객수"
-   ],
-   "related_topics": [
-    {
-     "label": "외국인",
-     "from": "news"
-    },
-    {
-     "label": "2029년",
-     "from": "news"
-    },
-    {
-     "label": "앞당긴다",
-     "from": "news"
-    },
-    {
-     "label": "관광공사",
-     "from": "news"
-    },
-    {
-     "label": "관광객 영어로",
-     "from": "suggest"
-    },
-    {
-     "label": "관광객 순위",
-     "from": "suggest"
-    },
-    {
-     "label": "관광객 일본어로",
-     "from": "suggest"
-    },
-    {
-     "label": "관광객 sr",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "‘한국에서 피해야 할 사기는 광장시장’…외국인 관광객 사이에 퍼지는 악명",
+     "title": "인천대 학생총회, ‘유승민 딸’ 교수 임용 안건으로 다룬다",
      "source": "주간경향",
-     "published_at": "2026-12-25T23:23:00+09:00",
-     "url": "https://weekly.khan.co.kr/article/202612252223001",
-     "provider": "bing_news"
+     "published_at": "2026-12-25T23:06:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TVlBsbEFQMzZzNlN0TlZRcW9Ea2hpcmdNc08wQkJvbTJLdFhJU0Q3UUZzamxyMTZ3SmF1YzdmdkJ0VzVXZDRaYk90XzRLa0E4VHlxT3g4MTJIR1k5cUE?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "보령 여행지 나온 유튜브 조회수 3400만회…관광객 유치 본격",
-     "source": "twig24",
-     "published_at": "2026-12-25T15:48:00+09:00",
-     "url": "https://www.twig24.com/news/life/travel-news/2026/12/25/20261225500116",
-     "provider": "bing_news"
+     "title": "인천대 총학생회, 유담 교수 임용 논란 결의안 논의",
+     "source": "재경일보",
+     "published_at": "2026-12-25T17:25:40+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EYjlFcnJPalZYWkcxdHU5Y09GaWdJTXNWdmRfTHV2SUlncWVVdW9CYk9PTUx4S2EtUTE1X2JaQmFhekNJY2V0eVhtZw?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "\"꼭 다시 올래요\"…관광객 3천만 시대 앞당긴다",
-     "source": "연합뉴스",
-     "published_at": "2026-12-25T14:53:00+09:00",
-     "url": "https://www.yna.co.kr/view/MYH20261225007200038",
-     "provider": "bing_news"
+     "title": "유담 교수 특혜 채용 논란 후폭풍…공소청 수사에 인천대 학내 반발까지",
+     "source": "공감신문",
+     "published_at": "2026-12-25T15:19:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GTjBNWlAzc2VESWR4YzJJRWIwS04zRkdRZU56VEtYZzRsZXp0SGFPTy1ISW1oQllVNE9CVVFnTXRScXAzdGlLc005TUttZ212Z0Mwa3RPcEtwTXF0R2MzdkxSMENXVlZ5?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "함평 겨울빛축제, 주말 및 성탄절 연휴 관광객 북적",
-     "source": "위키트리",
-     "published_at": "2026-12-25T14:29:00+09:00",
-     "url": "https://www.wikitree.co.kr/articles/1186318",
-     "provider": "bing_news"
-    },
-    {
-     "title": "“올해 출발은 좋았는데” 제주 관광객 연말 들어 마이너스 전환",
-     "source": "경향신문",
-     "published_at": "2026-12-25T12:37:00+09:00",
-     "url": "https://www.khan.co.kr/article/202612251137001",
-     "provider": "bing_news"
+     "title": "유담 교수 특혜 임용 의혹 후폭풍…학생·시민단체 반발 확산",
+     "source": "강원일보",
+     "published_at": "2026-12-25T14:20:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jajZFNXczNi1RcU9abVFvOTRtc01iYndTQXQxTGttZlRhcmhVYlZiOG9UZ0NpM0d2ckFPb3BTM0M3a1FxX2pwZUFTUWZwQ0JxZnlqckpwOW85bk0?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-26T10:30:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 5,
    "keyword": "경비",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "▼2",
    "traffic": "500+",
-   "heat_score": 86,
-   "news_count": 11,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"군부대 경비 민간인이 맡는다…한국군 경비체계 대전환\" — 디지털타임스 등 11건이 함께 보도됐어요.",
+   "heat_score": 78,
+   "news_count": 63,
+   "news_new_1h": 4,
+   "news_provider": "Google News",
+   "summary": "\"군부대 경비에 민간 인력 투입…육군 학교기관 2곳 시범사업\" — 재경일보 등 63건이 함께 보도됐어요.",
    "related_naver": [
     "경비지도사",
     "경비교육",
@@ -255,11 +443,11 @@
      "from": "news"
     },
     {
-     "label": "시범사업",
+     "label": "민간",
      "from": "news"
     },
     {
-     "label": "맡는다",
+     "label": "육군",
      "from": "news"
     },
     {
@@ -281,54 +469,148 @@
    ],
    "articles": [
     {
-     "title": "군부대 경비 민간인이 맡는다…한국군 경비체계 대전환",
-     "source": "디지털타임스",
-     "published_at": "2026-12-26T00:39:00+09:00",
-     "url": "https://www.dt.co.kr/article/12102408",
-     "provider": "bing_news"
+     "title": "군부대 경비에 민간 인력 투입…육군 학교기관 2곳 시범사업",
+     "source": "재경일보",
+     "published_at": "2026-12-26T11:46:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1iZXQ2VWh2cWxzUUl5cEFUNHczZU9Tenl1bm5BMkxRdzJCYkdOYmk4cDVENWdyLUVFbGpQc3pHUXdUWkhEMXNWWThRcw?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "민간인 군부대 경비 내년 시작… 병력 절벽·K방산 수출에 민간군사기업 시장 열린다",
-     "source": "톱스타뉴스 on MSN",
-     "published_at": "2026-12-26T00:15:59+09:00",
-     "url": "https://www.msn.com/ko-kr/money/%EA%B2%BD%EC%A0%9C/%EB%AF%BC%EA%B0%84%EC%9D%B8-%EA%B5%B0%EB%B6%80%EB%8C%80-%EA%B2%BD%EB%B9%84-%EB%82%B4%EB%85%84-%EC%8B%9C%EC%9E%91-%EB%B3%91%EB%A0%A5-%EC%A0%88%EB%B2%BD-k%EB%B0%A9%EC%82%B0-%EC%88%98%EC%B6%9C%EC%97%90-%EB%AF%BC%EA%B0%84%EA%B5%B0%EC%82%AC%EA%B8%B0%EC%97%85-%EC%8B%9C%EC%9E%A5-%EC%97%B4%EB%A6%B0%EB%8B%A4/ar-AA2kloT9",
-     "provider": "bing_news"
+     "title": "병사 줄어 군부대 경비, 민간에 맡긴다",
+     "source": "한겨레",
+     "published_at": "2026-12-26T11:39:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhRHBPLUtQZkcwZDlEMXE5RFQ1ZTZzRVNIS0ptZVAxX1FqRllmQk1rdDVfdVd2Nk9abS1OMkEzY2hTcFlrSUMtQjctYnpHUkNFX2lqT1I2c0ZNTFZMUjNDOTdOX21ybHZl?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "내년부터 군부대 경비에 민간 투입…육군 학교기관 2곳 시범사업",
-     "source": "연합뉴스",
-     "published_at": "2026-12-25T23:20:00+09:00",
-     "url": "https://www.yna.co.kr/view/AKR20261225064100504",
-     "provider": "bing_news"
-    },
-    {
-     "title": "“입대 줄어드니” 군부대 경비 민간이 맡는다…내년 2곳서 시범 운영",
-     "source": "매일방송",
-     "published_at": "2026-12-25T22:08:00+09:00",
-     "url": "https://www.mbn.co.kr/news/politics/5238339",
-     "provider": "bing_news"
+     "title": "일본·미국, 주일미군 주둔경비 5년간 최대 1조6600억 엔 '실질 합의'… 연평균 3320억 엔",
+     "source": "https://www.newscenterkorea.com/",
+     "published_at": "2026-12-26T11:07:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DU0toUUlOTUtPaUhQa3loeTlHRG9INVg3Z3haZURoU0xLVTJOWk9ZYUY4bFhrVmg1SjZKOVZnVDEtT1ZIaGM4eWw2dXFVbk0yd01pbnVsRkVxYXFiZVdwUlJhRmFjdXlmYUI4czZvT3VEZw?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "군부대 위병소 경비, 민간인도 투입…내년 군 교육기관 2곳서 시범사업",
-     "source": "파이낸셜뉴스",
-     "published_at": "2026-12-25T22:08:00+09:00",
-     "url": "https://www.fnnews.com/news/202612261101253073",
-     "provider": "bing_news"
+     "source": "뉴시스",
+     "published_at": "2026-12-26T11:00:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iLXBZQ1UtRS1mN2p2SXp2bWR3WTJUc05BLXpOOXZERlJVd3Z2dmJiWVNBY3QyeG1CazFqTGRNdUsxdEtQZC1PMVU5cTI3U1h2TzVoMXg1RU5xLTBRZlFBLdIBeEFVX3lxTE1fTEpZTUtlUVNyajJCdk5SYmd1RG1ROTlHdE1lNzJzTTkyMDZlNkxGYzFNZUY3cnZuZU90clhLSGd1Ylk2RW1VcXhvdGJUcmVVeUg2RDBVbFpadGtfblNMZHlNbnNMM0NJTVI3bkEtMDV6Ykc0RjRkOQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "총 없는 민간인이 군부대 경비?…\"비상상황 땐 어쩌나\"",
+     "source": "이데일리",
+     "published_at": "2026-12-26T10:44:25+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ2RITXNSWXpET2Q3RGE5WXZHT1RMdkdMX2huMko1ZlFtQnBPZlJoRHhLUElSTk40a0lLNEx6cW45bk84MnhyX010STZZVjMxNV9vdERlVDNmY20td2VPbEgxVTJvMUtlLWJ4WWp2TmxMZl95SnJhZV9lWFZsMkJVZg?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-26T10:30:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 6,
+   "keyword": "관광객",
+   "prev_rank": 2,
+   "rank_change": "▼4",
+   "traffic": "500+",
+   "heat_score": 78,
+   "news_count": 96,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"방한 외국인 관광객 2115만명 돌파…정부 3천만명 목표 2028년으로 단축\" — 재경일보 등 96건이 함께 보도됐어요.",
+   "related_naver": [
+    "관광객 영어로",
+    "외국인 관광객",
+    "일본 관광객",
+    "부산 관광객",
+    "한국 관광객 수",
+    "부산 외국인 관광객",
+    "일본인 관광객",
+    "일본 관광객수"
+   ],
+   "related_topics": [
+    {
+     "label": "외국인",
+     "from": "news"
+    },
+    {
+     "label": "유치",
+     "from": "news"
+    },
+    {
+     "label": "코리아그랜드세일",
+     "from": "news"
+    },
+    {
+     "label": "시대",
+     "from": "news"
+    },
+    {
+     "label": "관광객 영어로",
+     "from": "suggest"
+    },
+    {
+     "label": "관광객 순위",
+     "from": "suggest"
+    },
+    {
+     "label": "관광객 일본어로",
+     "from": "suggest"
+    },
+    {
+     "label": "관광객 sr",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "방한 외국인 관광객 2115만명 돌파…정부 3천만명 목표 2028년으로 단축",
+     "source": "재경일보",
+     "published_at": "2026-12-26T11:40:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4QkZwUmhTUEV6X0R6MnMzY3JKb21fOFlXQVpCZkVhakNwcW02LXNvbDJpVXFPZm9kS0U2VkJLajhqNmFoNW93NXZhRQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“아름다운 크리스마스 여운”... 담양 산타축제 막 내려",
+     "source": "투어코리아",
+     "published_at": "2026-12-26T10:07:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Gc0p0MHQwTVdjVElTbnp4RC0ydy1BTVNCd2F1ZXNXV1hFc25VZ0ZHeVZjRXFFdjhsTC1qRldjUUJvSXpxcTRvMkRGa0Z3bVY4eXE5RW1tc24wUVlFM1BlWThDWmlUODJ5X3hzNl9n?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "2027년 새해 연휴 기간 동안 많은 관광객들이 몰려들고 있습니다.",
+     "source": "Vietnam.vn",
+     "published_at": "2026-12-26T10:06:17+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kd0JfQnFhYXdoMjBDUDdQcFZ0WHdTbUdXU1lJd2pTRmJQOGJGeHlMWTVNR3hQeVkxbG1qaUxZeDhxTFpNNFNRVWdHZjhfZHA4cVR3WXV3SXR1N3hEMWw3QzZ3UmthZVpyS3c5VFVQRWN4SHF5SFE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "방한 관광객 늘었지만 체류는 짧아졌다...한국 관광의 과제",
+     "source": "한국AI부동산신문",
+     "published_at": "2026-12-26T09:25:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KY3JKOWxjOTlOVTRseE9ORGNBU2MzYUdIWnpqOEVqeFQtNkVrSDBSSkw1SUw4N3B2Z2l0eHUwNl9SUmtfaFN6ODRUeTY?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김기덕 서울시의원, ‘해외 관광마케팅 거점 구축’위한 해외지사 운영 재정지원 길 열렸다",
+     "source": "의정일보",
+     "published_at": "2026-12-26T08:29:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ld0JCVVpTWDlzWmE1VVNYcnhFZ3RVVHF0OU9DcTJFWV9aaXY0TVBqQ2dNZzBzRWlUTExPcTVBSnFhb1RMQ2I4RjRKN1l0Zy1HZEJ2c0wtanlBdGp5ZUE3MDdZcXU5NE56cnc?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-26T10:30:00+09:00"
+  },
+  {
+   "rank": 7,
    "keyword": "노홍철",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 4,
+   "rank_change": "▼3",
    "traffic": "200+",
-   "heat_score": 65,
-   "news_count": 3,
+   "heat_score": 55,
+   "news_count": 9,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"현대차부터 포르쉐까지, 셀럽들이 선택한 전기차 5\" — 지큐 코리아 등 3건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"MC몽이 14억 손해본 가로수길 빌딩 산 노홍철..'매달 이자 5000만원'…\" — 땅집고 등 9건이 함께 보도됐어요.",
    "related_naver": [
     "노홍철 나무위키",
     "노홍철 나락",
@@ -341,8 +623,12 @@
    ],
    "related_topics": [
     {
-     "label": "노홍철 나이",
-     "from": "suggest"
+     "label": "음주운전",
+     "from": "news"
+    },
+    {
+     "label": "백지영",
+     "from": "news"
     },
     {
      "label": "노홍철 음주운전",
@@ -353,11 +639,15 @@
      "from": "suggest"
     },
     {
-     "label": "노홍철 군대",
+     "label": "노홍철 형",
      "from": "suggest"
     },
     {
-     "label": "노홍철 짤",
+     "label": "노홍철 나이",
+     "from": "suggest"
+    },
+    {
+     "label": "노홍철 결혼",
      "from": "suggest"
     },
     {
@@ -367,40 +657,148 @@
    ],
    "articles": [
     {
-     "title": "현대차부터 포르쉐까지, 셀럽들이 선택한 전기차 5",
-     "source": "지큐 코리아",
-     "published_at": "2026-12-26T01:01:00+09:00",
-     "url": "https://www.gqkorea.co.kr/2026/12/26/%ed%98%84%eb%8c%80%ec%b0%a8%eb%b6%80%ed%84%b0-%ed%8f%ac%eb%a5%b4%ec%89%90%ea%b9%8c%ec%a7%80-%ec%85%80%eb%9f%bd%eb%93%a4%ec%9d%b4-%ec%84%a0%ed%83%9d%ed%95%9c-%ec%a0%84%ea%b8%b0%ec%b0%a8-5/",
-     "provider": "bing_news"
-    },
-    {
      "title": "MC몽이 14억 손해본 가로수길 빌딩 산 노홍철..'매달 이자 5000만원' 극복전략?",
      "source": "땅집고",
-     "published_at": "2026-12-25T17:00:00+09:00",
-     "url": "https://realty.chosun.com/site/data/html_dir/2026/12/24/2026122401732.html",
-     "provider": "bing_news"
+     "published_at": "2026-12-26T06:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZWkx1SXc1cEF0NUZFLXQ5NUpaZEdXX0VmQTZuemxjZnZMOFJscTFvOUdZaENEUEJZLTkxOThDQmNodWltVERlYWNwUEhFZFhseWp5ZHdYZ1FjM0VuMXMySVkxWV8xbEQ2cHU2M3BhV0FtY3hFLXRfQVdfeVpuTWPSAXNBVV95cUxPU2dWc2YzaVowU1hJUTFDd0FGRDFzemozTnE5NkJ6VS1HdUJTTHVodDFYUTNDRXhEMUJLMFUxVFg0R2F5cXY4ZnJNNk9YNGowWnJwSFFaY3NUNEZ0TEZiQVJhOFlHU09TTzNoeGtzRTNmeUg0?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "가희·권은비·노홍철, 줄줄이 폐업…'이름값'만으로 쉽지 않은 사업 [MD이슈]",
-     "source": "마이데일리 on MSN",
-     "published_at": "2026-12-22T08:45:00+09:00",
-     "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EA%B0%80%ED%9D%AC-%EA%B6%8C%EC%9D%80%EB%B9%84-%EB%85%B8%ED%99%8D%EC%B2%A0-%EC%A4%84%EC%A4%84%EC%9D%B4-%ED%8F%90%EC%97%85-%EC%9D%B4%EB%A6%84%EA%B0%92-%EB%A7%8C%EC%9C%BC%EB%A1%9C-%EC%89%BD%EC%A7%80-%EC%95%8A%EC%9D%80-%EC%82%AC%EC%97%85-md%EC%9D%B4%EC%8A%88/ar-AA2k6eXB",
-     "provider": "bing_news"
+     "title": "노홍철이 넋 놓은 천국의 정체… 전 세계 생물 5%가 모인 인도양 미지의 낙원",
+     "source": "발품뉴스",
+     "published_at": "2026-12-25T20:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdkVyMEJSR2J2NVNmU0U5YUZneHktYS1RZ2d6ODVHQ29fcXZRbEdCbktLOEEtZDZLOXhSd3NTelRqTU0zVVRXOHdObmZ1N3VuMUZodWt2bF9Ia0FHQ1RSUXh5NDN1dnpZUGtKalhpeS1rVFl1UGVyTXZKT3F6VWlFaG5YcEFoUVMtUTAxaVlHMHZMcnJJMEJCcThhYVHSAaQBQVVfeXFMT1FEOTNXcFZfMVRmX0x2Y0FIV25LNTFOcnpWRHFLcjIyb1B0NzZEemhHRWE1dTVSSnBPYzVsWmU1bTE2bE5wVlYtWHNURE1Bb2hKN3hELWxzbnBvNkt4WTI3c1lGaXM1VlBMNEtPejAxdExhd0tIS2hzZG9XYzdCLVZrN2ZjaVJvTVFqUm9ZMXBhdVA3OWRzOTV1eWFHN0lVZW5ZYzc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "노홍철도 참석한 해리포터 테마 송년회…인스타360, 국내 크리에이터 초청",
+     "source": "동아일보",
+     "published_at": "2026-12-23T13:51:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GSGhhZDBkeDhjNVJGUHVLTEhvT1QxelpQUkNyRGVuaUdfS21rVjg3VURWZ1BaT1hBN0xXSDZHRUNzU0RjWEx6VzRmNDIyQlRLc0dlaXk5MGRDN1RVWm5XZ1hpSi1zUXJuaU9mU1FQVm55MWpJVXfSAWZBVV95cUxNM1Z3M3FSMFFGeUVxQ1NlVlNyS1NTNkQ5R1l2bzJ4NXRHWC1vaFBmNmhCWDIwSjJjT1h6eTJlT3huekVRQUY5TjVfUTFYcUw5LTZKbmtJVHc3NGxMbmVqdFBZaXJXdnc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘음주운전’ 노홍철 면허 취소…혈중 알코올 농도 0.105%",
+     "source": "JTBC",
+     "published_at": "2026-12-23T07:46:54+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wcnBrTC1aQUI1WS1qdGxnSzNRVkF1ZWdJZzc5MUZtYjFlczhLX3NIaEFSbWZkTFFOemNTOXZiakVCZUhSNzMxdDNfZHE0NW9QR0pFVg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "가희·권은비·노홍철, 줄줄이 폐업…`이름값`만으로 쉽지 않은 사업 [MD이슈]",
+     "source": "마이데일리",
+     "published_at": "2026-12-22T16:45:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QNEp3aWJqLW5qMWxYWjBTeTQ3VGlSM3BnMUo1cnQ3N1NpMXRtNE1sQ0Y0aUF4aENvU1FnM2NZN04zY1NlYl9pWmluRXo5dEhGZVY5cWd1SEE2SnphNmJaWQ?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-26T10:30:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 8,
+   "keyword": "방시혁",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 48,
+   "news_count": 9,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"‘1억 넣었으면 5천만원 됐다’…방시혁도 ‘2조’ 증발, 하이브 반토막 어쩌다…\" — 헤럴드경제 등 9건이 함께 보도됐어요.",
+   "related_naver": [
+    "방시혁 과즙세연",
+    "방시혁 물고기",
+    "방시혁 나무위키",
+    "방시혁 다이어트",
+    "방시혁 마운자로",
+    "방시혁 민희진",
+    "과즙세연 방시혁",
+    "방시혁 재산"
+   ],
+   "related_topics": [
+    {
+     "label": "반토막",
+     "from": "news"
+    },
+    {
+     "label": "이재용",
+     "from": "news"
+    },
+    {
+     "label": "주식부호",
+     "from": "news"
+    },
+    {
+     "label": "방시혁은",
+     "from": "news"
+    },
+    {
+     "label": "방시혁 과즙세연",
+     "from": "suggest"
+    },
+    {
+     "label": "방시혁 재산",
+     "from": "suggest"
+    },
+    {
+     "label": "방시혁 여자친구",
+     "from": "suggest"
+    },
+    {
+     "label": "방시혁 근황",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "‘1억 넣었으면 5천만원 됐다’…방시혁도 ‘2조’ 증발, 하이브 반토막 어쩌다 [종목Pick]",
+     "source": "헤럴드경제",
+     "published_at": "2026-12-24T20:40:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kVXNDYjZqRVVsRE1jeDVPUEdzWUJEY28zWHpkNjVaS1NSMHdLdGVMNElOQkNkeUhDblBZZ1Z6VHhoVEc2TUVzdFF3Q2xDQ1FsOG9OSDNR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이재용, 39조로 올해 주식부호 1위…방시혁은 반토막",
+     "source": "SBS 뉴스",
+     "published_at": "2026-12-23T14:53:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oLUZlekd0ZTVZcU9sdlB2YThYQUtLQk5fUUtzeWxUZGgxbWVOMk5MYmlDUVRKYUgxMkNhdDFoYzhZczJ6dUhKWnFpc05nY0pQLTgzWUVhVnRRMHlURllhZFpXM0FUWTdnREE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘국내 주식부호’ 1위 이재용 39조…방시혁은 ‘반토막’ 2조",
+     "source": "한겨레",
+     "published_at": "2026-12-23T13:44:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ld3d4Mll2TzhyMEhuQWdfbVA3d1c4azc3ZVhxQ3lleW5iYTFkSEx0V0RfSEpJQldCLUREcW9QRGhwQ05ZYkRNY1NacEVKYmJOTDgzWVhLX2YxV0JyVlBmdlNabFJHNU9pQktUV1cxeDJhZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이재용 주식 39조, 올해만 14조 늘었다…방시혁은 반토막",
+     "source": "중앙일보",
+     "published_at": "2026-12-23T10:27:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RZEdMa3k0d0JocWZoUGV4bTJuYmFHZkcxM251ZktOOU13bkpyOGFhTE9Qdm5WbnNtSDhXNjVEWElFT05BU1J1XzlpX2NuOERBNkY2Nnd3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "주식부호 10위권 ‘지각변동’…최태원 진입·방시혁 이탈",
+     "source": "시사저널",
+     "published_at": "2026-12-23T10:08:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qZ2lDVEFFelE4VU1sWnM4d19uS3Z4OWpqb3YyUlpFNjlsOXpmNy1GYS1OR3NLQ3k0LXYzeUMxa1A4TmxFbzJRVFEyaS1kLVhIYmw1bms4bHFudWFBRHJ0NVItMHBrdldVaHhRVmlQRdIBc0FVX3lxTE84ZngxR0lMSE44a2xpR3hCQXgzUzFRenh6MXVBaGg0MXI3VnY0M1N5dTRPYlFWTnlZTi10anRLUW4ybExIdXh4eHFtY3hSWW4tblZ3M3d1OVotb0Z4MlRsLV84U0RJb2NxRWV3eWxrV3pHTWc?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-26T10:30:00+09:00"
+  },
+  {
+   "rank": 9,
    "keyword": "이투스교육",
-   "prev_rank": 1,
+   "prev_rank": 5,
    "rank_change": "▼4",
    "traffic": "200+",
-   "heat_score": 75,
-   "news_count": 11,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"1만7000원 강의가 46만원 패스로… 이지영 '강의중단'에 이투스 사과\" — 아시아경제 on MSN 등 11건이 함께 보도됐어요.",
+   "heat_score": 60,
+   "news_count": 56,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"스타강사 이지영은 왜 열이 받았을까? ‘월 1만 7천 원’ 뒤에 숨은 플랫폼…\" — 이슈밸리 등 56건이 함께 보도됐어요.",
    "related_naver": [
     "이투스 교육평가연구소",
     "이투스교육 매출",
@@ -421,11 +819,11 @@
      "from": "news"
     },
     {
-     "label": "사과",
+     "label": "인강",
      "from": "news"
     },
     {
-     "label": "인강",
+     "label": "일타강사",
      "from": "news"
     },
     {
@@ -433,7 +831,7 @@
      "from": "suggest"
     },
     {
-     "label": "이투스교육 매각",
+     "label": "이투스교육 이도",
      "from": "suggest"
     },
     {
@@ -441,60 +839,60 @@
      "from": "suggest"
     },
     {
-     "label": "이투스교육 이도",
+     "label": "이투스교육 매각",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "1만7000원 강의가 46만원 패스로… 이지영 '강의중단'에 이투스 사과",
-     "source": "아시아경제 on MSN",
-     "published_at": "2026-12-26T02:05:38+09:00",
-     "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/1%EB%A7%8C7000%EC%9B%90-%EA%B0%95%EC%9D%98%EA%B0%80-46%EB%A7%8C%EC%9B%90-%ED%8C%A8%EC%8A%A4%EB%A1%9C-%EC%9D%B4%EC%A7%80%EC%98%81-%EA%B0%95%EC%9D%98%EC%A4%91%EB%8B%A8-%EC%97%90-%EC%9D%B4%ED%88%AC%EC%8A%A4-%EC%82%AC%EA%B3%BC/ar-AA2klfYp",
-     "provider": "bing_news"
+     "title": "스타강사 이지영은 왜 열이 받았을까? ‘월 1만 7천 원’ 뒤에 숨은 플랫폼 논리",
+     "source": "이슈밸리",
+     "published_at": "2026-12-26T11:22:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96LTJMTlhFSkdraUoyYzhsYXJOTTk1Yy1rZ0pmcGRFOEdUMF94TGpfQkRDUXBtYTE3c3VWMTFxa2pZX3VWTWlrLUJscDVURDVMcC1XTDFJQ25WbGNmZ1VMX1JKQmppaGNMUHcxMHFn?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "이지영·이투스 수강권 갈등…28일까지 해결 촉구",
-     "source": "재경일보",
-     "published_at": "2026-12-26T00:04:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1197249",
-     "provider": "bing_news"
+     "title": "이지영 강사, 이투스에 인터넷 강의 공급 중단 선언",
+     "source": "기독일보",
+     "published_at": "2026-12-26T10:21:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1QZUdwdWQ3M0VMSTI4R3JJM0tLeFc0cXhOaXZHYWw0S1hwTXdTX2pCQzNoZWR4YlNLTEdjdm44eUtqVWotNmJqci1xS1UyZ1pJVGRyTmwxZ9IBXEFVX3lxTFA2REcxSTE1VmJia3ZCRzB5UHFMX2todFVsYk9xcWJqVC12bkNYNnV5NkdISVQxbG5PZUhQQUxqTnhVcmFWVzh6bFB4bVM0bFJnYy0tVkRuVUpzQ0hQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "이투스, 이지영에 긴급 사과",
-     "source": "bntnews",
-     "published_at": "2026-12-25T23:38:00+09:00",
-     "url": "https://www.bntnews.co.kr/article/view/bnt202612250239",
-     "provider": "bing_news"
+     "title": "1만7000원 강의가 46만원 패스로…이지영 '강의중단'에 이투스 사과",
+     "source": "아시아경제",
+     "published_at": "2026-12-26T10:05:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5scUlYZHZWbmQzdFFyVXN3QWJNU2hZd0VnMzhiRms3bm9hZ3BEck5FcDYxYkx0QlRBMUJJdGZwbnJzWF9jUzNKQ1ByYlBVZDBEU2hCWUlYc3pYYlV2YzhFTQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "이투스측 “이지영 선생님과 해결에 최선” 긴급공지…‘개인패스’ 재개 될까?",
-     "source": "경기일보",
-     "published_at": "2026-12-25T23:30:00+09:00",
-     "url": "https://www.kyeonggi.com/article/20261225580139",
-     "provider": "bing_news"
+     "title": "이투스, '일타강사' 이지영 인강 중단 예고에 공식 사과…\"원만한 해결 논의 중\"",
+     "source": "뉴시스",
+     "published_at": "2026-12-26T09:13:13+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WRmloeGlMNG9lbGZvNFk1d2UzVjhKM0MxaXdiMDJGemxGbjg4blhhTUUxRWRfNk1jeGxET2JsLWRxbHhfOVY2Q2F3UmNXMFc2aXExdXU0bTNlOFZCcl9Qc9IBeEFVX3lxTE5DYWF0UXRuUlVEU0ZkR0NSOXJVTXdkdl8tMTVhZnJBYnREWnh3UDNpbnhoX2YyR1NrMktvUzB6VzhTR1dXNVY1UktQUnBHd0xWbk53YlY1RXZNSXBKR2F3SWdrYS1FWlBHd3k3VWw1ZGtqbUtkV1IxSg?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "이지영, '인강 공급 중단' 초강수에 이투스 공식 사과⋯\"원만한 해결 위해 최선\"",
-     "source": "이투데이",
-     "published_at": "2026-12-25T22:49:00+09:00",
-     "url": "https://www.etoday.co.kr/news/view/2665377",
-     "provider": "bing_news"
+     "title": "이지영 인강 중단 현실화하나.. 이투스 사과에도 갈등 안갯속 > 뉴스",
+     "source": "지데일리",
+     "published_at": "2026-12-26T08:09:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yZEZOaVd3dHo5NzdxMTVKYXNfUzNfVzZySGdna1FpN3dMS2VqRDBtTHdmVGVlY2RGM293bjlfMG1xck1VUTJ4V2FXMlkybWhmeENaNFFqajlGSE9pR3FVQ3V0WDNoVTcyVl9RaQ?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-26T10:10:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 10,
    "keyword": "금융감독원",
-   "prev_rank": 2,
+   "prev_rank": 6,
    "rank_change": "▼4",
    "traffic": "200+",
-   "heat_score": 43,
-   "news_count": 0,
+   "heat_score": 60,
+   "news_count": 90,
    "news_new_1h": 0,
-   "news_provider": "",
-   "summary": "아직 잡힌 기사가 없어요. 검색량 200+으로 TOP 10에 올랐어요.",
+   "news_provider": "Google News",
+   "summary": "\"[생활TIP] 가족 목소리로 걸려온 급한 전화, AI 복제일 수 있다…끊고 확…\" — 위런치 등 90건이 함께 보도됐어요.",
    "related_naver": [
     "금융감독원 민원",
     "금융감독원 전화번호",
@@ -507,12 +905,20 @@
    ],
    "related_topics": [
     {
-     "label": "금융감독원 채용",
-     "from": "suggest"
+     "label": "금감원",
+     "from": "news"
     },
     {
-     "label": "금융감독원 전자공시시스템",
-     "from": "suggest"
+     "label": "이세훈",
+     "from": "news"
+    },
+    {
+     "label": "농협금융",
+     "from": "news"
+    },
+    {
+     "label": "내정",
+     "from": "news"
     },
     {
      "label": "금융감독원 홈페이지",
@@ -523,367 +929,52 @@
      "from": "suggest"
     },
     {
-     "label": "금융감독원 파인",
+     "label": "금융감독원 전자공시시스템",
      "from": "suggest"
     },
     {
-     "label": "금융감독원 민원",
+     "label": "금융감독원 채용",
      "from": "suggest"
     }
    ],
-   "articles": [],
+   "articles": [
+    {
+     "title": "[생활TIP] 가족 목소리로 걸려온 급한 전화, AI 복제일 수 있다…끊고 확인하는 법",
+     "source": "위런치",
+     "published_at": "2026-12-26T09:27:57+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KeE81ZnV0T3RnQmhtTldNTWFCU1ptTVZlWmR3akJCZjJFWkltdkpBaFdqNHBJcDJwVTJvbGpmRlpBMTJsSmYzV2dlY0hiMmtkUE5yOXhRSTVaMGlEUHM5amdDcE0?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "농협은행 중징계 두 달 만에…이세훈 금감원 수석 회장 내정",
+     "source": "센머니",
+     "published_at": "2026-12-26T08:56:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lc2oyeXZnSGFwUjRKRjdvUkdOUWlGaTNqb0pLb1NUdk9BU1RCcC1MQ0pJRHM3MU9kSTh6bG5fb0pXZE53Y1huaGZXRlNPYkI3cjR1Q2ZRdS1XcEZ5dE0zUVRHMTF0NVpVdzVyRg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "투자 상품 이해: 보험 상품설명서는 첫 장에 주요 계약정보를 요약하고, 2027년 4월부터 새로 바뀝니다",
+     "source": "네이버 프리미엄콘텐츠",
+     "published_at": "2026-12-26T08:31:40+09:00",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYVQ5NlpPbVBBWi0tMjljVFJrNXRTNXZhamY4OWNtX1djMlI5QjFQTkVnZ2dwX1BTWWFXdDhESW9ta21HTXR3d1VxZkdCcW40WmFRZk9IR1gwRFlVelZDM1JVdnlxakl1anJ4UjB2bkNEb1RzdjFBV21ZNFN6WnBSY1ZiNlVHNlJBNl9BVGI4eldFWnpPZkpYNGg3aw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[다음주 한국은행 및 금융위·금감원 일정]",
+     "source": "연합인포맥스",
+     "published_at": "2026-12-26T08:00:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OcGVuNFMxMjI1c0p3RG1OZ0VRdXlvX0YxUlBTVzBkc1FYeFJ3MENHcmdjMEFqQURSemRERDVoRlNIUnJRcnZLNUJHRVQwOGlNU0lPSXlHWW9IdGNrMlhDblNveUpSbVF4a1pYYVNPb1rSAXRBVV95cUxNYkViSXVLclE2UW1sdDBvanNCc0tPRnBfSmVBSl8tWmVoNmlob2dYamRjM2dJa3AteHlSbDl5bUdPcS1oa01wRUZmUk9uN3FtdVljSVY3RDBCLVd2VWpoZ1d0V1NVSTR4bFlkeld2YW9uQk9LVA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "NH농협금융지주 차기 회장에 이세훈 금감원 수석부원장 내정",
+     "source": "IT비즈뉴스",
+     "published_at": "2026-12-25T11:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRUjhYX0ItN0NoQnZIQ1ZrUkhxRVU0ZzFablpMZFduX2hweGZlRWFvenkzeTVwVG11SUdLZ0UtRTl0U192X2dtYzJxQWZ1V1FCSHdTR1JUR1JKcXJjQkNnLU1CQWNJSmlkS04zNQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
    "pub_at": "2026-12-26T10:10:00+09:00"
-  },
-  {
-   "rank": 7,
-   "keyword": "대한민국 기후에너지환경부 장관",
-   "prev_rank": 3,
-   "rank_change": "▼4",
-   "traffic": "200+",
-   "heat_score": 70,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"[초대석] 이호현 기후에너지환경부 제2차관...발전 5사 통합, 목표는 ‘더…\" — 에너지신문 등 12건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "환경장관회의",
-     "from": "news"
-    },
-    {
-     "label": "한중일",
-     "from": "news"
-    },
-    {
-     "label": "고려대",
-     "from": "news"
-    },
-    {
-     "label": "김성환",
-     "from": "news"
-    }
-   ],
-   "articles": [
-    {
-     "title": "[초대석] 이호현 기후에너지환경부 제2차관...발전 5사 통합, 목표는 ‘더 큰 발전사’ 아닌 ‘더 강한 에너지기업’",
-     "source": "에너지신문",
-     "published_at": "2026-12-24T14:49:00+09:00",
-     "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230875",
-     "provider": "bing_news"
-    },
-    {
-     "title": "한국에너지공대 새 총장 후보에 장길수 고려대 교수 선출",
-     "source": "세계일보",
-     "published_at": "2026-12-23T18:32:00+09:00",
-     "url": "https://www.segye.com/newsView/20261223516814",
-     "provider": "bing_news"
-    },
-    {
-     "title": "고려대, 기후에너지환경부장관상 수상",
-     "source": "전자신문",
-     "published_at": "2026-12-22T15:08:00+09:00",
-     "url": "https://www.etnews.com/20261222000292",
-     "provider": "bing_news"
-    },
-    {
-     "title": "국립한국해양대 김종도 교수 기후에너지환경부 장관 표창 수상.. '중수로해체연구소' 개소식서 원전해체산업 기여 인정",
-     "source": "베리타스알파",
-     "published_at": "2026-12-22T11:07:00+09:00",
-     "url": "https://www.veritas-a.com/news/articleView.html?idxno=644386",
-     "provider": "bing_news"
-    },
-    {
-     "title": "고려대, ‘대한민국ESG경영대상’서 기후에너지환경부 장관상 수상",
-     "source": "이데일리",
-     "published_at": "2026-12-22T03:23:00+09:00",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=04155766645681144",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-26T10:00:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "세종특별자치시",
-   "prev_rank": 4,
-   "rank_change": "▼4",
-   "traffic": "2000+",
-   "heat_score": 78,
-   "news_count": 11,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"세종형 '그냥드림', 복지부 평가 A등급 쾌거…특별교부세 2천만 원 확보\" — 세종인뉴스 등 11건이 함께 보도됐어요.",
-   "related_naver": [
-    "세종특별자치시청",
-    "세종특별자치시교육청",
-    "세종특별자치시 인구",
-    "세종특별자치시 위치",
-    "세종특별자치시 지도",
-    "세종특별자치시 아파트",
-    "세종특별자치시 날씨",
-    "세종특별자치시 특징"
-   ],
-   "related_topics": [
-    {
-     "label": "세종시",
-     "from": "news"
-    },
-    {
-     "label": "10대",
-     "from": "news"
-    },
-    {
-     "label": "관광객",
-     "from": "news"
-    },
-    {
-     "label": "평가",
-     "from": "news"
-    },
-    {
-     "label": "세종특별자치시교육청",
-     "from": "suggest"
-    },
-    {
-     "label": "세종특별자치시청",
-     "from": "suggest"
-    },
-    {
-     "label": "세종특별자치시 날씨",
-     "from": "suggest"
-    },
-    {
-     "label": "세종특별자치시 인구",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "세종형 '그냥드림', 복지부 평가 A등급 쾌거…특별교부세 2천만 원 확보",
-     "source": "세종인뉴스",
-     "published_at": "2026-12-26T01:01:00+09:00",
-     "url": "http://www.sejongin.co.kr/news/articleView.html?idxno=16720",
-     "provider": "bing_news"
-    },
-    {
-     "title": "올해를 빛낸 세종시 10대 성과 직접 뽑아요!",
-     "source": "IPN뉴스",
-     "published_at": "2026-12-24T19:21:00+09:00",
-     "url": "https://www.ipnews.kr/news/articleView.html?idxno=1286151",
-     "provider": "bing_news"
-    },
-    {
-     "title": "세종시, 관광객 500만 시대 연다",
-     "source": "sejongyeonhap.co.kr",
-     "published_at": "2026-12-24T16:37:00+09:00",
-     "url": "https://www.sejongyeonhap.co.kr/news/articleView.html?idxno=60148",
-     "provider": "bing_news"
-    },
-    {
-     "title": "공공기관 이전부터 국비 1조8443억원 확보까지…세종시 10대 성과 시민이 뽑는다.",
-     "source": "hdnews",
-     "published_at": "2026-12-24T15:12:00+09:00",
-     "url": "https://www.hdnews.co.kr/news/articleView.html?idxno=366545",
-     "provider": "bing_news"
-    },
-    {
-     "title": "세종시, 주민참여예산 평가 전국 최우수…특교세 4억 원 확보",
-     "source": "news-home",
-     "published_at": "2026-12-23T22:56:00+09:00",
-     "url": "https://www.news-home.co.kr/news/articleView.html?idxno=83141",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-26T09:40:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "용인서울고속도로",
-   "prev_rank": 5,
-   "rank_change": "▼4",
-   "traffic": "200+",
-   "heat_score": 63,
-   "news_count": 11,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"용인~광주 고속화도로·오산~용인 고속도로 민투심 통과…제2용서 고속도로 조기…\" — 인천일보 등 11건이 함께 보도됐어요.",
-   "related_naver": [
-    "용인서울고속도로 화재",
-    "용인서울고속도로 미납",
-    "용인서울고속도로 휴게소",
-    "용인서울고속도로 실시간",
-    "용인서울고속도로 현황",
-    "용인서울고속도로 cctv",
-    "용인서울고속도로 연장",
-    "용인서울고속도로 정체"
-   ],
-   "related_topics": [
-    {
-     "label": "오산",
-     "from": "news"
-    },
-    {
-     "label": "통과",
-     "from": "news"
-    },
-    {
-     "label": "광주",
-     "from": "news"
-    },
-    {
-     "label": "조기",
-     "from": "news"
-    },
-    {
-     "label": "용인서울고속도로 사고",
-     "from": "suggest"
-    },
-    {
-     "label": "용인서울고속도로 미납",
-     "from": "suggest"
-    },
-    {
-     "label": "용인서울고속도로 정체",
-     "from": "suggest"
-    },
-    {
-     "label": "용인서울고속도로 화재",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "용인~광주 고속화도로·오산~용인 고속도로 민투심 통과…제2용서 고속도로 조기 착공 필요성 커져",
-     "source": "인천일보",
-     "published_at": "2026-12-24T20:10:00+09:00",
-     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340156",
-     "provider": "bing_news"
-    },
-    {
-     "title": "용인~광주, 용인~오산 고속화·고속 도로 건설 '잰걸음'",
-     "source": "jasm",
-     "published_at": "2026-12-24T15:12:00+09:00",
-     "url": "https://www.jasm.co.kr/news/view/329066/%EC%9A%A9%EC%9D%B8-%EA%B4%91%EC%A3%BC-%EC%98%A4%EC%82%B0-%EA%B3%A0%EC%86%8D%ED%99%94-%EA%B3%A0%EC%86%8D-%EB%8F%84%EB%A1%9C-%EA%B1%B4%EC%84%A4-%EC%9E%B0%EA%B1%B8%EC%9D%8C-2026",
-     "provider": "bing_news"
-    },
-    {
-     "title": "오산~용인 고속도로 뚫리는데…용인~서울 정체 해소는 숙제",
-     "source": "아시아투데이",
-     "published_at": "2026-12-24T10:31:00+09:00",
-     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261224010009994",
-     "provider": "bing_news"
-    },
-    {
-     "title": "용인특례시, 1조 9091억 원 도로사업 정부 심의 통과…이상일, 제2용서고속도로 조기 추진",
-     "source": "뉴스타운",
-     "published_at": "2026-12-24T00:32:00+09:00",
-     "url": "https://www.newstown.co.kr/news/articleView.html?idxno=726620",
-     "provider": "bing_news"
-    },
-    {
-     "title": "이상일 용인시장, 광역도로망 확충 속도…“제2용인~서울 고속도로 조기 추진해야”",
-     "source": "beyondpost",
-     "published_at": "2026-12-23T23:10:00+09:00",
-     "url": "https://www.beyondpost.co.kr/view.php?ud=2026122322004842754c878f8fa1_30",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-26T09:30:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "정철원",
-   "prev_rank": 6,
-   "rank_change": "▼4",
-   "traffic": "2000+",
-   "heat_score": 72,
-   "news_count": 11,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"김운남 경기도의원, 대화노인복지관 ‘공간 확충’ 추진\" — 스포츠동아 등 11건이 함께 보도됐어요.",
-   "related_naver": [
-    "정철원 결혼식",
-    "정철원 트레이드",
-    "정철원 개명",
-    "김지연 정철원",
-    "정철원 키움",
-    "정철원 나무위키",
-    "정철원 김지연",
-    "롯데 정철원"
-   ],
-   "related_topics": [
-    {
-     "label": "키움",
-     "from": "news"
-    },
-    {
-     "label": "영입",
-     "from": "news"
-    },
-    {
-     "label": "함덕주",
-     "from": "news"
-    },
-    {
-     "label": "트레이드",
-     "from": "news"
-    },
-    {
-     "label": "정철원 결혼식",
-     "from": "suggest"
-    },
-    {
-     "label": "정철원 이혼",
-     "from": "suggest"
-    },
-    {
-     "label": "정철원 김지연",
-     "from": "suggest"
-    },
-    {
-     "label": "정철원 스케이트",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "김운남 경기도의원, 대화노인복지관 ‘공간 확충’ 추진",
-     "source": "스포츠동아",
-     "published_at": "2026-12-25T22:33:00+09:00",
-     "url": "https://sports.donga.com/region/article/all/20261226/135268878/1",
-     "provider": "bing_news"
-    },
-    {
-     "title": "'4년 연속 꼴찌' 키움, 68억 쓰고도 안 끝났다…정철원 이어 또 깜짝 트레이드 터지나",
-     "source": "조선비즈",
-     "published_at": "2026-12-24T18:11:00+09:00",
-     "url": "https://biz.chosun.com/sports/baseball/2026/12/24/MI2TEZBUMU2TQNBUGVTDIOJXGE/",
-     "provider": "bing_news"
-    },
-    {
-     "title": "민주당 '집토끼' 노리는 혁신당…호남민심 대장정으로 '몸값' 높이기",
-     "source": "스트레이트뉴스",
-     "published_at": "2026-12-24T18:06:00+09:00",
-     "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318563",
-     "provider": "bing_news"
-    },
-    {
-     "title": "'이혼' 최시훈·정철원, 신부보다 화려했던 예복..결혼식 패션 다시 보니 [스타이슈]",
-     "source": "스타뉴스",
-     "published_at": "2026-12-24T06:31:00+09:00",
-     "url": "https://www.starnewskorea.com/star/2026/12/24/2026122400391268592",
-     "provider": "bing_news"
-    },
-    {
-     "title": "'두산 마무리 출신' 키움서 다시 만났다…재기 노리는 함덕주·정철원",
-     "source": "네이트 스포츠",
-     "published_at": "2026-12-24T01:00:00+09:00",
-     "url": "https://sports.news.nate.com/view/20261224n10228",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-26T09:10:00+09:00"
   }
  ],
  "daily": [
@@ -941,56 +1032,39 @@
   {
    "rank": 4,
    "keyword": "임혜인",
-   "heat_score": 84,
+   "heat_score": 80,
    "peak_heat": 83,
-   "appearances": 30,
+   "appearances": 29,
    "best_rank": 1,
-   "total_heat": 1943.0,
+   "total_heat": 1860.0,
    "news_count": 17,
    "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-26T00:25:37+09:00",
+   "first_seen": "2026-12-26T00:40:34+09:00",
    "last_seen": "2026-12-26T07:25:23+09:00",
    "in_realtime": false
   },
   {
    "rank": 5,
    "keyword": "배준호",
-   "heat_score": 84,
+   "heat_score": 80,
    "peak_heat": 81,
-   "appearances": 29,
+   "appearances": 28,
    "best_rank": 2,
-   "total_heat": 1936.0,
+   "total_heat": 1855.0,
    "news_count": 41,
    "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-26T00:25:37+09:00",
+   "first_seen": "2026-12-26T00:40:34+09:00",
    "last_seen": "2026-12-26T07:10:40+09:00",
    "in_realtime": false
   },
   {
    "rank": 6,
-   "keyword": "천천히 강렬 하게",
-   "heat_score": 76,
-   "peak_heat": 88,
-   "appearances": 25,
-   "best_rank": 3,
-   "total_heat": 1754.0,
-   "news_count": 99,
-   "traffic": "100+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-26T00:25:37+09:00",
-   "last_seen": "2026-12-26T07:10:40+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 7,
    "keyword": "리사",
    "heat_score": 73,
    "peak_heat": 89,
@@ -1007,19 +1081,36 @@
    "in_realtime": false
   },
   {
+   "rank": 7,
+   "keyword": "천천히 강렬 하게",
+   "heat_score": 72,
+   "peak_heat": 88,
+   "appearances": 24,
+   "best_rank": 3,
+   "total_heat": 1666.0,
+   "news_count": 99,
+   "traffic": "100+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-26T00:40:34+09:00",
+   "last_seen": "2026-12-26T07:10:40+09:00",
+   "in_realtime": false
+  },
+  {
    "rank": 8,
    "keyword": "시가총액",
-   "heat_score": 71,
+   "heat_score": 67,
    "peak_heat": 89,
-   "appearances": 21,
+   "appearances": 20,
    "best_rank": 4,
-   "total_heat": 1644.0,
+   "total_heat": 1555.0,
    "news_count": 73,
    "traffic": "1000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-26T00:25:37+09:00",
+   "first_seen": "2026-12-26T00:40:34+09:00",
    "last_seen": "2026-12-26T05:10:23+09:00",
    "in_realtime": false
   },
