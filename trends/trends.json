@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-27",
- "updated_at": "2026-12-27T04:55:22+09:00",
- "updated_at_unix": 1798314922,
+ "updated_at": "2026-12-27T05:10:24+09:00",
+ "updated_at_unix": 1798315824,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 9,
-   "total": 304,
+   "total": 303,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,14 +33,14 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-27T04:55:22+09:00"
+  "fetched_at": "2026-12-27T05:10:24+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "풀럼 대 브라이턴 & 호브 앨비언 fc",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 52,
    "news_count": 0,
@@ -80,8 +80,8 @@
   {
    "rank": 2,
    "keyword": "hull vs liverpool",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 69,
    "news_count": 21,
@@ -165,8 +165,8 @@
   {
    "rank": 3,
    "keyword": "미오탱",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 65,
    "news_count": 10,
@@ -259,8 +259,8 @@
   {
    "rank": 4,
    "keyword": "에버튼 대 선덜랜드 순위",
-   "prev_rank": 2,
-   "rank_change": "▼2",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 72,
    "news_count": 27,
@@ -328,12 +328,12 @@
   {
    "rank": 5,
    "keyword": "엄지성",
-   "prev_rank": 3,
-   "rank_change": "▼2",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 68,
    "news_count": 78,
-   "news_new_1h": 1,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"엄지성 KFA 어워즈 2위…이강인 올해의 선수\" — 재경일보 등 78건이 함께 보도됐어요.",
    "related_naver": [
@@ -420,8 +420,8 @@
   {
    "rank": 6,
    "keyword": "헐 시티 대 리버풀",
-   "prev_rank": 4,
-   "rank_change": "▼2",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "5000+",
    "heat_score": 78,
    "news_count": 35,
@@ -455,11 +455,11 @@
      "from": "suggest"
     },
     {
-     "label": "헐 시티 대 리버풀 경기",
+     "label": "헐 시티 대 리버풀 타임라인",
      "from": "suggest"
     },
     {
-     "label": "헐 시티 대 리버풀 타임라인",
+     "label": "헐 시티 대 리버풀 경기",
      "from": "suggest"
     }
    ],
@@ -505,8 +505,8 @@
   {
    "rank": 7,
    "keyword": "레스터 시티 대 afc 윔블던",
-   "prev_rank": 5,
-   "rank_change": "▼2",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 43,
    "news_count": 3,
@@ -556,14 +556,14 @@
   {
    "rank": 8,
    "keyword": "기사",
-   "prev_rank": 6,
-   "rank_change": "▼2",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 68,
-   "news_count": 98,
-   "news_new_1h": 2,
+   "news_count": 97,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"바운드리스(ZKC), AI 무료 구독권 출시에 장중 30원대 찍고 반락…첫 물…\" — 제민일보 등 98건이 함께 보도됐어요.",
+   "summary": "\"충북 농업 기반 ‘물꼬’…1082억원 국비사업 확보\" — 공뉴스 등 97건이 함께 보도됐어요.",
    "related_naver": [
     "기상청 날씨누리",
     "기상청",
@@ -580,6 +580,10 @@
      "from": "news"
     },
     {
+     "label": "경찰에",
+     "from": "news"
+    },
+    {
      "label": "선물",
      "from": "news"
     },
@@ -588,11 +592,7 @@
      "from": "news"
     },
     {
-     "label": "경찰에",
-     "from": "news"
-    },
-    {
-     "label": "기사시험 일정",
+     "label": "기사의 증명 펀치킹",
      "from": "suggest"
     },
     {
@@ -604,11 +604,25 @@
      "from": "suggest"
     },
     {
-     "label": "기상",
+     "label": "기상청 동네예보",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "충북 농업 기반 ‘물꼬’…1082억원 국비사업 확보",
+     "source": "공뉴스",
+     "published_at": "2026-12-27T05:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NdTZqTE1NR2hEVG43dGlJR0NuRHVScjQ4bk9MNm5UdlhiWTJYYlBjUmt4SzJUWXk1MWo1ZUlCVmROYzBYSm42NkxPMkloSGhIdzFXQTNvY2xBSVZ1NjVYSGR0X25kM0xqeTdUVw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "韓인플루언서 대만 마라톤서 ‘수박 자르기’ 망신",
+     "source": "호주 톱뉴스",
+     "published_at": "2026-12-27T04:52:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13bWF1cTdnQWt3OGlJNl91QXZHTVZMT0d0NnFsd1I2U0hZal9TNUlGLVNGdDI3a3M0VWNVNXdCbXQ0aXFNa1FtVzZId3lNcHpZYndkcDA5MUNnVkl4N3QyblhJUEt3YkdxQW9NNUJXMEM?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "바운드리스(ZKC), AI 무료 구독권 출시에 장중 30원대 찍고 반락…첫 물량 대부분 공석",
      "source": "제민일보",
@@ -629,20 +643,6 @@
      "published_at": "2026-12-27T03:09:27+09:00",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2eFR6WmNfOFJWeXk4RkNxV25ITWtBVUY3VXY0aG5wTmdyMzNLNFN2MlJpay1QdGtjd0taS3BtQXUzVGVLMkllcFNLY2pwV09FM2Q5cXp2dVdBWFlqNjBYZ3FlVkI4VjZlamxQeTlhYw?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "가평군, 대한민국 지방재정대상 ‘대통령상’ 수상",
-     "source": "일간투데이",
-     "published_at": "2026-12-27T02:04:31+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96aHg1TERMTEhpLVNmd0FfbVZobHVlYVFobFJaT3YzdWVKWXVidVVVN1M0cWkwVjhVYlJXc0ZWOUktc05RTmJVbHJJVVA4WnVPQkdSaE9FVFdEYTBiazBQa0Z4aTFQcUNZdkdB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "의정부시, 공사장 비산먼지‧소음 착공 전부터 잡는다",
-     "source": "일간투데이",
-     "published_at": "2026-12-27T02:04:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SRTlvamRGbHpfTXNpV2o1OUFUUURlTEctb2RmTkVSa1NibktaMEhGOXJUQnFWaDk5UFpTLUZwMU1CcVlMbE9uQkd2RlgxU2NNOVlEVTJ5TUVDZjRuWlAzQTNWTkFjVThoak9v?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T01:00:00+09:00"
@@ -650,8 +650,8 @@
   {
    "rank": 9,
    "keyword": "웨스트 햄 대 노리치 시티",
-   "prev_rank": 7,
-   "rank_change": "▼2",
+   "prev_rank": 9,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 40,
    "news_count": 3,
@@ -709,8 +709,8 @@
   {
    "rank": 10,
    "keyword": "군함",
-   "prev_rank": 8,
-   "rank_change": "▼2",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 54,
    "news_count": 29,
@@ -804,12 +804,37 @@
  "daily": [
   {
    "rank": 1,
-   "keyword": "군함",
+   "keyword": "기사",
    "heat_score": 100,
-   "peak_heat": 81,
-   "appearances": 15,
+   "peak_heat": 93,
+   "appearances": 13,
    "best_rank": 1,
-   "total_heat": 999.0,
+   "total_heat": 1065.0,
+   "news_count": 97,
+   "traffic": "500+",
+   "summary": "\"충북 농업 기반 ‘물꼬’…1082억원 국비사업 확보\" — 공뉴스 등 97건이 함께 보도됐어요.",
+   "related_naver": [
+    "기상청 날씨누리",
+    "기상청",
+    "다시 사는 이야기 기사회생"
+   ],
+   "related_topics": [
+    "버스기사",
+    "경찰에",
+    "선물"
+   ],
+   "first_seen": "2026-12-27T02:10:22+09:00",
+   "last_seen": "2026-12-27T05:10:24+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 2,
+   "keyword": "군함",
+   "heat_score": 99,
+   "peak_heat": 81,
+   "appearances": 16,
+   "best_rank": 1,
+   "total_heat": 1053.0,
    "news_count": 29,
    "traffic": "500+",
    "summary": "\"미 해군 군함 쿠바 해안 인근 포착…긴장 고조\" — 재경일보 등 29건이 함께 보도됐어요.",
@@ -824,38 +849,13 @@
     "우려"
    ],
    "first_seen": "2026-12-27T01:38:00+09:00",
-   "last_seen": "2026-12-27T04:55:22+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 2,
-   "keyword": "기사",
-   "heat_score": 100,
-   "peak_heat": 93,
-   "appearances": 12,
-   "best_rank": 1,
-   "total_heat": 997.0,
-   "news_count": 98,
-   "traffic": "500+",
-   "summary": "\"바운드리스(ZKC), AI 무료 구독권 출시에 장중 30원대 찍고 반락…첫 물…\" — 제민일보 등 98건이 함께 보도됐어요.",
-   "related_naver": [
-    "기상청 날씨누리",
-    "기상청",
-    "다시 사는 이야기 기사회생"
-   ],
-   "related_topics": [
-    "버스기사",
-    "선물",
-    "비번"
-   ],
-   "first_seen": "2026-12-27T02:10:22+09:00",
-   "last_seen": "2026-12-27T04:55:22+09:00",
+   "last_seen": "2026-12-27T05:10:24+09:00",
    "in_realtime": true
   },
   {
    "rank": 3,
    "keyword": "셀틱 대 머더웰",
-   "heat_score": 97,
+   "heat_score": 91,
    "peak_heat": 67,
    "appearances": 17,
    "best_rank": 2,
@@ -872,7 +872,7 @@
   {
    "rank": 4,
    "keyword": "임종훈",
-   "heat_score": 93,
+   "heat_score": 88,
    "peak_heat": 78,
    "appearances": 15,
    "best_rank": 1,
@@ -889,7 +889,7 @@
   {
    "rank": 5,
    "keyword": "spurs vs bournemouth",
-   "heat_score": 87,
+   "heat_score": 81,
    "peak_heat": 78,
    "appearances": 15,
    "best_rank": 1,
@@ -905,8 +905,29 @@
   },
   {
    "rank": 6,
+   "keyword": "헐 시티 대 리버풀",
+   "heat_score": 81,
+   "peak_heat": 93,
+   "appearances": 10,
+   "best_rank": 1,
+   "total_heat": 858.0,
+   "news_count": 35,
+   "traffic": "5000+",
+   "summary": "\"헐 시티, 리버풀과 1-1 무승부…홈 무패 이어가\" — 재경일보 등 35건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    "프리미어리그",
+    "경기",
+    "12월"
+   ],
+   "first_seen": "2026-12-27T02:55:24+09:00",
+   "last_seen": "2026-12-27T05:10:24+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 7,
    "keyword": "입스위치 대 브렌트퍼드",
-   "heat_score": 79,
+   "heat_score": 74,
    "peak_heat": 68,
    "appearances": 13,
    "best_rank": 1,
@@ -921,30 +942,30 @@
    "in_realtime": false
   },
   {
-   "rank": 7,
-   "keyword": "헐 시티 대 리버풀",
-   "heat_score": 78,
-   "peak_heat": 93,
-   "appearances": 9,
+   "rank": 8,
+   "keyword": "웨스트 햄 대 노리치 시티",
+   "heat_score": 69,
+   "peak_heat": 64,
+   "appearances": 14,
    "best_rank": 1,
-   "total_heat": 780.0,
-   "news_count": 35,
-   "traffic": "5000+",
-   "summary": "\"헐 시티, 리버풀과 1-1 무승부…홈 무패 이어가\" — 재경일보 등 35건이 함께 보도됐어요.",
+   "total_heat": 740.0,
+   "news_count": 3,
+   "traffic": "200+",
+   "summary": "\"링컨 시티 대 웨스트 브로미치 중계 – 챔피언십 실시간 무료 생중계 | All…\" — 懂球帝 등 3건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
-    "프리미어리그",
-    "경기",
-    "12월"
+    "웨스트 햄 대 노리치 시티 라인업",
+    "웨스트 햄 대 노리치 시티 경기",
+    "웨스트 햄 대 노리치 시티 방송 채널"
    ],
-   "first_seen": "2026-12-27T02:55:24+09:00",
-   "last_seen": "2026-12-27T04:55:22+09:00",
+   "first_seen": "2026-12-27T01:55:23+09:00",
+   "last_seen": "2026-12-27T05:10:24+09:00",
    "in_realtime": true
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "박주민",
-   "heat_score": 72,
+   "heat_score": 67,
    "peak_heat": 74,
    "appearances": 11,
    "best_rank": 3,
@@ -959,9 +980,9 @@
    "in_realtime": false
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "울브스 대 스완지 시티",
-   "heat_score": 71,
+   "heat_score": 66,
    "peak_heat": 64,
    "appearances": 13,
    "best_rank": 2,
@@ -974,27 +995,6 @@
    "first_seen": "2026-12-27T00:25:29+09:00",
    "last_seen": "2026-12-27T03:10:23+09:00",
    "in_realtime": false
-  },
-  {
-   "rank": 10,
-   "keyword": "웨스트 햄 대 노리치 시티",
-   "heat_score": 70,
-   "peak_heat": 64,
-   "appearances": 13,
-   "best_rank": 1,
-   "total_heat": 700.0,
-   "news_count": 3,
-   "traffic": "200+",
-   "summary": "\"링컨 시티 대 웨스트 브로미치 중계 – 챔피언십 실시간 무료 생중계 | All…\" — 懂球帝 등 3건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    "웨스트 햄 대 노리치 시티 라인업",
-    "웨스트 햄 대 노리치 시티 경기",
-    "웨스트 햄 대 노리치 시티 방송 채널"
-   ],
-   "first_seen": "2026-12-27T01:55:23+09:00",
-   "last_seen": "2026-12-27T04:55:22+09:00",
-   "in_realtime": true
   }
  ],
  "yesterday": {
@@ -1003,5 +1003,5 @@
   "news_count": 60,
   "at": "2026-12-26T23:55:23+09:00"
  },
- "daily_runs": 21
+ "daily_runs": 22
 }
