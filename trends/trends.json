@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-27",
- "updated_at": "2026-12-27T01:10:33+09:00",
- "updated_at_unix": 1798301433,
+ "updated_at": "2026-12-27T01:25:23+09:00",
+ "updated_at_unix": 1798302323,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 9,
-   "total": 259,
+   "total": 238,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,16 +33,104 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-27T01:10:33+09:00"
+  "fetched_at": "2026-12-27T01:25:23+09:00"
  },
  "realtime": [
   {
    "rank": 1,
+   "keyword": "임종훈",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 69,
+   "news_count": 19,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"한 해 두 번 정상 노린다… ‘세계 1위’ 임종훈-신유빈, 종합선수권 4강행\" — 스포츠월드 등 19건이 함께 보도됐어요.",
+   "related_naver": [
+    "탁구 임종훈",
+    "임종훈 신유빈"
+   ],
+   "related_topics": [
+    {
+     "label": "신유빈",
+     "from": "news"
+    },
+    {
+     "label": "세계",
+     "from": "news"
+    },
+    {
+     "label": "1위",
+     "from": "news"
+    },
+    {
+     "label": "탁구",
+     "from": "news"
+    },
+    {
+     "label": "임종훈 탁구",
+     "from": "suggest"
+    },
+    {
+     "label": "임종훈 라켓",
+     "from": "suggest"
+    },
+    {
+     "label": "임종훈 신유빈",
+     "from": "suggest"
+    },
+    {
+     "label": "임종훈 부인",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "한 해 두 번 정상 노린다… ‘세계 1위’ 임종훈-신유빈, 종합선수권 4강행",
+     "source": "스포츠월드",
+     "published_at": "2026-12-26T22:10:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE01WnNuN1p1emVxX01xbUdaV29aZWdVUXBHNDhOYVhZRW90NG9nMkVYU2lYMTZiZ2REb2lRY05MT09zTE9qa09XSEJzdko0ay1ERWpSaDFQYVBkUl8ybXVlWTd3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "탁구 임종훈-신유빈, 종합선수권 혼합복식 4강행…2연패에 두 걸음",
+     "source": "뉴스1",
+     "published_at": "2026-12-26T21:01:23+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwUHFPSDhJWkluZmxKS3NHZEtQendpcElrSFFzUGZWRXVJS0dmZWFZOHNfanpKZW9iRElhdDB0d05jYU9pUVlYRFNjY0t2QUFCODd4TnIwOWpVeGwxdUE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘세계 1위’ 임종훈-신유빈, 종합탁구선수권 혼합복식 4강 안착…대회 2연패 순항",
+     "source": "일간스포츠",
+     "published_at": "2026-12-26T21:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vXzNGR0NpZzFlTTN2OTctNnFwVkxPLXB2bHNLSE9NV1NoVnl0UWhFR2MxaXBpUVZoSU5QcTVNU1ZubVNHdVNHZGwxTTE0cnR0NWlUSjAwcE00aFE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'세계 1위' 임종훈-신유빈, 탁구 종합선수권 4강 안착…대회 2연패 순항",
+     "source": "뉴스핌",
+     "published_at": "2026-12-26T20:14:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80TlkyS0FUQmJiZ3Bxa1NiZDRTc3ZEcFBoZ1Z2VTZZdTUwVUxKLXBDa1JmV2tPcXRDR2R3WGJDN05MRHBqT09TTjV2TFFaTnYwcHRHY0kzN3Jua3JY?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "세계 1위 임종훈-신유빈, 탁구 종합선수권 4강 진출",
+     "source": "동아일보",
+     "published_at": "2026-12-26T19:01:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RQU5YbEh6TnhncG1pV3FIcnRscTk0SWJTYmJzZjBUZ2d5QXFsNkl0LUNDM3VBaVZPdklTbDhmdjZKNV95dHduZmk0ay1XRm9TLXdYY3NoLWF4aHBoOVg0YnJBQ2UzZm1sSVZJdmJSOThaenpL0gFmQVVfeXFMTmJzWnJFUGhLT3FIQ3NiZ1gzSXEwNjhMbU9vdTNuaUZVcDlTYk56TEZrTTVIOE1ZWm5zNjN6RVRuSmppSDJQYnpOREhTUkxMZmJPRFRXeXpNVldwQ1EzMW9rZHpmR3ZR?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-27T00:10:00+09:00"
+  },
+  {
+   "rank": 2,
    "keyword": "spurs vs bournemouth",
    "prev_rank": 1,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 66,
+   "heat_score": 63,
    "news_count": 4,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -115,12 +203,12 @@
    "pub_at": "2026-12-26T23:40:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "셀틱 대 머더웰",
    "prev_rank": 2,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 60,
+   "heat_score": 57,
    "news_count": 5,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -200,24 +288,24 @@
    "pub_at": "2026-12-26T23:40:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "입스위치 대 브렌트퍼드",
    "prev_rank": 3,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 65,
-   "news_count": 10,
+   "heat_score": 61,
+   "news_count": 9,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"입스위치 타운 대 브렌트포드 중계 – 프리미어리그 실시간 무료 생중계 | Al…\" — 懂球帝 등 10건이 함께 보도됐어요.",
+   "summary": "\"입스위치 타운 대 브렌트포드 중계 – 프리미어리그 실시간 무료 생중계 | Al…\" — 懂球帝 등 9건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
-     "label": "경기",
+     "label": "프리미어리그",
      "from": "news"
     },
     {
-     "label": "프리미어리그",
+     "label": "경기",
      "from": "news"
     },
     {
@@ -252,29 +340,29 @@
      "provider": "google_news"
     },
     {
-     "title": "뉴캐슬 대 맨시티 경기 예측, 12월 27일 오전 3시: 세인트 제임스 파크에서 '선물'을 거머쥘까?",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-26T17:21:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSDhvVFhHZGU0a0xqeEF3TUxiQ21DSmV1VGRjczltejJaUXRvTTlaVUJLQjV6QkhpeTdXSGJzN2p2bTRHUjJ0NExvRDQyR0hxdE0wUE1ZZmV4R1BIcWhUNUkzTm9JVHpxdU1DN3d1VmtHa3NLMVpEMHdPZUg5dnlVZ1Q2VFI3VkpzUEJQbkJCdTN0RlJURFBvektvSi1BN1U?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "경기 프리뷰: 입스위치 타운 vs 브렌트포드, 12월 26일 22:00: 감독 교체가 팀의 운명을 바꿀 것 같지는 않다.",
      "source": "Vietnam.vn",
      "published_at": "2026-12-26T16:11:59+09:00",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUFE0a0h2SFcxaEhIUHc4bUJwbHl2MVpDdVB5bXRMUk1uSUF3ai1mRV9OaWtfMlVVOUF3Q25LRi1tSEU4alN6VG9ESWdfd0c1SHViZWdlWXFvOU5McTBFSFVETDEtTExHWXpJRUR4R3hEajJ5cHpscDVxNHc5ZUV2U09ULTlVRHhqdHgyeUxweUlpMzJCRlVmT2lvX2pqYzl6TERLeVFYY05YQzRsdDlR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "맨체스터 유나이티드 대 선덜랜드 중계 – 프리미어리그 실시간 무료 생중계 | All Football",
+     "source": "懂球帝",
+     "published_at": "2026-12-26T01:44:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pd2x1dU8tNXp0TTdjS1BxT3V2RExseDZlN0JqRmZ4N3hnMlE1N3dXc0tqZnFFT2pNQ2hTVnlDZU5KbjZ0RzdReTV6QzVHWWQy?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-26T23:20:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "울브스 대 스완지 시티",
    "prev_rank": 4,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 56,
+   "heat_score": 53,
    "news_count": 2,
    "news_new_1h": 0,
    "news_provider": "Bing News",
@@ -300,14 +388,14 @@
    "pub_at": "2026-12-26T23:10:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "박주민",
    "prev_rank": 5,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 67,
+   "heat_score": 64,
    "news_count": 34,
-   "news_new_1h": 1,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"박주민 “조희대 탄핵심판, 각하·기각될 일 없다”\" — 재경일보 등 34건이 함께 보도됐어요.",
    "related_naver": [
@@ -388,16 +476,16 @@
    "pub_at": "2026-12-26T23:10:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "xrp",
    "prev_rank": 6,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 66,
-   "news_count": 89,
-   "news_new_1h": 1,
+   "heat_score": 63,
+   "news_count": 88,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"챗GPT 배분안, XRP 금액 두 배로 엇갈려\" — 토큰포스트 등 89건이 함께 보도됐어요.",
+   "summary": "\"챗GPT 배분안, XRP 금액 두 배로 엇갈려\" — 토큰포스트 등 88건이 함께 보도됐어요.",
    "related_naver": [
     "xrp 시세",
     "xrp 리플",
@@ -430,11 +518,11 @@
      "from": "suggest"
     },
     {
-     "label": "xrpn",
+     "label": "xrp 가격",
      "from": "suggest"
     },
     {
-     "label": "xrp 가격",
+     "label": "xrpn",
      "from": "suggest"
     },
     {
@@ -482,16 +570,16 @@
    "pub_at": "2026-12-26T23:10:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "토트넘 대 본머스",
    "prev_rank": 7,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "20000+",
-   "heat_score": 74,
-   "news_count": 26,
+   "heat_score": 71,
+   "news_count": 25,
    "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"가시마 앤틀러스 대 요코하마 FC 킥오프 시간·방송·성적·맞대결·부상 | 일왕배\" — 懂球帝 등 26건이 함께 보도됐어요.",
+   "summary": "\"가시마 앤틀러스 대 요코하마 FC 킥오프 시간·방송·성적·맞대결·부상 | 일왕배\" — 懂球帝 등 25건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -503,11 +591,11 @@
      "from": "news"
     },
     {
-     "label": "12월",
+     "label": "예측",
      "from": "news"
     },
     {
-     "label": "예측",
+     "label": "12월",
      "from": "news"
     },
     {
@@ -567,16 +655,16 @@
    "pub_at": "2026-12-26T23:00:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "죽음",
    "prev_rank": 8,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 58,
-   "news_count": 60,
-   "news_new_1h": 1,
+   "heat_score": 54,
+   "news_count": 52,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"그것이 알고싶다 1517회 다시보기 : 나체 폭군과 죽음의 폰 체크 - 영도…\" — m.programs.sbs.co.kr 등 60건이 함께 보도됐어요.",
+   "summary": "\"그것이 알고싶다 1517회 다시보기 : 나체 폭군과 죽음의 폰 체크 - 영도…\" — programs.sbs.co.kr 등 52건이 함께 보도됐어요.",
    "related_naver": [
     "죽음에 관하여",
     "죽음의 비즈니스",
@@ -624,20 +712,6 @@
    "articles": [
     {
      "title": "그것이 알고싶다 1517회 다시보기 : 나체 폭군과 죽음의 폰 체크 - 영도 동거녀 학대치사 사건",
-     "source": "m.programs.sbs.co.kr",
-     "published_at": "2026-12-27T01:01:59+09:00",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOelVERGZKcmNEcGJyS2tvT25lakpXQm1uLU40Mjl1cURtYlAxTmt1LVo3MDBpcXFLaTR3MW9QeW1sckZMX3JqUl9qSUhlOHEydDFSeTd3bndYd3ZIMkZlRjFDTnk0NlNTSS1oeU1oTWR6VHUwaERYdmxuNnBSdTRtRkVxWUdIejFiRGtIY0laMm5welk?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "홈캠 영상 844개로 부산 모텔 여성 사망 경위 추적…동거인 행적 담겨",
-     "source": "메디컬투데이",
-     "published_at": "2026-12-26T23:07:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfT0xCLW1sd3BCMC1HS3pGSktNSVFrakZfdi1FWkFQbTR5cGZYbmFzSnpHZWE1REpILWJEMlpKRGprd0xIcmJ1NlN5WWhodlF1bURjTnlweXRnemprNU9ZaDN2Vlo3ZEZwb241Yw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "그것이 알고싶다 1517회 다시보기 : 나체 폭군과 죽음의 폰 체크 - 영도 동거녀 학대치사 사건",
      "source": "programs.sbs.co.kr",
      "published_at": "2026-12-26T21:53:31+09:00",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcExsS0JwY1VNNkRzbjlhdDA4RFRFNEwzWjVVTUZ2ZjJ5QVA0anVkd0pXaWlGOWR2VW1KYUF4MVd5M09CU0dJbmlpVkFpUVdIbHN0c0V4WWdmb0JuX2dFZXp4blFLQ1hUa2YzQWdtU1IwNlJmSTV6cWk1NzBlcEtyZEx3?oc=5",
@@ -656,17 +730,31 @@
      "published_at": "2026-12-26T20:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXMmZ1cjdkaEJkeVc0WkRHWHVJcXdGOXJJWmtSUlIwaVdlSktMelI3VUdla3h0UWhBLU1HMzd6SlY2TVBYdmV2Z1RVZ3ZXbUZDRXRrWl9rdno2MUxrWl9faTE5bXBraWllU0JWOHZOdHRWaE3SAXhBVV95cUxQNzB2amNLc3hVZGVXR2pwYlZoMENfdzlqeVZCVWRsNWtKc1hvY3hCMkRiWkxsNDVDMjRHZkhOTWt6ZFg5ZUJKN0VkZlVuay0tSzRyV2p1MTZOOTZNYnZKeG1DWjRVN2tRZXo2eHl6RGZKTEtEVkxTbGI?oc=5",
      "provider": "google_news"
+    },
+    {
+     "title": "\"생애말기 가족돌봄 위한 간병 휴가·수당 있어야\"[마지막 선택③]",
+     "source": "뉴시스",
+     "published_at": "2026-12-26T15:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNbWQzUmw3QW03SV8xZjhkc19BMDVOSmdzU0x0ODR6bHVJZzNoTndqU01qaTktZmNSOW5FZlphaV9qdDlZZHA2UWhZS19HaXpEcHpmR04tRUs3bUhwaG1mdNIBeEFVX3lxTE8zZzhkMWpxN29KbDg3YUxnVmo1cU1kaHprOFRiWFBlcW9walZZdFBWT1ZXNC1Nak8wbkEwd1lyRVF2bEpTdnVQVXZ6cEFwYVdqdmI4RHBwTFkzbEVKcXNNUnFNTjJzU094YWhRN0Y0a3g5Y3pFZU1OZQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "베트남 스타트업 ‘죽음의 계곡’ 넘을 해법은… “첫 주문·인내 자본·유니콘 생태계 역할 필수”",
+     "source": "씬짜오베트남",
+     "published_at": "2026-12-26T09:41:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1RMlJ1YkJwTmZ5VDRibExsSGY0TlNZbEJaMUhkLWxycTJBaHV2SE81N215YTFiZTFfVkpmU0NWMlo1TzZRUE55UA?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-26T22:50:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "pss vs persija jakarta",
    "prev_rank": 9,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 32,
+   "heat_score": 29,
    "news_count": 2,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -715,100 +803,6 @@
     }
    ],
    "pub_at": "2026-12-26T22:20:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "승무원",
-   "prev_rank": 10,
-   "rank_change": "-",
-   "traffic": "200+",
-   "heat_score": 47,
-   "news_count": 29,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"“승무원 유니폼 사고 싶어요”…아시아나항공 물품, 중고 플랫폼서 찾는다는데\" — 매일경제 등 29건이 함께 보도됐어요.",
-   "related_naver": [
-    "승무원 연봉",
-    "승무원 되는법",
-    "승무원 학원",
-    "승무원 우산",
-    "승무원 키",
-    "승무원 캐리어",
-    "승무원 대사",
-    "승무원 채용"
-   ],
-   "related_topics": [
-    {
-     "label": "최홍만",
-     "from": "news"
-    },
-    {
-     "label": "부산역",
-     "from": "news"
-    },
-    {
-     "label": "코레일",
-     "from": "news"
-    },
-    {
-     "label": "주차빌딩",
-     "from": "news"
-    },
-    {
-     "label": "승무원 영어로",
-     "from": "suggest"
-    },
-    {
-     "label": "승무원 되는법",
-     "from": "suggest"
-    },
-    {
-     "label": "승무원 월급",
-     "from": "suggest"
-    },
-    {
-     "label": "승무원 키",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "“승무원 유니폼 사고 싶어요”…아시아나항공 물품, 중고 플랫폼서 찾는다는데",
-     "source": "매일경제",
-     "published_at": "2026-12-26T15:50:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmbEhwN19leE1KeG9EOEZYZzI3eVk1QTNuaFluSzFOMmlCeFJuRDVBTHZXNkJ1X3J2cm1OWmducWlOam1WZDVQcWUwQ19CQnJFcm1sa2p3?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "최홍만 \"5년 사귄 승무원 여친 등에 'H.M' 문신, 나도 손에…못 잊는다\"",
-     "source": "뉴스1",
-     "published_at": "2026-12-26T10:00:57+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1bW04Zm5SamVlbE9mTFp3cmVaMmZaZDZ6eks2N09qWE1sX2xZMnV4UE51NmVNX1J6NERXUEpxZVBHUHMwNnFpWVhOeXk2ckxGODVfZE8wU0VYdDRiQ002Y2RLUFU?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[박태일의 여행] 승무원 이윤혜",
-     "source": "매일경제",
-     "published_at": "2026-12-25T17:10:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12QnY2ci02X3RlOHp1OU90aG9IUjRjUkdhRDRNekFQcGJIVlV4eU5tbVlTemt3X2wzQXdKYzVyWXh5UmpwV3lSTXhRYmRJVXVUaTdVRXBhTUs?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "여행자·승무원 86만명 개인정보 유출…관세청 세관신고 웹 해킹",
-     "source": "조세일보",
-     "published_at": "2026-12-25T16:03:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jMzBfX2xTM1N6R0lmRXhqUll6R2wxN0xyZ1QtZ24wWEUxM3lRdWY5ZzlzOXh6N0NRbDZHNERRNkxBNEZscDdVd3BKZms0WGUwZGJ6NlJaVHRCTmNWSEVn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'아시아나 출신' 류이서, 승무원 준비생 편지에 감동 '울컥'",
-     "source": "뉴시스",
-     "published_at": "2026-12-25T00:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jR2M1d3J0WTBSUEV6bk9MQ1RfV2xLZkR0VV9zTk9XOEF6TUVjSnNvdGdKcGhRdGJfU2Vmb0Nnd21ScEExNUl6dTE4cHpJQzZsajNYVl9fVmNGYUFrMkJVa9IBeEFVX3lxTE5GY0I1RDVNdkNzeHhfWk5WczMxemwydjlvRGg4X1VsYnlSTkNZakJCR29PekhjT1hNQzE2UWIycEFHZGVFdDRJeGI4bU9lbk9JV00zTUgtM3RleGF6NGs5S1pEVFNRa1FFWkNBdUJCVDdGZ2ZFbXg5cA?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-26T22:00:00+09:00"
   }
  ],
  "daily": [
@@ -817,33 +811,33 @@
    "keyword": "토트넘 대 본머스",
    "heat_score": 100,
    "peak_heat": 90,
-   "appearances": 5,
+   "appearances": 6,
    "best_rank": 1,
-   "total_heat": 393.0,
-   "news_count": 26,
+   "total_heat": 464.0,
+   "news_count": 25,
    "traffic": "20000+",
-   "summary": "\"가시마 앤틀러스 대 요코하마 FC 킥오프 시간·방송·성적·맞대결·부상 | 일왕배\" — 懂球帝 등 26건이 함께 보도됐어요.",
+   "summary": "\"가시마 앤틀러스 대 요코하마 FC 킥오프 시간·방송·성적·맞대결·부상 | 일왕배\" — 懂球帝 등 25건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     "프리미어리그",
     "경기",
-    "12월"
+    "예측"
    ],
    "first_seen": "2026-12-27T00:10:32+09:00",
-   "last_seen": "2026-12-27T01:10:33+09:00",
+   "last_seen": "2026-12-27T01:25:23+09:00",
    "in_realtime": true
   },
   {
    "rank": 2,
    "keyword": "죽음",
-   "heat_score": 82,
+   "heat_score": 81,
    "peak_heat": 77,
-   "appearances": 5,
+   "appearances": 6,
    "best_rank": 2,
-   "total_heat": 321.0,
-   "news_count": 60,
+   "total_heat": 375.0,
+   "news_count": 52,
    "traffic": "200+",
-   "summary": "\"그것이 알고싶다 1517회 다시보기 : 나체 폭군과 죽음의 폰 체크 - 영도…\" — m.programs.sbs.co.kr 등 60건이 함께 보도됐어요.",
+   "summary": "\"그것이 알고싶다 1517회 다시보기 : 나체 폭군과 죽음의 폰 체크 - 영도…\" — programs.sbs.co.kr 등 52건이 함께 보도됐어요.",
    "related_naver": [
     "죽음에 관하여",
     "죽음의 비즈니스",
@@ -855,17 +849,17 @@
     "그것이"
    ],
    "first_seen": "2026-12-27T00:10:32+09:00",
-   "last_seen": "2026-12-27T01:10:33+09:00",
+   "last_seen": "2026-12-27T01:25:23+09:00",
    "in_realtime": true
   },
   {
    "rank": 3,
    "keyword": "박주민",
-   "heat_score": 71,
+   "heat_score": 74,
    "peak_heat": 74,
-   "appearances": 4,
+   "appearances": 5,
    "best_rank": 3,
-   "total_heat": 280.0,
+   "total_heat": 344.0,
    "news_count": 34,
    "traffic": "500+",
    "summary": "\"박주민 “조희대 탄핵심판, 각하·기각될 일 없다”\" — 재경일보 등 34건이 함께 보도됐어요.",
@@ -879,20 +873,20 @@
     "각하"
    ],
    "first_seen": "2026-12-27T00:25:29+09:00",
-   "last_seen": "2026-12-27T01:10:33+09:00",
+   "last_seen": "2026-12-27T01:25:23+09:00",
    "in_realtime": true
   },
   {
    "rank": 4,
    "keyword": "xrp",
-   "heat_score": 70,
+   "heat_score": 73,
    "peak_heat": 73,
-   "appearances": 4,
+   "appearances": 5,
    "best_rank": 4,
-   "total_heat": 277.0,
-   "news_count": 89,
+   "total_heat": 340.0,
+   "news_count": 88,
    "traffic": "200+",
-   "summary": "\"챗GPT 배분안, XRP 금액 두 배로 엇갈려\" — 토큰포스트 등 89건이 함께 보도됐어요.",
+   "summary": "\"챗GPT 배분안, XRP 금액 두 배로 엇갈려\" — 토큰포스트 등 88건이 함께 보도됐어요.",
    "related_naver": [
     "xrp 시세",
     "xrp 리플",
@@ -904,80 +898,72 @@
     "하락"
    ],
    "first_seen": "2026-12-27T00:25:29+09:00",
-   "last_seen": "2026-12-27T01:10:33+09:00",
+   "last_seen": "2026-12-27T01:25:23+09:00",
    "in_realtime": true
   },
   {
    "rank": 5,
-   "keyword": "승무원",
-   "heat_score": 68,
-   "peak_heat": 66,
+   "keyword": "입스위치 대 브렌트퍼드",
+   "heat_score": 70,
+   "peak_heat": 68,
    "appearances": 5,
-   "best_rank": 4,
-   "total_heat": 267.0,
-   "news_count": 29,
-   "traffic": "200+",
-   "summary": "\"“승무원 유니폼 사고 싶어요”…아시아나항공 물품, 중고 플랫폼서 찾는다는데\" — 매일경제 등 29건이 함께 보도됐어요.",
-   "related_naver": [
-    "승무원 연봉",
-    "승무원 되는법",
-    "승무원 학원"
-   ],
+   "best_rank": 1,
+   "total_heat": 326.0,
+   "news_count": 9,
+   "traffic": "500+",
+   "summary": "\"입스위치 타운 대 브렌트포드 중계 – 프리미어리그 실시간 무료 생중계 | Al…\" — 懂球帝 등 9건이 함께 보도됐어요.",
+   "related_naver": [],
    "related_topics": [
-    "최홍만",
-    "부산역",
-    "코레일"
+    "프리미어리그",
+    "경기",
+    "Football"
    ],
-   "first_seen": "2026-12-27T00:10:32+09:00",
-   "last_seen": "2026-12-27T01:10:33+09:00",
+   "first_seen": "2026-12-27T00:25:29+09:00",
+   "last_seen": "2026-12-27T01:25:23+09:00",
    "in_realtime": true
   },
   {
    "rank": 6,
-   "keyword": "입스위치 대 브렌트퍼드",
-   "heat_score": 67,
-   "peak_heat": 68,
-   "appearances": 4,
-   "best_rank": 1,
-   "total_heat": 265.0,
-   "news_count": 10,
-   "traffic": "500+",
-   "summary": "\"입스위치 타운 대 브렌트포드 중계 – 프리미어리그 실시간 무료 생중계 | Al…\" — 懂球帝 등 10건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    "경기",
-    "프리미어리그",
-    "Football"
-   ],
-   "first_seen": "2026-12-27T00:25:29+09:00",
-   "last_seen": "2026-12-27T01:10:33+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 7,
    "keyword": "울브스 대 스완지 시티",
-   "heat_score": 61,
+   "heat_score": 63,
    "peak_heat": 64,
-   "appearances": 4,
+   "appearances": 5,
    "best_rank": 2,
-   "total_heat": 238.0,
+   "total_heat": 291.0,
    "news_count": 2,
    "traffic": "1000+",
    "summary": "\"엄지성 얼마나 잘하길래 英 현지 정밀 분석까지 나왔다... 4경기 4골에 \"몸…\" — 머니투데이 등 2건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [],
    "first_seen": "2026-12-27T00:25:29+09:00",
-   "last_seen": "2026-12-27T01:10:33+09:00",
+   "last_seen": "2026-12-27T01:25:23+09:00",
    "in_realtime": true
+  },
+  {
+   "rank": 7,
+   "keyword": "승무원",
+   "heat_score": 58,
+   "peak_heat": 66,
+   "appearances": 5,
+   "best_rank": 4,
+   "total_heat": 267.0,
+   "news_count": 29,
+   "traffic": "200+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-27T00:10:32+09:00",
+   "last_seen": "2026-12-27T01:10:33+09:00",
+   "in_realtime": false
   },
   {
    "rank": 8,
    "keyword": "pss vs persija jakarta",
-   "heat_score": 48,
+   "heat_score": 47,
    "peak_heat": 49,
-   "appearances": 5,
+   "appearances": 6,
    "best_rank": 3,
-   "total_heat": 188.0,
+   "total_heat": 217.0,
    "news_count": 2,
    "traffic": "100+",
    "summary": "\"Persija Jakarta, 35점으로 BRI 슈퍼리그 선두…Dewa Uni…\" — 懂球帝 등 2건이 함께 보도됐어요.",
@@ -988,42 +974,50 @@
     "pss vs persija jakarta jam berapa"
    ],
    "first_seen": "2026-12-27T00:10:32+09:00",
-   "last_seen": "2026-12-27T01:10:33+09:00",
+   "last_seen": "2026-12-27T01:25:23+09:00",
    "in_realtime": true
   },
   {
    "rank": 9,
-   "keyword": "kbs",
-   "heat_score": 45,
-   "peak_heat": 65,
+   "keyword": "spurs vs bournemouth",
+   "heat_score": 41,
+   "peak_heat": 66,
    "appearances": 3,
-   "best_rank": 7,
-   "total_heat": 175.0,
-   "news_count": 99,
-   "traffic": "200+",
-   "summary": "",
+   "best_rank": 1,
+   "total_heat": 191.0,
+   "news_count": 4,
+   "traffic": "500+",
+   "summary": "\"Victor Wembanyama, 41점으로 New York Knicks 꺾고…\" — 懂球帝 등 4건이 함께 보도됐어요.",
    "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-27T00:10:32+09:00",
-   "last_seen": "2026-12-27T00:40:23+09:00",
-   "in_realtime": false
+   "related_topics": [
+    "Wembanyama의",
+    "Antonio",
+    "Victor"
+   ],
+   "first_seen": "2026-12-27T00:55:22+09:00",
+   "last_seen": "2026-12-27T01:25:23+09:00",
+   "in_realtime": true
   },
   {
    "rank": 10,
-   "keyword": "แอสตันวิลลา พบ ลีดส์",
-   "heat_score": 37,
-   "peak_heat": 57,
+   "keyword": "셀틱 대 머더웰",
+   "heat_score": 38,
+   "peak_heat": 61,
    "appearances": 3,
-   "best_rank": 5,
-   "total_heat": 145.0,
-   "news_count": 10,
+   "best_rank": 2,
+   "total_heat": 178.0,
+   "news_count": 5,
    "traffic": "200+",
-   "summary": "",
+   "summary": "\"Martin O’Neill, 셀틱 마더웰전 선발 공개…Joel van den…\" — 懂球帝 등 5건이 함께 보도됐어요.",
    "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-27T00:10:32+09:00",
-   "last_seen": "2026-12-27T00:40:23+09:00",
-   "in_realtime": false
+   "related_topics": [
+    "프리미어십",
+    "마더웰전",
+    "스코티시"
+   ],
+   "first_seen": "2026-12-27T00:55:22+09:00",
+   "last_seen": "2026-12-27T01:25:23+09:00",
+   "in_realtime": true
   }
  ],
  "yesterday": {
@@ -1032,5 +1026,5 @@
   "news_count": 60,
   "at": "2026-12-26T23:55:23+09:00"
  },
- "daily_runs": 5
+ "daily_runs": 6
 }
