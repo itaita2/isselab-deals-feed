@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-26",
- "updated_at": "2026-12-26T12:55:23+09:00",
- "updated_at_unix": 1798257323,
+ "updated_at": "2026-12-26T13:10:25+09:00",
+ "updated_at_unix": 1798258225,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 9,
+   "ok": 8,
    "total": 10
   },
   "google_suggest": {
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 514,
+   "total": 462,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,20 +33,105 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-26T12:55:23+09:00"
+  "fetched_at": "2026-12-26T13:10:25+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "재건축",
-   "prev_rank": 2,
-   "rank_change": "▲1",
-   "traffic": "1000+",
-   "heat_score": 91,
-   "news_count": 85,
+   "keyword": "протест",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 67,
+   "news_count": 9,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"끝난 재건축을 끝내지 않는 조합, 보고만으로는 부족하다\" — 고령자주택신문 등 85건이 함께 보도됐어요.",
+   "summary": "\"[News Today] “Impeachment to protest ruling…\" — KBS 뉴스 등 9건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "protest",
+     "from": "news"
+    },
+    {
+     "label": "Impeachment",
+     "from": "news"
+    },
+    {
+     "label": "impeachment",
+     "from": "news"
+    },
+    {
+     "label": "Students",
+     "from": "news"
+    },
+    {
+     "label": "протестант",
+     "from": "suggest"
+    },
+    {
+     "label": "протесты во франции причины",
+     "from": "suggest"
+    },
+    {
+     "label": "протесты в париже 2026",
+     "from": "suggest"
+    },
+    {
+     "label": "протест или протэст",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "[News Today] “Impeachment to protest rulings”",
+     "source": "KBS 뉴스",
+     "published_at": "2026-12-24T03:49:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YU3AxT1RWY1NHMk8zRVY3MlB4UFJkeGhxQ3dxU3BRLTMtZW5DTGNIelNEcFNhRlZ6Y2tWYkNKVk12c0dSV19OVS02SkdaR0VyS1VWMUd5bWhEbDg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "Judges protest impeachment",
+     "source": "KBS 뉴스",
+     "published_at": "2026-12-24T01:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYSWpnaE9IZUg2akZ0RGU4QmlMTWNsNTduUmlaWlJ3RDJoa0NMazBNMHlZdWdveFN0cThEUlZ1andQRENjZGgwTUM1ZkJXZ1F4YWJzZzk3eVlCbWc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "South Korean Students Protest Impeachment of Supreme Court Chief Justice",
+     "source": "Radio Seoul",
+     "published_at": "2026-12-24T00:29:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJTmVHbGFNR3VPU2Z4THdTakpTRm9IY0NFaWZuWEJBclViTU1qcmFTTUFvcjRPSlpjWkwzRG45TnVrcFlDd05iOFV0U0JKNnVCMzdPOGdlUG9pZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“Who is Lee Soo-man?”···Chinese A2O SOUL fans send protest truck [K-Pop Scene]",
+     "source": "스포츠경향",
+     "published_at": "2026-12-23T14:47:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mVDd5TEF4LUZWWjloRnVhc1p5UUl1b1dlc0oxUkp3bEpMRFNUdFptcU1adjkteEdJdGFsbnR4dzN6dmpTRDVodHFtU3ZiVnBsTnVmdk5MZDhydHhFNXd1ci1B?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "강으로 흘러든 광산 오염수…분노한 칠레 시민들",
+     "source": "연합뉴스",
+     "published_at": "2026-12-23T05:45:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTlphaVVla0YzRDNqc3dNNkdRd1F2dUlBQjFMbktPeFBTUkoyQzJrWl9tTEY1TDhXY0pqdlRMQ3B6SS1OSURyTGFvbk1tVnhFTU5KcVBWUWt6QlVQMUFTeDRoa1U3Nkp1WEtMYU9VbzlQTmxYOFhJMk9KWjhJRmV3QV93?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-26T11:50:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "재건축",
+   "prev_rank": 1,
+   "rank_change": "▼1",
+   "traffic": "1000+",
+   "heat_score": 88,
+   "news_count": 85,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"재건축 신속화합 프로젝트 성과 빛났다\" — 강남내일신문 등 85건이 함께 보도됐어요.",
    "related_naver": [
     "재건축 분담금",
     "재건축 절차",
@@ -87,11 +172,18 @@
      "from": "suggest"
     },
     {
-     "label": "재건축 예정 아파트",
+     "label": "재건축 절차",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "재건축 신속화합 프로젝트 성과 빛났다",
+     "source": "강남내일신문",
+     "published_at": "2026-12-26T12:50:12+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00aGRyVW9CQndVWjNNOFAybzh1U2VscXU3a3JwbkRwV2ZTS2VOQXRvc1FTY2NDak1abFhYZkhCVGhMemRpOVdzX0s4d1U5bDZicXp3aXhaRlA2TnE1S1FJQWJ3WHFpOXBYTXo0?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "끝난 재건축을 끝내지 않는 조합, 보고만으로는 부족하다",
      "source": "고령자주택신문",
@@ -119,24 +211,17 @@
      "published_at": "2026-12-26T10:37:27+09:00",
      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53QzB3ZmlEVnlkRUZiVTFLakFkYU55T3A4eXRBRFlWOXE2aXhOcmpxa1BkTFJWSEtnZjVqQ29pdUNHSUZfV2dnV0ZHeFhFblVLT2RCOXBBONIBXEFVX3lxTE83ZTRKY1FlTExDZExyckhDZmhRR1Fsa1R5QXUxUGR2cmFUcFhxTkNqdVFvc2MzVTZzYWloQmp0UTRBNkc5Mm1ORnpmSGRnYWZvclhoVzZkYmN1YW1D?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "청산 미루는 재건축조합, 서울시가 이행 여부까지 챙긴다",
-     "source": "고령자주택신문",
-     "published_at": "2026-12-26T10:36:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oSkRVVjVBdU9NMlR0dUZKY3RvbDRPOHJ1dVBiNkhsemRzaE5fYkRYdFBaYXB3bkVnQnFQU1dodUhHZnR1RXpkSHFXTVktb3AxYksxa3ZKTzRHVHVxTjBoQ1pxdEJYXy0tSnJKc2pBX09CQQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-26T11:30:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "하정우",
-   "prev_rank": 1,
+   "prev_rank": 2,
    "rank_change": "▼1",
    "traffic": "2000+",
-   "heat_score": 90,
+   "heat_score": 87,
    "news_count": 71,
    "news_new_1h": 3,
    "news_provider": "Google News",
@@ -173,11 +258,11 @@
      "from": "suggest"
     },
     {
-     "label": "하정우 아빠",
+     "label": "하정우 와인",
      "from": "suggest"
     },
     {
-     "label": "하정우 와인",
+     "label": "하정우 아빠",
      "from": "suggest"
     },
     {
@@ -225,12 +310,12 @@
    "pub_at": "2026-12-26T11:30:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "총학생회",
    "prev_rank": 3,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 79,
+   "heat_score": 76,
    "news_count": 100,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -283,7 +368,7 @@
     {
      "title": "과잠 벗어 단상에 건 부산대 총학생회장…‘남부대공’ 별명까지",
      "source": "동아일보",
-     "published_at": "2026-12-26T11:38:50+09:00",
+     "published_at": "2026-12-26T11:38:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QWmo0U0YzOGJtQl8yZzNsTGlId0xmNktqbEVsUHdDUzd6ZjE1WEcyMmU5eXF6Q1ZhSllzb1lQRG5hTFhGVE9CRmRzTjRRZDViQzgwbHFTdkFPcXdPRkltRXdvZTdOTGJKQmhrZkdxV0RpaV9fYVHSAWZBVV95cUxQRndMNEVfc29HY3o2UGxCUnlsOHNFSFZMY1E4bG1DYUdBVkZTQW12TWx3cVZRd0RWZXpHWnc0ckZnMlItMTI1amljc3VaY0JWbmxHbmxyMTNhN1UxeXlUN0FmOEJsc0E?oc=5",
      "provider": "google_news"
     },
@@ -319,11 +404,11 @@
    "pub_at": "2026-12-26T11:20:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "australia vs new zealand",
    "prev_rank": 4,
-   "rank_change": "-",
-   "traffic": "100+",
+   "rank_change": "▼1",
+   "traffic": "200+",
    "heat_score": 50,
    "news_count": 2,
    "news_new_1h": 0,
@@ -375,16 +460,16 @@
    "pub_at": "2026-12-26T11:20:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "유승민",
    "prev_rank": 5,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 70,
-   "news_count": 30,
+   "heat_score": 67,
+   "news_count": 31,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"인천대 학생총회 안건에 ‘유담 채용 규탄’\" — 채널A 등 30건이 함께 보도됐어요.",
+   "summary": "\"인천대 학생총회 안건에 ‘유담 채용 규탄’\" — 채널A 등 31건이 함께 보도됐어요.",
    "related_naver": [
     "유승민 나무위키",
     "유승민 유담",
@@ -397,19 +482,19 @@
    ],
    "related_topics": [
     {
-     "label": "인천대",
-     "from": "news"
-    },
-    {
      "label": "유담",
      "from": "news"
     },
     {
-     "label": "학생들",
+     "label": "인천대",
      "from": "news"
     },
     {
      "label": "임용",
+     "from": "news"
+    },
+    {
+     "label": "학생들",
      "from": "news"
     },
     {
@@ -425,7 +510,7 @@
      "from": "suggest"
     },
     {
-     "label": "유승민 의원",
+     "label": "유승민 체육회장",
      "from": "suggest"
     }
    ],
@@ -469,12 +554,12 @@
    "pub_at": "2026-12-26T11:00:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "미국 이민세관단속국",
    "prev_rank": 6,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 54,
+   "heat_score": 51,
    "news_count": 13,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -544,12 +629,12 @@
    "pub_at": "2026-12-26T11:00:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "충북혁신도시",
    "prev_rank": 7,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 67,
+   "heat_score": 64,
    "news_count": 51,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -582,7 +667,7 @@
      "from": "news"
     },
     {
-     "label": "충북혁신도시 터미널",
+     "label": "충북혁신도시 cgv",
      "from": "suggest"
     },
     {
@@ -590,11 +675,11 @@
      "from": "suggest"
     },
     {
-     "label": "충북혁신도시 cgv",
+     "label": "충북혁신도시 터미널",
      "from": "suggest"
     },
     {
-     "label": "충북혁신도시 터미널 시간표",
+     "label": "충북혁신도시 cgv 상영시간표",
      "from": "suggest"
     }
    ],
@@ -638,12 +723,12 @@
    "pub_at": "2026-12-26T11:00:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "김송",
    "prev_rank": 8,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "5000+",
-   "heat_score": 70,
+   "heat_score": 67,
    "news_count": 23,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -732,16 +817,16 @@
    "pub_at": "2026-12-26T10:40:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "강남세브란스병원",
    "prev_rank": 9,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 66,
-   "news_count": 73,
-   "news_new_1h": 1,
+   "heat_score": 64,
+   "news_count": 77,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"강남세브란스병원 상급종합병원 재지정 탈락\" — 재경일보 등 73건이 함께 보도됐어요.",
+   "summary": "\"강남세브란스병원 상급종합병원 재지정 탈락\" — 재경일보 등 77건이 함께 보도됐어요.",
    "related_naver": [
     "강남세브란스병원 맛집",
     "강남세브란스병원 주차",
@@ -774,15 +859,15 @@
      "from": "suggest"
     },
     {
-     "label": "강남세브란스병원 홈페이지",
-     "from": "suggest"
-    },
-    {
      "label": "강남세브란스병원 의료진",
      "from": "suggest"
     },
     {
-     "label": "강남세브란스병원 예약",
+     "label": "강남세브란스병원 홈페이지",
+     "from": "suggest"
+    },
+    {
+     "label": "강남세브란스병원 장례식장",
      "from": "suggest"
     }
    ],
@@ -824,100 +909,6 @@
     }
    ],
    "pub_at": "2026-12-26T10:40:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "경비",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "1000+",
-   "heat_score": 63,
-   "news_count": 66,
-   "news_new_1h": 3,
-   "news_provider": "Google News",
-   "summary": "\"육군, 2027년부터 민간인력 부대 경비 시범 투입\" — 재경일보 등 66건이 함께 보도됐어요.",
-   "related_naver": [
-    "경비지도사",
-    "경비교육",
-    "경비보안갤러리",
-    "경비이수증",
-    "경비 뜻",
-    "경비원",
-    "경비갤",
-    "신임경비교육"
-   ],
-   "related_topics": [
-    {
-     "label": "군부대",
-     "from": "news"
-    },
-    {
-     "label": "내년",
-     "from": "news"
-    },
-    {
-     "label": "육군",
-     "from": "news"
-    },
-    {
-     "label": "민간",
-     "from": "news"
-    },
-    {
-     "label": "경비원",
-     "from": "suggest"
-    },
-    {
-     "label": "경비지도사",
-     "from": "suggest"
-    },
-    {
-     "label": "경비지도사 시험일정",
-     "from": "suggest"
-    },
-    {
-     "label": "경비행기",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "육군, 2027년부터 민간인력 부대 경비 시범 투입",
-     "source": "재경일보",
-     "published_at": "2026-12-26T12:20:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0zMlQwZTVoaVJ1QWpaQW4xMDdlRWIzNEh5Rk40Rk1GVm84SHpab2RFRU9oUGx0VG1iNzJla1pyZGlHb2ZYRWVZMzIzNA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "병력난에 군부대 경비 외주화…총기 없는 민간 인력, 안보 공백 우려",
-     "source": "조세일보",
-     "published_at": "2026-12-26T12:12:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01b2lMMGFKQklfYllNQWVSS1VSdW5jLWdkYm1vSW15Z21MTFFtdnlaRnc4RjZHelluZjV5NXZRVUlSU1BwaDR1aFRqajREZk5GMDE5SDZDZXVMS3Y4WTB3NHM1WVRGY1MybENtdEJBSmVMa2hM?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "내년 군부대 주둔지 경비에 민간인력 투입…육군 학교기관 2곳 시범사업",
-     "source": "생생비즈플러스",
-     "published_at": "2026-12-26T12:05:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aM2cydk5fbmk2OU4xT25IY3hBSXF2RHVpVlFrd3Y4MndZUVpBM1NfOEVtdzZlN0ZZblBIU2IwZmVUbXpjRUhhaWVyRE02SHRtTkU4N1l4TVhzTFozSTVNZE03Tk85d0RLa1g5SQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "군부대 경비에 민간 인력 투입…육군 학교기관 2곳 시범사업",
-     "source": "재경일보",
-     "published_at": "2026-12-26T11:46:14+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1iZXQ2VWh2cWxzUUl5cEFUNHczZU9Tenl1bm5BMkxRdzJCYkdOYmk4cDVENWdyLUVFbGpQc3pHUXdUWkhEMXNWWThRcw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "병사 줄어 군부대 경비, 민간에 맡긴다",
-     "source": "한겨레",
-     "published_at": "2026-12-26T11:39:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhRHBPLUtQZkcwZDlEMXE5RFQ1ZTZzRVNIS0ptZVAxX1FqRllmQk1rdDVfdVd2Nk9abS1OMkEzY2hTcFlrSUMtQjctYnpHUkNFX2lqT1I2c0ZNTFZMUjNDOTdOX21ybHZl?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-26T10:30:00+09:00"
   }
  ],
  "daily": [
@@ -926,15 +917,15 @@
    "keyword": "대한민국",
    "heat_score": 100,
    "peak_heat": 85,
-   "appearances": 25,
+   "appearances": 24,
    "best_rank": 3,
-   "total_heat": 1954.0,
+   "total_heat": 1869.0,
    "news_count": 99,
    "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-26T01:55:22+09:00",
+   "first_seen": "2026-12-26T02:10:23+09:00",
    "last_seen": "2026-12-26T07:40:23+09:00",
    "in_realtime": false
   },
@@ -943,15 +934,15 @@
    "keyword": "이선민",
    "heat_score": 97,
    "peak_heat": 80,
-   "appearances": 26,
+   "appearances": 25,
    "best_rank": 2,
-   "total_heat": 1888.0,
+   "total_heat": 1808.0,
    "news_count": 55,
    "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-26T01:55:22+09:00",
+   "first_seen": "2026-12-26T02:10:23+09:00",
    "last_seen": "2026-12-26T07:55:23+09:00",
    "in_realtime": false
   },
@@ -960,22 +951,22 @@
    "keyword": "삼성전기",
    "heat_score": 96,
    "peak_heat": 79,
-   "appearances": 26,
+   "appearances": 25,
    "best_rank": 1,
-   "total_heat": 1878.0,
+   "total_heat": 1799.0,
    "news_count": 32,
    "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-26T01:55:22+09:00",
+   "first_seen": "2026-12-26T02:10:23+09:00",
    "last_seen": "2026-12-26T07:55:23+09:00",
    "in_realtime": false
   },
   {
    "rank": 4,
    "keyword": "리사",
-   "heat_score": 87,
+   "heat_score": 91,
    "peak_heat": 89,
    "appearances": 21,
    "best_rank": 4,
@@ -991,42 +982,8 @@
   },
   {
    "rank": 5,
-   "keyword": "배준호",
-   "heat_score": 76,
-   "peak_heat": 73,
-   "appearances": 23,
-   "best_rank": 5,
-   "total_heat": 1492.0,
-   "news_count": 41,
-   "traffic": "200+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-26T01:55:22+09:00",
-   "last_seen": "2026-12-26T07:10:40+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 6,
-   "keyword": "임혜인",
-   "heat_score": 76,
-   "peak_heat": 70,
-   "appearances": 24,
-   "best_rank": 4,
-   "total_heat": 1477.0,
-   "news_count": 17,
-   "traffic": "200+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-26T01:55:22+09:00",
-   "last_seen": "2026-12-26T07:25:23+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 7,
    "keyword": "nba",
-   "heat_score": 74,
+   "heat_score": 77,
    "peak_heat": 91,
    "appearances": 17,
    "best_rank": 1,
@@ -1041,9 +998,43 @@
    "in_realtime": false
   },
   {
+   "rank": 6,
+   "keyword": "배준호",
+   "heat_score": 76,
+   "peak_heat": 73,
+   "appearances": 22,
+   "best_rank": 5,
+   "total_heat": 1423.0,
+   "news_count": 41,
+   "traffic": "200+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-26T02:10:23+09:00",
+   "last_seen": "2026-12-26T07:10:40+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 7,
+   "keyword": "임혜인",
+   "heat_score": 75,
+   "peak_heat": 70,
+   "appearances": 23,
+   "best_rank": 4,
+   "total_heat": 1407.0,
+   "news_count": 17,
+   "traffic": "200+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-26T02:10:23+09:00",
+   "last_seen": "2026-12-26T07:25:23+09:00",
+   "in_realtime": false
+  },
+  {
    "rank": 8,
    "keyword": "뉴욕 대 샌안토니오",
-   "heat_score": 68,
+   "heat_score": 71,
    "peak_heat": 69,
    "appearances": 21,
    "best_rank": 1,
@@ -1060,35 +1051,35 @@
   {
    "rank": 9,
    "keyword": "천천히 강렬 하게",
-   "heat_score": 64,
-   "peak_heat": 76,
-   "appearances": 19,
-   "best_rank": 6,
-   "total_heat": 1244.0,
+   "heat_score": 62,
+   "peak_heat": 73,
+   "appearances": 18,
+   "best_rank": 7,
+   "total_heat": 1168.0,
    "news_count": 99,
    "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-26T01:55:22+09:00",
+   "first_seen": "2026-12-26T03:10:21+09:00",
    "last_seen": "2026-12-26T07:10:40+09:00",
    "in_realtime": false
   },
   {
    "rank": 10,
-   "keyword": "시가총액",
-   "heat_score": 58,
-   "peak_heat": 83,
-   "appearances": 15,
-   "best_rank": 6,
-   "total_heat": 1137.0,
-   "news_count": 73,
-   "traffic": "1000+",
+   "keyword": "재난지원금",
+   "heat_score": 59,
+   "peak_heat": 97,
+   "appearances": 12,
+   "best_rank": 1,
+   "total_heat": 1096.0,
+   "news_count": 54,
+   "traffic": "5000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-26T01:55:22+09:00",
-   "last_seen": "2026-12-26T05:10:23+09:00",
+   "first_seen": "2026-12-26T05:25:26+09:00",
+   "last_seen": "2026-12-26T08:10:22+09:00",
    "in_realtime": false
   }
  ],
