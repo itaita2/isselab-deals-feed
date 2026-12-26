@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-27",
- "updated_at": "2026-12-27T01:25:23+09:00",
- "updated_at_unix": 1798302323,
+ "updated_at": "2026-12-27T01:38:00+09:00",
+ "updated_at_unix": 1798303080,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 4,
+   "ok": 5,
    "total": 10
   },
   "google_suggest": {
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 9,
-   "total": 238,
+   "total": 261,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,16 +33,110 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-27T01:25:23+09:00"
+  "fetched_at": "2026-12-27T01:38:00+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "임종훈",
+   "keyword": "군함",
    "prev_rank": null,
    "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 74,
+   "news_count": 29,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"미국 군함들이 쿠바 해안에 나타났다.\" — Vietnam.vn 등 29건이 함께 보도됐어요.",
+   "related_naver": [
+    "군함도",
+    "군함초밥",
+    "군함맥주",
+    "군함조",
+    "군함새",
+    "레고 군함",
+    "군함도 윤경호",
+    "타코와사비군함"
+   ],
+   "related_topics": [
+    {
+     "label": "쿠바",
+     "from": "news"
+    },
+    {
+     "label": "우려",
+     "from": "news"
+    },
+    {
+     "label": "HD현대중공업",
+     "from": "news"
+    },
+    {
+     "label": "접근",
+     "from": "news"
+    },
+    {
+     "label": "군함도",
+     "from": "suggest"
+    },
+    {
+     "label": "군함조",
+     "from": "suggest"
+    },
+    {
+     "label": "군함 초밥",
+     "from": "suggest"
+    },
+    {
+     "label": "군함행진곡",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "미국 군함들이 쿠바 해안에 나타났다.",
+     "source": "Vietnam.vn",
+     "published_at": "2026-12-27T00:19:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4VUd6U1dBZ0xEaHZBdG9pbzN6d0hTZ2NZWmdOSVNmRk1IdkFwZG00bldhUmtnanVZQ3J6MHVVeUhlSG5xa1pFcnpTcVpiNTNZSHJQRHB0SWl4QndJTTRiZXcyMWJfSWF6dnQ3NzZvMURjdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "美 군함 쿠바 연안 출현…트럼프 군사 행동 검토에 중국 반발",
+     "source": "더페어",
+     "published_at": "2026-12-27T00:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tSDZ0aldNZ0ExY3RwanRzSGR2a2FCWmM2MWdOWU9pR0pvRlVtaFBsQ0FaUFEweTI4bDFZenRKeklqZ3U0Y3hvVDlIbnpWd2ZMRzdKUllIVUxvR2t0QkcwYjh1dVcxZ1NMZXF1WEU4a2rSAXRBVV95cUxNUlQtTGF6el81VUFfWUJJRDBsVlhCUjlUSzNMSDJfdEx5bGxMVFNKYjFDT2Q5WXZNTWkxYjdVUlNWWVlFWllyX3R4VXNGekljeVYzN2xLa2hyR1REYW8yV0RtM1BSNk52WGV3SGFoZ3NNX1Zsbw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "헬기 탑재 미국 군함, 쿠바 앞바다 접근…군사공격 우려 고조",
+     "source": "KBS 뉴스",
+     "published_at": "2026-12-26T20:23:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CM1djMHVrTmNVbXFQR0o3UDlTNi1FMGowRGdJdE9LSHdRbG9ad2FrUXhoRnBNUEM1QndKa3F0X3VYakFSX2JQSUpMMXdKY3lpZHRkOFg3MEdPNlk?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "美 군함 쿠바 연안 접근…군사충돌 우려 고조",
+     "source": "경북매일",
+     "published_at": "2026-12-26T20:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xSWxYLWdfNHR0NG9TRjJNZEpBOHVLWVRhamp3emJQZjZZS3FicEpXeHd2WVFHejdwTFBFMUZHbFk1VE1mdWtjOUtqRlBLMzA0VkF6QnREWDc1dw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "헬기 탑재 미 군함, 쿠바 앞바다에 접근…공격 우려 고조",
+     "source": "SBS 뉴스",
+     "published_at": "2026-12-26T19:33:47+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tNjVPc1BpalliSnU3b3VSMkdRZkZtYWI1dDgzWG8tVm5PcUlPVkhGcHlJUXNWUUw2NGx3VENsRG55bXpsOFhGSEp2cUJlaXpXYTFxWGRMbE9jUnlJcFk5Wkoyd05pbzczMmc?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-27T00:30:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "임종훈",
+   "prev_rank": 1,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 69,
+   "heat_score": 66,
    "news_count": 19,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -125,16 +219,16 @@
    "pub_at": "2026-12-27T00:10:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "spurs vs bournemouth",
-   "prev_rank": 1,
+   "prev_rank": 2,
    "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 63,
-   "news_count": 4,
+   "heat_score": 62,
+   "news_count": 6,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"Victor Wembanyama, 41점으로 New York Knicks 꺾고…\" — 懂球帝 등 4건이 함께 보도됐어요.",
+   "summary": "\"Victor Wembanyama, 41점으로 New York Knicks 꺾고…\" — 懂球帝 등 6건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -179,10 +273,24 @@
      "provider": "google_news"
     },
     {
+     "title": "시애틀 매리너스 vs 워싱턴 내셔널스 상대전적·승률 예측·맞대결 결과 (2026 MLB)",
+     "source": "懂球帝",
+     "published_at": "2026-12-26T02:59:35+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTRkxuRzBsMmY3Z00tX1hVTlpIbVA5RnZwRUpoTnhMUDNGQmtDTWVINzRwc3FneVdNMUwxN2FHSnptSGJWMXNBNGUwOUVzZWs0dm5RZWw4bVU?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "Victor Wembanyama의 San Antonio Spurs, 크리스마스에 New York Knicks 원정… 26승 6패로 리그 최고 승률",
      "source": "懂球帝",
      "published_at": "2026-12-26T02:05:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VeS1IcHZZOHVCdk11UlpKeGhXZGtXemhSc1V3Z0RJV0VUYmVLREljZjFiemhsak94WEF2SVhzNmpkUVZDWWRGZUdQcWRaYk0?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "J1리그: 아비스파 후쿠오카, 주오대 FW 기타하마 료세이 영입 철회 발표",
+     "source": "懂球帝",
+     "published_at": "2026-12-25T14:34:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBWTE1eEZtcnZMTjhKUndZVTZjWF9neE1uWTE1NU9FOFd4dWg2WlVwczFGcEM4eS1PUEpHRmcxWGZ6ai1DOU5PN0VuTDZRRHdBQzFwZDdxcw?oc=5",
      "provider": "google_news"
     },
     {
@@ -191,28 +299,21 @@
      "published_at": "2026-12-25T13:33:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE43ekw4Q0dqWUtFRW92UENxa1hEdjFEeC0xWXNueDhIa0lQRW9iWU04NDVybUxSSVp2QmFITkRLSXM4M0JIRHR2bnBzTWpRSFk?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "토트넘 대 본머스 중계 – 프리미어리그 실시간 무료 생중계 | All Football",
-     "source": "懂球帝",
-     "published_at": "2026-12-23T07:31:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9NZUNtNEZuY3Z0MUJyN3RpYmc3MmlOLVFLbHd1eTlZYkpmb2hHMzQ1M2dtdEFaMXNqZzJBei1rWVVTa1I1ZFI5T1g5X1JFcVlz?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-26T23:40:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "셀틱 대 머더웰",
-   "prev_rank": 2,
+   "prev_rank": 3,
    "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 57,
-   "news_count": 5,
+   "heat_score": 55,
+   "news_count": 6,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"Martin O’Neill, 셀틱 마더웰전 선발 공개…Joel van den…\" — 懂球帝 등 5건이 함께 보도됐어요.",
+   "summary": "\"Martin O’Neill, 셀틱 마더웰전 선발 공개…Joel van den…\" — 懂球帝 등 6건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -225,6 +326,10 @@
     },
     {
      "label": "스코티시",
+     "from": "news"
+    },
+    {
+     "label": "생중계",
      "from": "news"
     },
     {
@@ -241,10 +346,6 @@
     },
     {
      "label": "머더웰 대 셀틱 fc 타임라인",
-     "from": "suggest"
-    },
-    {
-     "label": "머더웰 대 셀틱 fc",
      "from": "suggest"
     }
    ],
@@ -288,14 +389,14 @@
    "pub_at": "2026-12-26T23:40:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "입스위치 대 브렌트퍼드",
-   "prev_rank": 3,
+   "prev_rank": 4,
    "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 61,
+   "heat_score": 58,
    "news_count": 9,
-   "news_new_1h": 1,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"입스위치 타운 대 브렌트포드 중계 – 프리미어리그 실시간 무료 생중계 | Al…\" — 懂球帝 등 9건이 함께 보도됐어요.",
    "related_naver": [],
@@ -357,12 +458,12 @@
    "pub_at": "2026-12-26T23:20:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "울브스 대 스완지 시티",
-   "prev_rank": 4,
+   "prev_rank": 5,
    "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 53,
+   "heat_score": 50,
    "news_count": 2,
    "news_new_1h": 0,
    "news_provider": "Bing News",
@@ -388,16 +489,16 @@
    "pub_at": "2026-12-26T23:10:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "박주민",
-   "prev_rank": 5,
+   "prev_rank": 6,
    "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 64,
-   "news_count": 34,
+   "heat_score": 59,
+   "news_count": 26,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"박주민 “조희대 탄핵심판, 각하·기각될 일 없다”\" — 재경일보 등 34건이 함께 보도됐어요.",
+   "summary": "\"박주민 “조희대 탄핵심판, 각하·기각될 일 없다”\" — 재경일보 등 26건이 함께 보도됐어요.",
    "related_naver": [
     "박주민의원",
     "박주미 나무위키"
@@ -416,11 +517,15 @@
      "from": "news"
     },
     {
-     "label": "기각될",
+     "label": "인용",
      "from": "news"
     },
     {
      "label": "박주민 의원",
+     "from": "suggest"
+    },
+    {
+     "label": "박주민 국회의원",
      "from": "suggest"
     },
     {
@@ -430,10 +535,6 @@
     {
      "label": "박주민 평등법",
      "from": "suggest"
-    },
-    {
-     "label": "박주민 국회의원",
-     "from": "suggest"
     }
    ],
    "articles": [
@@ -442,13 +543,6 @@
      "source": "재경일보",
      "published_at": "2026-12-27T00:19:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5kQ3JVcUhYOUVJeHVuVUtJUWRqWVVINlhuNkpmRXJsRnozbzZ2aTQzVE9xR3l5bDdnQUdaZ2RucmxielQ0UE9tM3B2WQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "與탄핵소추단 박주민 \"조희대 탄핵 각하·기각될 일 없을 것\"",
-     "source": "뉴스1",
-     "published_at": "2026-12-26T23:21:37+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PZGtLQUhJZXY1ZUdUVU53MllDWWFtMUhvZU1fc0FabGJaUGc5cGc5Mml6dFJneXliVzFPUWpORDRvRnl3RGQtVnZPQ3RsM19RTDhCM2YwaU5qdw?oc=5",
      "provider": "google_news"
     },
     {
@@ -471,21 +565,28 @@
      "published_at": "2026-12-26T17:35:56+09:00",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9yUXJTdU5vUzdla0JXNzRONi1wcWJ2WklKcUUxZVc0V24xUWEzT2ttaEFnOHZZOTVhMkR1LUtxZFVTY01GeXZFM2t4dU5KWHRzTmtrY190VE0tZDNtMXYzUkJ3dXJsZ05QREE?oc=5",
      "provider": "google_news"
+    },
+    {
+     "title": "박주민 “조희대 탄핵, 각하될 일도 기각될 일도 없을 것”",
+     "source": "Howl.link",
+     "published_at": "2026-12-26T14:49:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBEcE9HbFBsZXNJdWxZQkl3ZTZyQVBtVHpOMHZXaXNUajJVdUFRY0l1cWpOUXQzcTRvd1Aw?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-26T23:10:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "xrp",
-   "prev_rank": 6,
+   "prev_rank": 7,
    "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 63,
-   "news_count": 88,
+   "heat_score": 60,
+   "news_count": 89,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"챗GPT 배분안, XRP 금액 두 배로 엇갈려\" — 토큰포스트 등 88건이 함께 보도됐어요.",
+   "summary": "\"챗GPT 배분안, XRP 금액 두 배로 엇갈려\" — 토큰포스트 등 89건이 함께 보도됐어요.",
    "related_naver": [
     "xrp 시세",
     "xrp 리플",
@@ -570,12 +671,12 @@
    "pub_at": "2026-12-26T23:10:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "토트넘 대 본머스",
-   "prev_rank": 7,
+   "prev_rank": 8,
    "rank_change": "▼1",
    "traffic": "20000+",
-   "heat_score": 71,
+   "heat_score": 68,
    "news_count": 25,
    "news_new_1h": 3,
    "news_provider": "Google News",
@@ -655,12 +756,12 @@
    "pub_at": "2026-12-26T23:00:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "죽음",
-   "prev_rank": 8,
+   "prev_rank": 9,
    "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 54,
+   "heat_score": 51,
    "news_count": 52,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -747,62 +848,6 @@
     }
    ],
    "pub_at": "2026-12-26T22:50:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "pss vs persija jakarta",
-   "prev_rank": 9,
-   "rank_change": "▼1",
-   "traffic": "100+",
-   "heat_score": 29,
-   "news_count": 2,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"Persija Jakarta, 35점으로 BRI 슈퍼리그 선두…Dewa Uni…\" — 懂球帝 등 2건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "pss vs persija jakarta main dimana",
-     "from": "suggest"
-    },
-    {
-     "label": "pss vs persija jakarta live streaming",
-     "from": "suggest"
-    },
-    {
-     "label": "pss vs persija jakarta jam berapa",
-     "from": "suggest"
-    },
-    {
-     "label": "pss vs persija jakarta di stadion mana",
-     "from": "suggest"
-    },
-    {
-     "label": "pss sleman vs persija jakarta",
-     "from": "suggest"
-    },
-    {
-     "label": "pss sleman vs persija jakarta flare",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "Persija Jakarta, 35점으로 BRI 슈퍼리그 선두…Dewa United에 1점 차",
-     "source": "懂球帝",
-     "published_at": "2026-12-25T18:35:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94SFJHN3pZTUdqNUp0M1hUQVFOd3ZjT29MR1YzWmxqMTlYc3gyX0w3YjVZQ01pb3ZCaS11NWJCejI3ci1nY3B1X0JuOS1QZEE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "PSS 슬레만 vs 페르시자 자카르타, 26.12.2026",
-     "source": "Footboom",
-     "published_at": "2026-12-25T00:46:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQzBNcVBHLXNLMVd1eHNoSmpaMzJpMU42cU1kOC1LOFRqc0tpMjJtQXJYQjhIbm80d0J5bFd4UWRpeF9jVm9FNEw4S0JRSk1wa1pvdTVzUGYwNlE0QTM4REdyd1N6Uko3UEt4MjhGV3lnOEF3dDFYOHFSSklSMzluYTdDY0R1ZTQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-26T22:20:00+09:00"
   }
  ],
  "daily": [
@@ -811,9 +856,9 @@
    "keyword": "토트넘 대 본머스",
    "heat_score": 100,
    "peak_heat": 90,
-   "appearances": 6,
+   "appearances": 7,
    "best_rank": 1,
-   "total_heat": 464.0,
+   "total_heat": 532.0,
    "news_count": 25,
    "traffic": "20000+",
    "summary": "\"가시마 앤틀러스 대 요코하마 FC 킥오프 시간·방송·성적·맞대결·부상 | 일왕배\" — 懂球帝 등 25건이 함께 보도됐어요.",
@@ -824,17 +869,17 @@
     "예측"
    ],
    "first_seen": "2026-12-27T00:10:32+09:00",
-   "last_seen": "2026-12-27T01:25:23+09:00",
+   "last_seen": "2026-12-27T01:38:00+09:00",
    "in_realtime": true
   },
   {
    "rank": 2,
    "keyword": "죽음",
-   "heat_score": 81,
+   "heat_score": 80,
    "peak_heat": 77,
-   "appearances": 6,
+   "appearances": 7,
    "best_rank": 2,
-   "total_heat": 375.0,
+   "total_heat": 426.0,
    "news_count": 52,
    "traffic": "200+",
    "summary": "\"그것이 알고싶다 1517회 다시보기 : 나체 폭군과 죽음의 폰 체크 - 영도…\" — programs.sbs.co.kr 등 52건이 함께 보도됐어요.",
@@ -849,20 +894,20 @@
     "그것이"
    ],
    "first_seen": "2026-12-27T00:10:32+09:00",
-   "last_seen": "2026-12-27T01:25:23+09:00",
+   "last_seen": "2026-12-27T01:38:00+09:00",
    "in_realtime": true
   },
   {
    "rank": 3,
    "keyword": "박주민",
-   "heat_score": 74,
+   "heat_score": 76,
    "peak_heat": 74,
-   "appearances": 5,
+   "appearances": 6,
    "best_rank": 3,
-   "total_heat": 344.0,
-   "news_count": 34,
+   "total_heat": 403.0,
+   "news_count": 26,
    "traffic": "500+",
-   "summary": "\"박주민 “조희대 탄핵심판, 각하·기각될 일 없다”\" — 재경일보 등 34건이 함께 보도됐어요.",
+   "summary": "\"박주민 “조희대 탄핵심판, 각하·기각될 일 없다”\" — 재경일보 등 26건이 함께 보도됐어요.",
    "related_naver": [
     "박주민의원",
     "박주미 나무위키"
@@ -873,20 +918,20 @@
     "각하"
    ],
    "first_seen": "2026-12-27T00:25:29+09:00",
-   "last_seen": "2026-12-27T01:25:23+09:00",
+   "last_seen": "2026-12-27T01:38:00+09:00",
    "in_realtime": true
   },
   {
    "rank": 4,
    "keyword": "xrp",
-   "heat_score": 73,
+   "heat_score": 75,
    "peak_heat": 73,
-   "appearances": 5,
+   "appearances": 6,
    "best_rank": 4,
-   "total_heat": 340.0,
-   "news_count": 88,
+   "total_heat": 400.0,
+   "news_count": 89,
    "traffic": "200+",
-   "summary": "\"챗GPT 배분안, XRP 금액 두 배로 엇갈려\" — 토큰포스트 등 88건이 함께 보도됐어요.",
+   "summary": "\"챗GPT 배분안, XRP 금액 두 배로 엇갈려\" — 토큰포스트 등 89건이 함께 보도됐어요.",
    "related_naver": [
     "xrp 시세",
     "xrp 리플",
@@ -898,17 +943,17 @@
     "하락"
    ],
    "first_seen": "2026-12-27T00:25:29+09:00",
-   "last_seen": "2026-12-27T01:25:23+09:00",
+   "last_seen": "2026-12-27T01:38:00+09:00",
    "in_realtime": true
   },
   {
    "rank": 5,
    "keyword": "입스위치 대 브렌트퍼드",
-   "heat_score": 70,
+   "heat_score": 72,
    "peak_heat": 68,
-   "appearances": 5,
+   "appearances": 6,
    "best_rank": 1,
-   "total_heat": 326.0,
+   "total_heat": 384.0,
    "news_count": 9,
    "traffic": "500+",
    "summary": "\"입스위치 타운 대 브렌트포드 중계 – 프리미어리그 실시간 무료 생중계 | Al…\" — 懂球帝 등 9건이 함께 보도됐어요.",
@@ -919,30 +964,30 @@
     "Football"
    ],
    "first_seen": "2026-12-27T00:25:29+09:00",
-   "last_seen": "2026-12-27T01:25:23+09:00",
+   "last_seen": "2026-12-27T01:38:00+09:00",
    "in_realtime": true
   },
   {
    "rank": 6,
    "keyword": "울브스 대 스완지 시티",
-   "heat_score": 63,
+   "heat_score": 64,
    "peak_heat": 64,
-   "appearances": 5,
+   "appearances": 6,
    "best_rank": 2,
-   "total_heat": 291.0,
+   "total_heat": 341.0,
    "news_count": 2,
    "traffic": "1000+",
    "summary": "\"엄지성 얼마나 잘하길래 英 현지 정밀 분석까지 나왔다... 4경기 4골에 \"몸…\" — 머니투데이 등 2건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [],
    "first_seen": "2026-12-27T00:25:29+09:00",
-   "last_seen": "2026-12-27T01:25:23+09:00",
+   "last_seen": "2026-12-27T01:38:00+09:00",
    "in_realtime": true
   },
   {
    "rank": 7,
    "keyword": "승무원",
-   "heat_score": 58,
+   "heat_score": 50,
    "peak_heat": 66,
    "appearances": 5,
    "best_rank": 4,
@@ -958,36 +1003,15 @@
   },
   {
    "rank": 8,
-   "keyword": "pss vs persija jakarta",
-   "heat_score": 47,
-   "peak_heat": 49,
-   "appearances": 6,
-   "best_rank": 3,
-   "total_heat": 217.0,
-   "news_count": 2,
-   "traffic": "100+",
-   "summary": "\"Persija Jakarta, 35점으로 BRI 슈퍼리그 선두…Dewa Uni…\" — 懂球帝 등 2건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    "pss vs persija jakarta main dimana",
-    "pss vs persija jakarta live streaming",
-    "pss vs persija jakarta jam berapa"
-   ],
-   "first_seen": "2026-12-27T00:10:32+09:00",
-   "last_seen": "2026-12-27T01:25:23+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 9,
    "keyword": "spurs vs bournemouth",
-   "heat_score": 41,
+   "heat_score": 48,
    "peak_heat": 66,
-   "appearances": 3,
+   "appearances": 4,
    "best_rank": 1,
-   "total_heat": 191.0,
-   "news_count": 4,
+   "total_heat": 253.0,
+   "news_count": 6,
    "traffic": "500+",
-   "summary": "\"Victor Wembanyama, 41점으로 New York Knicks 꺾고…\" — 懂球帝 등 4건이 함께 보도됐어요.",
+   "summary": "\"Victor Wembanyama, 41점으로 New York Knicks 꺾고…\" — 懂球帝 등 6건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     "Wembanyama의",
@@ -995,20 +1019,20 @@
     "Victor"
    ],
    "first_seen": "2026-12-27T00:55:22+09:00",
-   "last_seen": "2026-12-27T01:25:23+09:00",
+   "last_seen": "2026-12-27T01:38:00+09:00",
    "in_realtime": true
   },
   {
-   "rank": 10,
+   "rank": 9,
    "keyword": "셀틱 대 머더웰",
-   "heat_score": 38,
+   "heat_score": 44,
    "peak_heat": 61,
-   "appearances": 3,
+   "appearances": 4,
    "best_rank": 2,
-   "total_heat": 178.0,
-   "news_count": 5,
+   "total_heat": 233.0,
+   "news_count": 6,
    "traffic": "200+",
-   "summary": "\"Martin O’Neill, 셀틱 마더웰전 선발 공개…Joel van den…\" — 懂球帝 등 5건이 함께 보도됐어요.",
+   "summary": "\"Martin O’Neill, 셀틱 마더웰전 선발 공개…Joel van den…\" — 懂球帝 등 6건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     "프리미어십",
@@ -1016,8 +1040,25 @@
     "스코티시"
    ],
    "first_seen": "2026-12-27T00:55:22+09:00",
-   "last_seen": "2026-12-27T01:25:23+09:00",
+   "last_seen": "2026-12-27T01:38:00+09:00",
    "in_realtime": true
+  },
+  {
+   "rank": 10,
+   "keyword": "pss vs persija jakarta",
+   "heat_score": 41,
+   "peak_heat": 49,
+   "appearances": 6,
+   "best_rank": 3,
+   "total_heat": 217.0,
+   "news_count": 2,
+   "traffic": "100+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-27T00:10:32+09:00",
+   "last_seen": "2026-12-27T01:25:23+09:00",
+   "in_realtime": false
   }
  ],
  "yesterday": {
@@ -1026,5 +1067,5 @@
   "news_count": 60,
   "at": "2026-12-26T23:55:23+09:00"
  },
- "daily_runs": 6
+ "daily_runs": 7
 }
