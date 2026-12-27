@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-27",
- "updated_at": "2026-12-27T20:25:22+09:00",
- "updated_at_unix": 1798370722,
+ "updated_at": "2026-12-27T20:40:22+09:00",
+ "updated_at_unix": 1798371622,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 530,
+   "total": 589,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,20 +33,20 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-27T20:25:22+09:00"
+  "fetched_at": "2026-12-27T20:40:22+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "소방관",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 91,
-   "news_count": 79,
-   "news_new_1h": 1,
+   "news_count": 78,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"용인 수지 아파트 9층서 화재…주민·소방관 2명 부상\" — 한국안전뉴스 등 79건이 함께 보도됐어요.",
+   "summary": "\"용인 수지 아파트 9층서 화재…주민·소방관 2명 부상\" — 한국안전뉴스 등 78건이 함께 보도됐어요.",
    "related_naver": [
     "소방관 영화",
     "소방관 계급",
@@ -133,8 +133,8 @@
   {
    "rank": 2,
    "keyword": "김재중",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 78,
    "news_count": 51,
@@ -227,14 +227,14 @@
   {
    "rank": 3,
    "keyword": "1박2일",
-   "prev_rank": 2,
-   "rank_change": "▼1",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 81,
    "news_count": 72,
-   "news_new_1h": 0,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"KBO리그 현역 8명, '1박 2일' 야구 캠프 합류\" — 제주교통복지신문 등 72건이 함께 보도됐어요.",
+   "summary": "\"이기택 ‘1박 2일’ 합류 반년만 경사…‘KBS 연예대상’ 신인상 영예\" — 일간스포츠 등 72건이 함께 보도됐어요.",
    "related_naver": [
     "1박 2일 시즌4",
     "1박2일 야구선수",
@@ -255,11 +255,11 @@
      "from": "news"
     },
     {
-     "label": "김종민",
+     "label": "이기택",
      "from": "news"
     },
     {
-     "label": "이기택",
+     "label": "김종민",
      "from": "news"
     },
     {
@@ -280,6 +280,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "이기택 ‘1박 2일’ 합류 반년만 경사…‘KBS 연예대상’ 신인상 영예",
+     "source": "일간스포츠",
+     "published_at": "2026-12-27T20:32:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VQmF3eWRZdUFCdC1SOHBkU3ZMVnV0dGxScThvLUtVUmIzYVRCcFVDUjlKVG11aXNBcHZ1RVpCY2k1YlAxSl9uWUN6dFNHai1xcFVUbERCSFVHVFk?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "KBO리그 현역 8명, '1박 2일' 야구 캠프 합류",
      "source": "제주교통복지신문",
@@ -307,13 +314,6 @@
      "published_at": "2026-12-27T16:42:31+09:00",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Ea01UakRJcHFBS3FhN3QwZjlEUTB3TVRDa083eEpwTi1qdkN1YVZvRFNOTnpfc2h6NDJpVnAxZGZ0Rnd3Vkw3dDQ5cmU2WjhXRUNBbFAxaGg1MGZ2ekQ0OUs1YWMwaEg0dVpPaGdsM2pvQThTSHVYNFpqdw?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "[주말여행가이드] 2027 대관령눈꽃축제…입장료부터 눈썰매, 양떼목장까지 1박2일 겨울여행",
-     "source": "강릉뉴스",
-     "published_at": "2026-12-27T13:41:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKWl85TVpNMkFOSjA4ejkwMU5FOEZoQVAzVUV6anh2T0FBaGQxODZSRGNPWWxHM2hYNUlhOGtHZmZrbmNRTE1wc25jU1hNd25Ncm84MU1QNFpGdFZjZl9GNjF4Y0MwVFlmQy1LSk9kVQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T19:00:00+09:00"
@@ -321,14 +321,14 @@
   {
    "rank": 4,
    "keyword": "메가프로젝트",
-   "prev_rank": 3,
-   "rank_change": "▼1",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 66,
-   "news_count": 35,
+   "news_count": 34,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"충남도 202조원 메가프로젝트 속도…AI수도 구축\" — 재경일보 등 35건이 함께 보도됐어요.",
+   "summary": "\"충남도 202조원 메가프로젝트 속도…AI수도 구축\" — 재경일보 등 34건이 함께 보도됐어요.",
    "related_naver": [
     "3대 메가프로젝트",
     "호남 메가프로젝트",
@@ -415,14 +415,14 @@
   {
    "rank": 5,
    "keyword": "영탁",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 63,
-   "news_count": 34,
-   "news_new_1h": 0,
+   "news_count": 35,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"열린음악회 1604회 김장훈·영탁·이은결 출연\" — 제주교통복지신문 등 34건이 함께 보도됐어요.",
+   "summary": "\"김장훈 열린음악회서 영탁과 “조인트 콘서트 형식”\" — 재경일보 등 35건이 함께 보도됐어요.",
    "related_naver": [
     "영탁 콘서트",
     "영탁예비신부",
@@ -469,6 +469,13 @@
    ],
    "articles": [
     {
+     "title": "김장훈 열린음악회서 영탁과 “조인트 콘서트 형식”",
+     "source": "재경일보",
+     "published_at": "2026-12-27T20:12:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1sYVRPc1NrTnJweWMtblo0S1dLN2ZOVVFPdVhiZzl4NkgtSFpZeTFWaEdCVFNJaXBZQ3gyY2RjT2wtaTZRSlZPMFpBSQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "열린음악회 1604회 김장훈·영탁·이은결 출연",
      "source": "제주교통복지신문",
      "published_at": "2026-12-27T18:22:33+09:00",
@@ -495,28 +502,115 @@
      "published_at": "2026-12-27T11:45:58+09:00",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52Xy1NSmhsaktJRGRja3RMUlZjSGpmWHhJM3d5ajdmUFljTlBxM1lZVXlUMEtsSVZSemxWSXI1bHd5dmoxSExyaXAwNmgySWktUjNwbGVsWk1WNFVDTHhVVzJCX2VUNEhYaEEtT3NR?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "열린음악회 출연진…김장훈·이은결·영탁",
-     "source": "bnt뉴스",
-     "published_at": "2026-12-27T11:15:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sZE9KMTlLWnBZU1p3WGJMZEkwaHFDblhSVUQ1Sm5hX0ZuOU90UFEzdEhhcGZTcDZFbnEyNWJKaXUtZE55d1NwUXZkSzJ1TWI5ZXZuODdVbDRVT0NIeHBuU2dYbm4?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T18:50:00+09:00"
   },
   {
    "rank": 6,
+   "keyword": "kbs",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 67,
+   "news_count": 100,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"네팔 산악지대서 헬기 추락…수력발전소 공사장 직원 등 4명 사망\" — KBS 뉴스 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "kbs 연예대상",
+    "kbs 가요대축제",
+    "kbs온에어",
+    "kbs 편성표",
+    "kbs2편성표",
+    "kbs 방청신청",
+    "kbs 뉴스",
+    "kbs 연기대상"
+   ],
+   "related_topics": [
+    {
+     "label": "연예대상",
+     "from": "news"
+    },
+    {
+     "label": "방송",
+     "from": "news"
+    },
+    {
+     "label": "씨의",
+     "from": "news"
+    },
+    {
+     "label": "대통령",
+     "from": "news"
+    },
+    {
+     "label": "kbs 연예대상",
+     "from": "suggest"
+    },
+    {
+     "label": "kbs 연예대상 2026",
+     "from": "suggest"
+    },
+    {
+     "label": "kbs 온에어",
+     "from": "suggest"
+    },
+    {
+     "label": "kbs 연예대상 수상자",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "네팔 산악지대서 헬기 추락…수력발전소 공사장 직원 등 4명 사망",
+     "source": "KBS 뉴스",
+     "published_at": "2026-12-27T20:09:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfOHRFVGp6Vzk4UzV5NjRtU3VwQ2h2M1VHTmFxUkNGaGtvQUx2R0dTX0E0Tng3YnJBdjg4bFRsSDZneHExQVpqckdEUlJ6QlpGcDhfcHotc3VyYjg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "토스도 해킹 피해…계열사·제휴업체 임직원 개인정보 유출",
+     "source": "KBS 뉴스",
+     "published_at": "2026-12-27T19:11:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BdllNTjhWWFZ4Ql9CTnVQa1pLaUFBOU9fUXVZYWg1d3ZTb0s3WTU3NlBrN3AyV2FzUUxvaUJ0NkFucVAzcEZwa041UGdyaGlZMmhxV0Z3X1hDN0FKcmRibzJQUE5Idw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "수도권 곳곳 대설특보…출근길 ‘도로 살얼음’ 주의",
+     "source": "KBS 뉴스",
+     "published_at": "2026-12-27T19:06:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wZGpZOVVSMGhIdGQ3RVNjX2lyTHUtclA4RWlOdTZLLVNBSEdnZnRObkFpMGFsUlRGOE93eHQweFFQYjVZSjF1RnA2dXFQTWNVcHR4X0FXNnlsUlAwMFpjdzlWekk5Zw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "중국 해군, 제1도련선 넘어 태평양 진출 가속…미국 패권 도전",
+     "source": "KBS 뉴스",
+     "published_at": "2026-12-27T18:51:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfZW1MSm9uYUQ4MjNGUGM2LWhXTEtBRFFTNkhjSndISUZEelJXUWxjYVZvWXRSUnBfUG9NOUVzOHFSb2Q5eWllR3VOT2VFWE9IQmk4Z3dKYnRnS1U?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "50m 거리 세차장 걸어가라던 ‘모두의 AI’…“오류 개선”",
+     "source": "KBS 뉴스",
+     "published_at": "2026-12-27T18:51:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ScmROdDAtdTBDQUF4WmlpcXN6X0tZWTVabnk5aF9JajFKUGtlSXNqeElEV0lKTjJ2M1JpamVmVnM5N2ZqLUg4dmZnLTRzY1VQMS1pcjBKeUxtRkE?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-27T18:50:00+09:00"
+  },
+  {
+   "rank": 7,
    "keyword": "아프리카",
-   "prev_rank": 5,
+   "prev_rank": 6,
    "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 63,
-   "news_count": 34,
+   "heat_score": 60,
+   "news_count": 35,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"'아프리카' 20억 번 재생된 밴드 토토, 19년 만에 서울 온다…3월 27일…\" — 케이트렌디뉴스 등 34건이 함께 보도됐어요.",
+   "summary": "\"'아프리카' 20억 번 재생된 밴드 토토, 19년 만에 서울 온다…3월 27일…\" — 케이트렌디뉴스 등 35건이 함께 보도됐어요.",
    "related_naver": [
     "아프리카펨코",
     "아프리카tv",
@@ -557,7 +651,7 @@
      "from": "suggest"
     },
     {
-     "label": "아프리카 시상식",
+     "label": "아프리카 지도",
      "from": "suggest"
     }
    ],
@@ -601,16 +695,16 @@
    "pub_at": "2026-12-27T18:20:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "달력",
-   "prev_rank": 6,
+   "prev_rank": 7,
    "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 70,
-   "news_count": 52,
-   "news_new_1h": 1,
+   "heat_score": 67,
+   "news_count": 50,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"2027년 달력, 2021년 달력과 양력 날짜·요일 일치\" — 재경일보 등 52건이 함께 보도됐어요.",
+   "summary": "\"2027년 달력, 2021년 달력과 양력 날짜·요일 일치\" — 재경일보 등 50건이 함께 보도됐어요.",
    "related_naver": [
     "2027년 달력",
     "음력달력",
@@ -631,11 +725,11 @@
      "from": "news"
     },
     {
-     "label": "새해",
+     "label": "실천",
      "from": "news"
     },
     {
-     "label": "실천",
+     "label": "새해",
      "from": "news"
     },
     {
@@ -664,13 +758,6 @@
      "provider": "google_news"
     },
     {
-     "title": "새해 건강도 계획부터…2027년 우리 가족 건강달력 [9988 프로젝트]",
-     "source": "대전일보",
-     "published_at": "2026-12-27T18:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qVlU5SzA2NE42c0J2WmVkSHRTQW85Z3ZJTUhrQXdsbVdOMFgtOWRRYVYtdEZLaDM2bnJUdzMwSzZZVzRLdlhCRVRicmZmUl9hLWVMTHZVb1ljbmxBNkp2SzY3UXcwejFOclZmTFhPRdIBc0FVX3lxTFBHSThmb0dpSEFWN2JnNV9yS0VUd1c5M05hVTRhVHF3RE5pUmdZcGtwUE9SbTY2T0xPc0JCT2RYLS1KeUttZXptNmVYc3pEWUFoOVRDT2s1bldOUGJpRUxVWlMxOTdaWmp6Wk5LMHJFc1lkdjQ?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "내년 달력, 2021년과 같다고?…‘이것’이 만든 달력의 비밀",
      "source": "농민신문",
      "published_at": "2026-12-27T17:30:00+09:00",
@@ -690,19 +777,26 @@
      "published_at": "2026-12-27T15:15:07+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDZmNzTEczSWxjM3NYV1FSMHdrVXlCcUNVQVNPem5Qb3lvQ2lSOUJLMU9KeXlWN0VFX1lHdjBZWmJTb1p5a3Y1c2k2N2kwNFVLSVAwbmlfQkZDQlJOWkxhajFydjEyV28?oc=5",
      "provider": "google_news"
+    },
+    {
+     "title": "채종협, 2026년 수제 달력으로 되짚은 한 해의 기록",
+     "source": "팸타임스 FAM Times",
+     "published_at": "2026-12-27T13:23:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9EYWU0ekxUam0ybW1NYlpobVdFRkVDRldzM0xXVWtmNE15aFg4N0FQQkR2TERXRENpQ0NDTjRRZWN1U2tCaXFkT2M4TmVtLTU5Q3FOVkpoSnZBLVpILXBmektuLTA3ZW5YeEgySmhR?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T18:10:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "허찬미",
-   "prev_rank": 7,
+   "prev_rank": 8,
    "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 54,
+   "heat_score": 51,
    "news_count": 36,
-   "news_new_1h": 2,
+   "news_new_1h": 1,
    "news_provider": "Google News",
    "summary": "\"허찬미 노래 '대박 날 테다'로 김용빈 꺾고 설욕 성공\" — 재경일보 등 36건이 함께 보도됐어요.",
    "related_naver": [
@@ -789,16 +883,16 @@
    "pub_at": "2026-12-27T18:10:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "숲",
-   "prev_rank": 8,
+   "prev_rank": 9,
    "rank_change": "▼1",
    "traffic": "5000+",
-   "heat_score": 76,
+   "heat_score": 73,
    "news_count": 98,
-   "news_new_1h": 0,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"숲 스트리머 대상 개최…봉준 대상 수상과 120억 지원\" — 재경일보 등 98건이 함께 보도됐어요.",
+   "summary": "\"가평군, 북면 목동근린공원 ‘별빛 치유의 숲’ 조성 완료 > 뉴스\" — 더코리아 등 98건이 함께 보도됐어요.",
    "related_naver": [
     "숲나들e",
     "숲 펨코",
@@ -845,6 +939,13 @@
    ],
    "articles": [
     {
+     "title": "가평군, 북면 목동근린공원 ‘별빛 치유의 숲’ 조성 완료 > 뉴스",
+     "source": "더코리아",
+     "published_at": "2026-12-27T20:22:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBMHVISnQ1QkxJbGV4YnFkdk9PWTNiMVF3U0hwcjl1WGJjZjRFMWJUbnc4YXJQbUszRkZyUkFsbUFfaXQ4RzdNWlJ3VQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "숲 스트리머 대상 개최…봉준 대상 수상과 120억 지원",
      "source": "재경일보",
      "published_at": "2026-12-27T19:21:29+09:00",
@@ -870,107 +971,6 @@
      "source": "강원도민일보",
      "published_at": "2026-12-27T17:04:50+09:00",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1keUdiUjZPdVRXWWRWb2tKV0FXVjVfX1pwZllhVHdKUjlnY09ZQUNBT1dEd0M2MmRBb0VqNmtFRlpLS3hvX1FQTE8ydkZtWjJERzF1N0R6Y2JLak9rdHRqYkp1TDc4TjRu?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "(글로벌GNA)이종봉 숲해설전문가의 '소철' 이야기(제492회)",
-     "source": "글로벌뉴스통신GNA",
-     "published_at": "2026-12-27T17:04:37+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xczZYSXpHQkhrdkRsZ2g3RmJzWDRJaHcwZzhLMlF3THFkZEl3N2FwcFBTeUJwelAzbjRDR3RUVWVmOEU2R24teHlUR2k3QzZHM3UxNmtvbWRZdTViaU1MOXdrcHpkQ0hPU3FodDJaZTVtem9p?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-27T17:50:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "sll",
-   "prev_rank": 9,
-   "rank_change": "▼1",
-   "traffic": "2000+",
-   "heat_score": 63,
-   "news_count": 39,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"[엑's 현장] '기분 좋은 출발'…교톰사고, 1세트 낙구리방범대 제압하고 산…\" — www.xportsnews.com 등 39건이 함께 보도됐어요.",
-   "related_naver": [
-    "숲 sll",
-    "sll 일정",
-    "SLL 결승",
-    "sll 2026",
-    "sll 팀",
-    "2026 sll",
-    "sll 4강",
-    "sll 우승"
-   ],
-   "related_topics": [
-    {
-     "label": "결승",
-     "from": "news"
-    },
-    {
-     "label": "너구리",
-     "from": "news"
-    },
-    {
-     "label": "SOOP",
-     "from": "news"
-    },
-    {
-     "label": "윈터",
-     "from": "news"
-    },
-    {
-     "label": "sll 결승",
-     "from": "suggest"
-    },
-    {
-     "label": "sll 일정",
-     "from": "suggest"
-    },
-    {
-     "label": "sll 결승 일정",
-     "from": "suggest"
-    },
-    {
-     "label": "sll 결승전",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "[엑's 현장] '기분 좋은 출발'…교톰사고, 1세트 낙구리방범대 제압하고 산뜻한 출발 (SLL 결승)",
-     "source": "www.xportsnews.com",
-     "published_at": "2026-12-27T19:25:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvRF9hLV9qc0oyMTJwWFlIYXBxQU5fTHo3akw0RDlfb1QxbThyZ0JFR1FIdTB2R3dfZ1pacTQ1UlV4U19MQXd5LUlMLUNsUmJoY2pBUw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[사진] ‘낙구리방범대’,시원시원한 손인사로 SLL 결승 무대 입장",
-     "source": "미주중앙일보",
-     "published_at": "2026-12-27T19:21:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6MlF1WEFwUEczc084NmltZzNNeHdPUHBsSzNwYnRMc3ZrTHBlclNBWTllR1dSZ1UzdFhRbE5QQnRZckszS3MxTmV2bEdRa3k3SDFINl9RQ1FVRDU1b2N1cjV3?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘낙구리방범대’,시원시원한 손인사로 SLL 결승 무대 입장",
-     "source": "OSEN",
-     "published_at": "2026-12-27T19:21:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hNkFDU1JGLUZwX3VGRDZUT19pZDRMTW5ZY3lPbVBEMEdRUUQtWGg1OV9aWnYzczhQaE5NaHVhMVY1eUREZDcyMmpXWC1xelVvLXdqZg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[사진] ‘교톰사고’, SLL 결승 오프닝 무대 출격",
-     "source": "미주중앙일보",
-     "published_at": "2026-12-27T19:20:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsRUNuNXBTbTdCYnRGNmdKQ2hEQzdpSHNVOFg3ZUhma1liRGhsZTZmX2VxUWs2VGs4dkZ2UkhTVTVkYlNreTJoQ2NJa1NtVFMtMzNiSzNZUDR2ZFR0eW4xVjdn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘교톰사고’, SLL 결승 오프닝 무대 출격",
-     "source": "OSEN",
-     "published_at": "2026-12-27T19:20:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93Z3BaVUdDcWxHRjlqR2pSa3FFcmFkZHhod0hMTi1reHAwWlBXODZ2Sk1EVm9raHk4eUJaSk5pVEljRDVzSndoNW00UjlINXhUdnZlUA?oc=5",
      "provider": "google_news"
     }
    ],
@@ -1031,6 +1031,31 @@
   },
   {
    "rank": 4,
+   "keyword": "숲",
+   "heat_score": 94,
+   "peak_heat": 96,
+   "appearances": 8,
+   "best_rank": 1,
+   "total_heat": 679.0,
+   "news_count": 98,
+   "traffic": "5000+",
+   "summary": "\"가평군, 북면 목동근린공원 ‘별빛 치유의 숲’ 조성 완료 > 뉴스\" — 더코리아 등 98건이 함께 보도됐어요.",
+   "related_naver": [
+    "숲나들e",
+    "숲 펨코",
+    "숲 배구단"
+   ],
+   "related_topics": [
+    "대상",
+    "조성",
+    "스트리머"
+   ],
+   "first_seen": "2026-12-27T18:55:23+09:00",
+   "last_seen": "2026-12-27T20:40:22+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 5,
    "keyword": "자녀",
    "heat_score": 92,
    "peak_heat": 79,
@@ -1047,7 +1072,7 @@
    "in_realtime": false
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "최용수",
    "heat_score": 89,
    "peak_heat": 87,
@@ -1064,7 +1089,7 @@
    "in_realtime": false
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "한국경제",
    "heat_score": 87,
    "peak_heat": 87,
@@ -1081,7 +1106,7 @@
    "in_realtime": false
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "퇴직",
    "heat_score": 86,
    "peak_heat": 100,
@@ -1098,7 +1123,7 @@
    "in_realtime": false
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "조세",
    "heat_score": 85,
    "peak_heat": 87,
@@ -1115,7 +1140,7 @@
    "in_realtime": false
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "크리스 페덱",
    "heat_score": 85,
    "peak_heat": 80,
@@ -1130,31 +1155,6 @@
    "first_seen": "2026-12-27T15:25:23+09:00",
    "last_seen": "2026-12-27T17:25:23+09:00",
    "in_realtime": false
-  },
-  {
-   "rank": 10,
-   "keyword": "숲",
-   "heat_score": 84,
-   "peak_heat": 96,
-   "appearances": 7,
-   "best_rank": 1,
-   "total_heat": 606.0,
-   "news_count": 98,
-   "traffic": "5000+",
-   "summary": "\"숲 스트리머 대상 개최…봉준 대상 수상과 120억 지원\" — 재경일보 등 98건이 함께 보도됐어요.",
-   "related_naver": [
-    "숲나들e",
-    "숲 펨코",
-    "숲 배구단"
-   ],
-   "related_topics": [
-    "대상",
-    "조성",
-    "스트리머"
-   ],
-   "first_seen": "2026-12-27T18:55:23+09:00",
-   "last_seen": "2026-12-27T20:25:22+09:00",
-   "in_realtime": true
   }
  ],
  "yesterday": {
