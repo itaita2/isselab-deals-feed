@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-27",
- "updated_at": "2026-12-27T08:58:25+09:00",
- "updated_at_unix": 1798329505,
+ "updated_at": "2026-12-27T09:10:25+09:00",
+ "updated_at_unix": 1798330225,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,18 +22,18 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": 503
-  },
-  "bing_news_rss": {
-   "ok": 10,
-   "total": 108,
+   "ok": 7,
+   "total": 367,
    "http": 200
   },
-  "news_provider_last": "bing_news",
-  "news_provider": "Bing News",
-  "fetched_at": "2026-12-27T08:58:25+09:00"
+  "bing_news_rss": {
+   "ok": 3,
+   "total": 28,
+   "http": 200
+  },
+  "news_provider_last": "google_news",
+  "news_provider": "Bing News · Google News",
+  "fetched_at": "2026-12-27T09:10:25+09:00"
  },
  "realtime": [
   {
@@ -42,11 +42,11 @@
    "prev_rank": 1,
    "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 93,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"익명 개발자, 리플 에스크로에 묶인 308억 XRP 코인 전량 소각 제안\" — 이코노미블록 등 12건이 함께 보도됐어요.",
+   "heat_score": 84,
+   "news_count": 45,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"XRP 308억 개 소각안…검증인 80% 넘어야 현실로\" — 코인리더스 등 45건이 함께 보도됐어요.",
    "related_naver": [
     "xrp 레저 뜻",
     "xrp레저",
@@ -54,19 +54,19 @@
    ],
    "related_topics": [
     {
-     "label": "2027년",
-     "from": "news"
-    },
-    {
      "label": "리플",
      "from": "news"
     },
     {
-     "label": "양자내성",
+     "label": "2027년",
      "from": "news"
     },
     {
      "label": "전환",
+     "from": "news"
+    },
+    {
+     "label": "양자",
      "from": "news"
     },
     {
@@ -88,39 +88,39 @@
    ],
    "articles": [
     {
-     "title": "익명 개발자, 리플 에스크로에 묶인 308억 XRP 코인 전량 소각 제안",
-     "source": "이코노미블록",
-     "published_at": "2026-12-27T00:52:00+09:00",
-     "url": "https://economybloc.com/news/132042/",
-     "provider": "bing_news"
-    },
-    {
-     "title": "비트코인 주춤하자 XRP 부각…기관 자금이 몰리는 이유",
-     "source": "핀포인트뉴스",
-     "published_at": "2026-12-26T15:52:00+09:00",
-     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518033",
-     "provider": "bing_news"
+     "title": "XRP 308억 개 소각안…검증인 80% 넘어야 현실로",
+     "source": "코인리더스",
+     "published_at": "2026-12-27T08:16:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Pa3BVRlFnVVZUTEYzdzNWbkdtcDhFam15UGdmWGoxVXJyOGxJN3A5WXNta2drUjNucmNWSGhCLXk1VEYzUmlxSUhR?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "XRP 레저, 두 풀에 수수료 37% 집중",
      "source": "토큰포스트",
-     "published_at": "2026-12-26T13:50:00+09:00",
-     "url": "https://www.tokenpost.kr/news/cryptocurrency/460726",
-     "provider": "bing_news"
+     "published_at": "2026-12-27T02:50:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DdGtpYm53TFE4aUlOM2MxampfT1Etdm9uc1p1bDV0MWxHc0xqR014MWNQNFJIYzItY3BNNm1INGd5RkU2dXNWLUlUdXp0bHJJbTlSTWhDNndHZHlvTlJvdtIBZkFVX3lxTFAtcWtRUWY0QXdLa1hHY3ltbzVKdFFsUEZuS2k3dVBFa1RwMi1lcEQ1V3htVjdoSXdqaENlai1sN1NjZW4tNjJmeTRaMTZwQmU2ZEo1OG9zVnV3bHBiS1RHTGpIOUEydw?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "XRP 308억 개 소각안…검증인 80% 넘어야 현실로",
+     "title": "리플, 최종 인가…XRP 사상 최고가보다 78.9% 낮아",
+     "source": "토큰포스트",
+     "published_at": "2026-12-27T02:29:23+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxNzMtcHJ0NUdzOHNmazNoNTItTUtfcGhtWjhCUmRCWWtYQ0Y1VHdxOFF6S1ZDeE5Nd0x0ZUJFUkg1Zm5HeEVwWWhuZGJkQ2hIME9seGZ30gFbQVVfeXFMTlNuZGRRcmJjQ0xPSlQ2aUk1QUlvS3lIYlNTWVlqUVE0c1pDZHIxRmFSOEZfYXY1bExFYWxGQmFjQ19BNXlWR0ZwRWF1bTJGZDBhaGhWQnEzWFNsaw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "리플(XRP) 10억 개 새해 첫날 풀린다…'금고 308억 개 태우자' 제안까지",
      "source": "코인리더스",
-     "published_at": "2026-12-26T11:00:00+09:00",
-     "url": "https://m.coinreaders.com/281394",
-     "provider": "bing_news"
+     "published_at": "2026-12-26T22:08:35+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5SUHpoRjV0d0xZd2g1c3lvdno3R1lPdmNVZGxzcmE0Zm9kOVoyWWFJY25vZjZGNHZBMWt1UEVQcGRtSGkxb1R6Zl9R?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "리플, XRP 양자 보안 업그레이드 일정 앞당긴 이유는? (XRP, 리플, 양자내성 암호, 2027년)",
-     "source": "민심뉴스",
-     "published_at": "2026-12-25T21:36:00+09:00",
-     "url": "https://www.minsimnews.com/news/articleView.html?idxno=109968",
-     "provider": "bing_news"
+     "title": "리플, XRP 양자 보안 업그레이드 앞당겨…2027년 3월 표결 목표",
+     "source": "CoinDesk",
+     "published_at": "2026-12-26T22:03:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTFZKYUMtVE5udG4ybWZnYmJMaVZlWGFiS1FVV0xFZlplNnEzU290ZUVWZzZqX3Q5VGNuaFd4bWtDSXpTR0I0ZkxMSFl4RmVjMGtVTm41dnRDT3BoZmsybzFDU0I0QWlTVm02TXRzUEhQRVJwVHp2a0YzdGpXbm9XcXhwMUx2dzhMSmdRVzdRZUtlMTVaTU53WEJwNXU0SkhCSjF4a0hkMERSbHpLbGx2cnRkNE16aDNFLVhpQUJjRzNmZw?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T07:20:00+09:00"
@@ -131,11 +131,11 @@
    "prev_rank": 2,
    "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 90,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"지금 팔면 양도세 2억, 2년 뒤엔 7억… 분당 2주택자, 딸 증여 vs 강남…\" — 세계일보 on MSN 등 12건이 함께 보도됐어요.",
+   "heat_score": 77,
+   "news_count": 22,
+   "news_new_1h": 2,
+   "news_provider": "Google News",
+   "summary": "\"연말 자산가 절세 문의 증가…증여·금융소득 점검\" — 재경일보 등 22건이 함께 보도됐어요.",
    "related_naver": [
     "자녀 증여한도",
     "증여세",
@@ -148,23 +148,23 @@
    ],
    "related_topics": [
     {
+     "label": "증여세",
+     "from": "news"
+    },
+    {
      "label": "아파트",
      "from": "news"
     },
     {
-     "label": "자녀가",
+     "label": "연말",
      "from": "news"
     },
     {
-     "label": "강남",
+     "label": "절세",
      "from": "news"
     },
     {
-     "label": "셈법",
-     "from": "news"
-    },
-    {
-     "label": "증여세",
+     "label": "증여세 기준",
      "from": "suggest"
     },
     {
@@ -172,49 +172,49 @@
      "from": "suggest"
     },
     {
-     "label": "증여세 기준",
+     "label": "증여세율",
      "from": "suggest"
     },
     {
-     "label": "증여세율",
+     "label": "증여세 세율",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "지금 팔면 양도세 2억, 2년 뒤엔 7억… 분당 2주택자, 딸 증여 vs 강남 갈아타기 셈법 [잘살아보세]",
-     "source": "세계일보 on MSN",
-     "published_at": "2026-12-26T10:29:16+09:00",
-     "url": "https://www.msn.com/ko-kr/news/other/%EC%A7%80%EA%B8%88-%ED%8C%94%EB%A9%B4-%EC%96%91%EB%8F%84%EC%84%B8-2%EC%96%B5-2%EB%85%84-%EB%92%A4%EC%97%94-7%EC%96%B5-%EB%B6%84%EB%8B%B9-2%EC%A3%BC%ED%83%9D%EC%9E%90-%EB%94%B8-%EC%A6%9D%EC%97%AC-vs-%EA%B0%95%EB%82%A8-%EA%B0%88%EC%95%84%ED%83%80%EA%B8%B0-%EC%85%88%EB%B2%95-%EC%9E%98%EC%82%B4%EC%95%84%EB%B3%B4%EC%84%B8/ar-AA2kmRMs",
-     "provider": "bing_news"
-    },
-    {
-     "title": "강남 매수심리 꺾이고 증여 늘었다…서울 아파트 시장 '온도 차'",
-     "source": "한스경제",
-     "published_at": "2026-12-25T12:55:00+09:00",
-     "url": "https://www.hansbiz.co.kr/news/articleView.html?idxno=898403",
-     "provider": "bing_news"
-    },
-    {
-     "title": "2027년부터 달라지는 부동산 세금…우리 집도 상속세 대상일까?? [진중한시선 S2. EP2]",
-     "source": "news.skbroadband",
-     "published_at": "2026-12-25T12:27:00+09:00",
-     "url": "https://news.skbroadband.com/news/articleView.html?idxno=247005",
-     "provider": "bing_news"
-    },
-    {
-     "title": "부담부증여 양도소득세 계산 방법과 절세 팁 완벽 정리",
+     "title": "연말 자산가 절세 문의 증가…증여·금융소득 점검",
      "source": "재경일보",
-     "published_at": "2026-12-25T11:43:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1195329",
-     "provider": "bing_news"
+     "published_at": "2026-12-27T08:48:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tcWFfUjNCZVRtcDRQdmhpaWlBemY0ajNVSklENVdvV0ZkaUlIVFI1cjVmaTZfbGhXNVo2QVFIZjBNdXlmTTZjVkpDdw?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "[저PBR 기업 승계 셈법]⑦ 롯데지주 승계 계산서, 시행령이 쥐었다",
-     "source": "블로터",
-     "published_at": "2026-12-23T16:10:00+09:00",
-     "url": "https://www.bloter.net/news/articleView.html?idxno=682198",
-     "provider": "bing_news"
+     "title": "자산가 연말 증여 문의 증가…절세 한도 점검",
+     "source": "재경일보",
+     "published_at": "2026-12-27T08:31:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBpamI2QkRzdjdxV3ltdWtqVFlCd0hpRmc0cXUxSkVtajVUVVB3ME1fX21mN2lueGszTE81TWYzZFZVSlJrQzhHTE1tbw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "연말 맞아 ‘세테크’ 분주… “절세 한도·자산 증여 등 점검해야”",
+     "source": "Chosunbiz",
+     "published_at": "2026-12-27T06:04:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdTlfaDJRMWNFZ1ZwRVhzalJid01mYXJzejBSZ0FZN1ctSmRUemJLRDhkejRFbGpXLWt4dGROTzFaeHV3bUtDa1REa3hhdm1DSnRBUkdIdmM1YU9jYkNRejJlSkdUXzd0UXRsOFN2dGNheFEwZEo5Rld6SGJaTlRkWtIBlAFBVV95cUxOSkpxbHNfamlHZ1RBcGNRZURobFZDdFRGdFdqNGdKVFBlVXk1ZHdfa091Vi0xdXZvMHJXVlVNZlRJU3pRSVFjeVR6MGRMOUNHem5oU1NOMzRDWVhaSndoMVhjZloyNG9EOXM3LTZlS2xpQVVXTzcwTlFfekJIWUczemE5RHljS01vbzJqSFZ3U1N4Uk14?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“남편이 이혼직전 9억 아파트 시누이에 증여했어요”",
+     "source": "문화일보",
+     "published_at": "2026-12-26T21:34:25+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QdDljZnhHaE5iS0NqRFVzYVhkM2h6akRXVGlnMHlMem9YM1BBV2xzZVplbVhhbWF5aF94WDZ5Qm1SUmtkNE1GNDBXb3NOdW8w?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "유류분, 아버지가 손자에게 준 집도 반환 대상인가요",
+     "source": "로톡",
+     "published_at": "2026-12-26T20:17:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5MUDJnN2lfTl9PZDgtdjhjZmNaRGZnVVdzQmwtcTFtNnJENmdwR1o0MU5WNXRTN0lyaVd5MnJLYV9PdjBvNFZWdkZIbDREdzA?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T07:20:00+09:00"
@@ -225,7 +225,7 @@
    "prev_rank": 3,
    "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 87,
+   "heat_score": 70,
    "news_count": 12,
    "news_new_1h": 0,
    "news_provider": "Bing News",
@@ -305,11 +305,11 @@
    "prev_rank": 4,
    "rank_change": "-",
    "traffic": "100+",
-   "heat_score": 74,
-   "news_count": 11,
+   "heat_score": 47,
+   "news_count": 1,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"週間天気予報 年末年始は大荒れの可能性 Uターンは再び冬型で交通に影響も\" — ウェザーニュース on MSN 등 11건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"성탄 연휴 '최강 한파'…체감온도 '영하 20도' 뚝\" — SBS 뉴스 보도로 순위에 올랐어요.",
    "related_naver": [
     "天気の子",
     "天気予報"
@@ -342,39 +342,11 @@
    ],
    "articles": [
     {
-     "title": "週間天気予報 年末年始は大荒れの可能性 Uターンは再び冬型で交通に影響も",
-     "source": "ウェザーニュース on MSN",
-     "published_at": "2026-12-26T22:12:15+09:00",
-     "url": "https://www.msn.com/ja-jp/weather/meteorology/%E9%80%B1%E9%96%93%E5%A4%A9%E6%B0%97%E4%BA%88%E5%A0%B1-%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%81%AF%E5%A4%A7%E8%8D%92%E3%82%8C%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7-u%E3%82%BF%E3%83%BC%E3%83%B3%E3%81%AF%E5%86%8D%E3%81%B3%E5%86%AC%E5%9E%8B%E3%81%A7%E4%BA%A4%E9%80%9A%E3%81%AB%E5%BD%B1%E9%9F%BF%E3%82%82/ar-AA2knEqm",
-     "provider": "bing_news"
-    },
-    {
-     "title": "今日12月27日(日)の天気予報 北陸や北日本は雪続く 太平洋側は晴れても寒い",
-     "source": "ウェザーニュース on MSN",
-     "published_at": "2026-12-26T21:42:26+09:00",
-     "url": "https://www.msn.com/ja-jp/weather/meteorology/%E4%BB%8A%E6%97%A512%E6%9C%8827%E6%97%A5-%E6%97%A5-%E3%81%AE%E5%A4%A9%E6%B0%97%E4%BA%88%E5%A0%B1-%E5%8C%97%E9%99%B8%E3%82%84%E5%8C%97%E6%97%A5%E6%9C%AC%E3%81%AF%E9%9B%AA%E7%B6%9A%E3%81%8F-%E5%A4%AA%E5%B9%B3%E6%B4%8B%E5%81%B4%E3%81%AF%E6%99%B4%E3%82%8C%E3%81%A6%E3%82%82%E5%AF%92%E3%81%84/ar-AA2knynM",
-     "provider": "bing_news"
-    },
-    {
-     "title": "28日の天気（西日本）",
-     "source": "信濃毎日新聞デジタル",
-     "published_at": "2026-12-26T18:00:00+09:00",
-     "url": "https://www.shinmai.co.jp/news/article/gfkn2026122702000033",
-     "provider": "bing_news"
-    },
-    {
-     "title": "【迎春準備】京都・伏見稲荷大社で“大しめ縄張り”「今年は天気が悪くて材料のわらを作るのに苦労した」",
-     "source": "TBS NEWS DIG",
-     "published_at": "2026-12-26T17:28:00+09:00",
-     "url": "https://newsdig.tbs.co.jp/articles/-/3186541",
-     "provider": "bing_news"
-    },
-    {
-     "title": "12月27日(日)の洗濯天気予報 太平洋側は外干しOK 寒さで乾きは遅め",
-     "source": "ウェザーニュース",
-     "published_at": "2026-12-26T16:55:00+09:00",
-     "url": "https://weathernews.jp/news/202612/260121/",
-     "provider": "bing_news"
+     "title": "성탄 연휴 '최강 한파'…체감온도 '영하 20도' 뚝",
+     "source": "SBS 뉴스",
+     "published_at": "2026-12-25T11:55:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YTFJZMW9PVG5kc2ZWSk9GS0pxMDNabGJmbW4xMC1xRU4xM0haVWRXa3lXbDVvMVNTY3NyczFrdk5PYmtIZjlQZm1LenpiSzNXTUZ2eU1nTmxJaTlBd0p0OXRsVkhKVjllT2fSAWZBVV95cUxPcERpa0c5U1A1ak5jU3l3aVlkMXA1akYtLXowc1VwOWRlWENTQjJ0SFJhLUJEWXJaSmt4dGRJb0llVXVfREZiWElBZl9iS2J1VUJrdmtobmxUcWtMaTBLN3oxRTRMZVE?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T07:10:00+09:00"
@@ -385,11 +357,11 @@
    "prev_rank": 5,
    "rank_change": "-",
    "traffic": "1000+",
-   "heat_score": 84,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"24개월 최고 연 4.25%…OK저축은행 OK e-안심앱플러스정기예금6 [이주…\" — FNTIMES on MSN 등 12건이 함께 보도됐어요.",
+   "heat_score": 77,
+   "news_count": 61,
+   "news_new_1h": 3,
+   "news_provider": "Google News",
+   "summary": "\"'비상 현금 준비하라'던 정부, 뒤늦게 예금 안전 진화 나서\" — 밴쿠버 중앙일보 등 61건이 함께 보도됐어요.",
    "related_naver": [
     "예금 금리",
     "예금이자계산기",
@@ -402,23 +374,23 @@
    ],
    "related_topics": [
     {
+     "label": "예금보험공사",
+     "from": "news"
+    },
+    {
+     "label": "은행",
+     "from": "news"
+    },
+    {
+     "label": "이전",
+     "from": "news"
+    },
+    {
      "label": "금리",
      "from": "news"
     },
     {
-     "label": "저축은행",
-     "from": "news"
-    },
-    {
-     "label": "ETF",
-     "from": "news"
-    },
-    {
-     "label": "상품",
-     "from": "news"
-    },
-    {
-     "label": "예금보험공사",
+     "label": "예금보험공사 지방이전",
      "from": "suggest"
     },
     {
@@ -426,49 +398,49 @@
      "from": "suggest"
     },
     {
-     "label": "예금보험공사 지방이전",
+     "label": "예금 금리",
      "from": "suggest"
     },
     {
-     "label": "예금 금리",
+     "label": "예금주",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "24개월 최고 연 4.25%…OK저축은행 OK e-안심앱플러스정기예금6 [이주의 저축은행 예금금리-12월 4주]",
-     "source": "FNTIMES on MSN",
-     "published_at": "2026-12-26T22:00:00+09:00",
-     "url": "https://www.msn.com/ko-kr/news/other/24%EA%B0%9C%EC%9B%94-%EC%B5%9C%EA%B3%A0-%EC%97%B0-425-ok%EC%A0%80%EC%B6%95%EC%9D%80%ED%96%89-ok-e-%EC%95%88%EC%8B%AC%EC%95%B1%ED%94%8C%EB%9F%AC%EC%8A%A4%EC%A0%95%EA%B8%B0%EC%98%88%EA%B8%886-%EC%9D%B4%EC%A3%BC%EC%9D%98-%EC%A0%80%EC%B6%95%EC%9D%80%ED%96%89-%EC%98%88%EA%B8%88%EA%B8%88%EB%A6%AC-12%EC%9B%94-4%EC%A3%BC/ar-AA2knrys",
-     "provider": "bing_news"
+     "title": "'비상 현금 준비하라'던 정부, 뒤늦게 예금 안전 진화 나서",
+     "source": "밴쿠버 중앙일보",
+     "published_at": "2026-12-27T08:30:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FQkI2enA1aWZnbkxBcGM1cE1CUUNYbElDZi1hWDc5MndOcm0tbXhTUC1rYWM0STFhQ2JIWlVPS2tiZWdSbE5neGI4NDE1U0pxc0dHanJFQTZJbTg2dUFKMEJoNG9VdlB1c1Q2RUNBcXFWWC0tSHNB?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "\"예금 2억 될 때 분산투자는 7억\"…목돈 관리 위한 '투자 4분법'",
-     "source": "뉴시스",
-     "published_at": "2026-12-26T21:24:00+09:00",
-     "url": "https://www.newsis.com/view/NISX20261226_0003924376",
-     "provider": "bing_news"
+     "title": "연 4%대 은행 정기예금 복귀…SC제일 최고 4.25%",
+     "source": "재경일보",
+     "published_at": "2026-12-27T08:21:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90bl82ZnhtY2s2QUJ1OTFNOW82WUlZZFRfT3RZcmp3amtNN1d3Ni1QZWVIaWFVSFlkdWljdHNEQlBMR2dIOUFlV3NPTQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "\"주식 왜했나, 내가 밉네요\"…예금 이자보다 못한 종목 얼마나 되나",
-     "source": "네이트 뉴스",
-     "published_at": "2026-12-26T14:16:00+09:00",
-     "url": "https://news.nate.com/view/20261226n04466",
-     "provider": "bing_news"
+     "title": "예금보험공사 세종 이전 확정…노조, 대통령에 공개토론 제안",
+     "source": "재경일보",
+     "published_at": "2026-12-27T08:11:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5bnhEcTBwamdTWnRsTkdTU3F6TWFianJKVC1zZDZvbTU0bWdoeklsbThsTngtTzdEM25lX19ScF9hbFNYZFk2NkxOcw?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "총급여 7000만 넘으면 새해 상호금융 예금 세율 9%로…연내 가입분은 5%",
+     "title": "똑같이 5000만원 넣었는데…만기일에 퇴직금 계좌 보고 '깜짝' [김연지의 연금빌드업]",
      "source": "한국경제",
-     "published_at": "2026-12-26T11:00:00+09:00",
-     "url": "https://www.hankyung.com/article/202612241516i",
-     "provider": "bing_news"
+     "published_at": "2026-12-27T08:10:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wR0JBalRaVXNtN0tEWGVhYmZrOWJBX3VDMTQ4OXU2Q0VqZmh6OGFKcWk1SEZuemRKck5rWjB4cUhBcEFpajIza0dCWUFpNUpXb01vYTJaNFlMZw?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "다시 돌아온 연 4% 예금… 금리 상승기엔 만기 분산이 유리",
-     "source": "조선비즈",
-     "published_at": "2026-12-25T22:00:00+09:00",
-     "url": "https://biz.chosun.com/stock/finance/2026/12/26/C7KDAKIDUFCMTIKH2WPIFHP32A/",
-     "provider": "bing_news"
+     "title": "예금 금리 오른 저축은행…연 4%대 상품 다시 등장",
+     "source": "재경일보",
+     "published_at": "2026-12-27T08:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yaW43N2x1MVhXMW81dldlTE9KYnV2QWxjLTJlVGRyQlpVdC16bklxazdQcXk3aGJLb1Bfc09JajNfTWdBWjdydFd5Zw?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T07:00:00+09:00"
@@ -478,12 +450,12 @@
    "keyword": "김영철",
    "prev_rank": 6,
    "rank_change": "-",
-   "traffic": "2000+",
-   "heat_score": 84,
-   "news_count": 11,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"1974년생 동갑 김영철·오나라, 레드카펫과 방송서 눈길\" — 재경일보 등 11건이 함께 보도됐어요.",
+   "traffic": "5000+",
+   "heat_score": 79,
+   "news_count": 39,
+   "news_new_1h": 2,
+   "news_provider": "Google News",
+   "summary": "\"오나라·서장훈·김영철 52세 동갑…시상식과 방송 인연\" — 재경일보 등 39건이 함께 보도됐어요.",
    "related_naver": [
     "김영철의 파워FM",
     "김영철 나무위키",
@@ -504,11 +476,11 @@
      "from": "news"
     },
     {
-     "label": "결혼에",
+     "label": "먼저",
      "from": "news"
     },
     {
-     "label": "한다",
+     "label": "소식",
      "from": "news"
     },
     {
@@ -530,39 +502,39 @@
    ],
    "articles": [
     {
+     "title": "오나라·서장훈·김영철 52세 동갑…시상식과 방송 인연",
+     "source": "재경일보",
+     "published_at": "2026-12-27T08:19:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fTG9FbVVvaVJlelRxZnQ2bkphbE5NSGpBZVliQUY3V2FUS1R4Z2Y1dG1kR3dOaHJPN0ZpZlg0c1Zyd0h3cGtYSFU5TQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "1974년생 동갑 김영철·오나라, 레드카펫과 방송서 눈길",
      "source": "재경일보",
-     "published_at": "2026-12-26T19:18:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1199465",
-     "provider": "bing_news"
+     "published_at": "2026-12-27T08:18:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1wTGl4clBaYXIzd1RYTkxURDVKS2xtSU5GanJsTE1wOTVDYVZuTENxcFplTTFBeEVUSVpjMDd3dml1cTZKY0IwbXNXSQ?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "김영철 청담동 아파트 18억7000만원 차익…“잘 안 한다”",
      "source": "재경일보",
-     "published_at": "2026-12-26T19:05:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1199456",
-     "provider": "bing_news"
+     "published_at": "2026-12-27T08:04:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1lMjlQZ1RzYUczZ3VFZ0h4amFoVFlwaGxBSTZWUXhsMnlndEM1TDIxbkJDUUhMcHVRU1BnZmNfU0J4S0h4d0plX1NSOA?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "김영철·서장훈은 어쩌라고…다 같이 한 살 더 먹는데 52세 오나라만 어려지네",
-     "source": "MK스포츠",
-     "published_at": "2026-12-26T16:05:00+09:00",
-     "url": "https://www.mksports.co.kr/news/entertainment/12243367",
-     "provider": "bing_news"
+     "source": "매일경제",
+     "published_at": "2026-12-27T05:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5VN291R3d3RWxOT2ZOQlc4eG5tbGx5MnlMZzhjNDFqSEh3NUJHSjlJaGpsb2tnSnQ5N2VXUWlLcFRJTEhmZmpydHc3VHgxcl8xVlhCZmRESQ?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "주식·코인 “잘 안 한다”던 김영철, 6억1000만원이 24억8000만원 된 셈법",
      "source": "세계일보",
-     "published_at": "2026-12-26T14:08:00+09:00",
-     "url": "https://www.segye.com/newsView/20261218509655",
-     "provider": "bing_news"
-    },
-    {
-     "title": "허경환 결혼 소식 들은 김영철 \"섭섭\"… 입 가벼워도 비밀은 철통",
-     "source": "내외일보",
-     "published_at": "2026-12-22T23:59:00+09:00",
-     "url": "https://www.naewoeilbo.com/news/articleView.html?idxno=2482963",
-     "provider": "bing_news"
+     "published_at": "2026-12-27T03:08:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5td1E3TkQ0ZFd2eUpNN3hfZFVIMU92bjdGMWZ0Y2N0NkFmc25BXzhZSFpkQnBFZXJ2OTdORDduNTB4OVhzb2E4dURNb0M4a1JaeS1wYVdreWw?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T06:50:00+09:00"
@@ -573,7 +545,7 @@
    "prev_rank": 7,
    "rank_change": "-",
    "traffic": "100+",
-   "heat_score": 55,
+   "heat_score": 44,
    "news_count": 4,
    "news_new_1h": 0,
    "news_provider": "Bing News",
@@ -627,11 +599,11 @@
    "prev_rank": 8,
    "rank_change": "-",
    "traffic": "100+",
-   "heat_score": 63,
+   "heat_score": 47,
    "news_count": 12,
    "news_new_1h": 0,
    "news_provider": "Bing News",
-   "summary": "\"Manchester City bám nhóm đầu, Newcastle chữ…\" — Báo Lâm Đồng điện tử 등 12건이 함께 보도됐어요.",
+   "summary": "\"Lịch thi đấu bóng đá hôm nay 27/12: MU, Ars…\" — Báo Lào Cai điện tử 등 12건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -643,11 +615,11 @@
      "from": "news"
     },
     {
-     "label": "nh",
+     "label": "ch",
      "from": "news"
     },
     {
-     "label": "Manchester",
+     "label": "tr",
      "from": "news"
     },
     {
@@ -669,6 +641,27 @@
    ],
    "articles": [
     {
+     "title": "Lịch thi đấu bóng đá hôm nay 27/12: MU, Arsenal và Al Nassr xuất trận",
+     "source": "Báo Lào Cai điện tử",
+     "published_at": "2026-12-27T01:00:00+09:00",
+     "url": "https://baolaocai.vn/lich-thi-dau-bong-da-hom-nay-2712-mu-arsenal-va-al-nassr-xuat-tran-post918624.html",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Man City chỉ còn kém Arsenal 3 điểm dù Donnarumma lại mắc thêm sai lầm",
+     "source": "Web Thể Thao",
+     "published_at": "2026-12-27T01:00:00+09:00",
+     "url": "https://webthethao.vn/bai-viet/man-city-kem-arsenal-3-diem-donnarumma-lai-mac-sai-lam-ART-211674",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Lịch thi đấu và trực tiếp bóng chuyền nữ hôm nay 27/12",
+     "source": "BÁO ĐIỆN TỬ ĐÀI TIẾNG NÓI VIỆT",
+     "published_at": "2026-12-27T01:00:00+09:00",
+     "url": "https://vov.vn/the-thao/lich-thi-dau-va-truc-tiep-bong-chuyen-nu-hom-nay-2712-post1801371.vov",
+     "provider": "bing_news"
+    },
+    {
      "title": "Manchester City bám nhóm đầu, Newcastle chững lại ở vị trí thứ chín",
      "source": "Báo Lâm Đồng điện tử",
      "published_at": "2026-12-26T23:18:00+09:00",
@@ -681,27 +674,6 @@
      "published_at": "2026-12-26T23:17:00+09:00",
      "url": "https://baohatinh.vn/tv/newcastle-1-2-manchester-city-manchester-city-gianh-chien-thang-59737.html",
      "provider": "bing_news"
-    },
-    {
-     "title": "Manchester City đứng thứ ba, Newcastle trắng tay trên sân nhà",
-     "source": "Báo Đà Nẵng điện tử",
-     "published_at": "2026-12-26T23:16:00+09:00",
-     "url": "https://baodanang.vn/manchester-city-dung-thu-ba-newcastle-trang-tay-tren-san-nha-3362875.html",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Kết quả Ngoại hạng Anh: Donnarumma mắc sai lầm, Man City thắng nhọc Newcastle",
-     "source": "BÁO ĐIỆN TỬ ĐÀI TIẾNG NÓI VIỆT",
-     "published_at": "2026-12-26T23:07:00+09:00",
-     "url": "https://vov.vn/the-thao/ket-qua-ngoai-hang-anh-donnarumma-mac-sai-lam-man-city-thang-nhoc-newcastle-post1801314.vov",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Cựu sao Man City đón Giáng sinh trong xà lim biệt giam",
-     "source": "Báo Tiền Phong",
-     "published_at": "2026-12-26T21:47:00+09:00",
-     "url": "https://tienphong.vn/cuu-sao-man-city-don-giang-sinh-trong-xa-lim-biet-giam-post1906614.tpo",
-     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-27T06:50:00+09:00"
@@ -712,11 +684,11 @@
    "prev_rank": 9,
    "rank_change": "-",
    "traffic": "1000+",
-   "heat_score": 72,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"인도 북동부 불법 탄광서 폭발…노동자 최소 8명 사망\" — SBS 뉴스 등 12건이 함께 보도됐어요.",
+   "heat_score": 68,
+   "news_count": 99,
+   "news_new_1h": 2,
+   "news_provider": "Google News",
+   "summary": "\"삼성전자, 인도서 OLED 부품 관세 분쟁…현지 최고경영진 소환\" — 제민일보 등 99건이 함께 보도됐어요.",
    "related_naver": [
     "인도네시아",
     "인도 환율",
@@ -737,11 +709,11 @@
      "from": "news"
     },
     {
-     "label": "개인에",
+     "label": "폭발",
      "from": "news"
     },
     {
-     "label": "시작",
+     "label": "개인",
      "from": "news"
     },
     {
@@ -757,45 +729,45 @@
      "from": "suggest"
     },
     {
-     "label": "인도미누스 렉스",
+     "label": "인도 수도",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "인도 북동부 불법 탄광서 폭발…노동자 최소 8명 사망",
-     "source": "SBS 뉴스",
-     "published_at": "2026-12-26T22:28:00+09:00",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910671",
-     "provider": "bing_news"
+     "title": "삼성전자, 인도서 OLED 부품 관세 분쟁…현지 최고경영진 소환",
+     "source": "제민일보",
+     "published_at": "2026-12-27T08:38:30+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fMWt5bVpPMEd5ZTlkaEtnbEx1UjBDV0drcER4WXJralVpc3BhRS1nSVFyMm1aYUVyeUdDUVE1bTh4cmdtME1IR1doM1dUQlZnVFcxZ1pKdVZHWXc4R3M3RHpVVlo4bU0?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "[자동차 인사이드] 인도 車시장 542만대 전망…현대차·기아 점유율 희비",
-     "source": "글로벌이코노믹 on MSN",
-     "published_at": "2026-12-26T22:21:30+09:00",
-     "url": "https://www.msn.com/ko-kr/autos/%EA%B5%AC%EC%9E%85/%EC%9E%90%EB%8F%99%EC%B0%A8-%EC%9D%B8%EC%82%AC%EC%9D%B4%EB%93%9C-%EC%9D%B8%EB%8F%84-%E8%BB%8A%EC%8B%9C%EC%9E%A5-542%EB%A7%8C%EB%8C%80-%EC%A0%84%EB%A7%9D-%ED%98%84%EB%8C%80%EC%B0%A8-%EA%B8%B0%EC%95%84-%EC%A0%90%EC%9C%A0%EC%9C%A8-%ED%9D%AC%EB%B9%84/ar-AA2knSTF",
-     "provider": "bing_news"
+     "title": "인도 불법 탄광 폭발·폭설 피해 잇따라",
+     "source": "재경일보",
+     "published_at": "2026-12-27T08:19:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wYjJNMFBHRUxRNlFHZEhhTjRjYXVxRDk2VWMwYnIwRExFZzdJMWp1NUdlcW1kcDA5b0NZOS01UVh4aFRmODFyN3VrOA?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "테슬라, '사이버캡' 첫 개인에 인도 시작",
-     "source": "전자신문",
-     "published_at": "2026-12-26T19:23:00+09:00",
-     "url": "https://www.etnews.com/20261226000062",
-     "provider": "bing_news"
+     "title": "[로펌 iN] 법무법인 바른, 인도 로펌 ELP와 MOU",
+     "source": "리걸타임즈",
+     "published_at": "2026-12-27T08:07:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHSWhTUDRTb09xYlhLekdyMjc4ZXlXS2ZJbE9iR20wVGY1emRyc2ZOX1l6UUZqYmVaa1pzM1phVjFiUDg5eVoxODJYb3RlQ1o1NDg4SlIwaHRsSWdveF8yc0l0eXFObVdCaHhlV1N5QQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "\"삭발 각오해\" 작정하고 더 싸게 팔아버렸네…운전대·페달 없는 테슬라 사이버캡 첫 개인 인도",
-     "source": "아시아경제",
-     "published_at": "2026-12-26T12:56:00+09:00",
-     "url": "https://www.asiae.co.kr/article/2026122611340409627",
-     "provider": "bing_news"
+     "title": "3배 늘어난 반도체 수출, 85% 5개국 쏠림…\"아세안·인도로 저변 넓혀야\"",
+     "source": "머니투데이",
+     "published_at": "2026-12-27T06:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kS2pnbzBLUXpXTjdhckRLdzdDVVRSSXl3ekdGUTRKS2RLN0kzZ1VEYkRRZ24xSVpnU29rM3AzdjdDT2FHS1FVS0dwSEsxMk1mZ2xIam1GRnJYZThoanJvNTg4bHZZdXJHeWow0gFwQVVfeXFMUEFhRnlyVG51RWVtclhmcmFMdnE4cHk5dV9haHRTTElyNzVaSDR4NmVpc3hBWmRxMTEwU2RQeFIydk1CU1FlSXUycG1KbnpaOFY5OTBRWXpZcF9LLXF6QXpKQ3NDbVgtdmtXMTI1d1hCRA?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "테슬라 사이버캡, 개인 소유주에 첫 인도…무인으로 충전소까지",
-     "source": "연합뉴스",
-     "published_at": "2026-12-26T08:55:00+09:00",
-     "url": "https://www.yna.co.kr/view/AKR20261226011200075",
-     "provider": "bing_news"
+     "title": "〔자동차 인사이드〕 인도 車시장 542만대 전망…현대차·기아 점유율 희비",
+     "source": "글로벌이코노믹",
+     "published_at": "2026-12-27T05:15:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM0lJYmJzd1pham0zWnk1QWY4MFJ1bm9VSFNLMGRQMVM2b21BaDh4S0h0T2pTVkFNMUVUR2VtRk1scHBMZk9HRlBuSlJmZlNRUnpLS2d5M1pvOEZDZ3ZpUEJmbDZUTVFNZzZYTVljZGlxUjdmUGJfTXVNYVdLNEtpVFBB?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T06:40:00+09:00"
@@ -807,10 +779,10 @@
    "rank_change": "-",
    "traffic": "100+",
    "heat_score": 55,
-   "news_count": 10,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"'미우새' 허경환, 모 배우 닮은 예비 신부 사진 공개..\"예쁘고 현명한 사람\"\" — 머니투데이 등 10건이 함께 보도됐어요.",
+   "news_count": 100,
+   "news_new_1h": 4,
+   "news_provider": "Google News",
+   "summary": "\"'미우새' 허경환, 모 배우 닮은 예비 신부 사진 공개..\"예쁘고 현명한 사람\"\" — 머니투데이 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "배우 김혜숙 별세",
     "배우김성환별세",
@@ -823,19 +795,19 @@
    ],
    "related_topics": [
     {
-     "label": "공개",
+     "label": "제야의",
      "from": "news"
     },
     {
-     "label": "곽현준",
+     "label": "김민",
      "from": "news"
     },
     {
-     "label": "신내림",
+     "label": "근황",
      "from": "news"
     },
     {
-     "label": "무속인",
+     "label": "클린트",
      "from": "news"
     },
     {
@@ -859,37 +831,37 @@
     {
      "title": "'미우새' 허경환, 모 배우 닮은 예비 신부 사진 공개..\"예쁘고 현명한 사람\"",
      "source": "머니투데이",
-     "published_at": "2026-12-26T19:53:00+09:00",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/27/2026122708507210774",
-     "provider": "bing_news"
+     "published_at": "2026-12-27T08:50:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xeTZZVUdYWHhmNXBVUXV2Mk8tRHNLQUtJSWV2VnBaOGJpR21XVTZ1SFQ4SEJTV3lkZWlZUkgzTDg1SEVuUi0xOVpWU2FhdU1TRlNPdUFIb0Z0dUZTVUNNZ05COUZwVkswbDd1VmF1UjlZMW_SAXhBVV95cUxQMTc5dWdJVUpSaE1zUUJUSUIzX2RmbEFIS1VqREhwNlMwMjg5WkVpajgxVWdleWlCNVJ5OEJIZzlHekVmWWNSREZQbUZxczhIRjgzTGV3ZXdfU3MyUFQ4YzJHSUdDMFY4UFUySXBDeEtSUmM4VUNhMFU?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "‘英 배우♥’ 백진경, 3년 난임 끝에 얻은 딸 공개…‘임신’ 가비도 축하",
-     "source": "스포츠서울",
-     "published_at": "2026-12-26T07:32:00+09:00",
-     "url": "https://www.sportsseoul.com/news/read/1658791",
-     "provider": "bing_news"
+     "title": "‘혼전임신’ 허경환, 예비 신부 공개…“배우 닮았다” 반응 폭발 (미우새)",
+     "source": "매일경제",
+     "published_at": "2026-12-27T08:39:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTVDd5UFFUS01TdkU5Z0lvNkprdWJNUVJZYzlvTGVtV3Q2WmFxTllZWXAtX3F2SG1SM2pQMDd0TGVtMGpib3N5QzFxRS1aek5xZW9jei0tSTBqUkY4dFo0cVptbzFHdw?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "베테랑 배우 이미숙, 작품 출연 고민 이유 “폐 끼칠까 봐 주인공도 못해”",
-     "source": "미주중앙일보",
-     "published_at": "2026-12-26T05:21:00+09:00",
-     "url": "https://www.koreadaily.com/article/20261226042047162",
-     "provider": "bing_news"
+     "title": "200억 기부한 장나라, 좋은 옷도 차도 마다하고 성탄절에 찾은 곳",
+     "source": "주간조선",
+     "published_at": "2026-12-27T08:14:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4M0hkSkVXX3JFbWNMYXhpUVVmUW9zY3lXWV9sZnJXWDk2WGhROTJwYzBvb1BoakNTbE1LSWplcGwzQ0RVWHd1LWNJMWpZaUo2ektyRHZDeERlYjJMNVREUTRFTzRYOTBmdXlZ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "'나쁜 남자' 나왔던 배우, 무당 된 근황...누나 \"나 때문에\" 눈물",
-     "source": "머니투데이",
-     "published_at": "2026-12-25T14:59:00+09:00",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/25/2026122513381795378",
-     "provider": "bing_news"
+     "title": "허경환, ♥예비신부 공개…“배우 닮았다” 난리 (미우새)",
+     "source": "스포츠동아",
+     "published_at": "2026-12-27T08:10:57+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52WnAteEhlWUJLOExLVk9sLUxVWXpQeEV0cVRRZkZPWW45aVRlRnh6UzFOd3RIWTNaTzlVbWRFMXBXWEhLNTlqTmRFZ3dpa3k4OUowMll4ZDRBSTNlMlppWTlKbkE1cGlUcDk3OExR?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "배우 곽현준, 신내림 후 무속인 용도령으로 활동 중",
-     "source": "미디어파인",
-     "published_at": "2026-12-25T13:06:00+09:00",
-     "url": "https://www.mediafine.co.kr/news/articleView.html?idxno=97419",
-     "provider": "bing_news"
+     "title": "강소라 '마블 성덕' 등극·김성규 리센느 '삼촌 팬'… 두 배우의 유쾌한 반전",
+     "source": "뉴스버즈",
+     "published_at": "2026-12-27T07:55:49+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QZS1BWlRLSnlzemRTRF9qQnByalhjTVJIY2F1Tk10SkswYUZqbURkOVpVWDdhSG05enl4ZzRXRHhKaDBlN2Q3VUp4UU9GZjEwdGUxdXBlazB5NTc0WWtwNUY3dHdjQzJUTjZNSQ?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T06:30:00+09:00"
@@ -1073,5 +1045,5 @@
   "news_count": 60,
   "at": "2026-12-26T23:55:23+09:00"
  },
- "daily_runs": 39
+ "daily_runs": 40
 }
