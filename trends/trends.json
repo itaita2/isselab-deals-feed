@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-28",
- "updated_at": "2026-12-28T05:55:24+09:00",
- "updated_at_unix": 1798404924,
+ "updated_at": "2026-12-28T06:10:35+09:00",
+ "updated_at_unix": 1798405835,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 7,
+   "ok": 6,
    "total": 10
   },
   "google_suggest": {
@@ -23,30 +23,144 @@
   },
   "google_news_rss": {
    "ok": 9,
-   "total": 640,
+   "total": 594,
    "http": 200
   },
   "bing_news_rss": {
    "ok": 1,
-   "total": 12,
+   "total": 1,
    "http": 200
   },
   "news_provider_last": "google_news",
   "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-28T05:55:24+09:00"
+  "fetched_at": "2026-12-28T06:10:35+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "재판",
-   "prev_rank": 1,
-   "rank_change": "-",
+   "keyword": "ลำดับของ แมนยู พบ ฟอเรสต์",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 64,
+   "news_count": 1,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"เดิมพันอนาคตปีศาจแดง! ภารกิจเสริมทัพแมนยูใน…\" — พีพีทีวี เอชดี ช่อง 36 보도로 순위에 올랐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "ลําดับของ แมนยู พบ ฟอเรสต์",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "เดิมพันอนาคตปีศาจแดง! ภารกิจเสริมทัพแมนยูในตลาดเดือนมกราคม",
+     "source": "พีพีทีวี เอชดี ช่อง 36",
+     "published_at": "2026-12-24T01:00:00+09:00",
+     "url": "https://www.pptvhd36.com/sport/news/289307",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-28T05:00:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "palace vs arsenal",
+   "prev_rank": null,
+   "rank_change": "NEW",
    "traffic": "200+",
-   "heat_score": 84,
-   "news_count": 93,
+   "heat_score": 73,
+   "news_count": 23,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"판검사도 찾아… 재판 등 베테랑 전진 배치\" — 동아일보 등 93건이 함께 보도됐어요.",
+   "summary": "\"크리스탈 팰리스 vs 아스널 예측: 홈팀은 큰 도전에 직면할 것입니다.\" — Vietnam.vn 등 23건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "크리스탈",
+     "from": "news"
+    },
+    {
+     "label": "팰리스",
+     "from": "news"
+    },
+    {
+     "label": "아스널",
+     "from": "news"
+    },
+    {
+     "label": "프리미어리그",
+     "from": "news"
+    },
+    {
+     "label": "palace vs arsenal tickets",
+     "from": "suggest"
+    },
+    {
+     "label": "palace vs arsenal 2026",
+     "from": "suggest"
+    },
+    {
+     "label": "palace vs arsenal tv channel",
+     "from": "suggest"
+    },
+    {
+     "label": "palace vs arsenal 2025",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "크리스탈 팰리스 vs 아스널 예측: 홈팀은 큰 도전에 직면할 것입니다.",
+     "source": "Vietnam.vn",
+     "published_at": "2026-12-28T01:19:30+09:00",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTng4elZEbURCanJBN3NZSnNjek1NRDU4WlVIQlVHclFLYlZWal9YdXNkdThxVDloRXEtVVZMeWdsTFMxNEt1SG81X2NTT2ZhNTdnSUFSdFJuU0U4ZlF0cTkwYk02MFROUm96MHQzRjBZUHZHRUFmSGNJZFh6dGFrdkdiOTZsZ1dSSHhiLURQaEJ4dnEwN3FvR2Z3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "프리미어리그: 로이 킨, 첼시 맹비난 \"기본적인 실수 반복, 기복 너무 심해\"",
+     "source": "懂球帝",
+     "published_at": "2026-12-27T23:57:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1INXg2eFAwYVJKOG50UVNobm1GT0xpTjZsZWhmLTg3SUY2emk4eVVaWW82aS00alZJUWJMUEFQM09QWjlPeGNkMkEybV9tb2Z3aVRIY2dwTQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "프리미어리그: 잉글랜드 언론, 에버튼 맹비난…모예스 경질 구호에 프리드킨 그룹 책임론",
+     "source": "懂球帝",
+     "published_at": "2026-12-27T23:55:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1SeWNaX3JFZHNpYmEzWE9NOWMtWHE2dXhCYkxsSVcyUzhZME5DY19mMjJaRnpXR0U5eXQ4SGhBU0JmWG1SOU8xLXlJbGRQcmV6NTA5dnB3NA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "맨체스터 유나이티드, 팬 항의 우려 속 노팅엄전 4시간 전 조기 도착",
+     "source": "懂球帝",
+     "published_at": "2026-12-27T23:35:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sMmJodW1hMXp1ZlA1SFFpNHN3V1BJUFpIMkstYnMyNUx5UktidFFEa1VwekJIQzl4QlMyQnZVTDF4a0I3OVJ3QTFGdmlWOVE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "유벤투스, 로이드 켈리 4000만 유로 이하 매각 의사…맨유·크리스털 팰리스에 통보",
+     "source": "懂球帝",
+     "published_at": "2026-12-27T22:10:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qZV9leDFwX3pROTBQX0E5NVQtUDdDUlNwaV9QZHBva202V3RfV29pMmhEUVlPZXpLQ1lHZ29QNmoyU2JlWHBtUDhmZTg3WTNmNGQzV2l5RQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-28T05:00:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "재판",
+   "prev_rank": 1,
+   "rank_change": "▼2",
+   "traffic": "200+",
+   "heat_score": 78,
+   "news_count": 92,
+   "news_new_1h": 4,
+   "news_provider": "Google News",
+   "summary": "\"법관 기피신청 불복 중 재판 진행은 위법… 대법 “절차 효력 없어”\" — Chosunbiz 등 92건이 함께 보도됐어요.",
    "related_naver": [
     "이재명 재판",
     "미식 재판",
@@ -67,11 +181,11 @@
      "from": "news"
     },
     {
-     "label": "법원",
+     "label": "대법",
      "from": "news"
     },
     {
-     "label": "재판은",
+     "label": "법원",
      "from": "news"
     },
     {
@@ -93,142 +207,54 @@
    ],
    "articles": [
     {
+     "title": "법관 기피신청 불복 중 재판 진행은 위법… 대법 “절차 효력 없어”",
+     "source": "Chosunbiz",
+     "published_at": "2026-12-28T06:04:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYnVnS3FyNV82cUR5Yi1jZ1ZxS19TOHZ6X25JLVpUVkxzSkRaRlFueTg5WUhSMjhMaEV0RUE4WVNyY2I4aExhUmZuTzRDZm4yQ2pPNnFXRTEtQ21DRnUybDBVU2RlMUF4NVpYc0FLaUdlRGlIUVlqZXRLVEVnWVdMY2RYa9IBlwFBVV95cUxNOTBxUUVkdHZZd2tSbU55Y0paUW4zWURQVWRzblJKNjFGR0tWeHdOVWpaV1A3Sk4yb1lXSVo1VGREbjJKOEJhNzdQMzV4SEZfdGVyOGY0SDFmNExtbXFjMURweEJ5NzB0R1kxa01pTVF6Ul9hRmduYWdGYk45M3ZCRnIyZ0RWcXFjSXE3YzI2bmJRaGNPYWZj?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "법관 기피신청 결과 확정 전 재판 강행…대법 \"재판 무효\"",
+     "source": "이데일리",
+     "published_at": "2026-12-28T06:00:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbTR4VXdhR3BNdW1wNVUzVUtJczlhNk43ekZmeVdxR3BrdVFRRjF4LUpoQU1DeDZMZFBJekdJemtmX21BbFdDZ1NlS3MyR0ZXN0ZDaTJPNHlXb0FSWGg5Zk43SE12ejdjYzBVemlXMk5reV9JVDVaSlFzR0RoUDAzOA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“판사 바꿔달라” 결론 안 났는데 재판 강행…대법 “절차 위반, 다시 하라”",
+     "source": "아시아경제",
+     "published_at": "2026-12-28T06:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5UGFVOGN1R2t4UUViWjEyclI1cnc1RGN6NUZjZVg4MVBOTG1MYzdKN09JS0J5a083ZmZIVldWR0l3cnlxNlI4VU95V1JKeDExeUtFb01yaHIyRV83ZFF1VA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "대법 \"기피신청 기각 확정 전 재판 진행…효력 없어\"",
+     "source": "뉴시스",
+     "published_at": "2026-12-28T06:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84WFZsN1dsN1FxZVFGUm1ZRHU5c0FCWmo3UlAtOWdLTEZSOVAzVk9VTGJyNVJha2wxSjliMjN2bjNweHpFZGNwSjRzbWxEYmk0QzdwdGhCZVlpajNrblRkZNIBeEFVX3lxTE95WndfRlY2dWtteEdxSDBvNWpUZUpmbk4tMkxpYVRvYy14ZXhnN3JFX2Q1WnNmNUZLZ2NNS0RHcWVPUUJBTzI1eUpGcGJJSmt2R0lVeW9WUEowb3FOd0NxSHkyeWVDbU9zRUo4cGM5dGR4U1VmbDJqUg?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "판검사도 찾아… 재판 등 베테랑 전진 배치",
      "source": "동아일보",
      "published_at": "2026-12-28T04:30:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSckREaFI4X2trOHlEWWNScG5feXhxSFJZVjBtUFh4d21GLWVRNXZZeGdWMFdlMTI0Z0x1bnpHOVR5ZVU4RUx4eEFJWWRBUVRYVEdBRkVaTHRNaWNISXRPZmp4ZUtzYUtXMG50VXlLZE5sRlhmQUHSAWZBVV95cUxQQWNmVXVQNTdPaHhWS3NreWQ3WmhSeFBqTWROeDZTd0g4amtlUFJjMDF4Y3MyOEdZcTk2Y1hadzNEdGd5WmJldkhWdE4zT1h4TktVdlM2WkkxSWRQVVctZE1LOHZkMUE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "정대철 \"李, 임기 후 재판받겠다 해야… 지금은 옹졸한 대통령으로 보여\" [원로 고언]",
-     "source": "한국일보",
-     "published_at": "2026-12-28T04:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YbkNzMjYzRzNBWnk0LWVWODMxdTZDTmdqVkV0d0hVYjJrRVAyYk5EdWRIR1h2QkJSODkwUWdrVEhkYlJFU0xudmNtMVpLMEc4VVVtVTAtMmF0NkNxMkNlTDNXVUp2NGl0OGhvYjVn0gFzQVVfeXFMT2tVdzhCZ3NIUjUwSTlHXzQ1SjNzZ2Y2cDdsaGZyS2tscjQ5eTJ6Sno1R013U3hjSW5aYllfR0FjZzZoX1d1RmhOMzQ1QkFUYjNObV9ibWR3QldRak43LTFVQ0NkSkVOVl95UGZtcUdiWVMxcw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘의암호 참사’ 전원 무죄 확정…기소·상소 적절성 도마",
-     "source": "강원도민일보",
-     "published_at": "2026-12-28T00:02:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wdWtOaVN6NFhDYmxOUkpsaWc4WUxheEZyQjJTdURfdTRSeUxVUVRKRGJTNW1wLTNzQUEwWi11NW9zemhkUE1sZEtZQWx3Z3RRSkFhOTFKM2dxWGFjb016MDN0QVZTWkE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "서영교, 조희대에 변론 첫날 직접 출석 촉구 \"재판 지연 위한 불순한 의도\"",
-     "source": "전남일보|진일보",
-     "published_at": "2026-12-27T20:28:34+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rM2x1SjdVTE9qYjNNdzhFS21FeUVzcHdQM2F5NnBySEwzc2N1WElPQlI1b2c1ZjBFMDE1cnI0Z1kySjhyVFVWbXFxQmJJa3VQSmFYY2MtYmZnSnd3SmpTbFZYNmpVWi1sS2FiVU83bw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "재판소원 '1호 인용' 이끈 율촌…\"형사·행정 엇갈린 판결 파고들어\"",
-     "source": "한국경제",
-     "published_at": "2026-12-27T17:06:43+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15ZkhWNmRTX3hBN0dHY2M5Yzd2V0hrMS1Cc2ViT2RlVnktZldWemRQdUR2NHZvUjgyRjFzcjdsdDdGSWFwTnZmM1QwX1J6REc2MVpGcTBOSFIwQQ?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-28T04:30:00+09:00"
   },
   {
-   "rank": 2,
-   "keyword": "premier league",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "100+",
-   "heat_score": 76,
-   "news_count": 65,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"Glasner \"오늘 나 자신이 싫다\"… 맨유, 후반 6분 만에 코너킥 2골로…\" — 懂球帝 등 65건이 함께 보도됐어요.",
-   "related_naver": [
-    "premier league 순위",
-    "premier league 뜻"
-   ],
-   "related_topics": [
-    {
-     "label": "프리미어리그",
-     "from": "news"
-    },
-    {
-     "label": "유나이티드",
-     "from": "news"
-    },
-    {
-     "label": "맨체스터",
-     "from": "news"
-    },
-    {
-     "label": "비디오",
-     "from": "news"
-    },
-    {
-     "label": "premier league table",
-     "from": "suggest"
-    },
-    {
-     "label": "premier league standings",
-     "from": "suggest"
-    },
-    {
-     "label": "premier league predictions",
-     "from": "suggest"
-    },
-    {
-     "label": "premier league 순위",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "Glasner \"오늘 나 자신이 싫다\"… 맨유, 후반 6분 만에 코너킥 2골로 2-0 승",
-     "source": "懂球帝",
-     "published_at": "2026-12-28T05:33:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4Vzg3VHR5ZHZZbThhRFVLQkJEOVM3a0VYT0s5cVZ5V1V1RkMycFg3YnlEbmdnakE5QjhkUGIxVXNBRm5vLXFZSlQycG1Vazg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Nwabali, 예선 360분 전 경기 출전…Chelle의 3월 골키퍼 선택지",
-     "source": "懂球帝",
-     "published_at": "2026-12-28T04:48:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01Wlp3OW1XRHk0TEw0dEhJVVlFY0hPMkhmaUhKQnVuZng4SjFPMmVyZXJ4MWVEVEk5dmtxZEVGWGY5VGZVOHlZLXY2eWIwajA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "프리미어리그: 뉴캐슬, 브라질 수비수 아르투르 디아스에 2300만 유로 제안…토트넘도 관심",
-     "source": "懂球帝",
-     "published_at": "2026-12-28T04:21:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9tRE03NmhvcUYzWjcydnpjN1RORGtrNXJzY04yNGRyazFyUHhEN1FSYTlFWW1fZjVfcHMyS1g2TXlVZEstY0VaTmdPWGZEOWdLWjRLT2hqYw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "프리미어리그: 가제타: 멘데스, 콘세이상 뉴캐슬 이적 제안",
-     "source": "懂球帝",
-     "published_at": "2026-12-28T04:19:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE12YkkwOUxaOEZKRml6SnpOUjhueVpzOUg1TlducjhHdHBLdFpTankyOENnNElYVmxsZkhlcVoxZnA1cTV1VkJwRTB2Xy1tekJ5aTRxazcyWQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Luke Littler, 다트 월드 챔피언십 2027서 3연패 도전…Phil Taylor 이후 첫 기록",
-     "source": "懂球帝",
-     "published_at": "2026-12-28T04:03:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1enJKREtISXFIcXF0azIzUnRQR05SRUs1UVNVT1dvSXVWRE50SE1UeWZYN3ByNlRwa2lOTkRMZ1RiYUNZU1czQUlWN2p5emM?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-28T03:40:00+09:00"
-  },
-  {
-   "rank": 3,
+   "rank": 4,
    "keyword": "프리미어리그",
-   "prev_rank": 2,
+   "prev_rank": 3,
    "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 83,
+   "heat_score": 80,
    "news_count": 97,
-   "news_new_1h": 1,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"[PL POINT] 포체티노 전술, 7경기 만에 통했다...맨유 최악의 결정력…\" — 인터풋볼 등 97건이 함께 보도됐어요.",
+   "summary": "\"크리스털 팰리스 대 아스날, 1-1 무승부\" — bnt뉴스 등 97건이 함께 보도됐어요.",
    "related_naver": [
     "프리미어리그 순위",
     "프리미어리그 일정",
@@ -253,7 +279,7 @@
      "from": "news"
     },
     {
-     "label": "첼시",
+     "label": "손흥민",
      "from": "news"
     },
     {
@@ -275,6 +301,20 @@
    ],
    "articles": [
     {
+     "title": "크리스털 팰리스 대 아스날, 1-1 무승부",
+     "source": "bnt뉴스",
+     "published_at": "2026-12-28T06:01:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QSUFRX0hmN3ByRnZIa29vMGZiMW1laUtsbEFPQm42Y2pXZ3NXYi1oemhGV3BJSGR6T2daLXZXM3dUM3Ffa3lydzhRZVVtWXpoZVhHVVN1Z0NkekJ6cy1lZVpfQWo?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "맨체스터 유나이티드행 거부하더니…손흥민보다 어린 1993년생 감독, 프리미어리그 ‘깜짝 3위 돌풍’",
+     "source": "www.fourfourtwo.co.kr",
+     "published_at": "2026-12-28T05:56:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VcFpPX0JocFhabERydGdZeS1UdTR4Zzk5c0FxbkpYcU16MXJIa0lrQVE3U3pQUjRLc3lHRk81LU11ZVJCNzcwdG1RWEVueFgtS0VwQ3JqMXpOdHg3MHlxbTNWODkxUWlwelJZcTZPazRiUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "[PL POINT] 포체티노 전술, 7경기 만에 통했다...맨유 최악의 결정력→세트피스로 극복, 부상 악몽→포지션 재배치로 타파",
      "source": "인터풋볼",
      "published_at": "2026-12-28T05:10:00+09:00",
@@ -294,31 +334,17 @@
      "published_at": "2026-12-28T04:35:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxamREaDJjTlhHOUwzVjczdTZjSldmbDE4LWVXWjBIMjJRdFkzVi1SbHl4aUNMRlJESHlad29kMjByUjA0WUNYZDhEU3A2N1E1enRpMElTNlRBTFlNYVlvMXFPSTczMEdjeWpNaFduTXJGd1dldmJfaUdydlZZdw?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "프리미어리그 홀란드 128골…손흥민 넘어섰다",
-     "source": "재경일보",
-     "published_at": "2026-12-28T04:33:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rbGVyR1hoRTRpOVBZQmUya2lmU2xFZ3RJUnpvSHJPQjhhbWJHTWhRLTJpWWp4SE9LMVB4OElXeXJqOEhuMHJ5WmdtNA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "프리미어리그: 뉴캐슬, 브라질 수비수 아르투르 디아스에 2300만 유로 제안…토트넘도 관심",
-     "source": "懂球帝",
-     "published_at": "2026-12-28T04:21:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9tRE03NmhvcUYzWjcydnpjN1RORGtrNXJzY04yNGRyazFyUHhEN1FSYTlFWW1fZjVfcHMyS1g2TXlVZEstY0VaTmdPWGZEOWdLWjRLT2hqYw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-28T03:30:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "크리스털 팰리스 대 아스널",
-   "prev_rank": 3,
+   "prev_rank": 4,
    "rank_change": "▼1",
    "traffic": "5000+",
-   "heat_score": 81,
+   "heat_score": 78,
    "news_count": 22,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -398,16 +424,16 @@
    "pub_at": "2026-12-28T03:10:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "코번트리 시티 fc 대 첼시",
-   "prev_rank": 4,
+   "prev_rank": 5,
    "rank_change": "▼1",
    "traffic": "2000+",
-   "heat_score": 79,
-   "news_count": 47,
+   "heat_score": 76,
+   "news_count": 46,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"Joao Pedro, 10월 이후 첫 선발에서 해트트릭…Chelsea 3-1…\" — 懂球帝 등 47건이 함께 보도됐어요.",
+   "summary": "\"Joao Pedro, 10월 이후 첫 선발에서 해트트릭…Chelsea 3-1…\" — 懂球帝 등 46건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -483,16 +509,16 @@
    "pub_at": "2026-12-28T02:50:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "맨유",
-   "prev_rank": 5,
+   "prev_rank": 6,
    "rank_change": "▼1",
    "traffic": "2000+",
-   "heat_score": 81,
+   "heat_score": 78,
    "news_count": 100,
    "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"‘리그 최하위’ 맨유…강등 땐 아디다스 후원 계약 해지 가능\" — 재경일보 등 100건이 함께 보도됐어요.",
+   "summary": "\"맨체스터 유나이티드행 거부하더니…손흥민보다 어린 1993년생 감독, 프리미어리…\" — 포포투 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "맨유 경기일정",
     "맨유 강등",
@@ -539,6 +565,13 @@
    ],
    "articles": [
     {
+     "title": "맨체스터 유나이티드행 거부하더니…손흥민보다 어린 1993년생 감독, 프리미어리그 ‘깜짝 3위 돌풍’",
+     "source": "포포투",
+     "published_at": "2026-12-28T05:56:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VcFpPX0JocFhabERydGdZeS1UdTR4Zzk5c0FxbkpYcU16MXJIa0lrQVE3U3pQUjRLc3lHRk81LU11ZVJCNzcwdG1RWEVueFgtS0VwQ3JqMXpOdHg3MHlxbTNWODkxUWlwelJZcTZPazRiUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "‘리그 최하위’ 맨유…강등 땐 아디다스 후원 계약 해지 가능",
      "source": "재경일보",
      "published_at": "2026-12-28T05:51:00+09:00",
@@ -565,28 +598,21 @@
      "published_at": "2026-12-28T04:35:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxamREaDJjTlhHOUwzVjczdTZjSldmbDE4LWVXWjBIMjJRdFkzVi1SbHl4aUNMRlJESHlad29kMjByUjA0WUNYZDhEU3A2N1E1enRpMElTNlRBTFlNYVlvMXFPSTczMEdjeWpNaFduTXJGd1dldmJfaUdydlZZdw?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "맨유는 믿을 수 없을 정도로 훌륭한 경기를 펼치며 노팅엄 포레스트를 압도적인 차이로 꺾었습니다. 강등권에서 극적으로 탈출한 것입니다.",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-28T04:32:12+09:00",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeGpXYjRmSWZBRGhMRHVZdHRWRERkekt6MmtaU1g1OTMzRmlqWWpaeGdQQllWTDV1a3Z2ZGtpZm1QekxmY2NDYV9UZXdGUHNTcWVNYWIxWFdoOEhrNHZiU2MzVzl2bnpWdTJtRVhrNGhHWVNGbjVNUVB5NGdTelBFSXJzQ2libXM0TnNKZ3hldnotUUwzQWZHeEpfWW5FbF9acDlUXw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-28T02:00:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "무료중계",
-   "prev_rank": 6,
+   "prev_rank": 7,
    "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 59,
-   "news_count": 51,
+   "heat_score": 56,
+   "news_count": 47,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"Leyma Coruña, 4연패 탈출 위해 Unicaja 상대...Unicaj…\" — 懂球帝 등 51건이 함께 보도됐어요.",
+   "summary": "\"Leyma Coruña, 4연패 탈출 위해 Unicaja 상대...Unicaj…\" — 懂球帝 등 47건이 함께 보도됐어요.",
    "related_naver": [
     "스포츠 무료중계",
     "해외축구 무료 중계",
@@ -665,77 +691,16 @@
    "pub_at": "2026-12-28T02:00:00+09:00"
   },
   {
-   "rank": 8,
-   "keyword": "แมนยู พบ ฟอเรสต์",
-   "prev_rank": 7,
-   "rank_change": "▼1",
-   "traffic": "200+",
-   "heat_score": 51,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"LIVE : ดูบอลสด แมนยู พบ ฟอเรสต์ พรีเมียร์ลี…\" — SIAMSPORT 등 12건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "LIVE",
-     "from": "news"
-    },
-    {
-     "label": "แมนยู พบ ฟอเรสต์ รายชื่อผู้เล่น",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "LIVE : ดูบอลสด แมนยู พบ ฟอเรสต์ พรีเมียร์ลีก 27 ธ.ค. 69 ช่องทางถ่ายทอดสด",
-     "source": "SIAMSPORT",
-     "published_at": "2026-12-27T21:31:00+09:00",
-     "url": "https://www.siamsport.co.th/football-international/premierleague/113781/",
-     "provider": "bing_news"
-    },
-    {
-     "title": "\"ดูบอลสด\" แมนยู vs ฟอเรสต์ MONOMAX ถ่ายทอดสด แมนยูไนเต็ด พบ ฟอเรสต์",
-     "source": "ทีนิวส์",
-     "published_at": "2026-12-27T16:39:00+09:00",
-     "url": "https://www.tnews.co.th/sport/european-football/666506",
-     "provider": "bing_news"
-    },
-    {
-     "title": "ชี้ 4 ตัวเต็งบอลน่าเชียร์ 27 ธ.ค. 69 : ทีเด็ดบอลวันนี้ โคเวนทรี, ฟอเร ...",
-     "source": "th.headtopics.com",
-     "published_at": "2026-12-27T11:13:00+09:00",
-     "url": "https://th.headtopics.com/news/359436373657325142004-91062369",
-     "provider": "bing_news"
-    },
-    {
-     "title": "ผลบอลพรีเมียร์ลีก แมนยู เชือด น็อตติงแฮม ฟอเรสต์ 2-0 หนีพ้นโซนตก ...",
-     "source": "Sporting News",
-     "published_at": "2026-12-27T10:30:00+09:00",
-     "url": "https://www.sportingnews.com/th/football/news/live-watch-man-united-vs-nottingham-forest-premier-league-2026-27/4612799639aba5426e77f0a3",
-     "provider": "bing_news"
-    },
-    {
-     "title": "ดูบอลสด แมนยู พบ น็อตติ้งแฮม ฟอเรสต์ ฟุตบอลพรีเมียร์ลีก อังกฤษ ...",
-     "source": "Sanook.com",
-     "published_at": "2026-12-27T10:30:00+09:00",
-     "url": "https://www.sanook.com/sport/1674897/",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-28T01:50:00+09:00"
-  },
-  {
    "rank": 9,
    "keyword": "알나스르",
-   "prev_rank": 8,
-   "rank_change": "▼1",
+   "prev_rank": 9,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 56,
-   "news_count": 82,
+   "news_count": 83,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"알 나스르, 알 와슬전 외국인 2명만 출전…Cristiano Ronaldo·S…\" — 懂球帝 등 82건이 함께 보도됐어요.",
+   "summary": "\"알 나스르, 알 와슬전 외국인 2명만 출전…Cristiano Ronaldo·S…\" — 懂球帝 등 83건이 함께 보도됐어요.",
    "related_naver": [
     "알 나스르 FC",
     "알나스르 경기일정",
@@ -822,14 +787,14 @@
   {
    "rank": 10,
    "keyword": "굴",
-   "prev_rank": 9,
-   "rank_change": "▼1",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 57,
-   "news_count": 83,
+   "news_count": 84,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"저빌 땅굴 유리 관찰창 옆에 어두운 둥지 남겨야\" — 비건뉴스 등 83건이 함께 보도됐어요.",
+   "summary": "\"저빌 땅굴 유리 관찰창 옆에 어두운 둥지 남겨야\" — 비건뉴스 등 84건이 함께 보도됐어요.",
    "related_naver": [
     "굴 바이러스",
     "굴 세척법",
@@ -920,12 +885,12 @@
    "keyword": "알나스르",
    "heat_score": 100,
    "peak_heat": 80,
-   "appearances": 16,
+   "appearances": 17,
    "best_rank": 1,
-   "total_heat": 1100.0,
-   "news_count": 82,
+   "total_heat": 1156.0,
+   "news_count": 83,
    "traffic": "100+",
-   "summary": "\"알 나스르, 알 와슬전 외국인 2명만 출전…Cristiano Ronaldo·S…\" — 懂球帝 등 82건이 함께 보도됐어요.",
+   "summary": "\"알 나스르, 알 와슬전 외국인 2명만 출전…Cristiano Ronaldo·S…\" — 懂球帝 등 83건이 함께 보도됐어요.",
    "related_naver": [
     "알 나스르 FC",
     "알나스르 경기일정",
@@ -937,13 +902,38 @@
     "우승"
    ],
    "first_seen": "2026-12-28T02:25:42+09:00",
-   "last_seen": "2026-12-28T05:55:24+09:00",
+   "last_seen": "2026-12-28T06:10:35+09:00",
    "in_realtime": true
   },
   {
    "rank": 2,
+   "keyword": "굴",
+   "heat_score": 94,
+   "peak_heat": 74,
+   "appearances": 17,
+   "best_rank": 3,
+   "total_heat": 1092.0,
+   "news_count": 84,
+   "traffic": "200+",
+   "summary": "\"저빌 땅굴 유리 관찰창 옆에 어두운 둥지 남겨야\" — 비건뉴스 등 84건이 함께 보도됐어요.",
+   "related_naver": [
+    "굴 바이러스",
+    "굴 세척법",
+    "굴 요리"
+   ],
+   "related_topics": [
+    "할인",
+    "소비",
+    "제철"
+   ],
+   "first_seen": "2026-12-28T02:25:42+09:00",
+   "last_seen": "2026-12-28T06:10:35+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 3,
    "keyword": "맨유 대 노팅엄 포레스트",
-   "heat_score": 98,
+   "heat_score": 94,
    "peak_heat": 97,
    "appearances": 13,
    "best_rank": 2,
@@ -958,34 +948,34 @@
    "in_realtime": false
   },
   {
-   "rank": 3,
-   "keyword": "굴",
-   "heat_score": 94,
-   "peak_heat": 74,
-   "appearances": 16,
-   "best_rank": 3,
-   "total_heat": 1035.0,
-   "news_count": 83,
-   "traffic": "200+",
-   "summary": "\"저빌 땅굴 유리 관찰창 옆에 어두운 둥지 남겨야\" — 비건뉴스 등 83건이 함께 보도됐어요.",
+   "rank": 4,
+   "keyword": "무료중계",
+   "heat_score": 76,
+   "peak_heat": 75,
+   "appearances": 13,
+   "best_rank": 1,
+   "total_heat": 882.0,
+   "news_count": 47,
+   "traffic": "100+",
+   "summary": "\"Leyma Coruña, 4연패 탈출 위해 Unicaja 상대...Unicaj…\" — 懂球帝 등 47건이 함께 보도됐어요.",
    "related_naver": [
-    "굴 바이러스",
-    "굴 세척법",
-    "굴 요리"
+    "스포츠 무료중계",
+    "해외축구 무료 중계",
+    "킹콩tv 무료중계"
    ],
    "related_topics": [
-    "할인",
-    "소비",
-    "제철"
+    "실시간",
+    "생중계",
+    "Football"
    ],
-   "first_seen": "2026-12-28T02:25:42+09:00",
-   "last_seen": "2026-12-28T05:55:24+09:00",
+   "first_seen": "2026-12-28T03:10:34+09:00",
+   "last_seen": "2026-12-28T06:10:35+09:00",
    "in_realtime": true
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "man utd vs nottm forest",
-   "heat_score": 78,
+   "heat_score": 74,
    "peak_heat": 79,
    "appearances": 13,
    "best_rank": 1,
@@ -1000,29 +990,26 @@
    "in_realtime": false
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "แมนยู พบ ฟอเรสต์",
-   "heat_score": 78,
+   "heat_score": 74,
    "peak_heat": 67,
    "appearances": 14,
    "best_rank": 1,
    "total_heat": 857.0,
    "news_count": 12,
    "traffic": "200+",
-   "summary": "\"LIVE : ดูบอลสด แมนยู พบ ฟอเรสต์ พรีเมียร์ลี…\" — SIAMSPORT 등 12건이 함께 보도됐어요.",
+   "summary": "",
    "related_naver": [],
-   "related_topics": [
-    "LIVE",
-    "แมนยู พบ ฟอเรสต์ รายชื่อผู้เล่น"
-   ],
+   "related_topics": [],
    "first_seen": "2026-12-28T02:55:24+09:00",
    "last_seen": "2026-12-28T05:55:24+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "제니",
-   "heat_score": 77,
+   "heat_score": 73,
    "peak_heat": 92,
    "appearances": 11,
    "best_rank": 1,
@@ -1037,9 +1024,9 @@
    "in_realtime": false
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "알나스르 대 알와슬",
-   "heat_score": 77,
+   "heat_score": 73,
    "peak_heat": 82,
    "appearances": 14,
    "best_rank": 1,
@@ -1054,34 +1041,9 @@
    "in_realtime": false
   },
   {
-   "rank": 8,
-   "keyword": "무료중계",
-   "heat_score": 75,
-   "peak_heat": 75,
-   "appearances": 12,
-   "best_rank": 1,
-   "total_heat": 826.0,
-   "news_count": 51,
-   "traffic": "100+",
-   "summary": "\"Leyma Coruña, 4연패 탈출 위해 Unicaja 상대...Unicaj…\" — 懂球帝 등 51건이 함께 보도됐어요.",
-   "related_naver": [
-    "스포츠 무료중계",
-    "해외축구 무료 중계",
-    "킹콩tv 무료중계"
-   ],
-   "related_topics": [
-    "실시간",
-    "생중계",
-    "Football"
-   ],
-   "first_seen": "2026-12-28T03:10:34+09:00",
-   "last_seen": "2026-12-28T05:55:24+09:00",
-   "in_realtime": true
-  },
-  {
    "rank": 9,
    "keyword": "원더독스",
-   "heat_score": 73,
+   "heat_score": 69,
    "peak_heat": 87,
    "appearances": 11,
    "best_rank": 1,
@@ -1098,14 +1060,14 @@
   {
    "rank": 10,
    "keyword": "맨유",
-   "heat_score": 64,
+   "heat_score": 67,
    "peak_heat": 91,
-   "appearances": 8,
+   "appearances": 9,
    "best_rank": 1,
-   "total_heat": 700.0,
+   "total_heat": 778.0,
    "news_count": 100,
    "traffic": "2000+",
-   "summary": "\"‘리그 최하위’ 맨유…강등 땐 아디다스 후원 계약 해지 가능\" — 재경일보 등 100건이 함께 보도됐어요.",
+   "summary": "\"맨체스터 유나이티드행 거부하더니…손흥민보다 어린 1993년생 감독, 프리미어리…\" — 포포투 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "맨유 경기일정",
     "맨유 강등",
@@ -1117,7 +1079,7 @@
     "꼴찌"
    ],
    "first_seen": "2026-12-28T04:10:23+09:00",
-   "last_seen": "2026-12-28T05:55:24+09:00",
+   "last_seen": "2026-12-28T06:10:35+09:00",
    "in_realtime": true
   }
  ],
@@ -1127,5 +1089,5 @@
   "news_count": 3,
   "at": "2026-12-27T23:55:23+09:00"
  },
- "daily_runs": 25
+ "daily_runs": 26
 }
