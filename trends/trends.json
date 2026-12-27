@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-27",
- "updated_at": "2026-12-27T11:55:27+09:00",
- "updated_at_unix": 1798340127,
+ "updated_at": "2026-12-27T12:10:24+09:00",
+ "updated_at_unix": 1798341024,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,39 +14,218 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 9,
+   "ok": 10,
    "total": 10
   },
   "google_suggest": {
-   "ok": 9,
+   "ok": 10,
    "total": 10
   },
   "google_news_rss": {
-   "ok": 9,
-   "total": 542,
+   "ok": 10,
+   "total": 650,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 1,
-   "total": 10,
-   "http": 200
+   "ok": 0,
+   "total": 0,
+   "http": null
   },
   "news_provider_last": "google_news",
-  "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-27T11:55:27+09:00"
+  "news_provider": "Google News",
+  "fetched_at": "2026-12-27T12:10:24+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "화재",
+   "keyword": "직원",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "200+",
-   "heat_score": 91,
+   "traffic": "100+",
+   "heat_score": 87,
    "news_count": 100,
-   "news_new_1h": 3,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"천안 두정동 아파트 지하주차장서 차량 화재… 4,100만 피해\" — 백제뉴스 등 100건이 함께 보도됐어요.",
+   "summary": "\"[아통포토] 강성휘 목포시장, 제설작업에 직원들과 구슬땀\" — 아시아뉴스통신 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "직원 영어로",
+    "한국은행 직원수",
+    "코트라 직원수",
+    "선관위 직원",
+    "공무직원 갤러리",
+    "성심당 직원수",
+    "직원기둥",
+    "대학교직원신문"
+   ],
+   "related_topics": [
+    {
+     "label": "AI",
+     "from": "news"
+    },
+    {
+     "label": "직원이",
+     "from": "news"
+    },
+    {
+     "label": "직원들",
+     "from": "news"
+    },
+    {
+     "label": "한은",
+     "from": "news"
+    },
+    {
+     "label": "직원 영어로",
+     "from": "suggest"
+    },
+    {
+     "label": "직원뿔",
+     "from": "suggest"
+    },
+    {
+     "label": "직원 일본어로",
+     "from": "suggest"
+    },
+    {
+     "label": "직원기둥",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "[아통포토] 강성휘 목포시장, 제설작업에 직원들과 구슬땀",
+     "source": "아시아뉴스통신",
+     "published_at": "2026-12-27T11:56:43+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxT2NvZzcyX2toMHJZYmtuS2s5ZmV5ODltUTludzJsdmlJQkwzUC1fdFJfa3doNlA3YUlRUEctaV9fNXJCVjVkSEdubmtVOXBvZDY2cXcwZFVCUjhj?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "한은, 본점 지방 이전 '총괄 대응 TF' 가동…국회 입법 대응 집중",
+     "source": "전자신문",
+     "published_at": "2026-12-27T11:11:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2dkZ6SGFVUmJfazhHSDNSNDF4cEI4QUxNTGVhT1V1Mm1NVGphc0d4ckM0MGpoMmZZeUQ0b3FMVDRMX1RreDlzWUhybVQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김지훈 LG헬로비전 대표 \"현장에 권한을, 구성원에게 AI를”",
+     "source": "지디넷코리아",
+     "published_at": "2026-12-27T11:00:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03bm9Kb3ZIeGVmQmYtdU9yUXVoYjZUSE5IeHZKWE5mMlNSRWJ4TlJEVlhrcGFNQWw1X3ZGUF9DZXJMbVU5b2dnUXg3OEdsNExac1JWSnZR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "한컴, AI 직원 12명이 부른 캐럴 100만뷰 돌파…'노마디안' 글로벌 공략 속도",
+     "source": "이코노미트리뷴",
+     "published_at": "2026-12-27T10:59:17+09:00",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5rSHpnWklaczdGaWthN2J4WFlsbGJFZHdkWWRvMXpLN0RzUHlmbkhJeC1PZFFOZWNlSC0yd3F6dnVLemNhV0EzenliVDNfeGxicVFhQ1JzM3FXajREN1RYRGVUeno5WlZaNm1vd2J0MGxZaHVDdmtr?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "인천제물포경찰서, 노후 청사 탈바꿈…근무·민원 환경 개선",
+     "source": "기호일보",
+     "published_at": "2026-12-27T10:43:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xVzctRHpmY2ZJQWdDY1hyeWQ1NzBJdE5WZ3I1cHpIN0tTNTZFSGRGeUlFQW93cmV6VlZjc1RjMlhFZWpUTVJTbmJ4US1vQnZwLVhtUzN3WkdnaDk4TmxEbmhNX05LVmpyaFNQS0JxZw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-27T11:00:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "부산 도시철도 2호선",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 70,
+   "news_count": 11,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"양산선 개통 맞춰 부산도시철도 노선도 9800여 개 교체\" — 중도일보 등 11건이 함께 보도됐어요.",
+   "related_naver": [
+    "부산 도시철도 2호선 노선도",
+    "부산 도시철도 2호선 전동차",
+    "부산 도시철도 2호선 나무위키"
+   ],
+   "related_topics": [
+    {
+     "label": "개통",
+     "from": "news"
+    },
+    {
+     "label": "31일",
+     "from": "news"
+    },
+    {
+     "label": "양산",
+     "from": "news"
+    },
+    {
+     "label": "양산선",
+     "from": "news"
+    },
+    {
+     "label": "부산 도시철도 2호선 노선도",
+     "from": "suggest"
+    },
+    {
+     "label": "부산 도시철도 2호선 중간역 신설",
+     "from": "suggest"
+    },
+    {
+     "label": "부산 도시철도 2호선 연장",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "양산선 개통 맞춰 부산도시철도 노선도 9800여 개 교체",
+     "source": "중도일보",
+     "published_at": "2026-12-24T23:22:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Ld1BnRVEtRF83a0hraV9TbFBEcU9jVVp5Y1RoQ0VKUmd2ejJKbVJwTUZzbzUyM3dVREJ5OWRUZjRUYmp5bVo3ZHp0ejI2dkVIN3ZoUXNvYm94RTFrenlRQUlBWQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "부산교통공사, 부산 노포~양산 북정선 31일 개통… 2호선도 연장",
+     "source": "메트로신문",
+     "published_at": "2026-12-24T15:04:35+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BQ1JheHg1RWJXOEU2VGs3WEEzd0hlczBLVjJxUmlBYkNUblVEWm85d1NEa0UzZDgxSmhRY0diZXV0SWp3aVFpUHMtYmNqYUpJdmFCM1puUHhzaDhNYUtEVA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"부산 노포서 양산 북정까지 25분.\" 김태호 부산교통공사 사장, 개통",
+     "source": "한스경제",
+     "published_at": "2026-12-24T15:01:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XU3hZVUpVeXZEV1FTTzBkYXU1TlVYU1FkSElSUUItSUJwSERodjlaVFR3WnJrcnpxTV9HSkhVM1VyWjdZcHUyRWxtMXVqODc5X0RLWDliM19YbzhHMkZ6cDdqcjB5U1JWdWlF?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "부산·양산 잇는 양산선 12월31일 개통…2호선 양산중앙역까지 연장",
+     "source": "환경일보",
+     "published_at": "2026-12-24T11:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41Q2xPX1BfRm1OMDJ3Vm9jMGlRQVNpbW4xN29MM01jSVV4Vk5lVW1fS1FOOTNENnVyZ1NnV1VrZjl0S2ZrS211eXM4aV92T1EwcmRDRUU3LVNPN2tvMHZxLTFXUFo4S3ZY?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "부산교통공사, 부산·양산 도시철도 연결…양산선 31일 운행 시작",
+     "source": "서울경제TV",
+     "published_at": "2026-12-24T10:54:27+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52N05ZNk5EbEhRY0lWN0NvRy1OM0JCN2xzRndlY09lb01ReFJTdl9rZ3BhYWxrejdCQlJWbDM2SjVPWDJ5Y3lKNWlNN3NEWVFjeUhzcHJwOGRKSlRBTmFkZTR2ZHo?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-27T10:50:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "화재",
+   "prev_rank": 1,
+   "rank_change": "▼2",
+   "traffic": "200+",
+   "heat_score": 85,
+   "news_count": 100,
+   "news_new_1h": 4,
+   "news_provider": "Google News",
+   "summary": "\"화재·추락·충돌 막는다…관악구, 재활용선별장 안전설비 확충\" — 아시아경제 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "화재 실시간",
     "삼성화재",
@@ -71,16 +250,8 @@
      "from": "news"
     },
     {
-     "label": "참변",
+     "label": "주택",
      "from": "news"
-    },
-    {
-     "label": "화재 3 남매",
-     "from": "suggest"
-    },
-    {
-     "label": "화재 사고",
-     "from": "suggest"
     },
     {
      "label": "화재보험",
@@ -89,9 +260,31 @@
     {
      "label": "화재경보기",
      "from": "suggest"
+    },
+    {
+     "label": "화재 실시간",
+     "from": "suggest"
+    },
+    {
+     "label": "화재감지기",
+     "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "화재·추락·충돌 막는다…관악구, 재활용선별장 안전설비 확충",
+     "source": "아시아경제",
+     "published_at": "2026-12-27T12:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uNENzSzB4bXoxZTVDWU5RR0l3NlQyc3pqblNQQjgyUDF6bl8tbnhsU0lxRkFjcDk2RjhDY1VHZG1QaTNUQXpxSU9BNVVJdmNpQnNSdnB2TnlyajNiYjhGdA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "성탄절 비극, 주택 화재 안전망을 묻다",
+     "source": "https://www.seoulilbo.co.kr/",
+     "published_at": "2026-12-27T11:58:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10anhvM3lhNldQVE1HYTZjZ180U3NDZ3pPVHpjc0pRTVllRTFCVWpva1BjZUJ4ZzdmR1RvcDd0cVI1U2tqTUFrLW50VlNpanV2NnFxOEllb1NQSENpM0EyWnNibjNQMWFNRnNqVnZn?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "천안 두정동 아파트 지하주차장서 차량 화재… 4,100만 피해",
      "source": "백제뉴스",
@@ -112,35 +305,21 @@
      "published_at": "2026-12-27T11:04:06+09:00",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYTFU5bG45cnpSb2pNVjdMczV3Nm4taUJmUy03TkFKVzYzcTJWSWhsT3NOTzN4eTFxU1dFWW9VVV9MdVczbWpTN0Y1c3VfbVNfYU1YQ0RuSHh2cnhfcUdhZDIxVU1POGhhWHVZ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "장흥군, 성탄절 화재로 삼남매 잃은 부모 생계·주거 지원",
-     "source": "MBC 뉴스",
-     "published_at": "2026-12-27T10:39:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80M0ZYV0p3b2htdFlOVjVvVkJva1RkNjZ2RjU3Xy1ENWlmZlE4aVl3Mm5EbHI1Q09qT1J3ZXFrT1daWm5vNnprNmRzdGcyTGhBZTJJZFFvUUktMExRMWtYZjFiY01LWFNLX19xc0EwWjJ1c0pZMWV2S9IBeEFVX3lxTE9WVE9uMFdCV0J3QWlLNUx4MWR4MFc0aVdQVHNwUmhkYXF4VERtV09ScFFJTzFTT2F1UFlQSWtCaGRfVzY4aUE1RmhMZnB2V0JWN0s0dlpsdEU2MmNMb1VnbXJqdlN0T1ZKVUZ2VC1aWEpCOE5VNjVRXw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "민형배 시장, 27개 시군구에 화재예방·한파대응 긴급서한 전달",
-     "source": "우리일보",
-     "published_at": "2026-12-27T10:37:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5vM1FVaEl5SjR3akRpUTRqZGlmRDdXSTFqem9nVkJNVWJnbHQwZ2tYZ3oySEFVanBmOXlOWDRFSXdBZktMeW13R0QzLVg5VkZma1pnemtZNGpBRnVsM09id1FQRQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T10:50:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 4,
    "keyword": "배윤정",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "▼2",
    "traffic": "500+",
-   "heat_score": 86,
-   "news_count": 31,
-   "news_new_1h": 1,
+   "heat_score": 80,
+   "news_count": 32,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"배윤정 안면 거상 후 근황 브아걸 안무 연습서 공개\" — 재경일보 등 31건이 함께 보도됐어요.",
+   "summary": "\"배윤정 안면 거상 후 근황 브아걸 안무 연습서 공개\" — 재경일보 등 32건이 함께 보도됐어요.",
    "related_naver": [
     "배윤정 거상",
     "배윤정 나무위키",
@@ -163,23 +342,23 @@
      "from": "news"
     },
     {
-     "label": "46세",
+     "label": "20대",
      "from": "news"
-    },
-    {
-     "label": "배윤정 거상",
-     "from": "suggest"
-    },
-    {
-     "label": "배윤정 안면 거상",
-     "from": "suggest"
     },
     {
      "label": "배윤정 이혼",
      "from": "suggest"
     },
     {
+     "label": "배윤정 거상",
+     "from": "suggest"
+    },
+    {
      "label": "배윤정 남편",
+     "from": "suggest"
+    },
+    {
+     "label": "배윤정 나이",
      "from": "suggest"
     }
    ],
@@ -189,6 +368,13 @@
      "source": "재경일보",
      "published_at": "2026-12-27T11:50:28+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDZFVfSTNPWlM0V1pxektKLUhrSnVRQXpfSlFwNC1iQjJOM3BGLTNYVWJTS1ZfeEJpX0txQW1ERGpnamc5OGFXdG53QQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "배윤정 근황 공개 “얼굴 거상 수술 받았다”",
+     "source": "재경일보",
+     "published_at": "2026-12-27T11:48:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BalpUb09lUDd0WVRwUGh5c0syVlJLQmZuTjg5QjFMdGlqNkxfTGt1TlJnQTZPZXRKWDROUGZ4U0tpU2RaQnZsbFB5OA?oc=5",
      "provider": "google_news"
     },
     {
@@ -211,118 +397,17 @@
      "published_at": "2026-12-26T14:16:10+09:00",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKYVBFNnZ6MFJFbmJ5THgwZWgwSTFIbnFIVEpUaXp5Y2JwMXJCYi1fV3pzcWN5Y1lsUVFDS1VjZ3Fhd2hlTVdIbERsblRmU1dHZHo4T2xSdXhheXNoQmZlaXFpODRxbFdEYmNBX3VpM2Z2Ujg?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "가인 \"배윤정, '프듀' 보며 가식 심하다 생각\"…지금은 \"이빨 빠진 호랑이\"",
-     "source": "스포츠조선",
-     "published_at": "2026-12-26T11:05:20+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWjgwNThTajBtS2lJS3oxMlgwZ1BTUmEzNjk3T2VyQTVfRkFzci0zbC1Oc0h1V3N5SXZBb3RHWHdFNVdOcVVGN2h1aTU0Y0V2T1lnQzZXZlBnLTJKdU00a3lMWEx6RkNQaG5Kd3ZsMVNjQ1V1RUVVRXIwWDFETzJYSnE2ajA?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T10:30:00+09:00"
   },
   {
-   "rank": 3,
-   "keyword": "김어준",
-   "prev_rank": 2,
-   "rank_change": "▼1",
-   "traffic": "500+",
-   "heat_score": 88,
-   "news_count": 77,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"김어준 그 극좌언론인 몰락의 시그널!! : 양영태박사 TV\" — 인터넷타임즈 등 77건이 함께 보도됐어요.",
-   "related_naver": [
-    "김어준 나무위키",
-    "김어준 이순채",
-    "김어준 프로필",
-    "김어준 뉴스공장",
-    "김어준 마운자로",
-    "김어준 쇼핑몰",
-    "김어준 학력",
-    "김어준 땅"
-   ],
-   "related_topics": [
-    {
-     "label": "대학생들",
-     "from": "news"
-    },
-    {
-     "label": "탄핵",
-     "from": "news"
-    },
-    {
-     "label": "핵심",
-     "from": "news"
-    },
-    {
-     "label": "대학생",
-     "from": "news"
-    },
-    {
-     "label": "김어준 이삭토스트",
-     "from": "suggest"
-    },
-    {
-     "label": "김어준 학력",
-     "from": "suggest"
-    },
-    {
-     "label": "김어준 이순채",
-     "from": "suggest"
-    },
-    {
-     "label": "김어준 차돌박이",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "김어준 그 극좌언론인 몰락의 시그널!! : 양영태박사 TV",
-     "source": "인터넷타임즈",
-     "published_at": "2026-12-27T02:25:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xd01QMi1idWFOaE9NbEVydm9Cc1hGVW9wR3IyTVAtNXZRUlVweHFSNnNSbHBmWk9zTFVmZTZPeGdSR3J0b3FaU19IeGdTMmJZNDN4anRCTUJ0eFA0UjlhWE1uaGo3bU1XZF9idw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "공희준 “김어준 일행, ‘대통령 보호’ 해준다며 거래 시도 가능성···‘젊은 민심’ 못 잡고 ‘늙은 당심’ 기대는 것”",
-     "source": "주간경향",
-     "published_at": "2026-12-26T22:31:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13Nm5RODU2WllqY21BR2xzMDljVTBZU2ZqbTNMbHdjUTVOdkFEaDVHUERNSXJraW54dFBUWnRMcVVPX0RmaFZCR29xN3cya1lzaUdOT1NsaUc1UjYzVFE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“김어준, 학생들 조종하는 배후세력있다는 빌드업” 박원석의 말",
-     "source": "문화일보",
-     "published_at": "2026-12-26T20:54:30+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UaWI4NG1Ec1hXdldMYWttTzVneUp6MHBhLThPeVMzcUJMRlhXYS1jS2k5OE84enYxc0xkdlBhQzdmMWp3QWRCR2U0X1dOTDJO?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "감히 이개호·김어준 따위가?",
-     "source": "한국NGO신문",
-     "published_at": "2026-12-26T18:21:09+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFTUpBWUtqU3c1WVBBUm13UmloUHNteHJCVUJQQ2J3TDV0T201c1kyS1VFdXVlRERQa291NWVpRnhrSHRvVGk1Q1VPaC1wSHo4OEc2MEsyTHA1aTRWRWlqYUhxX2xKMTFh?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[기고] 김어준·김민웅 씨에게 묻는다,대학생들의 양심과 소신을 누가 재단하는가",
-     "source": "경인신문",
-     "published_at": "2026-12-26T17:47:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9henE5TFA0eURHWDdUSGxmb1NzM2E4cGdXcGpZU2ExVnJfTEJtSGNqWHNsWEs0d0tkVDk3V2dTS2llMUNXTVg2Qk4xWkJmODdleGxQaWV5TGJwVVFfMlZnTVB6Um5GXzg?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-27T10:30:00+09:00"
-  },
-  {
-   "rank": 4,
+   "rank": 5,
    "keyword": "로버트 다우니 주니어",
-   "prev_rank": 3,
+   "prev_rank": 4,
    "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 75,
+   "heat_score": 72,
    "news_count": 37,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -355,10 +440,6 @@
      "from": "news"
     },
     {
-     "label": "로버트 다우니 주니어 출연료",
-     "from": "suggest"
-    },
-    {
      "label": "로버트 다우니 주니어 영화",
      "from": "suggest"
     },
@@ -368,6 +449,10 @@
     },
     {
      "label": "로버트 다우니 주니어 마약",
+     "from": "suggest"
+    },
+    {
+     "label": "로버트 다우니 주니어 근황",
      "from": "suggest"
     }
    ],
@@ -411,12 +496,106 @@
    "pub_at": "2026-12-27T10:30:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
+   "keyword": "김어준",
+   "prev_rank": 3,
+   "rank_change": "▼3",
+   "traffic": "500+",
+   "heat_score": 79,
+   "news_count": 77,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"김어준 그 극좌언론인 몰락의 시그널!! : 양영태박사 TV\" — 인터넷타임즈 등 77건이 함께 보도됐어요.",
+   "related_naver": [
+    "김어준 나무위키",
+    "김어준 이순채",
+    "김어준 프로필",
+    "김어준 뉴스공장",
+    "김어준 마운자로",
+    "김어준 쇼핑몰",
+    "김어준 학력",
+    "김어준 땅"
+   ],
+   "related_topics": [
+    {
+     "label": "대학생들",
+     "from": "news"
+    },
+    {
+     "label": "탄핵",
+     "from": "news"
+    },
+    {
+     "label": "핵심",
+     "from": "news"
+    },
+    {
+     "label": "대학생",
+     "from": "news"
+    },
+    {
+     "label": "김어준의 뉴스공장",
+     "from": "suggest"
+    },
+    {
+     "label": "김어준의 겸손은 힘들다 뉴스공장",
+     "from": "suggest"
+    },
+    {
+     "label": "김어준 부인",
+     "from": "suggest"
+    },
+    {
+     "label": "김어준 이혼",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "김어준 그 극좌언론인 몰락의 시그널!! : 양영태박사 TV",
+     "source": "인터넷타임즈",
+     "published_at": "2026-12-27T02:25:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xd01QMi1idWFOaE9NbEVydm9Cc1hGVW9wR3IyTVAtNXZRUlVweHFSNnNSbHBmWk9zTFVmZTZPeGdSR3J0b3FaU19IeGdTMmJZNDN4anRCTUJ0eFA0UjlhWE1uaGo3bU1XZF9idw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "공희준 “김어준 일행, ‘대통령 보호’ 해준다며 거래 시도 가능성···‘젊은 민심’ 못 잡고 ‘늙은 당심’ 기대는 것”",
+     "source": "주간경향",
+     "published_at": "2026-12-26T22:31:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13Nm5RODU2WllqY21BR2xzMDljVTBZU2ZqbTNMbHdjUTVOdkFEaDVHUERNSXJraW54dFBUWnRMcVVPX0RmaFZCR29xN3cya1lzaUdOT1NsaUc1UjYzVFE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“김어준, 학생들 조종하는 배후세력있다는 빌드업” 박원석의 말",
+     "source": "문화일보",
+     "published_at": "2026-12-26T20:54:30+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UaWI4NG1Ec1hXdldMYWttTzVneUp6MHBhLThPeVMzcUJMRlhXYS1jS2k5OE84enYxc0xkdlBhQzdmMWp3QWRCR2U0X1dOTDJO?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "감히 이개호·김어준 따위가?",
+     "source": "한국NGO신문",
+     "published_at": "2026-12-26T18:21:09+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFTUpBWUtqU3c1WVBBUm13UmloUHNteHJCVUJQQ2J3TDV0T201c1kyS1VFdXVlRERQa291NWVpRnhrSHRvVGk1Q1VPaC1wSHo4OEc2MEsyTHA1aTRWRWlqYUhxX2xKMTFh?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[기고] 김어준·김민웅 씨에게 묻는다,대학생들의 양심과 소신을 누가 재단하는가",
+     "source": "경인신문",
+     "published_at": "2026-12-26T17:47:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9henE5TFA0eURHWDdUSGxmb1NzM2E4cGdXcGpZU2ExVnJfTEJtSGNqWHNsWEs0d0tkVDk3V2dTS2llMUNXTVg2Qk4xWkJmODdleGxQaWV5TGJwVVFfMlZnTVB6Um5GXzg?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-27T10:30:00+09:00"
+  },
+  {
+   "rank": 7,
    "keyword": "네이버클라우드",
    "prev_rank": 5,
-   "rank_change": "-",
+   "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 77,
+   "heat_score": 71,
    "news_count": 75,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -449,11 +628,11 @@
      "from": "news"
     },
     {
-     "label": "네이버클라우드플랫폼",
+     "label": "네이버클라우드 채용",
      "from": "suggest"
     },
     {
-     "label": "네이버클라우드 채용",
+     "label": "네이버클라우드플랫폼",
      "from": "suggest"
     },
     {
@@ -461,7 +640,7 @@
      "from": "suggest"
     },
     {
-     "label": "네이버클라우드 가격",
+     "label": "네이버클라우드 인턴",
      "from": "suggest"
     }
    ],
@@ -505,16 +684,16 @@
    "pub_at": "2026-12-27T10:20:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 8,
    "keyword": "보일러",
-   "prev_rank": 4,
+   "prev_rank": 6,
    "rank_change": "▼2",
    "traffic": "500+",
-   "heat_score": 78,
-   "news_count": 64,
-   "news_new_1h": 1,
+   "heat_score": 72,
+   "news_count": 65,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"삼성은 보일러, LG는 건물관리···가전의 경계가 사라진다\" — 서울파이낸스 등 64건이 함께 보도됐어요.",
+   "summary": "\"삼성전자, 에어컨·보일러 합쳤다… 고효율 히트펌프 ‘EHS 올인원’ 국내 출사표\" — 데일리톱텐 등 65건이 함께 보도됐어요.",
    "related_naver": [
     "도시가스보일러",
     "보일러종류",
@@ -554,11 +733,18 @@
      "from": "suggest"
     },
     {
-     "label": "보일러 교체 지원금",
+     "label": "보일러 온수 안나올때",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "삼성전자, 에어컨·보일러 합쳤다… 고효율 히트펌프 ‘EHS 올인원’ 국내 출사표",
+     "source": "데일리톱텐",
+     "published_at": "2026-12-27T11:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00aTQxT1N0N2ZQZmpvQ042MjZlaFJ1aTZNNVZZLXVuSkVqdXoyLVVfTG9QTXQ3LW1qSEdoZVY0ZTdaS0lfbFZBNjBiSmFfYU5TamV2U25kN19zZzkxRjlwWUtieUdMREk?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "삼성은 보일러, LG는 건물관리···가전의 경계가 사라진다",
      "source": "서울파이낸스",
@@ -586,28 +772,21 @@
      "published_at": "2026-12-27T10:17:57+09:00",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MS2prY3k0RUdJOVlCM1E0ZHp2WDRhM1pEMkUwZk9wanZLSHJNVWE1cE9nbWk0YWVrdFNxZ0gwNWFFTWhzWlB3RVZrVFZLZXZEcUduaWNhUzIyRnRWWUpweDk2czEyYXhC?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "삼성전자, 에어컨·보일러 하나로…가정용 히트펌프 시장 공략",
-     "source": "글로벌이코노믹",
-     "published_at": "2026-12-27T10:16:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTlU2ZWtlbzd2SWJEOXVFeXBObDM3YjI4TzdFMmtURm1pd0JYVUVOLU1oWDJTMkl0N2R4QTYyNmpaZlhWYzlfZG1uNUtnbDZ1c19FSl9WaXFVVkxBSFhfb3lSczRSazNXSWRnVFRsVDNJUjNHaXN3bUJzYzNnUERKUzVZN18?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T10:20:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 9,
    "keyword": "기안84",
-   "prev_rank": 6,
-   "rank_change": "▼1",
+   "prev_rank": 7,
+   "rank_change": "▼2",
    "traffic": "1000+",
-   "heat_score": 79,
-   "news_count": 65,
+   "heat_score": 73,
+   "news_count": 67,
    "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"기안84 기획 유스피어 신곡 발표…가요제 무대 올라\" — 재경일보 등 65건이 함께 보도됐어요.",
+   "summary": "\"기안84 기획 유스피어 신곡 발표…가요제 무대 올라\" — 재경일보 등 67건이 함께 보도됐어요.",
    "related_naver": [
     "기안84 전시회",
     "기안84 나무위키",
@@ -692,12 +871,12 @@
    "pub_at": "2026-12-27T10:10:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 10,
    "keyword": "트와이스",
-   "prev_rank": 7,
-   "rank_change": "▼1",
+   "prev_rank": 8,
+   "rank_change": "▼2",
    "traffic": "100+",
-   "heat_score": 65,
+   "heat_score": 59,
    "news_count": 86,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -784,169 +963,6 @@
     }
    ],
    "pub_at": "2026-12-27T10:10:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "하계 올림픽 탁구 혼합 복식",
-   "prev_rank": 8,
-   "rank_change": "▼1",
-   "traffic": "500+",
-   "heat_score": 58,
-   "news_count": 10,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"탁구 임종훈-신유빈, 종합선수권 혼합복식 4강행…2연패 보인다\" — 파이낸셜뉴스 등 10건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "혼합복식",
-     "from": "news"
-    },
-    {
-     "label": "임종훈",
-     "from": "news"
-    },
-    {
-     "label": "신유빈",
-     "from": "news"
-    },
-    {
-     "label": "2연패",
-     "from": "news"
-    }
-   ],
-   "articles": [
-    {
-     "title": "탁구 임종훈-신유빈, 종합선수권 혼합복식 4강행…2연패 보인다",
-     "source": "파이낸셜뉴스",
-     "published_at": "2026-12-26T22:10:00+09:00",
-     "url": "https://www.fnnews.com/news/202612262102039083",
-     "provider": "bing_news"
-    },
-    {
-     "title": "임종훈·신유빈 혼합복식 2연패 도전, 준결승 진출",
-     "source": "재경일보",
-     "published_at": "2026-12-26T20:35:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1199579",
-     "provider": "bing_news"
-    },
-    {
-     "title": "‘무제한급 펀치는 무게감이 다르네!’ 임동환, 묵직한 펀치로 KO승…무제한급 챔피언 올랐다. [오!쎈 현장]",
-     "source": "미주중앙일보",
-     "published_at": "2026-12-26T15:29:00+09:00",
-     "url": "https://www.koreadaily.com/section/nomalsports",
-     "provider": "bing_news"
-    },
-    {
-     "title": "'세계 1위' 임종훈-신유빈, 탁구 종합선수권 4강 안착…대회 2연패 순항",
-     "source": "뉴스핌",
-     "published_at": "2026-12-26T12:14:00+09:00",
-     "url": "https://www.newspim.com/news/view/20261226000141",
-     "provider": "bing_news"
-    },
-    {
-     "title": "'역시 삐약이다!' 혼합복식 세계 1위 임종훈-신유빈, 4강 안착...종합탁구선수권 2연패 순항!",
-     "source": "OSEN",
-     "published_at": "2026-12-26T10:29:00+09:00",
-     "url": "https://www.osen.co.kr/article/G1112928248",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-27T10:00:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "폭음",
-   "prev_rank": 9,
-   "rank_change": "▼1",
-   "traffic": "100+",
-   "heat_score": 43,
-   "news_count": 7,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"“매일 반주 한 잔 vs 주말에 몰아서 폭음”…의사가 특히 말리는 음주 습관은…\" — 서울경제 등 7건이 함께 보도됐어요.",
-   "related_naver": [
-    "폭음 뜻",
-    "폭음룡",
-    "폭음탄",
-    "폭음열도",
-    "폭음파",
-    "폭음룡 약점",
-    "폭음 기준",
-    "폭음룡 졸업스킬"
-   ],
-   "related_topics": [
-    {
-     "label": "매일",
-     "from": "news"
-    },
-    {
-     "label": "음주",
-     "from": "news"
-    },
-    {
-     "label": "연말",
-     "from": "news"
-    },
-    {
-     "label": "폭음파",
-     "from": "suggest"
-    },
-    {
-     "label": "폭음룡",
-     "from": "suggest"
-    },
-    {
-     "label": "폭음과 충격파를 일으키는 현상으로 옳은 것은",
-     "from": "suggest"
-    },
-    {
-     "label": "폭음폭식p",
-     "from": "suggest"
-    },
-    {
-     "label": "폭음룡 약점",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "“매일 반주 한 잔 vs 주말에 몰아서 폭음”…의사가 특히 말리는 음주 습관은 [헬시타임]",
-     "source": "서울경제",
-     "published_at": "2026-12-26T19:08:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wSTJSS0ItemFsVUFVOUM0WmJvbHNEWnFGUzFGVHNfMHhTeEgyaDVtRnZORnlhMV9nUVU3RVh6SmMzMkxfbHJ3Z2F4cTNRUHBSckHSAVNBVV95cUxOVmJfV0x0Y2ltZk9JMVllREVxYXBiWVhWMU9pUU9aY0w5a2JlcGtfT0VLbHdQVDF0OHJHay1idmQxcGd4RnhpRFU2YndwdGVERG9Cbw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘매일 소량 마셔도 간에 부담…안전한 음주 없어’ 전문가 경고",
-     "source": "세계일보",
-     "published_at": "2026-12-26T10:07:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92MmZsQUhsOGEyRGwzelVxelVieVMycmVyTXFlRmpweWhhdHVGWjQzT0tSbC1oeURQbU9oVVRtTkxVbmJqNFlTdmRWNzNsc3dOeW5tb3dkU0E?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "연말 잦은 술자리 ‘건강 적신호’ … 음주량 줄이는 방법은",
-     "source": "라디오코리아",
-     "published_at": "2026-12-26T09:49:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BT29zRE5CWGROcGhkTDRkUW40VHpvR1ZKZS1fRjNZd1I1M1RJcnN5SXFWNlRtZ19WeHdKU3R3ZUhuSmRzc2d1NmlpVlQzTFJyUlpZX3NwTnRGaWZBZXkzNDA4QTU?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "폭음 속 성탄절 맞은 가자...교황 \"인간답게 행동해야\"",
-     "source": "YTN",
-     "published_at": "2026-12-26T08:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiSTJXTDBkUnJKSkZlRjg2ZnFFZFlYWXFVWXRCNkg5QXQzVUV5aFptVzBzLWNUMk5BcjJuUHJ0emNxbHlFX3RWNm9FQldHRDRKYjFvaDVlRHdBbEVuUWc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "술, '조금씩 자주'vs'가끔 폭음'…어떤 게 더 안 좋을까?",
-     "source": "KBC광주방송",
-     "published_at": "2026-12-26T08:18:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aZHJRNEQyMFFPbEhyNHlJczgxOGlseWx6UDNNVjlQOXp2cUV6Ty1zd0Uzb3NaRnZpU183bGp0NFlrV0xzUk83RVFSNlF6NTJPTC1yNWpjMkpzYXp5TDV5MA?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-27T09:50:00+09:00"
   }
  ],
  "daily": [
@@ -1054,23 +1070,6 @@
   },
   {
    "rank": 7,
-   "keyword": "셀틱 대 머더웰",
-   "heat_score": 58,
-   "peak_heat": 67,
-   "appearances": 17,
-   "best_rank": 2,
-   "total_heat": 965.0,
-   "news_count": 10,
-   "traffic": "500+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-27T00:55:22+09:00",
-   "last_seen": "2026-12-27T04:40:23+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 8,
    "keyword": "웨스트 햄 대 노리치 시티",
    "heat_score": 56,
    "peak_heat": 64,
@@ -1087,7 +1086,7 @@
    "in_realtime": false
   },
   {
-   "rank": 9,
+   "rank": 8,
    "keyword": "임종훈",
    "heat_score": 56,
    "peak_heat": 78,
@@ -1100,6 +1099,23 @@
    "related_naver": [],
    "related_topics": [],
    "first_seen": "2026-12-27T01:25:23+09:00",
+   "last_seen": "2026-12-27T04:40:23+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 9,
+   "keyword": "셀틱 대 머더웰",
+   "heat_score": 54,
+   "peak_heat": 67,
+   "appearances": 16,
+   "best_rank": 2,
+   "total_heat": 904.0,
+   "news_count": 10,
+   "traffic": "500+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-27T01:10:33+09:00",
    "last_seen": "2026-12-27T04:40:23+09:00",
    "in_realtime": false
   },
