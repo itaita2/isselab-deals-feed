@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-27",
- "updated_at": "2026-12-27T13:25:42+09:00",
- "updated_at_unix": 1798345542,
+ "updated_at": "2026-12-27T13:40:21+09:00",
+ "updated_at_unix": 1798346421,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,27 +22,27 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 9,
-   "total": 710,
-   "http": 429
-  },
-  "bing_news_rss": {
-   "ok": 1,
-   "total": 5,
+   "ok": 10,
+   "total": 721,
    "http": 200
   },
-  "news_provider_last": "bing_news",
-  "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-27T13:25:42+09:00"
+  "bing_news_rss": {
+   "ok": 0,
+   "total": 0,
+   "http": null
+  },
+  "news_provider_last": "google_news",
+  "news_provider": "Google News",
+  "fetched_at": "2026-12-27T13:40:21+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "조세",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 87,
+   "heat_score": 84,
    "news_count": 90,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -133,14 +133,14 @@
   {
    "rank": 2,
    "keyword": "음주 운전",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 89,
-   "news_count": 90,
-   "news_new_1h": 2,
+   "heat_score": 86,
+   "news_count": 92,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"대전 이어 이번엔 손녀 태우고 음주 운전…고창서 60대男 역주행 3명 부상\" — 데일리안 등 90건이 함께 보도됐어요.",
+   "summary": "\"어린 아이 태우고…음주운전한 엄마·할아버지\" — 연합뉴스TV 등 92건이 함께 보도됐어요.",
    "related_naver": [
     "음주 운전가능 시간",
     "음주 운전 다음날 연락",
@@ -187,6 +187,13 @@
    ],
    "articles": [
     {
+     "title": "어린 아이 태우고…음주운전한 엄마·할아버지",
+     "source": "연합뉴스TV",
+     "published_at": "2026-12-27T13:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44U2k4WVVQVmh1aDRoRzlXUXFBM0pTTEt0THQ3anQyMnYzQkN2NFdlbzFDSU83cXVvYXRWNE8yMG9zc2x1ZHlSWFl1UTNqaXhseU1vRW50WG1vbUZkamM0UVMyRVl1alU?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "대전 이어 이번엔 손녀 태우고 음주 운전…고창서 60대男 역주행 3명 부상",
      "source": "데일리안",
      "published_at": "2026-12-27T13:20:00+09:00",
@@ -201,24 +208,17 @@
      "provider": "google_news"
     },
     {
+     "title": "음주운전 동승·차량 제공, 2027년부터 처벌 강화",
+     "source": "로톡",
+     "published_at": "2026-12-27T11:36:53+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Seks0eXVsaW93b2IybmtoSjFaaU1HZ2FFRy1UTTY3ak5aa2FmMDBqZ3IwTTN1MWNWSk44OHpSVW1DMDJXNTBUNExTWXFiV2c?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "[속보] 폭설 속 4세 손녀 태우고 음주 역주행한 60대…마주 오던 SUV와 충돌",
      "source": "부산일보",
      "published_at": "2026-12-27T11:32:18+09:00",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WNEpGbGV2V1pHZkpYR3dCUVdVd3pDU0VtMEtVNmMtYTFLR2pWam96S0VobU5pWWJmMDcyOXBFZENRS2hjaHoycFVUdmVHZWc4WmdNZ3FiT0pnZEE4TEFkRWxpQnNJRnpJT3Itbkl3Vl90U1ZZ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "어린 자녀들 태우고 음주운전한 30대 여성…택시 들이받은 SUV 뒤집혀",
-     "source": "더팩트",
-     "published_at": "2026-12-27T11:21:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aandYaU5MZWUyVm83LUNEX1NVLVZUN2hTSDVUVF9OWk1OWGNzdWU5RDliem9yNDhOSWR4UGdWeDlJb3pqMVAtZWotUFV0eWRKdzJ6UGZtd05paknSAVZBVV95cUxPZWVlS09jWlpBNmlkOTJPdnBTdjBuVnRLMWFQaS1uY1lrV2ZGX2tfRHJ1XzI5c2NRVXpOM2RMZGw2YnNGdEtNaDVYWnc2S1ZjVlB1a3R0Zw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "폭설 속 4살 손녀 태우고 만취 역주행…60대 운전자 등 3명 부상",
-     "source": "경기일보",
-     "published_at": "2026-12-27T10:58:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85OFlmRmlRNG80SHdUNTlZTVZsSW04R3ExU2FCT3lUSFBLN2dIWGRWbDZadTdaclNoNC1SZktrRzVXcnV6ZndXY2t0UnJzLTU5YUJCRkI1RTg2Y1U?oc=5",
      "provider": "google_news"
     }
    ],
@@ -227,14 +227,14 @@
   {
    "rank": 3,
    "keyword": "보험 사기",
-   "prev_rank": 1,
-   "rank_change": "▼2",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 79,
-   "news_count": 29,
+   "heat_score": 74,
+   "news_count": 22,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"“멀쩡한 내 차가 사고차라네요”…AI로 파손사진 ‘뚝딱’ 보험금 청구\" — 매일경제 등 29건이 함께 보도됐어요.",
+   "summary": "\"“멀쩡한 내 차가 사고차라네요”…AI로 파손사진 ‘뚝딱’ 보험금 청구\" — 매일경제 등 22건이 함께 보도됐어요.",
    "related_naver": [
     "보험 사기 안 당하는 법",
     "보험 사기 환급금",
@@ -321,14 +321,14 @@
   {
    "rank": 4,
    "keyword": "계엄",
-   "prev_rank": 2,
-   "rank_change": "▼2",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 77,
-   "news_count": 77,
-   "news_new_1h": 3,
+   "heat_score": 74,
+   "news_count": 78,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"법원 동계 휴정기에도 멈추지 않는 내란 재판…계엄 책임 규명 속도\" — 일간투데이 등 77건이 함께 보도됐어요.",
+   "summary": "\"홍준표 \"청년들 계엄도 탄핵도 반대…가르치려 드는 기성 정치인 혐오\"\" — 뉴시스 등 78건이 함께 보도됐어요.",
    "related_naver": [
     "계엄 뜻",
     "12.3 비상계엄",
@@ -349,11 +349,11 @@
      "from": "news"
     },
     {
-     "label": "1심",
+     "label": "합참의장",
      "from": "news"
     },
     {
-     "label": "합참의장",
+     "label": "1심",
      "from": "news"
     },
     {
@@ -374,6 +374,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "홍준표 \"청년들 계엄도 탄핵도 반대…가르치려 드는 기성 정치인 혐오\"",
+     "source": "뉴시스",
+     "published_at": "2026-12-27T13:23:37+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFRUFOVmhYX1V1SWZRZXhHeHBpZ1hxY1lMV3hCYmxENmNOSXA5UWVGd18yQUtDdER5c2NEMGl3a283MmZld2lZRW9GZ2JtVWZTZ2tBUDRGUDJOdUEtVVVDRdIBeEFVX3lxTE5pR0R6RVVLYllGRUNzN1dmNTZ6U2NLN25oakdBYmplanZwTjQzZTFoVjNQeFotM1RHU3htUXBGc2pPMnN3MFhPN0VCcGhRTDdBaEV6bV9NTENFQ0Rqd2lldFJDd0ljanBjT1FmY1lGTGhzMnQ2UU5peQ?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "법원 동계 휴정기에도 멈추지 않는 내란 재판…계엄 책임 규명 속도",
      "source": "일간투데이",
@@ -401,13 +408,6 @@
      "published_at": "2026-12-27T12:12:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DRFdCY296LVgxYUZIeC1aaGtSa0NPclRMRGFUTmVYRWV1UHBmcGdOLWpVMzFPZXVVcFh0dzdQUnZIWnhfYXlzcW1feVNXekhfMlFjODJPb2dGampXcVdiSGV2X0FFdUlUUzFTOEY2Q2NldUo3?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "각급 법원 2주간 동계 휴정기…尹 계엄 재판은 계속",
-     "source": "이데일리",
-     "published_at": "2026-12-27T11:38:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdjZreklXZkZQNjN4YTU2NGxtenBQLWNHelkzLUtuZE56T2c1LWtLVGVjYU9Jd1ZrbkZCX0tMS1hkTkJvWU80Ykoyal9aN1B4TUVsQmVvS2QyY3VhazN6VkJ0bS1JdXU3Ym5Fa3RaVlkza2Naa3E4WjRhc2d4SEtGWA?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T11:50:00+09:00"
@@ -415,14 +415,14 @@
   {
    "rank": 5,
    "keyword": "12월 27일",
-   "prev_rank": 3,
-   "rank_change": "▼2",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "100+",
-   "heat_score": 72,
-   "news_count": 92,
+   "heat_score": 69,
+   "news_count": 93,
    "news_new_1h": 8,
    "news_provider": "Google News",
-   "summary": "\"울산 '성남동 눈꽃축제' 폐막…25만여명 다녀가\" — 연합뉴스 등 92건이 함께 보도됐어요.",
+   "summary": "\"울산 '성남동 눈꽃축제' 폐막…25만여명 다녀가\" — 연합뉴스 등 93건이 함께 보도됐어요.",
    "related_naver": [
     "12월 27일 날씨",
     "12월 27일 콘서트",
@@ -509,14 +509,14 @@
   {
    "rank": 6,
    "keyword": "한국경제",
-   "prev_rank": 4,
-   "rank_change": "▼2",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 72,
-   "news_count": 86,
+   "heat_score": 69,
+   "news_count": 87,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"보증금 12.5억 그대로인데…월세로 연 1680만원 더 낸다 [이송렬의 부동산…\" — 한국경제 등 86건이 함께 보도됐어요.",
+   "summary": "\"보증금 12.5억 그대로인데…월세로 연 1680만원 더 낸다 [이송렬의 부동산…\" — 한국경제 등 87건이 함께 보도됐어요.",
    "related_naver": [
     "한국경제tv",
     "한국경제신문",
@@ -529,11 +529,11 @@
    ],
    "related_topics": [
     {
-     "label": "전망",
+     "label": "성장",
      "from": "news"
     },
     {
-     "label": "성장",
+     "label": "전망",
      "from": "news"
     },
     {
@@ -603,14 +603,14 @@
   {
    "rank": 7,
    "keyword": "서인영",
-   "prev_rank": 5,
-   "rank_change": "▼2",
-   "traffic": "2000+",
+   "prev_rank": 7,
+   "rank_change": "-",
+   "traffic": "5000+",
    "heat_score": 81,
-   "news_count": 86,
+   "news_count": 88,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"서인영 재혼…조민아 “내 딸 시집 보내는 느낌”\" — 재경일보 등 86건이 함께 보도됐어요.",
+   "summary": "\"서인영 재혼…조민아 “내 딸 시집 보내는 느낌”\" — 재경일보 등 88건이 함께 보도됐어요.",
    "related_naver": [
     "서인영 예비신랑",
     "서인영 디바이스",
@@ -697,14 +697,14 @@
   {
    "rank": 8,
    "keyword": "새해",
-   "prev_rank": 6,
-   "rank_change": "▼2",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "1000+",
-   "heat_score": 75,
+   "heat_score": 71,
    "news_count": 98,
-   "news_new_1h": 17,
+   "news_new_1h": 23,
    "news_provider": "Google News",
-   "summary": "\"500m 하늘부터 물속까지…롯데월드의 이색 새해맞이\" — 뉴시스 등 98건이 함께 보도됐어요.",
+   "summary": "\"속초시, 청초호에서 2027년 새해맞이 행사 개최\" — 신아일보 등 98건이 함께 보도됐어요.",
    "related_naver": [
     "새해 인사말",
     "새해 일출 명소",
@@ -725,11 +725,11 @@
      "from": "news"
     },
     {
-     "label": "첫날",
+     "label": "새해맞이",
      "from": "news"
     },
     {
-     "label": "2027년",
+     "label": "첫날",
      "from": "news"
     },
     {
@@ -751,38 +751,38 @@
    ],
    "articles": [
     {
-     "title": "500m 하늘부터 물속까지…롯데월드의 이색 새해맞이",
-     "source": "뉴시스",
-     "published_at": "2026-12-27T13:16:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HSldhc3d1Z3pvNlYzMF9JeWc1WHZjRy1VTlk0ZlhwUmNjNEVGM3lNMlF3MG5XX25EXzRLcmwxRzVzbElTQ3BDNUN4b0VPUUoxOFBlYkhJM0R4eEM2a1o2V9IBeEFVX3lxTFA5d09wbUxyZFp4MHZueE9uTTlVZTllaHpLY3dja1BvZ1JoSjlBbGl3SEFjQzVOODRRamo2UHRGTWVXYVZPNWNvODhZbGVZSG1jT0NaOTZLbFUzeUJVdzRONl9yYXBKNzk2bU96R3V1MkVlOVZqQzJaWA?oc=5",
+     "title": "속초시, 청초호에서 2027년 새해맞이 행사 개최",
+     "source": "신아일보",
+     "published_at": "2026-12-27T13:33:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkd2dFYlAtLXpQR1dOa2U4STdzb0ZVRTNfN0tIc3lGNzFSS2tLSGo2TGRhSWlORDM2T3JWbVdGcTR4dFFYQ2VRS0Z3RDRJbmJ0S1NiMG5rZjdSN1c0VFBaOG1MMHBOcHNxOWtFQy1ZNjc?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "제조기업 72% 새해 긴축 경영 택했다",
-     "source": "중소기업신문",
-     "published_at": "2026-12-27T13:16:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvcFctbVItUDhKN1FUYmdoelVWZzh0NjEzTGdxQ1dqQ0Q4a0xxQjh2djlQMDZUQi1MbGhReWNtaWwzVXo2MGpta3ZtV01KSDU3LUEwUXUtME1GTjU4VHhneno0cGFrZzNSeTFjLQ?oc=5",
+     "title": "속초시, 새해 사흘 연휴 해맞이 관광 특수 기대",
+     "source": "신아일보",
+     "published_at": "2026-12-27T13:27:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQTWRXTVkyWm94cDJ3OXpTWGJkSEVFMEs0M203dnk0WFI1b1BZSmVOZFhtb2djdGdDd1FOQV9YTnBfcGszREd6dXE5Z0RyNmF1WnVPTk5FRVVnc0NGQnQyRTVfOUNyenhVRXFMUUxhZmc?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "어린이재활병원 개원·안전보험 확대…경남 새해 달라지는 82개",
-     "source": "연합뉴스",
-     "published_at": "2026-12-27T13:12:59+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrMkV2UTh1VGlMT0FsdWFDMzhpYW1vTTVyUFlOUXZqTjRES0c4cGllaExZeTJkNEwyXzdBR1J5SHpFaE9xSFNBMmhHMEZKLWdfUjMxOFZrZENZbmfSAWBBVV95cUxQVW9WUFkzcEZVeEc3YVdXYmhZUlhaNDFzMmYyb29mUEFIYmhJVVY4cVlHYnpfZWpJejRwN18wd0JDeTNpTGFsTkFKa1ZWLTFjc19LYVRFbnRhdG5JNEFwSFA?oc=5",
+     "title": "송파구, 31일 밤 석촌호수서 새해맞이 카운트다운…최대 3만3천 명 안전관리",
+     "source": "톱뉴스",
+     "published_at": "2026-12-27T13:26:17+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtbm9CZjFNSkRVbmFjYnhOMUpWNGZOT2xxR1NMbHczQTNGY2xwY2NTMmcxUVZjVzhMRHE3SkJFbnJ0NC1ma0lheDBKNTRUX082ZXhTTGduVUZtX0YzT0RVUGVXX2h5UEN6bFhvR2NOcw?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "이홍길 목사 부임 후 첫 성탄 맞은 한인동산장로교회, 새해 사역에도 활기 : 한인교회 : 미주 종교신문1위",
-     "source": "Christianity Daily",
-     "published_at": "2026-12-27T13:12:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxPWnpXR05xaldwdVBhbkgwRmlVTmRvMFotUnNrNXdwWlZsSjUwTEFMTFFnbjdTNk5GdjJGSEpXWUgzMXNHd3hySWQyRTUwbERNbTcyQlhveWRsR2wwbmdwLTJvOV9qcjBFeWVMMkN1X250dVlORmNpRTFkNVJnSUVCcXlJTWUyZnp6UFA0LS1IMktWb2ZJSlNjYTZWVWpyY0ZNOVlnSnVEVlZWOEhIbnowWnc1TnFyVy0wV3NfZmxQQ1NoTjVXTURma2Z0WWFYVEtUQ2hiTFdnRHAzaGxjQTViWjV3YzFlcW02eUlGUG9VWlRURGpsZmpqbmVUUThhdnAzUE02dkZ5c0NkY0xscE4za1NSLTFGWDFJMEE4TEpmS1VYRG9uSlVYUnY5M1ZBX1NxYlBJUW1UeWtQZHpaY3ZQU05oS3pYeWc0WWo4aFlRWjNLXzBWVDAzajJLLWtRT3VyQ25RcjdhTFBsUWVVcU1Gd2VrcjhxU3o1bDNMdS1MNld3Z0wwb0x6b1JZbWFZSXdqUVd5ZUI3WVBtanQ4WEszbndnYU5GQTRScGxWVndwdldQcXk0Mm1iSklkRmQzU2s?oc=5",
+     "title": "송파구, 새해 첫날 몽촌토성서 '2027 새해맞이 한마당'…일출과 함께 희망의 종",
+     "source": "톱뉴스",
+     "published_at": "2026-12-27T13:25:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HSDBWM2VpSWZPQTFEdFQxbzV3c1Z5c3VNMDhQX3M2VzVQTnJkUVJ4MzFtQzhuN2RXNldWaS0zODRwaWRjcEk3WEI1bG1IX2FPczRKOE83dGZKdWF5dm1DdEJQcG5yWVZINVNVbW9MSQ?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "보신각·광화문·DDP서 함께 맞는 2027년…새해 카운트다운",
-     "source": "파이낸셜뉴스",
-     "published_at": "2026-12-27T13:09:29+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qSzcxZV9tVnBKekJ5WUZQeThYNzFVdnhNZUR5cm9mM3hxREs0MFp4NzZ0ZUtrNFY0UVB5aUI4SXVKQjNMSGFlS1BhR0FXazRvQk5LMGpBVkdjQQ?oc=5",
+     "title": "[주말여행가이드] 케이블카를 타고 새해 첫 일출을 만난다…정선 가리왕산 1박2일 겨울여행",
+     "source": "강릉뉴스",
+     "published_at": "2026-12-27T13:21:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Rd1dEM1JDd1B4cWkta1dnNW0wTkJSejJoYmFieWdBODd3X01NNXhWcWd3NS13Qzd5Mk11dTNmRDBZeG9vYU9OaTVmMDZPelpiU1prZkNqVU5VV1pTX0ZvakVLUHBCQWV4NFBvOU8tNA?oc=5",
      "provider": "google_news"
     }
    ],
@@ -791,10 +791,10 @@
   {
    "rank": 9,
    "keyword": "이투스교육",
-   "prev_rank": 7,
-   "rank_change": "▼2",
+   "prev_rank": 9,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 61,
+   "heat_score": 58,
    "news_count": 62,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -885,23 +885,19 @@
   {
    "rank": 10,
    "keyword": "이낙연",
-   "prev_rank": 8,
-   "rank_change": "▼2",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "100+",
-   "heat_score": 39,
-   "news_count": 5,
+   "heat_score": 41,
+   "news_count": 11,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"이낙연 “대학생들의 국회 행진, 민주당을 향한 진군…기성정치 향한 통렬한 항의”\" — 경기일보 등 5건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"이낙연, 대학생 국회 행진 두고 민주당 향한 진군이라고 평가\" — 스페셜타임스 등 11건이 함께 보도됐어요.",
    "related_naver": [
     "이낙연 나무위키",
     "이낙연 근황"
    ],
    "related_topics": [
-    {
-     "label": "향한",
-     "from": "news"
-    },
     {
      "label": "민주당",
      "from": "news"
@@ -912,6 +908,10 @@
     },
     {
      "label": "행진",
+     "from": "news"
+    },
+    {
+     "label": "개혁신당",
      "from": "news"
     },
     {
@@ -933,39 +933,39 @@
    ],
    "articles": [
     {
-     "title": "이낙연 “대학생들의 국회 행진, 민주당을 향한 진군…기성정치 향한 통렬한 항의”",
-     "source": "경기일보",
-     "published_at": "2026-12-27T00:10:00+09:00",
-     "url": "https://www.kyeonggi.com/article/20261226580120",
-     "provider": "bing_news"
-    },
-    {
-     "title": "이낙연 “‘헌정수호’ 학생총회 기적과 국회 행진, 민주당·기성정치 향한 ‘진군’”",
-     "source": "디지털타임스",
-     "published_at": "2026-12-26T22:02:00+09:00",
-     "url": "https://www.dt.co.kr/article/12102441",
-     "provider": "bing_news"
-    },
-    {
      "title": "이낙연, 대학생 국회 행진 두고 민주당 향한 진군이라고 평가",
      "source": "스페셜타임스",
-     "published_at": "2026-12-26T17:50:00+09:00",
-     "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=502721",
-     "provider": "bing_news"
+     "published_at": "2026-12-27T06:18:53+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UMzZBSUtJb3BEXy00QndHV2tueHNQb2ZCS0xPeEI3RjhWb25DZDR1WkpzN0VETXoxdHVBeVozeW9vYl9iZk1wMjJPS2JxQWwtSGxldDRrMXRncENEZVpya1prTE4zZ0VwYU5MUTEyb1BJdHM?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "이낙연 연대설? 창당설? 한동훈 의미심장 반응 #쇼츠 #한동훈 #국힘복당 #조희대 #탄핵소추",
-     "source": "OBS on MSN",
-     "published_at": "2026-12-20T23:15:03+09:00",
-     "url": "https://www.msn.com/ko-kr/entertainment/%EC%9D%BC%EB%B0%98/%EC%9D%B4%EB%82%99%EC%97%B0-%EC%97%B0%EB%8C%80%EC%84%A4-%EC%B0%BD%EB%8B%B9%EC%84%A4-%ED%95%9C%EB%8F%99%ED%9B%88-%EC%9D%98%EB%AF%B8%EC%8B%AC%EC%9E%A5-%EB%B0%98%EC%9D%91-%EC%87%BC%EC%B8%A0-%ED%95%9C%EB%8F%99%ED%9B%88-%EA%B5%AD%ED%9E%98%EB%B3%B5%EB%8B%B9-%EC%A1%B0%ED%9D%AC%EB%8C%80-%ED%83%84%ED%95%B5%EC%86%8C%EC%B6%94/vi-AA2k0svk",
-     "provider": "bing_news"
+     "title": "이낙연 “‘헌정수호’ 학생총회 기적과 국회 행진",
+     "source": "뉴스줌",
+     "published_at": "2026-12-27T05:32:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE12NEk0NkNoalRkWXpPQUNfZ2ZYUUgxTXBVYTlEYnJTR2VVSHZlQjV0eG1IUDE5NkNpSWpjcXN6TEk2YVpC?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "민주당 전 원로 이낙연의 친정 맹폭...\"여권의 권력 행사, 자제력 상실했다\"",
-     "source": "매일신문",
-     "published_at": "2026-12-20T20:07:00+09:00",
-     "url": "https://www.imaeil.com/page/view/2026122013463749197",
-     "provider": "bing_news"
+     "title": "‘제3지대 빅텐트’ 전격 성사…이낙연-이준석 손잡은 ‘개혁신당’",
+     "source": "JTBC",
+     "published_at": "2026-12-27T02:09:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ0J6RGJLc1FqdHN6dHdJZDdFaE5weDdSUGRzMXA4STYyYWd4UG14NGNOWnNuYjRxOFJqR3lqWHFvUnhIVjgtWHotWGdGZnQtVllQLS11T04yYlFCR0lUdktPNEUxVDVyTnUwdFVqMFpocnJOd3FscmM4azFVUjFvWFZCbw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이낙연 “대학생들의 국회 행진, 민주당 향한 진군…기성정치에 통렬한 항의”",
+     "source": "경기일보",
+     "published_at": "2026-12-26T23:10:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56bm84Rkp3d0U2VXlSY2pvYzVxSzFZOTQ2MnJLa1Z4bWRqV1J2eFA0QlFhOXpTeExMeHZzU2ZwR1JxVndqT1ZpLW1sNnVCRTAxalM2S2pYMnBGdm8?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이낙연 \"남북 합작 평화쇼? 홍준표 인식 개탄스럽다\"",
+     "source": "JTBC",
+     "published_at": "2026-12-24T14:11:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50bHJrRUUtbUN6WXBCUGlvY3J1SlpGcWRRdE15UEh0MW5Ecmc1RFFiWVVMT1JKc256ZE1kd2ZQWDI5ZlhUaDA2c1lTbnU0OGpRLU04cQ?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T11:10:00+09:00"
@@ -992,17 +992,17 @@
   {
    "rank": 2,
    "keyword": "기사",
-   "heat_score": 92,
+   "heat_score": 86,
    "peak_heat": 93,
-   "appearances": 20,
+   "appearances": 19,
    "best_rank": 1,
-   "total_heat": 1535.0,
+   "total_heat": 1442.0,
    "news_count": 98,
    "traffic": "1000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-27T02:10:22+09:00",
+   "first_seen": "2026-12-27T02:25:23+09:00",
    "last_seen": "2026-12-27T06:40:24+09:00",
    "in_realtime": false
   },
@@ -1043,17 +1043,17 @@
   {
    "rank": 5,
    "keyword": "군함",
-   "heat_score": 66,
+   "heat_score": 61,
    "peak_heat": 81,
-   "appearances": 18,
+   "appearances": 17,
    "best_rank": 3,
-   "total_heat": 1104.0,
+   "total_heat": 1030.0,
    "news_count": 29,
    "traffic": "500+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-27T02:10:22+09:00",
+   "first_seen": "2026-12-27T02:25:23+09:00",
    "last_seen": "2026-12-27T06:10:38+09:00",
    "in_realtime": false
   },
@@ -1076,23 +1076,6 @@
   },
   {
    "rank": 7,
-   "keyword": "웨스트 햄 대 노리치 시티",
-   "heat_score": 53,
-   "peak_heat": 64,
-   "appearances": 18,
-   "best_rank": 2,
-   "total_heat": 882.0,
-   "news_count": 3,
-   "traffic": "200+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-27T02:10:22+09:00",
-   "last_seen": "2026-12-27T06:10:38+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 8,
    "keyword": "레스터 시티 대 afc 윔블던",
    "heat_score": 52,
    "peak_heat": 60,
@@ -1109,7 +1092,7 @@
    "in_realtime": false
   },
   {
-   "rank": 9,
+   "rank": 8,
    "keyword": "미오탱",
    "heat_score": 51,
    "peak_heat": 68,
@@ -1123,6 +1106,23 @@
    "related_topics": [],
    "first_seen": "2026-12-27T04:55:22+09:00",
    "last_seen": "2026-12-27T07:55:38+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 9,
+   "keyword": "웨스트 햄 대 노리치 시티",
+   "heat_score": 49,
+   "peak_heat": 64,
+   "appearances": 17,
+   "best_rank": 2,
+   "total_heat": 818.0,
+   "news_count": 3,
+   "traffic": "200+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-27T02:25:23+09:00",
+   "last_seen": "2026-12-27T06:10:38+09:00",
    "in_realtime": false
   },
   {
