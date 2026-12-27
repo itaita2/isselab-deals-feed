@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-27",
- "updated_at": "2026-12-27T09:25:23+09:00",
- "updated_at_unix": 1798331123,
+ "updated_at": "2026-12-27T09:40:23+09:00",
+ "updated_at_unix": 1798332023,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 8,
+   "ok": 9,
    "total": 10
   },
   "google_suggest": {
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 8,
-   "total": 371,
+   "total": 426,
    "http": 200
   },
   "bing_news_rss": {
@@ -31,22 +31,208 @@
    "total": 16,
    "http": 200
   },
-  "news_provider_last": "google_news",
+  "news_provider_last": "bing_news",
   "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-27T09:25:23+09:00"
+  "fetched_at": "2026-12-27T09:40:23+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "이재명",
+   "keyword": "부동산",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "2000+",
+   "heat_score": 96,
+   "news_count": 100,
+   "news_new_1h": 13,
+   "news_provider": "Google News",
+   "summary": "\"충북 공공기관 16곳 이전…청주·혁신도시 부동산시장 새 변수\" — 아시아투데이 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "부동산무료법률상담",
+    "부동산상가",
+    "부동산홈",
+    "부동산실거래가조회",
+    "지방선거부동산",
+    "금리인상부동산"
+   ],
+   "related_topics": [
+    {
+     "label": "자산",
+     "from": "news"
+    },
+    {
+     "label": "상위",
+     "from": "news"
+    },
+    {
+     "label": "불평등",
+     "from": "news"
+    },
+    {
+     "label": "대통령",
+     "from": "news"
+    },
+    {
+     "label": "부동산 투자",
+     "from": "suggest"
+    },
+    {
+     "label": "부동산거래관리시스템",
+     "from": "suggest"
+    },
+    {
+     "label": "부동산뱅크",
+     "from": "suggest"
+    },
+    {
+     "label": "부동산 갤러리",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "충북 공공기관 16곳 이전…청주·혁신도시 부동산시장 새 변수",
+     "source": "아시아투데이",
+     "published_at": "2026-12-27T09:33:23+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hdXBsWENtdk9HZ1B5a2QzSUlBUzQ1Wl9QQVRFQURza3l4MllfMG9TU2VRWHZsRnZ0Tm9oZDZzc1VIaC1Uak9EejJzS3YwTFFVWmFGeXdXTXZCeTJ0cVhTVEgxZ2JDelNTLXlHUVpn?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "부동산 34억 있어야 상위 1%... 중간 가구 자산은 감소해 ‘K자형 양극화’",
+     "source": "세계비즈",
+     "published_at": "2026-12-27T09:27:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrTTdyVHJDQmZTUHVWbFBxWGNiNkE1eU5pdzdzMmJUdHBkUHZFa2diVWNUVmV5WXNhbUNxeTQzRmo4UXFmT0F5WGdiNVdsRVkxQ0JhUndvYw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "부동산 자산 34억원은 있어야 `상위 1%`…1년새 4억원 상승",
+     "source": "국제신문",
+     "published_at": "2026-12-27T09:22:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbG9wYTRVRWotYUxuVlh5V3ZaSzVPbEkzbzVkZDd0RFY5RmtQWGFTLUZ3VXhXX0g5OGY4UHRYbVh3LTR3VEd3cGNhc19NbTlwekVBR1N1Tm1uUXZsTjdKMk9hc29VTWh0LVpjTkNZaFAxWTRUWDM1SXJXTExCc2d2dWFVRG4tVmJWcm00a05RRjBPUTFaRzNaWg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "AI 부동산 권리분석 월세까지 확대…새해 달라지는 경기도",
+     "source": "뉴시스",
+     "published_at": "2026-12-27T09:15:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QS0pwRWM1d3ZVQjFWcy1VVkEyN183TWdidFpNZkZkd2ZGTlNSQ0tSNklYVVFyLUIwWFBqQjhtczc3UWZSeG9adFdUYjE1Vkdaa2Qxc2VfT2pDRHBOTGRBd9IBeEFVX3lxTE5GMF9ES25Ed1FKTmt6TmdCTFBmN0V5SFBHcVZrV2xWLUVZVnlIX214M1lJVTNYMzhlcktSMTdZX0ppVk43MGpWTWl3b3RhTldrekpCblhFM29pVnRFc3h1MXpJT1laOGpkSWdmXzdmZ2g3NnNrTXFpaQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[부동산뷰] 집값은 마이너스, 월세는 4.24% 상승…인천 주택시장의 두 얼굴",
+     "source": "쓰담미디어",
+     "published_at": "2026-12-27T09:13:13+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44cEJMWFJaSGVrWFUtUVVCeS0wOFJVNEx1amFVR0VRSnBtM1ZjOWZsTjBFMlY4SXVzMWJMMTVtLW9RYVdwZ2JTaV9uVnVwWUdQZFlXUzFGeVFUV3NSeTBIZGFBbG5vdnc?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-27T08:30:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "kia 타이거즈",
    "prev_rank": null,
    "rank_change": "NEW",
    "traffic": "1000+",
-   "heat_score": 92,
-   "news_count": 99,
-   "news_new_1h": 3,
+   "heat_score": 85,
+   "news_count": 53,
+   "news_new_1h": 6,
    "news_provider": "Google News",
-   "summary": "\"이 대통령 \"선거 통해 권한 위임…비난·반발해도 해야할 일 해내야\"\" — 연합뉴스TV 등 99건이 함께 보도됐어요.",
+   "summary": "\"’KIA 출신 거포’ 위즈덤, 한신 입단…일본서도 ’타이거스’ 유니폼\" — 연합뉴스TV 등 53건이 함께 보도됐어요.",
+   "related_naver": [
+    "KIA 타이거즈",
+    "KIA 타이거즈 선수",
+    "KIA 타이거즈 팀스토어",
+    "KIA 타이거즈 선수단",
+    "kia 타이거즈 갤러리",
+    "KIA 타이거즈 유니폼",
+    "KIA 타이거즈 선수단 2027",
+    "KIA 타이거즈 라인업"
+   ],
+   "related_topics": [
+    {
+     "label": "위즈덤",
+     "from": "news"
+    },
+    {
+     "label": "35홈런",
+     "from": "news"
+    },
+    {
+     "label": "한신",
+     "from": "news"
+    },
+    {
+     "label": "입단",
+     "from": "news"
+    },
+    {
+     "label": "kia 타이거즈 대 lg 트윈스 경기",
+     "from": "suggest"
+    },
+    {
+     "label": "kia 타이거즈 대 삼성 라이온즈 경기",
+     "from": "suggest"
+    },
+    {
+     "label": "kia 타이거즈 선수 명단",
+     "from": "suggest"
+    },
+    {
+     "label": "kia 타이거즈 대 lg 트윈스 방송 채널",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "’KIA 출신 거포’ 위즈덤, 한신 입단…일본서도 ’타이거스’ 유니폼",
+     "source": "연합뉴스TV",
+     "published_at": "2026-12-27T09:35:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WbnpyUlFQUUREZkFBYzVySlptWkhRd054N0JxNDNRc1RadjdwWGFuMzUyamQzQTdNTGRIa0s0ZDBNN0JiLVFlSGZCWUszM2ZWeERuZktMWXQxOVVXeXdrZnlkckJETzA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "KIA에서 뛰었던 위즈덤, 일본프로야구로 향한다…한신과 1년 계약",
+     "source": "뉴시스",
+     "published_at": "2026-12-27T09:25:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KVjJ2T0xoSVNoTUdDUXJwZE14TndXOHZLejZwTGVIV2tsT2Nhby1QQUFxckRjMjJHd2p4UGFQWV94WGxsRDBvbHZXYWpwNzR0Q0w5N1RxQTh4eFBmeW1uZtIBeEFVX3lxTE1TR25LdEw5bURRVTdKU2FSUV81VGdja1JwZ1VDbDVhQVVJYzVtUW5oYzVLSHprenk4RzhIN2dFMXZkYXV2eUxEeGhvNnFDbklNNkhhem9iQzdWWG9BWDVLQnhrZkc0d3FTbWRzczBLQWFqVlA3ZE5xXw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "35홈런 치고도 KIA서 퇴출, 그런데 일본행…美도 우려 \"공격 생산성 떨어졌었어, KBO리그서 삼진율 29.2%\"",
+     "source": "SPOTV NEWS",
+     "published_at": "2026-12-27T09:24:12+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGVHBpdUxOVzdYRVBxdEtFb09NT2JSZlJrMEt2Wk5lbVcwQTN3cndDUWRRY3B6X0ZDcHFsUXpjbW44S1NCemx0SFE3em81cnBNU1hoRGFUcGRhS1A2QW8wMTVKeUdrYVdIRHotZHZhbDM?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'前 KIA' 위즈덤, 일본프로야구 한신 타이거즈 입단",
+     "source": "뉴스1",
+     "published_at": "2026-12-27T08:56:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LRmhlZk9IaWhxdDNaRzVFVVNUd1dCcVBILTl5YUlFb2tEVG5UY0RyRkNTUnE1NlpOWUdSMW1kQlNwalpqTjRneVJVQXhVMW4zSlB4WEtOTGpJcVlnSEJJNEdQTQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘전 KIA’ 위즈덤, 日 한신 타이거스 입단",
+     "source": "재경일보",
+     "published_at": "2026-12-27T08:50:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB2ZERfZWZ3SHdObE84NE1GSTNHb04ydEZWOWZUTFBqLXQyWkhla0w1cjRDNHFqaUp6bC04TG05SlZQcGVfeW1Fc0lRMA?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-27T08:30:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "이재명",
+   "prev_rank": 1,
+   "rank_change": "▼2",
+   "traffic": "1000+",
+   "heat_score": 86,
+   "news_count": 99,
+   "news_new_1h": 4,
+   "news_provider": "Google News",
+   "summary": "\"이 대통령, 신년 정국 구상 고심…지지율 돌파구 찾나\" — 연합뉴스TV 등 99건이 함께 보도됐어요.",
    "related_naver": [
     "이재명 지지율",
     "이재명 탄핵",
@@ -93,6 +279,13 @@
    ],
    "articles": [
     {
+     "title": "이 대통령, 신년 정국 구상 고심…지지율 돌파구 찾나",
+     "source": "연합뉴스TV",
+     "published_at": "2026-12-27T09:25:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QVTFEWDI0MHlDa0kyUnBpTnl5aG95aTk1ZEdUaDVLSUxhSHQ2bmJYNWVOOGdPLVFoWWo2UUVUbUE5UFF0RHQzNTk3Q1dBMWlnZkd2SVktYkFuRWdUbjlUT3BzUjNwUzA?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "이 대통령 \"선거 통해 권한 위임…비난·반발해도 해야할 일 해내야\"",
      "source": "연합뉴스TV",
      "published_at": "2026-12-27T09:15:00+09:00",
@@ -114,33 +307,120 @@
      "provider": "google_news"
     },
     {
-     "title": "이 대통령 \"약속드린 일, 해야할 일은 꼭 해내야\"",
-     "source": "SBS 뉴스",
-     "published_at": "2026-12-27T08:21:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ER0prSlZtQlYwZ1pSdmFsNERfcGxKd2tZc293RWZ1UTFCS0dnRFVOV0ZBWm1xSVRpdGlIZ2lZeGNwM095TXBJVXpVdF93UjRvVFFScHVXbFZyZDNsMDBLbHBUaVNOWkppV2c?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "예배 온 이재명 앞에서 비판 기도한 새문안교회",
-     "source": "매일신문",
-     "published_at": "2026-12-27T08:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kUUQxcTVoUVBNc0FZSEtzWDI3VVRIWlpfelVCLW82eEtRMzJnS2UzWV9xTUpCUjFSR1pjaTJDM0VkVkpBazlDdzNJTTV1Y3lnbHRpdXFVei13d2h6dFk1WjlB?oc=5",
+     "title": "이 대통령 \"목숨 위협받으며 대통령 돼…위임 권한으로 최대한의 일 하고싶다\"",
+     "source": "부산일보",
+     "published_at": "2026-12-27T08:10:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vSGJHM0lrRVhOMnRiMExwTUxEZjF5alpETDdUem11SEFYQjNEdTk5VndYb3psek52bnRlUlJIanRLS1VjZkpoSEk2RjdSeGpvN1l2UW1pRmhpS0k2X0ZjVWV2SUtWeldBUkY4OEJKOTdUMXho?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T08:20:00+09:00"
   },
   {
-   "rank": 2,
-   "keyword": "xrp 레저",
-   "prev_rank": 1,
+   "rank": 4,
+   "keyword": "증여",
+   "prev_rank": 3,
    "rank_change": "▼1",
-   "traffic": "500+",
-   "heat_score": 81,
-   "news_count": 46,
-   "news_new_1h": 0,
+   "traffic": "1000+",
+   "heat_score": 74,
+   "news_count": 24,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"XRP 308억 개 소각안…검증인 80% 넘어야 현실로\" — 코인리더스 등 46건이 함께 보도됐어요.",
+   "summary": "\"어머니는 딸이 글을 읽고 쓸 줄 모른다는 이유로 딸에게 선물했던 땅을 되찾으려…\" — Vietnam.vn 등 24건이 함께 보도됐어요.",
+   "related_naver": [
+    "자녀 증여한도",
+    "증여세",
+    "증여세 세율",
+    "증여세 면제한도",
+    "자녀 증여 신고",
+    "증여 뜻",
+    "자식 증여 한도",
+    "증여세율"
+   ],
+   "related_topics": [
+    {
+     "label": "증여세",
+     "from": "news"
+    },
+    {
+     "label": "아파트",
+     "from": "news"
+    },
+    {
+     "label": "연말",
+     "from": "news"
+    },
+    {
+     "label": "절세",
+     "from": "news"
+    },
+    {
+     "label": "증여세 신고",
+     "from": "suggest"
+    },
+    {
+     "label": "증여세 기준",
+     "from": "suggest"
+    },
+    {
+     "label": "증여세율",
+     "from": "suggest"
+    },
+    {
+     "label": "증여세 세율",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "어머니는 딸이 글을 읽고 쓸 줄 모른다는 이유로 딸에게 선물했던 땅을 되찾으려 하고 있다.",
+     "source": "Vietnam.vn",
+     "published_at": "2026-12-27T09:30:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLWJmZXVpdXZ4UHo5X044NE1HOWt2OUlUNjBpMTVDT1hRLUR2bnpJOFA3R0daQkE0anZ0Z2djY0Z3eFpxWGdkVTF1RzVVM1loVWJ4VkJIU1dGNTVHaG5IcmlkSzFyY29sTWd6SldpMVU2Vl9VN1ZDX0FQLUF5MGdsSzlERHhoQ2FaQkN2cFU2VVBjZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "연말 자산가 절세 문의 증가…증여·금융소득 점검",
+     "source": "재경일보",
+     "published_at": "2026-12-27T08:48:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tcWFfUjNCZVRtcDRQdmhpaWlBemY0ajNVSklENVdvV0ZkaUlIVFI1cjVmaTZfbGhXNVo2QVFIZjBNdXlmTTZjVkpDdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "자산가 연말 증여 문의 증가…절세 한도 점검",
+     "source": "재경일보",
+     "published_at": "2026-12-27T08:31:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBpamI2QkRzdjdxV3ltdWtqVFlCd0hpRmc0cXUxSkVtajVUVVB3ME1fX21mN2lueGszTE81TWYzZFZVSlJrQzhHTE1tbw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "연말 맞아 ‘세테크’ 분주… “절세 한도·자산 증여 등 점검해야”",
+     "source": "Chosunbiz",
+     "published_at": "2026-12-27T06:04:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdTlfaDJRMWNFZ1ZwRVhzalJid01mYXJzejBSZ0FZN1ctSmRUemJLRDhkejRFbGpXLWt4dGROTzFaeHV3bUtDa1REa3hhdm1DSnRBUkdIdmM1YU9jYkNRejJlSkdUXzd0UXRsOFN2dGNheFEwZEo5Rld6SGJaTlRkWtIBlAFBVV95cUxOSkpxbHNfamlHZ1RBcGNRZURobFZDdFRGdFdqNGdKVFBlVXk1ZHdfa091Vi0xdXZvMHJXVlVNZlRJU3pRSVFjeVR6MGRMOUNHem5oU1NOMzRDWVhaSndoMVhjZloyNG9EOXM3LTZlS2xpQVVXTzcwTlFfekJIWUczemE5RHljS01vbzJqSFZ3U1N4Uk14?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“남편이 이혼직전 9억 아파트 시누이에 증여했어요”",
+     "source": "문화일보",
+     "published_at": "2026-12-26T21:34:25+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QdDljZnhHaE5iS0NqRFVzYVhkM2h6akRXVGlnMHlMem9YM1BBV2xzZVplbVhhbWF5aF94WDZ5Qm1SUmtkNE1GNDBXb3NOdW8w?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-27T07:20:00+09:00"
+  },
+  {
+   "rank": 5,
+   "keyword": "xrp 레저",
+   "prev_rank": 2,
+   "rank_change": "▼3",
+   "traffic": "1000+",
+   "heat_score": 75,
+   "news_count": 46,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"[선물 고수 PICK] XRP 롱 계좌 2.14%p 감소...금액 비중은 제자리\" — 토큰포스트 등 46건이 함께 보도됐어요.",
    "related_naver": [
     "xrp 레저 뜻",
     "xrp레저",
@@ -182,6 +462,13 @@
    ],
    "articles": [
     {
+     "title": "[선물 고수 PICK] XRP 롱 계좌 2.14%p 감소...금액 비중은 제자리",
+     "source": "토큰포스트",
+     "published_at": "2026-12-27T09:16:57+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sdHhKQjdOcEdhN0dLV0UzaVdOWVNoeDQwNFJ0WDQzS3Itakd3Mi03eGZRSFp4YnNXWTZDbXpONkpmcHFrY3V5cG41VG1zTnV3XzRaNTJOUGp4MWhqX19aS9IBZkFVX3lxTE12WDZ5LWc4ZTJ1dzltcDJaa0pkSUJFYW1sQzVfR1A0Tnc1NDM0NGRyOTZPbzVGTlMwejl1TlUxVXM2c0VUWTh2SVI4Vzg5djdjQlVEdGhLa1Utclh3TVNtQ1QxeTltQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "XRP 308억 개 소각안…검증인 80% 넘어야 현실로",
      "source": "코인리더스",
      "published_at": "2026-12-27T08:16:14+09:00",
@@ -208,118 +495,17 @@
      "published_at": "2026-12-26T22:08:35+09:00",
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5SUHpoRjV0d0xZd2g1c3lvdno3R1lPdmNVZGxzcmE0Zm9kOVoyWWFJY25vZjZGNHZBMWt1UEVQcGRtSGkxb1R6Zl9R?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "리플, XRP 양자 보안 업그레이드 앞당겨…2027년 3월 표결 목표",
-     "source": "CoinDesk",
-     "published_at": "2026-12-26T22:03:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTFZKYUMtVE5udG4ybWZnYmJMaVZlWGFiS1FVV0xFZlplNnEzU290ZUVWZzZqX3Q5VGNuaFd4bWtDSXpTR0I0ZkxMSFl4RmVjMGtVTm41dnRDT3BoZmsybzFDU0I0QWlTVm02TXRzUEhQRVJwVHp2a0YzdGpXbm9XcXhwMUx2dzhMSmdRVzdRZUtlMTVaTU53WEJwNXU0SkhCSjF4a0hkMERSbHpLbGx2cnRkNE16aDNFLVhpQUJjRzNmZw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T07:20:00+09:00"
   },
   {
-   "rank": 3,
-   "keyword": "증여",
-   "prev_rank": 2,
-   "rank_change": "▼1",
-   "traffic": "500+",
-   "heat_score": 74,
-   "news_count": 23,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"연말 자산가 절세 문의 증가…증여·금융소득 점검\" — 재경일보 등 23건이 함께 보도됐어요.",
-   "related_naver": [
-    "자녀 증여한도",
-    "증여세",
-    "증여세 세율",
-    "증여세 면제한도",
-    "자녀 증여 신고",
-    "증여 뜻",
-    "자식 증여 한도",
-    "증여세율"
-   ],
-   "related_topics": [
-    {
-     "label": "증여세",
-     "from": "news"
-    },
-    {
-     "label": "아파트",
-     "from": "news"
-    },
-    {
-     "label": "연말",
-     "from": "news"
-    },
-    {
-     "label": "절세",
-     "from": "news"
-    },
-    {
-     "label": "증여세 기준",
-     "from": "suggest"
-    },
-    {
-     "label": "증여세 신고",
-     "from": "suggest"
-    },
-    {
-     "label": "증여세율",
-     "from": "suggest"
-    },
-    {
-     "label": "증여세 세율",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "연말 자산가 절세 문의 증가…증여·금융소득 점검",
-     "source": "재경일보",
-     "published_at": "2026-12-27T08:48:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tcWFfUjNCZVRtcDRQdmhpaWlBemY0ajNVSklENVdvV0ZkaUlIVFI1cjVmaTZfbGhXNVo2QVFIZjBNdXlmTTZjVkpDdw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "자산가 연말 증여 문의 증가…절세 한도 점검",
-     "source": "재경일보",
-     "published_at": "2026-12-27T08:31:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBpamI2QkRzdjdxV3ltdWtqVFlCd0hpRmc0cXUxSkVtajVUVVB3ME1fX21mN2lueGszTE81TWYzZFZVSlJrQzhHTE1tbw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "연말 맞아 ‘세테크’ 분주… “절세 한도·자산 증여 등 점검해야”",
-     "source": "Chosunbiz",
-     "published_at": "2026-12-27T06:04:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdTlfaDJRMWNFZ1ZwRVhzalJid01mYXJzejBSZ0FZN1ctSmRUemJLRDhkejRFbGpXLWt4dGROTzFaeHV3bUtDa1REa3hhdm1DSnRBUkdIdmM1YU9jYkNRejJlSkdUXzd0UXRsOFN2dGNheFEwZEo5Rld6SGJaTlRkWtIBlAFBVV95cUxOSkpxbHNfamlHZ1RBcGNRZURobFZDdFRGdFdqNGdKVFBlVXk1ZHdfa091Vi0xdXZvMHJXVlVNZlRJU3pRSVFjeVR6MGRMOUNHem5oU1NOMzRDWVhaSndoMVhjZloyNG9EOXM3LTZlS2xpQVVXTzcwTlFfekJIWUczemE5RHljS01vbzJqSFZ3U1N4Uk14?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“남편이 이혼직전 9억 아파트 시누이에 증여했어요”",
-     "source": "문화일보",
-     "published_at": "2026-12-26T21:34:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QdDljZnhHaE5iS0NqRFVzYVhkM2h6akRXVGlnMHlMem9YM1BBV2xzZVplbVhhbWF5aF94WDZ5Qm1SUmtkNE1GNDBXb3NOdW8w?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "유류분, 아버지가 손자에게 준 집도 반환 대상인가요",
-     "source": "로톡",
-     "published_at": "2026-12-26T20:17:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5MUDJnN2lfTl9PZDgtdjhjZmNaRGZnVVdzQmwtcTFtNnJENmdwR1o0MU5WNXRTN0lyaVd5MnJLYV9PdjBvNFZWdkZIbDREdzA?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-27T07:20:00+09:00"
-  },
-  {
-   "rank": 4,
+   "rank": 6,
    "keyword": "天气",
-   "prev_rank": 3,
-   "rank_change": "▼1",
+   "prev_rank": 4,
+   "rank_change": "▼2",
    "traffic": "500+",
-   "heat_score": 67,
+   "heat_score": 61,
    "news_count": 12,
    "news_new_1h": 0,
    "news_provider": "Bing News",
@@ -377,29 +563,29 @@
      "provider": "bing_news"
     },
     {
+     "title": "多地气温下降：未来三天天气预报！",
+     "source": "网易",
+     "published_at": "2026-12-26T12:30:00+09:00",
+     "url": "https://www.163.com/v/video/VUE6H4T48.html",
+     "provider": "bing_news"
+    },
+    {
      "title": "《三国志·战棋版》PK16画策下邳特殊天气大改，最新天气系统解析",
      "source": "一点资讯 on MSN",
      "published_at": "2026-12-26T08:08:07+09:00",
      "url": "https://www.msn.cn/zh-cn/weather/%E9%80%9A%E7%94%A8/%E4%B8%89%E5%9B%BD%E5%BF%97-%E6%88%98%E6%A3%8B%E7%89%88-pk16%E7%94%BB%E7%AD%96%E4%B8%8B%E9%82%B3%E7%89%B9%E6%AE%8A%E5%A4%A9%E6%B0%94%E5%A4%A7%E6%94%B9-%E6%9C%80%E6%96%B0%E5%A4%A9%E6%B0%94%E7%B3%BB%E7%BB%9F%E8%A7%A3%E6%9E%90/ar-AA2klQDu",
-     "provider": "bing_news"
-    },
-    {
-     "title": "50岁，他成了天气军师，给你预报日照金山",
-     "source": "虎嗅网",
-     "published_at": "2026-12-26T03:58:00+09:00",
-     "url": "https://www.huxiu.com/article/4917253.html",
      "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-27T07:20:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 7,
    "keyword": "天気",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "prev_rank": 5,
+   "rank_change": "▼2",
    "traffic": "100+",
-   "heat_score": 44,
+   "heat_score": 38,
    "news_count": 1,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -446,16 +632,16 @@
    "pub_at": "2026-12-27T07:10:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 8,
    "keyword": "예금",
-   "prev_rank": 5,
-   "rank_change": "▼1",
+   "prev_rank": 6,
+   "rank_change": "▼2",
    "traffic": "2000+",
-   "heat_score": 78,
-   "news_count": 62,
-   "news_new_1h": 2,
+   "heat_score": 72,
+   "news_count": 64,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"정기예금 금리 줄인상, 시장금리 상승 반영\" — 시사매거진 등 62건이 함께 보도됐어요.",
+   "summary": "\"정기예금 금리 줄인상, 시장금리 상승 반영\" — 시사매거진 등 64건이 함께 보도됐어요.",
    "related_naver": [
     "예금 금리",
     "예금이자계산기",
@@ -472,11 +658,11 @@
      "from": "news"
     },
     {
-     "label": "은행",
+     "label": "이전",
      "from": "news"
     },
     {
-     "label": "이전",
+     "label": "은행",
      "from": "news"
     },
     {
@@ -496,7 +682,7 @@
      "from": "suggest"
     },
     {
-     "label": "예금주",
+     "label": "예금보험공사 채용",
      "from": "suggest"
     }
    ],
@@ -540,16 +726,16 @@
    "pub_at": "2026-12-27T07:00:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 9,
    "keyword": "김영철",
-   "prev_rank": 6,
-   "rank_change": "▼1",
+   "prev_rank": 7,
+   "rank_change": "▼2",
    "traffic": "5000+",
-   "heat_score": 76,
-   "news_count": 40,
+   "heat_score": 70,
+   "news_count": 39,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"오나라·서장훈·김영철 52세 동갑…시상식과 방송 인연\" — 재경일보 등 40건이 함께 보도됐어요.",
+   "summary": "\"오나라·서장훈·김영철 52세 동갑…시상식과 방송 인연\" — 재경일보 등 39건이 함께 보도됐어요.",
    "related_naver": [
     "김영철의 파워FM",
     "김영철 나무위키",
@@ -634,12 +820,12 @@
    "pub_at": "2026-12-27T06:50:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 10,
    "keyword": "นิวคาสเซิล พบ แมนซิตี",
-   "prev_rank": 7,
-   "rank_change": "▼1",
+   "prev_rank": 8,
+   "rank_change": "▼2",
    "traffic": "100+",
-   "heat_score": 41,
+   "heat_score": 35,
    "news_count": 4,
    "news_new_1h": 0,
    "news_provider": "Bing News",
@@ -678,157 +864,14 @@
      "provider": "bing_news"
     },
     {
-     "title": "ถ่ายทอดสด อาร์เซนอล พบ แมนยู ดูบอลสด แนะจุดดูบอลฟรี พรีเมียร์ ...",
+     "title": "ถ่ายทอดสด อาร์เซนอล พบ แมนยู ดูบอลสด เช็กผลบอลสด พรีเมียร์ลีก ...",
      "source": "ฐานเศรษฐกิจ on MSN",
      "published_at": "2026-12-20T12:31:58+09:00",
-     "url": "https://www.msn.com/th-th/news/other/%E0%B8%96%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%97%E0%B8%AD%E0%B8%94%E0%B8%AA%E0%B8%94-%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%8B%E0%B8%99%E0%B8%AD%E0%B8%A5-%E0%B8%9E%E0%B8%9A-%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%A2%E0%B8%B9-%E0%B8%94%E0%B8%B9%E0%B8%9A%E0%B8%AD%E0%B8%A5%E0%B8%AA%E0%B8%94-%E0%B9%81%E0%B8%99%E0%B8%B0%E0%B8%88%E0%B8%B8%E0%B8%94%E0%B8%94%E0%B8%B9%E0%B8%9A%E0%B8%AD%E0%B8%A5%E0%B8%9F%E0%B8%A3%E0%B8%B5-%E0%B8%9E%E0%B8%A3%E0%B8%B5%E0%B9%80%E0%B8%A1%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B9%8C%E0%B8%A5%E0%B8%B5%E0%B8%81%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%99%E0%B8%B5%E0%B9%89-2330-%E0%B8%99/ar-AA2jW9Zr",
+     "url": "https://www.msn.com/th-th/sports/general/%E0%B8%96%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%97%E0%B8%AD%E0%B8%94%E0%B8%AA%E0%B8%94-%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%8B%E0%B8%99%E0%B8%AD%E0%B8%A5-%E0%B8%9E%E0%B8%9A-%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%A2%E0%B8%B9-%E0%B8%94%E0%B8%B9%E0%B8%9A%E0%B8%AD%E0%B8%A5%E0%B8%AA%E0%B8%94-%E0%B9%80%E0%B8%8A%E0%B9%87%E0%B8%81%E0%B8%9C%E0%B8%A5%E0%B8%9A%E0%B8%AD%E0%B8%A5%E0%B8%AA%E0%B8%94-%E0%B8%9E%E0%B8%A3%E0%B8%B5%E0%B9%80%E0%B8%A1%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B9%8C%E0%B8%A5%E0%B8%B5%E0%B8%81%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%99%E0%B8%B5%E0%B9%89/ar-AA2jW9Zr",
      "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-27T06:50:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "newcastle đấu với man city",
-   "prev_rank": 8,
-   "rank_change": "▼1",
-   "traffic": "100+",
-   "heat_score": 32,
-   "news_count": 1,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"뉴캐슬 대 맨체스터 시티 생중계: 뉴캐슬이 0-0 무승부에서 우위를 점하고 있…\" — Vietnam.vn 보도로 순위에 올랐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "newcastle đấu với man city trực tiếp kênh nào",
-     "from": "suggest"
-    },
-    {
-     "label": "newcastle đấu với man city trực tiếp",
-     "from": "suggest"
-    },
-    {
-     "label": "newcastle đấu với man city soi kèo",
-     "from": "suggest"
-    },
-    {
-     "label": "newcastle đấu với man city nhận định",
-     "from": "suggest"
-    },
-    {
-     "label": "newcastle đấu với man city kênh nào",
-     "from": "suggest"
-    },
-    {
-     "label": "newcastle đấu với man city ai thắng",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "뉴캐슬 대 맨체스터 시티 생중계: 뉴캐슬이 0-0 무승부에서 우위를 점하고 있습니다.",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-27T05:57:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMFVCNjAtaHIxcnI0UXMwTzgzeV9weTlhUDAzcERkU0VtdDhPbUJUb1hlNXVxUms5ajhoaTRqZVNJNHVtOWZWN01QWDM3VF9LOF9KNllQTThMdE90NlB5eS1KMks2SmJxbHZ2dDZZZG1fRUZ5LW92em9GU2xzbE1EWk0yZE52SjJ2bzRLRlpuY0pEOVpCYzRRblJUdm9fR1E5UUtLQnNpTzJrRkluc3Y0WHAwSlplSjJoSTR4ZXBVR2ZldGdhVEZ4NXZ3?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-27T06:50:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "인도",
-   "prev_rank": 9,
-   "rank_change": "▼1",
-   "traffic": "1000+",
-   "heat_score": 65,
-   "news_count": 99,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"유엔, 올해 대북 인도지원 제재 면제 최소 10건…지난해의 10배\" — 뉴스1 등 99건이 함께 보도됐어요.",
-   "related_naver": [
-    "인도네시아",
-    "인도 환율",
-    "인도 시간",
-    "인도네시아 환율",
-    "인도 수도",
-    "인도 인구",
-    "구미 인동 맛집",
-    "로얄캐닌 인도어"
-   ],
-   "related_topics": [
-    {
-     "label": "사이버캡",
-     "from": "news"
-    },
-    {
-     "label": "테슬라",
-     "from": "news"
-    },
-    {
-     "label": "올해",
-     "from": "news"
-    },
-    {
-     "label": "대북",
-     "from": "news"
-    },
-    {
-     "label": "인도네시아",
-     "from": "suggest"
-    },
-    {
-     "label": "인도인",
-     "from": "suggest"
-    },
-    {
-     "label": "인도네시아 환율",
-     "from": "suggest"
-    },
-    {
-     "label": "인도 수도",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "유엔, 올해 대북 인도지원 제재 면제 최소 10건…지난해의 10배",
-     "source": "뉴스1",
-     "published_at": "2026-12-27T09:06:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05ajB2OE4tNG5uS25KLUxlajBSUkR1dmJaVUUyWjJOcXNQRTlsajhRYjNtN0laQnZMb2dTNjRSbV96cXJvUEMxcEhaY2ZLVWRm?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "삼성전자, 인도서 OLED 부품 관세 분쟁…현지 최고경영진 소환",
-     "source": "제민일보",
-     "published_at": "2026-12-27T08:38:30+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fMWt5bVpPMEd5ZTlkaEtnbEx1UjBDV0drcER4WXJralVpc3BhRS1nSVFyMm1aYUVyeUdDUVE1bTh4cmdtME1IR1doM1dUQlZnVFcxZ1pKdVZHWXc4R3M3RHpVVlo4bU0?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "인도 불법 탄광 폭발·폭설 피해 잇따라",
-     "source": "재경일보",
-     "published_at": "2026-12-27T08:19:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wYjJNMFBHRUxRNlFHZEhhTjRjYXVxRDk2VWMwYnIwRExFZzdJMWp1NUdlcW1kcDA5b0NZOS01UVh4aFRmODFyN3VrOA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[로펌 iN] 법무법인 바른, 인도 로펌 ELP와 MOU",
-     "source": "리걸타임즈",
-     "published_at": "2026-12-27T08:07:07+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHSWhTUDRTb09xYlhLekdyMjc4ZXlXS2ZJbE9iR20wVGY1emRyc2ZOX1l6UUZqYmVaa1pzM1phVjFiUDg5eVoxODJYb3RlQ1o1NDg4SlIwaHRsSWdveF8yc0l0eXFObVdCaHhlV1N5QQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "3배 늘어난 반도체 수출, 85% 5개국 쏠림…\"아세안·인도로 저변 넓혀야\"",
-     "source": "머니투데이",
-     "published_at": "2026-12-27T06:20:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kS2pnbzBLUXpXTjdhckRLdzdDVVRSSXl3ekdGUTRKS2RLN0kzZ1VEYkRRZ24xSVpnU29rM3AzdjdDT2FHS1FVS0dwSEsxMk1mZ2xIam1GRnJYZThoanJvNTg4bHZZdXJHeWow0gFwQVVfeXFMUEFhRnlyVG51RWVtclhmcmFMdnE4cHk5dV9haHRTTElyNzVaSDR4NmVpc3hBWmRxMTEwU2RQeFIydk1CU1FlSXUycG1KbnpaOFY5OTBRWXpZcF9LLXF6QXpKQ3NDbVgtdmtXMTI1d1hCRA?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-27T06:40:00+09:00"
   }
  ],
  "daily": [
@@ -1009,5 +1052,5 @@
   "news_count": 60,
   "at": "2026-12-26T23:55:23+09:00"
  },
- "daily_runs": 41
+ "daily_runs": 42
 }
