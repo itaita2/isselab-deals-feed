@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-28",
- "updated_at": "2026-12-28T08:25:23+09:00",
- "updated_at_unix": 1798413923,
+ "updated_at": "2026-12-28T08:40:23+09:00",
+ "updated_at_unix": 1798414823,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,39 +14,136 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 6,
+   "ok": 5,
    "total": 10
   },
   "google_suggest": {
-   "ok": 8,
+   "ok": 7,
    "total": 10
   },
   "google_news_rss": {
-   "ok": 7,
-   "total": 460,
+   "ok": 8,
+   "total": 364,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 3,
-   "total": 24,
+   "ok": 2,
+   "total": 20,
    "http": 200
   },
-  "news_provider_last": "bing_news",
+  "news_provider_last": "google_news",
   "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-28T08:25:23+09:00"
+  "fetched_at": "2026-12-28T08:40:23+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "머니투데이",
+   "keyword": "치프스 대 포티나이너스",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "200+",
-   "heat_score": 76,
-   "news_count": 100,
-   "news_new_1h": 14,
+   "traffic": "100+",
+   "heat_score": 61,
+   "news_count": 1,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"\"아이유가 뭐 하는 아이유?\"…16년 전 글 소환에 페이커 '진땀'\" — 머니투데이 등 100건이 함께 보도됐어요.",
+   "summary": "\"버펄로-덴버, 샌프란시스코-캔자스시티 격돌…상위권 대결\" — 재경일보 보도로 순위에 올랐어요.",
+   "related_naver": [],
+   "related_topics": [],
+   "articles": [
+    {
+     "title": "버펄로-덴버, 샌프란시스코-캔자스시티 격돌…상위권 대결",
+     "source": "재경일보",
+     "published_at": "2026-12-24T10:05:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pclIxTkNkakhVdVZtdXhqTzVzWEVvU05jVEd2OE12dnF6MkNjd0lqTFNUSzBEMGFzc0J6LWJJMkNLaVdHVmdocGEzTQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-28T07:30:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "klasemen crystal palace vs arsenal",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 68,
+   "news_count": 8,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"Arsenal Ditahan Imbang Crystal Palace 1-1,…\" — distori 등 8건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "Ditahan",
+     "from": "news"
+    },
+    {
+     "label": "Imbang",
+     "from": "news"
+    },
+    {
+     "label": "Arteta",
+     "from": "news"
+    },
+    {
+     "label": "City",
+     "from": "news"
+    },
+    {
+     "label": "klasemen arsenal wfc vs crystal palace women",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "Arsenal Ditahan Imbang Crystal Palace 1-1, Gol Kai Havertz Diwarnai Kontroversi Handball",
+     "source": "distori",
+     "published_at": "2026-12-28T00:39:00+09:00",
+     "url": "https://distori.id/2026/12/28/arsenal-ditahan-imbang-crystal-palace-1-1-gol-kai-havertz-diwarnai-kontroversi-handball/",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Arsenal Ditahan Imbang Crystal Palace",
+     "source": "DEPOK POS",
+     "published_at": "2026-12-28T00:36:00+09:00",
+     "url": "https://www.depokpos.com/2026/12/arsenal-ditahan-imbang-crystal-palace/",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Link Nonton Siaran Crystal Palace vs Arsenal",
+     "source": "Bola.net",
+     "published_at": "2026-12-27T23:58:00+09:00",
+     "url": "https://www.bola.net/inggris/link-nonton-siaran-crystal-palace-vs-arsenal-28-desember-2026-efc74f.html",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Klasemen Liga Inggris: Rashford bawa MU menjauh dari zona merah, Arsenal mulai terancam Man City",
+     "source": "TribunNews.com on MSN",
+     "published_at": "2026-12-27T23:48:12+09:00",
+     "url": "https://www.msn.com/id-id/olahraga/sepak_bola/klasemen-liga-inggris-rashford-bawa-mu-menjauh-dari-zona-merah-arsenal-mulai-terancam-man-city/ar-AA2kqPat",
+     "provider": "bing_news"
+    },
+    {
+     "title": "“Kami justru membuat permainan lebih kacau”: Mikel Arteta soroti peluang terbuang dan pelanggaran saat Arsenal kehilangan keunggulan di markas Crystal Palace",
+     "source": "GOAL",
+     "published_at": "2026-12-27T23:34:00+09:00",
+     "url": "https://www.goal.com/id/berita/kami-justru-membuat-permainan-lebih-kacau-mikel-arteta-soroti-peluang-terbuang-dan-pelanggaran-saat-arsenal-kehilangan-keunggulan-di-markas-crystal-palace/blt69cd0c3e3e74f622",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-28T07:30:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "머니투데이",
+   "prev_rank": 1,
+   "rank_change": "▼2",
+   "traffic": "500+",
+   "heat_score": 90,
+   "news_count": 100,
+   "news_new_1h": 19,
+   "news_provider": "Google News",
+   "summary": "\"'말자쇼' 김영희, KBS 연예대상 대상에 눈물 펑펑…\"범균 선배 고마워\"\" — 머니투데이 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "머니투데이방송",
     "mtn 머니투데이",
@@ -67,11 +164,11 @@
      "from": "news"
     },
     {
-     "label": "AI",
+     "label": "내년",
      "from": "news"
     },
     {
-     "label": "서울",
+     "label": "AI",
      "from": "news"
     },
     {
@@ -93,54 +190,54 @@
    ],
    "articles": [
     {
-     "title": "\"아이유가 뭐 하는 아이유?\"…16년 전 글 소환에 페이커 '진땀'",
+     "title": "'말자쇼' 김영희, KBS 연예대상 대상에 눈물 펑펑…\"범균 선배 고마워\"",
      "source": "머니투데이",
-     "published_at": "2026-12-28T08:19:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WZ3l1WHh3QjJIY05zbEVEQXZCZzRpd3pILV9ycGdxR3hpWk8yVmM5cDFNdzB4ZFZLS0tCS2F1OHRtb2JvX3Z1U3IzbnZKYWFVLWFEUmZFenUzS1o2RzZhUG95Y0hyZTlRYV84NEhnS2NoMFHSAXhBVV95cUxPVXp5TzhYNFBqTzNHV0VLUlp1Ym1TTFNScnhHelJ6VEtZWENsNm5ERlBOQzFIeHdPTFY2OTBnc0dHdU9FSm83YnNLZnpWOWtNblo3azdDcHlYTkNoUVJGNC1PbFBIbnhjX1dESUhoQjl6dTZlRzZtQ1c?oc=5",
+     "published_at": "2026-12-28T08:38:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBRUwxSUE2ang2c0dPc1lULWhOQUMwajdyS0wtSzFNeFVVckNjdTFqbkJLenE3amh4cS0tX0N1cjhRS09WMU85d0YxelBZcjZPemhrUWEzVE5kSGt0WUxZZS1QVGp1YTlWV1lnenRxYW9XVGPSAXhBVV95cUxNUy1zVFp4YlljeFB3R1ZQbmgwSV9JMVRKSDFjZkNFUHFiNXFpUGp2X0J4aEoyMGFpVXc1SnM3aHJGNFZDb1lwbVFCSW9RM3B1MWNvM3FtY1h6M0FRWTRBTTVvMW0xeDVDdm5TSXllc3lhaVFZVWxGelc?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "'현혹' 김영광, 손톱부터 살벌한 순혈 뱀파이어 완벽 소화",
+     "title": "\"SK하이닉스, 4Q 영업익 99조 예상…미중갈등 주시\"-하나",
      "source": "머니투데이",
-     "published_at": "2026-12-28T08:18:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mVDhtODhENUdOaS1UYjRxdThueHRVelBaajl2aEJkSG5PVnNiR0lNX2JhdEZsOXJyS3E5SFZEZjczWm96SExvV21mNHNLOHY0RUU2RWZ3czdaZTcwRGlTNnZjVkRGeTY2NkdWQTZ1QXE3MWvSAXhBVV95cUxOSVFGSXk3OW80aF9ZZWRiYmFDMlRCakhtV3B1Y1VuLTB5Wkdwd19fUktneS1NNDlPVDVKSWZDVlpZeFBhSFFDZ2ZEdmM3UW5BNV9udVlpTnFQYTU3eDNCUHdaWTJtMzFyYXl1b09fRVhSTldOcWhNYWc?oc=5",
+     "published_at": "2026-12-28T08:31:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIbkVhSmRSaHJPYy00SnV5SkRJN3BRZDdQdzh0eWNSb000ZUtjcUhQS254djZuVTZFUHZqdTAyc0IwZkJELVdtejd6cTYyNWhoTEpBRG1BRE4wRm9FUU5rZlcwS3U0MlBf0gFuQVVfeXFMUGlpT3l6Mno3Z0lLR0c2UVFnTXViUnBqekRhdnROOERzQlU2bmZsNDZ1d2hqQ1ljOGd5NnRLYmlxM0kzUTR6TU9Hc1FweU0yT0c3Um8wV0dzUnZKTUNFSWFxLWxyVmRLT1FlVGo4SlE?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "허경환, 2세 태명은 '콩이'…\"콩처럼 예뻐서\" 팔불출 면모",
+     "title": "코스피 내년말 목표치 9000→7500 하향…외인 순매수가 관건-현대차",
      "source": "머니투데이",
-     "published_at": "2026-12-28T08:18:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3OXRwMDRPZ1Q1ZXg5T1dJOUphSHJZNEN2WEpMUUVCYzhEeXhrdmJ1cE5GWERnVk5yZ0FRTE1BQWVERHRjTk44d3REQUJFVzllNGdIN0ZTaFBkMGdWMXlMZlp1UUMtMDgxY0k5UVlrRGM3VUHSAXhBVV95cUxNMjFvUEhXUHB1dEdERVBhYXFVM0Y3MDdwc0l2TDBQNHhINWczaWdjQ1B0dS1CbmFkQTFOSGdlOUx6RTBpckVUclFfYWp1Z3Q1bEZSTExKaURncGZXb0dWSzE2THpWUFQtOXdQYWowSVV1VFpHR3NmTkU?oc=5",
+     "published_at": "2026-12-28T08:30:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MVUpBVnQzc1RBTHctdjRsZDBlN2h2RVJFaGozTDRmTVVHZGZkZUNnQ1JTSmcyYjI1cUNZUkc5V0RjQ25GaFk3bTNmVjNiZ2piRDZUSTBRUEctaDhvUXlaNktfc3o1d1Iy0gFuQVVfeXFMTUNreVRtQ0NKLXBNdWtDQ25QTlBuSXY2bFlBTkh4dHJnMWZRZ3JQaHFRel9MSzRfRlhiODFjZ05pcy1kMklpTk9taFN5VDNsMXhkc3ZzZllwLUc2X0pILWRRMXlyZDJfQktIeUR3bmc?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "'어깨빵→공 패대기 논란' 미국 돌아간 KBO 외인, 다저스 떠나 샌디에이고 이적…송성문과 한솥밥",
+     "title": "한전KPS, 중장기 원전 정비 확대…매수 투자의견 유지-대신",
      "source": "머니투데이",
-     "published_at": "2026-12-28T08:10:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WdnhpWXRfbHozcUxWdnpTaHJ5ekwxN19EV2RrSEExWW1Eb0MzUjRCdlB1bHpkck5hak1LS2JqekhaRWY1UDJOWGtOcG1SNl80TWY2VXFvUlZzdExKM3ItbFEtNmU1SFVqQkHSAW9BVV95cUxNeEtXaWVjd09SaWRvRl82ZTF3VFk0ZlhQdHZqY05mR0RWeHdfdlUzSy05Tkl0SUZVUzk3X2pIVTdOd3psd2QzTHpnSm5CNGd4d1NEY0NUNjJwREVtU2prcUpPa3ZvVlM2ZGRqbmRMXzg?oc=5",
+     "published_at": "2026-12-28T08:30:23+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pVVBiT3Y2dENFNUUzSGYwSzNsWXZod2xDOVZjNFdrVElfLVJNT1B5Y2lPUWszTVV4LXJPelVETkZ4UVpFQ09mc180V1dqbEVReVNaaXpVcmV4RDBwOTU2eUJhczZQNzZG0gFuQVVfeXFMTU45Q096N2pLcWxsLTZCNHFIS0dWMXlRQm8xS2dOWVd3anZCOFRtVlJTV2xZaUE1MXhETTliQnVSSURtWUNYS0xnaDZEUVhDeVVvMjhwdExFU0tJTEY2bGlDQzE5VGFCQ3E4V1dkUnc?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "'틈만나면,' 김원희, 절친 유재석 앞에서 '몸치설' 전면 반박…\"사실무근\"",
+     "title": "탄핵소추단 \"대법관 헌재 증언대 서야…조희대 왜 극도로 두려워하나\"",
      "source": "머니투데이",
-     "published_at": "2026-12-28T08:08:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVS0tuZlpmS2w2cTEzM1pMY0pIa25aMFVGN1M1cW91cEQ1ZjhBOVgxRnhSR0RqTzJydU9KVnNmQmZXakVFLTl1eEhSa0dFZzJSNHBmeDAtNURpNndFOW5KTjZQZXBfRFktNEctOHc0TmVYdWvSAXhBVV95cUxPRnVxbDFadkVnNjVQN2dTV2FVdlJab3FmUTIydEF6c3hMOV9JSXZGRjBrQ3FCTlpWeXlFR29GYXJlLWwzT3lnWDRWWEJNeXp1dzlQUWhYdlpaakUxYWRla1ZnU0dkM0J5QVJHMmt4Y1hlVDlzaHdJTFg?oc=5",
+     "published_at": "2026-12-28T08:28:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZTFVYOENMQnBNOXpkdG9ZMHh5eEt3QkJfdGM5bTlHRnRJb29mblhZengxWUotTzV2ZTltVi1DLU43V2k2Yk5MUFJjWDlNRnl6RW9BSm5UdDNiOWQxelZqeFYtRVV0dlYwLWszRtIBckFVX3lxTE43U3ZLMUtWMzhjcFU4d0h2eUhTQWprTXVDWnkxaEtxRnAzRDFIWGJEWjdoWUJjZ29aamRUMWVjUm5SeGZtRTQwT0xqSjBmenlBaWFYeGp6cG9iSTZGOGJaWUc3ZURVN1BySFhfc1Zlc2VwUQ?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-28T07:20:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 4,
    "keyword": "캄보디아",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 73,
+   "heat_score": 81,
    "news_count": 91,
-   "news_new_1h": 2,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"[속보] 경주시 캄보디아 구금 공무원 석방 외교 총력전\" — 대구일보 등 91건이 함께 보도됐어요.",
+   "summary": "\"경주시 공무원, 캄보디아서 인신매매 혐의로 구금\" — 뉴스핌 등 91건이 함께 보도됐어요.",
    "related_naver": [
     "캄보디아 여행",
     "캄보디아 납치",
@@ -187,13 +284,6 @@
    ],
    "articles": [
     {
-     "title": "[속보] 경주시 캄보디아 구금 공무원 석방 외교 총력전",
-     "source": "대구일보",
-     "published_at": "2026-12-28T07:56:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Qb0ZNcENCS3QyX3AxbU9ZTlotdm1yRndvMnNPTkR2aC15MS1yZ3gyVkp2eF9vUHQ4Nm5kb2trWjdpS1JIVUtDNFBFajVsb3VNenk1Zk1ud1VLd3B0dFpSY2dEWFdzSUlY?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "경주시 공무원, 캄보디아서 인신매매 혐의로 구금",
      "source": "뉴스핌",
      "published_at": "2026-12-28T07:36:00+09:00",
@@ -205,6 +295,13 @@
      "source": "메가충청뉴스",
      "published_at": "2026-12-28T07:25:22+09:00",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OVFJHZ0ppSlhLcjY3eUYwQUl6ZEdaemloeEZlb21XdVFMQWs5b3p2N0I4a0I4Slp1LUdaYmNQUktyaVdfb1NybUNDcFpoZnZiR0Y5NDhLMHA5Y0JldWd6ckpkcDNoWTdOUmRxVQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "계절근로자 데리러 간 경주시 공무원, 캄보디아서 '인신매매 혐의' 구금",
+     "source": "MBC 뉴스",
+     "published_at": "2026-12-28T07:21:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5sbEFhTzlUV1JGalRrQ2VrNUcwc1BVeHdMb0pCaHhxWkItY01WVUt3YkpiTzRsUWlJS2k5TFNvLVN0V3hGVUZSWk9JV3BDRGMtM3ltb3FKb3ZoNDJBYkVVZkNKMzNkRk9BbWRrdkl2WXFGT1F5RWxaUmdINNIBe0FVX3lxTE1aak9GQjE2WjkteHBTSUE4OVo4WURPa3dObEhhVUVWSC1vOVJaZDUxbFMwTDBfbFlkN2hlNlpSS1BMUDd0ekZYRzlqbnh5bEpWMkJoLTIxcDN3Rm5OczlIWlF4bVdQWi1qRzdjYi1WQmxFTkRmUk9GRnhtbw?oc=5",
      "provider": "google_news"
     },
     {
@@ -225,12 +322,12 @@
    "pub_at": "2026-12-28T07:20:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 5,
    "keyword": "대동",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 68,
+   "heat_score": 77,
    "news_count": 77,
    "news_new_1h": 1,
    "news_provider": "Google News",
@@ -251,15 +348,15 @@
      "from": "news"
     },
     {
-     "label": "신청",
-     "from": "news"
-    },
-    {
      "label": "농기계",
      "from": "news"
     },
     {
-     "label": "강화",
+     "label": "신청",
+     "from": "news"
+    },
+    {
+     "label": "농슬라",
      "from": "news"
     },
     {
@@ -302,29 +399,29 @@
      "provider": "google_news"
     },
     {
-     "title": "디지털 농업 선도 대동그룹, 농기계로 시작 '3대 스마트 미래 신사업' 전략 발표",
-     "source": "다나와 자동차",
-     "published_at": "2026-12-27T22:46:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52R2g4LW1pUWt1X2tBM25DNFBhV0VJR0xBalZ6Vk0xb3hvUlplSzV2TmhLNjcyUXhLQ3dwQ2luZWVMeml0UDRvNDRtSE03T2dPZ2F2UlRYQlJqVGtWVmc?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "대동 인수전에···인도 타페·美 플래티넘 참여 저울질",
      "source": "매일경제",
      "published_at": "2026-12-27T18:56:27+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14YjZYeW9rR2VzeE5GS01jT05tbFh3b0E0RlhkRkh4Vjd5TUVIOGhTek9fSEhPT3VaaWtXTUlheWZwY2tBTkZfS2xpSGRRSzBnMjhEQlV3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'농슬라' 대동 M&A에 印 타페·美 PEF 참전",
+     "source": "한국경제",
+     "published_at": "2026-12-27T17:17:17+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wd0Z6M2JQd3VqS21wNWdiWXl0UUNxY1BNQ01qMDUzdS1hWGZ0YXZLSTV5OGozc2h0RTFkOFBweWNxQ28yeXZiU2o0Qk5IenF1OW5PUnlRLUpHUQ?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-28T07:20:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 6,
    "keyword": "crystal palace f.c. vs arsenal f.c. standings",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 4,
+   "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 42,
+   "heat_score": 50,
    "news_count": 1,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -343,12 +440,12 @@
    "pub_at": "2026-12-28T07:10:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 7,
    "keyword": "thứ hạng của crystal palace gặp arsenal",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 5,
+   "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 51,
+   "heat_score": 59,
    "news_count": 12,
    "news_new_1h": 0,
    "news_provider": "Bing News",
@@ -368,7 +465,7 @@
      "from": "news"
     },
     {
-     "label": "ti",
+     "label": "Man",
      "from": "news"
     }
    ],
@@ -378,6 +475,13 @@
      "source": "Bongdaplus.vn",
      "published_at": "2026-12-27T20:15:00+09:00",
      "url": "https://bongdaplus.vn/ngoai-hang-anh/nhan-dinh-bong-da-crystal-palace-vs-arsenal-02h00-ngay-28-12-arsenal-doi-mat-cam-bay-selhurst-park-5336312612.html",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Hòa Crystal Palace, Arsenal bị Man City bám đuổi quyết liệt",
+     "source": "Báo Giáo dục và Thời đại Online",
+     "published_at": "2026-12-27T17:29:00+09:00",
+     "url": "https://giaoducthoidai.vn/hoa-crystal-palace-arsenal-bi-man-city-bam-duoi-quyet-liet-post804372.html",
      "provider": "bing_news"
     },
     {
@@ -400,24 +504,72 @@
      "published_at": "2026-12-27T16:30:00+09:00",
      "url": "https://vtcnews.vn/suyt-hoa-man-utd-arsenal-lai-mat-diem-truoc-doi-dua-tru-hang-ar1060167.html",
      "provider": "bing_news"
-    },
-    {
-     "title": "Kết quả Ngoại hạng Anh hôm nay 28/12: MU thắng Nottingham, Arsenal gây thất vọng",
-     "source": "Việt Báo",
-     "published_at": "2026-12-27T16:24:00+09:00",
-     "url": "https://vietbao.vn/ket-qua-ngoai-hang-anh-hom-nay-2812-mu-thang-nottingham-arsenal-gay-that-vong-620196.html",
-     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-28T07:10:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 8,
+   "keyword": "al-nassr vs al wasl f.c. standings",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 54,
+   "news_count": 3,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"제이크 폴 둠베에 KO패…은퇴 공약 뒤 KSI 맞대결 계약 주장\" — Dosya Haber 등 3건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "제이크",
+     "from": "news"
+    },
+    {
+     "label": "둠베에",
+     "from": "news"
+    },
+    {
+     "label": "KO패",
+     "from": "news"
+    },
+    {
+     "label": "al-nassr vs al wasl f.c. standings time",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "제이크 폴 둠베에 KO패…은퇴 공약 뒤 KSI 맞대결 계약 주장",
+     "source": "Dosya Haber",
+     "published_at": "2026-12-25T19:52:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IZWM1al9oU09hSThuY1hiMW1jTzV4VENOMGlQOVROaDZ3VXRhQU5HMk12aC1TLXZwVlA2OGFERXRtTHA5T0ZIc3ZrS1EwRWo4Y3dNRTAxQl9aSU1kUjVHbkJoYlJ5UlB0MkE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "제이크 폴, 두바이 복귀전서 세드릭 둠베에 6라운드 KO패",
+     "source": "Dosya Haber",
+     "published_at": "2026-12-25T19:36:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1OEZZcUdlY3M0M2p1S0tnTGgzUWtnRzAybHlJUERQNG4xNHpQRXFCTEV2TWhFc3pnc2xBdDVmemFyMExkOTJuc1QxbG94eV9ZelUxazVmMDZUczRXWkJmMURDVGRlSVE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "대한항공, OK저축은행 꺾고 5연승…정지석 트리플크라운",
+     "source": "Dosya Haber",
+     "published_at": "2026-12-24T23:43:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fOWtEckdZNjNMVFJwR3NFUUZoTDFkN05NejBVSGZKdWxIMFV3TTM1X09IRWNVSUhNMFIwTjhROFB2ZmN5UkI5NlI2YzhPQ1dJVjFhaXhZV0hUUXQ3ckFiZXpyS08tNzQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-28T07:00:00+09:00"
+  },
+  {
+   "rank": 9,
    "keyword": "天気",
-   "prev_rank": 1,
-   "rank_change": "▼5",
+   "prev_rank": 6,
+   "rank_change": "▼3",
    "traffic": "200+",
-   "heat_score": 36,
+   "heat_score": 41,
    "news_count": 1,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -464,16 +616,16 @@
    "pub_at": "2026-12-28T07:00:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 10,
    "keyword": "조세",
-   "prev_rank": 2,
-   "rank_change": "▼5",
+   "prev_rank": 7,
+   "rank_change": "▼3",
    "traffic": "1000+",
-   "heat_score": 62,
+   "heat_score": 72,
    "news_count": 90,
-   "news_new_1h": 5,
+   "news_new_1h": 8,
    "news_provider": "Google News",
-   "summary": "\"\"中기업들, 美앤트로픽의 中소프트웨어·자료 접근 잇따라 제한\"\" — 조세금융신문 등 90건이 함께 보도됐어요.",
+   "summary": "\"영국서 잇단 사이버공격…최대이동통신업체 보다폰도 피해\" — 조세금융신문 등 90건이 함께 보도됐어요.",
    "related_naver": [
     "조세호",
     "조셉트",
@@ -520,242 +672,42 @@
    ],
    "articles": [
     {
+     "title": "영국서 잇단 사이버공격…최대이동통신업체 보다폰도 피해",
+     "source": "조세금융신문",
+     "published_at": "2026-12-28T08:35:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IMjIxMUVhZ1FSRTE1NzJCRWZWM0h2Wl81ZDQ5T1RWalc4SWdXMzVrT2pBYXhYUDBQQXZsLWFvdXI5Ym5UV0YwdDRyUnJNanhQcUtxQVc3VFJEd242amFjekZsNA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[인터뷰] “세무조사부터 형사재판까지 한 번에”…김종근 변호사의 ‘원스톱’ 파워",
+     "source": "세정일보",
+     "published_at": "2026-12-28T08:28:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RRG1mMGhJQUFFbDV6QW5KX2FndEpjcG5ZSHhEbXI0VnVxOU1xVXlTTXV3b2ZndXNoV0tTY2ZUTDBXVVMyNERwbE95d2JoZWc1enB6dHhQWDd5RzY3Z1hOby1zWW8tMzY0Y2NrSw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "올해 코스피 마지막 사흘…배당락·美금리·FOMC 의사록 외인 수급은?",
+     "source": "조세일보",
+     "published_at": "2026-12-28T08:28:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QU3dibThxaUVyYlkzQ2hFMlRaX3A3YjhlZzVXQ0h3bGhEVVMwdUc1RWVYdmo2bTFLWGRwckZmdEVXUHBfNnlsOEdGdlgzZVZZY3oxWEp3dWxsTnRROHBpQ2RyanozVDdyUFgxbmVVcEJWRFZm?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"매그니피센트7은 잊어라\"…월가, 내년 AI 초대형 기술주 주목",
+     "source": "조세금융신문",
+     "published_at": "2026-12-28T08:27:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCdWRRRklaZXVzcm8zaU1qUmhuTXl3a2Q2M0hxbFNFS2dvSFhQdmJuRFg3ZE8zUjVRNmtIZWZqWm5DbHJrclRSZFEybUpwTUlRdkRLWFdoTkQtTHFhdHk4eg?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "\"中기업들, 美앤트로픽의 中소프트웨어·자료 접근 잇따라 제한\"",
      "source": "조세금융신문",
      "published_at": "2026-12-28T08:17:04+09:00",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uUGtDbFFSckhmMmVONDJ5YU4zRHpJX2tEMnNSRUhkcy1NYzYtc1NXdmlXMEk2dkVNeEs0MVlaV0t2dFBGeGZMQThhNm9TYnJuMGRsUFdDNFFNX3NmamNfM29Yaw?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "오너가 임원 10명 중 8명 '사장급 이상'…회장·부회장만 127명",
-     "source": "조세일보",
-     "published_at": "2026-12-28T08:09:20+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JdHBoM0ZmVWplTkNsLWZYdjBaSnVyTXV1b1dCVFpaU2puQ0FoaDd2UlBhN3ExRk5feHo4b2Fkc3lMYkVLUVlJQWJJenhjWW5RWkRiQ0ZUczllUk0xeEFWem9PcFdkMEN0RjVuNlQ1NzBMQVhz?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "오픈AI 사장 \"AI코드도 개발자 책임…정부·민간 안보표준 시급\"",
-     "source": "조세금융신문",
-     "published_at": "2026-12-28T08:08:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4ybTVlX0pkSS1KQzdqbG80bDJ3c1U2LVFadDdjbnV4WEpYSEdiTWFwR0NoSWlYWUxaMTUtVC1PSGJwdGFWYkV0cms3V2taYmxHdGRJLXpEajZOWG1uajEwWA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "독점판매권의 대가…한미조세협약상 '사용료소득 해당하지 않아' [판례연구]",
-     "source": "조세일보",
-     "published_at": "2026-12-28T08:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44R21nZlVIaDV2cFhVZVdLN3E5eXNIaGdSSU5hamp4Y2FUU3BfejBydG5TN1pjMlVzS0JVbGZhekFOWFVvbl9xWmpvU08tZWZZbVhWVktFeVNHM3VYTVVkU2pGTDBUQVAzZHUyWUVUYjhnbGdM?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[판세] 10년의 제척기간 적용되는 구 국기법 ‘사기나 그 밖의 부정한 행위’의 요건",
-     "source": "세정일보",
-     "published_at": "2026-12-28T07:27:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMLW9lbzNpQU1aR3RiX2pBOWpEVE43YXBNQXE5aFJyY0RRQTdpWUV1dldkYUt2VkZmRHBMNVhFWXd2RXhDaFR5ZEVNMHVSdUMtN0o4WmhWcjdSaXd6TTRhMVVqaE55RV9RZXhoeQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-28T06:50:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "날씨",
-   "prev_rank": 3,
-   "rank_change": "▼5",
-   "traffic": "500000+",
-   "heat_score": 79,
-   "news_count": 100,
-   "news_new_1h": 10,
-   "news_provider": "Google News",
-   "summary": "\"[오늘 날씨] 중부·호남 눈비⋯서울 영하 4도\" — 아이뉴스24 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "오늘날씨",
-    "잔잔한 파도에, 부부의 화창한 날씨 시즌2",
-    "서울 날씨",
-    "날씨예보",
-    "부산 날씨",
-    "전국날씨",
-    "대구날씨",
-    "대전 날씨"
-   ],
-   "related_topics": [
-    {
-     "label": "출근길",
-     "from": "news"
-    },
-    {
-     "label": "수도권",
-     "from": "news"
-    },
-    {
-     "label": "중부",
-     "from": "news"
-    },
-    {
-     "label": "곳곳",
-     "from": "news"
-    },
-    {
-     "label": "날씨예보",
-     "from": "suggest"
-    },
-    {
-     "label": "날씨누리",
-     "from": "suggest"
-    },
-    {
-     "label": "날씨 서울",
-     "from": "suggest"
-    },
-    {
-     "label": "날씨부산",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "[오늘 날씨] 중부·호남 눈비⋯서울 영하 4도",
-     "source": "아이뉴스24",
-     "published_at": "2026-12-28T08:21:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9TQnpOUzM1ZERrbFJPcThLSzdJd3JBVDYwbXVidFFGdmRQV29TRkpDVkhDVXhsUWZvZWUtX2p5TGw2YU9HeEc4dFk0OA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[전국 지역별 오늘의 날씨 및 내일날씨]오늘 아침까지 중부지방/전북 중심 눈, 빙판길/도로 살얼음 유의!",
-     "source": "이코노미톡뉴스",
-     "published_at": "2026-12-28T08:12:31+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QazJDVmdBZ0JkMkFuNzNDMi16andLTktLeGYtUkpIb2lHVHVDUUhsbWMxbUtYQlNYMnVMX0h1SkJSaEx0SGFFRjJWbDBubjJ6QlFwaUJUcmdtTFB1SFllVFpod1daLVRLb3N2eWRn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "7년 만에 돌아온 '겨울왕국' 축제‥날씨는 변수",
-     "source": "MBC 뉴스",
-     "published_at": "2026-12-28T08:06:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFUEhvVjFyMkFSd3N1SkhKQ2g4WXJWMUc2N0x4Q2xOSjVlNHBMcnpIYzNackQyVkp6eFVRSWlBeDg0dVNWbGtGM2R3eWRfbWplWGlpMC15NGZtS25ENGM4YU9GSHdhWjNxcDJEaWFyemlfLXlTX29RWDNLSdIBe0FVX3lxTE1fSzloTXJITU9razZ0ZlVqcUl3N3NERWlISXBjeHpLeHFpT0tCaFVTaEp2amdjRVRBeEZ4OTJ4UjhhR2kwV1BFci1NT2Q1bHRtaDQzS3lCdVFWWEJ1eHVGUjNDRnNWMzRCRFlmc3RURjVBblZ6M1hTMlVhSQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[날씨] 추위 풀리고 아침까지 중부·전북 눈…출근길 빙판 주의",
-     "source": "연합뉴스TV",
-     "published_at": "2026-12-28T08:02:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41VVozZFNBblBWc1NrTXlaMUpYY3ItTW1yWEMxbUI2WjFHaHZWOFhXVURHc0F2NFdVMWRuZVhibVdlakhQSEJmRkJpZXc3Rzc5MllfN2ROQU1yNmN2WGpxQS1USkRDMEE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[날씨]출근길 곳곳 눈·비…아침 최저기온 영하 7도",
-     "source": "아시아경제",
-     "published_at": "2026-12-28T07:56:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xZy1yYVdNaXNOb0hnU3ZGX0VZU2VUYzVfVnVSX3BvaHBMcThuRC1qSnlmNFZJcXViMnMtUFpRQTFwUTctZXV6U2tONzk5TjdqUzRmWGd0TDlabXRDRkY3cg?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-28T06:40:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "ลำดับของ คริสตัลพาเลซ พบ อาร์เซนอล",
-   "prev_rank": 4,
-   "rank_change": "▼5",
-   "traffic": "500+",
-   "heat_score": 29,
-   "news_count": 1,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"ดูดวงรายสัปดาห์ 28 ธันวาคม 2569 ถึง 3 มกราค…\" — The Thaiger 보도로 순위에 올랐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "ลําดับของ คริสตัลพาเลซ พบ อาร์เซนอล",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "ดูดวงรายสัปดาห์ 28 ธันวาคม 2569 ถึง 3 มกราคม 2570 ทั้ง 12 ราศี",
-     "source": "The Thaiger",
-     "published_at": "2026-12-27T23:01:00+09:00",
-     "url": "https://thethaiger.com/th/news/1646560/",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-28T06:40:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "สภาพอากาศ",
-   "prev_rank": 5,
-   "rank_change": "▼5",
-   "traffic": "1000+",
-   "heat_score": 40,
-   "news_count": 11,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"สภาพอากาศวันนี้ -2 ม.ค.เหนือ อีสาน อากาศเย็…\" — ฐานเศรษฐกิจ 등 11건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "สภาพอากาศ 민둥산",
-     "from": "suggest"
-    },
-    {
-     "label": "สภาพอากาศ ชลบุรี วันนี้",
-     "from": "suggest"
-    },
-    {
-     "label": "สภาพอากาศ คังนึง",
-     "from": "suggest"
-    },
-    {
-     "label": "สภาพอากาศ 지리산",
-     "from": "suggest"
-    },
-    {
-     "label": "สภาพอากาศ 意味",
-     "from": "suggest"
-    },
-    {
-     "label": "สภาพอากาศ 意味 中文",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "สภาพอากาศวันนี้ -2 ม.ค.เหนือ อีสาน อากาศเย็นถึงหนาว ใต้ฝนหนักบาง ...",
-     "source": "ฐานเศรษฐกิจ",
-     "published_at": "2026-12-27T10:30:00+09:00",
-     "url": "https://www.thansettakij.com/general-news/676706",
-     "provider": "bing_news"
-    },
-    {
-     "title": "สภาพอากาศวันนี้! เหนือ-อีสานหนาวต่อเนื่อง กทม. ต่ำสุด 19 องศาฯ",
-     "source": "พีพีทีวี เอชดี ช่อง 36 on MSN",
-     "published_at": "2026-12-27T02:26:44+09:00",
-     "url": "https://www.msn.com/th-th/weather/general/%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%99%E0%B8%B5%E0%B9%89-%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B8%B7%E0%B8%AD-%E0%B8%AD%E0%B8%B5%E0%B8%AA%E0%B8%B2%E0%B8%99%E0%B8%AB%E0%B8%99%E0%B8%B2%E0%B8%A7%E0%B8%95%E0%B9%88%E0%B8%AD%E0%B9%80%E0%B8%99%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87-%E0%B8%81%E0%B8%97%E0%B8%A1-%E0%B8%95%E0%B9%88%E0%B8%B3%E0%B8%AA%E0%B8%B8%E0%B8%94-19-%E0%B8%AD%E0%B8%87%E0%B8%A8%E0%B8%B2%E0%B8%AF/ar-AA2knR1G",
-     "provider": "bing_news"
-    },
-    {
-     "title": "สภาพอากาศวันนี้ กทม.อากาศเย็น อุณหภูมิจะลดลง 1-2 องศาเซลเซียส",
-     "source": "Thai PBS",
-     "published_at": "2026-12-27T01:00:00+09:00",
-     "url": "https://www.thaipbs.or.th/news/content/574854",
-     "provider": "bing_news"
-    },
-    {
-     "title": "สภาพอากาศวันนี้ -1 ม.ค.70 ไทยตอนบนอากาศเย็น ยอดดอยหนาวจัด -ใต้ฝน ...",
-     "source": "ฐานเศรษฐกิจ",
-     "published_at": "2026-12-26T10:29:00+09:00",
-     "url": "https://www.thansettakij.com/general-news/676678",
-     "provider": "bing_news"
-    },
-    {
-     "title": "สภาพอากาศวันนี้ มวลอากาศเย็นระลอกใหม่ปกคลุมไทย กทม. ลด 2-4 องศาฯ",
-     "source": "พีพีทีวี เอชดี ช่อง 36",
-     "published_at": "2026-12-26T00:56:00+09:00",
-     "url": "https://www.pptvhd36.com/news/%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A1/289399",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-28T06:40:00+09:00"
   }
  ],
  "daily": [
@@ -936,5 +888,5 @@
   "news_count": 3,
   "at": "2026-12-27T23:55:23+09:00"
  },
- "daily_runs": 36
+ "daily_runs": 37
 }
