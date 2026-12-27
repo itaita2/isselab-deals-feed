@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-27",
- "updated_at": "2026-12-27T09:10:25+09:00",
- "updated_at_unix": 1798330225,
+ "updated_at": "2026-12-27T09:25:23+09:00",
+ "updated_at_unix": 1798331123,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,31 +22,125 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 7,
-   "total": 367,
+   "ok": 8,
+   "total": 371,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 3,
-   "total": 28,
+   "ok": 2,
+   "total": 16,
    "http": 200
   },
   "news_provider_last": "google_news",
   "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-27T09:10:25+09:00"
+  "fetched_at": "2026-12-27T09:25:23+09:00"
  },
  "realtime": [
   {
    "rank": 1,
+   "keyword": "이재명",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "1000+",
+   "heat_score": 92,
+   "news_count": 99,
+   "news_new_1h": 3,
+   "news_provider": "Google News",
+   "summary": "\"이 대통령 \"선거 통해 권한 위임…비난·반발해도 해야할 일 해내야\"\" — 연합뉴스TV 등 99건이 함께 보도됐어요.",
+   "related_naver": [
+    "이재명 지지율",
+    "이재명 탄핵",
+    "이재명 임기",
+    "이재명 대통령",
+    "이재명 재판",
+    "이재명 탄핵 집회",
+    "이재명 형",
+    "이재명 계엄"
+   ],
+   "related_topics": [
+    {
+     "label": "대통령",
+     "from": "news"
+    },
+    {
+     "label": "한은",
+     "from": "news"
+    },
+    {
+     "label": "철회",
+     "from": "news"
+    },
+    {
+     "label": "탄핵",
+     "from": "news"
+    },
+    {
+     "label": "이재명 지지율",
+     "from": "suggest"
+    },
+    {
+     "label": "이재명 계엄",
+     "from": "suggest"
+    },
+    {
+     "label": "이재명 탄핵 가능성",
+     "from": "suggest"
+    },
+    {
+     "label": "이재명 임기",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "이 대통령 \"선거 통해 권한 위임…비난·반발해도 해야할 일 해내야\"",
+     "source": "연합뉴스TV",
+     "published_at": "2026-12-27T09:15:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jakdnb3NnMkU5TGhrUS1NRGhYUE9QR1laUnhUOU1CeWJFLTFXcGNCaUtnUERGeEZ3RGdWSXhTRWVYSkpUNGJUWlhuaXJoYVYwNnhMb3REN05kUTRJbGJ3WUhlLV9melk?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "李 “비난하고 반발해도 해야할 일은 꼭 해내야 한다”",
+     "source": "동아일보",
+     "published_at": "2026-12-27T08:51:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxZ3Fjc3lGQmV6ZmxVb0xWdTNsd0tNOGZ1LTJzRDEyaXV1cm9DdW5QaFgwTlpPelJEd3E4aTNQQzNvZjRCZXM2TGRtcGdJeGhBYlFkb2o2bEt5djRnMndkQXhERkJ1NFZYRk96d0ttWnNYRkdrVjBZ0gFmQVVfeXFMTVd2NmpoX19HX3FzR0tTUmJINFJnbDYzUV9BVFFnTW9PVVlfNi11TU5tMWVwcFk1azczY1p1V2lEYTNLU0x4Vzh1c0ViQVkzank3c2lYZlpEM0VwSG9OQ2VoRElpeHhn?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이 대통령 “목숨까지 위협받으며 된 대통령, 국민들이 맡겨준 권한으로 최대한 일 할 것”",
+     "source": "주간경향",
+     "published_at": "2026-12-27T08:41:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55VmdCQW1JQ1VMWjFRd01yRUxzRENsT2hsdnBGVUVVdEUwS2syNmpkeEJyS0JPUjd2cEtCQl9OOHBJc1duVXNxS2hycm4tSVExYnFsTXYwLU1hRXgyRHc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이 대통령 \"약속드린 일, 해야할 일은 꼭 해내야\"",
+     "source": "SBS 뉴스",
+     "published_at": "2026-12-27T08:21:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ER0prSlZtQlYwZ1pSdmFsNERfcGxKd2tZc293RWZ1UTFCS0dnRFVOV0ZBWm1xSVRpdGlIZ2lZeGNwM095TXBJVXpVdF93UjRvVFFScHVXbFZyZDNsMDBLbHBUaVNOWkppV2c?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "예배 온 이재명 앞에서 비판 기도한 새문안교회",
+     "source": "매일신문",
+     "published_at": "2026-12-27T08:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kUUQxcTVoUVBNc0FZSEtzWDI3VVRIWlpfelVCLW82eEtRMzJnS2UzWV9xTUpCUjFSR1pjaTJDM0VkVkpBazlDdzNJTTV1Y3lnbHRpdXFVei13d2h6dFk1WjlB?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-27T08:20:00+09:00"
+  },
+  {
+   "rank": 2,
    "keyword": "xrp 레저",
    "prev_rank": 1,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 84,
-   "news_count": 45,
-   "news_new_1h": 1,
+   "heat_score": 81,
+   "news_count": 46,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"XRP 308억 개 소각안…검증인 80% 넘어야 현실로\" — 코인리더스 등 45건이 함께 보도됐어요.",
+   "summary": "\"XRP 308억 개 소각안…검증인 80% 넘어야 현실로\" — 코인리더스 등 46건이 함께 보도됐어요.",
    "related_naver": [
     "xrp 레저 뜻",
     "xrp레저",
@@ -126,16 +220,16 @@
    "pub_at": "2026-12-27T07:20:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "증여",
    "prev_rank": 2,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 77,
-   "news_count": 22,
+   "heat_score": 74,
+   "news_count": 23,
    "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"연말 자산가 절세 문의 증가…증여·금융소득 점검\" — 재경일보 등 22건이 함께 보도됐어요.",
+   "summary": "\"연말 자산가 절세 문의 증가…증여·금융소득 점검\" — 재경일보 등 23건이 함께 보도됐어요.",
    "related_naver": [
     "자녀 증여한도",
     "증여세",
@@ -220,12 +314,12 @@
    "pub_at": "2026-12-27T07:20:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "天气",
    "prev_rank": 3,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 70,
+   "heat_score": 67,
    "news_count": 12,
    "news_new_1h": 0,
    "news_provider": "Bing News",
@@ -300,12 +394,12 @@
    "pub_at": "2026-12-27T07:20:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "天気",
    "prev_rank": 4,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 47,
+   "heat_score": 44,
    "news_count": 1,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -352,16 +446,16 @@
    "pub_at": "2026-12-27T07:10:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "예금",
    "prev_rank": 5,
-   "rank_change": "-",
-   "traffic": "1000+",
-   "heat_score": 77,
-   "news_count": 61,
-   "news_new_1h": 3,
+   "rank_change": "▼1",
+   "traffic": "2000+",
+   "heat_score": 78,
+   "news_count": 62,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"'비상 현금 준비하라'던 정부, 뒤늦게 예금 안전 진화 나서\" — 밴쿠버 중앙일보 등 61건이 함께 보도됐어요.",
+   "summary": "\"정기예금 금리 줄인상, 시장금리 상승 반영\" — 시사매거진 등 62건이 함께 보도됐어요.",
    "related_naver": [
     "예금 금리",
     "예금이자계산기",
@@ -408,6 +502,13 @@
    ],
    "articles": [
     {
+     "title": "정기예금 금리 줄인상, 시장금리 상승 반영",
+     "source": "시사매거진",
+     "published_at": "2026-12-27T09:10:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTOGIwV0FLNmI4VUtCXy1wc2h4cXJjQWVOdWhYNGhUakd5TThwX1N6MzhfbFpOODM3cHFGWjFydG0xVlg4eU93aDRiU3BpVmNxZ29TWm1iVGhDNDctdUpzZkNpTkpCZGtEMjV1R294VWViQ2EtQVA4dEZabw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "'비상 현금 준비하라'던 정부, 뒤늦게 예금 안전 진화 나서",
      "source": "밴쿠버 중앙일보",
      "published_at": "2026-12-27T08:30:45+09:00",
@@ -434,28 +535,21 @@
      "published_at": "2026-12-27T08:10:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wR0JBalRaVXNtN0tEWGVhYmZrOWJBX3VDMTQ4OXU2Q0VqZmh6OGFKcWk1SEZuemRKck5rWjB4cUhBcEFpajIza0dCWUFpNUpXb01vYTJaNFlMZw?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "예금 금리 오른 저축은행…연 4%대 상품 다시 등장",
-     "source": "재경일보",
-     "published_at": "2026-12-27T08:05:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yaW43N2x1MVhXMW81dldlTE9KYnV2QWxjLTJlVGRyQlpVdC16bklxazdQcXk3aGJLb1Bfc09JajNfTWdBWjdydFd5Zw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T07:00:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "김영철",
    "prev_rank": 6,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "5000+",
-   "heat_score": 79,
-   "news_count": 39,
-   "news_new_1h": 2,
+   "heat_score": 76,
+   "news_count": 40,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"오나라·서장훈·김영철 52세 동갑…시상식과 방송 인연\" — 재경일보 등 39건이 함께 보도됐어요.",
+   "summary": "\"오나라·서장훈·김영철 52세 동갑…시상식과 방송 인연\" — 재경일보 등 40건이 함께 보도됐어요.",
    "related_naver": [
     "김영철의 파워FM",
     "김영철 나무위키",
@@ -540,12 +634,12 @@
    "pub_at": "2026-12-27T06:50:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "นิวคาสเซิล พบ แมนซิตี",
    "prev_rank": 7,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 44,
+   "heat_score": 41,
    "news_count": 4,
    "news_new_1h": 0,
    "news_provider": "Bing News",
@@ -594,34 +688,18 @@
    "pub_at": "2026-12-27T06:50:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "newcastle đấu với man city",
    "prev_rank": 8,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 47,
-   "news_count": 12,
+   "heat_score": 32,
+   "news_count": 1,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"Lịch thi đấu bóng đá hôm nay 27/12: MU, Ars…\" — Báo Lào Cai điện tử 등 12건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"뉴캐슬 대 맨체스터 시티 생중계: 뉴캐슬이 0-0 무승부에서 우위를 점하고 있…\" — Vietnam.vn 보도로 순위에 올랐어요.",
    "related_naver": [],
    "related_topics": [
-    {
-     "label": "ng",
-     "from": "news"
-    },
-    {
-     "label": "th",
-     "from": "news"
-    },
-    {
-     "label": "ch",
-     "from": "news"
-    },
-    {
-     "label": "tr",
-     "from": "news"
-    },
     {
      "label": "newcastle đấu với man city trực tiếp kênh nào",
      "from": "suggest"
@@ -637,58 +715,38 @@
     {
      "label": "newcastle đấu với man city nhận định",
      "from": "suggest"
+    },
+    {
+     "label": "newcastle đấu với man city kênh nào",
+     "from": "suggest"
+    },
+    {
+     "label": "newcastle đấu với man city ai thắng",
+     "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "Lịch thi đấu bóng đá hôm nay 27/12: MU, Arsenal và Al Nassr xuất trận",
-     "source": "Báo Lào Cai điện tử",
-     "published_at": "2026-12-27T01:00:00+09:00",
-     "url": "https://baolaocai.vn/lich-thi-dau-bong-da-hom-nay-2712-mu-arsenal-va-al-nassr-xuat-tran-post918624.html",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Man City chỉ còn kém Arsenal 3 điểm dù Donnarumma lại mắc thêm sai lầm",
-     "source": "Web Thể Thao",
-     "published_at": "2026-12-27T01:00:00+09:00",
-     "url": "https://webthethao.vn/bai-viet/man-city-kem-arsenal-3-diem-donnarumma-lai-mac-sai-lam-ART-211674",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Lịch thi đấu và trực tiếp bóng chuyền nữ hôm nay 27/12",
-     "source": "BÁO ĐIỆN TỬ ĐÀI TIẾNG NÓI VIỆT",
-     "published_at": "2026-12-27T01:00:00+09:00",
-     "url": "https://vov.vn/the-thao/lich-thi-dau-va-truc-tiep-bong-chuyen-nu-hom-nay-2712-post1801371.vov",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Manchester City bám nhóm đầu, Newcastle chững lại ở vị trí thứ chín",
-     "source": "Báo Lâm Đồng điện tử",
-     "published_at": "2026-12-26T23:18:00+09:00",
-     "url": "https://baolamdong.vn/truc-tiep-newcastle-vs-manchester-city-newcastle-nhinh-hon-trong-the-tran-can-bang-chua-co-ban-thang-481373.html",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Newcastle 1-2 Manchester City: Manchester City giành chiến thắng",
-     "source": "Báo Hà Tĩnh",
-     "published_at": "2026-12-26T23:17:00+09:00",
-     "url": "https://baohatinh.vn/tv/newcastle-1-2-manchester-city-manchester-city-gianh-chien-thang-59737.html",
-     "provider": "bing_news"
+     "title": "뉴캐슬 대 맨체스터 시티 생중계: 뉴캐슬이 0-0 무승부에서 우위를 점하고 있습니다.",
+     "source": "Vietnam.vn",
+     "published_at": "2026-12-27T05:57:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMFVCNjAtaHIxcnI0UXMwTzgzeV9weTlhUDAzcERkU0VtdDhPbUJUb1hlNXVxUms5ajhoaTRqZVNJNHVtOWZWN01QWDM3VF9LOF9KNllQTThMdE90NlB5eS1KMks2SmJxbHZ2dDZZZG1fRUZ5LW92em9GU2xzbE1EWk0yZE52SjJ2bzRLRlpuY0pEOVpCYzRRblJUdm9fR1E5UUtLQnNpTzJrRkluc3Y0WHAwSlplSjJoSTR4ZXBVR2ZldGdhVEZ4NXZ3?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T06:50:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "인도",
    "prev_rank": 9,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 68,
+   "heat_score": 65,
    "news_count": 99,
    "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"삼성전자, 인도서 OLED 부품 관세 분쟁…현지 최고경영진 소환\" — 제민일보 등 99건이 함께 보도됐어요.",
+   "summary": "\"유엔, 올해 대북 인도지원 제재 면제 최소 10건…지난해의 10배\" — 뉴스1 등 99건이 함께 보도됐어요.",
    "related_naver": [
     "인도네시아",
     "인도 환율",
@@ -709,11 +767,11 @@
      "from": "news"
     },
     {
-     "label": "폭발",
+     "label": "올해",
      "from": "news"
     },
     {
-     "label": "개인",
+     "label": "대북",
      "from": "news"
     },
     {
@@ -734,6 +792,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "유엔, 올해 대북 인도지원 제재 면제 최소 10건…지난해의 10배",
+     "source": "뉴스1",
+     "published_at": "2026-12-27T09:06:27+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05ajB2OE4tNG5uS25KLUxlajBSUkR1dmJaVUUyWjJOcXNQRTlsajhRYjNtN0laQnZMb2dTNjRSbV96cXJvUEMxcEhaY2ZLVWRm?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "삼성전자, 인도서 OLED 부품 관세 분쟁…현지 최고경영진 소환",
      "source": "제민일보",
@@ -761,110 +826,9 @@
      "published_at": "2026-12-27T06:20:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kS2pnbzBLUXpXTjdhckRLdzdDVVRSSXl3ekdGUTRKS2RLN0kzZ1VEYkRRZ24xSVpnU29rM3AzdjdDT2FHS1FVS0dwSEsxMk1mZ2xIam1GRnJYZThoanJvNTg4bHZZdXJHeWow0gFwQVVfeXFMUEFhRnlyVG51RWVtclhmcmFMdnE4cHk5dV9haHRTTElyNzVaSDR4NmVpc3hBWmRxMTEwU2RQeFIydk1CU1FlSXUycG1KbnpaOFY5OTBRWXpZcF9LLXF6QXpKQ3NDbVgtdmtXMTI1d1hCRA?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "〔자동차 인사이드〕 인도 車시장 542만대 전망…현대차·기아 점유율 희비",
-     "source": "글로벌이코노믹",
-     "published_at": "2026-12-27T05:15:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM0lJYmJzd1pham0zWnk1QWY4MFJ1bm9VSFNLMGRQMVM2b21BaDh4S0h0T2pTVkFNMUVUR2VtRk1scHBMZk9HRlBuSlJmZlNRUnpLS2d5M1pvOEZDZ3ZpUEJmbDZUTVFNZzZYTVljZGlxUjdmUGJfTXVNYVdLNEtpVFBB?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T06:40:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "배우",
-   "prev_rank": 10,
-   "rank_change": "-",
-   "traffic": "100+",
-   "heat_score": 55,
-   "news_count": 100,
-   "news_new_1h": 4,
-   "news_provider": "Google News",
-   "summary": "\"'미우새' 허경환, 모 배우 닮은 예비 신부 사진 공개..\"예쁘고 현명한 사람\"\" — 머니투데이 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "배우 김혜숙 별세",
-    "배우김성환별세",
-    "김민 배우",
-    "배우 민솜",
-    "배우 박진영",
-    "배우 차정원",
-    "배우 이유진",
-    "내일배움카드"
-   ],
-   "related_topics": [
-    {
-     "label": "제야의",
-     "from": "news"
-    },
-    {
-     "label": "김민",
-     "from": "news"
-    },
-    {
-     "label": "근황",
-     "from": "news"
-    },
-    {
-     "label": "클린트",
-     "from": "news"
-    },
-    {
-     "label": "배우 수현",
-     "from": "suggest"
-    },
-    {
-     "label": "배우 김정우",
-     "from": "suggest"
-    },
-    {
-     "label": "배우 김성규",
-     "from": "suggest"
-    },
-    {
-     "label": "배우 이름",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "'미우새' 허경환, 모 배우 닮은 예비 신부 사진 공개..\"예쁘고 현명한 사람\"",
-     "source": "머니투데이",
-     "published_at": "2026-12-27T08:50:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xeTZZVUdYWHhmNXBVUXV2Mk8tRHNLQUtJSWV2VnBaOGJpR21XVTZ1SFQ4SEJTV3lkZWlZUkgzTDg1SEVuUi0xOVpWU2FhdU1TRlNPdUFIb0Z0dUZTVUNNZ05COUZwVkswbDd1VmF1UjlZMW_SAXhBVV95cUxQMTc5dWdJVUpSaE1zUUJUSUIzX2RmbEFIS1VqREhwNlMwMjg5WkVpajgxVWdleWlCNVJ5OEJIZzlHekVmWWNSREZQbUZxczhIRjgzTGV3ZXdfU3MyUFQ4YzJHSUdDMFY4UFUySXBDeEtSUmM4VUNhMFU?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘혼전임신’ 허경환, 예비 신부 공개…“배우 닮았다” 반응 폭발 (미우새)",
-     "source": "매일경제",
-     "published_at": "2026-12-27T08:39:34+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTVDd5UFFUS01TdkU5Z0lvNkprdWJNUVJZYzlvTGVtV3Q2WmFxTllZWXAtX3F2SG1SM2pQMDd0TGVtMGpib3N5QzFxRS1aek5xZW9jei0tSTBqUkY4dFo0cVptbzFHdw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "200억 기부한 장나라, 좋은 옷도 차도 마다하고 성탄절에 찾은 곳",
-     "source": "주간조선",
-     "published_at": "2026-12-27T08:14:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4M0hkSkVXX3JFbWNMYXhpUVVmUW9zY3lXWV9sZnJXWDk2WGhROTJwYzBvb1BoakNTbE1LSWplcGwzQ0RVWHd1LWNJMWpZaUo2ektyRHZDeERlYjJMNVREUTRFTzRYOTBmdXlZ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "허경환, ♥예비신부 공개…“배우 닮았다” 난리 (미우새)",
-     "source": "스포츠동아",
-     "published_at": "2026-12-27T08:10:57+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52WnAteEhlWUJLOExLVk9sLUxVWXpQeEV0cVRRZkZPWW45aVRlRnh6UzFOd3RIWTNaTzlVbWRFMXBXWEhLNTlqTmRFZ3dpa3k4OUowMll4ZDRBSTNlMlppWTlKbkE1cGlUcDk3OExR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "강소라 '마블 성덕' 등극·김성규 리센느 '삼촌 팬'… 두 배우의 유쾌한 반전",
-     "source": "뉴스버즈",
-     "published_at": "2026-12-27T07:55:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QZS1BWlRLSnlzemRTRF9qQnByalhjTVJIY2F1Tk10SkswYUZqbURkOVpVWDdhSG05enl4ZzRXRHhKaDBlN2Q3VUp4UU9GZjEwdGUxdXBlazB5NTc0WWtwNUY3dHdjQzJUTjZNSQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-27T06:30:00+09:00"
   }
  ],
  "daily": [
@@ -1045,5 +1009,5 @@
   "news_count": 60,
   "at": "2026-12-26T23:55:23+09:00"
  },
- "daily_runs": 40
+ "daily_runs": 41
 }
