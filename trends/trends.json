@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-28",
- "updated_at": "2026-12-28T00:55:23+09:00",
- "updated_at_unix": 1798386923,
+ "updated_at": "2026-12-28T01:10:23+09:00",
+ "updated_at_unix": 1798387823,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 8,
+   "ok": 7,
    "total": 10
   },
   "google_suggest": {
@@ -22,31 +22,116 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 9,
-   "total": 291,
+   "ok": 10,
+   "total": 321,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 1,
-   "total": 10,
-   "http": 200
+   "ok": 0,
+   "total": 0,
+   "http": null
   },
   "news_provider_last": "google_news",
-  "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-28T00:55:23+09:00"
+  "news_provider": "Google News",
+  "fetched_at": "2026-12-28T01:10:23+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "첼시",
+   "keyword": "coventry city vs chelsea",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "500+",
+   "traffic": "100+",
+   "heat_score": 76,
+   "news_count": 24,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"실시간 축구 경기: 코벤트리 vs 첼시: 프리미어 리그 17라운드\" — Vietnam.vn 등 24건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "첼시",
+     "from": "news"
+    },
+    {
+     "label": "프리미어리그",
+     "from": "news"
+    },
+    {
+     "label": "코벤트리",
+     "from": "news"
+    },
+    {
+     "label": "경기",
+     "from": "news"
+    },
+    {
+     "label": "coventry city vs chelsea tickets",
+     "from": "suggest"
+    },
+    {
+     "label": "coventry city vs chelsea prediction",
+     "from": "suggest"
+    },
+    {
+     "label": "coventry city vs chelsea head to head",
+     "from": "suggest"
+    },
+    {
+     "label": "coventry city vs chelsea 1997",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "실시간 축구 경기: 코벤트리 vs 첼시: 프리미어 리그 17라운드",
+     "source": "Vietnam.vn",
+     "published_at": "2026-12-27T23:29:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMXI3ZUR4aktDaDlOUjVkQkJKNWJGTFJGSFVyZkFJRFZTd3YzMzh0SUttWkV0WVZ1NTRkY0RmRFoxRlFyUG1rRjFhd09pR0F3dmgyYzNVeVlkSjRUX05ObHJnRThnWC16a0cydXlfQlFiQmdfSG1TY2UtM0stZW1nUFByUnhRQjBBU0JrSmNNSQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "프리미어리그: 주앙 페드루, 부상 복귀 후 첫 골…리그 6호골",
+     "source": "懂球帝",
+     "published_at": "2026-12-27T23:11:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE12RlJTTDEtMHZoRzJvSzlJMFV1a25zejZRdEJ3VEptVmFQOEJMSU1GTm4xSXYzazR2UWJqTjJiTVJ0YVFYbEFFakJwOTFGalU5MlExMGdCaw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "Chelsea, 10위 추락 뒤 Coventry 원정…João Pedro 선발 복귀 가능성",
+     "source": "懂球帝",
+     "published_at": "2026-12-27T20:19:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IeHlUTEpiN3g2ZVJibmtXS0NZWnJWVmVOc3Z6U0hOMmQzeWZyU3ZnSlJQTmFDWW5nOUMyRWYyOERpLTllMTlKLUFoMmZvS0E?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "코벤트리 대 첼시 예측: 원정팀은 선수 부족으로 어려움을 겪을 것으로 예상됩니다.",
+     "source": "Vietnam.vn",
+     "published_at": "2026-12-27T19:14:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd2NieWlkbTBFQS1NRjlqdTB1ZmZPd0tsalpUTmpiQnJXOVVwOGo5aG80Ym1icV9DQVFDNUpwXzIxSHFCWnRHUTg0SURrbktpeXNKdmpSeHF5bWxiZFdOdVRaQ2VrY1ZfZjQ2UEJUUUIwck9xTElCWlRwU28yakR0THVyekJGcXFiYWdPRng4cWRVQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "Chelsea, Coventry 원정서 반등 노린다…Alonso 압박 속 Colwill 결장",
+     "source": "懂球帝",
+     "published_at": "2026-12-27T16:35:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5odFp4RnZhOHM0OExOZEdwVkROSVdDWFZUdGo0dkJ4X1NrWHJ0b2YwQmpaYXJueC1UQzFaTHpPUmh5WlRTdXFCRTZ2WmJpZEk?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-27T23:50:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "첼시",
+   "prev_rank": 1,
+   "rank_change": "▼1",
+   "traffic": "1000+",
    "heat_score": 92,
-   "news_count": 65,
+   "news_count": 66,
    "news_new_1h": 6,
    "news_provider": "Google News",
-   "summary": "\"\"나 돌아왔어!\" 주앙 페드루, 시즌 첫 해트트릭 후 카메라 향해 외치다\" — 懂球帝 등 65건이 함께 보도됐어요.",
+   "summary": "\"[PL REVIEW] '주앙 페드로가 알론소 살리네', 해트트릭 폭발...첼시…\" — 인터풋볼 등 66건이 함께 보도됐어요.",
    "related_naver": [
     "첼시부츠",
     "첼시 일정",
@@ -63,15 +148,15 @@
      "from": "news"
     },
     {
+     "label": "코벤트리",
+     "from": "news"
+    },
+    {
      "label": "아스톤",
      "from": "news"
     },
     {
-     "label": "경기",
-     "from": "news"
-    },
-    {
-     "label": "빌라",
+     "label": "PL",
      "from": "news"
     },
     {
@@ -93,6 +178,20 @@
    ],
    "articles": [
     {
+     "title": "[PL REVIEW] '주앙 페드로가 알론소 살리네', 해트트릭 폭발...첼시, 램파드의 코벤트리 3-1 격파! 8위로",
+     "source": "인터풋볼",
+     "published_at": "2026-12-28T01:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51Yi1jakVrRHFkSndES2Nud2ZiY3BzSGZzMFdlWW9zOGdPRFJMaXFJSUl1dTZEMFpESGJRNjdNOUNoT1J0OFM1VzZyT09IVDNpcXprTExWM0NBcUR3YXM1b0NMZi1EVS11aVZZXy14eFpPUGRE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "프리미어리그: 첼시, 해트트릭 조앙 페드루 부상 악재…교체되며 절뚝",
+     "source": "懂球帝",
+     "published_at": "2026-12-28T00:48:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBsZFVOMXBDVTBOTVlLYkZDM043OTUyYU16ZllXRDZRSjZRM3BvU2tkYUhSTVZLTFN2M0FPMWdnek5hWVd2UDNhUVdWWUp0emN0bUZaVkYxZw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "\"나 돌아왔어!\" 주앙 페드루, 시즌 첫 해트트릭 후 카메라 향해 외치다",
      "source": "懂球帝",
      "published_at": "2026-12-28T00:29:00+09:00",
@@ -112,33 +211,19 @@
      "published_at": "2026-12-28T00:25:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4MVJGVWtEb240MzBHc1UxQnM2Y19mMkpadFFqcmh4X3RlYlV0NURHekJqNGt4NWUyVEFBaTJaSFZBM1FrbW9xOWpJbVBheTBxeHZpQ3ZRTQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "프리미어리그: 독일 매체: 토트넘·첼시·리버풀 등 빅클럽, 안드레아스 셸데루프 영입 관심",
-     "source": "懂球帝",
-     "published_at": "2026-12-28T00:19:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5sN1Z3OVg4bFhnTWhCZ1dNS1NUbWFpc19rdWE4MThQVHRKOElvM3ROMUJDX3V2TEJNRzZsU0xTWkw5THVhbkdvSUNTUHhzLXNSWmZxT3NqZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "HWG 콕 집었다! 최하위 추락한 맨유, 1m91㎝ 괴물 공격수 품을까",
-     "source": "일간스포츠",
-     "published_at": "2026-12-28T00:01:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MYnotU2tJdFRIMTBJVWZ3blFtUlhvaWdoUUlwWDRvUkFhQW5jTXNfal9wX2FTUzRDUjJRZV9DaGZfUDhzSUZVNFlEZUF5SkhvTTVaalEwS18zYVE?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T23:40:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "제니",
-   "prev_rank": 1,
+   "prev_rank": 2,
    "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 89,
+   "heat_score": 85,
    "news_count": 64,
-   "news_new_1h": 1,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"롯데백화점, 명동 새단장하고 제니와 함께 글로벌 도약\" — 중앙일보 등 64건이 함께 보도됐어요.",
    "related_naver": [
@@ -225,101 +310,16 @@
    "pub_at": "2026-12-27T23:30:00+09:00"
   },
   {
-   "rank": 3,
-   "keyword": "india national cricket team vs sri lanka national cricket team",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "2000+",
-   "heat_score": 81,
-   "news_count": 10,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"Vaibhav Sooryavanshi, Tilak Varma, Shreyas…\" — ABP News 등 10건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "T20I",
-     "from": "news"
-    },
-    {
-     "label": "3rd",
-     "from": "news"
-    },
-    {
-     "label": "IND",
-     "from": "news"
-    },
-    {
-     "label": "SL",
-     "from": "news"
-    },
-    {
-     "label": "india national cricket team vs sri lanka national cricket team match scorecard",
-     "from": "suggest"
-    },
-    {
-     "label": "india national cricket team vs sri lanka national cricket team stats",
-     "from": "suggest"
-    },
-    {
-     "label": "india national cricket team vs sri lanka national cricket team timeline",
-     "from": "suggest"
-    },
-    {
-     "label": "india national cricket team vs sri lanka national cricket team matches",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "Vaibhav Sooryavanshi, Tilak Varma, Shreyas Iyer Fifties Power India To 259/6 vs Sri Lanka",
-     "source": "ABP News",
-     "published_at": "2026-12-27T16:43:00+09:00",
-     "url": "https://news.abplive.com/sports/cricket/vaibhav-sooryavanshi-tilak-varma-shreyas-iyer-fifties-power-india-to-259-6-vs-sri-lanka-1881935",
-     "provider": "bing_news"
-    },
-    {
-     "title": "India vs Sri Lanka 3rd T20 Cricket LIVE, Scorecard, Wickets and Ball-by-Ball Updates (IND 259/6; SL 11/1, 1.2 ov)",
-     "source": "VAVEL",
-     "published_at": "2026-12-27T16:34:00+09:00",
-     "url": "https://www.vavel.com/en/cricket/2026/12/27/1285219-india-vs-sri-lanka-3rd-t20-cricket-live-latest-score-wickets-and-updates.html",
-     "provider": "bing_news"
-    },
-    {
-     "title": "IND vs SL Live Score, 3rd T20I: India run riot to post 259 against Sri Lanka, set up mammoth chase in series finale",
-     "source": "The Times of India",
-     "published_at": "2026-12-27T16:24:00+09:00",
-     "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka-live-score-ind-vs-sl-3rd-t20i-2026-match-today-scorecard-vaibhav-sooryavanshi-maharashtra-cricket-stadium-gahunje-weather-forecast-live-streaming/liveblog/137080241.cms",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Vaibhav Sooryavanshi scripts history, propels India to stellar start against Sri Lanka in Pune",
-     "source": "India TV News",
-     "published_at": "2026-12-27T15:17:00+09:00",
-     "url": "https://www.indiatvnews.com/sports/cricket/vaibhav-sooryavanshi-scripts-history-propels-india-to-stellar-start-against-sri-lanka-in-pune-2026-12-27-1062991",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Fastest team fifties in T20I cricket: Full list of teams to reach 50 in the fewest balls in T20 internationals history",
-     "source": "Yahoo Sports",
-     "published_at": "2026-12-27T15:07:00+09:00",
-     "url": "https://sports.yahoo.com/cricket/articles/fastest-team-fifties-t20i-cricket-140718832.html",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-27T23:30:00+09:00"
-  },
-  {
    "rank": 4,
    "keyword": "원더독스",
-   "prev_rank": 2,
-   "rank_change": "▼2",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 79,
-   "news_count": 71,
-   "news_new_1h": 2,
+   "news_count": 79,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"김연경 원더독스2, 13명으로 시작해 프로구단 도전\" — 재경일보 등 71건이 함께 보도됐어요.",
+   "summary": "\"김연경 원더독스2, 13명으로 시작해 프로구단 도전\" — 재경일보 등 79건이 함께 보도됐어요.",
    "related_naver": [
     "원더독스 시즌2",
     "원더독스 창단",
@@ -352,15 +352,15 @@
      "from": "suggest"
     },
     {
-     "label": "원더독스 8구단 창단 실패",
-     "from": "suggest"
-    },
-    {
      "label": "원더독스 수 퍼스 결과 디시",
      "from": "suggest"
     },
     {
      "label": "원더독스 시즌2",
+     "from": "suggest"
+    },
+    {
+     "label": "원더독스 창단",
      "from": "suggest"
     }
    ],
@@ -380,6 +380,13 @@
      "provider": "google_news"
     },
     {
+     "title": "원더독스, 프로 구단 창단 불발…김연경 “배구 관련 일 계속할 것\"",
+     "source": "싱글리스트",
+     "published_at": "2026-12-27T23:44:57+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CenVaSzFvM2p4bXpSazZSOTFUeVQ3ZExEUXBqZ2dNNmxOd1pfUThsVFgweWprS1lia21DTGZmSmVWSmNuc0NWR3o1akVtTUVOY3dPbFJVN3FxLXFZMi01M3JSWUJaQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "원더독스, 최종전 5세트서 패배…김연경 “열받아 죽겠어 진짜”",
      "source": "싱글리스트",
      "published_at": "2026-12-27T23:42:44+09:00",
@@ -392,13 +399,6 @@
      "published_at": "2026-12-27T23:30:09+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwRTdEUWJlUkEtS0hHcm9HQkVMRmxjS0o1dk9uX2cteDBLLVpsQ3lqZ3Faa0xuV014aWNsakdqU3JKcGJ5bFpBTmN6b0hZUHpsaHhJZnFuV3dHZ2FBNVhXTVZvVm5NdXc?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "원더독스, 동점 위기서 4세트 승리...두 세트 연속 잡고 5세트 돌입",
-     "source": "싱글리스트",
-     "published_at": "2026-12-27T23:08:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQcklRVVl1OTc1c2k5V3BLcmtLeGlYR0FPb211QjNwQ2dPV292OUx3QVVxTEZDMnlHLXJxcUludVEzelE0aEktMEZEMzlmOVFqcjV6T3RuSmlrQjdodi1hMkFZLUpLQQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T23:00:00+09:00"
@@ -406,10 +406,10 @@
   {
    "rank": 5,
    "keyword": "천위페이",
-   "prev_rank": 3,
-   "rank_change": "▼2",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 56,
+   "heat_score": 55,
    "news_count": 3,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -485,12 +485,12 @@
   {
    "rank": 6,
    "keyword": "청담동",
-   "prev_rank": 4,
-   "rank_change": "▼2",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "1000+",
-   "heat_score": 74,
+   "heat_score": 73,
    "news_count": 23,
-   "news_new_1h": 1,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"이종석, 청담 신축빌딩 162억에 매입…\"부자들은 건물만 보지 않는다\"\" — 뉴시스 등 23건이 함께 보도됐어요.",
    "related_naver": [
@@ -578,107 +578,13 @@
   },
   {
    "rank": 7,
-   "keyword": "한국경제신문사",
-   "prev_rank": 5,
-   "rank_change": "▼2",
-   "traffic": "200+",
-   "heat_score": 58,
-   "news_count": 13,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"'9990원 피자' 새 성장 거점은 마트\" — 한국경제 등 13건이 함께 보도됐어요.",
-   "related_naver": [
-    "한국경제신문사 웨딩홀",
-    "한국경제신문사 빌딩",
-    "한국경제신문사 주차장",
-    "한국경제신문사 맛집",
-    "한국경제신문사 구내식당",
-    "한국경제신문사 위치",
-    "한국경제신문사 웨딩홀 뷔페",
-    "한국경제 신문 사이즈"
-   ],
-   "related_topics": [
-    {
-     "label": "우유팩",
-     "from": "news"
-    },
-    {
-     "label": "합격자",
-     "from": "news"
-    },
-    {
-     "label": "여성",
-     "from": "news"
-    },
-    {
-     "label": "한국경제신문사 위치",
-     "from": "suggest"
-    },
-    {
-     "label": "한국경제신문사 빌딩",
-     "from": "suggest"
-    },
-    {
-     "label": "한국경제신문사 주소",
-     "from": "suggest"
-    },
-    {
-     "label": "한국경제신문사 다산홀",
-     "from": "suggest"
-    },
-    {
-     "label": "한국경제신문사 나무위키",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "'9990원 피자' 새 성장 거점은 마트",
-     "source": "한국경제",
-     "published_at": "2026-12-28T00:19:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tZ1lvQkNFdDJ0RGJlVERZdHRDa2tzSWJVTUc2SWFGcV81UV9UTVh2SUEySlhpRWlBdU02MHVHSlkzMFpnRGdsM3VXak9CZ25CYjhCeDUxbjV0UQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "다 마신 우유팩 어떻게 버리나…1월 1일부터 달라지는 것",
-     "source": "한국경제",
-     "published_at": "2026-12-28T00:14:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YZ29WUTM4THE1emFtZ0U2RkRtZGhCbVdBSDdRZzNFYnJ6MmFqXzcxY013aU1PbFJ3dWdMTmxfSTdXVkl0SC1QUnh1dHJvWnF2VzZtQnVzVm54UQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'말릴 필요는 없네'…새해부터 아파트 우유팩 따로 버린다",
-     "source": "한국경제",
-     "published_at": "2026-12-27T14:53:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1SnFQVmpjWExKaEFHakc4SDFBa1pKYjB5Mnh1cmlHOHJHeFR5U09vWnQtamJOMW9odTVVMU5CSmEyUU80TTBBQVhybEtHYUVpLVZvYmJaYXJJdw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "순경 공채 여성 합격자 70% 넘자...\"통합채용 재검토해야\"",
-     "source": "한국경제",
-     "published_at": "2026-12-27T12:25:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93Z0RjZU1qSkJzQmRfODVid2RMZGNRRGlBZjR4N0htSThSbW5YS180b21xM295bE1pRTNJZkhoUUtSQlAyUDZkWFlZNTEyNUxNYTNxNXI2bWZKdw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "\"MZ 간식인 줄 알았는데\"…무가당 요거트에 지갑 활짝 연 5060 [권용훈의 트렌드워치]",
-     "source": "한국경제",
-     "published_at": "2026-12-27T12:00:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MQjJ2eTBoX0xwZjQ2YkIzYTVUSEFNRzg0allzbV9JUzRiWURXSTF3d21QaEFmTXZDUmF0UDMxemltYk9oOEFOUkVNVjh3OWN0U3VvM1dNbHVaUQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-27T22:40:00+09:00"
-  },
-  {
-   "rank": 8,
    "keyword": "김지영",
-   "prev_rank": 6,
-   "rank_change": "▼2",
+   "prev_rank": 8,
+   "rank_change": "▲1",
    "traffic": "100+",
-   "heat_score": 56,
+   "heat_score": 58,
    "news_count": 23,
-   "news_new_1h": 5,
+   "news_new_1h": 4,
    "news_provider": "Google News",
    "summary": "\"김지영, 웃자고 공개한 부부싸움에 간섭까지..걱정과 오지랖 사이 [핫피플]\" — OSEN 등 23건이 함께 보도됐어요.",
    "related_naver": [
@@ -721,7 +627,7 @@
      "from": "suggest"
     },
     {
-     "label": "김지영 배우",
+     "label": "김지영 배우 사망",
      "from": "suggest"
     }
    ],
@@ -765,16 +671,16 @@
    "pub_at": "2026-12-27T22:40:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "keyword": "coventry vs chelsea",
-   "prev_rank": 7,
-   "rank_change": "▼2",
+   "prev_rank": 9,
+   "rank_change": "▲1",
    "traffic": "1000+",
-   "heat_score": 65,
-   "news_count": 23,
-   "news_new_1h": 2,
+   "heat_score": 68,
+   "news_count": 26,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"프리미어리그: 결정력의 귀환! 주앙 페드루, 2026년 PL 24경기 17골……\" — 懂球帝 등 23건이 함께 보도됐어요.",
+   "summary": "\"[PL REVIEW] '주앙 페드로가 알론소 살리네', 해트트릭 폭발...첼시…\" — 인터풋볼 등 26건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -812,6 +718,20 @@
    ],
    "articles": [
     {
+     "title": "[PL REVIEW] '주앙 페드로가 알론소 살리네', 해트트릭 폭발...첼시, 램파드의 코벤트리 3-1 격파! 8위로",
+     "source": "인터풋볼",
+     "published_at": "2026-12-28T01:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51Yi1jakVrRHFkSndES2Nud2ZiY3BzSGZzMFdlWW9zOGdPRFJMaXFJSUl1dTZEMFpESGJRNjdNOUNoT1J0OFM1VzZyT09IVDNpcXprTExWM0NBcUR3YXM1b0NMZi1EVS11aVZZXy14eFpPUGRE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "프리미어리그: 첼시, 해트트릭 조앙 페드루 부상 악재…교체되며 절뚝",
+     "source": "懂球帝",
+     "published_at": "2026-12-28T00:48:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBsZFVOMXBDVTBOTVlLYkZDM043OTUyYU16ZllXRDZRSjZRM3BvU2tkYUhSTVZLTFN2M0FPMWdnek5hWVd2UDNhUVdWWUp0emN0bUZaVkYxZw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "프리미어리그: 결정력의 귀환! 주앙 페드루, 2026년 PL 24경기 17골…홀란드에 이어 2위",
      "source": "懂球帝",
      "published_at": "2026-12-28T00:25:00+09:00",
@@ -831,29 +751,100 @@
      "published_at": "2026-12-27T23:29:51+09:00",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMXI3ZUR4aktDaDlOUjVkQkJKNWJGTFJGSFVyZkFJRFZTd3YzMzh0SUttWkV0WVZ1NTRkY0RmRFoxRlFyUG1rRjFhd09pR0F3dmgyYzNVeVlkSjRUX05ObHJnRThnWC16a0cydXlfQlFiQmdfSG1TY2UtM0stZW1nUFByUnhRQjBBU0JrSmNNSQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "프리미어리그: 주앙 페드루, 부상 복귀 후 첫 골…리그 6호골",
-     "source": "懂球帝",
-     "published_at": "2026-12-27T23:11:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE12RlJTTDEtMHZoRzJvSzlJMFV1a25zejZRdEJ3VEptVmFQOEJMSU1GTm4xSXYzazR2UWJqTjJiTVJ0YVFYbEFFakJwOTFGalU5MlExMGdCaw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "프리미어리그: 첼시, 황금 같은 일정 맞이…사비 알론소, 기회 잡아야",
-     "source": "懂球帝",
-     "published_at": "2026-12-27T20:45:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBscVMzbTI5Vm4yeERCVXpIblctc3huUEhpTWFBM2tEMFBBSTVzOGpURUtHTmg1cl9xZWFfNldXRTRtdlBXRUFhZzFnS3RrTmVwQ2J6M1RvMA?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T22:30:00+09:00"
   },
   {
+   "rank": 9,
+   "keyword": "india vs sri lanka",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "2000+",
+   "heat_score": 60,
+   "news_count": 7,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"Kusal Mendis \"타자들이 책임감 안 가져\"…스리랑카, 인도에 30점차…\" — 懂球帝 등 7건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "Qualifier",
+     "from": "news"
+    },
+    {
+     "label": "스리랑카",
+     "from": "news"
+    },
+    {
+     "label": "india vs sri lanka 2026 broadcast channel",
+     "from": "suggest"
+    },
+    {
+     "label": "india vs sri lanka odi 2026",
+     "from": "suggest"
+    },
+    {
+     "label": "india vs sri lanka radio commentary",
+     "from": "suggest"
+    },
+    {
+     "label": "india vs sri lanka match",
+     "from": "suggest"
+    },
+    {
+     "label": "india vs sri lanka odi series results",
+     "from": "suggest"
+    },
+    {
+     "label": "india vs sri lanka odi",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "Kusal Mendis \"타자들이 책임감 안 가져\"…스리랑카, 인도에 30점차 패배",
+     "source": "懂球帝",
+     "published_at": "2026-12-25T08:47:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vWUNWd0ZrVU9QNmthdFh3aEY1eTlXTHJJQ05LUDBPSW5EWUR5d0RaSkNoT0QwQVJsTEg2OVlaRWI0MWtqQmxldVdiNHlfOUU?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "Abhishek Sharma, 스리랑카전 19구 48점…\"볼링도 정말 열심히 연습 중\"",
+     "source": "懂球帝",
+     "published_at": "2026-12-25T06:18:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBxeW01d1hBd05aVENvVTVKWnQ3ZXNiNHgzUFFtRDFSdnZiMEltZU41NkNyNEtNVGE1dkhBQlZxSkN1MjBwRThXak9xeXVTVXM?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "2026년 최고의 코인 카지노사이트 추천 - 빠른 USDT 출금 지원 가이드",
+     "source": "Outlook India",
+     "published_at": "2026-12-24T14:40:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ08waEhCM2FnMmpfaERoX182ajRrNndTSmRVZWduM0hmU0dmTUNFb1hZY1c5Y3FQNGs1MDVrdXBiTjVrMm9CUzRSb0stODRMNWRtcWxnYzJPcjVuQ0ZrLXJHUEVzeFVGWjRFV043aHZWbzc1aHFXU240Mzk0bmRmdmFPTHdPeE5YZlB2cHJvY19xNDNfWmVncXpHMGRMdVBXaEM2SVBYd0pYWnhIVG1fSE5JeHBqVDQ5VHlLSi1SZGlyZHozMm5FLUNUSy0xQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "인도, 스리랑카와 1차 T20I서 악사르 파텔 4위켓 역투",
+     "source": "Dosya Haber",
+     "published_at": "2026-12-22T23:48:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhcUN3dFJCck4za0FOM2RlYmNOTXpsNXBrN1Z6aXVUZHM4Q2dvSEJvOHNMNFMyNzMxNzFNTjRQRENYUTF4S3U1WFhXUjJVRHZVWlBYRVU4dGJTVjZldV9LRG5XSDN3RU1hTzBHbw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "스리랑카 프로테이스 시장 2025: 주요 공급업체·동향",
+     "source": "Tridge",
+     "published_at": "2026-12-22T17:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85ZGlpSE1DRG9lNXFwczdoWFZIdzg5d04zVHNOdHR2QlBHZ2E1OTdNOWVlR19mVE1EcjBydVVoUElYbENSbDRvXzI2S1BfVVlNSG5HQndkekg5QWx6WEZacnZaS0Y?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-27T22:10:00+09:00"
+  },
+  {
    "rank": 10,
    "keyword": "이원석",
-   "prev_rank": 9,
-   "rank_change": "▼1",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 53,
    "news_count": 6,
@@ -950,12 +941,12 @@
    "keyword": "원더독스",
    "heat_score": 100,
    "peak_heat": 87,
-   "appearances": 4,
+   "appearances": 5,
    "best_rank": 1,
-   "total_heat": 338.0,
-   "news_count": 71,
+   "total_heat": 417.0,
+   "news_count": 79,
    "traffic": "200+",
-   "summary": "\"김연경 원더독스2, 13명으로 시작해 프로구단 도전\" — 재경일보 등 71건이 함께 보도됐어요.",
+   "summary": "\"김연경 원더독스2, 13명으로 시작해 프로구단 도전\" — 재경일보 등 79건이 함께 보도됐어요.",
    "related_naver": [
     "원더독스 시즌2",
     "원더독스 창단",
@@ -967,7 +958,7 @@
     "김연경"
    ],
    "first_seen": "2026-12-28T00:10:23+09:00",
-   "last_seen": "2026-12-28T00:55:23+09:00",
+   "last_seen": "2026-12-28T01:10:23+09:00",
    "in_realtime": true
   },
   {
@@ -975,9 +966,9 @@
    "keyword": "청담동",
    "heat_score": 93,
    "peak_heat": 81,
-   "appearances": 4,
+   "appearances": 5,
    "best_rank": 3,
-   "total_heat": 315.0,
+   "total_heat": 388.0,
    "news_count": 23,
    "traffic": "1000+",
    "summary": "\"이종석, 청담 신축빌딩 162억에 매입…\"부자들은 건물만 보지 않는다\"\" — 뉴시스 등 23건이 함께 보도됐어요.",
@@ -992,20 +983,20 @@
     "이정재"
    ],
    "first_seen": "2026-12-28T00:10:23+09:00",
-   "last_seen": "2026-12-28T00:55:23+09:00",
+   "last_seen": "2026-12-28T01:10:23+09:00",
    "in_realtime": true
   },
   {
    "rank": 3,
    "keyword": "coventry vs chelsea",
-   "heat_score": 79,
+   "heat_score": 81,
    "peak_heat": 68,
-   "appearances": 4,
+   "appearances": 5,
    "best_rank": 6,
-   "total_heat": 268.0,
-   "news_count": 23,
+   "total_heat": 336.0,
+   "news_count": 26,
    "traffic": "1000+",
-   "summary": "\"프리미어리그: 결정력의 귀환! 주앙 페드루, 2026년 PL 24경기 17골……\" — 懂球帝 등 23건이 함께 보도됐어요.",
+   "summary": "\"[PL REVIEW] '주앙 페드로가 알론소 살리네', 해트트릭 폭발...첼시…\" — 인터풋볼 등 26건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     "첼시",
@@ -1013,42 +1004,17 @@
     "코벤트리"
    ],
    "first_seen": "2026-12-28T00:10:23+09:00",
-   "last_seen": "2026-12-28T00:55:23+09:00",
+   "last_seen": "2026-12-28T01:10:23+09:00",
    "in_realtime": true
   },
   {
    "rank": 4,
-   "keyword": "한국경제신문사",
-   "heat_score": 76,
-   "peak_heat": 67,
-   "appearances": 4,
-   "best_rank": 4,
-   "total_heat": 257.0,
-   "news_count": 13,
-   "traffic": "200+",
-   "summary": "\"'9990원 피자' 새 성장 거점은 마트\" — 한국경제 등 13건이 함께 보도됐어요.",
-   "related_naver": [
-    "한국경제신문사 웨딩홀",
-    "한국경제신문사 빌딩",
-    "한국경제신문사 주차장"
-   ],
-   "related_topics": [
-    "우유팩",
-    "합격자",
-    "여성"
-   ],
-   "first_seen": "2026-12-28T00:10:23+09:00",
-   "last_seen": "2026-12-28T00:55:23+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 5,
    "keyword": "천위페이",
-   "heat_score": 73,
+   "heat_score": 72,
    "peak_heat": 64,
-   "appearances": 4,
+   "appearances": 5,
    "best_rank": 2,
-   "total_heat": 246.0,
+   "total_heat": 301.0,
    "news_count": 3,
    "traffic": "200+",
    "summary": "\"'안세영 라이벌들, 대체 못하는 게 뭐야?' 천위페이 혼합복식 18분 컷→왕즈…\" — 조선일보 등 3건이 함께 보도됐어요.",
@@ -1063,17 +1029,17 @@
     "안세영"
    ],
    "first_seen": "2026-12-28T00:10:23+09:00",
-   "last_seen": "2026-12-28T00:55:23+09:00",
+   "last_seen": "2026-12-28T01:10:23+09:00",
    "in_realtime": true
   },
   {
-   "rank": 6,
+   "rank": 5,
    "keyword": "김지영",
-   "heat_score": 71,
+   "heat_score": 72,
    "peak_heat": 62,
-   "appearances": 4,
+   "appearances": 5,
    "best_rank": 5,
-   "total_heat": 241.0,
+   "total_heat": 299.0,
    "news_count": 23,
    "traffic": "100+",
    "summary": "\"김지영, 웃자고 공개한 부부싸움에 간섭까지..걱정과 오지랖 사이 [핫피플]\" — OSEN 등 23건이 함께 보도됐어요.",
@@ -1088,17 +1054,17 @@
     "해명"
    ],
    "first_seen": "2026-12-28T00:10:23+09:00",
-   "last_seen": "2026-12-28T00:55:23+09:00",
+   "last_seen": "2026-12-28T01:10:23+09:00",
    "in_realtime": true
   },
   {
-   "rank": 7,
+   "rank": 6,
    "keyword": "이원석",
    "heat_score": 67,
    "peak_heat": 59,
-   "appearances": 4,
+   "appearances": 5,
    "best_rank": 8,
-   "total_heat": 227.0,
+   "total_heat": 280.0,
    "news_count": 6,
    "traffic": "1000+",
    "summary": "\"미운 우리 새끼 : 린, 지구 종말 가정해 케이윌×김범수×이원석 중 함께 할…\" — programs.sbs.co.kr 등 6건이 함께 보도됐어요.",
@@ -1113,34 +1079,17 @@
     "이승기"
    ],
    "first_seen": "2026-12-28T00:10:23+09:00",
-   "last_seen": "2026-12-28T00:55:23+09:00",
+   "last_seen": "2026-12-28T01:10:23+09:00",
    "in_realtime": true
   },
   {
-   "rank": 8,
-   "keyword": "india vs sri lanka",
-   "heat_score": 57,
-   "peak_heat": 65,
-   "appearances": 3,
-   "best_rank": 7,
-   "total_heat": 194.0,
-   "news_count": 7,
-   "traffic": "2000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-28T00:10:23+09:00",
-   "last_seen": "2026-12-28T00:40:24+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 9,
+   "rank": 7,
    "keyword": "제니",
-   "heat_score": 54,
+   "heat_score": 64,
    "peak_heat": 92,
-   "appearances": 2,
+   "appearances": 3,
    "best_rank": 1,
-   "total_heat": 181.0,
+   "total_heat": 266.0,
    "news_count": 64,
    "traffic": "500+",
    "summary": "\"롯데백화점, 명동 새단장하고 제니와 함께 글로벌 도약\" — 중앙일보 등 64건이 함께 보도됐어요.",
@@ -1155,25 +1104,71 @@
     "송혜교"
    ],
    "first_seen": "2026-12-28T00:40:24+09:00",
-   "last_seen": "2026-12-28T00:55:23+09:00",
+   "last_seen": "2026-12-28T01:10:23+09:00",
    "in_realtime": true
   },
   {
-   "rank": 10,
-   "keyword": "한경",
-   "heat_score": 43,
-   "peak_heat": 73,
-   "appearances": 2,
-   "best_rank": 10,
-   "total_heat": 146.0,
-   "news_count": 91,
-   "traffic": "2000+",
+   "rank": 8,
+   "keyword": "한국경제신문사",
+   "heat_score": 62,
+   "peak_heat": 67,
+   "appearances": 4,
+   "best_rank": 4,
+   "total_heat": 257.0,
+   "news_count": 13,
+   "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
    "first_seen": "2026-12-28T00:10:23+09:00",
-   "last_seen": "2026-12-28T00:25:23+09:00",
+   "last_seen": "2026-12-28T00:55:23+09:00",
    "in_realtime": false
+  },
+  {
+   "rank": 9,
+   "keyword": "india vs sri lanka",
+   "heat_score": 61,
+   "peak_heat": 65,
+   "appearances": 4,
+   "best_rank": 7,
+   "total_heat": 254.0,
+   "news_count": 7,
+   "traffic": "2000+",
+   "summary": "\"Kusal Mendis \"타자들이 책임감 안 가져\"…스리랑카, 인도에 30점차…\" — 懂球帝 등 7건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    "Qualifier",
+    "스리랑카",
+    "india vs sri lanka 2026 broadcast channel"
+   ],
+   "first_seen": "2026-12-28T00:10:23+09:00",
+   "last_seen": "2026-12-28T01:10:23+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 10,
+   "keyword": "첼시",
+   "heat_score": 44,
+   "peak_heat": 92,
+   "appearances": 2,
+   "best_rank": 1,
+   "total_heat": 184.0,
+   "news_count": 66,
+   "traffic": "1000+",
+   "summary": "\"[PL REVIEW] '주앙 페드로가 알론소 살리네', 해트트릭 폭발...첼시…\" — 인터풋볼 등 66건이 함께 보도됐어요.",
+   "related_naver": [
+    "첼시부츠",
+    "첼시 일정",
+    "첼시 유니폼"
+   ],
+   "related_topics": [
+    "프리미어리그",
+    "코벤트리",
+    "아스톤"
+   ],
+   "first_seen": "2026-12-28T00:55:23+09:00",
+   "last_seen": "2026-12-28T01:10:23+09:00",
+   "in_realtime": true
   }
  ],
  "yesterday": {
@@ -1182,5 +1177,5 @@
   "news_count": 3,
   "at": "2026-12-27T23:55:23+09:00"
  },
- "daily_runs": 4
+ "daily_runs": 5
 }
