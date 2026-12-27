@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-27",
- "updated_at": "2026-12-27T10:40:24+09:00",
- "updated_at_unix": 1798335624,
+ "updated_at": "2026-12-27T10:55:25+09:00",
+ "updated_at_unix": 1798336525,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,39 +14,133 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 8,
+   "ok": 9,
    "total": 10
   },
   "google_suggest": {
-   "ok": 8,
+   "ok": 9,
    "total": 10
   },
   "google_news_rss": {
-   "ok": 9,
-   "total": 457,
+   "ok": 10,
+   "total": 459,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 1,
-   "total": 11,
-   "http": 200
+   "ok": 0,
+   "total": 0,
+   "http": null
   },
-  "news_provider_last": "bing_news",
-  "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-27T10:40:24+09:00"
+  "news_provider_last": "google_news",
+  "news_provider": "Google News",
+  "fetched_at": "2026-12-27T10:55:25+09:00"
  },
  "realtime": [
   {
    "rank": 1,
+   "keyword": "박정우",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "2000+",
+   "heat_score": 81,
+   "news_count": 10,
+   "news_new_1h": 2,
+   "news_provider": "Google News",
+   "summary": "\"KIA 박정우 199일 1군 완주…외야 주전 도약 정조준\" — 재경일보 등 10건이 함께 보도됐어요.",
+   "related_naver": [
+    "박정우 기아",
+    "박정원",
+    "박정웅",
+    "박정우 배우",
+    "박정우 트레저",
+    "박정우 씨름",
+    "박정운",
+    "박정욱"
+   ],
+   "related_topics": [
+    {
+     "label": "KIA",
+     "from": "news"
+    },
+    {
+     "label": "김호령",
+     "from": "news"
+    },
+    {
+     "label": "주전",
+     "from": "news"
+    },
+    {
+     "label": "떠난",
+     "from": "news"
+    },
+    {
+     "label": "박정원",
+     "from": "suggest"
+    },
+    {
+     "label": "박정운",
+     "from": "suggest"
+    },
+    {
+     "label": "박정웅",
+     "from": "suggest"
+    },
+    {
+     "label": "박정우 기아",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "KIA 박정우 199일 1군 완주…외야 주전 도약 정조준",
+     "source": "재경일보",
+     "published_at": "2026-12-27T10:51:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB2ZHRwOHZWd2MzQnRTMUhjY1JnS0xsdHBiZUpxemhmMlJSQ3hSaURsc2NnZk1wUllsZThoeG5sZEkwR2NSY215NHVzTQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"보여드리겠다\" 199일 첫 1군 완주, 백업청산 공언...호령존 없는 KIA 새 희망, 11년차 박정우의 시간이 오나요",
+     "source": "머니투데이",
+     "published_at": "2026-12-27T10:40:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YTG9Wa1NiSW5iTWVid2VSc21DTGxHWEFJbkdnczBqTDlOaFk1Z25iaVVwd05tS2NtSHFpU09fT3I0dGQ2bGRCQ1NjdUZvcXdsb3p5Y19IYmQ4bjFuMkd5ZFAzRmtjNzJtSnfSAW9BVV95cUxPdUlFeHYxdFlRUnJ5X3BFZktoeVFVNnN5MnV2Wm9FZ0ltX2tMR2QxZXozOXgzNzZjVW5OU2pMaG1DVVNIWFY5dFZSVnhlSjhULUhINmtPTzAxYjBIMWE1OXppNUtldVg4NUtYcTFRdmM?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김호령 떠난 KIA 외야, 박정우가 중심 잡아야",
+     "source": "OhmyNews",
+     "published_at": "2026-12-26T16:12:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FSDBJZVo5ZjhQeWRBQ0hqaHdFYnprX2t5LWxQZGlwQUZZNy1mZDJlTkFXOWNRemo5UDlnT0w5cmlxVFZCZzB6YnpLcEIzOTFjMFZVSmtYa2gwa2NpSjlfUnd0dnZwUDctbkczUkpQQWtvcmpv0gF0QVVfeXFMTkVIMEllWjlmOFB5ZEFDSGpod0Viemtfa3ktbFBkaXBBRlk3LWZkMmVOQVc5Y1F6ajlQOWdPTDlyaXFUVkJnMHpiektwQjM5MWMwVlVKa1hraDBrY2lKOV9Sd3R2dnBQNy1uRzNSSlBBa29yam8?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'충격 이적' KIA 구상 뒤엎나, 당돌한 각오 일찍이 외쳤다…\"감독님, 단단히 잘못 보셨어요\"",
+     "source": "스포츠조선",
+     "published_at": "2026-12-26T01:22:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OVGR0RGVqX2V6RUk5ZTdzS1UtcU8xVVNfOTRNVllscjhCVFZ3NUxNRUdVaV9HejF1OUlsM2RMOUxuLVg4UHh2XzlBN0M4SmxKaEpfdWFBckhHdVlzX1g5dVdNTzQ1MHRFc1gxZEgxblBiZnRNM1ltQk5HTUJkUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "붙박이 중견수 김호령 떠난 KIA…박재현이 빈자리 메우나",
+     "source": "뉴시스",
+     "published_at": "2026-12-22T14:10:10+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NR1c2ejFOUzFodEJqTVN1YWduVFBmVGVLY2FoeERPc2htN0FEWTFnd2xhWFlwUkVyNnV4XzhGNzA3OThjeUZDNzJCVGtKOFdNaU5pSndENm1HUnJZQU10U9IBeEFVX3lxTE9PSlJvVnQzZzF4MzNxQW9RR05CR1Z0ZzhKNFc1WHc0WTNJVUh2cnROSGxzeWY5aFdYZWgzUHV4NWgwTlNBSVNJLTRhRlBuY0l2X2R4Z1ZHZGRkNE4tR0hNckdkelp2cFVva0k2NHQtUDNhQkpybHQ3bg?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-27T09:40:00+09:00"
+  },
+  {
+   "rank": 2,
    "keyword": "서희원",
    "prev_rank": 1,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "2000+",
-   "heat_score": 80,
-   "news_count": 8,
-   "news_new_1h": 0,
+   "heat_score": 79,
+   "news_count": 12,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"‘故서희원과 사별’ 구준엽, 강원래 만나 오열 후…8억 손해보고 신혼집 매각[…\" — OSEN 등 8건이 함께 보도됐어요.",
+   "summary": "\"구준엽·고 서희원 대만 신혼집 138억원에 매각\" — 재경일보 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "서희원꼬지닷컴",
     "구준엽 서희원",
@@ -71,7 +165,7 @@
      "from": "news"
     },
     {
-     "label": "서희원과",
+     "label": "대만",
      "from": "news"
     },
     {
@@ -93,54 +187,54 @@
    ],
    "articles": [
     {
+     "title": "구준엽·고 서희원 대만 신혼집 138억원에 매각",
+     "source": "재경일보",
+     "published_at": "2026-12-27T10:51:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1lWmNiX1BocTdwT1pBTlpxOHFRWjFsMnQySFBYWHkxU1o0b0N3d2FvbDBldmhad2N6UWE0QmV6SjAxb1ZTYmtrcFYwcw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "구준엽, 故서희원과 살던 대만 신혼집 138억원에 매각",
+     "source": "재경일보",
+     "published_at": "2026-12-27T10:49:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5BQ3Y5YVQ0cXdNWmN0LV9IVlAwLVY2OFZPTEswZjFVTzNGSWFpVUJMN0VFR2NnZ2xBQ25BVjFxSkRJbF9lQWhISG9Vaw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "서희원·구준엽 신혼집 3억4168만 대만달러에 매각",
+     "source": "재경일보",
+     "published_at": "2026-12-27T10:33:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAybVlIcml1TXVqWk1zRnBUNy03TndQVU8zV1RDOVhwRThNemV3RGl5c0VaZGM2YjJpTFZTdDFqU3hsdkNrUnFqd285cw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "구준엽·故서희원 신혼집, 138억에 팔렸다…매입가보다 8억 낮아",
+     "source": "매일경제",
+     "published_at": "2026-12-27T09:44:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02NjZ6UFhsUFVDeG5jSnZmZmZjMHBZdzNyNDMxWTl6RWVSZHRTVWc0SktOZzhXalV6TUZSTndEWjE1QTJwSDdCZ3dSZ0RBTTl6cFE?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "‘故서희원과 사별’ 구준엽, 강원래 만나 오열 후…8억 손해보고 신혼집 매각[Oh!쎈 이슈]",
      "source": "OSEN",
      "published_at": "2026-12-27T08:49:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vSDc4OTRNUXJJSWpYbkgxR3g3QXVwaFFncVYtZ25iTHFxbWdwV2g3TjZuVG9sTmtndTc2eU5IY3FfcmlNSTBIZmdCb1VPdWhaNTJxaA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "구준엽, 故서희원과의 대만 신혼집 매각…8억원 손해",
-     "source": "일간스포츠",
-     "published_at": "2026-12-27T08:21:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zemdadlkxVkR3ZnJpZGM1cGk3TnFhbHdpSVNZM1c0azdQZjNhSzRaT1NvUm94WWRpbjZRXzJpWFpjV25IRERuN3EtMTdWREJvbUxrV01sZ3Z5R0U?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "구준엽, 월4400만원 못버텨 신혼집 팔았다고?…대만 등기 ‘뜻밖의 반전’",
-     "source": "스포츠서울",
-     "published_at": "2026-12-27T07:57:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4c0QzS1pQT2JTc242VkRaWDZZMC1EMWhJVFVfYmtQTDdDSnRSb3MzR3ViaHRZbDJOa0FWbUc0UHh0N0lkZ2NXX0VWdnpxamRxSmQ1SEZHQ20?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "구준엽, 대만 임대주택서 추모 생활…故서희원과 살던 146억 신혼집 매각",
-     "source": "스포츠조선",
-     "published_at": "2026-12-27T07:13:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNlEtb1NnYkhZZHlfbVI5Z1ZTNDVyOWppUHlQZTVDVTNnRTZUSkVfaVNrYlRiajFLaVVvdDF0bHdETGgyS01Cb1dTMVpjS0dvVDZDd1otbnI1d0FQaWc1VlFDYndzbTVYRmpUYnUtUVRxUlNTeEFXX04wRHE5Wm51MnVPMnM?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "구준엽, 故서희원과 추억 깃든 신혼집 결국 매각..8억 손해 [스타이슈]",
-     "source": "스타뉴스",
-     "published_at": "2026-12-27T00:51:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpcGdkRmFyT2VkTDJXVldHR0xJeHYxNlkyc2hpMlE2Mmd4SHRvSDVzbGVTczRtQTZYNnpzRzBwVTFLbVVXaUhPcExxV1ZpTUIyeDQtR0Zkb01LbXhlZmRWbjhZLWo1MGV5WE5td2VjTHMwYWc?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T09:20:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "박승규",
    "prev_rank": 2,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 68,
-   "news_count": 5,
-   "news_new_1h": 0,
+   "heat_score": 66,
+   "news_count": 6,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"‘제2의 박해민’에서 ‘제2의 구자욱’으로? 이제는 ‘제1의 박승규’가 될 시…\" — 일간스포츠 등 5건이 함께 보도됐어요.",
+   "summary": "\"‘13홈런 활약’ 박승규…삼성 우승 주역 연봉 협상\" — 재경일보 등 6건이 함께 보도됐어요.",
    "related_naver": [
     "박승규 김선우",
     "박승규 결혼식",
@@ -161,11 +255,15 @@
      "from": "news"
     },
     {
-     "label": "박승규 결혼",
-     "from": "suggest"
+     "label": "삼성",
+     "from": "news"
     },
     {
-     "label": "박승규 여자친구",
+     "label": "우승",
+     "from": "news"
+    },
+    {
+     "label": "박승규 결혼",
      "from": "suggest"
     },
     {
@@ -173,19 +271,22 @@
      "from": "suggest"
     },
     {
-     "label": "박승규 와이프",
-     "from": "suggest"
-    },
-    {
-     "label": "박승규 연봉",
-     "from": "suggest"
-    },
-    {
      "label": "박승규 사이클링 히트",
+     "from": "suggest"
+    },
+    {
+     "label": "박승규 부인",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "‘13홈런 활약’ 박승규…삼성 우승 주역 연봉 협상",
+     "source": "재경일보",
+     "published_at": "2026-12-27T10:31:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0dVA1Vm9wMXNsNUZmWHVPS240SUdRVzFCVENjMW1Ga0lXX09JZWdTOGtvWkY1V1RUVGMyYzlXdTJBNWRuU2MzVHBKOA?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "‘제2의 박해민’에서 ‘제2의 구자욱’으로? 이제는 ‘제1의 박승규’가 될 시간 [IS 스타]",
      "source": "일간스포츠",
@@ -213,31 +314,48 @@
      "published_at": "2026-12-25T11:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HeE5QU096eDZIaUl5M0ZFZGpQaVNtU0hyRk1lYWZ2NHdndXJ1YXZQM05FU3BDYWdKV2lNZllJY0I4MXVvN0J2VVA2dGFkZkpNbjI2RDlPTGRCQQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "[프로필] 박승규 국세청 조사국 조사기획과",
-     "source": "조세금융신문",
-     "published_at": "2026-12-21T18:42:16+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tSHo4b3BfLTlsQzlMNXdDdUs3UUlMZUp4WnhFeHBlU0pUd0hlV2Uxdk5VejdZbGJpWThnbWlHOHQyS2NVNVduR1hMakZUM0dHOV9ueDNjejRXQkZyX2JwTlQ3Yw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T09:20:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "thứ hạng của newcastle gặp man city",
    "prev_rank": 3,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "200+",
    "heat_score": 53,
-   "news_count": 1,
+   "news_count": 2,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"뉴캐슬 대 맨체스터 시티 생중계: 뉴캐슬이 0-0 무승부에서 우위를 점하고 있…\" — Vietnam.vn 보도로 순위에 올랐어요.",
+   "summary": "\"뉴캐슬 대 맨체스터 시티 경기 생중계: 전반전 종료, 맨체스터 시티가 2-1로…\" — Vietnam.vn 등 2건이 함께 보도됐어요.",
    "related_naver": [],
-   "related_topics": [],
+   "related_topics": [
+    {
+     "label": "맨체스터",
+     "from": "news"
+    },
+    {
+     "label": "있습니다",
+     "from": "news"
+    },
+    {
+     "label": "뉴캐슬",
+     "from": "news"
+    },
+    {
+     "label": "생중계",
+     "from": "news"
+    }
+   ],
    "articles": [
+    {
+     "title": "뉴캐슬 대 맨체스터 시티 경기 생중계: 전반전 종료, 맨체스터 시티가 2-1로 앞서고 있습니다.",
+     "source": "Vietnam.vn",
+     "published_at": "2026-12-27T06:59:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaU1pTzlITXJKaTBlMk54c083cTh1eFlFSWkxRC1SYlJtaDMxSVRNaHAzaUdjY0xIeWNwdzE1cW9FSUZqU0xJbmJHWldhNi0wVENZMmNvYUZnY1BkYUQwb2x3WVNQalZOdkpkTEpCZ0dLR0tFTTN0YW5PZW9YSENuNHFYXzV0Q1Znclp1Mlo4T2I4OVlBM0tmalZneld6VlM1OUZjUW1SSXFmbGNL?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "뉴캐슬 대 맨체스터 시티 생중계: 뉴캐슬이 0-0 무승부에서 우위를 점하고 있습니다.",
      "source": "Vietnam.vn",
@@ -249,16 +367,16 @@
    "pub_at": "2026-12-27T09:20:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "한화오션",
    "prev_rank": 4,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 79,
-   "news_count": 88,
+   "heat_score": 76,
+   "news_count": 84,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"한화오션 주가 32% 상승 여력…내년 영업익 20% 성장 전망\" — 재경일보 등 88건이 함께 보도됐어요.",
+   "summary": "\"한화오션 주가 32% 상승 여력…내년 영업익 20% 성장 전망\" — 재경일보 등 84건이 함께 보도됐어요.",
    "related_naver": [
     "한화오션 주가",
     "한화오션 채용",
@@ -283,15 +401,11 @@
      "from": "news"
     },
     {
-     "label": "기술",
+     "label": "기술유출",
      "from": "news"
     },
     {
      "label": "한화오션 주가",
-     "from": "suggest"
-    },
-    {
-     "label": "한화오션 사망",
      "from": "suggest"
     },
     {
@@ -300,6 +414,10 @@
     },
     {
      "label": "한화오션 주가 전망",
+     "from": "suggest"
+    },
+    {
+     "label": "한화오션 사망",
      "from": "suggest"
     }
    ],
@@ -326,29 +444,29 @@
      "provider": "google_news"
     },
     {
-     "title": "중장비 사고 예방 TF까지 꾸린 한화오션…성탄절에 또 사망사고",
-     "source": "녹색경제신문",
-     "published_at": "2026-12-27T08:25:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96V3FiYml4VURwa19qUU9NR2RfS2Jxekxjb0sxYW1TWERkRTZkaHRNem05V2JHWmthVlFmUGhuRUxqUm95aTJERmlNYlNsOXdkLUtPS0EzOXNGaG1nSkFyb0M4VjE3Q2RK?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "한화오션 압수수색에 FLNG 주목…수조원짜리 `바다 위 LNG 공장` 뭐길래 [헤비급브리핑]",
      "source": "디지털데일리",
      "published_at": "2026-12-27T07:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14Q0FrOG5VbDJhLVVERGtRV0NweEZLX0hkRmFBS3dCWVhqdWNBOVhBTFVmMFFtOFZZMlgyRUFhWjJ5VUJtYjBqeVJhcVNaLXRXNEN4aUdtbFhTQjFqYzl4cVRB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "상선만 가득한 K-도크…해양설비 설계 공백이 부른 '한계'",
+     "source": "뉴스웍스",
+     "published_at": "2026-12-26T23:33:27+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xQkhSeDZaaHVkY3lLWmdzRU1zd2dqa1Fsc3RaQlVwdnN0Wk4yN3pvek1RZExFQjdFOHV6cjBscFRlbmVPcjRZa3F6S3dVT3F0Y3FHeE5TQkxxUVhTTzF2UzZjU3FJNXRjYS00RGV1MNIBc0FVX3lxTE5USkhhRHZLV3lBTExoTmExYmtLblpPbzJsWkxIV2w2ZEVraGVoNmlXNUFlMjRLSHluaDl5dmJSaU9FOGJvLTdPU2drcm1pTFNHQXIzY3N1UnlfazdMZDBLNUVXZjYwSXZuZWJmbWZEVjA3Ykk?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T09:00:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "조상우",
    "prev_rank": 5,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 50,
+   "heat_score": 47,
    "news_count": 2,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -381,19 +499,19 @@
      "from": "suggest"
     },
     {
-     "label": "조상우 연봉",
-     "from": "suggest"
-    },
-    {
      "label": "조상원",
      "from": "suggest"
     },
     {
-     "label": "조상우 결혼",
+     "label": "조상우 트레이드",
      "from": "suggest"
     },
     {
-     "label": "조상우 트레이드",
+     "label": "조상우 연봉",
+     "from": "suggest"
+    },
+    {
+     "label": "조상우 결혼",
      "from": "suggest"
     }
    ],
@@ -416,12 +534,106 @@
    "pub_at": "2026-12-27T08:50:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
+   "keyword": "김국희",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 67,
+   "news_count": 93,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"'천천히 강렬하게' 22부작 대장정 마침표…차승원·김국희, 글로벌 2위 이끈…\" — 제민일보 등 93건이 함께 보도됐어요.",
+   "related_naver": [
+    "김국희 배우",
+    "김국희 류경환",
+    "김국희 나무위키",
+    "김국희 노래",
+    "배우 김국희",
+    "김국희 선우정아",
+    "김국희 무빙",
+    "제인킴 김국희"
+   ],
+   "related_topics": [
+    {
+     "label": "강렬하게",
+     "from": "news"
+    },
+    {
+     "label": "천천히",
+     "from": "news"
+    },
+    {
+     "label": "크로스2",
+     "from": "news"
+    },
+    {
+     "label": "제인킴",
+     "from": "news"
+    },
+    {
+     "label": "김국희 배우",
+     "from": "suggest"
+    },
+    {
+     "label": "김국희 미드",
+     "from": "suggest"
+    },
+    {
+     "label": "김국희 나이",
+     "from": "suggest"
+    },
+    {
+     "label": "김국희 류경환",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "'천천히 강렬하게' 22부작 대장정 마침표…차승원·김국희, 글로벌 2위 이끈 극과 극 연기",
+     "source": "제민일보",
+     "published_at": "2026-12-27T06:04:09+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rcXd3ck5uOUFrekdQVVh6WHRkWFlZQ0g1OVNXUllQQXA3Vno2clZUUlRuUTJTaEZVdldFNWR4MGYwUXBMdUhQZGwtaVJiU2hEc0d2UG9UUnlDQ0huLWY1UE1rRVRxSWM?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김국희, 또 다른 얼굴…가수→비서실장 완벽 변신 (크로스2)",
+     "source": "iMBC 연예",
+     "published_at": "2026-12-26T21:16:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GQk9VMlF4czhYLUJaZDNjaHhWak9RejlPVVl3VUl0NjE0dURZU3l3YXUzMG9Jc28yTWtwV204X0JZLTlqMnMtTk1CT0JhSkt3UFA5TmViajBTYkRtXzdXTQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "송혜교·공유 만큼 뜨거웠다…글로벌 2위 ‘천천히 강렬하게’ 압도한 차승원·김국희",
+     "source": "헤럴드경제",
+     "published_at": "2026-12-26T17:49:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxM1RIN1hpZzh5Zk1IV083ZTdtc2NLcmN0aDhmT20zYkYxZjVPR3VCSUM1Sm1ObVVUMVRhdm9MUk1PSHRkTkxxSjhJaF9tazhmaTA3S0xR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘천천히 강렬하게’ 톱가수 맞나? 김국희, 대통령 곁 지키는 든든한 조력자 ('크로스2')",
+     "source": "미주중앙일보",
+     "published_at": "2026-12-26T17:33:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85MjByMUdWQktjbHM4dllQX1lGVkRpNDhTR0hudmhfdERfcThrbldaOVZoeEhPRDFJXzR2YVZFRHFrdVN1YnBPNTRaRjJZanR1ZGZmN2ZsUXNfUjZkX3BlSDBn?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘천천히 강렬하게’ 톱가수 맞나? 김국희, 대통령 곁 지키는 든든한 조력자 ('크로스2')",
+     "source": "OSEN",
+     "published_at": "2026-12-26T17:33:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DQ2ZubmRpeE1jeVNNQjZlRng1SVRxdEpiX2FjaDdJSUVGXzlYeGoxUHBPV01IbENxU1VvemNEakJxS0JpUmJfWVhOOGZaNzU4NXdKYQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-27T08:40:00+09:00"
+  },
+  {
+   "rank": 8,
    "keyword": "lg이노텍",
    "prev_rank": 6,
-   "rank_change": "-",
+   "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 69,
+   "heat_score": 64,
    "news_count": 93,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -458,11 +670,11 @@
      "from": "suggest"
     },
     {
-     "label": "lg이노텍 채용",
+     "label": "lg이노텍 주가 전망",
      "from": "suggest"
     },
     {
-     "label": "lg이노텍 주가 전망",
+     "label": "lg이노텍 채용",
      "from": "suggest"
     },
     {
@@ -510,16 +722,16 @@
    "pub_at": "2026-12-27T08:40:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 9,
    "keyword": "부동산",
    "prev_rank": 7,
-   "rank_change": "-",
+   "rank_change": "▼2",
    "traffic": "5000+",
-   "heat_score": 82,
-   "news_count": 100,
-   "news_new_1h": 9,
+   "heat_score": 76,
+   "news_count": 99,
+   "news_new_1h": 10,
    "news_provider": "Google News",
-   "summary": "\"[경기도 소식] 2027년부터 복지·교통·부동산 정책 손질 등\" — 베타뉴스 등 100건이 함께 보도됐어요.",
+   "summary": "\"경기도, AI 부동산 권리분석 ‘전세+월세·매매도’\" — 아시아투데이 등 99건이 함께 보도됐어요.",
    "related_naver": [
     "부동산무료법률상담",
     "부동산상가",
@@ -538,7 +750,7 @@
      "from": "news"
     },
     {
-     "label": "격차",
+     "label": "34억원",
      "from": "news"
     },
     {
@@ -558,11 +770,25 @@
      "from": "suggest"
     },
     {
-     "label": "부동산 갤러리",
+     "label": "부동산써브",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "경기도, AI 부동산 권리분석 ‘전세+월세·매매도’",
+     "source": "아시아투데이",
+     "published_at": "2026-12-27T10:46:53+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QUlVhLUl5SUxRMUE2dXI0R1FCQmM1S2E4Q1BfaE5fMVdKMThfUTBrQ2UtdlFDS0Z1WnlzWm0yTlJ0VkhzbEo1amtwVnozOG5FVTFBLWtoZ2loampCdzlLc1Voa1NZZ2JvVXZtV1NB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "부동산 상위 1% 되려면 34억원…1년 새 문턱 4억 높아져",
+     "source": "세계일보",
+     "published_at": "2026-12-27T10:35:53+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFTnBpWG5EYmhJTTg4anluUWpibk1PUkw0WndhMm5JUDE0T09aanJyRkNxS1FQWHNNTEVMUkpWN00tVF95emw4UTJnQVB0MjBLSThISXUtZW1mWWhqcVBNNDRnVjg3TEU1Z1Bn?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "[경기도 소식] 2027년부터 복지·교통·부동산 정책 손질 등",
      "source": "베타뉴스",
@@ -583,35 +809,21 @@
      "published_at": "2026-12-27T10:22:37+09:00",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnYzd5dVZGSVRyZnd5dXotQkN5YnBBdENYNTZMOUtjUC11ekdBdTFrZTZrcm9nRnBHZFlYSU5VX0V3aU0wTDZNUWVVaWNLNGNicDFHNXQ1YTdaM1JxeWFtSmdIM2NaYy1tNUlxVDdMRDY2c1nSAXdBVV95cUxNRkVYWDY2YzAxNXhpSGdqcVRScjBiRjVlbngtNUdHX1ZrdlhjdENaMDREc2NmREMtcFM4Vm13ckNyY0QycGlYNzdaM2tiSTU5RXpKUzd5VVhQNXZBV2ltSVZESm9DTzJQVndHYzZGb1JyX18tMGRHOA?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "경기도, 새해부터 복지·교통·부동산 등 7대 분야 정책 바뀐다",
-     "source": "프레시안",
-     "published_at": "2026-12-27T10:15:07+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByX093cVdkVVo0T1NiSHlyVHZ2U3Z0Y1BueXEzbm81Mmgxc09rd01HZ3hSb0VNYzlTZTBZc1hwQ2RMVDJPMjgteVd1eDBDdlM3eWlLVV85NTZMY2F5NHNZRk8xME92dUJRT2lv?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "부동산 상위 1% 되려면 34억원 필요… 1년 만에 4억원↑",
-     "source": "Chosunbiz",
-     "published_at": "2026-12-27T10:05:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNU3RkTTJwR3lFT0M5dWtSZXFEbUc5NVhsT01QNjZWN0tGMk1YakNiU0o0M2dQSEF6MDM1R3BlMEFwai1uYm1RUVlIdVZVRmRPUzdQUi1WaEo1MFBpaFVJbXlsY2VrdnhhRkprSEhkSWY1UzJ5cE5UR09rNGVMLXo1b0E0ZC1SZ9IBmgFBVV95cUxQS1FnWW5FZEt2SG1XMDJsSFhQWFZQaVUxUThsR0JIQXdtV1RhUkthMTFfV1ZqVGtpWE5tWi1qeHhNd3VMQ2FpUlNrSFg1UUdRZ0EwRXJoMndCS2k2Ym96bkhRUld2NlhHX1NQY3lBMVpEVUxwSWUzYmwzcHBoN2c3RnZ4ZUNOM1p5OXlaTEs2ZkVlaWNVU0RRTEdB?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T08:30:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 10,
    "keyword": "kia 타이거즈",
    "prev_rank": 8,
-   "rank_change": "-",
+   "rank_change": "▼2",
    "traffic": "2000+",
-   "heat_score": 71,
-   "news_count": 60,
+   "heat_score": 65,
+   "news_count": 58,
    "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"'150억에 KIA행' 최고액이었는데 이제는 구자욱 계약금…격세지감 나성범 1…\" — 스포츠조선 등 60건이 함께 보도됐어요.",
+   "summary": "\"\"보여드리겠다\" 199일 첫 1군 완주, 백업청산 공언...호령존 없는 KIA…\" — 머니투데이 등 58건이 함께 보도됐어요.",
    "related_naver": [
     "KIA 타이거즈",
     "KIA 타이거즈 선수",
@@ -636,7 +848,7 @@
      "from": "news"
     },
     {
-     "label": "입단",
+     "label": "KIA서",
      "from": "news"
     },
     {
@@ -658,10 +870,24 @@
    ],
    "articles": [
     {
+     "title": "\"보여드리겠다\" 199일 첫 1군 완주, 백업청산 공언...호령존 없는 KIA 새 희망, 11년차 박정우의 시간이 오나요",
+     "source": "머니투데이",
+     "published_at": "2026-12-27T10:40:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YTG9Wa1NiSW5iTWVid2VSc21DTGxHWEFJbkdnczBqTDlOaFk1Z25iaVVwd05tS2NtSHFpU09fT3I0dGQ2bGRCQ1NjdUZvcXdsb3p5Y19IYmQ4bjFuMkd5ZFAzRmtjNzJtSnfSAW9BVV95cUxPdUlFeHYxdFlRUnJ5X3BFZktoeVFVNnN5MnV2Wm9FZ0ltX2tMR2QxZXozOXgzNzZjVW5OU2pMaG1DVVNIWFY5dFZSVnhlSjhULUhINmtPTzAxYjBIMWE1OXppNUtldVg4NUtYcTFRdmM?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "'150억에 KIA행' 최고액이었는데 이제는 구자욱 계약금…격세지감 나성범 1년 후는?",
      "source": "스포츠조선",
      "published_at": "2026-12-27T10:20:34+09:00",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00TnhIR1JlSXp2Y3dIRFhESHMxT3BfLXFLV3hSWUNuNTIwRmV6c2hsN2JkMmE2SXpGYTNEX0IxSXc1RTRXOWpwejFwVzZ4T1ZkVmlLdURBZ21JMkd3b3NUNEllakFUaTZDeVdVRGFMb19qTGh3NW8wd1NCUDE3UQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "묵묵했던 백정현, '삼성라이온즈 투수 20년' 마무리…야구 인생 2번째 도전 역시 삼성",
+     "source": "대구MBC",
+     "published_at": "2026-12-27T10:04:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBqUGNCbV8tSnduaHc1YXRlSDFveEh3SFFYaGduQXNmeXdpdUZ0cktfS0tzdDJ1LVRKcGZobXN0MWhTRTlJbXQ3c0RDT3o?oc=5",
      "provider": "google_news"
     },
     {
@@ -677,186 +903,9 @@
      "published_at": "2026-12-27T09:42:49+09:00",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBpcTdlNy1TX0s3ZTVTUkpaZEVhbXBfMi1KV0hOZUx2LTZXSGpHanBYUVI1bmRSVjU3YmxlVzdPbWpuOW5hVzJZcHNqSjZLbnBTNmFzWFlxUDE5Z2xOQWlWbEg1REhBN0dFUUF3VFMxMGlSZHp1b0ZPX0w4WdIBf0FVX3lxTE9jTjJFOWJLUTFCQS1pVHpkcjVRbnRLQzBnTkRlMVZOU2dsYjVrM21scEtNbnFFRHNOZ2dWdS1jWGpDbTlnOTdBY21mNGVSRDFnWXA3a1lLZXYxeEpRbTNhdy10cFdSenlYMENoTXpmdTFkYU9XMDFhOTNPZlZSTjg?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "’KIA 출신 거포’ 위즈덤, 한신 입단…일본서도 ’타이거스’ 유니폼",
-     "source": "연합뉴스TV",
-     "published_at": "2026-12-27T09:35:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WbnpyUlFQUUREZkFBYzVySlptWkhRd054N0JxNDNRc1RadjdwWGFuMzUyamQzQTdNTGRIa0s0ZDBNN0JiLVFlSGZCWUszM2ZWeERuZktMWXQxOVVXeXdrZnlkckJETzA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "KIA 출신 패트릭 위즈덤 한신 이적…”모든 힘 쏟겠다”",
-     "source": "재경일보",
-     "published_at": "2026-12-27T09:34:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5BdzlVdTZhcFB3X0tzY1NIWVFjWWxVcUlmM0NWU05RSGtsUXVMakd0TDZhcTMtYlVBMVBVY3RoLVV4S3piYUFycV9NZw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T08:30:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "이재명",
-   "prev_rank": 9,
-   "rank_change": "-",
-   "traffic": "2000+",
-   "heat_score": 72,
-   "news_count": 100,
-   "news_new_1h": 8,
-   "news_provider": "Google News",
-   "summary": "\"李대통령 \"변화엔 기득권 반발 따르기 마련…힘들어도 해내야\"\" — 연합뉴스 한민족센터 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "이재명 지지율",
-    "이재명 탄핵",
-    "이재명 임기",
-    "이재명 대통령",
-    "이재명 재판",
-    "이재명 탄핵 집회",
-    "이재명 형",
-    "이재명 계엄"
-   ],
-   "related_topics": [
-    {
-     "label": "대통령",
-     "from": "news"
-    },
-    {
-     "label": "한은",
-     "from": "news"
-    },
-    {
-     "label": "해내야",
-     "from": "news"
-    },
-    {
-     "label": "국힘",
-     "from": "news"
-    },
-    {
-     "label": "이재명 지지율",
-     "from": "suggest"
-    },
-    {
-     "label": "이재명 계엄",
-     "from": "suggest"
-    },
-    {
-     "label": "이재명 탄핵 가능성",
-     "from": "suggest"
-    },
-    {
-     "label": "이재명 임기",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "李대통령 \"변화엔 기득권 반발 따르기 마련…힘들어도 해내야\"",
-     "source": "연합뉴스 한민족센터",
-     "published_at": "2026-12-27T10:29:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vejJ1LVk2WTVBRmpZNzZxcW52b0NPZHhRRkg1aldGOFUtUzhwVzA4MVFvQ1hIYTZCSm9IdUVUUmNxTHo2TF9RVWZiTkswTUVlaEgydmhQdHVmTlRrTmZtcnVfU2d6OVhzaXY3S1ZybEU0YjNC?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "한동훈 \"이재명 대통령 독재 선언…착각은 재앙\"",
-     "source": "데일리메이커",
-     "published_at": "2026-12-27T10:28:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zQ2h5S1p5d0FMbFdSRkNjY0dQa3AzX3lKMWN4NE1JREh3SGVYb2hBdGoxeV9ieVg0ajlpTHZWTUYtR1N5YWM4R1ltUUM2amwyY0pJMENNUl9lSFpKbE54dFc0SmFPUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이재명 대통령 '기득권 반발 있어도 약속한 일 해내야'",
-     "source": "기독일보",
-     "published_at": "2026-12-27T10:13:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ic1FHS1hSTlRwRmZGaHJNTXhEdDhmaEJPTUhyc1FuRjR0ZVhSM0pPREtuYXdqc0hvWkFIck1jRGJWM1VyeXpuWS1yaVJsOUpDQ3VwR3kwMNIBXEFVX3lxTE94WXNLM01UX2dSTmxHNU82WjR6MkZUVkFBaE5NeWZ4c2NLZUc5VDJIU3J2WVVYZXRLcUVXSndlT1RseEh0STdtTFoyRmxTU09KSVZpMU03bzJHd3dP?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[속보]국힘, 李 향해 \"국민이 뭐라하든 갈 길 가겠다는 것…명백한 권력 남용\"",
-     "source": "대전일보",
-     "published_at": "2026-12-27T10:09:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZTlEtZEc2dTM0enVWRmtVN3VnalFNY0dHaU94MXBxdmVYb29yY01ucnJaOE5rUUNjcGlXdDFwbDVuejVpODh4QnpXSHBRLUlTSUtQMjNCUm5JQXJ6dWdzUW1sSy1hQ3JfYWpneUYwYw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "국힘, '해야 할 일 할 것' 밝힌 이 대통령에 \"독재 선언하나\"",
-     "source": "MBC 뉴스",
-     "published_at": "2026-12-27T10:03:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3SGRMblo0UlZVb1dINjIwRFE4NzByckxCcHUzZWlTRjQybVhnREh0T0lKZWgtUEZJOWZ3TGwwQ3BpTGFfcHF2cjk3MVAxUVV1QXZoQk5vTlJERHZFZDA4NTdVOC1nMGlKTXlaQTBrZEkyeU9fS091VXF30gF6QVVfeXFMTWJKMHZhU3NDVDBJNi1laGtSbjBQUHZmVEl0U0Y2R2pxTktYbmdvNkxrSEJmUEdqRnlRVDhGbGhONkFSQmJib0dJQUJsdjhvN0pNdU8wcG9nSWhMVGNEZlhhTE53TEFMUVZnNlA3Y3NSMjFybzRIdlExbVE?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-27T08:20:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "newcastle united f.c. vs man city standings",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "1000+",
-   "heat_score": 52,
-   "news_count": 11,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"Gianluigi Donnarumma in need of ‘some rest’…\" — The Argus 등 11건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "Manchester",
-     "from": "news"
-    },
-    {
-     "label": "Donnarumma",
-     "from": "news"
-    },
-    {
-     "label": "second",
-     "from": "news"
-    },
-    {
-     "label": "Doku",
-     "from": "news"
-    }
-   ],
-   "articles": [
-    {
-     "title": "Gianluigi Donnarumma in need of ‘some rest’ admits Man City boss Enzo Maresca",
-     "source": "The Argus",
-     "published_at": "2026-12-27T00:51:00+09:00",
-     "url": "https://www.theargus.co.uk/sport/national/26848359.gianluigi-donnarumma-need-some-rest-admits-man-city-boss-enzo-maresca/",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Manchester City beat Newcastle with two goals to stay third in the Premier League",
-     "source": "english.ajel",
-     "published_at": "2026-12-27T00:38:00+09:00",
-     "url": "https://english.ajel.sa/sports/cvugq12sh",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Newcastle 1-2 Man City: What Maresca and Doku said",
-     "source": "Yahoo Sports Canada",
-     "published_at": "2026-12-27T00:09:00+09:00",
-     "url": "https://ca.sports.yahoo.com/news/newcastle-1-2-man-city-223819634.html",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Doku spares Donnarumma’s blushes as Man City win at Newcastle",
-     "source": "The Independent on MSN",
-     "published_at": "2026-12-26T23:32:55+09:00",
-     "url": "https://www.msn.com/en-us/sports/soccer/doku-spares-donnarumma-s-blushes-as-man-city-win-at-newcastle/ar-AA2knGHm",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Manchester City 2 Newcastle United 1: A team effort punctuates City’s win",
-     "source": "Yahoo Sports Canada",
-     "published_at": "2026-12-26T23:29:00+09:00",
-     "url": "https://ca.sports.yahoo.com/news/manchester-city-2-newcastle-united-223000691.html",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-27T08:20:00+09:00"
   }
  ],
  "daily": [
@@ -1037,5 +1086,5 @@
   "news_count": 60,
   "at": "2026-12-26T23:55:23+09:00"
  },
- "daily_runs": 46
+ "daily_runs": 47
 }
