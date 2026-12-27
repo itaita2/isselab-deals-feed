@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-28",
- "updated_at": "2026-12-28T00:25:23+09:00",
- "updated_at_unix": 1798385123,
+ "updated_at": "2026-12-28T00:40:24+09:00",
+ "updated_at_unix": 1798386024,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,39 +14,133 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 8,
+   "ok": 7,
    "total": 10
   },
   "google_suggest": {
-   "ok": 10,
+   "ok": 9,
    "total": 10
   },
   "google_news_rss": {
-   "ok": 10,
-   "total": 355,
+   "ok": 9,
+   "total": 231,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": null
+   "ok": 1,
+   "total": 12,
+   "http": 200
   },
-  "news_provider_last": "google_news",
-  "news_provider": "Google News",
-  "fetched_at": "2026-12-28T00:25:23+09:00"
+  "news_provider_last": "bing_news",
+  "news_provider": "Bing News · Google News",
+  "fetched_at": "2026-12-28T00:40:24+09:00"
  },
  "realtime": [
   {
    "rank": 1,
+   "keyword": "제니",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 92,
+   "news_count": 64,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"롯데백화점, 명동 새단장하고 제니와 함께 글로벌 도약\" — 중앙일보 등 64건이 함께 보도됐어요.",
+   "related_naver": [
+    "제니쿠키",
+    "제니 나무위키",
+    "제니 아빠",
+    "제니 뱃살",
+    "제니 바디로션",
+    "제니 뷔",
+    "제니퍼 로렌스",
+    "제니스"
+   ],
+   "related_topics": [
+    {
+     "label": "수지",
+     "from": "news"
+    },
+    {
+     "label": "유퀴즈",
+     "from": "news"
+    },
+    {
+     "label": "송혜교",
+     "from": "news"
+    },
+    {
+     "label": "제니와",
+     "from": "news"
+    },
+    {
+     "label": "제니퍼 로렌스",
+     "from": "suggest"
+    },
+    {
+     "label": "제니퍼 코넬리",
+     "from": "suggest"
+    },
+    {
+     "label": "제니퍼 러브 휴잇",
+     "from": "suggest"
+    },
+    {
+     "label": "제니스",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "롯데백화점, 명동 새단장하고 제니와 함께 글로벌 도약",
+     "source": "중앙일보",
+     "published_at": "2026-12-28T00:01:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10QjdBTWFVVVBrRDByelNMdHo5ZzBsc2ZBanAxUzhVM2JTeEtEcVpaZzVic2VSQ2FwT0R0eWhNRkNmSjlfNFJCVlo4UFV4YV9wVkpVeDlB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "제니, 용산 동빙고동 옛 이라크대사관 부지에 6층 빌딩 짓는다",
+     "source": "스페셜타임스",
+     "published_at": "2026-12-27T20:49:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9mN3IxZkxRR2dxSWhOVXpYaF9laXQ5OHBTamJkeFRhbmF1bjl3WFBkUjhXMlZzX2VzWXJ3djdRNDZwUGJ4YnJ4Z0U3aWp1cTM5b0ROaGFZSC15XzhrR1luZ0F2NTMxTDJ5cmNVRU92dWZ1Qjg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "제니, 용산 동빙고동 200억 건물 허물고 6층 빌딩 신축",
+     "source": "스페셜타임스",
+     "published_at": "2026-12-27T19:04:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDd2Z3MDg0QjU5UDM1WVp1d1ZFV0tZVmx0cXc0ay1UQzd3Q1hXM2I4aEJ6ZmNwNW5rOVZQQ3VZYWwwTXB0cWJ0Zks5MmxEanJTN3ZtSUdtSzFTS2RDOVpvYlpuMEs3V3A2TGxqTU5adGV1MVk?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "200억에 산 대사관 싹 밀었다…제니, 562평 빌딩 짓는다",
+     "source": "이데일리",
+     "published_at": "2026-12-27T18:44:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX1NKMkJCWFRpeUMyczFRNU93RGRqbjZxVGtHVnpjaV9tMU9ZVUZOR0lYd29pMjBhcnhnV1RlbHVJVjRyek9DMTkzWlh5ZG50OHJ3SVN2ei14am1TcmdhSDQ0VGdMSTRneDVDamVWQVpYUEZkVkFldGVKSERMcXc5Yw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "블랙핑크 제니, 동빙고동 옛 이라크 대사관 부지 200억 원 매입",
+     "source": "메디컬투데이",
+     "published_at": "2026-12-27T16:25:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvT2RGZVU5dVZtRnVtbjRWNmllTzM0N1RzVmJrSUNyenI4VDFwa0tpal9jX0M2MVN1czJXNE1VLVBEUGk4djk3SVRieFNtZWNGNU5Kc0l4MmNWS25MRUZZaVJ3ZnNmSEs0bXVaNg?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-27T23:30:00+09:00"
+  },
+  {
+   "rank": 2,
    "keyword": "원더독스",
    "prev_rank": 1,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 87,
-   "news_count": 79,
-   "news_new_1h": 4,
+   "heat_score": 85,
+   "news_count": 71,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"지민경 마지막 경기, 원더독스 최종회서 수비 활약\" — 재경일보 등 79건이 함께 보도됐어요.",
+   "summary": "\"김연경 원더독스2, 13명으로 시작해 프로구단 도전\" — 재경일보 등 71건이 함께 보도됐어요.",
    "related_naver": [
     "원더독스 시즌2",
     "원더독스 창단",
@@ -93,17 +187,17 @@
    ],
    "articles": [
     {
+     "title": "김연경 원더독스2, 13명으로 시작해 프로구단 도전",
+     "source": "재경일보",
+     "published_at": "2026-12-28T00:13:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wOV9ZQ3A1b1JYeU8wdFhfMlZhb25XQnhkZUUyY09vem90MFVSUVN4b3NUaHZFYzI1UVZGS2c4TWMxVUo4SjFwdmJySQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "지민경 마지막 경기, 원더독스 최종회서 수비 활약",
      "source": "재경일보",
      "published_at": "2026-12-28T00:04:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9MTGstaVFpT0dhakdZVkhLMDNsTFlYUC1hUERKemhwWTdoVkdyZkRQckdLbXJaejVMd0ZlMTVLc25PRGdQdW1QRm8wRQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "원더독스, 프로 구단 창단 불발…김연경 “배구 관련 일 계속할 것\"",
-     "source": "싱글리스트",
-     "published_at": "2026-12-27T23:44:57+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CenVaSzFvM2p4bXpSazZSOTFUeVQ3ZExEUXBqZ2dNNmxOd1pfUThsVFgweWprS1lia21DTGZmSmVWSmNuc0NWR3o1akVtTUVOY3dPbFJVN3FxLXFZMi01M3JSWUJaQQ?oc=5",
      "provider": "google_news"
     },
     {
@@ -131,12 +225,12 @@
    "pub_at": "2026-12-27T23:00:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "천위페이",
    "prev_rank": 2,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 64,
+   "heat_score": 62,
    "news_count": 3,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -210,14 +304,14 @@
    "pub_at": "2026-12-27T22:50:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "청담동",
    "prev_rank": 3,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 81,
+   "heat_score": 79,
    "news_count": 22,
-   "news_new_1h": 1,
+   "news_new_1h": 2,
    "news_provider": "Google News",
    "summary": "\"이종석, 청담 신축빌딩 162억에 매입…\"부자들은 건물만 보지 않는다\"\" — 뉴시스 등 22건이 함께 보도됐어요.",
    "related_naver": [
@@ -240,11 +334,11 @@
      "from": "news"
     },
     {
-     "label": "이정재",
+     "label": "빌딩",
      "from": "news"
     },
     {
-     "label": "빌딩",
+     "label": "이정재",
      "from": "news"
     },
     {
@@ -252,11 +346,11 @@
      "from": "suggest"
     },
     {
-     "label": "청담동 호루라기",
+     "label": "청담동 배달 거부 아파트",
      "from": "suggest"
     },
     {
-     "label": "청담동 배달 거부 아파트",
+     "label": "청담동 호루라기",
      "from": "suggest"
     },
     {
@@ -270,6 +364,13 @@
      "source": "뉴시스",
      "published_at": "2026-12-28T00:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BZldLaWlIc3RZSmJwMDlBYlhvUTRuNVJmM09xeUZfRVJoWnpjXzRmYy1oOWJfYlQtUHBkbUtCY3A1Yjg4N1hVR0dVa1NwTTBKLW1XbU53VkpkQUNhbE84ZtIBeEFVX3lxTFBRYm80OUNqS1E3QnJpYXRoQy0ySnlxMU9iYTVLZXEzT3ZyRG5iMFlaMFVMRk5zUTdnU1YycWRIR1MxU0d2Z3RBYmE4a2FfbTJKcHh5b3ZCN1FQU0lpWWVfb0VvT3VoYTdYWDhwd3JHOXBZcUZNbDBmZQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "청담동 청담브르넨 경매 3회 유찰…최저가 33억",
+     "source": "재경일보",
+     "published_at": "2026-12-27T23:48:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1BcVhnZWNOMzhGeGxIcVJnVWZ6cHBGeGg3TmtFMUFqU0taQzlEY1NrVEJVZ1ZMb1UydVdjT3c5cFAwMWFnSmpMbVRKYw?oc=5",
      "provider": "google_news"
     },
     {
@@ -292,28 +393,21 @@
      "published_at": "2026-12-27T09:55:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hc1JWMTMtRzc4NUVIMTNkdGlZVVdWRXpXYU5YR01qZHNrdTBtQkJqTG1QYkZmQkdxRVVhR3kxdmpFOFVyUUtobVBidDJWZGF1TldoaTNMbTlPSnM2Nk1yRkNBR1Vfek0?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "김영철 청담동 아파트 18억7000만원 차익…“잘 안 한다”",
-     "source": "재경일보",
-     "published_at": "2026-12-27T08:04:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1lMjlQZ1RzYUczZ3VFZ0h4amFoVFlwaGxBSTZWUXhsMnlndEM1TDIxbkJDUUhMcHVRU1BnZmNfU0J4S0h4d0plX1NSOA?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T22:40:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "한국경제신문사",
    "prev_rank": 4,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 67,
+   "heat_score": 65,
    "news_count": 14,
-   "news_new_1h": 0,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"'9990원 피자' 새 성장 거점은 마트\" — 한국경제 등 14건이 함께 보도됐어요.",
+   "summary": "\"다 마신 우유팩 어떻게 버리나…1월 1일부터 달라지는 것\" — 한국경제 등 14건이 함께 보도됐어요.",
    "related_naver": [
     "한국경제신문사 웨딩홀",
     "한국경제신문사 빌딩",
@@ -360,17 +454,17 @@
    ],
    "articles": [
     {
+     "title": "다 마신 우유팩 어떻게 버리나…1월 1일부터 달라지는 것",
+     "source": "한국경제",
+     "published_at": "2026-12-28T00:14:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YZ29WUTM4THE1emFtZ0U2RkRtZGhCbVdBSDdRZzNFYnJ6MmFqXzcxY013aU1PbFJ3dWdMTmxfSTdXVkl0SC1QUnh1dHJvWnF2VzZtQnVzVm54UQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "'9990원 피자' 새 성장 거점은 마트",
      "source": "한국경제",
      "published_at": "2026-12-27T17:14:05+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tZ1lvQkNFdDJ0RGJlVERZdHRDa2tzSWJVTUc2SWFGcV81UV9UTVh2SUEySlhpRWlBdU02MHVHSlkzMFpnRGdsM3VXak9CZ25CYjhCeDUxbjV0UQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "다 마신 우유팩 어떻게 버리나…1월 1일부터 달라지는 것",
-     "source": "한국경제",
-     "published_at": "2026-12-27T16:55:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YZ29WUTM4THE1emFtZ0U2RkRtZGhCbVdBSDdRZzNFYnJ6MmFqXzcxY013aU1PbFJ3dWdMTmxfSTdXVkl0SC1QUnh1dHJvWnF2VzZtQnVzVm54UQ?oc=5",
      "provider": "google_news"
     },
     {
@@ -398,16 +492,16 @@
    "pub_at": "2026-12-27T22:40:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "김지영",
    "prev_rank": 5,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 62,
-   "news_count": 19,
-   "news_new_1h": 4,
+   "heat_score": 61,
+   "news_count": 21,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"‘하시4’ 김지영, ♥윤수영과 여행 중 불화 입 열었다…“심각한 갈등 NO,…\" — 일간스포츠 등 19건이 함께 보도됐어요.",
+   "summary": "\"\"불쌍하다\" 김지영, 부부싸움 공개했다가 남편 뭇매…결국 해명 \"웃자고 담은…\" — 엑스포츠뉴스 등 21건이 함께 보도됐어요.",
    "related_naver": [
     "김지영 강사",
     "김지영 남성진",
@@ -424,15 +518,15 @@
      "from": "news"
     },
     {
+     "label": "남편",
+     "from": "news"
+    },
+    {
+     "label": "부부싸움",
+     "from": "news"
+    },
+    {
      "label": "더블더블",
-     "from": "news"
-    },
-    {
-     "label": "선두",
-     "from": "news"
-    },
-    {
-     "label": "윤수영과",
      "from": "news"
     },
     {
@@ -454,6 +548,20 @@
    ],
    "articles": [
     {
+     "title": "\"불쌍하다\" 김지영, 부부싸움 공개했다가 남편 뭇매…결국 해명 \"웃자고 담은 것\" [엑's 이슈]",
+     "source": "엑스포츠뉴스",
+     "published_at": "2026-12-28T00:25:40+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXcU15eXdQMFBwTF9NbHZYbk1xLVBDZ1F2R3REYkM4dGlUWkU5LWp2cnNBaGNQb2JxbnJkTHVKTG5VYkx6dTAtOXUxRDBCMldKbjBHeA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'하트시그널4' 김지영, 남편 윤수영 불화설 해명",
+     "source": "톱스타뉴스",
+     "published_at": "2026-12-28T00:25:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE90ak5RZ0xFUW54MEtnd083VHQxWjl1bmcwY3dKWE5PV0Q0TzdoMEhybF95Xzlkc1B3eGxNLXZDOExvN2N3ZENlbHNma3ptTk5SNnQwTmxDM0s5cUJfVjVxZnV2REpDRFNQV1Y5VUVvUDc1QQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "‘하시4’ 김지영, ♥윤수영과 여행 중 불화 입 열었다…“심각한 갈등 NO, 웃자고 올린 것” 해명",
      "source": "일간스포츠",
      "published_at": "2026-12-28T00:04:00+09:00",
@@ -473,33 +581,19 @@
      "published_at": "2026-12-27T23:34:39+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5WlAtbnN5MmZhQzRtYVVyLXZ1Qk9iZGU0ckFiazdycG9Gb0NXQjdTZnVJUkZzanhCeEFtLXJMZFcwZVN6aEpkODRJNA?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "[속보]♥윤수영과 부부싸움 논란? 김지영 \"심각했다면 안찍었다\" 불편 심경[스타이슈]",
-     "source": "스타뉴스",
-     "published_at": "2026-12-27T23:25:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wSFZGYWZ6M3N2UHhXNjctWE9ReUJGNDlnSjlMbjhnaXR4YlV3bXp1SVA1SjFtSmZqZGhURWVjQXVjM0Zwd2t6OXRMMU9WMXhaWWZvdEZXd1B3V3FrNzZoN3B0R1h4VXpsdG9QQ0dweEctRlE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“정신 차리시길”…김지영, ♥6세 연상 남편 달래는 모습에 안타까움 쇄도",
-     "source": "스포츠서울",
-     "published_at": "2026-12-27T21:34:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hc0NRdmdlUHZwQjUtVTJxWEJBcktvWXFuQm1pWWNtNm9wSUVfLVc0X0lNb0dzaEtXd3g1ZkU2Z2FnTnZOcFhTNWd3eW5RdnNTS0JPQUVDRlI?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T22:40:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "coventry vs chelsea",
    "prev_rank": 6,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 68,
+   "heat_score": 67,
    "news_count": 22,
-   "news_new_1h": 2,
+   "news_new_1h": 1,
    "news_provider": "Google News",
    "summary": "\"프리미어리그: 로이 킨, 첼시 맹비난 \"기본적인 실수 반복, 기복 너무 심해\"\" — 懂球帝 등 22건이 함께 보도됐어요.",
    "related_naver": [],
@@ -577,20 +671,24 @@
    "pub_at": "2026-12-27T22:30:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "india vs sri lanka",
    "prev_rank": 7,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "2000+",
-   "heat_score": 65,
-   "news_count": 6,
+   "heat_score": 64,
+   "news_count": 7,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"Abhishek Sharma, 스리랑카전 19구 48점…\"볼링도 정말 열심히…\" — 懂球帝 등 6건이 함께 보도됐어요.",
+   "summary": "\"Kusal Mendis \"타자들이 책임감 안 가져\"…스리랑카, 인도에 30점차…\" — 懂球帝 등 7건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
      "label": "Qualifier",
+     "from": "news"
+    },
+    {
+     "label": "스리랑카",
      "from": "news"
     },
     {
@@ -620,6 +718,13 @@
    ],
    "articles": [
     {
+     "title": "Kusal Mendis \"타자들이 책임감 안 가져\"…스리랑카, 인도에 30점차 패배",
+     "source": "懂球帝",
+     "published_at": "2026-12-25T08:47:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vWUNWd0ZrVU9QNmthdFh3aEY1eTlXTHJJQ05LUDBPSW5EWUR5d0RaSkNoT0QwQVJsTEg2OVlaRWI0MWtqQmxldVdiNHlfOUU?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "Abhishek Sharma, 스리랑카전 19구 48점…\"볼링도 정말 열심히 연습 중\"",
      "source": "懂球帝",
      "published_at": "2026-12-25T06:18:00+09:00",
@@ -646,26 +751,19 @@
      "published_at": "2026-12-22T17:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85ZGlpSE1DRG9lNXFwczdoWFZIdzg5d04zVHNOdHR2QlBHZ2E1OTdNOWVlR19mVE1EcjBydVVoUElYbENSbDRvXzI2S1BfVVlNSG5HQndkekg5QWx6WEZacnZaS0Y?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "India vs Jordan 1–0 | Asian Games 2026 Qualifier Day 2",
-     "source": "Sheep Esports",
-     "published_at": "2026-12-22T01:52:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWlpaZHlJTVZFSkEyMlJMUzZaWVF1Mm5vbnlyZnlQUWhVSXEyMXdaa3p2M0gzM1c0NVk3RW9QRVFFNXAxMUtTVHhFMWxnQk8tUHJZMngxanpXMTI3Rm9zRm9ITV9Lc2RiMmpYT0lHX2pheTJpRWwxSE40MjBTdzdwUkVKZ2kxT185MWpGaDZQUmxHaTVIYjNRUkw2SHU?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T22:10:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "이원석",
    "prev_rank": 8,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 59,
+   "heat_score": 57,
    "news_count": 7,
-   "news_new_1h": 1,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"미운 우리 새끼 : 린, 지구 종말 가정해 케이윌×김범수×이원석 중 함께 할…\" — programs.sbs.co.kr 등 7건이 함께 보도됐어요.",
    "related_naver": [
@@ -752,191 +850,73 @@
    "pub_at": "2026-12-27T22:10:00+09:00"
   },
   {
-   "rank": 9,
-   "keyword": "기프트",
-   "prev_rank": 9,
-   "rank_change": "-",
+   "rank": 10,
+   "keyword": "india national cricket team vs sri lanka national cricket team match scorecard",
+   "prev_rank": null,
+   "rank_change": "NEW",
    "traffic": "500+",
-   "heat_score": 69,
-   "news_count": 92,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"[대중문화 만화경] 야구 없는 겨울, 팬들에겐 야구 콘텐츠가 고맙다\" — 농민신문 등 92건이 함께 보도됐어요.",
-   "related_naver": [
-    "기프트카드",
-    "기프트영화",
-    "기프트샵",
-    "기프트밴드",
-    "가수기프트",
-    "영화기프트",
-    "박효신기프트"
-   ],
+   "heat_score": 54,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"India vs Sri Lanka 3rd T20 Cricket LIVE, Sc…\" — VAVEL 등 12건이 함께 보도됐어요.",
+   "related_naver": [],
    "related_topics": [
     {
-     "label": "김우빈",
+     "label": "T20I",
      "from": "news"
     },
     {
-     "label": "한시현",
+     "label": "3rd",
      "from": "news"
     },
     {
-     "label": "엔플라잉",
+     "label": "SL",
      "from": "news"
     },
     {
-     "label": "양동근",
+     "label": "IND",
      "from": "news"
-    },
-    {
-     "label": "기프트 드라마",
-     "from": "suggest"
-    },
-    {
-     "label": "기프트 웹툰",
-     "from": "suggest"
-    },
-    {
-     "label": "기프트 임채환",
-     "from": "suggest"
-    },
-    {
-     "label": "기프트 차태훈",
-     "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "[대중문화 만화경] 야구 없는 겨울, 팬들에겐 야구 콘텐츠가 고맙다",
-     "source": "농민신문",
-     "published_at": "2026-12-28T00:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96SzlScmV2X1JmbV9EclV0ZjhfZVZBSE1QbVJtVVcxNV92bUpUNmlXY3dHb0ZiWjA2SHFBUWdPQlQ4ZjdOSU1DOGlSUTRRcUQxNldPZDh5NV9DZw?oc=5",
-     "provider": "google_news"
+     "title": "India vs Sri Lanka 3rd T20 Cricket LIVE, Scorecard, Wickets and Ball-by-Ball Updates (IND 259/6; SL 11/1, 1.2 ov)",
+     "source": "VAVEL",
+     "published_at": "2026-12-27T16:34:00+09:00",
+     "url": "https://www.vavel.com/en/cricket/2026/12/27/1285219-india-vs-sri-lanka-3rd-t20-cricket-live-latest-score-wickets-and-updates.html",
+     "provider": "bing_news"
     },
     {
-     "title": "‘기프트’ 김우빈, 박성현·김시온 등급 카드 변화 발견",
-     "source": "재경일보",
-     "published_at": "2026-12-27T23:52:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tSEt0aTN1ZkRQb3VXZDhnNDRRSmY4cDN0UjU5VHdiR0kxS0ZrMVNsNzlDLU9pV09waXJUTjgyQ09SY3drMTFhcmxkMA?oc=5",
-     "provider": "google_news"
+     "title": "IND vs SL Live Score, 3rd T20I: India run riot to post 259 against Sri Lanka, set up mammoth chase in series finale",
+     "source": "The Times of India",
+     "published_at": "2026-12-27T16:24:00+09:00",
+     "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka-live-score-ind-vs-sl-3rd-t20i-2026-match-today-scorecard-vaibhav-sooryavanshi-maharashtra-cricket-stadium-gahunje-weather-forecast-live-streaming/liveblog/137080241.cms",
+     "provider": "bing_news"
     },
     {
-     "title": "기프트 임채환 첫 득점 관심…8회 첫 타석 가능성",
-     "source": "재경일보",
-     "published_at": "2026-12-27T23:05:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96OVhrS2REaTJiTFR1d1J6R0gwUnBHSUM2empCbnd2VFRySC1pdWdTZUkyS1BqZEs2ZzBnbFFYU2FmOGtHVzllNzhrMA?oc=5",
-     "provider": "google_news"
+     "title": "IND vs SL 3rd T20I 2026 live scorecard, toss winner, winning probability, result and highlights from Pune",
+     "source": "Yahoo Sports",
+     "published_at": "2026-12-27T15:42:00+09:00",
+     "url": "https://sports.yahoo.com/cricket/articles/ind-vs-sl-3rd-t20i-124318271.html",
+     "provider": "bing_news"
     },
     {
-     "title": "김시온, ‘기프트’에서 좌타 전환…박혜준 성장 드러났다",
-     "source": "톱스타뉴스",
-     "published_at": "2026-12-27T22:55:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kdmtuOHJYSzZhSGQzUW5TZEZmZWpWZ2lqeF85bEpIRENGRmRXcGhDUkxQRTVFYVRZQXB4Q0JqX0hiazFFTlZIT1l6UHlac1NuMk1UYUFpSkU0ZmM1eGY2QXNvcFdod1RSdDVQWE1LdXZxUQ?oc=5",
-     "provider": "google_news"
+     "title": "India vs Sri Lanka Live Score",
+     "source": "India Today",
+     "published_at": "2026-12-27T14:07:00+09:00",
+     "url": "https://www.indiatoday.in/live-score/cricket/india-sri-lanka-live-cricket-scorecard-270286",
+     "provider": "bing_news"
     },
     {
-     "title": "김우빈의 믿음의 야구 통했다!… 생애 첫 득점한 제자에게 환한 미소 (‘기프트’)",
-     "source": "MHN스포츠",
-     "published_at": "2026-12-27T22:43:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IVmlfT09WcHc0MGZJUkRuay10OHdhaHJPZ0phaFhITlJGSFZLQTVra3JhZkhMdnFzLURjQ2ZheV9GY2ZWQTd3TERuTjRCOFdkamFDeG9ZZS1jVlZFQWdlY3VfUQ?oc=5",
-     "provider": "google_news"
+     "title": "When will Vaibhav Sooryavanshi play for India again? Men in Blues' next T20I match date & opponent",
+     "source": "cricketnews.com",
+     "published_at": "2026-12-27T11:36:00+09:00",
+     "url": "https://www.cricketnews.com/en/cricket/news/vaibhav-sooryavanshi-india-next-t20i-2027-schedule-opponent-date-venue/d2096be88ce6dcc5ca58689a",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-27T22:10:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "한경",
-   "prev_rank": 10,
-   "rank_change": "-",
-   "traffic": "2000+",
-   "heat_score": 73,
-   "news_count": 91,
-   "news_new_1h": 3,
-   "news_provider": "Google News",
-   "summary": "\"12월·연간 수출입 발표…'수출 빅4' 달성 유력\" — 한국경제 등 91건이 함께 보도됐어요.",
-   "related_naver": [
-    "한경국립대학교",
-    "한경일",
-    "한경희",
-    "한경대",
-    "한경국립대",
-    "한경대학교",
-    "한경희 가습기",
-    "한경희온풍기"
-   ],
-   "related_topics": [
-    {
-     "label": "AI",
-     "from": "news"
-    },
-    {
-     "label": "프리미엄9",
-     "from": "news"
-    },
-    {
-     "label": "이젠",
-     "from": "news"
-    },
-    {
-     "label": "크리스마스",
-     "from": "news"
-    },
-    {
-     "label": "한경국립대",
-     "from": "suggest"
-    },
-    {
-     "label": "한경대",
-     "from": "suggest"
-    },
-    {
-     "label": "한경국립대 입학처",
-     "from": "suggest"
-    },
-    {
-     "label": "한경대 학사시스템",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "12월·연간 수출입 발표…'수출 빅4' 달성 유력",
-     "source": "한국경제",
-     "published_at": "2026-12-28T00:24:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDQ3B6N3RtN0xUNkVUcTVZamZNbXM2X25pVjFtNFNTcVNQa2NxVmpwMlJ1RFItQzl0eEFLY2FJRUFtZmdiYlc3SGlkNERqaEpYbzFUaTh5YUp5UQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[천자칼럼] '하루 32시간' 사는 사람들",
-     "source": "한국경제",
-     "published_at": "2026-12-28T00:11:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxbGdyVEFPTV9xMkpPVXBua0JWUmRJcHdxTmd2c2RPN2cxSklrSk00OHpQNEF6SXU5elA2aVJ0aVNEZlF2V3BTUl9EOC1DVlNtMGl1T0ZNQjgtUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[취재수첩] 갈피 못 잡는 전기요금 체계",
-     "source": "한국경제",
-     "published_at": "2026-12-28T00:09:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3R2NrQ1JIc21kM0YzTG56S1JXOWhvWG1GRUloRkZfYVFTMnd1WktGNzBUVHpDY0ViZkt1b3cta2hzbW5EbUhTMVZxdjFqTS1QSWxsQ1JCQkNOdw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "제니, 현금 200억 들여 매입하더니…용산에 6층 빌딩 올린다 [집코노미-핫!부동산]",
-     "source": "한국경제",
-     "published_at": "2026-12-27T22:02:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53ZmFFa052UFdldTZ6RUZyN3BlRDV2Y0N6Nzl1ZXczLWc3eUNjZ1p6blAzYWJ6YXBDLW9YU1Jacmg4S2RzN2xuQjdwd0MweUFCMHFrendNQXJoUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "250억에 내놓은 건물 안 팔리더니…옥주현 덮친 '이자 폭탄' [집코노미-핫!부동산]",
-     "source": "한국경제",
-     "published_at": "2026-12-27T21:28:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jR0tqY29zSlAzclRERVc2ZFNOUXdkUDh1RU5BR1RGQUc3TUFkSUU2eW5DaldaMDVZMHBiUmhuOWJHTlhRbVBQWXRUUV96M2o5djJmUEp1M0NYQQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-27T22:00:00+09:00"
   }
  ],
  "daily": [
@@ -945,12 +925,12 @@
    "keyword": "원더독스",
    "heat_score": 100,
    "peak_heat": 87,
-   "appearances": 2,
+   "appearances": 3,
    "best_rank": 1,
-   "total_heat": 174.0,
-   "news_count": 79,
+   "total_heat": 259.0,
+   "news_count": 71,
    "traffic": "200+",
-   "summary": "\"지민경 마지막 경기, 원더독스 최종회서 수비 활약\" — 재경일보 등 79건이 함께 보도됐어요.",
+   "summary": "\"김연경 원더독스2, 13명으로 시작해 프로구단 도전\" — 재경일보 등 71건이 함께 보도됐어요.",
    "related_naver": [
     "원더독스 시즌2",
     "원더독스 창단",
@@ -962,7 +942,7 @@
     "김연경"
    ],
    "first_seen": "2026-12-28T00:10:23+09:00",
-   "last_seen": "2026-12-28T00:25:23+09:00",
+   "last_seen": "2026-12-28T00:40:24+09:00",
    "in_realtime": true
   },
   {
@@ -970,9 +950,9 @@
    "keyword": "청담동",
    "heat_score": 93,
    "peak_heat": 81,
-   "appearances": 2,
+   "appearances": 3,
    "best_rank": 3,
-   "total_heat": 162.0,
+   "total_heat": 241.0,
    "news_count": 22,
    "traffic": "1000+",
    "summary": "\"이종석, 청담 신축빌딩 162억에 매입…\"부자들은 건물만 보지 않는다\"\" — 뉴시스 등 22건이 함께 보도됐어요.",
@@ -984,70 +964,20 @@
    "related_topics": [
     "2800만원",
     "아파트",
-    "이정재"
+    "빌딩"
    ],
    "first_seen": "2026-12-28T00:10:23+09:00",
-   "last_seen": "2026-12-28T00:25:23+09:00",
+   "last_seen": "2026-12-28T00:40:24+09:00",
    "in_realtime": true
   },
   {
    "rank": 3,
-   "keyword": "한경",
-   "heat_score": 84,
-   "peak_heat": 73,
-   "appearances": 2,
-   "best_rank": 10,
-   "total_heat": 146.0,
-   "news_count": 91,
-   "traffic": "2000+",
-   "summary": "\"12월·연간 수출입 발표…'수출 빅4' 달성 유력\" — 한국경제 등 91건이 함께 보도됐어요.",
-   "related_naver": [
-    "한경국립대학교",
-    "한경일",
-    "한경희"
-   ],
-   "related_topics": [
-    "AI",
-    "프리미엄9",
-    "이젠"
-   ],
-   "first_seen": "2026-12-28T00:10:23+09:00",
-   "last_seen": "2026-12-28T00:25:23+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 4,
-   "keyword": "기프트",
-   "heat_score": 79,
-   "peak_heat": 69,
-   "appearances": 2,
-   "best_rank": 9,
-   "total_heat": 138.0,
-   "news_count": 92,
-   "traffic": "500+",
-   "summary": "\"[대중문화 만화경] 야구 없는 겨울, 팬들에겐 야구 콘텐츠가 고맙다\" — 농민신문 등 92건이 함께 보도됐어요.",
-   "related_naver": [
-    "기프트카드",
-    "기프트영화",
-    "기프트샵"
-   ],
-   "related_topics": [
-    "김우빈",
-    "한시현",
-    "엔플라잉"
-   ],
-   "first_seen": "2026-12-28T00:10:23+09:00",
-   "last_seen": "2026-12-28T00:25:23+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 5,
    "keyword": "coventry vs chelsea",
    "heat_score": 78,
    "peak_heat": 68,
-   "appearances": 2,
+   "appearances": 3,
    "best_rank": 6,
-   "total_heat": 136.0,
+   "total_heat": 203.0,
    "news_count": 22,
    "traffic": "500+",
    "summary": "\"프리미어리그: 로이 킨, 첼시 맹비난 \"기본적인 실수 반복, 기복 너무 심해\"\" — 懂球帝 등 22건이 함께 보도됐어요.",
@@ -1058,20 +988,20 @@
     "코벤트리"
    ],
    "first_seen": "2026-12-28T00:10:23+09:00",
-   "last_seen": "2026-12-28T00:25:23+09:00",
+   "last_seen": "2026-12-28T00:40:24+09:00",
    "in_realtime": true
   },
   {
-   "rank": 6,
+   "rank": 4,
    "keyword": "한국경제신문사",
    "heat_score": 77,
    "peak_heat": 67,
-   "appearances": 2,
+   "appearances": 3,
    "best_rank": 4,
-   "total_heat": 134.0,
+   "total_heat": 199.0,
    "news_count": 14,
    "traffic": "200+",
-   "summary": "\"'9990원 피자' 새 성장 거점은 마트\" — 한국경제 등 14건이 함께 보도됐어요.",
+   "summary": "\"다 마신 우유팩 어떻게 버리나…1월 1일부터 달라지는 것\" — 한국경제 등 14건이 함께 보도됐어요.",
    "related_naver": [
     "한국경제신문사 웨딩홀",
     "한국경제신문사 빌딩",
@@ -1083,38 +1013,38 @@
     "여성"
    ],
    "first_seen": "2026-12-28T00:10:23+09:00",
-   "last_seen": "2026-12-28T00:25:23+09:00",
+   "last_seen": "2026-12-28T00:40:24+09:00",
    "in_realtime": true
   },
   {
-   "rank": 7,
+   "rank": 5,
    "keyword": "india vs sri lanka",
    "heat_score": 75,
    "peak_heat": 65,
-   "appearances": 2,
+   "appearances": 3,
    "best_rank": 7,
-   "total_heat": 130.0,
-   "news_count": 6,
+   "total_heat": 194.0,
+   "news_count": 7,
    "traffic": "2000+",
-   "summary": "\"Abhishek Sharma, 스리랑카전 19구 48점…\"볼링도 정말 열심히…\" — 懂球帝 등 6건이 함께 보도됐어요.",
+   "summary": "\"Kusal Mendis \"타자들이 책임감 안 가져\"…스리랑카, 인도에 30점차…\" — 懂球帝 등 7건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     "Qualifier",
-    "india vs sri lanka 2026 broadcast channel",
-    "india vs sri lanka odi 2026"
+    "스리랑카",
+    "india vs sri lanka 2026 broadcast channel"
    ],
    "first_seen": "2026-12-28T00:10:23+09:00",
-   "last_seen": "2026-12-28T00:25:23+09:00",
+   "last_seen": "2026-12-28T00:40:24+09:00",
    "in_realtime": true
   },
   {
-   "rank": 8,
+   "rank": 6,
    "keyword": "천위페이",
-   "heat_score": 74,
+   "heat_score": 73,
    "peak_heat": 64,
-   "appearances": 2,
+   "appearances": 3,
    "best_rank": 2,
-   "total_heat": 128.0,
+   "total_heat": 190.0,
    "news_count": 3,
    "traffic": "200+",
    "summary": "\"'안세영 라이벌들, 대체 못하는 게 뭐야?' 천위페이 혼합복식 18분 컷→왕즈…\" — 조선일보 등 3건이 함께 보도됐어요.",
@@ -1129,20 +1059,20 @@
     "안세영"
    ],
    "first_seen": "2026-12-28T00:10:23+09:00",
-   "last_seen": "2026-12-28T00:25:23+09:00",
+   "last_seen": "2026-12-28T00:40:24+09:00",
    "in_realtime": true
   },
   {
-   "rank": 9,
+   "rank": 7,
    "keyword": "김지영",
    "heat_score": 71,
    "peak_heat": 62,
-   "appearances": 2,
+   "appearances": 3,
    "best_rank": 5,
-   "total_heat": 124.0,
-   "news_count": 19,
+   "total_heat": 185.0,
+   "news_count": 21,
    "traffic": "100+",
-   "summary": "\"‘하시4’ 김지영, ♥윤수영과 여행 중 불화 입 열었다…“심각한 갈등 NO,…\" — 일간스포츠 등 19건이 함께 보도됐어요.",
+   "summary": "\"\"불쌍하다\" 김지영, 부부싸움 공개했다가 남편 뭇매…결국 해명 \"웃자고 담은…\" — 엑스포츠뉴스 등 21건이 함께 보도됐어요.",
    "related_naver": [
     "김지영 강사",
     "김지영 남성진",
@@ -1150,21 +1080,21 @@
    ],
    "related_topics": [
     "신한은행",
-    "더블더블",
-    "선두"
+    "남편",
+    "부부싸움"
    ],
    "first_seen": "2026-12-28T00:10:23+09:00",
-   "last_seen": "2026-12-28T00:25:23+09:00",
+   "last_seen": "2026-12-28T00:40:24+09:00",
    "in_realtime": true
   },
   {
-   "rank": 10,
+   "rank": 8,
    "keyword": "이원석",
    "heat_score": 67,
    "peak_heat": 59,
-   "appearances": 2,
+   "appearances": 3,
    "best_rank": 8,
-   "total_heat": 117.0,
+   "total_heat": 174.0,
    "news_count": 7,
    "traffic": "1000+",
    "summary": "\"미운 우리 새끼 : 린, 지구 종말 가정해 케이윌×김범수×이원석 중 함께 할…\" — programs.sbs.co.kr 등 7건이 함께 보도됐어요.",
@@ -1179,8 +1109,42 @@
     "이승기"
    ],
    "first_seen": "2026-12-28T00:10:23+09:00",
-   "last_seen": "2026-12-28T00:25:23+09:00",
+   "last_seen": "2026-12-28T00:40:24+09:00",
    "in_realtime": true
+  },
+  {
+   "rank": 9,
+   "keyword": "한경",
+   "heat_score": 56,
+   "peak_heat": 73,
+   "appearances": 2,
+   "best_rank": 10,
+   "total_heat": 146.0,
+   "news_count": 91,
+   "traffic": "2000+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-28T00:10:23+09:00",
+   "last_seen": "2026-12-28T00:25:23+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 10,
+   "keyword": "기프트",
+   "heat_score": 53,
+   "peak_heat": 69,
+   "appearances": 2,
+   "best_rank": 9,
+   "total_heat": 138.0,
+   "news_count": 92,
+   "traffic": "500+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-28T00:10:23+09:00",
+   "last_seen": "2026-12-28T00:25:23+09:00",
+   "in_realtime": false
   }
  ],
  "yesterday": {
@@ -1189,5 +1153,5 @@
   "news_count": 3,
   "at": "2026-12-27T23:55:23+09:00"
  },
- "daily_runs": 2
+ "daily_runs": 3
 }
