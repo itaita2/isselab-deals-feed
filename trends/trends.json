@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-27",
- "updated_at": "2026-12-27T10:10:41+09:00",
- "updated_at_unix": 1798333841,
+ "updated_at": "2026-12-27T10:25:35+09:00",
+ "updated_at_unix": 1798334735,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,39 +14,275 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 10,
+   "ok": 9,
    "total": 10
   },
   "google_suggest": {
-   "ok": 10,
+   "ok": 9,
    "total": 10
   },
   "google_news_rss": {
-   "ok": 9,
-   "total": 508,
+   "ok": 10,
+   "total": 474,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 1,
-   "total": 12,
-   "http": 200
+   "ok": 0,
+   "total": 0,
+   "http": null
   },
   "news_provider_last": "google_news",
-  "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-27T10:10:41+09:00"
+  "news_provider": "Google News",
+  "fetched_at": "2026-12-27T10:25:35+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "한화오션",
+   "keyword": "서희원",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "2000+",
+   "heat_score": 80,
+   "news_count": 8,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"‘故서희원과 사별’ 구준엽, 강원래 만나 오열 후…8억 손해보고 신혼집 매각[…\" — OSEN 등 8건이 함께 보도됐어요.",
+   "related_naver": [
+    "서희원꼬지닷컴",
+    "구준엽 서희원",
+    "서희원 사인",
+    "서희원닭꼬치",
+    "서희원꼬지",
+    "서희원꼬치",
+    "서희원꼬치 배달",
+    "서희원묘 위치"
+   ],
+   "related_topics": [
+    {
+     "label": "구준엽",
+     "from": "news"
+    },
+    {
+     "label": "신혼집",
+     "from": "news"
+    },
+    {
+     "label": "매각",
+     "from": "news"
+    },
+    {
+     "label": "서희원과",
+     "from": "news"
+    },
+    {
+     "label": "서희원 마지막 모습",
+     "from": "suggest"
+    },
+    {
+     "label": "서희원 사망 이유",
+     "from": "suggest"
+    },
+    {
+     "label": "서희원 리즈",
+     "from": "suggest"
+    },
+    {
+     "label": "서희원 사망",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "‘故서희원과 사별’ 구준엽, 강원래 만나 오열 후…8억 손해보고 신혼집 매각[Oh!쎈 이슈]",
+     "source": "OSEN",
+     "published_at": "2026-12-27T08:49:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vSDc4OTRNUXJJSWpYbkgxR3g3QXVwaFFncVYtZ25iTHFxbWdwV2g3TjZuVG9sTmtndTc2eU5IY3FfcmlNSTBIZmdCb1VPdWhaNTJxaA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "구준엽, 故서희원과의 대만 신혼집 매각…8억원 손해",
+     "source": "일간스포츠",
+     "published_at": "2026-12-27T08:21:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zemdadlkxVkR3ZnJpZGM1cGk3TnFhbHdpSVNZM1c0azdQZjNhSzRaT1NvUm94WWRpbjZRXzJpWFpjV25IRERuN3EtMTdWREJvbUxrV01sZ3Z5R0U?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "구준엽, 월4400만원 못버텨 신혼집 팔았다고?…대만 등기 ‘뜻밖의 반전’",
+     "source": "스포츠서울",
+     "published_at": "2026-12-27T07:57:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4c0QzS1pQT2JTc242VkRaWDZZMC1EMWhJVFVfYmtQTDdDSnRSb3MzR3ViaHRZbDJOa0FWbUc0UHh0N0lkZ2NXX0VWdnpxamRxSmQ1SEZHQ20?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "구준엽, 대만 임대주택서 추모 생활…故서희원과 살던 146억 신혼집 매각",
+     "source": "스포츠조선",
+     "published_at": "2026-12-27T07:13:53+09:00",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNlEtb1NnYkhZZHlfbVI5Z1ZTNDVyOWppUHlQZTVDVTNnRTZUSkVfaVNrYlRiajFLaVVvdDF0bHdETGgyS01Cb1dTMVpjS0dvVDZDd1otbnI1d0FQaWc1VlFDYndzbTVYRmpUYnUtUVRxUlNTeEFXX04wRHE5Wm51MnVPMnM?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "구준엽, 故서희원과 추억 깃든 신혼집 결국 매각..8억 손해 [스타이슈]",
+     "source": "스타뉴스",
+     "published_at": "2026-12-27T00:51:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpcGdkRmFyT2VkTDJXVldHR0xJeHYxNlkyc2hpMlE2Mmd4SHRvSDVzbGVTczRtQTZYNnpzRzBwVTFLbVVXaUhPcExxV1ZpTUIyeDQtR0Zkb01LbXhlZmRWbjhZLWo1MGV5WE5td2VjTHMwYWc?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-27T09:20:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "박승규",
    "prev_rank": null,
    "rank_change": "NEW",
    "traffic": "200+",
-   "heat_score": 84,
-   "news_count": 88,
+   "heat_score": 64,
+   "news_count": 5,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"‘제2의 박해민’에서 ‘제2의 구자욱’으로? 이제는 ‘제1의 박승규’가 될 시…\" — 일간스포츠 등 5건이 함께 보도됐어요.",
+   "related_naver": [
+    "박승규 김선우",
+    "박승규 결혼식",
+    "박승규 나무위키",
+    "삼성 박승규",
+    "박승규 연봉",
+    "박승규 fa",
+    "박승규 와이프",
+    "박승규 인스타"
+   ],
+   "related_topics": [
+    {
+     "label": "제2의",
+     "from": "news"
+    },
+    {
+     "label": "구자욱",
+     "from": "news"
+    },
+    {
+     "label": "박승규 결혼",
+     "from": "suggest"
+    },
+    {
+     "label": "박승규 여자친구",
+     "from": "suggest"
+    },
+    {
+     "label": "박승규 응원가",
+     "from": "suggest"
+    },
+    {
+     "label": "박승규 와이프",
+     "from": "suggest"
+    },
+    {
+     "label": "박승규 연봉",
+     "from": "suggest"
+    },
+    {
+     "label": "박승규 사이클링 히트",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "‘제2의 박해민’에서 ‘제2의 구자욱’으로? 이제는 ‘제1의 박승규’가 될 시간 [IS 스타]",
+     "source": "일간스포츠",
+     "published_at": "2026-12-27T09:09:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80ZWhkb2xxRjhMVUZhV1FaeGdRcVd6ZmlyYnJpR1REVmYyUk45dGNYMEl5czdNemt4cXlmd19MbVVSRHJSWnM2bHQyN3M1NjBFaUZUSWZ6RDktSVU?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"최소 3억 이상 줘야\" 홍준표도 반한 삼성 우승 주역…12년 만의 정상 등극, 연봉 잭팟 터지나",
+     "source": "조선일보",
+     "published_at": "2026-12-27T06:10:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbl9mbUIySXZOSGRJcFFHcXFkakxnOGlST25CRG5Za19lenNaQjFxUVhRZ21JenA4dmVGUVFlQjNYNHEzakF4RmNZNXU5anRucXZ3OHJYR0ExWUxmd3AyMTI3clZ3aVpHZDV5ekJHa2FMMnYzZlVnNEFZN1hmYTcxaFZFRQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "박승규·이해승·윤정빈이 왜 거기서 나와? 딩고까지 진출한 '삼뱅', 팬들에게 뜻밖의 크리스마스 선물",
+     "source": "일간스포츠",
+     "published_at": "2026-12-25T13:07:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pam94LXF0dTRJV0NPNzlLYnBncVE0cUkyNE1YNVBpVEVYWFVvSTlGbUxBRmpqZXNOY3Y5Z1M4ekh3ck1GRGVZNDBKbHpXb0tJV2xwQmVBbXRJaDg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "308억 구자욱 떠난 자리, '계약금 3000만 원' 9라운더가 채울까… KS 타율 5할 박승규의 2027년",
+     "source": "파이낸셜뉴스",
+     "published_at": "2026-12-25T11:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HeE5QU096eDZIaUl5M0ZFZGpQaVNtU0hyRk1lYWZ2NHdndXJ1YXZQM05FU3BDYWdKV2lNZllJY0I4MXVvN0J2VVA2dGFkZkpNbjI2RDlPTGRCQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[프로필] 박승규 국세청 조사국 조사기획과",
+     "source": "조세금융신문",
+     "published_at": "2026-12-21T18:42:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tSHo4b3BfLTlsQzlMNXdDdUs3UUlMZUp4WnhFeHBlU0pUd0hlV2Uxdk5VejdZbGJpWThnbWlHOHQyS2NVNVduR1hMakZUM0dHOV9ueDNjejRXQkZyX2JwTlQ3Yw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-27T09:20:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "thứ hạng của newcastle gặp man city",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 56,
+   "news_count": 2,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"뉴캐슬 대 맨체스터 시티 경기 생중계: 전반전 종료, 맨체스터 시티가 2-1로…\" — Vietnam.vn 등 2건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "맨체스터",
+     "from": "news"
+    },
+    {
+     "label": "있습니다",
+     "from": "news"
+    },
+    {
+     "label": "뉴캐슬",
+     "from": "news"
+    },
+    {
+     "label": "생중계",
+     "from": "news"
+    }
+   ],
+   "articles": [
+    {
+     "title": "뉴캐슬 대 맨체스터 시티 경기 생중계: 전반전 종료, 맨체스터 시티가 2-1로 앞서고 있습니다.",
+     "source": "Vietnam.vn",
+     "published_at": "2026-12-27T06:59:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaU1pTzlITXJKaTBlMk54c083cTh1eFlFSWkxRC1SYlJtaDMxSVRNaHAzaUdjY0xIeWNwdzE1cW9FSUZqU0xJbmJHWldhNi0wVENZMmNvYUZnY1BkYUQwb2x3WVNQalZOdkpkTEpCZ0dLR0tFTTN0YW5PZW9YSENuNHFYXzV0Q1Znclp1Mlo4T2I4OVlBM0tmalZneld6VlM1OUZjUW1SSXFmbGNL?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "뉴캐슬 대 맨체스터 시티 생중계: 뉴캐슬이 0-0 무승부에서 우위를 점하고 있습니다.",
+     "source": "Vietnam.vn",
+     "published_at": "2026-12-27T05:57:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMFVCNjAtaHIxcnI0UXMwTzgzeV9weTlhUDAzcERkU0VtdDhPbUJUb1hlNXVxUms5ajhoaTRqZVNJNHVtOWZWN01QWDM3VF9LOF9KNllQTThMdE90NlB5eS1KMks2SmJxbHZ2dDZZZG1fRUZ5LW92em9GU2xzbE1EWk0yZE52SjJ2bzRLRlpuY0pEOVpCYzRRblJUdm9fR1E5UUtLQnNpTzJrRkluc3Y0WHAwSlplSjJoSTR4ZXBVR2ZldGdhVEZ4NXZ3?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-27T09:20:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "한화오션",
+   "prev_rank": 1,
+   "rank_change": "▼3",
+   "traffic": "500+",
+   "heat_score": 79,
+   "news_count": 89,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"[초점] K-조선, 호황 지속 중이지만…거대한 中그림자 '성큼'\" — 뉴스워치 등 88건이 함께 보도됐어요.",
+   "summary": "\"한화오션 주가 32% 상승 여력…내년 영업익 20% 성장 전망\" — 재경일보 등 89건이 함께 보도됐어요.",
    "related_naver": [
     "한화오션 주가",
     "한화오션 채용",
@@ -67,11 +303,11 @@
      "from": "news"
     },
     {
-     "label": "기술",
+     "label": "의혹",
      "from": "news"
     },
     {
-     "label": "유출",
+     "label": "기술",
      "from": "news"
     },
     {
@@ -79,7 +315,7 @@
      "from": "suggest"
     },
     {
-     "label": "한화오션 주가 전망",
+     "label": "한화오션 사망",
      "from": "suggest"
     },
     {
@@ -87,11 +323,18 @@
      "from": "suggest"
     },
     {
-     "label": "한화오션 채용",
+     "label": "한화오션 주가 전망",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "한화오션 주가 32% 상승 여력…내년 영업익 20% 성장 전망",
+     "source": "재경일보",
+     "published_at": "2026-12-27T10:10:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81NmdteXE4SWNaanlQTWtxRUZXQVlxRml5ZThYMHZpcFpPZkhUSm54a280ZlhsYlVacW5CMWY0X1J3UWJSU09vbEFHWQ?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "[초점] K-조선, 호황 지속 중이지만…거대한 中그림자 '성큼'",
      "source": "뉴스워치",
@@ -107,36 +350,29 @@
      "provider": "google_news"
     },
     {
+     "title": "중장비 사고 예방 TF까지 꾸린 한화오션…성탄절에 또 사망사고",
+     "source": "녹색경제신문",
+     "published_at": "2026-12-27T08:25:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96V3FiYml4VURwa19qUU9NR2RfS2Jxekxjb0sxYW1TWERkRTZkaHRNem05V2JHWmthVlFmUGhuRUxqUm95aTJERmlNYlNsOXdkLUtPS0EzOXNGaG1nSkFyb0M4VjE3Q2RK?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "한화오션 압수수색에 FLNG 주목…수조원짜리 `바다 위 LNG 공장` 뭐길래 [헤비급브리핑]",
      "source": "디지털데일리",
      "published_at": "2026-12-27T07:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14Q0FrOG5VbDJhLVVERGtRV0NweEZLX0hkRmFBS3dCWVhqdWNBOVhBTFVmMFFtOFZZMlgyRUFhWjJ5VUJtYjBqeVJhcVNaLXRXNEN4aUdtbFhTQjFqYzl4cVRB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "상선만 가득한 K-도크…해양설비 설계 공백이 부른 '한계'",
-     "source": "뉴스웍스",
-     "published_at": "2026-12-26T23:33:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xQkhSeDZaaHVkY3lLWmdzRU1zd2dqa1Fsc3RaQlVwdnN0Wk4yN3pvek1RZExFQjdFOHV6cjBscFRlbmVPcjRZa3F6S3dVT3F0Y3FHeE5TQkxxUVhTTzF2UzZjU3FJNXRjYS00RGV1MNIBc0FVX3lxTE5USkhhRHZLV3lBTExoTmExYmtLblpPbzJsWkxIV2w2ZEVraGVoNmlXNUFlMjRLSHluaDl5dmJSaU9FOGJvLTdPU2drcm1pTFNHQXIzY3N1UnlfazdMZDBLNUVXZjYwSXZuZWJmbWZEVjA3Ykk?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "성탄절 거제 한화오션서 40대 노동자 추락 숨져…노조 전사 작업중지",
-     "source": "공감신문",
-     "published_at": "2026-12-26T20:21:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QWkhGUHpQVXNVQ1JhdUxFQWxISW9PTG5QbkNYN2FLaFFMZm90cHFQTEl6Mm1BRHhqa1kydEkxLWF3Zi1fQmd3S1dGTWZqYmxoQzNKeVRyQjQtYUdGR2J4bnVHSHV3Q0pI?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T09:00:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 5,
    "keyword": "조상우",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "▼3",
    "traffic": "200+",
-   "heat_score": 59,
+   "heat_score": 50,
    "news_count": 2,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -204,12 +440,12 @@
    "pub_at": "2026-12-27T08:50:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 6,
    "keyword": "lg이노텍",
-   "prev_rank": 2,
-   "rank_change": "▼1",
+   "prev_rank": 3,
+   "rank_change": "▼3",
    "traffic": "200+",
-   "heat_score": 79,
+   "heat_score": 69,
    "news_count": 93,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -298,16 +534,16 @@
    "pub_at": "2026-12-27T08:40:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 7,
    "keyword": "부동산",
-   "prev_rank": 3,
-   "rank_change": "▼1",
+   "prev_rank": 4,
+   "rank_change": "▼3",
    "traffic": "5000+",
-   "heat_score": 91,
-   "news_count": 99,
-   "news_new_1h": 13,
+   "heat_score": 82,
+   "news_count": 100,
+   "news_new_1h": 11,
    "news_provider": "Google News",
-   "summary": "\"부동산 상위 1% 되려면 34억원 필요… 1년 만에 4억원↑\" — Chosunbiz 등 99건이 함께 보도됐어요.",
+   "summary": "\"경기도, 새해부터 복지·교통·부동산 등 7대 분야 정책 바뀐다\" — 프레시안 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "부동산무료법률상담",
     "부동산상가",
@@ -318,19 +554,19 @@
    ],
    "related_topics": [
     {
-     "label": "상위",
-     "from": "news"
-    },
-    {
      "label": "자산",
      "from": "news"
     },
     {
-     "label": "대통령",
+     "label": "상위",
      "from": "news"
     },
     {
-     "label": "격차",
+     "label": "불평등",
+     "from": "news"
+    },
+    {
+     "label": "대통령",
      "from": "news"
     },
     {
@@ -352,10 +588,24 @@
    ],
    "articles": [
     {
+     "title": "경기도, 새해부터 복지·교통·부동산 등 7대 분야 정책 바뀐다",
+     "source": "프레시안",
+     "published_at": "2026-12-27T10:15:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByX093cVdkVVo0T1NiSHlyVHZ2U3Z0Y1BueXEzbm81Mmgxc09rd01HZ3hSb0VNYzlTZTBZc1hwQ2RMVDJPMjgteVd1eDBDdlM3eWlLVV85NTZMY2F5NHNZRk8xME92dUJRT2lv?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "부동산 상위 1% 되려면 34억원 필요… 1년 만에 4억원↑",
      "source": "Chosunbiz",
      "published_at": "2026-12-27T10:05:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNU3RkTTJwR3lFT0M5dWtSZXFEbUc5NVhsT01QNjZWN0tGMk1YakNiU0o0M2dQSEF6MDM1R3BlMEFwai1uYm1RUVlIdVZVRmRPUzdQUi1WaEo1MFBpaFVJbXlsY2VrdnhhRkprSEhkSWY1UzJ5cE5UR09rNGVMLXo1b0E0ZC1SZ9IBmgFBVV95cUxQS1FnWW5FZEt2SG1XMDJsSFhQWFZQaVUxUThsR0JIQXdtV1RhUkthMTFfV1ZqVGtpWE5tWi1qeHhNd3VMQ2FpUlNrSFg1UUdRZ0EwRXJoMndCS2k2Ym96bkhRUld2NlhHX1NQY3lBMVpEVUxwSWUzYmwzcHBoN2c3RnZ4ZUNOM1p5OXlaTEs2ZkVlaWNVU0RRTEdB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "경기도, 내년부터 안심부동산·기후보장 등 생활정책 확대",
+     "source": "광역행정신문",
+     "published_at": "2026-12-27T09:58:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB6OS1EajQ1X1RyQ181eFlaWTJLWUhCYV9sWGxDcnA2UVk1TlFueVdneF9rcFlJcmRibkw5RC1wX0RfRDFm?oc=5",
      "provider": "google_news"
     },
     {
@@ -371,35 +621,21 @@
      "published_at": "2026-12-27T09:48:56+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xc21CR2NmSjhaaThoZnowSHNpS205dWxuSl9mZDRGcjMxOVM5dU1PUTJJTTJyNWVWSThBM2tLOTlwTHotdENwTVNDQQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "부동산 34억원 있어야 상위 1%…1년새 4억↑",
-     "source": "이투데이",
-     "published_at": "2026-12-27T09:45:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WR3ZqVmwtZ2VCaG5rc1VWX1hQVnh5XzZHWi1Ha1Y4WERhWmxEMXRKRkFENTViQzFNV29OY1NUQnU5RDJ0czlCYnJITGFPUU0wM2piTg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "10대 건설사, 올해 분양 8만5344가구… 목표 물량의 65% 그쳐",
-     "source": "Chosunbiz",
-     "published_at": "2026-12-27T09:41:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdDFqZDFDOFdOTnI0TWxMMDJOYVFPS0FTLVRsTU1DNEtoOUVDOHI2S1B3RDhzWUk5MVlrMFFlZ2xDZkV1cDNEdWU0V2VEWXVTNkVGVmVOTV9OejZVVmNQd2ktSkhBQkFRak85SXpYSDc4RmZKalJHT01OV1dYSTZRdXVIM3FEUm9kSEcyZHRpUkM2ZjdQd1BQTtIBrAFBVV95cUxPYVItWERKOVVtNUNXY0JyWml6c2lqYWU3d3dodWs5MTBQV1UzNEFjcVdsajV6bVBkWkdSVmV0SXBkb1BWTGhrclc0RGJ0bnRpSUtaZl80TEIwUUpyMjd2VjZYRGVsdTdEa0JJTzAwUHhEa3I1Y1FrZ0czV0lyWkUyeHhmSURzdTlhZjZhQ3pRNWNsOHBzRGJoTUdhQzhqbjV6c1hyR1VxT0l1RXdR?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T08:30:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 8,
    "keyword": "kia 타이거즈",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "prev_rank": 5,
+   "rank_change": "▼3",
    "traffic": "2000+",
-   "heat_score": 80,
-   "news_count": 57,
-   "news_new_1h": 7,
+   "heat_score": 71,
+   "news_count": 55,
+   "news_new_1h": 5,
    "news_provider": "Google News",
-   "summary": "\"'또 타이거스행' KBO 35홈런 위즈덤 日 도전, 美도 조명...\"韓에서도…\" — 미주중앙일보 등 57건이 함께 보도됐어요.",
+   "summary": "\"'또 타이거스행' KBO 35홈런 위즈덤 日 도전, 美도 조명...\"韓에서도…\" — 미주중앙일보 등 55건이 함께 보도됐어요.",
    "related_naver": [
     "KIA 타이거즈",
     "KIA 타이거즈 선수",
@@ -484,16 +720,16 @@
    "pub_at": "2026-12-27T08:30:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 9,
    "keyword": "이재명",
-   "prev_rank": 5,
-   "rank_change": "▼1",
-   "traffic": "1000+",
-   "heat_score": 77,
-   "news_count": 99,
-   "news_new_1h": 4,
+   "prev_rank": 6,
+   "rank_change": "▼3",
+   "traffic": "2000+",
+   "heat_score": 72,
+   "news_count": 98,
+   "news_new_1h": 6,
    "news_provider": "Google News",
-   "summary": "\"李대통령 \"선거 통해 권한 위임 받아…반발해도 할 일은 꼭 해내야\"\" — 뉴스핌 등 99건이 함께 보도됐어요.",
+   "summary": "\"이재명 대통령 '기득권 반발 있어도 약속한 일 해내야' : 정치\" — 기독일보 등 98건이 함께 보도됐어요.",
    "related_naver": [
     "이재명 지지율",
     "이재명 탄핵",
@@ -514,7 +750,7 @@
      "from": "news"
     },
     {
-     "label": "철회",
+     "label": "국힘",
      "from": "news"
     },
     {
@@ -540,6 +776,27 @@
    ],
    "articles": [
     {
+     "title": "이재명 대통령 '기득권 반발 있어도 약속한 일 해내야' : 정치",
+     "source": "기독일보",
+     "published_at": "2026-12-27T10:13:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ic1FHS1hSTlRwRmZGaHJNTXhEdDhmaEJPTUhyc1FuRjR0ZVhSM0pPREtuYXdqc0hvWkFIck1jRGJWM1VyeXpuWS1yaVJsOUpDQ3VwR3kwMA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[속보]국힘, 李 향해 \"국민이 뭐라하든 갈 길 가겠다는 것…명백한 권력 남용\"",
+     "source": "대전일보",
+     "published_at": "2026-12-27T10:09:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZTlEtZEc2dTM0enVWRmtVN3VnalFNY0dHaU94MXBxdmVYb29yY01ucnJaOE5rUUNjcGlXdDFwbDVuejVpODh4QnpXSHBRLUlTSUtQMjNCUm5JQXJ6dWdzUW1sSy1hQ3JfYWpneUYwYw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "국힘, '해야 할 일 할 것' 밝힌 이 대통령에 \"독재 선언하나\"",
+     "source": "MBC 뉴스",
+     "published_at": "2026-12-27T10:03:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3SGRMblo0UlZVb1dINjIwRFE4NzByckxCcHUzZWlTRjQybVhnREh0T0lKZWgtUEZJOWZ3TGwwQ3BpTGFfcHF2cjk3MVAxUVV1QXZoQk5vTlJERHZFZDA4NTdVOC1nMGlKTXlaQTBrZEkyeU9fS091VXF30gF6QVVfeXFMTWJKMHZhU3NDVDBJNi1laGtSbjBQUHZmVEl0U0Y2R2pxTktYbmdvNkxrSEJmUEdqRnlRVDhGbGhONkFSQmJib0dJQUJsdjhvN0pNdU8wcG9nSWhMVGNEZlhhTE53TEFMUVZnNlA3Y3NSMjFybzRIdlExbVE?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "李대통령 \"선거 통해 권한 위임 받아…반발해도 할 일은 꼭 해내야\"",
      "source": "뉴스핌",
      "published_at": "2026-12-27T09:52:00+09:00",
@@ -552,38 +809,17 @@
      "published_at": "2026-12-27T09:46:07+09:00",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xN2JDNWxxa1Q4Zi1Fc2NyTFBhcXBEVE9YbHpqMXhxXy1admxfQlQzSlU3NlA2bXpqZlM4UklRVXpzWVdBWllDYk1uQWZoNVE0MXc?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "이 대통령, 신년 정국 구상 고심…지지율 돌파구 찾나",
-     "source": "연합뉴스TV",
-     "published_at": "2026-12-27T09:25:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QVTFEWDI0MHlDa0kyUnBpTnl5aG95aTk1ZEdUaDVLSUxhSHQ2bmJYNWVOOGdPLVFoWWo2UUVUbUE5UFF0RHQzNTk3Q1dBMWlnZkd2SVktYkFuRWdUbjlUT3BzUjNwUzA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이 대통령 \"선거 통해 권한 위임…비난·반발해도 해야할 일 해내야\"",
-     "source": "연합뉴스TV",
-     "published_at": "2026-12-27T09:15:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jakdnb3NnMkU5TGhrUS1NRGhYUE9QR1laUnhUOU1CeWJFLTFXcGNCaUtnUERGeEZ3RGdWSXhTRWVYSkpUNGJUWlhuaXJoYVYwNnhMb3REN05kUTRJbGJ3WUhlLV9melk?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "李 “비난하고 반발해도 해야할 일은 꼭 해내야 한다”",
-     "source": "동아일보",
-     "published_at": "2026-12-27T08:51:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxZ3Fjc3lGQmV6ZmxVb0xWdTNsd0tNOGZ1LTJzRDEyaXV1cm9DdW5QaFgwTlpPelJEd3E4aTNQQzNvZjRCZXM2TGRtcGdJeGhBYlFkb2o2bEt5djRnMndkQXhERkJ1NFZYRk96d0ttWnNYRkdrVjBZ0gFmQVVfeXFMTVd2NmpoX19HX3FzR0tTUmJINFJnbDYzUV9BVFFnTW9PVVlfNi11TU5tMWVwcFk1azczY1p1V2lEYTNLU0x4Vzh1c0ViQVkzank3c2lYZlpEM0VwSG9OQ2VoRElpeHhn?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T08:20:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 10,
    "keyword": "증여",
-   "prev_rank": 6,
-   "rank_change": "▼1",
+   "prev_rank": 7,
+   "rank_change": "▼3",
    "traffic": "1000+",
-   "heat_score": 65,
+   "heat_score": 56,
    "news_count": 22,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -670,227 +906,6 @@
     }
    ],
    "pub_at": "2026-12-27T07:20:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "xrp 레저",
-   "prev_rank": 7,
-   "rank_change": "▼1",
-   "traffic": "1000+",
-   "heat_score": 67,
-   "news_count": 47,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"[선물 고수 PICK] XRP 롱 계좌 2.14%p 감소...금액 비중은 제자리\" — 토큰포스트 등 47건이 함께 보도됐어요.",
-   "related_naver": [
-    "xrp 레저 뜻",
-    "xrp레저",
-    "XRP레저리플가격"
-   ],
-   "related_topics": [
-    {
-     "label": "리플",
-     "from": "news"
-    },
-    {
-     "label": "2027년",
-     "from": "news"
-    },
-    {
-     "label": "전환",
-     "from": "news"
-    },
-    {
-     "label": "양자내성",
-     "from": "news"
-    },
-    {
-     "label": "xrp 레저 전망",
-     "from": "suggest"
-    },
-    {
-     "label": "xrp 레저 란",
-     "from": "suggest"
-    },
-    {
-     "label": "xrp 레저 시세",
-     "from": "suggest"
-    },
-    {
-     "label": "xrp 레저 보안 취약점",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "[선물 고수 PICK] XRP 롱 계좌 2.14%p 감소...금액 비중은 제자리",
-     "source": "토큰포스트",
-     "published_at": "2026-12-27T09:16:57+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sdHhKQjdOcEdhN0dLV0UzaVdOWVNoeDQwNFJ0WDQzS3Itakd3Mi03eGZRSFp4YnNXWTZDbXpONkpmcHFrY3V5cG41VG1zTnV3XzRaNTJOUGp4MWhqX19aS9IBZkFVX3lxTE12WDZ5LWc4ZTJ1dzltcDJaa0pkSUJFYW1sQzVfR1A0Tnc1NDM0NGRyOTZPbzVGTlMwejl1TlUxVXM2c0VUWTh2SVI4Vzg5djdjQlVEdGhLa1Utclh3TVNtQ1QxeTltQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "리플, XRP 레저 양자내성 전환 앞당긴다…2027년 3월 표결 목표",
-     "source": "제민일보",
-     "published_at": "2026-12-27T08:58:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5ZE5sTnl3M1VyeHVqTWl2VmdJejA5dVNQOE84djBiaHM5SVpIQm5ZSzdrdU1aNWJVSlAteWhfRlo4ZmV0UlFoUl9ZRGM1czlYMUl6YkNWWVNxdk9SeFEtT01qZl9GOFE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "XRP 308억 개 소각안…검증인 80% 넘어야 현실로",
-     "source": "코인리더스",
-     "published_at": "2026-12-27T08:16:14+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Pa3BVRlFnVVZUTEYzdzNWbkdtcDhFam15UGdmWGoxVXJyOGxJN3A5WXNta2drUjNucmNWSGhCLXk1VEYzUmlxSUhR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "XRP 레저, 두 풀에 수수료 37% 집중",
-     "source": "토큰포스트",
-     "published_at": "2026-12-27T02:50:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DdGtpYm53TFE4aUlOM2MxampfT1Etdm9uc1p1bDV0MWxHc0xqR014MWNQNFJIYzItY3BNNm1INGd5RkU2dXNWLUlUdXp0bHJJbTlSTWhDNndHZHlvTlJvdtIBZkFVX3lxTFAtcWtRUWY0QXdLa1hHY3ltbzVKdFFsUEZuS2k3dVBFa1RwMi1lcEQ1V3htVjdoSXdqaENlai1sN1NjZW4tNjJmeTRaMTZwQmU2ZEo1OG9zVnV3bHBiS1RHTGpIOUEydw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "리플, 최종 인가…XRP 사상 최고가보다 78.9% 낮아",
-     "source": "토큰포스트",
-     "published_at": "2026-12-27T02:29:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxNzMtcHJ0NUdzOHNmazNoNTItTUtfcGhtWjhCUmRCWWtYQ0Y1VHdxOFF6S1ZDeE5Nd0x0ZUJFUkg1Zm5HeEVwWWhuZGJkQ2hIME9seGZ30gFbQVVfeXFMTlNuZGRRcmJjQ0xPSlQ2aUk1QUlvS3lIYlNTWVlqUVE0c1pDZHIxRmFSOEZfYXY1bExFYWxGQmFjQ19BNXlWR0ZwRWF1bTJGZDBhaGhWQnEzWFNsaw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-27T07:20:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "天气",
-   "prev_rank": 8,
-   "rank_change": "▼1",
-   "traffic": "500+",
-   "heat_score": 52,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"看云识天气\" — 生活研究所 on MSN 등 12건이 함께 보도됐어요.",
-   "related_naver": [
-    "天气预报",
-    "天气 뜻"
-   ],
-   "related_topics": [
-    {
-     "label": "天气预报香港",
-     "from": "suggest"
-    },
-    {
-     "label": "天气大阪",
-     "from": "suggest"
-    },
-    {
-     "label": "天气先生 колыбельная",
-     "from": "suggest"
-    },
-    {
-     "label": "天气/台北",
-     "from": "suggest"
-    },
-    {
-     "label": "天气 横浜",
-     "from": "suggest"
-    },
-    {
-     "label": "天气 今天",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "看云识天气",
-     "source": "生活研究所 on MSN",
-     "published_at": "2026-12-27T00:07:09+09:00",
-     "url": "https://www.msn.cn/zh-cn/news/other/%E7%9C%8B%E4%BA%91%E8%AF%86%E5%A4%A9%E6%B0%94/ar-AA2ko3Lt",
-     "provider": "bing_news"
-    },
-    {
-     "title": "雷军直播挑战极寒天气高速续航 一扇车门之隔温差竟高达54℃",
-     "source": "网易",
-     "published_at": "2026-12-26T23:06:00+09:00",
-     "url": "https://www.163.com/v/video/VLE65G8JA.html",
-     "provider": "bing_news"
-    },
-    {
-     "title": "先暖后冷！伊川最新天气……",
-     "source": "搜狐",
-     "published_at": "2026-12-26T18:11:00+09:00",
-     "url": "https://www.sohu.com/a/1120353081_122014422",
-     "provider": "bing_news"
-    },
-    {
-     "title": "多地气温下降：未来三天天气预报！",
-     "source": "网易",
-     "published_at": "2026-12-26T12:30:00+09:00",
-     "url": "https://www.163.com/v/video/VUE6H4T48.html",
-     "provider": "bing_news"
-    },
-    {
-     "title": "《三国志·战棋版》PK16画策下邳特殊天气大改，最新天气系统解析",
-     "source": "一点资讯 on MSN",
-     "published_at": "2026-12-26T08:08:07+09:00",
-     "url": "https://www.msn.cn/zh-cn/weather/%E9%80%9A%E7%94%A8/%E4%B8%89%E5%9B%BD%E5%BF%97-%E6%88%98%E6%A3%8B%E7%89%88-pk16%E7%94%BB%E7%AD%96%E4%B8%8B%E9%82%B3%E7%89%B9%E6%AE%8A%E5%A4%A9%E6%B0%94%E5%A4%A7%E6%94%B9-%E6%9C%80%E6%96%B0%E5%A4%A9%E6%B0%94%E7%B3%BB%E7%BB%9F%E8%A7%A3%E6%9E%90/ar-AA2klQDu",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-27T07:20:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "天気",
-   "prev_rank": 9,
-   "rank_change": "▼1",
-   "traffic": "100+",
-   "heat_score": 29,
-   "news_count": 1,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"성탄 연휴 '최강 한파'…체감온도 '영하 20도' 뚝\" — SBS 뉴스 보도로 순위에 올랐어요.",
-   "related_naver": [
-    "天気の子",
-    "天気予報"
-   ],
-   "related_topics": [
-    {
-     "label": "天気 뜻",
-     "from": "suggest"
-    },
-    {
-     "label": "天気 韓国語",
-     "from": "suggest"
-    },
-    {
-     "label": "天気 英語",
-     "from": "suggest"
-    },
-    {
-     "label": "天気の子 bilibili",
-     "from": "suggest"
-    },
-    {
-     "label": "天気 in english",
-     "from": "suggest"
-    },
-    {
-     "label": "天気 ※",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "성탄 연휴 '최강 한파'…체감온도 '영하 20도' 뚝",
-     "source": "SBS 뉴스",
-     "published_at": "2026-12-25T11:55:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YTFJZMW9PVG5kc2ZWSk9GS0pxMDNabGJmbW4xMC1xRU4xM0haVWRXa3lXbDVvMVNTY3NyczFrdk5PYmtIZjlQZm1LenpiSzNXTUZ2eU1nTmxJaTlBd0p0OXRsVkhKVjllT2fSAWZBVV95cUxPcERpa0c5U1A1ak5jU3l3aVlkMXA1akYtLXowc1VwOWRlWENTQjJ0SFJhLUJEWXJaSmt4dGRJb0llVXVfREZiWElBZl9iS2J1VUJrdmtobmxUcWtMaTBLN3oxRTRMZVE?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-27T07:10:00+09:00"
   }
  ],
  "daily": [
@@ -1071,5 +1086,5 @@
   "news_count": 60,
   "at": "2026-12-26T23:55:23+09:00"
  },
- "daily_runs": 44
+ "daily_runs": 45
 }
