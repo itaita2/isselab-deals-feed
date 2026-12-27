@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-27",
- "updated_at": "2026-12-27T21:25:23+09:00",
- "updated_at_unix": 1798374323,
+ "updated_at": "2026-12-27T21:40:21+09:00",
+ "updated_at_unix": 1798375221,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 440,
+   "total": 509,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,16 +33,110 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-27T21:25:23+09:00"
+  "fetched_at": "2026-12-27T21:40:21+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "외환위기",
+   "keyword": "보안",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "500+",
-   "heat_score": 79,
+   "traffic": "200+",
+   "heat_score": 88,
+   "news_count": 97,
+   "news_new_1h": 3,
+   "news_provider": "Google News",
+   "summary": "\"토스 '2차 해킹' 피해…임직원·제휴사 4507명 개인정보 유출\" — 지디넷코리아 등 97건이 함께 보도됐어요.",
+   "related_naver": [
+    "보안관련주",
+    "보안뉴스",
+    "사이버보안 etf",
+    "보안주",
+    "국가보안법 폐지",
+    "국가보안법",
+    "보안경",
+    "사생활 보안 필름"
+   ],
+   "related_topics": [
+    {
+     "label": "유출",
+     "from": "news"
+    },
+    {
+     "label": "개인정보",
+     "from": "news"
+    },
+    {
+     "label": "임직원",
+     "from": "news"
+    },
+    {
+     "label": "토스",
+     "from": "news"
+    },
+    {
+     "label": "보안뉴스",
+     "from": "suggest"
+    },
+    {
+     "label": "보안폴더",
+     "from": "suggest"
+    },
+    {
+     "label": "보안 해커",
+     "from": "suggest"
+    },
+    {
+     "label": "보안 취약점",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "토스 '2차 해킹' 피해…임직원·제휴사 4507명 개인정보 유출",
+     "source": "지디넷코리아",
+     "published_at": "2026-12-27T21:02:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uY3JfVTB2Z21EbThmWm84ZTFUdGtYMFp2TWFzR1dnVWRSSWZyb3l6NVUtX0JXckZQRTlpMzl0dGRfQjk0RDVlN1RrM0JWZUFJOFdHMV9R?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "정보유출 막으려던 보안 솔루션에 개인정보 뻥 뚫린 토스",
+     "source": "파이낸셜포스트",
+     "published_at": "2026-12-27T20:56:57+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aa2NjMW1laW5tT2lheC1kOThmQlZyc01fR1cxYkhVQXlNdFJLM1VRTS1YZEU4dFNKV3JldThwNzNUZ19ZVmtJMDM4Uld4ZGJjU21LMFFsVld4eE1HSmpDOGJqenYwMlpfNkJrQjFqcmVhRDNR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "토스 계열사·제휴업체 임직원 개인정보 유출…외부 보안업체 해킹 여파",
+     "source": "경향신문",
+     "published_at": "2026-12-27T20:50:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcmlqbUtrTk9NYUFISVdpZUNidHJxUzBZU2ZnZGYtcS1wZjYzN2toMXRjbHBRN3ZIUl9SaU92R216cENhOG9WRjA2MEVaN0hWVlJBWUdHR0s5YWF6ZWZfRDc0SmdPZ1djNVJST1hRUEZ2ejlyYm1rTTE1cll3N0h2aUF2U29qWll1V2ZoaFotYmRIRnB1QjJfZzBUWkR3U3otYmp5NnJrbVNaUi0x0gFfQVVfeXFMTTk3Mi1KWVF5RUxPNkFrT2diRGNfWXp3ZVFDX282YzFwNDNSU1ZVVm1Cekh4TE8xRjR1dndPSnhpM0hLUXBFX2ZvQ0t3dXRaSWY2a1JWd2haM0wweDY2Slk?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "토스 보안업체 해킹 여파… 임직원 4507명 개인정보 유출",
+     "source": "한국일보",
+     "published_at": "2026-12-27T20:38:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xN2N1MTBxR0NaYnV5ckdQUXZfdmRjZXo1QUVZZS1wbnVkbVdsZkxXTmRxZnBtZWlqeHdfcHNWQXA3UFNNM25FakpRbmR6RUFteENsQnN2WlBFbXZRNUtoa09KSjZMZl9zRWkycVJR0gFzQVVfeXFMTjQ1VGFldS04d25lRkhJY2pVUTZMVFpBTHFzUEhMdDdOeFhvNzVRUnR0WlNMbEk1Zl8tYWV4Z1J2MG1Pd245YkNEN0NRVFVwdFJPUS16MXN2OXRGVzgwanZYUnVzRmk1Wmpfa3dsU1RJdXV1MA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "토스, 외부 보안업체 침해로 2차 피해…임직원·제휴업체 개인정보 유출",
+     "source": "공감신문",
+     "published_at": "2026-12-27T20:26:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzNkNkd3U0aUZYYWhCekxCYU51ZURXam5odlpwOGRRQThzZk5oZm9MemdKWUFVSmluN3ZoSVRad2tRbHJyazlaRTE0OUphZURDa0YyQ1dVQTNfT0t2OWVDVklwaTNEZE5L?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-27T20:30:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "외환위기",
+   "prev_rank": 1,
+   "rank_change": "▼1",
+   "traffic": "1000+",
+   "heat_score": 78,
    "news_count": 9,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -123,16 +217,16 @@
    "pub_at": "2026-12-27T20:20:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "서영교",
-   "prev_rank": 1,
+   "prev_rank": 2,
    "rank_change": "▼1",
    "traffic": "2000+",
-   "heat_score": 96,
-   "news_count": 66,
+   "heat_score": 92,
+   "news_count": 67,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"서영교, 조희대에 변론 첫날 직접 출석 촉구 \"재판 지연 위한 불순한 의도\"\" — 전남일보|진일보 등 66건이 함께 보도됐어요.",
+   "summary": "\"서영교, 조희대에 출석 촉구…29일 첫 준비기일\" — 재경일보 등 67건이 함께 보도됐어요.",
    "related_naver": [
     "서영교프로필",
     "서영교 나무위키",
@@ -179,6 +273,13 @@
    ],
    "articles": [
     {
+     "title": "서영교, 조희대에 출석 촉구…29일 첫 준비기일",
+     "source": "재경일보",
+     "published_at": "2026-12-27T21:19:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TaG5FeXBRT18tbmxXWTZZTlotRlQ2d283SXRHbWhJd3BmcTRjampvQkdJdjNldUFtRkxhYy0tZ3NKTXZ4OF8tbkN0VQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "서영교, 조희대에 변론 첫날 직접 출석 촉구 \"재판 지연 위한 불순한 의도\"",
      "source": "전남일보|진일보",
      "published_at": "2026-12-27T20:28:34+09:00",
@@ -205,28 +306,21 @@
      "published_at": "2026-12-27T16:50:26+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xV1hYY3JXcG1oNWI2Nm5BMV9fbnFUNDloamptczRpVzJCZWNwTkNMTExvMnJzb2F3VHJIYlFkQjRpbUJMVzVlSm1acDVBazdqYy1hakxn?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "국회 측 탄핵 대리인단 “주 2~3회 집중심리 요청…이르면 3월 선고 가능”",
-     "source": "미주중앙일보",
-     "published_at": "2026-12-27T16:50:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9tZm9ScU81dmQ4b0tROFFxMUNkaXRVS3J5N3JhaVBWSVQ4dDJzNW43TlpORmV0Y25aZE93SHJsOHQyWHpYTTRsRlMyTWtoMVY4My1xd0ZVNVU5cGtVbFVmNXBn?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T20:00:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "국가유공자",
-   "prev_rank": 2,
+   "prev_rank": 3,
    "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 75,
-   "news_count": 28,
+   "heat_score": 73,
+   "news_count": 40,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"서산시 사회복지과, 2026년 각종 평가서 7관왕 달성, 보훈·복지 성과 빛났다\" — 중도일보 등 28건이 함께 보도됐어요.",
+   "summary": "\"서산시 사회복지과, 2026년 각종 평가서 7관왕 달성, 보훈·복지 성과 빛났다\" — 중도일보 등 40건이 함께 보도됐어요.",
    "related_naver": [
     "국가유공자뜻",
     "국가유공자자격",
@@ -236,19 +330,19 @@
    ],
    "related_topics": [
     {
-     "label": "취약계층",
-     "from": "news"
-    },
-    {
-     "label": "윤수혁",
-     "from": "news"
-    },
-    {
-     "label": "조례안",
+     "label": "LIG",
      "from": "news"
     },
     {
      "label": "지원",
+     "from": "news"
+    },
+    {
+     "label": "연말",
+     "from": "news"
+    },
+    {
+     "label": "취약계층",
      "from": "news"
     },
     {
@@ -308,16 +402,16 @@
    "pub_at": "2026-12-27T20:00:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "이다현",
-   "prev_rank": 3,
+   "prev_rank": 4,
    "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 75,
-   "news_count": 13,
-   "news_new_1h": 2,
+   "heat_score": 72,
+   "news_count": 14,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"日 진출 배구 이다현 '국가대표 같은 책임감 느껴'\" — 재경일보 등 13건이 함께 보도됐어요.",
+   "summary": "\"日 진출 배구 이다현 '국가대표 같은 책임감 느껴'\" — 재경일보 등 14건이 함께 보도됐어요.",
    "related_naver": [
     "배구 이다현",
     "배구선수 이다현",
@@ -334,20 +428,16 @@
      "from": "news"
     },
     {
+     "label": "진출",
+     "from": "news"
+    },
+    {
+     "label": "은퇴하고",
+     "from": "news"
+    },
+    {
      "label": "일본",
      "from": "news"
-    },
-    {
-     "label": "이다현이",
-     "from": "news"
-    },
-    {
-     "label": "선수들이",
-     "from": "news"
-    },
-    {
-     "label": "이다현 배구",
-     "from": "suggest"
     },
     {
      "label": "이다현 연봉",
@@ -360,6 +450,10 @@
     {
      "label": "이다현 엄마",
      "from": "suggest"
+    },
+    {
+     "label": "이다현 배구선수",
+     "from": "suggest"
     }
    ],
    "articles": [
@@ -368,6 +462,13 @@
      "source": "재경일보",
      "published_at": "2026-12-27T21:20:15+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5nbFVod3BCQXZ4WHNWRWJSM002TTNzcDhKT3g3U2pDNWNyeE8xYTRpcHJHT3pRVkQ2RmdMVUdwVDEzQnUxUl9CbUNhOA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "日 진출 이다현 배구 경쟁력 증명 목표 밝혀",
+     "source": "재경일보",
+     "published_at": "2026-12-27T21:19:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9uVGh3U3V3cG5RLXJSQ3kzX3NKcGc5OTdqMmhUS0VoeHpLdEx4TFVYOWxJMnVNVm1MbnJWd0pvUmJPY1gxTWx0Vy1CUQ?oc=5",
      "provider": "google_news"
     },
     {
@@ -390,26 +491,19 @@
      "published_at": "2026-12-27T14:50:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nQzFLQnNmX3RIc1RXclJ6VFFUdmlpU3otaWZ5Zy1QSHRkYWZlNkJCTTNkUUZDVklDUml3b21YZjRSZXhOYVNJS3Q0UW9JbTY2dE1xbE5IVjlhWWM?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "“나 하나 때문에 한국 선수들이 욕먹을까 봐…” 日 진출한 女배구 국대의 고백…힘들어도 티조차 못 내는 이유",
-     "source": "머니투데이",
-     "published_at": "2026-12-27T11:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03a2cwN1hQVnZjRFJhLVpuMW1IVlU0eG0zXzM4bmVZSVhneGpSNEtINzVHdm9CUEZlWUFBVzRuc1Npc1NMSkZzV2loQjhzdURVVHhJNXFlMGVmU2NOdHJVakNtTEI0UWg1NEHSAW9BVV95cUxNZ0FfN01pRlZCTWY1ZHNjSHg1V3BZUVFyS0JPcFRwVnpmZ1J1ZGo0bjBVSzF3dFd3ZHdQdnJxT1E3bFByRnU5QjQ2NWVsU0pOXzRjUHJoQ3VRZnNzaUxFMHNmendkeTlNNm5yckt3OFU?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T19:40:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "소방관",
-   "prev_rank": 4,
+   "prev_rank": 5,
    "rank_change": "▼1",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "heat_score": 84,
    "news_count": 78,
-   "news_new_1h": 1,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"김영국 소방관 별세…혈관육종 공무상 질병 첫 인정\" — 재경일보 등 78건이 함께 보도됐어요.",
    "related_naver": [
@@ -496,12 +590,12 @@
    "pub_at": "2026-12-27T19:20:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "김재중",
-   "prev_rank": 5,
+   "prev_rank": 6,
    "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 76,
+   "heat_score": 71,
    "news_count": 57,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -590,14 +684,14 @@
    "pub_at": "2026-12-27T19:00:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "1박2일",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 7,
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 74,
+   "heat_score": 70,
    "news_count": 74,
-   "news_new_1h": 3,
+   "news_new_1h": 2,
    "news_provider": "Google News",
    "summary": "\"나성범·황성빈 등 야구선수 8인 1박2일 출연\" — 재경일보 등 74건이 함께 보도됐어요.",
    "related_naver": [
@@ -684,16 +778,16 @@
    "pub_at": "2026-12-27T19:00:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "메가프로젝트",
-   "prev_rank": 6,
-   "rank_change": "▼2",
+   "prev_rank": 8,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 61,
-   "news_count": 34,
+   "heat_score": 57,
+   "news_count": 33,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"충남도 202조원 메가프로젝트 속도…AI수도 구축\" — 재경일보 등 34건이 함께 보도됐어요.",
+   "summary": "\"충남도 202조원 메가프로젝트 속도…AI수도 구축\" — 재경일보 등 33건이 함께 보도됐어요.",
    "related_naver": [
     "3대 메가프로젝트",
     "호남 메가프로젝트",
@@ -734,7 +828,7 @@
      "from": "suggest"
     },
     {
-     "label": "메가프로젝트 데이터센터",
+     "label": "메가프로젝트 호남",
      "from": "suggest"
     }
    ],
@@ -778,16 +872,16 @@
    "pub_at": "2026-12-27T18:50:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "영탁",
-   "prev_rank": 7,
-   "rank_change": "▼2",
+   "prev_rank": 9,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 56,
+   "heat_score": 52,
    "news_count": 40,
-   "news_new_1h": 0,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"김장훈 열린음악회서 영탁과 “조인트 콘서트 형식”\" — 재경일보 등 40건이 함께 보도됐어요.",
+   "summary": "\"가수 영탁 프로필과 대표 히트곡·콘서트 활동 총정리\" — 재경일보 등 40건이 함께 보도됐어요.",
    "related_naver": [
     "영탁 콘서트",
     "영탁예비신부",
@@ -834,6 +928,13 @@
    ],
    "articles": [
     {
+     "title": "가수 영탁 프로필과 대표 히트곡·콘서트 활동 총정리",
+     "source": "재경일보",
+     "published_at": "2026-12-27T21:38:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA2VHBOeF9YTFpCNFljeEtnTXp6am5mWnoxOGVZYmNxWl9MZy1tVzREa05MSm9mVVJNYlRfTjJtQjk5ZkQ3ZmFKUlFZcw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "김장훈 열린음악회서 영탁과 “조인트 콘서트 형식”",
      "source": "재경일보",
      "published_at": "2026-12-27T20:12:29+09:00",
@@ -860,110 +961,9 @@
      "published_at": "2026-12-27T18:22:33+09:00",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rTG5ieUhhRWRkYmxnQk53TUtSaHIySnlwbmF0MlZQWnBhM1A0NzlFRjYxTU9VVXhnRGdhRzhWWkdHc1VSNGpfOWZyOVJkQkpKcGdnZC1BeklvcU94TGJn?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "'열린음악회 라인업' 김장훈·영탁·이은결 총출동",
-     "source": "국제뉴스",
-     "published_at": "2026-12-27T17:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUZG02SlF2UXVaTGc3YnF4LU1wNVlFZWpoSk9GT1JzcXV3cXhndHdLN1pyNWR6OUpWejNRUFItU0NabUhwMzQ0NDVzNDVhdXhkZHJBeWRWVC1SM2JUSjJEV1FYSm5NNEFDY2l5WHRB?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-27T18:50:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "아프리카",
-   "prev_rank": 8,
-   "rank_change": "▼2",
-   "traffic": "500+",
-   "heat_score": 61,
-   "news_count": 41,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"'아프리카' 20억 번 재생된 밴드 토토, 19년 만에 서울 온다…3월 27일…\" — 케이트렌디뉴스 등 41건이 함께 보도됐어요.",
-   "related_naver": [
-    "아프리카펨코",
-    "아프리카tv",
-    "펨코 아프리카",
-    "아프리카 지도",
-    "아프리카 여행",
-    "아프리카티비",
-    "에펨 아프리카",
-    "아프리카 나라"
-   ],
-   "related_topics": [
-    {
-     "label": "김민재",
-     "from": "news"
-    },
-    {
-     "label": "모두의",
-     "from": "news"
-    },
-    {
-     "label": "AI",
-     "from": "news"
-    },
-    {
-     "label": "오류",
-     "from": "news"
-    },
-    {
-     "label": "아프리카티비",
-     "from": "suggest"
-    },
-    {
-     "label": "아프리카 펨코",
-     "from": "suggest"
-    },
-    {
-     "label": "아프리카 숲",
-     "from": "suggest"
-    },
-    {
-     "label": "아프리카 지도",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "'아프리카' 20억 번 재생된 밴드 토토, 19년 만에 서울 온다…3월 27일 결성 50주년 공연",
-     "source": "케이트렌디뉴스",
-     "published_at": "2026-12-27T16:41:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hNGRraEJRN2ktdjNOS3RfVGJ4d1ByQnk0RjZNU0MyRjNucERLa19mNFhQaXg0X1hEbnIzRlJjNnh3cEN5RktfTEdtQ25uYXV5QlF1UGpNZTNKQVhOc0U1bEVIcDZ5N0dPOVdxUC11U1c?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[오피셜]'김민재 대충격' 결국 돈 때문에 아프리카행 공식발표! 휴가 복귀 하루만 케냐 간다…왕복 16시간 비행",
-     "source": "스포츠조선",
-     "published_at": "2026-12-27T15:50:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE05WVhlWGMxNXRwMnlFQ1lFZE5pZDFzSHBkMk55MHJkVzA0eXlYLTJzMk9tSm10TDFXU2J1VzdnalJNUFZuOGtIdUlSN0hCdW9rRFNLWWk2ajl4OXpGaFFfbFdpT0d6Z3NaZFZWQkExd1hVV3NDN0hoMWhQSlU1QQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘김민재, 겨울 휴식기에 아프리카로 떠난다’…뮌헨, 주축 선수 줄부상에도 ‘72억’ 친선경기 강행→“몸 상태 좋은 모든 선수 출전할 것”",
-     "source": "인터풋볼",
-     "published_at": "2026-12-27T13:20:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByeHUzOVFFZmNibGoyWjhlRWdXc214UXBhaW1RTDRTN1RFVjltQ2F5dktXcXM3MW9qS05iSHdmZ3lsdm50eHh4U2NqbGQ0TWVDMXQzWVpXWElyS0M2OENGNjBOYzBEeUJSbnpwb3JXWDFzbjVD?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "아프리카 연합은 차드에서 발생한 참혹한 테러 공격을 규탄합니다.",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-27T11:55:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX2Z0eGxhUEJPd0VXd1pzdHhZRlptODhvTkJzSERTV3dCT3JjREl3MFdZbktKaXN2SjNYa08wVkh0Y2dsT3NuamhaWjJ1d29hazF4Uk83aUhfMGFDQVFHdFJqQzd0SWpuVmx2Ni0taXZhWk5HQl81amxJeEdELUtpdlhQaVkzb0k?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "아프리카에서 반군과 마주했을 때, 베트남 국기는 긴장을 완화시켰다.",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-27T10:36:31+09:00",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQW9udEQ4NWRQMnZwdTktVkkyWVpiTFdLMGFfN2dEX2xZSF9PZW1FMVpnb2hrZHc1V21tSmJXZENjZ3daN0NYN0ZfQlEwb0s5Y0hiem4tSjBkQmluREFRYUxvN3ZkVlpSUUVSSFd6eVhORDdPdWlwMFVUNFpaZWplNURDZWNXaXRPSGNQYW12THR6MWdaeUE?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-27T18:20:00+09:00"
   }
  ],
  "daily": [
@@ -1028,20 +1028,12 @@
    "total_heat": 688.0,
    "news_count": 41,
    "traffic": "500+",
-   "summary": "\"'아프리카' 20억 번 재생된 밴드 토토, 19년 만에 서울 온다…3월 27일…\" — 케이트렌디뉴스 등 41건이 함께 보도됐어요.",
-   "related_naver": [
-    "아프리카펨코",
-    "아프리카tv",
-    "펨코 아프리카"
-   ],
-   "related_topics": [
-    "김민재",
-    "모두의",
-    "AI"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2026-12-27T19:25:33+09:00",
    "last_seen": "2026-12-27T21:25:23+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
    "rank": 5,
