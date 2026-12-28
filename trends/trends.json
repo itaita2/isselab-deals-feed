@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-29",
- "updated_at": "2026-12-29T01:55:22+09:00",
- "updated_at_unix": 1798476922,
+ "updated_at": "2026-12-29T02:10:22+09:00",
+ "updated_at_unix": 1798477822,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 543,
+   "total": 542,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,7 +33,7 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-29T01:55:22+09:00"
+  "fetched_at": "2026-12-29T02:10:22+09:00"
  },
  "realtime": [
   {
@@ -44,7 +44,7 @@
    "traffic": "100+",
    "heat_score": 78,
    "news_count": 39,
-   "news_new_1h": 1,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"대한전문건설협회 전남도회, 전남교육꿈실현재단에 1천만원 기탁\" — 브레이크뉴스 등 39건이 함께 보도됐어요.",
    "related_naver": [
@@ -75,11 +75,11 @@
      "from": "news"
     },
     {
-     "label": "전라남도 광주",
+     "label": "전라남도 지도",
      "from": "suggest"
     },
     {
-     "label": "전라남도 지도",
+     "label": "전라남도 광주",
      "from": "suggest"
     },
     {
@@ -177,11 +177,11 @@
      "from": "suggest"
     },
     {
-     "label": "롯데그룹 조직도",
+     "label": "롯데그룹 채용 홈페이지",
      "from": "suggest"
     },
     {
-     "label": "롯데그룹 임원인사 2027",
+     "label": "롯데그룹 조직도",
      "from": "suggest"
     }
    ],
@@ -234,7 +234,7 @@
    "news_count": 100,
    "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"[경제 PICK] 삼성전자에 세계 1위 내줄 판…SK하이닉스, 차세대 HBM…\" — 데일리25 등 100건이 함께 보도됐어요.",
+   "summary": "\"'다중암 검사 美 허가' 그레일, 5400억 유증…삼성 셈법은\" — 데일리팜 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "삼성전자",
     "삼성 서비스센터",
@@ -251,15 +251,15 @@
      "from": "news"
     },
     {
+     "label": "SK하이닉스",
+     "from": "news"
+    },
+    {
      "label": "새해",
      "from": "news"
     },
     {
      "label": "세일",
-     "from": "news"
-    },
-    {
-     "label": "페스타",
      "from": "news"
     },
     {
@@ -280,6 +280,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "'다중암 검사 美 허가' 그레일, 5400억 유증…삼성 셈법은",
+     "source": "데일리팜",
+     "published_at": "2026-12-29T02:02:37+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBNb3YzUlVBZjk0bmVJeEVUWnlVbzg2VjVKR3Z4RTJYUGNkNnZnMGZLaURlN255eWNkRDZXVlRHOWZUdUgxbERxck9OUHhPcGVw?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "[경제 PICK] 삼성전자에 세계 1위 내줄 판…SK하이닉스, 차세대 HBM 세계 첫 양산으로 반격",
      "source": "데일리25",
@@ -306,13 +313,6 @@
      "source": "뉴시스",
      "published_at": "2026-12-29T00:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DcElSdGxLbzd2WjN2dHB3ZXl1OEduN3VPaGxjSmI0Sk0xdGFfcWdzR01yMy10cFFiVmRjMUdxZlR0SVV5TV9vXzdLTnhjdWNJT0RGc181N2ViRmlGZTJKR9IBeEFVX3lxTE0zdFFaVHpiMExjWURXY1lQdXlRbnJTVF9CLWNlMUVPOS1ZVTdDektmWE16dTBsYUZXZVZ3RWxFbmhwcDh6cUV3RHQ4b0JaNDFIeTB6c1JIdVVaeDYyZlZoQVRZa19pSDRCOG5IV0RFeWRITWtQNEdrNg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[단독] 미국, CXMT 군사기업 명단 제외…삼성·SK ‘비상’",
-     "source": "한스경제",
-     "published_at": "2026-12-28T23:29:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtLUtfTEJCd1RwSlVCTlN0V01vaVU4cnd4OGFxTFpaOUhyNGJzUlRuSUpWeldJNHluTnNNaVg5MUdxOFlwbkVaLTNKN3FDQ1VLSnEwUW5uTXJ1SUJNZlVaYTJ6NVBUeUZTYnp30gFvQVVfeXFMUENkVlczSzNZYlpGT0VyNjlNX3EyN25LX2R6YnVseUpRSnRKS0NQeVpwcDdpdzU2Tm5zdVh3Wk5jaHVkNDhncXpIUWZlQWpKS2VmalZ3MFA0eHRxR2VzcGlacEFqeEZWMlJ1ZHhxTmtN?oc=5",
      "provider": "google_news"
     }
    ],
@@ -557,7 +557,7 @@
      "from": "suggest"
     },
     {
-     "label": "카카오비즈니스",
+     "label": "카카오뱅크",
      "from": "suggest"
     }
    ],
@@ -607,10 +607,10 @@
    "rank_change": "-",
    "traffic": "100+",
    "heat_score": 57,
-   "news_count": 24,
+   "news_count": 23,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"가수 화사, 대만 공연서 4억 원 출연료 논란… 대행사 \"합당한 개런티\"\" — 스페셜타임스 등 24건이 함께 보도됐어요.",
+   "summary": "\"가수 화사, 대만 공연서 4억 원 출연료 논란… 대행사 \"합당한 개런티\"\" — 스페셜타임스 등 23건이 함께 보도됐어요.",
    "related_naver": [
     "화사 굿굿바이",
     "화산귀환",
@@ -631,11 +631,11 @@
      "from": "news"
     },
     {
-     "label": "기업",
+     "label": "30분",
      "from": "news"
     },
     {
-     "label": "30분",
+     "label": "기업",
      "from": "news"
     },
     {
@@ -685,10 +685,10 @@
      "provider": "google_news"
     },
     {
-     "title": "젠슨 황은 없었지만… 화사, 대만 AI 기업 송년회 달궜다",
-     "source": "뉴시스",
-     "published_at": "2026-12-28T20:52:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1vcEh1NlM3d2tEYkZOY2FxWVNVd2JwdjRST2NNUlNqU0E3ckZvV1lJb0IwTXlCNThUWkt1WkNZYVZLRzl0TXVSM2xjUHJhSDVYSDFaSjltMXBEeUJCOEQ2eXRVc3pBNFlNREhoalJaVGJDN09hdERWRtIBeEFVX3lxTE1vcEh1NlM3d2tEYkZOY2FxWVNVd2JwdjRST2NNUlNqU0E3ckZvV1lJb0IwTXlCNThUWkt1WkNZYVZLRzl0TXVSM2xjUHJhSDVYSDFaSjltMXBEeUJCOEQ2eXRVc3pBNFlNREhoalJaVGJDN09hdERWRg?oc=5",
+     "title": "화사, 30분 노래하고 '4억' 받았다? 대만 기업 송년회 출연료설에 현지 '들썩' [핫피플]",
+     "source": "OSEN",
+     "published_at": "2026-12-28T20:18:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MSnFEQlFrWlc2Vm9KMUd5Qm42a2FUQmQybFZZSVZUbS1Bc01YbnVWXzBEeHNTUHRQSjc1SVlDVW5QNlJhMUpwcjBLazRjYmg4OU14dA?oc=5",
      "provider": "google_news"
     }
    ],
@@ -702,7 +702,7 @@
    "traffic": "100+",
    "heat_score": 63,
    "news_count": 99,
-   "news_new_1h": 1,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"정부·조선·해운업계 맞손… 2028년 부산 ‘제4차 유엔해양총회’ 성공 개최…\" — 부산경제 등 99건이 함께 보도됐어요.",
    "related_naver": [
@@ -721,15 +721,15 @@
      "from": "news"
     },
     {
-     "label": "목표",
-     "from": "news"
-    },
-    {
      "label": "G20",
      "from": "news"
     },
     {
-     "label": "양산",
+     "label": "목표",
+     "from": "news"
+    },
+    {
+     "label": "정상회의",
      "from": "news"
     },
     {
@@ -983,9 +983,9 @@
    "keyword": "카카오",
    "heat_score": 100,
    "peak_heat": 87,
-   "appearances": 8,
+   "appearances": 9,
    "best_rank": 2,
-   "total_heat": 640.0,
+   "total_heat": 713.0,
    "news_count": 95,
    "traffic": "200+",
    "summary": "\"카카오클라우드, 이용자 개인정보 유출…K-클라우드 해킹 '비상'\" — 매일일보 등 95건이 함께 보도됐어요.",
@@ -1000,7 +1000,7 @@
     "재선정"
    ],
    "first_seen": "2026-12-29T00:10:23+09:00",
-   "last_seen": "2026-12-29T01:55:22+09:00",
+   "last_seen": "2026-12-29T02:10:22+09:00",
    "in_realtime": true
   },
   {
@@ -1008,9 +1008,9 @@
    "keyword": "달 착륙",
    "heat_score": 89,
    "peak_heat": 79,
-   "appearances": 8,
+   "appearances": 9,
    "best_rank": 1,
-   "total_heat": 569.0,
+   "total_heat": 635.0,
    "news_count": 9,
    "traffic": "500+",
    "summary": "\"달 착륙 영상은 조작됐을까…AI가 찾아낸 또 하나의 증거\" — 주간경향 등 9건이 함께 보도됐어요.",
@@ -1025,17 +1025,17 @@
     "란웨1호"
    ],
    "first_seen": "2026-12-29T00:10:23+09:00",
-   "last_seen": "2026-12-29T01:55:22+09:00",
+   "last_seen": "2026-12-29T02:10:22+09:00",
    "in_realtime": true
   },
   {
    "rank": 3,
    "keyword": "서울 이랜드 fc",
-   "heat_score": 85,
+   "heat_score": 84,
    "peak_heat": 81,
-   "appearances": 8,
+   "appearances": 9,
    "best_rank": 3,
-   "total_heat": 541.0,
+   "total_heat": 598.0,
    "news_count": 24,
    "traffic": "500+",
    "summary": "\"서울 이랜드 FC 김주성 영입…“목표는 오직 승격뿐”\" — 재경일보 등 24건이 함께 보도됐어요.",
@@ -1050,17 +1050,17 @@
     "오피셜"
    ],
    "first_seen": "2026-12-29T00:10:23+09:00",
-   "last_seen": "2026-12-29T01:55:22+09:00",
+   "last_seen": "2026-12-29T02:10:22+09:00",
    "in_realtime": true
   },
   {
    "rank": 4,
    "keyword": "옥주현",
-   "heat_score": 80,
+   "heat_score": 83,
    "peak_heat": 92,
-   "appearances": 6,
+   "appearances": 7,
    "best_rank": 1,
-   "total_heat": 514.0,
+   "total_heat": 594.0,
    "news_count": 32,
    "traffic": "1000+",
    "summary": "\"옥주현·핑클, 22년 만에 컴백…설 연휴 '나우핑클' 방송\" — 재경일보 등 32건이 함께 보도됐어요.",
@@ -1075,17 +1075,42 @@
     "이진"
    ],
    "first_seen": "2026-12-29T00:40:22+09:00",
-   "last_seen": "2026-12-29T01:55:22+09:00",
+   "last_seen": "2026-12-29T02:10:22+09:00",
    "in_realtime": true
   },
   {
    "rank": 5,
+   "keyword": "삼성",
+   "heat_score": 81,
+   "peak_heat": 100,
+   "appearances": 6,
+   "best_rank": 1,
+   "total_heat": 579.0,
+   "news_count": 100,
+   "traffic": "2000+",
+   "summary": "\"'다중암 검사 美 허가' 그레일, 5400억 유증…삼성 셈법은\" — 데일리팜 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "삼성전자",
+    "삼성 서비스센터",
+    "삼성전자 주가"
+   ],
+   "related_topics": [
+    "삼성전자",
+    "SK하이닉스",
+    "새해"
+   ],
+   "first_seen": "2026-12-29T00:55:24+09:00",
+   "last_seen": "2026-12-29T02:10:22+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 6,
    "keyword": "2028",
-   "heat_score": 79,
+   "heat_score": 80,
    "peak_heat": 84,
-   "appearances": 7,
+   "appearances": 8,
    "best_rank": 3,
-   "total_heat": 504.0,
+   "total_heat": 567.0,
    "news_count": 99,
    "traffic": "100+",
    "summary": "\"정부·조선·해운업계 맞손… 2028년 부산 ‘제4차 유엔해양총회’ 성공 개최…\" — 부산경제 등 99건이 함께 보도됐어요.",
@@ -1096,42 +1121,42 @@
    ],
    "related_topics": [
     "2028년",
-    "목표",
-    "G20"
+    "G20",
+    "목표"
    ],
    "first_seen": "2026-12-29T00:25:23+09:00",
-   "last_seen": "2026-12-29T01:55:22+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 6,
-   "keyword": "삼성",
-   "heat_score": 76,
-   "peak_heat": 100,
-   "appearances": 5,
-   "best_rank": 1,
-   "total_heat": 485.0,
-   "news_count": 100,
-   "traffic": "2000+",
-   "summary": "\"[경제 PICK] 삼성전자에 세계 1위 내줄 판…SK하이닉스, 차세대 HBM…\" — 데일리25 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "삼성전자",
-    "삼성 서비스센터",
-    "삼성전자 주가"
-   ],
-   "related_topics": [
-    "삼성전자",
-    "새해",
-    "세일"
-   ],
-   "first_seen": "2026-12-29T00:55:24+09:00",
-   "last_seen": "2026-12-29T01:55:22+09:00",
+   "last_seen": "2026-12-29T02:10:22+09:00",
    "in_realtime": true
   },
   {
    "rank": 7,
-   "keyword": "소비",
+   "keyword": "화사",
    "heat_score": 69,
+   "peak_heat": 72,
+   "appearances": 8,
+   "best_rank": 4,
+   "total_heat": 489.0,
+   "news_count": 23,
+   "traffic": "100+",
+   "summary": "\"가수 화사, 대만 공연서 4억 원 출연료 논란… 대행사 \"합당한 개런티\"\" — 스페셜타임스 등 23건이 함께 보도됐어요.",
+   "related_naver": [
+    "화사 굿굿바이",
+    "화산귀환",
+    "화사 치킨"
+   ],
+   "related_topics": [
+    "대만",
+    "4억",
+    "30분"
+   ],
+   "first_seen": "2026-12-29T00:25:23+09:00",
+   "last_seen": "2026-12-29T02:10:22+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 8,
+   "keyword": "소비",
+   "heat_score": 62,
    "peak_heat": 87,
    "appearances": 6,
    "best_rank": 4,
@@ -1146,34 +1171,34 @@
    "in_realtime": false
   },
   {
-   "rank": 8,
-   "keyword": "화사",
-   "heat_score": 68,
-   "peak_heat": 72,
-   "appearances": 7,
-   "best_rank": 4,
-   "total_heat": 432.0,
-   "news_count": 24,
+   "rank": 9,
+   "keyword": "에이티즈",
+   "heat_score": 44,
+   "peak_heat": 69,
+   "appearances": 5,
+   "best_rank": 7,
+   "total_heat": 312.0,
+   "news_count": 96,
    "traffic": "100+",
-   "summary": "\"가수 화사, 대만 공연서 4억 원 출연료 논란… 대행사 \"합당한 개런티\"\" — 스페셜타임스 등 24건이 함께 보도됐어요.",
+   "summary": "\"에이티즈 산 열애설에 소속사 \"허위사실 법적 책임 물을 것\"\" — 아시아뉴스통신 등 96건이 함께 보도됐어요.",
    "related_naver": [
-    "화사 굿굿바이",
-    "화산귀환",
-    "화사 치킨"
+    "에이티즈 우영",
+    "에이티즈 나무위키",
+    "에이티즈 산"
    ],
    "related_topics": [
-    "대만",
-    "4억",
-    "기업"
+    "열애설",
+    "부인",
+    "소속사"
    ],
-   "first_seen": "2026-12-29T00:25:23+09:00",
-   "last_seen": "2026-12-29T01:55:22+09:00",
+   "first_seen": "2026-12-29T01:10:44+09:00",
+   "last_seen": "2026-12-29T02:10:22+09:00",
    "in_realtime": true
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "서울 경전철 서부선",
-   "heat_score": 47,
+   "heat_score": 42,
    "peak_heat": 66,
    "appearances": 5,
    "best_rank": 5,
@@ -1186,23 +1211,6 @@
    "first_seen": "2026-12-29T00:10:23+09:00",
    "last_seen": "2026-12-29T01:10:44+09:00",
    "in_realtime": false
-  },
-  {
-   "rank": 10,
-   "keyword": "다산정약용함",
-   "heat_score": 43,
-   "peak_heat": 75,
-   "appearances": 4,
-   "best_rank": 6,
-   "total_heat": 277.0,
-   "news_count": 92,
-   "traffic": "200+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-29T00:10:23+09:00",
-   "last_seen": "2026-12-29T00:55:24+09:00",
-   "in_realtime": false
   }
  ],
  "yesterday": {
@@ -1211,5 +1219,5 @@
   "news_count": 25,
   "at": "2026-12-28T23:55:25+09:00"
  },
- "daily_runs": 8
+ "daily_runs": 9
 }
