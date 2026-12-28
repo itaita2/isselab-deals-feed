@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-29",
- "updated_at": "2026-12-29T07:10:23+09:00",
- "updated_at_unix": 1798495823,
+ "updated_at": "2026-12-29T07:25:33+09:00",
+ "updated_at_unix": 1798496733,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,16 +14,16 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 10,
+   "ok": 9,
    "total": 10
   },
   "google_suggest": {
-   "ok": 10,
+   "ok": 9,
    "total": 10
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 532,
+   "total": 630,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,20 +33,208 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-29T07:10:23+09:00"
+  "fetched_at": "2026-12-29T07:25:33+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "한화오션",
+   "keyword": "반도체",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "100+",
-   "heat_score": 80,
-   "news_count": 75,
-   "news_new_1h": 1,
+   "traffic": "500+",
+   "heat_score": 93,
+   "news_count": 100,
+   "news_new_1h": 15,
    "news_provider": "Google News",
-   "summary": "\"강정 주민·시민단체 “해군·한화오션 정비 계약, 제주 군사화 심화시킬 것”\" — 채널제주 등 75건이 함께 보도됐어요.",
+   "summary": "\"[뉴욕증시] 미군 쿠바 공습에 나스닥 하락…반도체지수 올라\" — 자본시장뉴스 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "반도체 뜻",
+    "반도체 전망",
+    "반도체 etf",
+    "한미반도체",
+    "제주반도체",
+    "필라델피아 반도체",
+    "반도체 수출통제법",
+    "sfa반도체"
+   ],
+   "related_topics": [
+    {
+     "label": "하락",
+     "from": "news"
+    },
+    {
+     "label": "쿠바",
+     "from": "news"
+    },
+    {
+     "label": "뉴욕증시",
+     "from": "news"
+    },
+    {
+     "label": "공습",
+     "from": "news"
+    },
+    {
+     "label": "반도체 수출 통제 법",
+     "from": "suggest"
+    },
+    {
+     "label": "반도체법",
+     "from": "suggest"
+    },
+    {
+     "label": "반도체 메모리",
+     "from": "suggest"
+    },
+    {
+     "label": "반도체산업",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "[뉴욕증시] 미군 쿠바 공습에 나스닥 하락…반도체지수 올라",
+     "source": "자본시장뉴스",
+     "published_at": "2026-12-29T07:10:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44SFl2RUs2bGlLV3ZwY3JHNlppNFpXOVgzLWdySHdQQUs1SVdVdDhHUXk3TlhvNU5STjdnWWhHdjdtYVBidTh1Z2ZzZ0lKSkxEdjNHWjNFcmo0cFJveTVGQXRrNEZtUFZB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "나스닥 0.38% 하락에도 필라델피아 반도체지수 0.84% 상승…28일 코스피선 개인 2조2849억 순매도",
+     "source": "https://www.newscenterkorea.com/",
+     "published_at": "2026-12-29T07:08:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPTHExamFWWF82UFVVandXMFFtLVdLLVBkcUtnUzQ3YzdveE9aN1ZzdFJscG9YeVpzVlktcFNQb1k1TEFwVGZPVGFkYVQybU43bnVuRWluLXp2cTBLcWJJNWx5WDNlX1pJSkZyUmVrYzVQdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[2027 산업전망①] 반도체, 메모리만 2조달러 …'피크' 우려는 여전",
+     "source": "연합인포맥스",
+     "published_at": "2026-12-29T07:07:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wQmJQVmxwUHhkVmd3bTNfb1pZMFF4T1E3aTczUVgzWGZqMzVOOERfQ05HRkpWNnZaTzhseG5OdWRwcWFjcTZmQ0dEV3psOGNlVGRzSWt5RUtHbUplREx4Tnh3MmszVjRqTG9YR1d6Q28?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[N2 모닝 경제 브리핑-12월 29일] 美 증시, 쿠바 공습·반도체 수출규제 우려에 3대 지수 하락…나스닥 0.38%↓",
+     "source": "뉴스투데이",
+     "published_at": "2026-12-29T07:07:30+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LcjM4US05WFgzQnc3bVJOOWRVeDFQUHg1RzMwNWF6YURUT21mSDhkWWw5SXVlRU5GOG1tbjBhNTJzb1ItQ1ZCU1lfbUlmVmxWVEZDdmVEa3hyaGRibmc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "쿠바 공습·대중 반도체 규제 우려에 뉴욕증시 하락…반도체지수는 0.84% 반등",
+     "source": "www.theconnectmoney.com",
+     "published_at": "2026-12-29T07:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tX25DT3ItZERVNHdqU1B4dnFZOW1mLVpNRGxfY2lldXZkeW9CbDU5VV83ME4zSHIwcVQ2NFgydWI1X2I4dHBocU91S0hOXzhWNU1WRkFIZkJZMkI2azVUbw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-29T06:20:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "kbo 리그",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 89,
+   "news_count": 91,
+   "news_new_1h": 5,
+   "news_provider": "Google News",
+   "summary": "\"SF 전문 매체가 소환한 한화 새 외인의 흑역사…\"5G 8타석 무안타, 출루조…\" — 조선일보 등 91건이 함께 보도됐어요.",
+   "related_naver": [
+    "2027 KBO 리그",
+    "2026 KBO 리그",
+    "2025 KBO 리그 팀 순위",
+    "2026 KBO 리그 팀 순위",
+    "KBO 리그 순위",
+    "2024 KBO 리그 팀 순위",
+    "2027 신한 SOL KBO 리그",
+    "kbo 리그 개막"
+   ],
+   "related_topics": [
+    {
+     "label": "계약",
+     "from": "news"
+    },
+    {
+     "label": "NC",
+     "from": "news"
+    },
+    {
+     "label": "MLB",
+     "from": "news"
+    },
+    {
+     "label": "마이너",
+     "from": "news"
+    },
+    {
+     "label": "kbo 리그 신인 드래프트",
+     "from": "suggest"
+    },
+    {
+     "label": "kbo 리그 순위",
+     "from": "suggest"
+    },
+    {
+     "label": "kbo 리그 일정",
+     "from": "suggest"
+    },
+    {
+     "label": "kbo 리그 역사상 9회말 2아웃 때 대타로 들어온 타자가 역전 만루 홈런을 기록한 기록은 없다",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "SF 전문 매체가 소환한 한화 새 외인의 흑역사…\"5G 8타석 무안타, 출루조차 못했다\"",
+     "source": "조선일보",
+     "published_at": "2026-12-29T07:10:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVGIxV193dFVHSmJET2hxd0lDU0pPeFRjaFhpdnF5MDV5MGhkSS1GMXphRmtRYnVGbHpTd29ialJ4OVJxX0JQaUJ2ZzVMTE5GbFFYWVhNd1poR0MzTG5idng5d2ZoR2oxT2xvWUVFbHNkVkpmdXdjdzd1QkZ5WTFVRXlSTQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "SF 전문 매체가 소환한 한화 새 외인의 흑역사…“5G 8타석 무안타, 출루조차 못했다”",
+     "source": "OSEN",
+     "published_at": "2026-12-29T07:10:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fZVh3VFJseHZHRVE4TXdqelpyUTNwQlRIMWZXbEdoMURGUTBiNWpkZTBxSWdEa1JRcEE1eHU3d3F5d3JMcXVHWWh1VWsxbnFGWGtJdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "2027 KBO ’구자욱 매치’ 기다린다…’홈런왕’ 김도영, 유격수 변신",
+     "source": "연합뉴스TV",
+     "published_at": "2026-12-29T06:55:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xbEl5X2hpU0x1X2Q0ckRKVjBLYXZuRk9mc0xELU5DTm10ZkZQeXQ3ZkFhRnB5WUlEa2oyc1ZnN2N1R3N3Ymp1Q3I5b1BQZnlveHVUZHd3ZkdiVHlXS3FfdGh4RDZpcUE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "LG에서 투혼 못잊었는데 웃으며 안녕…새팀 동료가 롯데 35승 '에이스'라니",
+     "source": "조선일보",
+     "published_at": "2026-12-29T06:42:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVXdBUHdPQjRCelZQSkxiZjlLWDFfLUFQTW5CNk4waDlTU0kzZ0UxV1BGeEltcVVhTnFrZ1lXZnd3ZnJOVks5NnpiRk1kMUpVZzFwbVZKTFlmNGMxM0ZnN1FsT20tUlN3UVNMTDN6RjlyQ0lfOV9LbzhDX2NlUjN6d0RJMWdBbnpZUGxz?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"한국서 번 돈 대체 어디에 쓴거야\" 한때 700억 벌었던 前키움 스타, 파산신청 이유 솔직고백→\"주변에 나쁜 놈들 때문\"",
+     "source": "스포츠조선",
+     "published_at": "2026-12-29T06:34:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5OWhpY0pOdGtVNnpYalN0cHE1YUphTEtYUjNYMW5QN0VpTDJ2S1RaOHowZUNzVVA4ZloxVlczNnZBU19fOWJMWXBSYkVuS1BtdGVaNTRxVHdzbkhrSFcwN2hpRnFEM3ZrVjBIYkZXWjJXWERpaWdpNzFSNXlCdw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-29T06:10:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "한화오션",
+   "prev_rank": 1,
+   "rank_change": "▼2",
+   "traffic": "100+",
+   "heat_score": 77,
+   "news_count": 76,
+   "news_new_1h": 3,
+   "news_provider": "Google News",
+   "summary": "\"글로벌 오일메이저 투자 방향 바뀌나…한화오션·성광벤드 수주 기대\" — 핀포인트뉴스 등 76건이 함께 보도됐어요.",
    "related_naver": [
     "한화오션 주가",
     "한화오션 채용",
@@ -93,6 +281,20 @@
    ],
    "articles": [
     {
+     "title": "글로벌 오일메이저 투자 방향 바뀌나…한화오션·성광벤드 수주 기대",
+     "source": "핀포인트뉴스",
+     "published_at": "2026-12-29T07:22:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BQW05NGQ2SHVFNWdTQ0dQdjlaQWJtbkNBWjVyWE5nN0NNdFZpR2ZRTzdMNUpNZWo3Z2hDSjhBckhhSDR0ZDBjTGpKVXNlcjV1VzBHLWV3QTI4d0lQd3dSWVRBME9mai1fdlpmaXk1VGp1bHc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "한화오션, 거제사업장 중대재해로 생산중단..29일 작업 재개 예정",
+     "source": "한국정경신문",
+     "published_at": "2026-12-29T07:22:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OcklHdnc5cjA2WEl2TzBud2llOGxkRTdZVzFxckNIbTNOWUtWZ0FxVS1FME9MM0pMMVZraVBKUWhndGE4UzQ0NE5qLUxoeVBhSHc?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "강정 주민·시민단체 “해군·한화오션 정비 계약, 제주 군사화 심화시킬 것”",
      "source": "채널제주",
      "published_at": "2026-12-29T06:48:30+09:00",
@@ -112,33 +314,19 @@
      "published_at": "2026-12-28T20:07:06+09:00",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9raW52dWV4OG85RnJZTTM4bnk3alhpR3ZMeEJRQWN1VzYyTExBYWRuODhISTV3U3ZjeF9FbUpUdG9VQlpYaVNHU1JibVBjZzhTczBCS3BuSjFQTEhmekI5MEZOcF84Ulpl?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "한화오션, 중대재해 발생에 거제사업장 생산 일시 중단",
-     "source": "매일일보",
-     "published_at": "2026-12-28T19:04:14+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GdUNEMk9YNE00VnZUSVdvUlkxZWlGRFNnN3ZFRXd2TVRuVy0yckhYQUJLQzhCZkhrelA1S1dtbFhEcGdMTDNZeThHR0RxU1N4TkFsYjNDSkxLNERyWEdNSmVrYks?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "한화오션, 사망사고에 거제조선소 일시 생산중단",
-     "source": "서울경제",
-     "published_at": "2026-12-28T18:04:16+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YeE4zNTlOLW5jcWZlUnNmYjdQaUNRWWllTWFuTFpFZXpkaW1QalhXYVJ6aE5lbjZIU2tibnFJa2R0ejJUOGQyZ2ZhZEF5RmtGV3fSAVNBVV95cUxQS0xZOVhXREtZdmhpVUtEUmZweTFSNm9UajZ5THpaZmRyVFhyeUxlc3pmUlhlMXF3emZsdzJ4eVloNzdFeXppb0J1SkhLMkFfU0VfNA?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-29T06:00:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 4,
    "keyword": "아파트",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "▼2",
    "traffic": "1000+",
-   "heat_score": 89,
+   "heat_score": 87,
    "news_count": 100,
-   "news_new_1h": 4,
+   "news_new_1h": 2,
    "news_provider": "Google News",
    "summary": "\"[실태조사 해보니] ‘배달라이더 출입금지’ 아파트 전국 202곳\" — 매일노동뉴스 등 100건이 함께 보도됐어요.",
    "related_naver": [
@@ -194,6 +382,13 @@
      "provider": "google_news"
     },
     {
+     "title": "‘함께 사는 아파트’ 빛났다… 은평구, 공동주택 우수단지 시상",
+     "source": "뉴스파이어",
+     "published_at": "2026-12-29T06:26:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pN1ZMX0t6ZHFQbGpGWjdSNU1tQ1RIdzdtSnp1bmRIdkdnN1hsSk54RFNzOE9Ebkd6M2w4QmtoMXlMR2tkMk14ejZuMER3VHZrbGhHX2pOSndJLU1rOHVsaU9lYmNDcHcteTM5bmdVRQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "아파트 작은도서관 개방, 인근 단지 주민 이용은 동의 필요",
      "source": "비건뉴스",
      "published_at": "2026-12-29T06:24:56+09:00",
@@ -213,28 +408,21 @@
      "published_at": "2026-12-29T06:13:41+09:00",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12U2xmUldVWms1SzlnWEc3VVRZMG9aY1EyeGFsY0xiSXhRb2w2a2prbTlfaEp0a1NNQS1PNkJHbjhJb1hsNC1YTXBCc0xtQWt5VjJpRHlnOU9fSFA0WlNCbHRYSF9zTDFPUmkwb1VNV1lRTGvSAXhBVV95cUxPWFM1UFFtc1Fsa0RDdHRlRm1mUk5QOGlUd0FqQmFKdDhIN2FGYXRWY3BxRm1lVzA1Y1VlQ3hUUjV3VjlfdW1wRW5OUlIyeGJaOTlrRjdDemtQb2tDLXNuZTVGaGVmU0RLMTFIZGhTLXlmLVJHUFJYdmI?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "아파트와 빌라 사이 대안은…‘도심블록형 기본주택’ 토론회",
-     "source": "마켓인",
-     "published_at": "2026-12-29T06:00:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5icHpFV3FXeTMwNFNXVHZyZ1JqeVBnQkF6R1c0SVBfdjdrcTNJVl9DeDFzT09lNTB2STdKcDJWZnZpTmhpVUtwZWFzSkVMbmE5RU5zXzJ5UVpBNk10NVdid0J4YVRNbnMzZTI2TGFSSmpPbGM?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-29T05:50:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 5,
    "keyword": "자동차",
-   "prev_rank": 2,
-   "rank_change": "▼1",
+   "prev_rank": 3,
+   "rank_change": "▼2",
    "traffic": "1000+",
-   "heat_score": 86,
-   "news_count": 100,
-   "news_new_1h": 1,
+   "heat_score": 84,
+   "news_count": 98,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"［자동차 인사이드］현대차 체코 공장, 순이익 60% 급감…전기차 3종 생산 추진\" — 글로벌이코노믹 등 100건이 함께 보도됐어요.",
+   "summary": "\"“도심 운전도 이젠 자동차가 맡는다”..BYD, ‘신의 눈 C’ 무료 업데이트…\" — 데일리카 등 98건이 함께 보도됐어요.",
    "related_naver": [
     "자동차SUV",
     "자동차유리막코팅가격",
@@ -253,11 +441,11 @@
      "from": "news"
     },
     {
-     "label": "현대차",
+     "label": "7곳",
      "from": "news"
     },
     {
-     "label": "7곳",
+     "label": "불법",
      "from": "news"
     },
     {
@@ -279,6 +467,20 @@
    ],
    "articles": [
     {
+     "title": "“도심 운전도 이젠 자동차가 맡는다”..BYD, ‘신의 눈 C’ 무료 업데이트 ‘주목’",
+     "source": "데일리카",
+     "published_at": "2026-12-29T07:19:35+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQUUFMYi1Xejc5MkpBWU1HSmdBOXNjYmdITTRGeDM4M2ZOZkl0QkFvVUw2LXpjYU90UDFVa2pHQjFidUZkY1cxZ05qUnhRUlpSSHhfNl9vUlZLdWtGay1hcFozUUx1dFhBNTJCdF9uOU8wTENjNUE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "코티나 조립하던 현대차···환갑 앞두고 로봇 사업 속도",
+     "source": "서울파이낸스",
+     "published_at": "2026-12-29T07:11:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pcFJvdUI2VUNNZTVxLUdtUzF5MEVXXzdMOXlhdU1MUkYwYkNZa1NiQl9MQVN6aWtkWjRrblZXZkFGOTdOSVpocVBuYm9ZUFNScTFHTUt6S3dCeFNRYlQ4c1N5OVEySEVHaWc?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "［자동차 인사이드］현대차 체코 공장, 순이익 60% 급감…전기차 3종 생산 추진",
      "source": "글로벌이코노믹",
      "published_at": "2026-12-29T06:58:38+09:00",
@@ -298,35 +500,21 @@
      "published_at": "2026-12-29T06:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jTGZ1R1MxU2t4czBHbXFiT1VodXhfeUcwQ1dDS3kxcmJLbTBFMHd0Y2wxVmhJdU1NQThCVEVJYmVYdEYtenB5dWRybUxlREJ6MVlOYUgzcG9uMy13SWpKeU84RHRMa3lmMkE?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "전기차 취득세 감면 일몰…오늘 국회 본회의 분수령",
-     "source": "www.ebn.co.kr",
-     "published_at": "2026-12-29T06:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uRF9BV29FbGV5U1ZxSG9EZHI3OVJsUFNSRVZBTURYZjh5Y1U2WWVaWXV6blk5Nmd5c0VtejFxYjB2a1p5bWZnWDZ0MUdVdDBZUDdjMWdjTG1oVUJzdU00R2Y4Q2VxbUMy?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "일곱 권으로 보는 자동차 문화의 깊이—카앤드라이버 연말 독서 목록 분석",
-     "source": "유스연합",
-     "published_at": "2026-12-29T04:16:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXVFJLMHlrNGhBV2FxUk9md2NRR25fOEo4M1JUSGNCTDhqUVFqdlRlZjN0c2gwMkc4ZmxEYTJ6aE1QUTFxMmFIa1FZVXlUUkdQbFd3?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-29T05:40:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 6,
    "keyword": "축구 선수",
-   "prev_rank": 3,
-   "rank_change": "▼1",
+   "prev_rank": 4,
+   "rank_change": "▼2",
    "traffic": "100+",
-   "heat_score": 68,
-   "news_count": 46,
+   "heat_score": 64,
+   "news_count": 45,
    "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"[2026 올해의 민낯] '프로' 축구선수가 월급을 못 받는 시대...파주 사…\" — 조선일보 등 46건이 함께 보도됐어요.",
+   "summary": "\"[2026 올해의 민낯] '프로' 축구선수가 월급을 못 받는 시대...파주 사…\" — 조선일보 등 45건이 함께 보도됐어요.",
    "related_naver": [
     "미식축구 선수",
     "웃긴 축구 선수 이름",
@@ -411,16 +599,134 @@
    "pub_at": "2026-12-29T05:40:00+09:00"
   },
   {
-   "rank": 5,
-   "keyword": "박수홍",
-   "prev_rank": 5,
-   "rank_change": "-",
-   "traffic": "200+",
-   "heat_score": 59,
-   "news_count": 11,
+   "rank": 7,
+   "keyword": "카리나",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "2000+",
+   "heat_score": 80,
+   "news_count": 72,
+   "news_new_1h": 3,
+   "news_provider": "Google News",
+   "summary": "\"방탄소년단 정국·지민, 아이돌 개인 브랜드평판 나란히 1·2위...카리나 뒤이어\" — 싱글리스트 등 72건이 함께 보도됐어요.",
+   "related_naver": [
+    "카리나 산타",
+    "카리나 허벅지",
+    "카리나 언더붑",
+    "카리나 나무위키",
+    "카리나 이재욱",
+    "카리나 수영복",
+    "산타 카리나",
+    "카리나 과사"
+   ],
+   "related_topics": [
+    {
+     "label": "맥도날드",
+     "from": "news"
+    },
+    {
+     "label": "행운버거",
+     "from": "news"
+    },
+    {
+     "label": "2위",
+     "from": "news"
+    },
+    {
+     "label": "아름다운",
+     "from": "news"
+    },
+    {
+     "label": "카리나 포토카드",
+     "from": "suggest"
+    },
+    {
+     "label": "카리나 맥도날드",
+     "from": "suggest"
+    },
+    {
+     "label": "카리나 레전드",
+     "from": "suggest"
+    },
+    {
+     "label": "카리나 산타",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "방탄소년단 정국·지민, 아이돌 개인 브랜드평판 나란히 1·2위...카리나 뒤이어",
+     "source": "싱글리스트",
+     "published_at": "2026-12-29T07:09:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Td3FTdWN1eGVTMklvdmNzd2RVMTUtQm9FUUU5dFBCR05GZ2lkc04wQXZyNEhpWlRMT1QyZUJRQ1BROE16RGdhZHQ0RWhaNldlRnJLeGhPeng4ZlBFU3ZyZmR1SEJLdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "아이돌 개인 브랜드평판 12월 빅데이터 분석... 1위 방탄소년단 정국 , 2위 방탄소년단 지민, 3위 에스파 카리나",
+     "source": "핀포인트뉴스",
+     "published_at": "2026-12-29T06:45:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RcWo3RGZ4c2FuLUdra1k3dFBjRzJ1ZTZwZ1VEMHdtM3g4cTZuNzc0cHJRZnZTVnBxRDZxSGExcHVFdDhLb3psd2hpdVdfVjVnVnh0NzQ2TWFBczd4d1p1eUFUNW9Sc2dNaTdkOXQ5a3IzNkk?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[빅데이터로본다] 아이돌 개인 2026년 12월 브랜드평판... 1위 방탄소년단 정국 , 2위 방탄소년단 지민, 3위 에스파 카리나",
+     "source": "일간투데이",
+     "published_at": "2026-12-29T06:26:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVeHNfM2U2MlhjcU5SVlJ0cWh1UG9qVXBDR0RJN01TWjRYWUZ0NHY1WkNOUkhsZ2pKUHlPV21GcDVqNzcxcEtvTnNhVHpTLVJzMm02UTlWWmpJalJqTUZhQ3p5Q182UFQ4cmc4?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“세계서 가장 아름다운 얼굴” 카리나 2위, 1위는?…“선정 기준 의문” 논란도 [이슈픽]",
+     "source": "www.twig24.com",
+     "published_at": "2026-12-29T05:57:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qUzc3UjlyZnZ6UnlGSFE3dWZzT25SckNxRDhOYmR4clg5OVZBSDdnMFdORGJZaW1JdlpuYTBydkM2cVVuMFdZY2lWRmY4eVdqVVVZblNZT0pJOEMzeUxjc2tWNm81VjY3WWN5TzlOSzJIV2QtVTBQUU45WWs?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "에스파 카리나, ‘세계에서 가장 아름다운 얼굴’ 2위…1위 데바 카셀",
+     "source": "메디컬투데이",
+     "published_at": "2026-12-29T02:04:53+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01dFJOaWQ3VkdtNnVYRlYyS2daY1VSV0ZuVFdac3NCcHhYMTlDSU1ySzhGNzlzbk9BTGxjWDIxbGtnWHViQlctSFBpSlZlcEtTQktKRHFuTUF5TmtSNGRzX3dROHl1SUhaWXdLVQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-29T05:30:00+09:00"
+  },
+  {
+   "rank": 8,
+   "keyword": "이재명 대통령의 한준호 행정안전부 장관 등 임명 강행과 여야의 입장을 알려주세요.",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 38,
+   "news_count": 1,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"'기내 민폐 논란' 박수홍♥김다예, 딸 재이 비행기 탄 모습 공개…승무원도 반…\" — 텐아시아 등 11건이 함께 보도됐어요.",
+   "summary": "\"[AI기자의 News Briefing] 12월23일 오늘의 주요 뉴스를 전해…\" — 중앙일보 보도로 순위에 올랐어요.",
+   "related_naver": [],
+   "related_topics": [],
+   "articles": [
+    {
+     "title": "[AI기자의 News Briefing] 12월23일 오늘의 주요 뉴스를 전해 드립니다.",
+     "source": "중앙일보",
+     "published_at": "2026-12-23T07:32:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tY25SLW96VHcxRm1rN1R6R3RJX3ppVmgxZHlESF9NeTBQbkExY0lmanFXM2NRZHBzOGNoR2tZOVFQZmtIcTkzMkg1TXI1eVpHUzNVVmZlaUJZd1dRWGVuajNrYWNtZ0FLVVE?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-29T05:30:00+09:00"
+  },
+  {
+   "rank": 9,
+   "keyword": "박수홍",
+   "prev_rank": 5,
+   "rank_change": "▼4",
+   "traffic": "200+",
+   "heat_score": 49,
+   "news_count": 9,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"'기내 민폐 논란' 박수홍♥김다예, 딸 재이 비행기 탄 모습 공개…승무원도 반…\" — 텐아시아 등 9건이 함께 보도됐어요.",
    "related_naver": [
     "박수홍 친형 별세",
     "박수홍 와이프",
@@ -481,13 +787,6 @@
      "provider": "google_news"
     },
     {
-     "title": "박수홍♥김다예 딸, 할머니·할아버지까지 찾으며 “사랑해요” 뭉클",
-     "source": "OSEN",
-     "published_at": "2026-12-28T20:22:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zRWVJbXJocEdJRm9PaWh1U0FsTlAxUEtIRmNWU1o3WHR3elJNR09KNm9NSlNuemF6TlcyZWs1SDEwWjdHd2dHdm1hYzhZcVQzS3FuVQ?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "박수홍♥김다예 딸, 기내 돌아다니며 방긋 인사..승무원도 놀란 친화력(행복해다홍)",
      "source": "OSEN",
      "published_at": "2026-12-28T19:55:00+09:00",
@@ -500,21 +799,28 @@
      "published_at": "2026-12-28T19:12:47+09:00",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQndlbElreXplUWhKR3hKSVRzX0xJbWtBQzlHbzBmQVZ1VG4xampNS0NYRDVCaUFucHRPRFF6b09DM2tuVWpJeENRUFBWbFJHN0VILUI1cnRXak1Yd1otbmkycF9JNHkxYWRwNm9ydDZKSmh1OVo0LVlQTk5Yb2lIcEpSMVg?oc=5",
      "provider": "google_news"
+    },
+    {
+     "title": "박수홍♥김다예, 2세 딸 언제 이렇게 컸어..갈수록 아빠 판박이",
+     "source": "스타뉴스",
+     "published_at": "2026-12-28T18:17:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KWXk3LXdoZkphNUF3eWVGYW9fLTl0dFVFRUF0MFlHeFdrWml2WEsybGsxRnY5N0hqenBxZWZKZnVaa0JHWkg0NzFKVXFHWWFWMHp6aHRDMDBZZXZsbDIzQUtLQXM3cllERm9XVWEweEJMOFE?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-29T05:00:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 10,
    "keyword": "전라남도",
-   "prev_rank": 7,
-   "rank_change": "▲1",
+   "prev_rank": 6,
+   "rank_change": "▼4",
    "traffic": "100+",
-   "heat_score": 60,
-   "news_count": 37,
+   "heat_score": 51,
+   "news_count": 38,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"대한전문건설협회 전남도회, 전남교육꿈실현재단에 1천만원 기탁\" — 브레이크뉴스 등 37건이 함께 보도됐어요.",
+   "summary": "\"대한전문건설협회 전남도회, 전남교육꿈실현재단에 1천만원 기탁\" — 브레이크뉴스 등 38건이 함께 보도됐어요.",
    "related_naver": [
     "전라남도 지도",
     "전라남도교육청",
@@ -597,382 +903,6 @@
     }
    ],
    "pub_at": "2026-12-29T00:10:00+09:00"
-  },
-  {
-   "rank": 7,
-   "keyword": "롯데그룹",
-   "prev_rank": 8,
-   "rank_change": "▲1",
-   "traffic": "200+",
-   "heat_score": 59,
-   "news_count": 27,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"신동빈·이해진…‘붉은 양의 해’ 맞는 재계 주역은\" — 이데일리 등 27건이 함께 보도됐어요.",
-   "related_naver": [
-    "롯데그룹 채용",
-    "롯데그룹 회장",
-    "롯데그룹 위기",
-    "롯데그룹 인사",
-    "롯데그룹 순위",
-    "롯데그룹 일본",
-    "롯데그룹 연봉",
-    "롯데그룹 매출액"
-   ],
-   "related_topics": [
-    {
-     "label": "롯데월드타워",
-     "from": "news"
-    },
-    {
-     "label": "카운트다운",
-     "from": "news"
-    },
-    {
-     "label": "새해",
-     "from": "news"
-    },
-    {
-     "label": "31일",
-     "from": "news"
-    },
-    {
-     "label": "롯데그룹 채용",
-     "from": "suggest"
-    },
-    {
-     "label": "롯데그룹 채용 홈페이지",
-     "from": "suggest"
-    },
-    {
-     "label": "롯데그룹 위기",
-     "from": "suggest"
-    },
-    {
-     "label": "롯데그룹 조직도",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "신동빈·이해진…‘붉은 양의 해’ 맞는 재계 주역은",
-     "source": "이데일리",
-     "published_at": "2026-12-29T06:00:34+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX3VMdDI3eTMxa3RwZmR3Q2tjSFFka1ltMDVRd19BRzhIWUZNb2I4TnpoYkJNVk1rVUtJdjdVcmZCYVFhOEx5SnpxQVpqYTZJTWFBOWVsWTA5MUJ1dFV2Y2ltdjFyazZndlVxOFlqN0Q1Z3U0WFdndkJ0eHRVVl9Cdw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "임오경 국회의원, 롯데그룹과 연계해 사성공원 놀이터 새단장",
-     "source": "광흥타임즈",
-     "published_at": "2026-12-28T22:34:34+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ydGU4dEszMjctOV9tMU14a3h5a0Q0ZUY0VUp4dDRWMjJoXzY0TWRYUmVBLXVST2JEQVdwS0tVcXRrNjdlUGpqZFBZbTB5cEoyelNfMFBOUU40Z1lmWFRv?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "롯데월드타워, 2027년 새해 카운트다운 개최…2만8,000발 불꽃으로 희망 밝힌다",
-     "source": "월드투데이",
-     "published_at": "2026-12-28T20:41:34+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTazRYV0dVZTVOellWY2hGLVFLaGgxdC1QZDE3VG5tV2ZLOU5veU9zQ2lvNnl0MXJvTkNSU0RHWDAtcEFJVjljUS1yV0NsbTViU2VsRVZTMTFqY0RUdF9ib0RJV1RLdG1zWlNQSm53?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "임오경 의원, 롯데그룹·초록우산 지원 통해 광명 사성공원 놀이터 개선",
-     "source": "로이슈",
-     "published_at": "2026-12-28T19:23:12+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sT2VpWkVRd2Jiekw4Y3RqLVpBMldLUjl2TnZQOUJpTENXWEs5dHpIbGdQNGNVLUJ1OC1RVHAwTks3aE1aQ3gydHk4THJ2ZV93c29mNENTQUpvNXRnc09aSFllT195a01ZUnJPWW00bUxHc25kaUFEcGd3?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "다가온 ‘2027 롯데월드타워 더 카운트다운’… 온 국민 위한 응원의 메시지로 새해 밝힌다",
-     "source": "내외뉴스통신",
-     "published_at": "2026-12-28T18:09:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qNGUtZjFVRlA2cVJfOHA0UjhfOXg5Z0JIczBqeVJtZktrU2FMTnJuamdqLWtXQXVpSDMtS0pUc1VBeVNVTG5vLVBjX2R2TWZZNmNjdG9LZFZhZlNEV3NWZlFMSXdvRkJDdlJfcNIBcEFVX3lxTE5Ma0d5bFVoSXF2VjhDMzJpUWpBeWpHLUk4anVVMU9KZ1Z1NlRjY2Y1Umw5RVpmLTlTd05yOWxXa0RTa1A4eTJOMTlTVXBacXhRSklfckRRVmI1M3V2UEY2bFlUZHhCbThYb0tLdXBxU1Q?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-29T00:00:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "삼성",
-   "prev_rank": 9,
-   "rank_change": "▲1",
-   "traffic": "5000+",
-   "heat_score": 79,
-   "news_count": 100,
-   "news_new_1h": 9,
-   "news_provider": "Google News",
-   "summary": "\"삼성전자·SK하이닉스·삼성전기, 대만과 엇갈린 '탈중국' 딜레마\" — 파이낸셜포스트 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "삼성전자",
-    "삼성 서비스센터",
-    "삼성전자 주가",
-    "삼성sdi",
-    "삼성 e&a",
-    "삼성 ai 안경",
-    "삼성 라이온즈",
-    "삼성닷컴"
-   ],
-   "related_topics": [
-    {
-     "label": "삼성전자",
-     "from": "news"
-    },
-    {
-     "label": "AI",
-     "from": "news"
-    },
-    {
-     "label": "TV",
-     "from": "news"
-    },
-    {
-     "label": "SK하이닉스",
-     "from": "news"
-    },
-    {
-     "label": "삼성전자 주가",
-     "from": "suggest"
-    },
-    {
-     "label": "삼성카드",
-     "from": "suggest"
-    },
-    {
-     "label": "삼성 라이온즈",
-     "from": "suggest"
-    },
-    {
-     "label": "삼성 갤럭시",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "삼성전자·SK하이닉스·삼성전기, 대만과 엇갈린 '탈중국' 딜레마",
-     "source": "파이낸셜포스트",
-     "published_at": "2026-12-29T07:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QcVZ2WDdKd1Fsdm1HYm05NU9iZ0k0TXRNZXIwNDVVYjh0U0tUbHItUkJpSkstWkJmT2wwWUx3N2lQTnZFOUp3TVJ6RVFYRWxTcmh4T2txRkhCbkczYTM1ZWx4VTVVdDE3Z19WWTFuMTZYU1hG?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "한국 AI폰 90% 시대…삼성·애플 승부처, 탑재 여부서 '생태계' 수익화로",
-     "source": "파이낸셜포스트",
-     "published_at": "2026-12-29T07:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UeV9IWTc3cFk2a2p6Tm1FUUozekV2MDN1RW1sUDdkZWxHSFNSY3NMcXpNYW9JQkZ6VDg4U3dNNTV6V3dVcU9PMUpzM0pXdzRkNzI5R0JYcVdrbWZlQjZkaUNudnNpVEpSNTJzT0V0NXk1WmNM?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "악취 나는 상가서 시작한 반란…삼성이 3000억 베팅 검토하는 NPU [리벨리온 대해부]",
-     "source": "한국경제",
-     "published_at": "2026-12-29T06:58:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHZThNZEdZRGVpcG5pQ0pCNnVlSWNvekNjaExMNDZqUlNRT1h3OEhiSTZTUVFIR0kzUXZxRWp4R3d4TE5MY01nSUtWUzJVR2ZwNWFTbjFsOTR1Zw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'다중암 검사 美 허가' 그레일, 5400억 유증…삼성 셈법은",
-     "source": "데일리팜",
-     "published_at": "2026-12-29T06:50:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11UTJaZHNvaUxGdUlZb3RCRUZSaHlKZkZfWk5QU3hGeDlzUFJrdHdJbUdtejN3SzBRT2lBYXByYVZ2dHY0VVRKeFdRSFBCWmI1eTlWenJB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "삼성전자, CES 2027 앞두고 ‘에이전틱 AI TV’ 비전 공개",
-     "source": "위런치",
-     "published_at": "2026-12-29T06:46:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GYVhQVkF2U2ozTVR5eFB2NFl2NWdDeDcwSnotYk0xT0Fic2pDVHRFcDl0SXJQejdCNFhsUGUxYnpYRE00WlBIM0NIdGZZSTNLTk84VTFJWUdfcG9qc2xJa3hYbVk?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-28T23:50:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "옥주현",
-   "prev_rank": 10,
-   "rank_change": "▲1",
-   "traffic": "2000+",
-   "heat_score": 63,
-   "news_count": 26,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"옥주현·핑클, 22년 만에 컴백…설 연휴 '나우핑클' 방송\" — 재경일보 등 26건이 함께 보도됐어요.",
-   "related_naver": [
-    "옥주현 경매",
-    "옥주현 뮤지컬",
-    "옥주현 나무위키",
-    "옥주현 빚",
-    "옥주현 탈모템",
-    "핑클 옥주현",
-    "옥주현 이지혜",
-    "옥주현 레베카"
-   ],
-   "related_topics": [
-    {
-     "label": "이효리",
-     "from": "news"
-    },
-    {
-     "label": "성유리",
-     "from": "news"
-    },
-    {
-     "label": "이진",
-     "from": "news"
-    },
-    {
-     "label": "핑클",
-     "from": "news"
-    },
-    {
-     "label": "옥주현 남편",
-     "from": "suggest"
-    },
-    {
-     "label": "옥주현 재산",
-     "from": "suggest"
-    },
-    {
-     "label": "옥주현 결혼",
-     "from": "suggest"
-    },
-    {
-     "label": "옥주현 경매",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "옥주현·핑클, 22년 만에 컴백…설 연휴 '나우핑클' 방송",
-     "source": "재경일보",
-     "published_at": "2026-12-29T01:51:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5CVUlYWTRYTno5Vk5iYzNqbHE2UGVELThQR2FEeUpZRVFxblYtZVFuSmtDQ2VmV2hxWTFtM1NDLWFRdTRkbFp0V3VzSQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "옥주현 핑클 완전체 컴백 예고…“많이 긴장되고 설레”",
-     "source": "재경일보",
-     "published_at": "2026-12-29T00:33:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Kc0pYWHpJQzdUanFrZF9WR3BURlQ5dkxnM0pidGlZRkFzUHR0amZXcktkNWh6aENKWkE4ZV9QRm11VlFETlpmc3BVdw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이효리→성유리, 22년 만 '핑클' 컴백에 진심..멤버들 나란히 '열혈' 홍보",
-     "source": "Chosunbiz",
-     "published_at": "2026-12-29T00:11:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbVJReU90YmRYamM0NTE1VS1zVXVfazd3VGdrd2FHYkh0Q1B3MENvNFNpMkVNdWMtdUM3b2hReU1tM3pQV1JuYUhNZ2ZaQW0tU0NpZUhQelMycVZtY2tVTVNnOWttWVFveTJ2WS1mYmZDamFkOWlkdjIyMllpZ3NPY3NFNmJYNm9oWkdwOG9LeHNCQW_SAacBQVVfeXFMT1lFZGVIQ2NoM05mLXFpSC1wS0wtRGowNm9PT2ZvZzhtSkgxazNreTBPcGFmTlpaMDB1MGNiVlNWVzQ0NGZ4WFhNbm1VOEMyVExLdjg0U3dQbmw4STFFTk83NENJM0VWUDIzMVdaSW1PQmhVZC02dzRGZlVUWEFMZ1VBZ19zWWtiWDZGUm8wbzdqQVNQbFZ2U2s4bzNBSmtIbHJxWERzeG8?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이효리·옥주현·이진·성유리 다시 뭉친다…KBS 설 특집 ‘나우핑클’ 방청 신청 시작",
-     "source": "와우투데이",
-     "published_at": "2026-12-29T00:08:16+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hR0pKQ250dGctMFN3YVZ1dndnQmE5cHpVZlNWWXRtbFZHZE5ORFBDQXdSWU1ZbTJfRDY3eS0wQWc2eEpqS25EdjhqQm9fd29vUnVPN013?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "`22년 만 뭉친` 핑클, 설 연휴 컴백쇼 펼친다…`나우핑클` 1월 27일 개최",
-     "source": "마이데일리",
-     "published_at": "2026-12-28T17:10:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGSHBSU1Nnb1dHZE0xaUdGNXI2Y1h1WXBuVzB5VGN3cjFXZ3VOZ2NvX0dfc3ozZ25lNGJ5OWpkSzdxQ2ZNem5GRjNTVjRsUlAwWmxicW9IUUtXVUF0M3BGag?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-28T23:30:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "달 착륙",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "500+",
-   "heat_score": 48,
-   "news_count": 10,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"달 착륙 영상은 조작됐을까…AI가 찾아낸 또 하나의 증거\" — 주간경향 등 10건이 함께 보도됐어요.",
-   "related_naver": [
-    "최초 달 착륙 우주인",
-    "아폴로 11호 달 착륙",
-    "달 착륙 음모론",
-    "달 착륙 우주인",
-    "달 착륙 사진",
-    "달 착륙 우주선",
-    "달 착륙 영상",
-    "달 착륙 시간"
-   ],
-   "related_topics": [
-    {
-     "label": "내년",
-     "from": "news"
-    },
-    {
-     "label": "중국",
-     "from": "news"
-    },
-    {
-     "label": "추진",
-     "from": "news"
-    },
-    {
-     "label": "창어7호",
-     "from": "news"
-    },
-    {
-     "label": "달 착륙선",
-     "from": "suggest"
-    },
-    {
-     "label": "달 착륙 최초",
-     "from": "suggest"
-    },
-    {
-     "label": "달 착륙 횟수",
-     "from": "suggest"
-    },
-    {
-     "label": "달 착륙 조작",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "달 착륙 영상은 조작됐을까…AI가 찾아낸 또 하나의 증거",
-     "source": "주간경향",
-     "published_at": "2026-12-28T16:11:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xa0R5Y3ZtYnRlU0hhU2U2YmVHU2JmbkZXYnQ1LVhGa3RoOEVicWRyamRFd0JIb1VnaHF1T1Rvay1JLXZuTndkS1VKU3lTWlRNd0lMcGo0WkVUa25kakE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "中, 2027년 달 착륙선 첫 시험비행, 美와 달 탐사 경쟁 가속",
-     "source": "뉴스핌",
-     "published_at": "2026-12-28T07:17:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1SNHU2Q1ZwdUJhNGJVMEg5T1J3V3gzaFRIcW1uc3plVFV5blVwdWNCMndQN18ybWctdW5sMDQ4Z0VDM093em5sUTF2QWZwLUxLaHUxMWxXSjR1bFZz?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "내년, 고개를 들어 달을 보라…‘월면기지 건설’ 두고 국제 경쟁 본격 점화",
-     "source": "경향신문",
-     "published_at": "2026-12-27T08:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53SmFKVUhiYUVrUGV6WDdKVjlLbFVOMVUzYlJqMmE4cEoyV2oxb05jcWJhWE96TVoySlZEOHY0MXlPdFUzYTNkbVQ2bXNmSjVNaENHOERuemdJZ9IBX0FVX3lxTE01RGxlcF8tVG9BUDcwREdDRHAxUHdRT2pIQWdRMnRSMHVmdTZZVkVwQVFqaEJUSlBQaG9JVlY0eDMtMUZ2bE5zZGZXQTFITUZucnFvZjV4Zzg5aVp6UC1N?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "중국 우주비행사 최장 체류 기록 경신…우주 개발 역량 확대",
-     "source": "산경투데이",
-     "published_at": "2026-12-26T11:27:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84ZkpGNXItdFV6UnM0TVVVa3VPY09UM3czblIyT3k3ZG5BRHoxVk85dmU0RnpaODNrQ2VJRkRVMnQ3ZXlzaTBrZnZPY3Q4M1lvTUhGOXJwazJnbVhvUGV5ZFF3NmZqTmZubjBHN0xobFDSAXRBVV95cUxQYXh6QVpic2N2eUZjUndtZ2lnVVBmSDB0ZDFRNFc3MEkzQ1VsQ2JmN05JdXNfX0MyRzJCcktwbEVGOWg4UnZSU1YxN3QweEplLTVZMlRrR3pQaUJUUURSakVOWHVGR2thc3IyV1cxUzJiWUV0eQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "중국, 2030년 유인 달 착륙 가속…내년 8개 우주비행 추진",
-     "source": "포쓰저널",
-     "published_at": "2026-12-25T13:34:30+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vdXg5SVFub3l6YTRvY1RBRXdlcWcwLTZhX3dGc2drMV9IU0RqSy10M2NFR3AtcVFqVDF2em5MQUhlN2JfVnhRblU5N2VTczVPVHhVdzE5NnotNjNrQmcwT19saFM?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-28T23:00:00+09:00"
   }
  ],
  "daily": [
@@ -986,20 +916,12 @@
    "total_heat": 2502.0,
    "news_count": 100,
    "traffic": "5000+",
-   "summary": "\"삼성전자·SK하이닉스·삼성전기, 대만과 엇갈린 '탈중국' 딜레마\" — 파이낸셜포스트 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "삼성전자",
-    "삼성 서비스센터",
-    "삼성전자 주가"
-   ],
-   "related_topics": [
-    "삼성전자",
-    "AI",
-    "TV"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2026-12-29T00:55:24+09:00",
    "last_seen": "2026-12-29T07:10:23+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
    "rank": 2,
@@ -1011,20 +933,12 @@
    "total_heat": 2248.0,
    "news_count": 26,
    "traffic": "2000+",
-   "summary": "\"옥주현·핑클, 22년 만에 컴백…설 연휴 '나우핑클' 방송\" — 재경일보 등 26건이 함께 보도됐어요.",
-   "related_naver": [
-    "옥주현 경매",
-    "옥주현 뮤지컬",
-    "옥주현 나무위키"
-   ],
-   "related_topics": [
-    "이효리",
-    "성유리",
-    "이진"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2026-12-29T00:40:22+09:00",
    "last_seen": "2026-12-29T07:10:23+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
    "rank": 3,
@@ -1053,32 +967,24 @@
    "total_heat": 1915.0,
    "news_count": 10,
    "traffic": "500+",
-   "summary": "\"달 착륙 영상은 조작됐을까…AI가 찾아낸 또 하나의 증거\" — 주간경향 등 10건이 함께 보도됐어요.",
-   "related_naver": [
-    "최초 달 착륙 우주인",
-    "아폴로 11호 달 착륙",
-    "달 착륙 음모론"
-   ],
-   "related_topics": [
-    "내년",
-    "중국",
-    "추진"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2026-12-29T00:10:23+09:00",
    "last_seen": "2026-12-29T07:10:23+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
    "rank": 5,
    "keyword": "전라남도",
-   "heat_score": 72,
+   "heat_score": 74,
    "peak_heat": 78,
-   "appearances": 24,
+   "appearances": 25,
    "best_rank": 1,
-   "total_heat": 1809.0,
-   "news_count": 37,
+   "total_heat": 1860.0,
+   "news_count": 38,
    "traffic": "100+",
-   "summary": "\"대한전문건설협회 전남도회, 전남교육꿈실현재단에 1천만원 기탁\" — 브레이크뉴스 등 37건이 함께 보도됐어요.",
+   "summary": "\"대한전문건설협회 전남도회, 전남교육꿈실현재단에 1천만원 기탁\" — 브레이크뉴스 등 38건이 함께 보도됐어요.",
    "related_naver": [
     "전라남도 지도",
     "전라남도교육청",
@@ -1090,7 +996,7 @@
     "평가"
    ],
    "first_seen": "2026-12-29T01:40:25+09:00",
-   "last_seen": "2026-12-29T07:10:23+09:00",
+   "last_seen": "2026-12-29T07:25:33+09:00",
    "in_realtime": true
   },
   {
@@ -1103,20 +1009,12 @@
    "total_heat": 1754.0,
    "news_count": 27,
    "traffic": "200+",
-   "summary": "\"신동빈·이해진…‘붉은 양의 해’ 맞는 재계 주역은\" — 이데일리 등 27건이 함께 보도됐어요.",
-   "related_naver": [
-    "롯데그룹 채용",
-    "롯데그룹 회장",
-    "롯데그룹 위기"
-   ],
-   "related_topics": [
-    "롯데월드타워",
-    "카운트다운",
-    "새해"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2026-12-29T01:25:24+09:00",
    "last_seen": "2026-12-29T07:10:23+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
    "rank": 7,
@@ -1193,5 +1091,5 @@
   "news_count": 25,
   "at": "2026-12-28T23:55:25+09:00"
  },
- "daily_runs": 30
+ "daily_runs": 31
 }
