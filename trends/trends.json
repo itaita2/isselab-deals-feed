@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-28",
- "updated_at": "2026-12-28T23:25:22+09:00",
- "updated_at_unix": 1798467922,
+ "updated_at": "2026-12-28T23:40:24+09:00",
+ "updated_at_unix": 1798468824,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 10,
+   "ok": 9,
    "total": 10
   },
   "google_suggest": {
@@ -22,31 +22,198 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 9,
-   "total": 460,
+   "ok": 10,
+   "total": 579,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 1,
-   "total": 12,
-   "http": 200
+   "ok": 0,
+   "total": 0,
+   "http": null
   },
   "news_provider_last": "google_news",
-  "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-28T23:25:22+09:00"
+  "news_provider": "Google News",
+  "fetched_at": "2026-12-28T23:40:24+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "다산정약용함",
+   "keyword": "서울 경전철 서부선",
    "prev_rank": null,
    "rank_change": "NEW",
    "traffic": "200+",
-   "heat_score": 75,
-   "news_count": 12,
+   "heat_score": 79,
+   "news_count": 16,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"다산정약용함 해군 전력 합류…정조대왕급 이지스 2번함 취역\" — 재경일보 등 12건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"서울시, 서부선 민자사업 재정사업 전환 추진\" — 시사플러스 등 16건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "전환",
+     "from": "news"
+    },
+    {
+     "label": "재정사업",
+     "from": "news"
+    },
+    {
+     "label": "서울시",
+     "from": "news"
+    },
+    {
+     "label": "추진",
+     "from": "news"
+    },
+    {
+     "label": "서울 경전철 서부선 노선도",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "서울시, 서부선 민자사업 재정사업 전환 추진",
+     "source": "시사플러스",
+     "published_at": "2026-12-28T20:45:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBU3pYZ1J4dFJMY3gxTnZhM0hJNjBIVUtvSWxvRHhHampNMEQwUS1qbU43RkdSX29zMWRBd0pwcTFER1hrZmprM0tCbzI4NTFxQkNVZHNmdnJEa2ZmRUFlTFVkanc0WU05STl5Y1dlRdIBc0FVX3lxTE92WjdpYllzZzVPVDJ6RGZOOG1zSklJNl9tRXc2RGI0Y25tV2dKRTBLUW54eFdRUGQxSHQ3V2RMalFpQ0dKWThPeVBNZFUtWk0wM01aTUJGR0l5Rk9yOW9LWmNyOHFlbVgzM09pMVlPczZOam8?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "서울시, 은평구 새절역~관악구 서울대입구역 '서부선' 재정사업 전환",
+     "source": "LG헬로비전",
+     "published_at": "2026-12-28T20:21:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPaEI2ZmtkOG45WmpEdEF5NURPZnVHelExX0FYNlliVWVOcExNbGNWdmk0amc2alJOVzE2bjNsSjV1WkFLOWRLdF8zZkpiY3dnNEJZVlJDZU5qTVRyTzJUZU5UczFqUnRrbldPMGJPS0Mwd3M?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "서부선 민자 재공고도 유찰…서울시, 재정사업으로 전환",
+     "source": "파이낸셜뉴스",
+     "published_at": "2026-12-28T20:01:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03TzBWbXBxT1lBUWlrQk9PRmNYVlZ2UHRVOXBVN2lHZXF3RWJla3BsNFlqc2ltQS1PTDlFTC1hOTNJYmJJSmJ0TVlUaTlKc2FWWXRoNGY5ZUZqQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "18년 숙원 서부선…서울시 재정사업으로 전환 추진",
+     "source": "서울신문",
+     "published_at": "2026-12-28T19:41:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtVEhQc21tTDc0eVk3b2c1eUF5SHZsLVdBallJNEN4dEFfT3BTNV85T0F5VzVrZ3NsLW5CZ3NBa2dKY25xRDcyQnAtbmprUmdWSjg0bEg3OFE4QlpJa2ZLNG1tYmx6dnI1Zk1Ud09JMA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "서부선, 사업비 2조3천억에도 응찰 ‘0’…결국 재정사업으로",
+     "source": "한겨레",
+     "published_at": "2026-12-28T19:16:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5URGN5cGl3NlBxd1A3NUxGQXJmU2NKNDNkSF9DVHZWVWR0S2ZONkZpRVJlVU4zWEdhWUZLT1A5MV9GcTliTjkzX0RrZUZLVk93OXo3WU5PX1lKZEs1Rmk4RDN4Zw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-28T22:30:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "소비",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 88,
+   "news_count": 97,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"인천연구원 “인천 수출 늘지만 소비는 둔화”\" — 우리일보 등 97건이 함께 보도됐어요.",
+   "related_naver": [
+    "소비자고발센터",
+    "소비에슈",
+    "소비자보호원",
+    "소비기한",
+    "한국소비자원",
+    "소비자24",
+    "소비뇽블랑",
+    "소비뇽"
+   ],
+   "related_topics": [
+    {
+     "label": "대구시",
+     "from": "news"
+    },
+    {
+     "label": "내년",
+     "from": "news"
+    },
+    {
+     "label": "소비심리",
+     "from": "news"
+    },
+    {
+     "label": "확대",
+     "from": "news"
+    },
+    {
+     "label": "소비자보호원",
+     "from": "suggest"
+    },
+    {
+     "label": "소비에슈",
+     "from": "suggest"
+    },
+    {
+     "label": "소비자원",
+     "from": "suggest"
+    },
+    {
+     "label": "소비자24",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "인천연구원 “인천 수출 늘지만 소비는 둔화”",
+     "source": "우리일보",
+     "published_at": "2026-12-28T21:21:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBlajN1VE5vR1dNaGl3YzZtUHlhSm13S0MzLXJyMWctOFFFcXVDWUlRUGZtZUpweXJZVjhKeEJHblFkSnNnZi1DVkJGSGhjNjNUTnZCRjJGckVpUmZWa2g2UTk4dw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "양주시, 관광소비 1,459만 원 달성…지역경제 활성화 성과",
+     "source": "경기인저널",
+     "published_at": "2026-12-28T20:27:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02SnM4ZzN0M2RZWVJFMEw4ZF9xdVg0ZlJPWTdwYmlDNDc0N3JPaUlCR1RvRFpJWDgwZFZ1Y04zbUhaQjV6am4zaVV4eUlCaFlrcjRBSlBybktGNmdYRnZONWotY1k?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "대구시, 내년 소비진작 예산 100억 원 편성…전통시장 지원 확대",
+     "source": "폴리뉴스 Polinews",
+     "published_at": "2026-12-28T20:06:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZNS13NklxR0JmMkFQRVRkUnMzc0JoM3M1OUJfWFktcGZnYWRuV2h2Ui1CTFBTbnNYWVBsLUJRenlaakNjYXFGZVBJZkRnR0MxaDdDMi1xWFpkUWl3OFBtMVBKY1VMcVdhdE44MVl3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "경기도 소비심리 100선 붕괴…얼어붙은 연말 골목상권",
+     "source": "OBS경인TV",
+     "published_at": "2026-12-28T20:02:13+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yWS1KYkI0NjlTMlRiOHlMSGtWRlRZVG5xY0VMc1hRSDhWOHZPcUtwcVA3Q202NEdDVFg3N0pISzdXaWV5ZGFQRDdzNmpINV9LSWlCSWV2UjUwM3BlUHpoX21TQTh5VldBVnEtR1l3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "나주 주요 관광지 방문객 500만명 돌파…관광 소비 10.5% 증가",
+     "source": "베타뉴스",
+     "published_at": "2026-12-28T19:55:47+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CVEY3dEQ3ZnVHWlJObURJaE1uY2dQamYtV3B6dV9WbVNFb3R4c1pyclA5aFZjWW5KS1V2RFU1RzZURlBYMzBMZFRhTGtfaTFTcXBvaTEzdlhxdnpvU2F3UFVpZ3k?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-28T22:30:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "다산정약용함",
+   "prev_rank": 1,
+   "rank_change": "▼2",
+   "traffic": "200+",
+   "heat_score": 84,
+   "news_count": 92,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"다산정약용함 취역…해군 전력 공식 편입\" — 재경일보 등 92건이 함께 보도됐어요.",
    "related_naver": [
     "다산정약용함 크기",
     "다산정약용함 제원",
@@ -54,7 +221,7 @@
    ],
    "related_topics": [
     {
-     "label": "취역",
+     "label": "인도",
      "from": "news"
     },
     {
@@ -62,11 +229,11 @@
      "from": "news"
     },
     {
-     "label": "최신예",
+     "label": "해군",
      "from": "news"
     },
     {
-     "label": "해군",
+     "label": "HD현대중공업",
      "from": "news"
     },
     {
@@ -88,50 +255,50 @@
    ],
    "articles": [
     {
-     "title": "다산정약용함 해군 전력 합류…정조대왕급 이지스 2번함 취역",
+     "title": "다산정약용함 취역…해군 전력 공식 편입",
      "source": "재경일보",
-     "published_at": "2026-12-28T14:54:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1202853",
-     "provider": "bing_news"
+     "published_at": "2026-12-28T23:30:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxWnRoS0xveHNYdk9fRWNTd0ZjUi13VkpJU2hqSHAxMnBCNDFoYjBvZXdlOGtQVDVzc2ZPM0dMUnlyMjlsdzNXdjZlSQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "[포토뉴스] 해군 최신예 이지스구축함 ‘다산정약용함’ 부산서 취역",
-     "source": "부산닷컴",
-     "published_at": "2026-12-28T14:50:00+09:00",
-     "url": "https://www.busan.com/view/busan/view.php?code=2026122813370080058",
-     "provider": "bing_news"
+     "title": "대한민국 해군, 최신예 이지스구축함 다산정약용함(DDG-996) 취역…해양안보 역량 높인다",
+     "source": "시사의창",
+     "published_at": "2026-12-28T22:13:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFByTlpoLW4zV2dZTXhqazRpb3ItYXh3ZWRHVmRzSzI5eWRyeHd6bU1pcWcwVklvNTNJTzRpd1NNbkRyN0JpWVhkWVdncHB6MDRBMFVoSQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "최신예 이지스구축함 ‘다산정약용함’ 취역…해양기반 한국형 3축체계 강화",
+     "title": "이지스 ‘다산정약용함’ 취역",
+     "source": "국제신문",
+     "published_at": "2026-12-28T18:58:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTHIzMlZiTlg3MVdSaUF5ay02OVByZGNwZ2ZzTVIzQUVBTHV3ZnJNbUFLZlVZdkNDcndQeU1qVXZzbzRmVFFnOXRXRXNfOWhYX3NQbXZEQl9vaERrRi1WR2lKaGoyNm1wT1FHLWdWX1h5cjNCX2ZVUEtNQV9ZcDQ2Q3JIbElMQ2RHZjB5UDNR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "최신예 이지스구축함 ‘다산정약용함’ 취역",
      "source": "세계일보",
-     "published_at": "2026-12-28T14:48:00+09:00",
-     "url": "https://www.segye.com/newsView/20261228508332",
-     "provider": "bing_news"
+     "published_at": "2026-12-28T18:30:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40c0JEa1ItN0l1QmotRGtudmxqRjhtdGdHLWdOVFlxNE51SWZnMVpHMU5hU3VLWkZIeTk4bEVZYW9YWGxZa1ZoZ2FGNGNtY0ZRM2dOT2ZHdGY?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "해군 최신예 이지스구축함 '다산정약용함' 취역",
-     "source": "뉴시스",
-     "published_at": "2026-12-28T14:38:00+09:00",
-     "url": "https://www.newsis.com/view/NISX20261228_0003925768",
-     "provider": "bing_news"
-    },
-    {
-     "title": "최신예 이지스구축함 '다산정약용함' 취역…해군 전력 편입",
-     "source": "연합뉴스",
-     "published_at": "2026-12-28T14:26:00+09:00",
-     "url": "https://www.yna.co.kr/view/AKR20261228086100051",
-     "provider": "bing_news"
+     "title": "北 미사일 잡을 韓 이지스함 또 떴다…1조 2800억 들여 사는 ‘이 무기’ [밀리터리+]",
+     "source": "서울신문",
+     "published_at": "2026-12-28T17:03:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IN1lmdVZJTmxqV08waWE2VmN4UHRkZlNNWG4zRWlFb3dLUGFjeVZTYnI3c1BOUGJwdjRqMHlQdEZsTWhQeHB3TGVfVU9kNGhPOF9pQWQ3Yy1OZw?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-28T22:20:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 4,
    "keyword": "박홍근",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "▼2",
    "traffic": "100+",
-   "heat_score": 72,
+   "heat_score": 68,
    "news_count": 21,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -213,16 +380,16 @@
    "pub_at": "2026-12-28T22:20:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 5,
    "keyword": "유담",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "▼2",
    "traffic": "1000+",
-   "heat_score": 88,
-   "news_count": 72,
-   "news_new_1h": 8,
+   "heat_score": 86,
+   "news_count": 73,
+   "news_new_1h": 6,
    "news_provider": "Google News",
-   "summary": "\"인천대 전체학생총회, 유담 교수 임용 규탄 결의…“총장이 직접 사과하라”\" — 경기일보 등 72건이 함께 보도됐어요.",
+   "summary": "\"인천대 학생총회, 대법원장 탄핵 반대 이어 ‘유담 임용 부실’도 직격\" — 한국NGO신문 등 73건이 함께 보도됐어요.",
    "related_naver": [
     "유담 교수",
     "유담들밥",
@@ -247,7 +414,7 @@
      "from": "news"
     },
     {
-     "label": "유승민",
+     "label": "학생총회",
      "from": "news"
     },
     {
@@ -269,10 +436,10 @@
    ],
    "articles": [
     {
-     "title": "인천대 전체학생총회, 유담 교수 임용 규탄 결의…“총장이 직접 사과하라”",
-     "source": "경기일보",
-     "published_at": "2026-12-28T23:17:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qWkN1dlBZSkVDWk8yUmVVRDZ4bVpXRmdTTW9VN1FKNWpXZVpSNkM1Y3ZwMkJIX3pQV2JVdEVKOUFGSVhRMUNkd2tCYTV3QkNpTDN0ek10bnJtNFk?oc=5",
+     "title": "인천대 학생총회, 대법원장 탄핵 반대 이어 ‘유담 임용 부실’도 직격",
+     "source": "한국NGO신문",
+     "published_at": "2026-12-28T23:32:41+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RSzZWSUpMV0ZRS21sdV9FbEpWMzI4ZDMyQUVMTkREYjJQZHlxYWhzclFnTDNBX2taTjBQeHBvSU9QRkhVaFdkN3BDOFd0ZE5uWkUtVzJUXzgyMTVmQnU2eGNKbEVGRjJS?oc=5",
      "provider": "google_news"
     },
     {
@@ -280,6 +447,13 @@
      "source": "연합뉴스",
      "published_at": "2026-12-28T23:09:11+09:00",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zQWMtTHNuallYTjBqNjJsaU1QTm5pOGktYW1qME1leXR2bnRwQXlIczRIdE53OXZBTUZqV2lOa3hBXzNUSWxTSmtWLXo5MzlFN1hiSjYxZmxfSDjSAWBBVV95cUxNZTl3OHBoTlFfUFJDeG1EaXYwMVBaek1qVWZ4RUxrWDRhT3hndXFhMFdXLS12bWo4LUNZcEFlcmY5cU5pVG1XZHlqeG8tZ1pXTVdWT1l3OUxyclVkUDJsXzk?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "인천대, '조희대 탄핵·유담 교수 임용' 규탄 결의안 가결",
+     "source": "MBC 뉴스",
+     "published_at": "2026-12-28T22:59:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QVXRaRXZQRElGeDZPQjgySU1fbWRKaEQzdHpGSmV6aTlYWTVRcWZIWFA3UEZSS3ItUHkwYXM0REhXa09xTDdkZGlxcTBvUE1Cb09Cem1aeHVGMWxCMU40c2JuYmY2OW41Mk9oN2YtdHZxWUFIYjVST9IBeEFVX3lxTE9LN25oV0F0UUNxbG04N2s5dmsxdDh0YVdwR29mX195UURWdmNRWWd2S3BINF9FNlNHR0N1X2dMUzlJeVFiSlBWSExIRVY2Y0F0bV85LXZtd0c0TklMOE1KZ0FMMkRtVUY5bGVfdzgxUU1GNVFSVkUwUg?oc=5",
      "provider": "google_news"
     },
     {
@@ -295,24 +469,17 @@
      "published_at": "2026-12-28T22:47:07+09:00",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjSVFpUENfc1g4Vm54aGRmcXdjbllFRE1FdUZOcTM4N19PYXlFQnYxUU1mSWlUTXpJQlcyX2hvLWlNM3lBNTZESlBIdTlQclFpc0NyT29SZkEzdjF3SVdmdUcyUXNIbWpGUklyemZ3WTY?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "인천대 '조희대 탄핵·유담 임용 의혹' 규탄…총장 사과도 요구한다(종합)",
-     "source": "뉴스1",
-     "published_at": "2026-12-28T22:43:24+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SX3llQ001TWNXY2VkWk1QTDNDUFVzVjZlRW94ZFJ1Q0xnRGNDUGZWMktpbXVuSWN4Ri11NGh6V19jemZuSE1fS0kxVTNyTlNQMjUzNg?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-28T22:10:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 6,
    "keyword": "삼성 갤럭시 z 폴드 6",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 4,
+   "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 59,
+   "heat_score": 56,
    "news_count": 4,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -388,16 +555,16 @@
    "pub_at": "2026-12-28T22:10:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 7,
    "keyword": "상표",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 5,
+   "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 74,
-   "news_count": 67,
+   "heat_score": 70,
+   "news_count": 66,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"사천시, 농산물 상표 '마시뜨라' 사용 농가 모집\" — 뉴스사천 등 67건이 함께 보도됐어요.",
+   "summary": "\"사천시, 농산물 상표 '마시뜨라' 사용 농가 모집\" — 뉴스사천 등 66건이 함께 보도됐어요.",
    "related_naver": [
     "상표등록조회",
     "상표등록",
@@ -482,16 +649,16 @@
    "pub_at": "2026-12-28T22:10:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 8,
    "keyword": "이하늬",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 6,
+   "rank_change": "▼2",
    "traffic": "1000+",
-   "heat_score": 72,
+   "heat_score": 70,
    "news_count": 24,
-   "news_new_1h": 0,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"‘천천히 강렬하게’ 이하늬 “꿈은 포기하지 않아도 된다”［일문일답］\" — 브레이크뉴스 등 24건이 함께 보도됐어요.",
+   "summary": "\"이하늬 출산 후 일 고민…“환경 달라도 꿈 포기할 필요 없어”\" — 재경일보 등 24건이 함께 보도됐어요.",
    "related_naver": [
     "이하늬 나무위키",
     "이하늬 윤계상",
@@ -538,6 +705,13 @@
    ],
    "articles": [
     {
+     "title": "이하늬 출산 후 일 고민…“환경 달라도 꿈 포기할 필요 없어”",
+     "source": "재경일보",
+     "published_at": "2026-12-28T23:20:30+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE92SThBUXViOHZwVXBfZEdEczhlRml2RHdlOG91V3RpZmFycmExSjhRZm0xc0h4WEptTExYNl9tanNkazdkOEltcnpJNA?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "‘천천히 강렬하게’ 이하늬 “꿈은 포기하지 않아도 된다”［일문일답］",
      "source": "브레이크뉴스",
      "published_at": "2026-12-28T14:40:00+09:00",
@@ -564,24 +738,17 @@
      "published_at": "2026-12-28T10:54:02+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtY1pNOFJIbThEd1BSWjlhZWlnZlpxVmZxbW5admFHS2xfd3AyZXNicnNQTkJUUEQ3bEkteDBMZ1VwMzdJN0Z4M2VrRmxuY2VFM0lrWHUyaTA?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "이하늬, 넷플릭스 ‘천천히 강렬하게’ 양자로 남긴 여운",
-     "source": "톱스타뉴스",
-     "published_at": "2026-12-28T10:38:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tQy1lZHhmQVBJVnJrdzk5NG01SFlRdERtSzVsMDFjRmJuanF1RGFyTjYxbEZYOHBVWHMxeEVZaTV0ZFdNSE9uVDEyRmFtWm9iRENOdE5BS3AzbEY2eVo5eHBzcUh0amNmN2tlbEREalloQQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-28T22:10:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 9,
    "keyword": "경산시",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 7,
+   "rank_change": "▼2",
    "traffic": "100+",
-   "heat_score": 66,
+   "heat_score": 63,
    "news_count": 97,
    "news_new_1h": 2,
    "news_provider": "Google News",
@@ -670,16 +837,16 @@
    "pub_at": "2026-12-28T22:10:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 10,
    "keyword": "수입",
-   "prev_rank": 1,
-   "rank_change": "▼7",
+   "prev_rank": 8,
+   "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 66,
+   "heat_score": 63,
    "news_count": 89,
    "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"팔기로 한 군유재산, 매각대금 언제 세입에 잡나…홍남곤 의원과 옹진군 시각차\" — 자치의정브리핑 등 89건이 함께 보도됐어요.",
+   "summary": "\"러 부총리 \"EU의 러시아산 가스 수입 금지는 '에너지 자살 행위'\"\" — 뉴스1 등 89건이 함께 보도됐어요.",
    "related_naver": [
     "수입소고기",
     "수입차",
@@ -726,6 +893,13 @@
    ],
    "articles": [
     {
+     "title": "러 부총리 \"EU의 러시아산 가스 수입 금지는 '에너지 자살 행위'\"",
+     "source": "뉴스1",
+     "published_at": "2026-12-28T23:25:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3aGFCTW1sOXNRZmRUa0VmQzFfZGxPcWROZXRRRm5QYUtlSk5uS1FTZl9RZnZCTWtDNkJxNlpRalJFOTlrMHdLdy1EZnhIUG90ejJN?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "팔기로 한 군유재산, 매각대금 언제 세입에 잡나…홍남곤 의원과 옹진군 시각차",
      "source": "자치의정브리핑",
      "published_at": "2026-12-28T22:58:35+09:00",
@@ -752,200 +926,9 @@
      "published_at": "2026-12-28T21:48:40+09:00",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42V0lGVm5VNmlPZzRSdWQ1NzRKbmpyOG54SUxqem51ZEdaZGd5X21SR25ZZElCWUdKUE1OVUZ0REpNd1Brajg4azR5OTZuNWd5c2E2WEpfX1VpQVNOVnhvbg?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "전기차에 밀리는 수입 내연기관차…가솔린 점유율 7%대로",
-     "source": "지피코리아",
-     "published_at": "2026-12-28T21:24:59+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OUERnanU3eW1JSW1pS1lzc3laV0hWdXJLNDB2dHlpZ09TU0dsNkd3ZWt1b29wbmJ5djQtSTZqRHA1TzdCbkt1RE1VWEhCa0lGWWJIdXA0TnpSQjFOOVM0M1B1QUZDN202VWfSAW5BVV95cUxNT2h3QWlMQWRRMWxRa3d2SmlKcWNzN3l0RUlkTDJMb1I1SFdyLXl2M1RWYmVubmNrSi1KSnBRMEpROVcyRnVBdGtpWTNGV0NJT3NzNnFSdU9XMTBHdDFHamxZbWhjc3p0NldsRXhTZw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-28T21:50:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "관세사",
-   "prev_rank": 2,
-   "rank_change": "▼7",
-   "traffic": "2000+",
-   "heat_score": 75,
-   "news_count": 78,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"'AI 커닝' 관세사 수석 남편도 입건…기술사 적발\" — OBC 뉴스 등 78건이 함께 보도됐어요.",
-   "related_naver": [
-    "관세사영어",
-    "관세사1차",
-    "관세사시험",
-    "관세사인강"
-   ],
-   "related_topics": [
-    {
-     "label": "AI",
-     "from": "news"
-    },
-    {
-     "label": "수석",
-     "from": "news"
-    },
-    {
-     "label": "부정행위",
-     "from": "news"
-    },
-    {
-     "label": "수사",
-     "from": "news"
-    },
-    {
-     "label": "관세사 수석",
-     "from": "suggest"
-    },
-    {
-     "label": "관세사 시험",
-     "from": "suggest"
-    },
-    {
-     "label": "관세사 연봉",
-     "from": "suggest"
-    },
-    {
-     "label": "관세사회",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "'AI 커닝' 관세사 수석 남편도 입건…기술사 적발",
-     "source": "OBC 뉴스",
-     "published_at": "2026-12-28T22:04:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHTW1ieWJnZjRFNDRXSFhPX1J6Nk94RGdqRGNmNFJYOFllY01zMkxHLUNRSjdzYkFJWWd3OC0tT21xbm5Jem9obGZqTmtVR2tRYWpBS2xKRjJna1RGdFFiSm9YRzdnT2p5Y1E?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "경찰, ‘AI 부정행위’ 혐의로 관세사 수석 합격자 이어 남편도 입건",
-     "source": "중앙일보",
-     "published_at": "2026-12-28T21:28:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yd1haRjlvRlZqWFBXdGs1WFNKdU8xRWlmeGJoZlhYUVctaGZJRmI2TzN6X3BXZXlXd182U3VxeE9kVVp0cXVXR1VhUmZpUTlPTTBicTJR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "경찰, ‘AI 부정행위’ 혐의로 관세사 수석 합격자 이어 남편도 입건",
-     "source": "미주중앙일보",
-     "published_at": "2026-12-28T21:28:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44a1gxc1N3N0Y0YnlzajhMTW94LXBXdTl1R2dSR3dzd3NaYWk5XzdZaER3bk5CNzZ1ZTZyMGd1ajJSUWJBcEZWSXBuRThFX3B0aC1OOXMzSk1sOV91azY1Mlhn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "아내는 관세사·남편은 화공안전기술사…부부 모두 'AI 부정행위' 혐의…경찰 수사",
-     "source": "KBC광주방송",
-     "published_at": "2026-12-28T21:11:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BWDBOaUtsVHUybHowY2RBa3JuRGhaeUtORTNDWWFqOVU3eE9xSUVSS3lxWEphOF95NTJSVUtwMUhPR2d1WE1kRFRqM2ZhaFpQcl9qU2lWZEt5dWFYQjZBMQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "끼리끼리?...부정행위 의심받는 관세냥이, 남편도 수사 중",
-     "source": "위키트리",
-     "published_at": "2026-12-28T21:04:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpQ2VobzdvelF0YmZOMi1lVzlPNVJuZ0k4OFRiU1lpbE5Oa3Bub21aRzd5SWppT3hJTnQ1RnV5T1lpUmw2VjBscGVob3p5bTFlY19TSHhn?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-28T21:40:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "분식회계",
-   "prev_rank": 4,
-   "rank_change": "▼6",
-   "traffic": "1000+",
-   "heat_score": 54,
-   "news_count": 8,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"중수청 260억 분식회계 코스닥 H사 압수수색\" — 재경일보 등 8건이 함께 보도됐어요.",
-   "related_naver": [
-    "분식회계 뜻",
-    "분식회계법인",
-    "분식회계 처벌",
-    "분식회계 신고",
-    "분식회계 영어로",
-    "중앙동 분식회계",
-    "분식회계 분식 뜻",
-    "분식회계 방법"
-   ],
-   "related_topics": [
-    {
-     "label": "압수수색",
-     "from": "news"
-    },
-    {
-     "label": "중수청",
-     "from": "news"
-    },
-    {
-     "label": "코스닥",
-     "from": "news"
-    },
-    {
-     "label": "3100명",
-     "from": "news"
-    },
-    {
-     "label": "분식회계 뜻",
-     "from": "suggest"
-    },
-    {
-     "label": "분식회계 사례",
-     "from": "suggest"
-    },
-    {
-     "label": "분식회계 영어로",
-     "from": "suggest"
-    },
-    {
-     "label": "분식회계란",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "중수청 260억 분식회계 코스닥 H사 압수수색",
-     "source": "재경일보",
-     "published_at": "2026-12-28T22:31:37+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE13N2RPNm9BVFdSN2FDbzh2MHE0SEQyQ3ZhR3JjNGVPY25NUWpxcHE4cjZrNmFTTm1DbG1nV1g1dDRZRDdadUxGVXVXTQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "수원중수청, 코스닥 상장사 분식회계 의혹 강제수사…본사·창업주 일가 압수수색:중수청일보",
-     "source": "중수청일보",
-     "published_at": "2026-12-28T17:55:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE80Z3VSc09KSmw5aXZNd0x6UzlWaWNkcXFEYW90aHZlUjdYRlpmM3R1dVdaUFd5OXVyRWhFTGFuQ0dLc0ZTZE9fMNIBZEFVX3lxTFByUHdjWDRFYkUtYnZ1bWVNTmhTbVFIQWgwUll1ZXEzWjZWcjhSdVZBUWVYOHpGNng3RUtBTWYyV0pZN29CWXJ4MTBlRU5EMmluZXBXajlfWWVieFlINmhWTlUweWg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "주가조작 패가망신, 손해본 개미는요?…3344억에 이자까지 챙겨준 이 나라 [2027 신년기획]",
-     "source": "매일경제 마켓",
-     "published_at": "2026-12-28T16:06:34+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JQm8tc2ptWnVHOEhhLVBXWjBRdkZGM2REcGh4dVozSzRWVjdZVS0yOWhMeFR1Z0ExRi1sWTVkdG8yZ3ZCdHJ5TUxBeWY2NWtnNWc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "중수청, ‘258억 분식회계’ 한주에이알티 압수수색…창업주 일가 정조준?",
-     "source": "더퍼블릭",
-     "published_at": "2026-12-28T15:55:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByMUQ0ODhKUHE1RXEyQ0tUR2pDT0RRSkI1Tmg5am1BcmJaa09XQWtFT0xJd3FaVE9YTEt6SVBOaXZ5ZVJRNWlKbU5rWVJjamU5ejJDZVhxQTg4c2NkMk9fdVVEc3RjS2ZzeF9N0gFvQVVfeXFMTnI1SF9jem9iM2U5R0FKR1d6TnQ3cjRMNmZWVXhOUTBzbjNrZ0ZSd012WjZ1S3BGU1NDNElZekg0RDk2WHZ1Q0JxaFZZVDlyenJ3RXdZalNCTldDUGFodEcxYnEwWFN5Q0U5eXlITWpJ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "코스닥 H사, 260억원대 분식회계 혐의로 압수수색",
-     "source": "Traders Union",
-     "published_at": "2026-12-28T12:28:24+09:00",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVE9MeVBNbEdLM1pwRjRQcEotOUdVZGNsellfRWFMRmFqaF9odFNaV0UxYjRENjZ3UHZlWFlVY3pKbmNzZk9xcHVNRXhXc0ItSGZWYzZkdExrdlVqYl9heHd4SFNwQVJGUnlRRmhBVmp2YktDdkhSbWI5OFVFQTJWWGNjX1Izel9OV1VGY2RPY20?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-28T20:20:00+09:00"
   }
  ],
  "daily": [
