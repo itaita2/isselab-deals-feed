@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-29",
- "updated_at": "2026-12-29T01:40:25+09:00",
- "updated_at_unix": 1798476025,
+ "updated_at": "2026-12-29T01:55:22+09:00",
+ "updated_at_unix": 1798476922,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 546,
+   "total": 543,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,14 +33,14 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-29T01:40:25+09:00"
+  "fetched_at": "2026-12-29T01:55:22+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "전라남도",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 78,
    "news_count": 39,
@@ -71,15 +71,15 @@
      "from": "news"
     },
     {
-     "label": "수상",
+     "label": "연속",
      "from": "news"
     },
     {
-     "label": "전라남도교육청",
+     "label": "전라남도 광주",
      "from": "suggest"
     },
     {
-     "label": "전라남도교육연수포털",
+     "label": "전라남도 지도",
      "from": "suggest"
     },
     {
@@ -87,7 +87,7 @@
      "from": "suggest"
     },
     {
-     "label": "전라남도 지도",
+     "label": "전라남도교육청",
      "from": "suggest"
     }
    ],
@@ -97,6 +97,13 @@
      "source": "브레이크뉴스",
      "published_at": "2026-12-29T00:58:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5RclBxNURiRXhwektIUWtzbzZqbWVCc09PTXlZRl9mQ3hxcXZvV0NHVDVSU3BRWkN3b0NtOGRySGNRUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "대한전문건설협회 전라남도회, 5년 연속 미래인재 육성 힘 보태",
+     "source": "호남타임즈",
+     "published_at": "2026-12-29T00:05:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wbkY3NjhDQlpYVE9vNllDa0N1SFFmYnRUQXVtQ3RqZ0t4TlJZdXlIRVpfbHN1RVZwenQxQ1FNdGV3V1psTV83LTA3VVJOM3dZTlMxNkl6SHNvM2lsZnN1czJCeFdERXgtekRpUW1B?oc=5",
      "provider": "google_news"
     },
     {
@@ -119,13 +126,6 @@
      "published_at": "2026-12-28T17:22:43+09:00",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NemVmNlpjOHppbWlVUEM5Wkd3dHVldVJHNm5YSm1yZkFmNGdrT0pkdV9OOFY0aGF1TGVSU3NmQVpvaTFNS3Bac1V5SG9GR012NFFJQnh2WEp5WnU0SXhlZFFWSjRJeUE1Znc?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "대한전문건설협회 전라남도회, 5년 연속 미래인재 육성 힘 보태",
-     "source": "노컷뉴스",
-     "published_at": "2026-12-28T16:35:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzSVBuYXRiV2QzUEZDMEpGVUowTnNDUWIxaS1ybDE2T3ZtdW9tWjhRd2tGQlZjLXdJMkNVZjg0SXFvX3N4NXdpM3JFekJ2dWhIaXdSY2c2R2o?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-29T00:10:00+09:00"
@@ -133,8 +133,8 @@
   {
    "rank": 2,
    "keyword": "롯데그룹",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 72,
    "news_count": 25,
@@ -173,15 +173,15 @@
      "from": "suggest"
     },
     {
-     "label": "롯데그룹 채용 홈페이지",
-     "from": "suggest"
-    },
-    {
      "label": "롯데그룹 위기",
      "from": "suggest"
     },
     {
      "label": "롯데그룹 조직도",
+     "from": "suggest"
+    },
+    {
+     "label": "롯데그룹 임원인사 2027",
      "from": "suggest"
     }
    ],
@@ -227,8 +227,8 @@
   {
    "rank": 3,
    "keyword": "삼성",
-   "prev_rank": 2,
-   "rank_change": "▼1",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "2000+",
    "heat_score": 94,
    "news_count": 100,
@@ -251,15 +251,15 @@
      "from": "news"
     },
     {
+     "label": "새해",
+     "from": "news"
+    },
+    {
      "label": "세일",
      "from": "news"
     },
     {
      "label": "페스타",
-     "from": "news"
-    },
-    {
-     "label": "새해",
      "from": "news"
     },
     {
@@ -271,11 +271,11 @@
      "from": "suggest"
     },
     {
-     "label": "삼성 라이온즈",
+     "label": "삼성 갤럭시",
      "from": "suggest"
     },
     {
-     "label": "삼성 갤럭시",
+     "label": "삼성화재",
      "from": "suggest"
     }
    ],
@@ -321,14 +321,14 @@
   {
    "rank": 4,
    "keyword": "옥주현",
-   "prev_rank": 3,
-   "rank_change": "▼1",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 80,
-   "news_count": 31,
-   "news_new_1h": 0,
+   "news_count": 32,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"옥주현 핑클 완전체 컴백 예고…“많이 긴장되고 설레”\" — 재경일보 등 31건이 함께 보도됐어요.",
+   "summary": "\"옥주현·핑클, 22년 만에 컴백…설 연휴 '나우핑클' 방송\" — 재경일보 등 32건이 함께 보도됐어요.",
    "related_naver": [
     "옥주현 경매",
     "옥주현 나무위키",
@@ -375,6 +375,13 @@
    ],
    "articles": [
     {
+     "title": "옥주현·핑클, 22년 만에 컴백…설 연휴 '나우핑클' 방송",
+     "source": "재경일보",
+     "published_at": "2026-12-29T01:51:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5CVUlYWTRYTno5Vk5iYzNqbHE2UGVELThQR2FEeUpZRVFxblYtZVFuSmtDQ2VmV2hxWTFtM1NDLWFRdTRkbFp0V3VzSQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "옥주현 핑클 완전체 컴백 예고…“많이 긴장되고 설레”",
      "source": "재경일보",
      "published_at": "2026-12-29T00:33:00+09:00",
@@ -401,13 +408,6 @@
      "published_at": "2026-12-28T17:10:38+09:00",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGSHBSU1Nnb1dHZE0xaUdGNXI2Y1h1WXBuVzB5VGN3cjFXZ3VOZ2NvX0dfc3ozZ25lNGJ5OWpkSzdxQ2ZNem5GRjNTVjRsUlAwWmxicW9IUUtXVUF0M3BGag?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "핑클, 2월 설특집쇼 ‘나우핑클’ 선보인다",
-     "source": "문화일보",
-     "published_at": "2026-12-28T15:50:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBFZ2g3ZHV5dUJfNGwtNUJsZ2ctcEx6T1lhNng2dm9yMVhiS01aQ1haVlZOYl9QMFZmb3RJWnoyQ3lMczk2MFdxY1J3cjV0dUtG?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-28T23:30:00+09:00"
@@ -415,8 +415,8 @@
   {
    "rank": 5,
    "keyword": "달 착륙",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 66,
    "news_count": 9,
@@ -509,14 +509,14 @@
   {
    "rank": 6,
    "keyword": "카카오",
-   "prev_rank": 5,
-   "rank_change": "▼1",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 73,
-   "news_count": 98,
+   "news_count": 95,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"카카오클라우드, 이용자 개인정보 유출…K-클라우드 해킹 '비상'\" — 매일일보 등 98건이 함께 보도됐어요.",
+   "summary": "\"카카오클라우드, 이용자 개인정보 유출…K-클라우드 해킹 '비상'\" — 매일일보 등 95건이 함께 보도됐어요.",
    "related_naver": [
     "카카오페이지",
     "카카오 ai 퀴즈",
@@ -603,8 +603,8 @@
   {
    "rank": 7,
    "keyword": "화사",
-   "prev_rank": 6,
-   "rank_change": "▼1",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 57,
    "news_count": 24,
@@ -639,6 +639,10 @@
      "from": "news"
     },
     {
+     "label": "화사 good goodbye",
+     "from": "suggest"
+    },
+    {
      "label": "화산귀환",
      "from": "suggest"
     },
@@ -648,10 +652,6 @@
     },
     {
      "label": "화산귀환 소설",
-     "from": "suggest"
-    },
-    {
-     "label": "화산파",
      "from": "suggest"
     }
    ],
@@ -697,8 +697,8 @@
   {
    "rank": 8,
    "keyword": "2028",
-   "prev_rank": 7,
-   "rank_change": "▼1",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 63,
    "news_count": 99,
@@ -791,8 +791,8 @@
   {
    "rank": 9,
    "keyword": "에이티즈",
-   "prev_rank": 8,
-   "rank_change": "▼1",
+   "prev_rank": 9,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 60,
    "news_count": 96,
@@ -885,14 +885,14 @@
   {
    "rank": 10,
    "keyword": "서울 이랜드 fc",
-   "prev_rank": 9,
-   "rank_change": "▼1",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 57,
-   "news_count": 25,
+   "news_count": 24,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"서울 이랜드 FC 김주성 영입…“목표는 오직 승격뿐”\" — 재경일보 등 25건이 함께 보도됐어요.",
+   "summary": "\"서울 이랜드 FC 김주성 영입…“목표는 오직 승격뿐”\" — 재경일보 등 24건이 함께 보도됐어요.",
    "related_naver": [
     "서울 이랜드 FC",
     "서울 이랜드 FC 나무위키",
@@ -917,7 +917,7 @@
      "from": "news"
     },
     {
-     "label": "승격",
+     "label": "목표는",
      "from": "news"
     },
     {
@@ -933,7 +933,7 @@
      "from": "suggest"
     },
     {
-     "label": "서울 이랜드 fc 대 대구 fc 라인업",
+     "label": "서울 이랜드 fc 대 김해 fc 2008 경기",
      "from": "suggest"
     }
    ],
@@ -983,12 +983,12 @@
    "keyword": "카카오",
    "heat_score": 100,
    "peak_heat": 87,
-   "appearances": 7,
+   "appearances": 8,
    "best_rank": 2,
-   "total_heat": 567.0,
-   "news_count": 98,
+   "total_heat": 640.0,
+   "news_count": 95,
    "traffic": "200+",
-   "summary": "\"카카오클라우드, 이용자 개인정보 유출…K-클라우드 해킹 '비상'\" — 매일일보 등 98건이 함께 보도됐어요.",
+   "summary": "\"카카오클라우드, 이용자 개인정보 유출…K-클라우드 해킹 '비상'\" — 매일일보 등 95건이 함께 보도됐어요.",
    "related_naver": [
     "카카오페이지",
     "카카오 ai 퀴즈",
@@ -1000,7 +1000,7 @@
     "재선정"
    ],
    "first_seen": "2026-12-29T00:10:23+09:00",
-   "last_seen": "2026-12-29T01:40:25+09:00",
+   "last_seen": "2026-12-29T01:55:22+09:00",
    "in_realtime": true
   },
   {
@@ -1008,9 +1008,9 @@
    "keyword": "달 착륙",
    "heat_score": 89,
    "peak_heat": 79,
-   "appearances": 7,
+   "appearances": 8,
    "best_rank": 1,
-   "total_heat": 503.0,
+   "total_heat": 569.0,
    "news_count": 9,
    "traffic": "500+",
    "summary": "\"달 착륙 영상은 조작됐을까…AI가 찾아낸 또 하나의 증거\" — 주간경향 등 9건이 함께 보도됐어요.",
@@ -1025,7 +1025,7 @@
     "란웨1호"
    ],
    "first_seen": "2026-12-29T00:10:23+09:00",
-   "last_seen": "2026-12-29T01:40:25+09:00",
+   "last_seen": "2026-12-29T01:55:22+09:00",
    "in_realtime": true
   },
   {
@@ -1033,12 +1033,12 @@
    "keyword": "서울 이랜드 fc",
    "heat_score": 85,
    "peak_heat": 81,
-   "appearances": 7,
+   "appearances": 8,
    "best_rank": 3,
-   "total_heat": 484.0,
-   "news_count": 25,
+   "total_heat": 541.0,
+   "news_count": 24,
    "traffic": "500+",
-   "summary": "\"서울 이랜드 FC 김주성 영입…“목표는 오직 승격뿐”\" — 재경일보 등 25건이 함께 보도됐어요.",
+   "summary": "\"서울 이랜드 FC 김주성 영입…“목표는 오직 승격뿐”\" — 재경일보 등 24건이 함께 보도됐어요.",
    "related_naver": [
     "서울 이랜드 FC",
     "서울 이랜드 FC 나무위키",
@@ -1050,17 +1050,42 @@
     "오피셜"
    ],
    "first_seen": "2026-12-29T00:10:23+09:00",
-   "last_seen": "2026-12-29T01:40:25+09:00",
+   "last_seen": "2026-12-29T01:55:22+09:00",
    "in_realtime": true
   },
   {
    "rank": 4,
-   "keyword": "2028",
-   "heat_score": 78,
-   "peak_heat": 84,
+   "keyword": "옥주현",
+   "heat_score": 80,
+   "peak_heat": 92,
    "appearances": 6,
+   "best_rank": 1,
+   "total_heat": 514.0,
+   "news_count": 32,
+   "traffic": "1000+",
+   "summary": "\"옥주현·핑클, 22년 만에 컴백…설 연휴 '나우핑클' 방송\" — 재경일보 등 32건이 함께 보도됐어요.",
+   "related_naver": [
+    "옥주현 경매",
+    "옥주현 나무위키",
+    "옥주현 뮤지컬"
+   ],
+   "related_topics": [
+    "이효리",
+    "성유리",
+    "이진"
+   ],
+   "first_seen": "2026-12-29T00:40:22+09:00",
+   "last_seen": "2026-12-29T01:55:22+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 5,
+   "keyword": "2028",
+   "heat_score": 79,
+   "peak_heat": 84,
+   "appearances": 7,
    "best_rank": 3,
-   "total_heat": 441.0,
+   "total_heat": 504.0,
    "news_count": 99,
    "traffic": "100+",
    "summary": "\"정부·조선·해운업계 맞손… 2028년 부산 ‘제4차 유엔해양총회’ 성공 개최…\" — 부산경제 등 99건이 함께 보도됐어요.",
@@ -1075,13 +1100,38 @@
     "G20"
    ],
    "first_seen": "2026-12-29T00:25:23+09:00",
-   "last_seen": "2026-12-29T01:40:25+09:00",
+   "last_seen": "2026-12-29T01:55:22+09:00",
    "in_realtime": true
   },
   {
-   "rank": 5,
+   "rank": 6,
+   "keyword": "삼성",
+   "heat_score": 76,
+   "peak_heat": 100,
+   "appearances": 5,
+   "best_rank": 1,
+   "total_heat": 485.0,
+   "news_count": 100,
+   "traffic": "2000+",
+   "summary": "\"[경제 PICK] 삼성전자에 세계 1위 내줄 판…SK하이닉스, 차세대 HBM…\" — 데일리25 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "삼성전자",
+    "삼성 서비스센터",
+    "삼성전자 주가"
+   ],
+   "related_topics": [
+    "삼성전자",
+    "새해",
+    "세일"
+   ],
+   "first_seen": "2026-12-29T00:55:24+09:00",
+   "last_seen": "2026-12-29T01:55:22+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 7,
    "keyword": "소비",
-   "heat_score": 78,
+   "heat_score": 69,
    "peak_heat": 87,
    "appearances": 6,
    "best_rank": 4,
@@ -1096,63 +1146,13 @@
    "in_realtime": false
   },
   {
-   "rank": 6,
-   "keyword": "옥주현",
-   "heat_score": 77,
-   "peak_heat": 92,
-   "appearances": 5,
-   "best_rank": 1,
-   "total_heat": 434.0,
-   "news_count": 31,
-   "traffic": "1000+",
-   "summary": "\"옥주현 핑클 완전체 컴백 예고…“많이 긴장되고 설레”\" — 재경일보 등 31건이 함께 보도됐어요.",
-   "related_naver": [
-    "옥주현 경매",
-    "옥주현 나무위키",
-    "옥주현 뮤지컬"
-   ],
-   "related_topics": [
-    "이효리",
-    "성유리",
-    "이진"
-   ],
-   "first_seen": "2026-12-29T00:40:22+09:00",
-   "last_seen": "2026-12-29T01:40:25+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 7,
-   "keyword": "삼성",
-   "heat_score": 69,
-   "peak_heat": 100,
-   "appearances": 4,
-   "best_rank": 1,
-   "total_heat": 391.0,
-   "news_count": 100,
-   "traffic": "2000+",
-   "summary": "\"[경제 PICK] 삼성전자에 세계 1위 내줄 판…SK하이닉스, 차세대 HBM…\" — 데일리25 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "삼성전자",
-    "삼성 서비스센터",
-    "삼성전자 주가"
-   ],
-   "related_topics": [
-    "삼성전자",
-    "세일",
-    "페스타"
-   ],
-   "first_seen": "2026-12-29T00:55:24+09:00",
-   "last_seen": "2026-12-29T01:40:25+09:00",
-   "in_realtime": true
-  },
-  {
    "rank": 8,
    "keyword": "화사",
-   "heat_score": 66,
+   "heat_score": 68,
    "peak_heat": 72,
-   "appearances": 6,
+   "appearances": 7,
    "best_rank": 4,
-   "total_heat": 375.0,
+   "total_heat": 432.0,
    "news_count": 24,
    "traffic": "100+",
    "summary": "\"가수 화사, 대만 공연서 4억 원 출연료 논란… 대행사 \"합당한 개런티\"\" — 스페셜타임스 등 24건이 함께 보도됐어요.",
@@ -1167,13 +1167,13 @@
     "기업"
    ],
    "first_seen": "2026-12-29T00:25:23+09:00",
-   "last_seen": "2026-12-29T01:40:25+09:00",
+   "last_seen": "2026-12-29T01:55:22+09:00",
    "in_realtime": true
   },
   {
    "rank": 9,
    "keyword": "서울 경전철 서부선",
-   "heat_score": 53,
+   "heat_score": 47,
    "peak_heat": 66,
    "appearances": 5,
    "best_rank": 5,
@@ -1190,7 +1190,7 @@
   {
    "rank": 10,
    "keyword": "다산정약용함",
-   "heat_score": 49,
+   "heat_score": 43,
    "peak_heat": 75,
    "appearances": 4,
    "best_rank": 6,
@@ -1211,5 +1211,5 @@
   "news_count": 25,
   "at": "2026-12-28T23:55:25+09:00"
  },
- "daily_runs": 7
+ "daily_runs": 8
 }
