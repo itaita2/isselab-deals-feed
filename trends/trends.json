@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-28",
- "updated_at": "2026-12-28T18:40:22+09:00",
- "updated_at_unix": 1798450822,
+ "updated_at": "2026-12-28T18:41:10+09:00",
+ "updated_at_unix": 1798450870,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,18 +22,18 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 10,
-   "total": 820,
-   "http": 200
+   "ok": 8,
+   "total": 651,
+   "http": 429
   },
   "bing_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": null
+   "ok": 2,
+   "total": 23,
+   "http": 200
   },
-  "news_provider_last": "google_news",
-  "news_provider": "Google News",
-  "fetched_at": "2026-12-28T18:40:22+09:00"
+  "news_provider_last": "bing_news",
+  "news_provider": "Bing News · Google News",
+  "fetched_at": "2026-12-28T18:41:10+09:00"
  },
  "realtime": [
   {
@@ -136,11 +136,11 @@
    "prev_rank": 2,
    "rank_change": "-",
    "traffic": "20000+",
-   "heat_score": 97,
-   "news_count": 100,
-   "news_new_1h": 10,
-   "news_provider": "Google News",
-   "summary": "\"헌재 \"曺탄핵심판 재판관 회피 없이 현재 구성대로 진행\"\" — 연합뉴스 등 100건이 함께 보도됐어요.",
+   "heat_score": 84,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"'조희대 탄핵반대' 도보투쟁 이어가는 장동혁 [노컷네컷]\" — 노컷뉴스 on MSN 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "조희대 탄핵",
     "조희대 탄핵 이유",
@@ -157,23 +157,19 @@
      "from": "news"
     },
     {
-     "label": "김민석",
+     "label": "규탄",
      "from": "news"
     },
     {
-     "label": "국회",
+     "label": "대법원장",
      "from": "news"
     },
     {
-     "label": "탄핵심판",
+     "label": "탄핵소추",
      "from": "news"
     },
     {
      "label": "탄핵소추 뜻",
-     "from": "suggest"
-    },
-    {
-     "label": "탄핵소추",
      "from": "suggest"
     },
     {
@@ -183,43 +179,47 @@
     {
      "label": "탄핵 뜻",
      "from": "suggest"
+    },
+    {
+     "label": "탄핵소추안",
+     "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "헌재 \"曺탄핵심판 재판관 회피 없이 현재 구성대로 진행\"",
+     "title": "'조희대 탄핵반대' 도보투쟁 이어가는 장동혁 [노컷네컷]",
+     "source": "노컷뉴스 on MSN",
+     "published_at": "2026-12-28T10:40:44+09:00",
+     "url": "https://www.msn.com/ko-kr/news/other/%EC%A1%B0%ED%9D%AC%EB%8C%80-%ED%83%84%ED%95%B5%EB%B0%98%EB%8C%80-%EB%8F%84%EB%B3%B4%ED%88%AC%EC%9F%81-%EC%9D%B4%EC%96%B4%EA%B0%80%EB%8A%94-%EC%9E%A5%EB%8F%99%ED%98%81-%EB%85%B8%EC%BB%B7%EB%84%A4%EC%BB%B7/ar-AA2kqZub",
+     "provider": "bing_news"
+    },
+    {
+     "title": "국회 탄핵소추단 \"대법관 6명 증인 출석해야\"",
+     "source": "아이뉴스24",
+     "published_at": "2026-12-28T10:38:00+09:00",
+     "url": "https://www.inews24.com/view/zp/9992335",
+     "provider": "bing_news"
+    },
+    {
+     "title": "김민석 \"曺탄핵, 대표거취 연결 사안 아냐…철회주장, 당론위배\"",
      "source": "연합뉴스",
-     "published_at": "2026-12-28T18:28:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LcThva19mNWRUd3JvM19tLUNlalpuNC11WUt0QlgxN3NRS2JraDF5LVZYbU9LN1VCcUx0YUZpb0NQQWJvNjd5cVUyRGt3Z193T2d6STZqM25tRTjSAWBBVV95cUxNX25ESWUtS3BMemdjbEtXVlc3ZV9QOWliNzFjMXpUWXFubXR3ZTB0MjYyZlp1c1YzTnZYekNuZGFuS09hZHZOaGtZRlFzNjJEOE56ekowVDl2OU4wUWQ1TjA?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-28T10:14:00+09:00",
+     "url": "https://www.yna.co.kr/view/AKR20261228025600001",
+     "provider": "bing_news"
     },
     {
-     "title": "[속보]헌재 \"조희대 탄핵심판, 현 재판부 그대로”…‘회피’ 거부",
-     "source": "JTBC",
-     "published_at": "2026-12-28T18:23:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBIWjRwRkdmNlhjNTVKSVpQOXNUTjFKeGhNMGZXakR4MTB1WDlveGttMjljQlZaSHE5U25nSzdxaEkwc2xmQlRBd1JtR3BtOXZUQjJKTA?oc=5",
-     "provider": "google_news"
+     "title": "박지원, ‘조희대 탄핵’ 반발에 “소나기 맞을 수밖에, 피하려고 뛰다 앞의 비까지 맞아”",
+     "source": "주간경향",
+     "published_at": "2026-12-28T10:13:00+09:00",
+     "url": "https://weekly.khan.co.kr/article/202612280913001",
+     "provider": "bing_news"
     },
     {
-     "title": "[속보] 헌재 “조희대 탄핵심판, 재판부 구성 그대로 진행”",
-     "source": "KBS 뉴스",
-     "published_at": "2026-12-28T18:15:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ldUFDY1ljMlJCMXk3NF80UDJZUnd6WlhjNWdhd1ZyVUZEeXlDNWdUUDlkNGZNV0otNnRFbFBEZmlNMlJOb2VMQXZ4UXNyektRSmRPcEdqT0QzakoyLUhvaFdKZDllZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "세종대 99.6% '탄핵규탄' 결의 가결…27개 대학으로 늘어(종합)",
-     "source": "연합뉴스",
-     "published_at": "2026-12-28T18:13:24+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzcnphdEtQSEl1U3ladnlPdmFpbURXTnV3NVczbkVxSjJiVE9RQzQyNVZtNWliV2NuT0RrME9MaFJRRXc1RGRTMGNmRElMX3B6Z2FRM1pJOHI4SGPSAWBBVV95cUxOVGhrdTlQX25yY2pJMTg0R3l2QzFBZVFna3VXNks5OG9iREMzZ1RZQXBzaDdyOGJhZWlabE9FY1paa29ZM3k5TTluNTctNFdaTEIzZUF6eTFPLTBuNU5ucVI?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[속보] 헌재 \"현재 재판부 구성 그대로 曺 탄핵심판 절차 진행키로\"",
-     "source": "연합뉴스",
-     "published_at": "2026-12-28T18:12:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zaDJDdTFPbXhtQmQ2YUt6R3BEODV0V2tiMUsxSlFUUFhvMjFkQUFoN1BnUEZlWDBUSmF4LU90Vl83VzBuNlNMcVo3OTZkeGFpRHdGb1ExWDlReVnSAWBBVV95cUxPekZzVWEtekx4THFlZnI4UkN5Y1ZsdWZVeWV4d1RIN0RDdlo3ZGF0WWxKZFJUbWV2T0dFc0tqMlc4V0pEZ28zT2Q2TklrUEN2ZjdwUmdiUDYxRGtmWjZ4eWw?oc=5",
-     "provider": "google_news"
+     "title": "헌재, '조희대 탄핵' 재판관회의...내일 첫 변론준비기일",
+     "source": "YTN",
+     "published_at": "2026-12-28T09:54:00+09:00",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612281754543910",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-28T17:00:00+09:00"
@@ -232,7 +232,7 @@
    "traffic": "1000+",
    "heat_score": 82,
    "news_count": 95,
-   "news_new_1h": 3,
+   "news_new_1h": 2,
    "news_provider": "Google News",
    "summary": "\"동탄 집값, 개포 턱밑까지 추격… 국평에 2억 얹으면 강남 입성\" — 파이낸셜뉴스 등 95건이 함께 보도됐어요.",
    "related_naver": [
@@ -263,19 +263,19 @@
      "from": "news"
     },
     {
+     "label": "강남구 보건소",
+     "from": "suggest"
+    },
+    {
      "label": "강남구청",
      "from": "suggest"
     },
     {
-     "label": "강남구청인강",
+     "label": "강남구 도시 관리 공단",
      "from": "suggest"
     },
     {
-     "label": "강남구청역",
-     "from": "suggest"
-    },
-    {
-     "label": "강남구청인터넷수능방송",
+     "label": "강남구 날씨",
      "from": "suggest"
     }
    ],
@@ -325,10 +325,10 @@
    "rank_change": "-",
    "traffic": "100+",
    "heat_score": 65,
-   "news_count": 49,
+   "news_count": 51,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"한국철강협회, 대학생 홍보단 '철크크' 1기 출범... 트리니티항공, 승무원…\" — 시장경제신문 등 49건이 함께 보도됐어요.",
+   "summary": "\"한국철강협회, 대학생 홍보단 '철크크' 1기 출범... 트리니티항공, 승무원…\" — 시장경제신문 등 51건이 함께 보도됐어요.",
    "related_naver": [
     "파라타항공 국적",
     "파라타항공 후기",
@@ -345,15 +345,15 @@
      "from": "news"
     },
     {
-     "label": "상하이",
-     "from": "news"
-    },
-    {
      "label": "운항",
      "from": "news"
     },
     {
-     "label": "취항",
+     "label": "상하이",
+     "from": "news"
+    },
+    {
+     "label": "신뢰성",
      "from": "news"
     },
     {
@@ -447,7 +447,7 @@
      "from": "news"
     },
     {
-     "label": "교복",
+     "label": "대법원장",
      "from": "news"
     },
     {
@@ -839,7 +839,7 @@
      "from": "suggest"
     },
     {
-     "label": "sk그룹 지배구조",
+     "label": "sk그룹 회장",
      "from": "suggest"
     }
    ],
@@ -888,11 +888,11 @@
    "prev_rank": 10,
    "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 56,
-   "news_count": 71,
+   "heat_score": 44,
+   "news_count": 11,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"임영웅 대기록 세웠다, 아이돌차트 300주 연속 1위\" — 마이데일리 등 71건이 함께 보도됐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"'고막 남친' 성시경 \"내가 '대상 후보'? 가당치도 않다\"..올해의 예능인상…\" — 스포탈코리아 등 11건이 함께 보도됐어요.",
    "related_naver": [
     "더 시즌즈-성시경의 고막남친"
    ],
@@ -902,15 +902,15 @@
      "from": "news"
     },
     {
-     "label": "KBS",
+     "label": "더시즌즈",
      "from": "news"
     },
     {
-     "label": "크리스마스",
+     "label": "하정우",
      "from": "news"
     },
     {
-     "label": "스트레이",
+     "label": "결혼식",
      "from": "news"
     },
     {
@@ -932,39 +932,39 @@
    ],
    "articles": [
     {
-     "title": "임영웅 대기록 세웠다, 아이돌차트 300주 연속 1위",
-     "source": "마이데일리",
-     "published_at": "2026-12-28T16:27:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0WUxUT2lwaktRWFNVdHIyd3hSMjBkamhJdHkzVXlvZTQ4bnNmd2RrNUl6azc4cVFjTEtaMEFadzdoR3Bzdl9DOVZqXzdUTEk1NDNSN3RnRG16SFdWdnpxXw?oc=5",
-     "provider": "google_news"
+     "title": "'고막 남친' 성시경 \"내가 '대상 후보'? 가당치도 않다\"..올해의 예능인상 [2026 KBS 연예대상]",
+     "source": "스포탈코리아",
+     "published_at": "2026-12-27T01:16:00+09:00",
+     "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553816075",
+     "provider": "bing_news"
     },
     {
-     "title": "‘데뷔 10주년’ 임영웅, 빌보드코리아 차트인→’킬링보이스’도 나흘만에 200만뷰 ‘대박’",
-     "source": "MHN스포츠",
-     "published_at": "2026-12-28T15:52:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xcVVaSEVERWdjNi1aS24yYW9CM3c5Rk9PRUhHOGVETTR6NGppQ2huTnd1dXdHRlVmQ09icWc4aE9RdEh6TjNUTDh5Z2h2T1J2R3B4X1JfcUNxVHVzbFNjeFI5UQ?oc=5",
-     "provider": "google_news"
+     "title": "성시경 임영웅 신년 듀엣, 1월 1일 특집서 공개…고막남친 방송·대표곡 무대 관심",
+     "source": "베리타스",
+     "published_at": "2026-12-26T18:43:00+09:00",
+     "url": "https://veritas.kr/news/39628",
+     "provider": "bing_news"
     },
     {
-     "title": "[가로] 김종국 -White Love + Love Is... + Twist King (Feat. 쇼리) [더 시즌즈-성시경의 고막남친] | KBS 260508 방송 超特急",
-     "source": "Fathom Journal",
-     "published_at": "2026-12-27T18:44:29+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGXzQ4U19La2VUeU11OTk0eDNaamNrZnJ2cWRJaFJqS2pQUUFtaVh0d3U0bkM3cEg3dm9JcW51RzVDb054MjFwS2R1MVpQTWFRc1hFX0lFUm1nR0Z0?oc=5",
-     "provider": "google_news"
+     "title": "‘더 시즌즈-성시경의 고막남친’ 외로움 특집으로 크리스마스 밤 따뜻하게",
+     "source": "지피코리아",
+     "published_at": "2026-12-26T17:15:00+09:00",
+     "url": "https://www.gpkorea.com/news/articleView.html?idxno=149998",
+     "provider": "bing_news"
     },
     {
-     "title": "이영지, ‘눈밑지’ 수술하더니…몰라보게 또렷해진 눈매",
-     "source": "일간스포츠",
-     "published_at": "2026-12-27T09:07:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JYXNUTkRSZXdNd2lHZVRuaU1pN1dZTFNORzNMT3ZzSDdKaV91SF9WOGhWc01JNGNBVDRnTlNKaE1fcE1ZdFZiaWttQ1ZQcUxpWUV1QlZmbWNteTQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "신승훈 크리스마스 출연…“솔로보단 독거가 어울려”",
+     "title": "성시경의 고막남친, 새해 임영웅과 듀엣 무대 예고",
      "source": "재경일보",
-     "published_at": "2026-12-27T00:49:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10cmI1RE93Slk5azNtLWRsc0lBaVM5ZXRuVzZwOW1FdGFjOFFmQTVJbm9NOHdLdm5hbmxHM0JsekdiUWtmekNVV2hOaw?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-26T13:14:00+09:00",
+     "url": "https://news.jkn.co.kr/post/1197879",
+     "provider": "bing_news"
+    },
+    {
+     "title": "신승훈, 60세 맞아? 주름 한 점 없는 '꽃중년'....감미로운 목소리는 여전('고막남친')",
+     "source": "SPOTV NEWS",
+     "published_at": "2026-12-26T10:17:00+09:00",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026909",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-28T16:20:00+09:00"
@@ -1007,6 +1007,31 @@
   },
   {
    "rank": 3,
+   "keyword": "sk그룹",
+   "heat_score": 87,
+   "peak_heat": 89,
+   "appearances": 7,
+   "best_rank": 1,
+   "total_heat": 512.0,
+   "news_count": 86,
+   "traffic": "1000+",
+   "summary": "\"SK그룹 최태원 회장 “AI 컴퍼니로 재정의”\" — 재경일보 등 86건이 함께 보도됐어요.",
+   "related_naver": [
+    "sk 그룹 계열사",
+    "sk그룹 회장",
+    "sk그룹 채용"
+   ],
+   "related_topics": [
+    "최태원",
+    "성금",
+    "이웃사랑"
+   ],
+   "first_seen": "2026-12-28T17:25:24+09:00",
+   "last_seen": "2026-12-28T18:41:10+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 4,
    "keyword": "로봇",
    "heat_score": 86,
    "peak_heat": 94,
@@ -1023,7 +1048,32 @@
    "in_realtime": false
   },
   {
-   "rank": 4,
+   "rank": 5,
+   "keyword": "방탄소년단",
+   "heat_score": 80,
+   "peak_heat": 91,
+   "appearances": 6,
+   "best_rank": 1,
+   "total_heat": 467.0,
+   "news_count": 81,
+   "traffic": "2000+",
+   "summary": "\"“잘 살고 있겠지”…BTS도 제친 ‘올해 부산 최대 화제’는 ‘이것’\" — 농민신문 등 81건이 함께 보도됐어요.",
+   "related_naver": [
+    "방탄소년단 진",
+    "방탄소년단 나무위키",
+    "방탄소년단 뷔"
+   ],
+   "related_topics": [
+    "BTS",
+    "배상",
+    "예약"
+   ],
+   "first_seen": "2026-12-28T17:40:22+09:00",
+   "last_seen": "2026-12-28T18:41:10+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 6,
    "keyword": "관광객",
    "heat_score": 78,
    "peak_heat": 81,
@@ -1040,32 +1090,32 @@
    "in_realtime": false
   },
   {
-   "rank": 5,
-   "keyword": "sk그룹",
-   "heat_score": 77,
-   "peak_heat": 89,
+   "rank": 7,
+   "keyword": "이해욱",
+   "heat_score": 78,
+   "peak_heat": 92,
    "appearances": 6,
-   "best_rank": 1,
-   "total_heat": 449.0,
-   "news_count": 86,
+   "best_rank": 2,
+   "total_heat": 455.0,
+   "news_count": 96,
    "traffic": "1000+",
-   "summary": "\"SK그룹 최태원 회장 “AI 컴퍼니로 재정의”\" — 재경일보 등 86건이 함께 보도됐어요.",
+   "summary": "\"DL이앤씨 노조, '심야 소집' 이해욱 회장 경찰 고발\" — 더팩트 등 96건이 함께 보도됐어요.",
    "related_naver": [
-    "sk 그룹 계열사",
-    "sk그룹 회장",
-    "sk그룹 채용"
+    "이해욱회장",
+    "이해욱 김선혜",
+    "dl그룹 이해욱"
    ],
    "related_topics": [
-    "최태원",
-    "성금",
-    "이웃사랑"
+    "회장",
+    "사과",
+    "노조"
    ],
-   "first_seen": "2026-12-28T17:25:24+09:00",
-   "last_seen": "2026-12-28T18:40:22+09:00",
+   "first_seen": "2026-12-28T17:40:22+09:00",
+   "last_seen": "2026-12-28T18:41:10+09:00",
    "in_realtime": true
   },
   {
-   "rank": 6,
+   "rank": 8,
    "keyword": "이기인",
    "heat_score": 76,
    "peak_heat": 86,
@@ -1082,7 +1132,7 @@
    "in_realtime": false
   },
   {
-   "rank": 7,
+   "rank": 9,
    "keyword": "이지현",
    "heat_score": 75,
    "peak_heat": 83,
@@ -1099,7 +1149,7 @@
    "in_realtime": false
   },
   {
-   "rank": 8,
+   "rank": 10,
    "keyword": "김민재",
    "heat_score": 74,
    "peak_heat": 99,
@@ -1113,40 +1163,6 @@
    "related_topics": [],
    "first_seen": "2026-12-28T11:40:25+09:00",
    "last_seen": "2026-12-28T12:40:26+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 9,
-   "keyword": "권상우",
-   "heat_score": 73,
-   "peak_heat": 91,
-   "appearances": 6,
-   "best_rank": 1,
-   "total_heat": 427.0,
-   "news_count": 22,
-   "traffic": "1000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-28T09:10:22+09:00",
-   "last_seen": "2026-12-28T10:25:23+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 10,
-   "keyword": "머니투데이",
-   "heat_score": 71,
-   "peak_heat": 91,
-   "appearances": 5,
-   "best_rank": 1,
-   "total_heat": 416.0,
-   "news_count": 100,
-   "traffic": "500+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-28T08:25:23+09:00",
-   "last_seen": "2026-12-28T09:25:24+09:00",
    "in_realtime": false
   }
  ],
