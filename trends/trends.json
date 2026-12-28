@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-28",
- "updated_at": "2026-12-28T19:40:22+09:00",
- "updated_at_unix": 1798454422,
+ "updated_at": "2026-12-28T19:55:24+09:00",
+ "updated_at_unix": 1798455324,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 8,
+   "ok": 7,
    "total": 10
   },
   "google_suggest": {
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 739,
+   "total": 686,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,28 +33,109 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-28T19:40:22+09:00"
+  "fetched_at": "2026-12-28T19:55:24+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "여운국",
+   "keyword": "원주 db 대 수원 kt",
    "prev_rank": null,
    "rank_change": "NEW",
    "traffic": "500+",
-   "heat_score": 83,
-   "news_count": 74,
-   "news_new_1h": 6,
+   "heat_score": 78,
+   "news_count": 32,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"첫 공소청 수장 후보 4명 압축…현직 검사 2명·판사 출신 2명\" — 더팩트 등 74건이 함께 보도됐어요.",
+   "summary": "\"[핌in원주] DB전 6연패 끊어야 하는 KT 문경은 감독 \"1쿼터 수비전으로…\" — 뉴스핌 등 32건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "정관장",
+     "from": "news"
+    },
+    {
+     "label": "3연패",
+     "from": "news"
+    },
+    {
+     "label": "DB에",
+     "from": "news"
+    },
+    {
+     "label": "탈출",
+     "from": "news"
+    },
+    {
+     "label": "원주 db 대 수원 kt 소닉붐 순위",
+     "from": "suggest"
+    },
+    {
+     "label": "원주 db 대 수원 kt 소닉붐 통계",
+     "from": "suggest"
+    },
+    {
+     "label": "원주 db 대 수원 kt 소닉붐 방송 채널",
+     "from": "suggest"
+    },
+    {
+     "label": "원주 db 대 수원 kt 소닉붐 경기",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "[핌in원주] DB전 6연패 끊어야 하는 KT 문경은 감독 \"1쿼터 수비전으로 간다\"",
+     "source": "뉴스핌",
+     "published_at": "2026-12-28T18:59:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lSGN6UXp1akVRaTdDZTliLVRZVnUyY0xpa3BodGtQZmduNDQxeGp1STN0YW5jUGR2bkdhbFplV01mVFByMDBaT1A3UXR3c2ZlSlk5Y3dvV0w2TElj?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[핌in원주] KT전 7연승과 함께 연패 탈출할까. DB 이규섭 감독 \"엘런슨 골밑 활약 중요\"",
+     "source": "뉴스핌",
+     "published_at": "2026-12-28T18:50:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tZHdLN0Y2VUpSSmFabGJLaXlkQTl6ckdCM3RKTkNzN3dSdE9MQ2NldGNHVTRNYm94bEVOV1N6Y1Q1WWJleVV1M0J1LTVtSkx0bnhSeC1LSk5CV2FK?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "3연패 끊어낸 문경은 감독 \"1쿼터 20점 밑으로 막는다\"",
+     "source": "루키",
+     "published_at": "2026-12-28T18:49:54+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93b1VlV01KcXBFTDR2ei12Qll2YTU2N3RmSkg5UTBpVi1JQU9oUG1uRjlJMllVVEtMZ183S240ck9NUFdXSjRWT0JYalNBOW9taGJrcDZMazdfYkY2enV3Z2ZTcHRUeTg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[프로농구 주간전망] 1위 정관장, 31일 2위 삼성과 맞대결...소노는 KT 잡고 4연승 도전",
+     "source": "중부일보",
+     "published_at": "2026-12-28T11:14:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52WTItYTgtOU1PVklzVjhFWGZFM1gtbG5WaldFS0FabkYwNnBxdFhidzFGQzFwNFYtMXBPUVR4dlNOZjdoNnBNRFJLTjFMWjZHNF83TXp2RFFibi1OUHdVcHVrYUFJNHgxLTF0NDliZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘4쿼터 악몽’ KT, DB전 6연패 끊을까⋯DB는 3연패 탈출 도전",
+     "source": "서플 뉴스",
+     "published_at": "2026-12-28T10:00:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mWmdJVHJPVmoxcEhXQ1F6dzQwWmlVTHVaNWJPNk5DRVdkYko3a3RCczBvMWh6NnhyQ3JGelRBTElEZWg5N0w4ZGROZTVqM0lycTFnWmZCb3VIaDgw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-28T18:50:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "여운국",
+   "prev_rank": 1,
+   "rank_change": "▼1",
+   "traffic": "1000+",
+   "heat_score": 83,
+   "news_count": 75,
+   "news_new_1h": 5,
+   "news_provider": "Google News",
+   "summary": "\"검찰총장 후보에 여운국·박철우·성창익·이정현 추천\" — 재경일보 등 75건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
      "label": "검찰총장",
-     "from": "news"
-    },
-    {
-     "label": "이정현",
      "from": "news"
     },
     {
@@ -63,6 +144,10 @@
     },
     {
      "label": "성창익",
+     "from": "news"
+    },
+    {
+     "label": "이정현",
      "from": "news"
     },
     {
@@ -75,6 +160,20 @@
     }
    ],
    "articles": [
+    {
+     "title": "검찰총장 후보에 여운국·박철우·성창익·이정현 추천",
+     "source": "재경일보",
+     "published_at": "2026-12-28T19:49:09+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9YZGVjeTRqdVJLcHlpMGxqcWxkS1lWU0dMclRwVnI4d0EyZVFZOEM5SXhxOFFMSndfdERZWWN5bEVRRzRKV0o1Vnoyaw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "李 정부 첫 검찰총장 후보에 여운국·성창익·이정현·박철우",
+     "source": "법률신문",
+     "published_at": "2026-12-28T19:28:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzZkpmSzdrZzZlTUZtVnBNcFhMSTM2ZlpOaDZHZFhtX2w1VnJCMUR0M3AzYllEUEFEVmJkLU5mUGhJbEhwXzRYQ1k3Mm9oMjVlcFZpQW90VTRLdkZnRmtSdVlOS2JINXNNZjEteTl30gFyQVVfeXFMTVBYX3VBa3I4MVdQc3JyRzlaVzBHOG1YTHdxdWNWVmhBNzBMendmc0g5WVFmYk1adDZhaEFTaG1Jb0N1ckJVcGxQSk5saExfamdLdzBDdTRuR2lBN01fY0N2VUdwVlh0S1hTQkR3Q2RBYWFn?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "첫 공소청 수장 후보 4명 압축…현직 검사 2명·판사 출신 2명",
      "source": "더팩트",
@@ -95,33 +194,19 @@
      "published_at": "2026-12-28T18:58:57+09:00",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mZFpXU1BvNUFiOF81RmlrMThtME5iXzJrMVJ3bHlPWmZlcU1xZTBiMEpvUmgyZkg0TS1qNWpsaE0xZzVldVcxWldCb3dvUkhQNDJWX0R1TmZiR1Q0ZmJaUzFNdmY2X2VL?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "이정현·박철우·성창익·여운국, 李정부 첫 검찰총장 각축…\"非검사 금기 아냐\"(종합)",
-     "source": "뉴스1",
-     "published_at": "2026-12-28T18:47:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wYzR5bzkwWmRjaURPeV9vaEdNRkxULXNxS0FpMFVjYzBaN0szQWd0Sy1YQ1loRDgtNUw2T2RPMmJDQl84V2UtVzFYWHlERmNPNTVtUDgwT290c253QmlqTVFzdU4?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이재명 정부 첫 검찰총장 후보 4명 압축...박철우·성창익·여운국·이정현",
-     "source": "YTN",
-     "published_at": "2026-12-28T18:46:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlX0VFZlFtdUZGMFhTa0RfN2h1OGg0a1lYVFVGbkxLUTRucXMzcmhpMTJ5MXBfeUctdkhGVnBBYmNSQ0VoaGQyS2RfdHFmbzhITlZCaUNzWUV0SDdSaHc?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-28T18:30:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "편의점",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "500+",
+   "prev_rank": 2,
+   "rank_change": "▼1",
+   "traffic": "1000+",
    "heat_score": 82,
    "news_count": 94,
-   "news_new_1h": 2,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"[기획] 직원 3명·재고 ‘0원’ 벤더가 5년간 170억 납품…GS25 ‘통행…\" — 알티케이뉴스 등 94건이 함께 보도됐어요.",
    "related_naver": [
@@ -208,11 +293,11 @@
    "pub_at": "2026-12-28T18:30:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "준장",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "200+",
+   "prev_rank": 3,
+   "rank_change": "▼1",
+   "traffic": "500+",
    "heat_score": 60,
    "news_count": 8,
    "news_new_1h": 0,
@@ -302,16 +387,16 @@
    "pub_at": "2026-12-28T18:30:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "노종면",
-   "prev_rank": 1,
-   "rank_change": "▼3",
+   "prev_rank": 4,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 62,
-   "news_count": 28,
-   "news_new_1h": 1,
+   "heat_score": 59,
+   "news_count": 31,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"노종면 대법관 증인신청 강조…'헌재서 진실 규명'\" — 재경일보 등 28건이 함께 보도됐어요.",
+   "summary": "\"노종면 '조희대 측 증인 규명 두려워해'…증인신청 반박\" — 재경일보 등 31건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -323,11 +408,11 @@
      "from": "news"
     },
     {
-     "label": "묶자는",
+     "label": "판사",
      "from": "news"
     },
     {
-     "label": "판사",
+     "label": "묶자는",
      "from": "news"
     },
     {
@@ -343,11 +428,18 @@
      "from": "suggest"
     },
     {
-     "label": "노종면 국회의원",
+     "label": "노종면 민주당",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "노종면 '조희대 측 증인 규명 두려워해'…증인신청 반박",
+     "source": "재경일보",
+     "published_at": "2026-12-28T19:51:35+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQN2dLV2xXS3JlUG5mYU9BN19rTXhmd1hOejg3eXhnODNqM1pJSHR5ZHRyQTlqeHl1T1hqZFB4Z0p5T0l2ekl0VGtTNA?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "노종면 대법관 증인신청 강조…'헌재서 진실 규명'",
      "source": "재경일보",
@@ -375,28 +467,21 @@
      "published_at": "2026-12-28T16:53:52+09:00",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpSFVUcURFUEVLOWtsSUtodGtpMWtTU3labmtKU21tVDNoMHZvNi0wMElwck1kVzFJTlpKaWlqMnV2eFM5a3FtejN1by02SG1qaC05MHBRbHJiTkp3ZE9BUw?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "與 노종면 \"李 파기환송 당시 고법 판사 탄핵 주장도\"",
-     "source": "아이뉴스24",
-     "published_at": "2026-12-28T16:52:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9adzA0cnh6NW93d01EV3pJWmFHWW1vaWd2WXo2Z2RRM2hHYzVRRkk4RTM4NFA0LTAwM01jRGhremVoY09qOW1xNkpkYw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-28T18:10:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "장동혁",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "1000+",
-   "heat_score": 76,
+   "prev_rank": 5,
+   "rank_change": "▼1",
+   "traffic": "500+",
+   "heat_score": 70,
    "news_count": 100,
-   "news_new_1h": 2,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"190㎞ 도보행진 마친 장동혁 “헌재, 권력 눈치 보지 말아야”\" — 국제신문 등 100건이 함께 보도됐어요.",
+   "summary": "\"4박5일 도보행진 끝 돌아온 장동혁…김무성의 ‘직격탄’\" — JTBC 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "장동혁프로필",
     "장동혁 한동훈",
@@ -442,6 +527,13 @@
    ],
    "articles": [
     {
+     "title": "4박5일 도보행진 끝 돌아온 장동혁…김무성의 ‘직격탄’",
+     "source": "JTBC",
+     "published_at": "2026-12-28T19:27:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9acFdkcmRtb2ZrT0R1cmM1SWVsWjZDc05JZE5hcUlHWk91c3ZfUjBjOGtmci04Q1JwVFFaYXBSTklrZHdHOW42aEhURVFZWnRTWFdzVw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "190㎞ 도보행진 마친 장동혁 “헌재, 권력 눈치 보지 말아야”",
      "source": "국제신문",
      "published_at": "2026-12-28T19:22:00+09:00",
@@ -468,28 +560,21 @@
      "published_at": "2026-12-28T18:29:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pUlFXUTJuLVZEODlMMEZyck54SUNrMkFTelpHckJEMFNGMGR2OG43ZXFXODJLMjlIcElOSzJfTkFZaHVGZmhDY3UtRTd1ZGozYk1OT0hGMWZ0WUp1S05fVFFmUE9VTHVnZGFvUnM0N0ZMLXhoVEl30gF0QVVfeXFMT2ZudHNtRlVoSTlOY05SdVAzV0NDYXRONHZfTzl3V1lyU3RoYkVEMGRHR1FZb2JWaklOZXpOYkJRdlhqNTVtY3lfYUFHQ1ZOQzZwaGU3X0huV1EzNzA0eXJka1U3VlZfY0h2M1p6blI5TXJqb3Y?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "'영하 10도' 5일 동안 걸은 장동혁... 도보투쟁으로 주목은 받았지만 당내 결속은 '아직'",
-     "source": "한국일보",
-     "published_at": "2026-12-28T18:15:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tb3lFNElpMV8wZTMwai1KTS1QUjgyakVPSFJmY1JIT1h0VG9PMlNJdllFakVNZGdsZm1oTWd2U2pBZFQ0ei1GYXFHSUk5c1k1bG83aG1mWEFQeFpqQ0NWSWFaNzJOMEw0LXZJazNn0gFzQVVfeXFMTmFTWk1GenVBa2w0VkRQQnVPNzJwM2ZycjVJX210a2c4UzlwWmZaZUY4S2Z5RDFNdHdWc0xZUUlRTlJJV090WnY1ZVgxUUx1V1R6S3JDNHFYbm5NN2dIdDZRT05Pa0Q5dDQxNEhaZGdMdlo1QQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-28T17:40:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "이스라엘",
-   "prev_rank": 2,
-   "rank_change": "▼4",
+   "prev_rank": 6,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 66,
-   "news_count": 99,
-   "news_new_1h": 2,
+   "heat_score": 63,
+   "news_count": 98,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"주한 이스라엘 대사, 추경호 대구시장 예방\" — 유엔저널 등 99건이 함께 보도됐어요.",
+   "summary": "\"주한 이스라엘 대사, 추경호 대구시장 예방\" — 유엔저널 등 98건이 함께 보도됐어요.",
    "related_naver": [
     "이스라엘 총리",
     "이스라엘 전쟁",
@@ -574,16 +659,16 @@
    "pub_at": "2026-12-28T17:10:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "강남구",
-   "prev_rank": 3,
-   "rank_change": "▼4",
+   "prev_rank": 7,
+   "rank_change": "▼1",
    "traffic": "2000+",
-   "heat_score": 72,
-   "news_count": 95,
-   "news_new_1h": 1,
+   "heat_score": 69,
+   "news_count": 96,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"집품 ‘2026 부동산 연말 결산’…서울 조회수 1위 강남구, 단점 1위 ‘주…\" — beSUCCESS 등 95건이 함께 보도됐어요.",
+   "summary": "\"집품 ‘2026 부동산 연말 결산’…서울 조회수 1위 강남구, 단점 1위 ‘주…\" — beSUCCESS 등 96건이 함께 보도됐어요.",
    "related_naver": [
     "강남구청",
     "강남구 날씨",
@@ -668,16 +753,16 @@
    "pub_at": "2026-12-28T17:00:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "탄핵",
-   "prev_rank": 4,
-   "rank_change": "▼4",
+   "prev_rank": 8,
+   "rank_change": "▼1",
    "traffic": "20000+",
-   "heat_score": 79,
+   "heat_score": 76,
    "news_count": 100,
-   "news_new_1h": 11,
+   "news_new_1h": 14,
    "news_provider": "Google News",
-   "summary": "\"강원 대학가도 '조희대 탄핵 규탄' 동참…학생총회 소집\" — 연합뉴스 등 100건이 함께 보도됐어요.",
+   "summary": "\"정면돌파 택한 김민석…탄핵 철회론에 징계도 시사\" — 연합뉴스TV 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "조희대 탄핵",
     "조희대 탄핵 이유",
@@ -702,7 +787,7 @@
      "from": "news"
     },
     {
-     "label": "김민석",
+     "label": "대법원장",
      "from": "news"
     },
     {
@@ -724,6 +809,13 @@
    ],
    "articles": [
     {
+     "title": "정면돌파 택한 김민석…탄핵 철회론에 징계도 시사",
+     "source": "연합뉴스TV",
+     "published_at": "2026-12-28T19:39:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXWGdkWGF3ZjZMYWkxLUwyQkRWMXlXb18xeExhckppVGZNWTBjdWF5ZjFoZ0Y5bThBVGE3ay1UVlVMMF91d1pBR2ZUWkZUakxQWWxaRDBmcnhJNXRaYm5kRVNLWU92bWs?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "강원 대학가도 '조희대 탄핵 규탄' 동참…학생총회 소집",
      "source": "연합뉴스",
      "published_at": "2026-12-28T19:22:38+09:00",
@@ -738,40 +830,33 @@
      "provider": "google_news"
     },
     {
-     "title": "강원 대학가 ‘대법원장 탄핵’ 학생총회 소집",
-     "source": "강원일보",
-     "published_at": "2026-12-28T19:09:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VbHJGT1YxLXgtNTJEdHJGTlBCQ2FYdDVNLWtabG1aa3E2ZzJSdG9IeHgwRVV2YXNSQVQzTFlBRlRqczRfYk5WWTZfVElpbkppaEtrZ1dhZFhfQ28?oc=5",
+     "title": "김민석 \"탄핵 여론 바뀔 것\"…취소 주장엔 징계 시사",
+     "source": "JTBC",
+     "published_at": "2026-12-28T19:19:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9URUVGQUFCdXFYVDBwQ3Y5RjFWcjlwa2gtQkhZT3lPdk8zUWd4QUNyeWxLLWs2bWtjZkZjaXdLbGRic3hOVFdaRThpbHZyOGxJVWctYw?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "[속보] 영남대 학생총회서 '조희대 탄핵소추 규탄안' 가결",
-     "source": "한국경제",
-     "published_at": "2026-12-28T19:02:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TSUVwSWF6bExWY2VTWXc1RVcxYlI3VTlvYWZ3ZjRBVVJKQlJieE54YjFnZmg2RjZNbWhmeFQ2Tmp2Z0NFalE5ZjhENDJFNWMwcG1iZUZabzBqUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "경북대 등 대구·경북 5개 대학 학생총회 소집…탄핵소추 규탄 논의",
-     "source": "KBS 뉴스",
-     "published_at": "2026-12-28T19:02:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XZmRCOFo4VHZIbURNdVFISkp3eTREV0w2RWV0SkZaOGtrUVZmTlU1VG9jX29CMWxxcGRRbTc1T3FEOEwtYUtJZHJVbXh2cjIzNEw0WGVuSWVEVmlaZlFpTkZaSUY3Zw?oc=5",
+     "title": "헌재 “曺 대법원장 탄핵심판, 재판관 회피 없이 진행”",
+     "source": "법률신문",
+     "published_at": "2026-12-28T19:13:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51ZlhNc2RuUkxiS1NzM0NicmVobUlDUkpObXpvZUNGMzk4S2tyV0xQTDZqX2o4YzduTXhhRnZpdmNmR09TcUJLT2NLUzJhNGtib3JMcm05aWpZYjN1M0UxQTNkaFNpS3lPVXVsYkNn0gFyQVVfeXFMTy1sXzdSdi1Fd0lvRGo2SXN6OXExekRZTVhlVTBUc04zR0Z4TGlhejVkQ04yMWdQVWJzQTJzbXl1Wkk3c2Z5U09ydVc5U1dxWXpEYUtaRHJvTnhLYjFvWEFUNzFnWUl3RWFHQmp6Z0V5R09R?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-28T17:00:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "파라타항공",
-   "prev_rank": 5,
-   "rank_change": "▼4",
+   "prev_rank": 9,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 53,
-   "news_count": 51,
+   "heat_score": 50,
+   "news_count": 52,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"한국철강협회, 대학생 홍보단 '철크크' 1기 출범... 트리니티항공, 승무원…\" — 시장경제신문 등 51건이 함께 보도됐어요.",
+   "summary": "\"한국철강협회, 대학생 홍보단 '철크크' 1기 출범... 트리니티항공, 승무원…\" — 시장경제신문 등 52건이 함께 보도됐어요.",
    "related_naver": [
     "파라타항공 국적",
     "파라타항공 후기",
@@ -788,15 +873,15 @@
      "from": "news"
     },
     {
-     "label": "운항",
-     "from": "news"
-    },
-    {
      "label": "상하이",
      "from": "news"
     },
     {
-     "label": "신뢰성",
+     "label": "운항",
+     "from": "news"
+    },
+    {
+     "label": "취항",
      "from": "news"
     },
     {
@@ -854,105 +939,36 @@
     }
    ],
    "pub_at": "2026-12-28T17:00:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "권력 분립",
-   "prev_rank": 6,
-   "rank_change": "▼4",
-   "traffic": "2000+",
-   "heat_score": 63,
-   "news_count": 90,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"경북대 학생총회 입장 대기 줄 운동장 한 바퀴…곳곳서 \"삼권분립 수호\"\" — 뉴스1 등 90건이 함께 보도됐어요.",
-   "related_naver": [
-    "권력 분립 제도",
-    "권력 분립의 원리",
-    "권력 분립 제도 구조",
-    "권력 분립의 목적",
-    "권력 분립 제도 원리",
-    "권력분립",
-    "권력분립 이유",
-    "권력분립 목적"
-   ],
-   "related_topics": [
-    {
-     "label": "삼권분립",
-     "from": "news"
-    },
-    {
-     "label": "탄핵",
-     "from": "news"
-    },
-    {
-     "label": "조희대",
-     "from": "news"
-    },
-    {
-     "label": "대법원장",
-     "from": "news"
-    },
-    {
-     "label": "권력 분립 제도",
-     "from": "suggest"
-    },
-    {
-     "label": "권력 분립의 원리",
-     "from": "suggest"
-    },
-    {
-     "label": "권력 분립 뜻",
-     "from": "suggest"
-    },
-    {
-     "label": "권력 분립 사례",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "경북대 학생총회 입장 대기 줄 운동장 한 바퀴…곳곳서 \"삼권분립 수호\"",
-     "source": "뉴스1",
-     "published_at": "2026-12-28T19:01:10+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5faVYwb0JpbzNuVzlNaWU5b2QwNUMwLVpJUk92VzgyT0RENXd4dk5ycUZ4YXRoME5icmItZTFISnFFR01GSlhUbVk1S2NCMC1QT0hKVzA1ekZzenJlV0hr?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "권력 분립 논쟁, 조희대 대법원장 탄핵심판 29일 시작",
-     "source": "재경일보",
-     "published_at": "2026-12-28T18:19:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE05TG55dVRob0FpbFp6RGJjUFJsTHI4b3FOaDN1VnhQczF1Z2N2cGZlZThySFNOTEZVTXUtVG9yWE8xbzJ3amxDOTh6QQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'삼권분립'부터 '학내 이견 존중'까지…전남광주 학생총회 자유발언",
-     "source": "뉴스1",
-     "published_at": "2026-12-28T18:00:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Wcy1Sb0tMc2RBcEh5V0pSdkQwNDViYVE4d2VWTDhUa21oM1VpZGNRanNLSTk1TWk5NW5XeW4tMjMwTEk0NUJLZDNSYUdWWEtIRGlna3czMnNzMDFGYWhJ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "시험지엔 '정답', 국회선 '오답' 된 삼권분립 … 중·고교생들 \"교과서가 찢겨나가는 소리 들었다\"",
-     "source": "뉴데일리",
-     "published_at": "2026-12-28T17:54:59+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBLcUZQQVRzN0p1elVfUVl6LVBiMkx5MlBockxveUdnSWRHei1nSTR0OW9RTlNraDgtZm1FTTlpdlNqWEJTSl9GU0VqSGg5a3ppSVlFRGlZUTRLZ1pibVZadUlNQmY2TTNNNzd5aTI3Yk5fbTZ3cGw5bExMc9IBgAFBVV95cUxPOWoxYXREWnBJSlp6Mk91MDd5SlFPN0NaRC1IWV9VTTVVSGhQdXo4QzA2SE5MUU5YOXVjbUd6R253aGY1TjFpU3hMN2xmQ2tXbXZZZ0txMzhFTHZvdWdhc1pvMkxkdTdwVFl3Ukc4OHhzUlVpc0MtOHM1YWxBNFQwWQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[김상겸의 아침논단] 국민이 민주주의의 마지막 보루",
-     "source": "천지일보",
-     "published_at": "2026-12-28T17:36:09+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XY2JlUktYLUpvTHFKUmE1TDg1WFdzZlkxTk9CeWVSdlI4OGVBUElxSHQwT1JKTFRXY0JTUzdoOEtjdUhhUE1sbWVWRUZyOUNEUlljblN3dTNFNFBKZ0N0Q0czRDM0SWxEekE?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-28T16:40:00+09:00"
   }
  ],
  "daily": [
   {
    "rank": 1,
+   "keyword": "강남구",
+   "heat_score": 100,
+   "peak_heat": 87,
+   "appearances": 9,
+   "best_rank": 1,
+   "total_heat": 720.0,
+   "news_count": 96,
+   "traffic": "2000+",
+   "summary": "\"집품 ‘2026 부동산 연말 결산’…서울 조회수 1위 강남구, 단점 1위 ‘주…\" — beSUCCESS 등 96건이 함께 보도됐어요.",
+   "related_naver": [
+    "강남구청",
+    "강남구 날씨",
+    "강남구청역"
+   ],
+   "related_topics": [
+    "달러",
+    "수출상담",
+    "강남구의회"
+   ],
+   "first_seen": "2026-12-28T18:10:23+09:00",
+   "last_seen": "2026-12-28T19:55:24+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 2,
    "keyword": "권력 분립",
    "heat_score": 100,
    "peak_heat": 92,
@@ -961,23 +977,40 @@
    "total_heat": 717.0,
    "news_count": 90,
    "traffic": "2000+",
-   "summary": "\"경북대 학생총회 입장 대기 줄 운동장 한 바퀴…곳곳서 \"삼권분립 수호\"\" — 뉴스1 등 90건이 함께 보도됐어요.",
-   "related_naver": [
-    "권력 분립 제도",
-    "권력 분립의 원리",
-    "권력 분립 제도 구조"
-   ],
-   "related_topics": [
-    "삼권분립",
-    "탄핵",
-    "조희대"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2026-12-28T17:55:21+09:00",
    "last_seen": "2026-12-28T19:40:22+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 3,
+   "keyword": "탄핵",
+   "heat_score": 99,
+   "peak_heat": 97,
+   "appearances": 8,
+   "best_rank": 2,
+   "total_heat": 715.0,
+   "news_count": 100,
+   "traffic": "20000+",
+   "summary": "\"정면돌파 택한 김민석…탄핵 철회론에 징계도 시사\" — 연합뉴스TV 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "조희대 탄핵",
+    "조희대 탄핵 이유",
+    "탄핵소추"
+   ],
+   "related_topics": [
+    "조희대",
+    "탄핵심판",
+    "학생총회"
+   ],
+   "first_seen": "2026-12-28T18:25:23+09:00",
+   "last_seen": "2026-12-28T19:55:24+09:00",
    "in_realtime": true
   },
   {
-   "rank": 2,
+   "rank": 4,
    "keyword": "sk그룹",
    "heat_score": 97,
    "peak_heat": 89,
@@ -994,7 +1027,7 @@
    "in_realtime": false
   },
   {
-   "rank": 3,
+   "rank": 5,
    "keyword": "방탄소년단",
    "heat_score": 94,
    "peak_heat": 91,
@@ -1011,34 +1044,9 @@
    "in_realtime": false
   },
   {
-   "rank": 4,
-   "keyword": "강남구",
-   "heat_score": 91,
-   "peak_heat": 87,
-   "appearances": 8,
-   "best_rank": 1,
-   "total_heat": 651.0,
-   "news_count": 95,
-   "traffic": "2000+",
-   "summary": "\"집품 ‘2026 부동산 연말 결산’…서울 조회수 1위 강남구, 단점 1위 ‘주…\" — beSUCCESS 등 95건이 함께 보도됐어요.",
-   "related_naver": [
-    "강남구청",
-    "강남구 날씨",
-    "강남구청역"
-   ],
-   "related_topics": [
-    "달러",
-    "수출상담",
-    "강남구의회"
-   ],
-   "first_seen": "2026-12-28T18:10:23+09:00",
-   "last_seen": "2026-12-28T19:40:22+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 5,
+   "rank": 6,
    "keyword": "이해욱",
-   "heat_score": 91,
+   "heat_score": 90,
    "peak_heat": 92,
    "appearances": 9,
    "best_rank": 2,
@@ -1053,34 +1061,34 @@
    "in_realtime": false
   },
   {
-   "rank": 6,
-   "keyword": "탄핵",
-   "heat_score": 89,
-   "peak_heat": 97,
-   "appearances": 7,
-   "best_rank": 2,
-   "total_heat": 639.0,
-   "news_count": 100,
-   "traffic": "20000+",
-   "summary": "\"강원 대학가도 '조희대 탄핵 규탄' 동참…학생총회 소집\" — 연합뉴스 등 100건이 함께 보도됐어요.",
+   "rank": 7,
+   "keyword": "이스라엘",
+   "heat_score": 85,
+   "peak_heat": 81,
+   "appearances": 8,
+   "best_rank": 1,
+   "total_heat": 609.0,
+   "news_count": 98,
+   "traffic": "200+",
+   "summary": "\"주한 이스라엘 대사, 추경호 대구시장 예방\" — 유엔저널 등 98건이 함께 보도됐어요.",
    "related_naver": [
-    "조희대 탄핵",
-    "조희대 탄핵 이유",
-    "탄핵소추"
+    "이스라엘 총리",
+    "이스라엘 전쟁",
+    "이스라엘 수도"
    ],
    "related_topics": [
-    "조희대",
-    "탄핵심판",
-    "학생총회"
+    "헤즈볼라",
+    "공습",
+    "군사령관"
    ],
    "first_seen": "2026-12-28T18:25:23+09:00",
-   "last_seen": "2026-12-28T19:40:22+09:00",
+   "last_seen": "2026-12-28T19:55:24+09:00",
    "in_realtime": true
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "장례",
-   "heat_score": 82,
+   "heat_score": 81,
    "peak_heat": 96,
    "appearances": 7,
    "best_rank": 1,
@@ -1095,32 +1103,32 @@
    "in_realtime": false
   },
   {
-   "rank": 8,
-   "keyword": "이스라엘",
-   "heat_score": 76,
-   "peak_heat": 81,
-   "appearances": 7,
-   "best_rank": 1,
-   "total_heat": 546.0,
-   "news_count": 99,
+   "rank": 9,
+   "keyword": "파라타항공",
+   "heat_score": 79,
+   "peak_heat": 72,
+   "appearances": 9,
+   "best_rank": 2,
+   "total_heat": 566.0,
+   "news_count": 52,
    "traffic": "200+",
-   "summary": "\"주한 이스라엘 대사, 추경호 대구시장 예방\" — 유엔저널 등 99건이 함께 보도됐어요.",
+   "summary": "\"한국철강협회, 대학생 홍보단 '철크크' 1기 출범... 트리니티항공, 승무원…\" — 시장경제신문 등 52건이 함께 보도됐어요.",
    "related_naver": [
-    "이스라엘 총리",
-    "이스라엘 전쟁",
-    "이스라엘 수도"
+    "파라타항공 국적",
+    "파라타항공 후기",
+    "파라타항공 터미널"
    ],
    "related_topics": [
-    "헤즈볼라",
-    "공습",
-    "군사령관"
+    "국제선",
+    "상하이",
+    "운항"
    ],
-   "first_seen": "2026-12-28T18:25:23+09:00",
-   "last_seen": "2026-12-28T19:40:22+09:00",
+   "first_seen": "2026-12-28T18:10:23+09:00",
+   "last_seen": "2026-12-28T19:55:24+09:00",
    "in_realtime": true
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "황연주",
    "heat_score": 74,
    "peak_heat": 75,
@@ -1134,23 +1142,6 @@
    "related_topics": [],
    "first_seen": "2026-12-28T17:55:21+09:00",
    "last_seen": "2026-12-28T19:25:44+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 10,
-   "keyword": "투자",
-   "heat_score": 73,
-   "peak_heat": 100,
-   "appearances": 6,
-   "best_rank": 1,
-   "total_heat": 521.0,
-   "news_count": 100,
-   "traffic": "5000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-28T09:40:23+09:00",
-   "last_seen": "2026-12-28T10:55:22+09:00",
    "in_realtime": false
   }
  ],
