@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-28",
- "updated_at": "2026-12-28T22:25:21+09:00",
- "updated_at_unix": 1798464321,
+ "updated_at": "2026-12-28T22:40:26+09:00",
+ "updated_at_unix": 1798465226,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 592,
+   "total": 600,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,20 +33,20 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-28T22:25:21+09:00"
+  "fetched_at": "2026-12-28T22:40:26+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "교수",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 88,
    "news_count": 100,
-   "news_new_1h": 2,
+   "news_new_1h": 5,
    "news_provider": "Google News",
-   "summary": "\"김경민 교수, 김성주 국민연금 이사장 ‘한은 이전 찬성론’ 반박… 네덜란드 사…\" — 천지일보 등 100건이 함께 보도됐어요.",
+   "summary": "\"인천대 학생총회, 유담 교수 임용 논란·조희대 탄핵 안건 의결\" — 한겨레 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "정일영 교수",
     "교수 영어로",
@@ -67,15 +67,19 @@
      "from": "news"
     },
     {
+     "label": "AI",
+     "from": "news"
+    },
+    {
      "label": "90세",
      "from": "news"
     },
     {
-     "label": "규탄",
-     "from": "news"
+     "label": "교수님 피하기",
+     "from": "suggest"
     },
     {
-     "label": "교수님 피하기",
+     "label": "교수학습지원센터",
      "from": "suggest"
     },
     {
@@ -85,13 +89,16 @@
     {
      "label": "교수형",
      "from": "suggest"
-    },
-    {
-     "label": "교수 영어로",
-     "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "인천대 학생총회, 유담 교수 임용 논란·조희대 탄핵 안건 의결",
+     "source": "한겨레",
+     "published_at": "2026-12-28T22:33:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZSVNPSnFSZFNjT0wxM2JiZ3liYWx3Qjg4cTVrU09lbWpHM3piaHo0enRDU0JZM2NIcXNad0lsNWMxQ08wckdBLWNnRHdIX21FU0k3ZDJtVmdOaXNHdDFCaG1TTQ?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "김경민 교수, 김성주 국민연금 이사장 ‘한은 이전 찬성론’ 반박… 네덜란드 사례도 사실과 달라",
      "source": "천지일보",
@@ -100,31 +107,24 @@
      "provider": "google_news"
     },
     {
+     "title": "숭실대 AI소프트웨어학부 주경호 교수 연구팀, 차량 스마트키·디지털키 보안 연구 논문 국제학술지 게재",
+     "source": "한겨레",
+     "published_at": "2026-12-28T22:12:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WejhxUmpRcTlNekdYcHMtUlAxTnUwUFFvd19oT19Gak9sT29tdlk5VUs5QjVQM01UYTA5dEtmYnpnVjZEenNIN2Zockd2NkpMZXRGUVBOMzFLUUxTd0cteEpqX0FQWHM?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[속보] 인천대 학생총회, '조희대 탄핵·유담 교수 임용 규탄안' 가결",
+     "source": "뉴스1",
+     "published_at": "2026-12-28T22:03:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5ZFNtdWVWYk8xZU5KZF9VY2kyUG5DQTMweHFvSjlFUGI2TEJ2cm9wZU9DQ1kzMHhXUEZPd0NUaFJIXzliSGdlUmhxU0JxWW5kUzlPcQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "[속보]인천대 학생총회, 유담 교수 임용 규탄 결의안 가결",
      "source": "뉴시스",
      "published_at": "2026-12-28T22:00:07+09:00",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iRHZfU1ZNM0F1dldvTnpZRzNkNW9sRzcxcm9lYWVwRWJEZUdrelNtOGVWN0VBZFRrb1ZHN2c1M1FUd3ZQU1FkWkZqanhOeXNqd3NqLXFWZFA1SXBVUU9FYdIBeEFVX3lxTE5WaDFhT01LSlJsZzBMRm9nNXlsNloybGpmOUNwUnlDYU1lSlJwaWw4NE03WVhKRmxVdFd6RHNaSEpHYjBUT1Jua2VGeE1ya0lOY3NvTTJJQms5Q2JidEV3c3A5TVBkQkpaZzhvX3VydThkOW5udnJTMg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[위클리오늘] 정극원 대구대 명예교수, 후배들에 360만원 후원…“추운 겨울 나선 용기 응원”",
-     "source": "위클리오늘",
-     "published_at": "2026-12-28T20:49:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52ek5WUElrWkhUSFZOSmZuaHh5T1VjTHhfT2FEMGpzMGhySVZxdDJYOW43WFpTSHNEbGE0cEpwQXlCZmZGX1lOOVhNVXZrWmRZM05OQTJyR21FSnlFbmVOLXc3aU9hRnJoMEFxUnhB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "50년 넘게 ‘노동법’ 개정판 낸 김형배 명예교수 별세",
-     "source": "경향신문",
-     "published_at": "2026-12-28T20:27:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Jd3lOQ01heTZFbHF5emtRbFg1eExaeENNZzV1TUg0WlZuOThyOVZ2VnBSbXFVenA0eUplLWZLUHV0ZzRPU2RNU240R2xreS0xMmw4aXJGTFhYQdIBX0FVX3lxTFA1a0wtbmF4MU5fbllvU1hCeURhUmpmaGh3TzlLWHJZNngyWmVnQ0hpenBCZ1U5WmRvbDBTYVViRk9KbUUzUmFPYU8xR2hfd3dackRDQ1p1dnBNanluSi13?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“내년 ‘체르노빌 사고’ 버금가는 AI 재앙 터질 듯”…‘AI 대부’ 힌턴 명예교수 경고",
-     "source": "경향신문",
-     "published_at": "2026-12-28T20:27:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ycXVIY19kMHF6dTNSTTE4QU1NN3lacGVEcGlEakM0WEZUNWMtRjA3SDBxdUEwaHIya1BqbktaVHB0dm0xNmRFdkVPN014MS1IY0pDdnF6ekZKUdIBX0FVX3lxTFBJNUFNdGtjQjJsNjlkVmh6elo5Ry1tQmcteDByVGNXNVpkT0cxZ2VKYVlfTUd2dG5UeGJZMXZZT0d0T0ZrYllfUlRLR1hES2xweXBqaHRzdzdqQUVqM0Rv?oc=5",
      "provider": "google_news"
     }
    ],
@@ -133,14 +133,14 @@
   {
    "rank": 2,
    "keyword": "분식회계",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "500+",
-   "heat_score": 73,
-   "news_count": 7,
-   "news_new_1h": 0,
+   "prev_rank": 2,
+   "rank_change": "-",
+   "traffic": "1000+",
+   "heat_score": 78,
+   "news_count": 8,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"수원중수청, 코스닥 상장사 분식회계 의혹 강제수사…본사·창업주 일가 압수수색:…\" — 중수청일보 등 7건이 함께 보도됐어요.",
+   "summary": "\"중수청 260억 분식회계 코스닥 H사 압수수색\" — 재경일보 등 8건이 함께 보도됐어요.",
    "related_naver": [
     "분식회계 뜻",
     "분식회계법인",
@@ -161,11 +161,11 @@
      "from": "news"
     },
     {
-     "label": "3100명",
+     "label": "코스닥",
      "from": "news"
     },
     {
-     "label": "코스닥",
+     "label": "3100명",
      "from": "news"
     },
     {
@@ -186,6 +186,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "중수청 260억 분식회계 코스닥 H사 압수수색",
+     "source": "재경일보",
+     "published_at": "2026-12-28T22:31:37+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE13N2RPNm9BVFdSN2FDbzh2MHE0SEQyQ3ZhR3JjNGVPY25NUWpxcHE4cjZrNmFTTm1DbG1nV1g1dDRZRDdadUxGVXVXTQ?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "수원중수청, 코스닥 상장사 분식회계 의혹 강제수사…본사·창업주 일가 압수수색:중수청일보",
      "source": "중수청일보",
@@ -213,13 +220,6 @@
      "published_at": "2026-12-28T12:28:24+09:00",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVE9MeVBNbEdLM1pwRjRQcEotOUdVZGNsellfRWFMRmFqaF9odFNaV0UxYjRENjZ3UHZlWFlVY3pKbmNzZk9xcHVNRXhXc0ItSGZWYzZkdExrdlVqYl9heHd4SFNwQVJGUnlRRmhBVmp2YktDdkhSbWI5OFVFQTJWWGNjX1Izel9OV1VGY2RPY20?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "[단독] 상폐 위기 몰린 개미 3100명…중수청, 첫 분식회계 압수수색",
-     "source": "매일경제",
-     "published_at": "2026-12-28T10:53:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45a1JUU1lJSTFkWW9ORFdQdkpsRjFRUDNzaWw5UFlZY2kxcHM2Q0hHeGZHemdWaTNTa1JFaVJDd3lHNTktek5ucnNIc1R4RXJ2T1ZEQg?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-28T20:20:00+09:00"
@@ -227,14 +227,14 @@
   {
    "rank": 3,
    "keyword": "이상순",
-   "prev_rank": 1,
-   "rank_change": "▼2",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 78,
-   "news_count": 24,
-   "news_new_1h": 1,
+   "news_count": 25,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"이상순 건강 공개 “그냥 침대에 누워 있다”\" — 재경일보 등 24건이 함께 보도됐어요.",
+   "summary": "\"‘이효리♥’ 이상순, 미주신경 후유증 회복 중인 근황\" — 톱스타뉴스 등 25건이 함께 보도됐어요.",
    "related_naver": [
     "이상순 병",
     "완벽한 하루 이상순입니다",
@@ -255,11 +255,11 @@
      "from": "news"
     },
     {
-     "label": "작업실",
+     "label": "미주신경",
      "from": "news"
     },
     {
-     "label": "누워",
+     "label": "아무것도",
      "from": "news"
     },
     {
@@ -271,15 +271,22 @@
      "from": "suggest"
     },
     {
-     "label": "이상순 서울대",
+     "label": "이상순 라디오",
      "from": "suggest"
     },
     {
-     "label": "이상순 라디오",
+     "label": "이상순 서울대",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "‘이효리♥’ 이상순, 미주신경 후유증 회복 중인 근황",
+     "source": "톱스타뉴스",
+     "published_at": "2026-12-28T22:24:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mcThUUHJUVzlFT1VQMTlhSDEwYUswX1BzbEFEMGJSeWtTcnl5dGM3eUt6TWNDYkJJaDlVaFdQNjFyZFBpRkNmUDYzMjdBNlQ3V3g0bllkdDRRaXFxVWQteXpLVEFXMmk4Z0lwVG85SFU2QQ?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "이상순 건강 공개 “그냥 침대에 누워 있다”",
      "source": "재경일보",
@@ -307,13 +314,6 @@
      "published_at": "2026-12-28T17:02:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96VFltYjhUY1pxWkM0SFVSY2FXUzZiVnhaSkhrOHNlUnhHS2Vpcmt3RXpyTVYwZDR3cW9fODI3S2VPNVhOeVByYWFoa3J0VXRSZThUUmZTMTF5X2M2Z3FhT2xFSlp2UWU5SjNEc3ZVbFA?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "“기절 직전까지 갔다”…이상순, 미주신경 기능 저하 얼마나 심했길래?",
-     "source": "코메디닷컴",
-     "published_at": "2026-12-28T15:01:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0wY21BSGhyTlpwRTMtQm5lU0YwclU4aUtmTy1NOVNzR013WV9XSC1fUHpVa001OHNpR3VUQ3E4eEFNdw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-28T19:40:00+09:00"
@@ -321,22 +321,18 @@
   {
    "rank": 4,
    "keyword": "원주 db 대 수원 kt",
-   "prev_rank": 2,
-   "rank_change": "▼2",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 81,
-   "news_count": 39,
-   "news_new_1h": 4,
+   "news_count": 38,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"패리스 배스 25경기 연속 '두 자릿수 득점' 완성…수원 KT 올 시즌 최다…\" — 스포츠조선 등 39건이 함께 보도됐어요.",
+   "summary": "\"패리스 배스 25경기 연속 '두 자릿수 득점' 완성…수원 KT 올 시즌 최다…\" — 스포츠조선 등 38건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
      "label": "정관장",
-     "from": "news"
-    },
-    {
-     "label": "DB에",
      "from": "news"
     },
     {
@@ -345,6 +341,10 @@
     },
     {
      "label": "탈출",
+     "from": "news"
+    },
+    {
+     "label": "DB에",
      "from": "news"
     },
     {
@@ -406,12 +406,12 @@
   {
    "rank": 5,
    "keyword": "여운국",
-   "prev_rank": 3,
-   "rank_change": "▼2",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "2000+",
    "heat_score": 87,
    "news_count": 91,
-   "news_new_1h": 4,
+   "news_new_1h": 2,
    "news_provider": "Google News",
    "summary": "\"차기 검찰총장 후보 4명 압축…천안지원 판사 출신 여운국 포함 > 뉴스\" — 천안신문 등 91건이 함께 보도됐어요.",
    "related_naver": [],
@@ -483,8 +483,8 @@
   {
    "rank": 6,
    "keyword": "준장",
-   "prev_rank": 5,
-   "rank_change": "▼1",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 66,
    "news_count": 9,
@@ -523,15 +523,15 @@
      "from": "suggest"
     },
     {
+     "label": "준장 진급",
+     "from": "suggest"
+    },
+    {
      "label": "준장 월급",
      "from": "suggest"
     },
     {
-     "label": "준장 소장 중장 대장",
-     "from": "suggest"
-    },
-    {
-     "label": "준장님",
+     "label": "준장 인사",
      "from": "suggest"
     }
    ],
@@ -577,8 +577,8 @@
   {
    "rank": 7,
    "keyword": "편의점",
-   "prev_rank": 4,
-   "rank_change": "▼3",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "2000+",
    "heat_score": 82,
    "news_count": 93,
@@ -671,8 +671,8 @@
   {
    "rank": 8,
    "keyword": "노종면",
-   "prev_rank": 6,
-   "rank_change": "▼2",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 57,
    "news_count": 36,
@@ -755,191 +755,190 @@
   },
   {
    "rank": 9,
-   "keyword": "이스라엘",
-   "prev_rank": 7,
-   "rank_change": "▼2",
+   "keyword": "장동혁",
+   "prev_rank": null,
+   "rank_change": "NEW",
    "traffic": "500+",
    "heat_score": 69,
-   "news_count": 97,
+   "news_count": 100,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"이스라엘, 헤즈볼라·가자 공격에도 내부선 반정부 시위\" — OBS경인TV 등 97건이 함께 보도됐어요.",
+   "summary": "\"‘도보 투쟁 마무리’ 장동혁…당내에선 ‘조기 전대론’ 제기\" — KBS 뉴스 등 100건이 함께 보도됐어요.",
    "related_naver": [
-    "이스라엘 총리",
-    "이스라엘 전쟁",
-    "이스라엘 수도",
-    "이스라엘 지도",
-    "이스라엘 팔레스타인",
-    "이스라엘 대통령",
-    "이스라엘 종교",
-    "이스라엘 국기"
+    "장동혁프로필",
+    "장동혁 한동훈",
+    "장동혁 임기",
+    "장동혁 나무위키",
+    "장동혁학력",
+    "한동훈 장동혁",
+    "장동혁고향"
    ],
    "related_topics": [
     {
-     "label": "헤즈볼라",
+     "label": "대표",
      "from": "news"
     },
     {
-     "label": "공습",
+     "label": "도보투쟁",
      "from": "news"
     },
     {
-     "label": "군사령관",
+     "label": "도보행진",
      "from": "news"
     },
     {
-     "label": "레바논",
+     "label": "한동훈",
      "from": "news"
     },
     {
-     "label": "이스라엘 총리",
+     "label": "장동혁 나이",
      "from": "suggest"
     },
     {
-     "label": "이스라엘 총선",
+     "label": "장동혁 도보 행진",
      "from": "suggest"
     },
     {
-     "label": "이스라엘 총선 결과",
+     "label": "장동혁 임기",
      "from": "suggest"
     },
     {
-     "label": "이스라엘 전쟁",
+     "label": "장동혁 행진",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "이스라엘, 헤즈볼라·가자 공격에도 내부선 반정부 시위",
-     "source": "OBS경인TV",
-     "published_at": "2026-12-28T20:47:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vSEJDMy1wVnVtc1p4b1MxdEpUaWNDalFydm1McENpS1NnNGxpY01qX3NGUjR2Uk0zUEJEczFaVHMzeHNTUW00STlhbExLbnV1cnFrWE5fZjVINVNPZlRlWGd4NVBFOTB5cVRPNnJ3?oc=5",
+     "title": "‘도보 투쟁 마무리’ 장동혁…당내에선 ‘조기 전대론’ 제기",
+     "source": "KBS 뉴스",
+     "published_at": "2026-12-28T21:17:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3U3FpUnFOMGFVX1JIeGsxOTIwcE4yNnZ2YXo0QkhWay0ydVc3MVhBMnl0ZlpBemdjdFh3cHhHVmdVYkJIbllWX2hQMUJxVHotTnI1eUNNVnVUUVJIdzFKYmVCdzNudw?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "주한 이스라엘 대사, 추경호 대구시장 예방",
-     "source": "유엔저널",
-     "published_at": "2026-12-28T19:31:09+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNT1VGVjBfSmF1Mzl1a3dXcl9UV1hZWjJQX2ZRVHZ3TExEWlFNQlVXaW51eVZyMXJDbmYxcXFGMXlmMTVadm0yX0NMNVRfREJIdmpDS0xPVzhaanpibERfcjk2ck0?oc=5",
+     "title": "장동혁, 李 겨냥 “의사 반해 국민 강제하는 건 권한 아닌 폭력이자 독재”",
+     "source": "문화일보",
+     "published_at": "2026-12-28T20:27:54+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YR2hmMGh0WlVmQlpJay1fdi02d2RsWWs2TzcxdXQ1MnRJMTktRDA3cVJNbmJ6WEZVWDhJZk5GTVUwRU1xWm1MLWN4cnVpRmNM?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "주한 이스라엘 대사, 추경호 대구시장 예방",
-     "source": "웹이코노미",
-     "published_at": "2026-12-28T18:48:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE12WGJjVlNmNzNPMUJHd2NZS2dCUEYtWTE5VWstbWIzWDRoVHNGYzQxZUtBVG53R1A1enpJLWowalVLbWdBaGplbV9RNWdQSzZKdnJiamRVVXdFc3FWZGlLTGhvNU42ZlRmV2wxSXI4Rms4Zw?oc=5",
+     "title": "도보 투쟁 마쳤는데‥\"대학생들 깨운 건 전광훈 집회\"?",
+     "source": "MBC 뉴스",
+     "published_at": "2026-12-28T20:09:10+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zbGRlTkp4WVVwQllaTnBKTXlYb1JCTDEzOWpuOVdDSWJvS2FoNXpmdURhZ01VWG04RTRKSWIxZEpHOUVIem5uY1NSQVllZ0gzdmFXcEtMRkNQa1MzaHVSZUt3MkxrdTdCWDhFVXRMb2RJak03VEtFOWt30gF6QVVfeXFMTzdmeWJFNGRyWkhQSDQ4bEZQNW9SVFRpdGJtWl9XcXl2M0hQQWNLa3pPOFowQmlWY2o0T0RJYThsbXdyUWlDTkFoZlpUNk1yMnlPT2VmVU9MYmhZSDBST2FXd3lkc1JxQXREX2pYMUEzcE9QeXNsOUlYa0E?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "이스라엘 중앙은행 총재, 3월 조기 사임 발표",
-     "source": "Investing.com 한국어",
-     "published_at": "2026-12-28T18:34:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QNmRYMkgzODFKYzJtdjZuU2VabTZHWGgxbWY3SU1uc2VsWURHOHhWUDJoOGU0UDJ3emgxejk0ekxWclQ3WDBvTXpuVVFmWWFnelVRVzl3a09KZndJTFJLRmFlVkttaTlwLTdZeVFIY2g?oc=5",
+     "title": "“대통령, 화가 많이 난 것 같다”… ‘권한론’ 직격한 장동혁",
+     "source": "문화일보",
+     "published_at": "2026-12-28T20:07:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tUUREXzVNcmxwNjAzaDc5dWdKUzgxdVRvTk1SREpJa2M0TDZsX2pqNDQ4SlZIU0tLTnVaRHduUnJoQUtsZF9IMHM0cFFOdFRJ?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "대구시·이스라엘, AI·반도체 첨단산업 협력 확대 모색",
-     "source": "경북매일",
-     "published_at": "2026-12-28T17:45:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wZGZFZFNaeFpKaTVSdDFvNkFzTDhub1ZsVGY2ejFaQU9SMEJLTXJvLW16TUw2RHNxN2Q2bm4tRUphNGg0aTlpQWVxUU51Q1JlQ3pfUXJaeXNCdw?oc=5",
+     "title": "“한동훈 척결” “연임가자” 외침 속 ‘도보투쟁’ 대국민 보고대회 가진 장동혁",
+     "source": "주간경향",
+     "published_at": "2026-12-28T20:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tbld5eWh2V3J5a0J6WHBkQmV2bFFob3dkdlkxNzRwejduNnFxd3dMQVE3ZzIzYXo5V0pHZWgtT0FGWWtfamhjX2I1R0VKRi1lVk13QkRsMXNfODNtZGc?oc=5",
      "provider": "google_news"
     }
    ],
-   "pub_at": "2026-12-28T17:10:00+09:00"
+   "pub_at": "2026-12-28T17:40:00+09:00"
   },
   {
    "rank": 10,
-   "keyword": "강남구",
-   "prev_rank": 8,
-   "rank_change": "▼2",
-   "traffic": "2000+",
-   "heat_score": 73,
-   "news_count": 96,
-   "news_new_1h": 0,
+   "keyword": "시청률",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "1000+",
+   "heat_score": 69,
+   "news_count": 100,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"강남·이태원 클럽 인맥 타고 번진 마약…유명 래퍼·BJ·클럽 업주 등 71명…\" — 경향신문 등 96건이 함께 보도됐어요.",
+   "summary": "\"애니플러스 운영 애니맥스, 2026년 애니·키즈 채널 시청률 1위\" — 스페셜타임스 등 100건이 함께 보도됐어요.",
    "related_naver": [
-    "강남구청",
-    "강남구 날씨",
-    "강남구청역",
-    "강남구도서관",
-    "강남구보건소",
-    "강남구립도서관",
-    "강남구닷컴",
-    "강남구청인강"
+    "드라마 시청률 순위",
+    "시청률 순위",
+    "굿파트너2 시청률",
+    "문무 시청률",
+    "기프트 시청률",
+    "말자쇼 시청률",
+    "닐슨시청률",
+    "시그널2 시청률"
    ],
    "related_topics": [
     {
-     "label": "달러",
+     "label": "최고",
      "from": "news"
     },
     {
-     "label": "수출상담",
+     "label": "굿파트너2",
      "from": "news"
     },
     {
-     "label": "강남구의회",
+     "label": "1위",
      "from": "news"
     },
     {
-     "label": "중소기업",
+     "label": "기프트",
      "from": "news"
     },
     {
-     "label": "강남구 보건소",
+     "label": "시청률 순위",
      "from": "suggest"
     },
     {
-     "label": "강남구청",
+     "label": "시청률의 제왕",
      "from": "suggest"
     },
     {
-     "label": "강남구 도시 관리 공단",
+     "label": "시청률 집계 방법",
      "from": "suggest"
     },
     {
-     "label": "강남구통합예약사이트",
+     "label": "시청률 순위 드라마",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "강남·이태원 클럽 인맥 타고 번진 마약…유명 래퍼·BJ·클럽 업주 등 71명 검거",
-     "source": "경향신문",
-     "published_at": "2026-12-28T21:05:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rR095LWJ2bUhQSTNDVUJXQzR0X0hrMzRKbmlOS2daV0JNQVpBSlEwbFFET2xQRDNoMjFyVHd5LTdvb1Bvd2JDazh2QzNsdlNkdjdidHRnNjJqZ9IBX0FVX3lxTFBxY0hWdzJydW4ycUtKV3MtRmcza05XQ0ktZ0JoS21zbVpFT09oc3d3aE5UbC04MFB0dTQ5cWtnajRMUzlZWUdlTXVhbmowcldnbEk0N3NqZVFNeG0tbUY0?oc=5",
+     "title": "애니플러스 운영 애니맥스, 2026년 애니·키즈 채널 시청률 1위",
+     "source": "스페셜타임스",
+     "published_at": "2026-12-28T22:20:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHQVYwajZoMkt5bkdxWVhYSXZTU3dNWjFZYnl1eUxsZTRFbDFRN3dfR25ZR0t1VW9PMURyQ0RoMEF6S042WVVlMGxRdmN4V3FWaHA2eF9iOEpxd0ljYUYyLXdQOXpvc1h0M3VFUWdTaEREUFE?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "‘강남 불패’ 압구정마저…56억 아파트, 15억7000만원 낮게 팔렸다",
-     "source": "데일리25",
-     "published_at": "2026-12-28T20:04:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UUjJUUmhvV0d6WFVoZ2hEUmRod0dSYTZVRmp5aEJQMWxvZk1NeVVtZEtQQUNUcmRqZ09rQnJ4YkJ5aHloQUdRQllwRVIwRnlfWHVsRGdFU2RZM0VLcFhuWmJYaXVzY0lRc25nMEp3?oc=5",
+     "title": "'신인감독 김연경2' 종영, 시청률 3개 부문 '시즌1~2 통합 최고' 기록",
+     "source": "브레이크뉴스",
+     "published_at": "2026-12-28T18:34:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9IWFJLRm5fUVRoNkhLSzFoQzZib0EyNFNKd0hXR2U5YnRNeVpqVTZ5OTg4NURob3VUUjFwV0xZc0lLdw?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "집값 떨어졌는데 오히려 기회?…강남 부자들의 셈법",
-     "source": "이데일리",
-     "published_at": "2026-12-28T20:01:16+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQazV6cXBGeFAxVGZHankzbjhDSDNTdjlwU1ZLVjJSZFhHY0xJQWhYaG9kZmN6UF9DbFphT0Y3TjVNVnh5bVpWa0VOc0FPbUJLcmRMQ1I5R1ZOSG5SRVdrX2lINXU1NjcyZ1ZNUzhUcUk3WERhRWdtZlJ3Vm5Ia255aw?oc=5",
+     "title": "연봉 5만5000원에 유재석 손잡은 류현진…'런닝맨', 2049 시청률 동시간대 1위",
+     "source": "SBS연예뉴스",
+     "published_at": "2026-12-28T18:14:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LU09uVWtnYllsMnpieFBoakxhZDlUM2ZVRXI3Ni00eVJERUhSOVg5ZHc3M014RlcyWmtMTlVlMThhTDFldHZhY2NVQWdsbnRNcV9MZTNPTnoxdElHYU40QktRUFozUlpWTWxPTktB0gFsQVVfeXFMTTBDSmJyLThHYjhoaHg5V3NSZUNpd1VBRjhGZkJzUmhZaHFuLTNpcGRCdE9VUGtzVWRxZDdMRXZFWVVqQ3RzU0ZyUmVzUWZJajIzRXNtdmVoa1ZiVVRHUko4Vjhrb1E5S29SNWdK?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "5억서 240억 키운 ‘나눔의 힘’…IMM, 강남드림빌에 성탄 선물",
-     "source": "뉴스톱",
-     "published_at": "2026-12-28T18:22:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vdkhWRFo2ZUlDUTBnVVlBX2t1TU9zdTFRa01zc284azZ2LVNkTWd2QkRKbDluR1lDT0NwM00xSDJRQnNGaWRsOF8yMWo0ZzJNOHM1Q3ZITnFrYlh3blE?oc=5",
+     "title": "SBS 나인 투 식스 7화 시청률 4.2%·최고 4.8%, 4주 연속 수목드라마 1위",
+     "source": "스페셜타임스",
+     "published_at": "2026-12-28T17:53:46+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uVElKTmdLSDk0YTZzeHdQOVRmUWw5NllVMklENmttSmJad2FkdksyTVc2enVYREpmWXRNOXZOZ0EwMFVHdWVwWklaRkIzWVJmVFpOM1NIMFh3VEFaeDUwZkMxZUVlNlB6U3FyeW5lckdHSXc?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "동탄 집값, 개포 턱밑까지 추격… 국평에 2억 얹으면 강남 입성",
-     "source": "파이낸셜뉴스",
-     "published_at": "2026-12-28T18:14:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wQU5GUWdYdU9RVWJrTzJQbzU4My1xMHQyZ3A4c0xvc3hiLVlFb0VLVnVKQWN2VzVEZnJjY3dsZG9fbVg3cGNydWV5MGZMdkZzX3Z2RWdJdzZqdw?oc=5",
+     "title": "안보현·이성민, 마침내 명주 도착…‘신의 구슬’ 시청률 5.6%",
+     "source": "일간스포츠",
+     "published_at": "2026-12-28T17:49:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUVi1QaW1uRE1tZWtocmdfRjZjd2ZHUUM2QjFKRU8wVi1XRUhSbGZzallvc2FxbTJmOTNTRllLRnhVYmlaalNLQlZ5X2tYLUxNbmpDQ0tLM3hoS0E?oc=5",
      "provider": "google_news"
     }
    ],
-   "pub_at": "2026-12-28T17:00:00+09:00"
+   "pub_at": "2026-12-28T17:20:00+09:00"
   }
  ],
  "daily": [
@@ -953,20 +952,12 @@
    "total_heat": 1455.0,
    "news_count": 96,
    "traffic": "2000+",
-   "summary": "\"강남·이태원 클럽 인맥 타고 번진 마약…유명 래퍼·BJ·클럽 업주 등 71명…\" — 경향신문 등 96건이 함께 보도됐어요.",
-   "related_naver": [
-    "강남구청",
-    "강남구 날씨",
-    "강남구청역"
-   ],
-   "related_topics": [
-    "달러",
-    "수출상담",
-    "강남구의회"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2026-12-28T18:10:23+09:00",
    "last_seen": "2026-12-28T22:25:21+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
    "rank": 2,
@@ -978,29 +969,21 @@
    "total_heat": 1307.0,
    "news_count": 97,
    "traffic": "500+",
-   "summary": "\"이스라엘, 헤즈볼라·가자 공격에도 내부선 반정부 시위\" — OBS경인TV 등 97건이 함께 보도됐어요.",
-   "related_naver": [
-    "이스라엘 총리",
-    "이스라엘 전쟁",
-    "이스라엘 수도"
-   ],
-   "related_topics": [
-    "헤즈볼라",
-    "공습",
-    "군사령관"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2026-12-28T18:25:23+09:00",
    "last_seen": "2026-12-28T22:25:21+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
    "rank": 3,
    "keyword": "여운국",
-   "heat_score": 73,
+   "heat_score": 79,
    "peak_heat": 93,
-   "appearances": 12,
+   "appearances": 13,
    "best_rank": 1,
-   "total_heat": 1060.0,
+   "total_heat": 1147.0,
    "news_count": 91,
    "traffic": "2000+",
    "summary": "\"차기 검찰총장 후보 4명 압축…천안지원 판사 출신 여운국 포함 > 뉴스\" — 천안신문 등 91건이 함께 보도됐어요.",
@@ -1011,17 +994,17 @@
     "박철우"
    ],
    "first_seen": "2026-12-28T19:40:22+09:00",
-   "last_seen": "2026-12-28T22:25:21+09:00",
+   "last_seen": "2026-12-28T22:40:26+09:00",
    "in_realtime": true
   },
   {
    "rank": 4,
    "keyword": "편의점",
-   "heat_score": 71,
+   "heat_score": 77,
    "peak_heat": 91,
-   "appearances": 12,
+   "appearances": 13,
    "best_rank": 2,
-   "total_heat": 1036.0,
+   "total_heat": 1118.0,
    "news_count": 93,
    "traffic": "2000+",
    "summary": "\"편의점 CU·GS25 점주용 플랫폼서 개인정보 잇따라 유출\" — 재경일보 등 93건이 함께 보도됐어요.",
@@ -1036,11 +1019,32 @@
     "음료"
    ],
    "first_seen": "2026-12-28T19:40:22+09:00",
-   "last_seen": "2026-12-28T22:25:21+09:00",
+   "last_seen": "2026-12-28T22:40:26+09:00",
    "in_realtime": true
   },
   {
    "rank": 5,
+   "keyword": "원주 db 대 수원 kt",
+   "heat_score": 69,
+   "peak_heat": 89,
+   "appearances": 12,
+   "best_rank": 1,
+   "total_heat": 1002.0,
+   "news_count": 38,
+   "traffic": "1000+",
+   "summary": "\"패리스 배스 25경기 연속 '두 자릿수 득점' 완성…수원 KT 올 시즌 최다…\" — 스포츠조선 등 38건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    "정관장",
+    "3연패",
+    "탈출"
+   ],
+   "first_seen": "2026-12-28T19:55:24+09:00",
+   "last_seen": "2026-12-28T22:40:26+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 6,
    "keyword": "파라타항공",
    "heat_score": 65,
    "peak_heat": 72,
@@ -1057,7 +1061,7 @@
    "in_realtime": false
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "탄핵",
    "heat_score": 65,
    "peak_heat": 97,
@@ -1074,51 +1078,38 @@
    "in_realtime": false
   },
   {
-   "rank": 7,
-   "keyword": "원주 db 대 수원 kt",
-   "heat_score": 63,
-   "peak_heat": 89,
-   "appearances": 11,
-   "best_rank": 1,
-   "total_heat": 921.0,
-   "news_count": 39,
-   "traffic": "1000+",
-   "summary": "\"패리스 배스 25경기 연속 '두 자릿수 득점' 완성…수원 KT 올 시즌 최다…\" — 스포츠조선 등 39건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    "정관장",
-    "DB에",
-    "3연패"
-   ],
-   "first_seen": "2026-12-28T19:55:24+09:00",
-   "last_seen": "2026-12-28T22:25:21+09:00",
-   "in_realtime": true
-  },
-  {
    "rank": 8,
    "keyword": "장동혁",
-   "heat_score": 56,
+   "heat_score": 61,
    "peak_heat": 85,
-   "appearances": 11,
+   "appearances": 12,
    "best_rank": 1,
-   "total_heat": 819.0,
+   "total_heat": 888.0,
    "news_count": 100,
    "traffic": "500+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
+   "summary": "\"‘도보 투쟁 마무리’ 장동혁…당내에선 ‘조기 전대론’ 제기\" — KBS 뉴스 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "장동혁프로필",
+    "장동혁 한동훈",
+    "장동혁 임기"
+   ],
+   "related_topics": [
+    "대표",
+    "도보투쟁",
+    "도보행진"
+   ],
    "first_seen": "2026-12-28T19:10:24+09:00",
-   "last_seen": "2026-12-28T21:55:23+09:00",
-   "in_realtime": false
+   "last_seen": "2026-12-28T22:40:26+09:00",
+   "in_realtime": true
   },
   {
    "rank": 9,
    "keyword": "노종면",
-   "heat_score": 55,
+   "heat_score": 59,
    "peak_heat": 79,
-   "appearances": 13,
+   "appearances": 14,
    "best_rank": 1,
-   "total_heat": 806.0,
+   "total_heat": 863.0,
    "news_count": 36,
    "traffic": "100+",
    "summary": "\"끝났다! 노종면이 다 불었다! ’민주당 내란예비음모죄‘ 자백! / 전상범 前…\" — 펜앤마이크 등 36건이 함께 보도됐어요.",
@@ -1129,25 +1120,33 @@
     "묶자는"
    ],
    "first_seen": "2026-12-28T19:25:44+09:00",
-   "last_seen": "2026-12-28T22:25:21+09:00",
+   "last_seen": "2026-12-28T22:40:26+09:00",
    "in_realtime": true
   },
   {
    "rank": 10,
-   "keyword": "권력 분립",
-   "heat_score": 54,
-   "peak_heat": 92,
-   "appearances": 10,
-   "best_rank": 1,
-   "total_heat": 790.0,
-   "news_count": 90,
-   "traffic": "10000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-28T17:55:21+09:00",
-   "last_seen": "2026-12-28T22:10:36+09:00",
-   "in_realtime": false
+   "keyword": "준장",
+   "heat_score": 57,
+   "peak_heat": 69,
+   "appearances": 13,
+   "best_rank": 3,
+   "total_heat": 829.0,
+   "news_count": 9,
+   "traffic": "1000+",
+   "summary": "\"손범수, 부친상…예비역 공군 준장 부친 향년 95세\" — 스포츠서울 등 9건이 함께 보도됐어요.",
+   "related_naver": [
+    "준장 계급",
+    "준장진급",
+    "이상현 준장"
+   ],
+   "related_topics": [
+    "진급",
+    "수도포병여단과",
+    "심사위원"
+   ],
+   "first_seen": "2026-12-28T19:40:22+09:00",
+   "last_seen": "2026-12-28T22:40:26+09:00",
+   "in_realtime": true
   }
  ],
  "yesterday": {
