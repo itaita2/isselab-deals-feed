@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-29",
- "updated_at": "2026-12-29T06:25:22+09:00",
- "updated_at_unix": 1798493122,
+ "updated_at": "2026-12-29T06:40:25+09:00",
+ "updated_at_unix": 1798494025,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 510,
+   "total": 499,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,16 +33,110 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-29T06:25:22+09:00"
+  "fetched_at": "2026-12-29T06:40:25+09:00"
  },
  "realtime": [
   {
    "rank": 1,
+   "keyword": "여객기",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 80,
+   "news_count": 82,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"비행전 기체 결함 경고 4번이나 떴는데…이륙 45분만에 사라진 여객기[뉴스속오…\" — 머니투데이 등 82건이 함께 보도됐어요.",
+   "related_naver": [
+    "레고 여객기",
+    "콩코드 여객기",
+    "여객기참사",
+    "1229 여객기 참사",
+    "12.29 여객기 참사",
+    "여객기 속도",
+    "여객기 사고",
+    "무안 여객기 참사"
+   ],
+   "related_topics": [
+    {
+     "label": "참사",
+     "from": "news"
+    },
+    {
+     "label": "2주기",
+     "from": "news"
+    },
+    {
+     "label": "제주항공",
+     "from": "news"
+    },
+    {
+     "label": "2년",
+     "from": "news"
+    },
+    {
+     "label": "여객기 참사",
+     "from": "suggest"
+    },
+    {
+     "label": "여객기 속도",
+     "from": "suggest"
+    },
+    {
+     "label": "여객기 고도",
+     "from": "suggest"
+    },
+    {
+     "label": "여객기 영어로",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "비행전 기체 결함 경고 4번이나 떴는데…이륙 45분만에 사라진 여객기[뉴스속오늘]",
+     "source": "머니투데이",
+     "published_at": "2026-12-29T06:09:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKajF6Vk1fYnJ0Y3BUVjlraFNnamNaUkNaVEdkbVhydHBsNzVZOFU0WTBLU0U2X0Z5dGtlYVA5U0dSTFJLNTIxWlprT1RJN3NVVmc5aUZXUHpKNWVHSUFuYUEtNXNGeWF0eV9N0gFwQVVfeXFMUHZaRGU2dTdxUHc1ZUtvbjQ3Q0wyYXJUTFRnV29iUmFXNmt0WVM1SlRZNjd6dlFKSE9FLWVoY01rSHQtMUZnZnFOemF6N0F5THpxdUVaNzVtdGZlVWo5ZmZWVXctVlJsMTRhMHEwaFoxdQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "인천행 젯스타 여객기 이륙 1시간만에 회항",
+     "source": "호주 톱뉴스",
+     "published_at": "2026-12-29T05:11:25+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NRmhyeFphV3ZjdFNpOVpUNW1NX3FveGR3MTc0QmVJZi0zbTlnZTBEaXlZbHhIbU5QdGVtMlR6NG1xTlFFWldCalhnQXc0cEdKNkltY3FSWU1Ld1BhSVAtT1J0RDlHeXVqd3dKWUN2b1Q?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "미·유럽 항공당국, 여객기 쿠바 영공 비행 금지",
+     "source": "연합뉴스TV",
+     "published_at": "2026-12-29T00:17:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wNFdzbGo4TlRlQlB3Y2RVd3p1dklVaDMwbEF6WDNseTJPem41Wmc3U2IzdHRJVjNvODc2SDlaaXBPaVluTHBia0dCZHkzV1F6SnN3YV9IMEdJQ3hDNUNCS3Eyb0tWMlk?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "美 공습에 하늘길도 막혔다…미·유럽, 여객기 쿠바 영공 비행 금지",
+     "source": "머니투데이",
+     "published_at": "2026-12-28T22:35:54+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13bVFDNVY5cjgtWlY2SXlwYXZIQ3BPR0JFbFlmOG5zUDdwTXhkNmNTbTBFNVluYjlzallwcmpmQWE1Z1dUNzM3UUV2dWNjUzhIaWtLTjM0TE45aFpZa3F5LUozbE92eEtV0gFuQVVfeXFMUF8xNkVqNEpsQmZkalZNekZxaTFmaXlNLWx4eDhYTUg4R2dSUG9wM2xRTDZtMEJ3RjVsNHR1MUppUkRFTXR2NUNaOHViaURxZG5EeHo0YzI2TTQtTm5kbjYwM3UtOHdsQzdRS3J1T3c?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "미·유럽 항공당국, 여객기에 ‘쿠바 비행 금지령’ 내려",
+     "source": "Chosunbiz",
+     "published_at": "2026-12-28T21:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRkE0ZVM0YUxwVkxfdlRrcU1qSldtazUzRzczVjFZMzlnSXVsY1dOdVFHaFpRQ2VhaWFZcGNSSTlnSDR0UHNwdkZHOENSNF8zNzhrVHp4dS03RDl6ZUFqdDhDbmNTOE5Da0o1a294WTJQdzl6QUxKZmptQ1ZfY1l5NzN2aFJMek9sS0xDOXVDck5RcE5sSU4xcEdRM0EwUdIBsgFBVV95cUxNSXNqQWx6NExEVkJMdWJySmU3YV9MQlFaM1dKbmV2UU12XzVuRUNxeDk0bksxbU83UEwwTklGZjdmTV9KSkdQcjhJX3FIRUppVEhtUWhuYzAxd1E3dW04RnVuWGlPYTlkYTQ5WDZONFZ5Um1uZVpvV2Iza1kzMnlkMjllbERDX2RqWl9Ia1V3dmUySjlpX3ZIMmVsaTJwUW5McTFMSXF4VGtmdGtaX0Zrbl93?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-29T05:30:00+09:00"
+  },
+  {
+   "rank": 2,
    "keyword": "박수홍",
    "prev_rank": 1,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 71,
+   "heat_score": 68,
    "news_count": 11,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -83,7 +177,7 @@
      "from": "suggest"
     },
     {
-     "label": "박수홍 나이",
+     "label": "박수홍 모친상",
      "from": "suggest"
     },
     {
@@ -131,16 +225,16 @@
    "pub_at": "2026-12-29T05:00:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "조선대",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 78,
-   "news_count": 84,
-   "news_new_1h": 2,
+   "heat_score": 75,
+   "news_count": 86,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"광주교대·전남대 규탄 결의안 가결…조선대·목포대 정족수 미달\" — 스페셜타임스 등 84건이 함께 보도됐어요.",
+   "summary": "\"광주교대 학생총회 탄핵 규탄안 가결…조선대 무산\" — 재경일보 등 86건이 함께 보도됐어요.",
    "related_naver": [
     "조선대학교",
     "조선대 입학처",
@@ -157,6 +251,10 @@
      "from": "news"
     },
     {
+     "label": "탄핵",
+     "from": "news"
+    },
+    {
      "label": "규탄",
      "from": "news"
     },
@@ -165,11 +263,7 @@
      "from": "news"
     },
     {
-     "label": "탄핵",
-     "from": "news"
-    },
-    {
-     "label": "조선대학교 종합정보시스템",
+     "label": "조선대 학생 총회",
      "from": "suggest"
     },
     {
@@ -177,20 +271,27 @@
      "from": "suggest"
     },
     {
-     "label": "조선대 학생 총회",
+     "label": "조선대 입학처",
      "from": "suggest"
     },
     {
-     "label": "조선대 입학처",
+     "label": "조선대학교 학생총회",
      "from": "suggest"
     }
    ],
    "articles": [
     {
+     "title": "광주교대 학생총회 탄핵 규탄안 가결…조선대 무산",
+     "source": "재경일보",
+     "published_at": "2026-12-29T06:33:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ldWhENFJtN05NNmQ1RTJVa3I3dWIxcTJNczQxcDJhTzBJLXdFWnp4NmlKS3lEOHI0U1NjWk9lbHhaNjNoUlM1SXpVMA?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "광주교대·전남대 규탄 결의안 가결…조선대·목포대 정족수 미달",
      "source": "스페셜타임스",
      "published_at": "2026-12-29T06:16:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qRjlUX2lwODBVUFhMa0JMR1NqSHVUUXlfTEpNdktKeW52UllkMmZvWnFKZnp5VENwaExQX3BiQUdleDJZYk5FTDBlTjEyRE81RHluOUxLRUFCSjl6Zk40dXVzUkFVaXRNek50Q1VWTk9jdw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43OGxRYWtUcTBTWXREMFhBWEN5ZHhlSGZMalpDNlRlcDduT0tGNjJFR0hkZTNMYzc3VWhNcnVadXpCR0h2a0UwNEJxNHktcU1IVTBMdUJDVHYya2E0MVR6VWVWRC1MRUhCbEdWNmhUYV8yUDg?oc=5",
      "provider": "google_news"
     },
     {
@@ -213,24 +314,17 @@
      "published_at": "2026-12-29T00:26:47+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Qb1lhSDNLQzJtRHhZRDZuT0xYbEp3SnRSZEJOS3dfMEtGQ3ZwNUk0QVE2akFFd2N0WDI1WmNQcWo2Y2JSNTIzSXFCTWxEVlE5aVFhcHRvS2h4QQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "광주교대 학생총회 '조희대 탄핵소추 규탄' 결의…찬성률 93.2％",
-     "source": "연합뉴스",
-     "published_at": "2026-12-29T00:17:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10OW10V0RMSEpzY19BcV9SYWNYazVDckFucW11NUd6Z0lONmJpTjNrNm5iTHZVTHFFaGxiOUlaRi1FaU5ZbDdpcGc2bWJ4MzVvbGlmd2Y5SkdmZE3SAWBBVV95cUxNNTRDaWJBMEJ3RTNBYzJwNU9raWtfeTNXbldCcDBkdXcyd0VpVThlVU9TNGpRdThGX1F4VUo5TlA1dnNPaEN5Tk1NWFRkYkhMTm5KUjlmYmpYbE45d1BaaFU?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-29T00:20:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "전라남도",
-   "prev_rank": 2,
+   "prev_rank": 3,
    "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 69,
+   "heat_score": 66,
    "news_count": 38,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -263,11 +357,11 @@
      "from": "news"
     },
     {
-     "label": "전라남도교육청",
+     "label": "전라남도 지도",
      "from": "suggest"
     },
     {
-     "label": "전라남도교육연수포털",
+     "label": "전라남도 광주",
      "from": "suggest"
     },
     {
@@ -275,7 +369,7 @@
      "from": "suggest"
     },
     {
-     "label": "전라남도 지도",
+     "label": "전라남도교육청",
      "from": "suggest"
     }
    ],
@@ -319,16 +413,16 @@
    "pub_at": "2026-12-29T00:10:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "롯데그룹",
-   "prev_rank": 3,
+   "prev_rank": 4,
    "rank_change": "▼1",
-   "traffic": "100+",
+   "traffic": "200+",
    "heat_score": 64,
-   "news_count": 24,
+   "news_count": 25,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"신동빈·이해진…‘붉은 양의 해’ 맞는 재계 주역은\" — 이데일리 등 24건이 함께 보도됐어요.",
+   "summary": "\"신동빈·이해진…‘붉은 양의 해’ 맞는 재계 주역은\" — 이데일리 등 25건이 함께 보도됐어요.",
    "related_naver": [
     "롯데그룹 채용",
     "롯데그룹 위기",
@@ -365,7 +459,7 @@
      "from": "suggest"
     },
     {
-     "label": "롯데그룹 임원인사 2027",
+     "label": "롯데그룹 채용 홈페이지",
      "from": "suggest"
     },
     {
@@ -413,16 +507,16 @@
    "pub_at": "2026-12-29T00:00:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "삼성",
-   "prev_rank": 4,
+   "prev_rank": 5,
    "rank_change": "▼1",
    "traffic": "5000+",
-   "heat_score": 88,
+   "heat_score": 85,
    "news_count": 100,
-   "news_new_1h": 6,
+   "news_new_1h": 8,
    "news_provider": "Google News",
-   "summary": "\"\"삼성전자 100주 있으면 53만원?\"…오늘 샀다면 한푼도 못 받는다, 왜?\" — 매일신문 등 100건이 함께 보도됐어요.",
+   "summary": "\"삼성 신입연구원 과로 호소하다 숨졌지만 ‘산재 불인정’\" — 매일노동뉴스 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "삼성전자",
     "삼성 서비스센터",
@@ -459,15 +553,29 @@
      "from": "suggest"
     },
     {
-     "label": "삼성 라이온즈",
+     "label": "삼성 갤럭시",
      "from": "suggest"
     },
     {
-     "label": "삼성 갤럭시",
+     "label": "삼성화재",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "삼성 신입연구원 과로 호소하다 숨졌지만 ‘산재 불인정’",
+     "source": "매일노동뉴스",
+     "published_at": "2026-12-29T06:30:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOLVd2Vm5mb3NhMmhxYTNWdHgzZUVkMmxQTFlFMTdwZEtXQVJQbWtZdlZ2VkxqU0h5ZzFRYW1LOWZMdWtwYWZVbk40Ujc5VnM1Ynd4ckdIS29YcE1OcDVPWmVueURGcExOTDJFZ1lHUFA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[심층분석] 치열해지는 HBM 경쟁…삼성 VS SK하이닉스의 본격 주도권 잡기",
+     "source": "굿모닝경제",
+     "published_at": "2026-12-29T06:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nOW4wbjhka1hreDh3Tk1naEZJbV9jbFRDTFd1VmFQdTJBOXhkZHd3ZmxabjBTdklJMWpWR1pYS0FoeFpPWDEwajdiaDBtbVpYWXNTTkFGam53cTdIV1QtRm5tVVB4dmZZdFZRWA?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "\"삼성전자 100주 있으면 53만원?\"…오늘 샀다면 한푼도 못 받는다, 왜?",
      "source": "매일신문",
@@ -488,31 +596,17 @@
      "published_at": "2026-12-29T06:04:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNWUh5SGFGTHVxR1NabjFWWmVqUFBMd0lJQWxWZ2piZS1QYjZPaVVaYmhTcEdyOXlVcUJIejB6b1o2R1dPLUNUb1VPWnp6a19oZUNXMUdhbVhzUQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "삼성 갤럭시 스튜디오 헤드폰 유출…에어팟 맥스 대신 소니 WH-1000XM6 닮은 디자인",
-     "source": "위키트리",
-     "published_at": "2026-12-29T06:01:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1STFMyRUc3cEcwLUJOaVNpYV9zbHlyVGk1Ry13WnUtOEVsRUdoY0JmbFE5RFZxTDBnLTJjcC1QT0FoOFI4cWxvaTZYQ3FlWVBpT2hSVUF3?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "삼성SDS, 그룹 의존 낮추고 외부 AX 시장 공략…사업구조 다변화",
-     "source": "PRESS9",
-     "published_at": "2026-12-29T06:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aMXBnOVZkZjRwX0gydGRiMFlUcENKcDJfNThIN0prdHJkeVpsOVU4UjJMTHpGMDhwbF9TOEVENjc3NDdXMHNLVDFEOG9aLTltMUdBRmtOc0V3TU14RENaWmFwcHp2UQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-28T23:50:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "옥주현",
-   "prev_rank": 5,
+   "prev_rank": 6,
    "rank_change": "▼1",
    "traffic": "2000+",
-   "heat_score": 72,
+   "heat_score": 69,
    "news_count": 26,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -553,11 +647,11 @@
      "from": "suggest"
     },
     {
-     "label": "옥주현 경매",
+     "label": "옥주현 결혼",
      "from": "suggest"
     },
     {
-     "label": "옥주현 나이",
+     "label": "옥주현 경매",
      "from": "suggest"
     }
    ],
@@ -601,12 +695,12 @@
    "pub_at": "2026-12-28T23:30:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "달 착륙",
-   "prev_rank": 6,
+   "prev_rank": 7,
    "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 57,
+   "heat_score": 54,
    "news_count": 10,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -695,12 +789,12 @@
    "pub_at": "2026-12-28T23:00:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "카카오",
-   "prev_rank": 7,
+   "prev_rank": 8,
    "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 64,
+   "heat_score": 61,
    "news_count": 95,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -745,7 +839,7 @@
      "from": "suggest"
     },
     {
-     "label": "카카오비즈니스",
+     "label": "카카오뱅크",
      "from": "suggest"
     }
    ],
@@ -789,16 +883,16 @@
    "pub_at": "2026-12-28T23:00:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "화사",
-   "prev_rank": 8,
+   "prev_rank": 9,
    "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 49,
-   "news_count": 24,
-   "news_new_1h": 0,
+   "heat_score": 46,
+   "news_count": 26,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"지수, 핑크빛 풍선 사이에서 뽐낸 독보적 미모…추운 겨울 화사해져 [MHN:피…\" — MHN스포츠 등 24건이 함께 보도됐어요.",
+   "summary": "\"화사, 대만 행사 '30분에 4억'설..대행사 \"합당한 개런티\"\" — 스포츠조선 등 26건이 함께 보도됐어요.",
    "related_naver": [
     "화사 굿굿바이",
     "화산귀환",
@@ -823,7 +917,7 @@
      "from": "news"
     },
     {
-     "label": "기업",
+     "label": "젠슨",
      "from": "news"
     },
     {
@@ -845,6 +939,20 @@
    ],
    "articles": [
     {
+     "title": "화사, 대만 행사 '30분에 4억'설..대행사 \"합당한 개런티\"",
+     "source": "스포츠조선",
+     "published_at": "2026-12-29T06:23:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWV9laE42WGU4djZPQ2FkYjRrV3RTTy14T0stQW5oc21iYzk1V0dJUHhZR0lfMFJKMEZvWGhSZmFFVXBDdzdlaVAxUEhrS2ZTNzR3NHRIV2k0ZjJNbUxTcWJrcU82MXd4dHhTYnNGZzhsT1lwcGptdEg1aXY2M0dkVXNCRnM?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "화사 ‘30분 공연’에 4억원?…젠슨 황 ‘취향 저격’ 송년회에 대만 들썩 [월드픽]",
+     "source": "서울신문",
+     "published_at": "2026-12-29T05:57:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9lRWZFQ1VVa2NtZE5rX0hsSzVhMVRpLUtHN3VBek1tLXFkS0RFR2l3XzF3Qm9oSGJ1N1NiNnVBbllRZWFOTVNpbVFyVTkyZDFleFBGOUNRR2MyV2lyOTdxOS1BYmhsWTluUGxUNnZMRFQzcVhuRks4?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "지수, 핑크빛 풍선 사이에서 뽐낸 독보적 미모…추운 겨울 화사해져 [MHN:피드]",
      "source": "MHN스포츠",
      "published_at": "2026-12-29T03:10:28+09:00",
@@ -864,114 +972,6 @@
      "published_at": "2026-12-28T22:59:28+09:00",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VUEpGWlltWEszdHNQV2JKN2VycXJrbmdhc0lWNW5KdTc4QzdKLWJKSUVSd0pxd2ZHMWFVeEFZTWtfc1NXRV9ZMGdNV1RSQWJsYmRtV1RvdjFKV0NfQ2RBdGZTSkdMLXJBdGtZM1BaZFdYODA?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "화사 대만 송년회 출연료 4억설…기업 공식 확인은 없어",
-     "source": "재경일보",
-     "published_at": "2026-12-28T22:35:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0xeGxaekFuYmEtX3hubGhlVTg5NEN1Q3RDTnVNMzFqaHhFellmUDRCZTJ1VFNLdXRKekd3a2wzcm5PaTlCVW9nUkc0VQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "화사, 대만 송년회 30분 공연에 4억?…1분당 1,350만 원 육박→’젠슨 황 취향’ 섭외설까지",
-     "source": "MHN스포츠",
-     "published_at": "2026-12-28T21:49:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yUzJSN21SNzc3eXVMVDczZGItMlZyYkltYjVGSjJhLVBnb3VrQjBvVU9FWVRrTDlvX2UzQWZtZEpSNXVRenVIU1F6X1ppR254dHVwV3R5OTFXR1BjZlFFOU1Maw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-28T23:00:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "에이티즈",
-   "prev_rank": 9,
-   "rank_change": "▼1",
-   "traffic": "100+",
-   "heat_score": 55,
-   "news_count": 98,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"에이티즈 우영 소속사 공개 압박? 7년 재계약 끝나면 “회사 대우에 따라‥”…\" — 뉴스엔 등 98건이 함께 보도됐어요.",
-   "related_naver": [
-    "에이티즈 우영",
-    "에이티즈 나무위키",
-    "에이티즈 산",
-    "에이티즈 성화",
-    "에이티즈 종호",
-    "에이티즈 윤호",
-    "에이티즈 여상",
-    "에이티즈 민기"
-   ],
-   "related_topics": [
-    {
-     "label": "열애설",
-     "from": "news"
-    },
-    {
-     "label": "부인",
-     "from": "news"
-    },
-    {
-     "label": "소속사",
-     "from": "news"
-    },
-    {
-     "label": "직접",
-     "from": "news"
-    },
-    {
-     "label": "에이티즈 우영",
-     "from": "suggest"
-    },
-    {
-     "label": "에이티즈 산",
-     "from": "suggest"
-    },
-    {
-     "label": "에이티즈 bad",
-     "from": "suggest"
-    },
-    {
-     "label": "에이티즈 민기",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "에이티즈 우영 소속사 공개 압박? 7년 재계약 끝나면 “회사 대우에 따라‥” (짠한형)[결정적장면]",
-     "source": "뉴스엔",
-     "published_at": "2026-12-29T06:21:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aeGpoU0xpQnc1MURVZUR5OXFEbWtKQy1nekZKczRhRnY2LUtHUHZHa1MwNHV0UFkzYWZBRExkQkFxME9VZ1FkdkViYm1fYzNPZmNVRk1NSEFTVWhMNWNUU3hqNTJyQ3dYZm0wSzJQSlpCWGN6SnNBOWd1bw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "에이티즈 우영, 신동엽 라인 선언 10초만 배신 “유재석 아버지 ‘놀뭐’ 섭외 기다려” (짠한형)[결정적장면]",
-     "source": "뉴스엔",
-     "published_at": "2026-12-29T06:21:15+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ibE5TVEJoWjUwTjFGcFMwd05GU1FPZmFxOHA2WjA4aVhUU1VPZ09lZE13UFFwZ3l3TUxPU3RuWk5ZNFp0U1pYS0pQR0VFYXZTOTBaLWdNbDJUTlNzd1hfY1NBLVlzMjRLY1pYT3k3UjA4R2hqcDkxWmRHdw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "에이티즈 산 열애설 직접 부인…소속사는 법적 대응",
-     "source": "재경일보",
-     "published_at": "2026-12-29T02:18:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE53WVBLVXZzRXdRRlpINjV0RVl0SzlEemNsUXFCU1ZxS2JuWHdVN1l2aVlTc1VuRG5HV2tSNjVTOE1abmo0ZkV3VWR4OA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "에이티즈 산 열애설에 소속사 \"허위사실 법적 책임 물을 것\"",
-     "source": "아시아뉴스통신",
-     "published_at": "2026-12-29T00:02:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3dkNuNDg4R2pTdTRFMXpiWk9IUE56RVhtU0gyV085dHNTREJRWGQtaGN2NUhJRlBxN1F2Z1UyTjV3enNVRWw4QVhFekV2YjNuci1fYkZ2eHBPN0U4c25OWTZpUGwzTl9ubXh1YjFkb29Odnht?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[ATEEZ] 에이티즈가 UP을 선택한 진짜 이유🥹 그리고 티즈의 행복 버튼은? 🍈 - YouTube",
-     "source": "Howl.Link",
-     "published_at": "2026-12-28T23:21:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9ZcGJtRVlsMDZKbzRCeHFleTNaRVBJVm13amxCSHNweUdRNU1xS212WWRiQnVRTUtvaS0w?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-28T23:00:00+09:00"
@@ -983,12 +983,12 @@
    "keyword": "삼성",
    "heat_score": 100,
    "peak_heat": 100,
-   "appearances": 24,
+   "appearances": 25,
    "best_rank": 1,
-   "total_heat": 2262.0,
+   "total_heat": 2347.0,
    "news_count": 100,
    "traffic": "5000+",
-   "summary": "\"\"삼성전자 100주 있으면 53만원?\"…오늘 샀다면 한푼도 못 받는다, 왜?\" — 매일신문 등 100건이 함께 보도됐어요.",
+   "summary": "\"삼성 신입연구원 과로 호소하다 숨졌지만 ‘산재 불인정’\" — 매일노동뉴스 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "삼성전자",
     "삼성 서비스센터",
@@ -1000,7 +1000,7 @@
     "SK하이닉스"
    ],
    "first_seen": "2026-12-29T00:55:24+09:00",
-   "last_seen": "2026-12-29T06:25:22+09:00",
+   "last_seen": "2026-12-29T06:40:25+09:00",
    "in_realtime": true
   },
   {
@@ -1008,9 +1008,9 @@
    "keyword": "옥주현",
    "heat_score": 91,
    "peak_heat": 92,
-   "appearances": 25,
+   "appearances": 26,
    "best_rank": 1,
-   "total_heat": 2056.0,
+   "total_heat": 2125.0,
    "news_count": 26,
    "traffic": "2000+",
    "summary": "\"옥주현·핑클, 22년 만에 컴백…설 연휴 '나우핑클' 방송\" — 재경일보 등 26건이 함께 보도됐어요.",
@@ -1025,17 +1025,17 @@
     "이진"
    ],
    "first_seen": "2026-12-29T00:40:22+09:00",
-   "last_seen": "2026-12-29T06:25:22+09:00",
+   "last_seen": "2026-12-29T06:40:25+09:00",
    "in_realtime": true
   },
   {
    "rank": 3,
    "keyword": "카카오",
-   "heat_score": 89,
+   "heat_score": 88,
    "peak_heat": 87,
-   "appearances": 27,
+   "appearances": 28,
    "best_rank": 2,
-   "total_heat": 2015.0,
+   "total_heat": 2076.0,
    "news_count": 95,
    "traffic": "200+",
    "summary": "\"카카오모빌리티, 서울시 자율주행 운송플랫폼 민간사업자 재선정\" — 글로벌E 등 95건이 함께 보도됐어요.",
@@ -1050,7 +1050,7 @@
     "재선정"
    ],
    "first_seen": "2026-12-29T00:10:23+09:00",
-   "last_seen": "2026-12-29T06:25:22+09:00",
+   "last_seen": "2026-12-29T06:40:25+09:00",
    "in_realtime": true
   },
   {
@@ -1058,9 +1058,9 @@
    "keyword": "달 착륙",
    "heat_score": 80,
    "peak_heat": 79,
-   "appearances": 27,
+   "appearances": 28,
    "best_rank": 1,
-   "total_heat": 1813.0,
+   "total_heat": 1867.0,
    "news_count": 10,
    "traffic": "500+",
    "summary": "\"달 착륙 영상은 조작됐을까…AI가 찾아낸 또 하나의 증거\" — 주간경향 등 10건이 함께 보도됐어요.",
@@ -1075,34 +1075,17 @@
     "추진"
    ],
    "first_seen": "2026-12-29T00:10:23+09:00",
-   "last_seen": "2026-12-29T06:25:22+09:00",
+   "last_seen": "2026-12-29T06:40:25+09:00",
    "in_realtime": true
   },
   {
    "rank": 5,
-   "keyword": "서울 이랜드 fc",
-   "heat_score": 73,
-   "peak_heat": 81,
-   "appearances": 26,
-   "best_rank": 3,
-   "total_heat": 1640.0,
-   "news_count": 24,
-   "traffic": "1000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-29T00:10:23+09:00",
-   "last_seen": "2026-12-29T06:10:24+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 6,
    "keyword": "전라남도",
    "heat_score": 72,
    "peak_heat": 78,
-   "appearances": 21,
+   "appearances": 22,
    "best_rank": 1,
-   "total_heat": 1626.0,
+   "total_heat": 1692.0,
    "news_count": 38,
    "traffic": "100+",
    "summary": "\"대한전문건설협회 전남도회, 전남교육꿈실현재단에 1천만원 기탁\" — 브레이크뉴스 등 38건이 함께 보도됐어요.",
@@ -1117,20 +1100,20 @@
     "평가"
    ],
    "first_seen": "2026-12-29T01:40:25+09:00",
-   "last_seen": "2026-12-29T06:25:22+09:00",
+   "last_seen": "2026-12-29T06:40:25+09:00",
    "in_realtime": true
   },
   {
-   "rank": 7,
+   "rank": 6,
    "keyword": "롯데그룹",
    "heat_score": 70,
    "peak_heat": 75,
-   "appearances": 22,
+   "appearances": 23,
    "best_rank": 1,
-   "total_heat": 1576.0,
-   "news_count": 24,
-   "traffic": "100+",
-   "summary": "\"신동빈·이해진…‘붉은 양의 해’ 맞는 재계 주역은\" — 이데일리 등 24건이 함께 보도됐어요.",
+   "total_heat": 1640.0,
+   "news_count": 25,
+   "traffic": "200+",
+   "summary": "\"신동빈·이해진…‘붉은 양의 해’ 맞는 재계 주역은\" — 이데일리 등 25건이 함께 보도됐어요.",
    "related_naver": [
     "롯데그룹 채용",
     "롯데그룹 위기",
@@ -1142,20 +1125,37 @@
     "31일"
    ],
    "first_seen": "2026-12-29T01:25:24+09:00",
-   "last_seen": "2026-12-29T06:25:22+09:00",
+   "last_seen": "2026-12-29T06:40:25+09:00",
    "in_realtime": true
+  },
+  {
+   "rank": 7,
+   "keyword": "서울 이랜드 fc",
+   "heat_score": 70,
+   "peak_heat": 81,
+   "appearances": 26,
+   "best_rank": 3,
+   "total_heat": 1640.0,
+   "news_count": 24,
+   "traffic": "1000+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-29T00:10:23+09:00",
+   "last_seen": "2026-12-29T06:10:24+09:00",
+   "in_realtime": false
   },
   {
    "rank": 8,
    "keyword": "화사",
    "heat_score": 66,
    "peak_heat": 72,
-   "appearances": 26,
+   "appearances": 27,
    "best_rank": 4,
-   "total_heat": 1504.0,
-   "news_count": 24,
+   "total_heat": 1550.0,
+   "news_count": 26,
    "traffic": "100+",
-   "summary": "\"지수, 핑크빛 풍선 사이에서 뽐낸 독보적 미모…추운 겨울 화사해져 [MHN:피…\" — MHN스포츠 등 24건이 함께 보도됐어요.",
+   "summary": "\"화사, 대만 행사 '30분에 4억'설..대행사 \"합당한 개런티\"\" — 스포츠조선 등 26건이 함께 보도됐어요.",
    "related_naver": [
     "화사 굿굿바이",
     "화산귀환",
@@ -1167,38 +1167,30 @@
     "30분"
    ],
    "first_seen": "2026-12-29T00:25:23+09:00",
-   "last_seen": "2026-12-29T06:25:22+09:00",
+   "last_seen": "2026-12-29T06:40:25+09:00",
    "in_realtime": true
   },
   {
    "rank": 9,
    "keyword": "에이티즈",
-   "heat_score": 62,
+   "heat_score": 60,
    "peak_heat": 69,
    "appearances": 23,
    "best_rank": 7,
    "total_heat": 1402.0,
    "news_count": 98,
    "traffic": "100+",
-   "summary": "\"에이티즈 우영 소속사 공개 압박? 7년 재계약 끝나면 “회사 대우에 따라‥”…\" — 뉴스엔 등 98건이 함께 보도됐어요.",
-   "related_naver": [
-    "에이티즈 우영",
-    "에이티즈 나무위키",
-    "에이티즈 산"
-   ],
-   "related_topics": [
-    "열애설",
-    "부인",
-    "소속사"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2026-12-29T01:10:44+09:00",
    "last_seen": "2026-12-29T06:25:22+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
    "rank": 10,
    "keyword": "2028",
-   "heat_score": 56,
+   "heat_score": 54,
    "peak_heat": 84,
    "appearances": 19,
    "best_rank": 3,
@@ -1219,5 +1211,5 @@
   "news_count": 25,
   "at": "2026-12-28T23:55:25+09:00"
  },
- "daily_runs": 27
+ "daily_runs": 28
 }
