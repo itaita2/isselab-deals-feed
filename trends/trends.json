@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-28",
- "updated_at": "2026-12-28T13:10:24+09:00",
- "updated_at_unix": 1798431024,
+ "updated_at": "2026-12-28T13:25:21+09:00",
+ "updated_at_unix": 1798431921,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,39 +14,411 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 8,
+   "ok": 10,
    "total": 10
   },
   "google_suggest": {
-   "ok": 9,
+   "ok": 10,
    "total": 10
   },
   "google_news_rss": {
-   "ok": 9,
-   "total": 564,
+   "ok": 10,
+   "total": 460,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 1,
-   "total": 5,
-   "http": 200
+   "ok": 0,
+   "total": 0,
+   "http": null
   },
   "news_provider_last": "google_news",
-  "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-28T13:10:24+09:00"
+  "news_provider": "Google News",
+  "fetched_at": "2026-12-28T13:25:21+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "이기인",
-   "prev_rank": 1,
-   "rank_change": "-",
-   "traffic": "500+",
-   "heat_score": 86,
-   "news_count": 37,
+   "keyword": "과천선",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 76,
+   "news_count": 14,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"이기인, 이 대통령에 학생들과 직접 소통 촉구…천하람은 순천 도보 대장정\" — 서울뉴스통신 등 37건이 함께 보도됐어요.",
+   "summary": "\"의왕시민이 뽑은 2026년 최고 뉴스는 ‘위례~과천선 의왕 연장’\" — 프레시안 등 14건이 함께 보도됐어요.",
+   "related_naver": [
+    "위례과천선 노선도",
+    "위례과천선",
+    "과천 선바위 맛집",
+    "과천 선바위 카페",
+    "위례과천선 우면역",
+    "위례과천선 자곡역",
+    "의왕 위례과천선",
+    "위례과천선 착공"
+   ],
+   "related_topics": [
+    {
+     "label": "위례과천선",
+     "from": "news"
+    },
+    {
+     "label": "강남",
+     "from": "news"
+    },
+    {
+     "label": "사업자",
+     "from": "news"
+    },
+    {
+     "label": "박수민",
+     "from": "news"
+    },
+    {
+     "label": "과천선 노선도",
+     "from": "suggest"
+    },
+    {
+     "label": "과천선 급행화",
+     "from": "suggest"
+    },
+    {
+     "label": "과천선 범계역",
+     "from": "suggest"
+    },
+    {
+     "label": "과천선관위 산불",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "의왕시민이 뽑은 2026년 최고 뉴스는 ‘위례~과천선 의왕 연장’",
+     "source": "프레시안",
+     "published_at": "2026-12-28T13:07:42+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5obXRvcHQwSHRXZFY0UDh0Z1pzQ2lfbWFESjNuSm5SYXF3YTd0UUdoNl9pVVZiNTAtcEtQRzhGMVhQWko5YkhNRXlrb01nOUNHOU0zMDAwVkhyVFRuQm1ZQXdndlFJd3lwUHo4?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "의왕시, 올해 10대 뉴스 발표…'위례~과천선 의왕연장 국가철도망 구축계획안 반영' 1위 선정",
+     "source": "경인방송 뉴스",
+     "published_at": "2026-12-28T12:16:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtSEVZNjFtTzBrQlRRNnV3OTVMdXhfOU1SbGZKdHlhb0pvSjg3ckNpSlQ5enVvcV91VUYzNUJKNnB3c3hVem5HRGV6VlJ2b1o2NUlDS2kxVUpwbHk3VEozSkU0UDLSAWhBVV95cUxOQnh2enhhd1VhWVk1UUo3LXpDV1BsZGpOS0RaTnFjQmZoUUE0c0FvU2sydmpPaDBrZGpQM1VFVkczNVp4NldVOVNjaUlmem9nVXJnZkNqd2JTQ1BnV1ZoS3VwVl9Edm5rYg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "의왕시, '2026년 10대 뉴스' 발표…1위 위례~과천선 의왕연장",
+     "source": "수도권지역뉴스",
+     "published_at": "2026-12-28T11:08:47+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yOVR5X01mSDBkMTZ3TnFESFVLUW45X2Mzb1BCU0xlX05ZM2RKRmpJTU5aQ3JWZzk3NU1mYUkwV2tQZndmLWxnYWhmM3lpc0x5OHNabzItdE5ZUms1d1pubElhc3hWM2xv?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "위례과천선 본선, 사업자 선정 절차 착수이소영 의원 “양재IC역 신설 추진 근거 마련”",
+     "source": "뉴스데일리",
+     "published_at": "2026-12-28T10:05:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBid2pHRTdHaWFYTjFIeWxaZGF0dXNjdEg5U3FpS3BPR2JDWEJ6a3J1ZXBSTGdfdU5WZGUtSllONVg4Z0VGVHRnRkNYOWZGOS1rMC1zOFZIMlRXbVlkNVJ3SHhsTkxaUDNodDJn?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"위례과천선 양재IC역 신설 추진\"…국토부, 제3자 제안공고",
+     "source": "뉴시스",
+     "published_at": "2026-12-28T09:47:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VMkcwMEJBQl9pSGx0VU9IVW05MjBMZWZ5QmpZeXhfbl9oXzluaVJrMnl6dWZsbWZuUThyME4yUUlvbTRoc29qUjc5b0xjckt5cEpzVlk0U2hTVEFCZnJkTdIBeEFVX3lxTFBneGppWFh4TmlRNkZjeDNPNklTTm5zWlowR2lFMnVyTjJaLWFNcTVjUmNESmFVSXJXbTJSLU9LelY5Tk9taFdPSGRCamJ0dldTMU5BWExsdC1JazNuZWxqcWtRS3ctRzByaHlSWHRURWlfRXhKRHVpWQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-28T12:20:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "조진웅",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "2000+",
+   "heat_score": 86,
+   "news_count": 18,
+   "news_new_1h": 2,
+   "news_provider": "Google News",
+   "summary": "\"조진웅 복귀작 tvN ‘두번째 시그널’…오늘 8회로 종영\" — 재경일보 등 18건이 함께 보도됐어요.",
+   "related_naver": [
+    "조진웅 소년범",
+    "조진웅 이슈",
+    "조진웅 근황",
+    "조진웅 죄",
+    "조진웅 시그널2",
+    "조진웅 복귀",
+    "조진웅 나무위키",
+    "조진웅 소년범 죄목"
+   ],
+   "related_topics": [
+    {
+     "label": "시그널",
+     "from": "news"
+    },
+    {
+     "label": "두번째",
+     "from": "news"
+    },
+    {
+     "label": "종영",
+     "from": "news"
+    },
+    {
+     "label": "최종회",
+     "from": "news"
+    },
+    {
+     "label": "조진웅 근황",
+     "from": "suggest"
+    },
+    {
+     "label": "조진웅 논란",
+     "from": "suggest"
+    },
+    {
+     "label": "조진웅 부인 김민아",
+     "from": "suggest"
+    },
+    {
+     "label": "조진웅 은퇴",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "조진웅 복귀작 tvN ‘두번째 시그널’…오늘 8회로 종영",
+     "source": "재경일보",
+     "published_at": "2026-12-28T13:21:09+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XeGtSZjluQm4wcEtHMzU3WTQ3dFAtQldESXEwYlp2WU5ZUVUtSkxQX21GV2k2UWZJRHFVbHNSM0JQQk83b1hrMjJwbw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘조진웅 리스크’ 안고 달렸다…우여곡절 끝 종영 앞둔 韓 드라마 (‘두번째 시그널’)",
+     "source": "MHN스포츠",
+     "published_at": "2026-12-28T12:42:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pR2x4MmVPWU9pV1BUZUlUb0ZhNlJ5NEFIODhIMUxGYnJtNkhKcGF6a044T0hCVWNvS3dBY0p6UGdoLTBJaWhHU2pva25jckVNSEVxM0U3WkR1R2ZKTF82WHJyaw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'두번째 시그널' 오늘 최종회, 조진웅 마지막 모습은?",
+     "source": "bnt뉴스",
+     "published_at": "2026-12-28T10:22:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mR1pzdDRyb3J5dTk2QS0wLVpvX2RhU3d1Y09FdXVrOEFZRXcySHZySUQ2cHlDTFQyOHItUU44aFd0NkZiaEtWMFVpYjZJNmtKanBkREpwWXNEa19yRnJ1RDNoYjA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘소년범 전력’ 조진웅, 오늘(28일) ‘진짜’ 연예계 은퇴…’두번째 시그널’ 최종회 방영",
+     "source": "MHN스포츠",
+     "published_at": "2026-12-28T09:56:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jcUdsQklyNVc1aW5YNmtuRTZkNmd0bFAzckh1cFZmam5iZjU4Mm8xdzNMRWxCcUY2Um9GRkUtcUpLeXhMMEczVmlnUWRlUlU0WVljX0tiSE5Cb0JrR1p6U25Iaw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘소년범 논란’ 조진웅, 오늘 진짜 연예계 은퇴…‘두번째 시그널’ 오늘 종영",
+     "source": "매일경제",
+     "published_at": "2026-12-28T08:28:09+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BWi02NmtjOXRoc1BrZDlydWZfVHFMVTI2dDMxS2tkVk1wUzYyb1VmMlY1X3k4cmREWFBvYUh1b1ZHMkEyamN5M2UzM3RubTg1d2FvT0Y1Wk9JMENKQVl5c0tBY2ZuQQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-28T12:10:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "황현필",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 69,
+   "news_count": 13,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"\"나쁜 어른들에 이용당하지 않길\"…황현필, 민주당 떠나며 남긴 당부\" — 연합뉴스TV 등 13건이 함께 보도됐어요.",
+   "related_naver": [
+    "황현필 대학",
+    "황현필 학력",
+    "황현필 고향",
+    "황현필 탈당"
+   ],
+   "related_topics": [
+    {
+     "label": "대학생들",
+     "from": "news"
+    },
+    {
+     "label": "나쁜",
+     "from": "news"
+    },
+    {
+     "label": "이용당하지",
+     "from": "news"
+    },
+    {
+     "label": "집회",
+     "from": "news"
+    },
+    {
+     "label": "황현필 프로필",
+     "from": "suggest"
+    },
+    {
+     "label": "황현필 탈당",
+     "from": "suggest"
+    },
+    {
+     "label": "황현필 정치 성향",
+     "from": "suggest"
+    },
+    {
+     "label": "황현필 민주당 탈당",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "\"나쁜 어른들에 이용당하지 않길\"…황현필, 민주당 떠나며 남긴 당부",
+     "source": "연합뉴스TV",
+     "published_at": "2026-12-27T15:24:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nMlJLcm9FVWhHZzl4Uk5yUkhGSlpCRi1hdF9wbkczNzRyTnJEX3ZpZ05vRWt1SmVRNnRROGR0YXRoR0c1SzJyOHh3ajkxZHBfZHpNaExNYm1lWkphRVNEZDZlZzZNcEU?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“대학생들, 나쁜 어른들에 이용당하지 않길”…민주당 떠나겠다는 황현필의 당부",
+     "source": "서울Pn",
+     "published_at": "2026-12-27T13:57:47+09:00",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTkJ2Qm53bnpVR2JOVXEzM1RpRHpsXzVCT21wXzAtWUNoUXpmOWdDdXVKekU2Y3VaNWJwTWFvbUZRalVYSUE0NTBXM29GWThqSVNUa2kyQzZoN2YyXzRadHVNbmczd0EtVUhwUS13RzlaS1JFXzZFZ1pDSVpWNVNPLVZDekxwcXFETnF1Rnh3UGJPSjg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "황현필 “집회 방향 잘못”…최태성 “청심이 천심”",
+     "source": "재경일보",
+     "published_at": "2026-12-27T05:19:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9acGJJM2xqc3ZpYkUxSFBwRVF3MmNYOFZNYVZYZkRrTmF4Z0VQMmVSWGJVS2VITEhDN3VyU3RpT1lJbkVOTkdRTEZiNA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "역사강사 황현필 “대학생들, 나쁜 어른들에 이용당하지 말아야…집회 방향 잘못”",
+     "source": "헤럴드경제",
+     "published_at": "2026-12-26T14:49:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LUC11NlVaUU04ZUw4aUtVN3RDck1pUUgyc3VtM1Vyamt1bE9lVndScGpqQWdwX3RZcnZOMTQ1RXpnSmE2M1pnSGNZOExoT2dMY2N0TmxR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "황현필 “대학생들, 나쁜 어른들에게 이용당하지 않았으면”",
+     "source": "재경일보",
+     "published_at": "2026-12-26T14:25:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9TQ0hqa0FKdnRHZVV5NHFOY1k4ZzZqZmVGS3BpX2RKUnFPLUEyVDZHQ0ZxSkJUaTZlTVpzOUxmYmNkcjRNcEpURDlHUQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-28T12:10:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "서민금융진흥원",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 75,
+   "news_count": 92,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"세종시 “금융정책기관 5곳 이전하면 재정·통화·금융 '원팀' 가능”…한은법 개…\" — 위키트리 등 92건이 함께 보도됐어요.",
+   "related_naver": [
+    "서민금융진흥원 고객센터",
+    "서민금융진흥원 대출",
+    "서민금융진흥원 재무상담",
+    "서민금융진흥원 소액대출",
+    "서민금융진흥원 채용",
+    "서민금융진흥원 교육",
+    "서민금융진흥원 전화",
+    "서민금융진흥원 위치"
+   ],
+   "related_topics": [
+    {
+     "label": "출연",
+     "from": "news"
+    },
+    {
+     "label": "지원",
+     "from": "news"
+    },
+    {
+     "label": "SK",
+     "from": "news"
+    },
+    {
+     "label": "800억원",
+     "from": "news"
+    },
+    {
+     "label": "서민금융진흥원 소액생계비대출",
+     "from": "suggest"
+    },
+    {
+     "label": "서민금융진흥원 금융교육포털",
+     "from": "suggest"
+    },
+    {
+     "label": "서민금융진흥원 청년재무상담",
+     "from": "suggest"
+    },
+    {
+     "label": "서민금융진흥원 인증센터",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "세종시 “금융정책기관 5곳 이전하면 재정·통화·금융 '원팀' 가능”…한은법 개정·노조 반발은 변수",
+     "source": "위키트리",
+     "published_at": "2026-12-28T12:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWODV3cXd1cTBOcXlMWUotNmM1cUItQVVrbDZQc2dIM0NqYk5Kd0NmM2ROQWZzMnduT2p3QkFOVWtvS0hRVUxCRjEzZFVTM1RRaUV6djV3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김덕순 하나펀드서비스 대표, “금융취약계층 새 출발 기회 마련”",
+     "source": "비즈월드",
+     "published_at": "2026-12-28T12:02:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16ek9MYjkyUTZtb2dtb2M4OVBHUE9NYnE0SW14c3BjU21Lc1BrVS0zSDNEOWwtakp2QUMtRzRJczhSaC16b0FseU9HcmMzLTBjVHRyR2xZanNIemtKSGYyNldRR2dmVkNqc1E?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"얼마 빌려줬나 넘어 얼마나 지켰나로 포용금융 평가해야”",
+     "source": "한국금융신문",
+     "published_at": "2026-12-28T11:38:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56dlMyOU1NYXVCV0dQZ3NDRV81WjNkQWNiVldfenkwbUVNaGRhQndTTEVmY3dGVWV6eGx3dDdQTTBDUXRvbnlISnNkNGFyT2VfZW54YzFCSUlVenJiZi1oWFFZWEF5cERQOFNmVXBaamJCZkUyTjFVZWNLTTY?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"경제교육으로 사람을 살리고, 금융교육으로 희망을 키운다\"",
+     "source": "한국NGO신문",
+     "published_at": "2026-12-28T11:06:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpZFNPR216cDNhc0Q1dENZUFQ0LWZ4MDltVzB5U1d3RDRyNnktb1FSSkJEOHBOY01wWGw3OTRkb1ZBZTdmWXJ4WVVQazUzVF9Hai1iTXQtbF8yamtEa1NEMXRLU0VlNzNM?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "조성목 서민금융연구원장 \"포용금융 종합평가체계, 현장과 괴리돼\"",
+     "source": "톱데일리",
+     "published_at": "2026-12-28T11:06:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Vd1hHWVB0WFB5V25xN3JMVVdEcFo4N0NnTl9hZ09sYkZvTU5qTi1oN3NXdk03NXRVTjVaM19NUVhHRWV5ajFXYnN0clVzZC1k?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-28T12:10:00+09:00"
+  },
+  {
+   "rank": 5,
+   "keyword": "이기인",
+   "prev_rank": 1,
+   "rank_change": "▼4",
+   "traffic": "500+",
+   "heat_score": 74,
+   "news_count": 35,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"이기인 “학생 목소리 들으라”…대통령 입장 촉구\" — 재경일보 등 35건이 함께 보도됐어요.",
    "related_naver": [
     "개혁신당 이기인",
     "이기인 단식",
@@ -62,15 +434,15 @@
      "from": "news"
     },
     {
-     "label": "탄핵",
-     "from": "news"
-    },
-    {
      "label": "비대위원장",
      "from": "news"
     },
     {
      "label": "발언하는",
+     "from": "news"
+    },
+    {
+     "label": "조희대",
      "from": "news"
     },
     {
@@ -86,11 +458,18 @@
      "from": "suggest"
     },
     {
-     "label": "이기인 프로필",
+     "label": "이기인 개혁신당",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "이기인 “학생 목소리 들으라”…대통령 입장 촉구",
+     "source": "재경일보",
+     "published_at": "2026-12-28T13:00:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10MTdwTXFUQWVxbWlBYWlxelJFM1BEUkE3cnJiZmVSRkZxZ0l3dTlENVhuaEpDUjkzck8tTUxqczBvY1hfaktjRGlCWQ?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "이기인, 이 대통령에 학생들과 직접 소통 촉구…천하람은 순천 도보 대장정",
      "source": "서울뉴스통신",
@@ -118,28 +497,21 @@
      "published_at": "2026-12-28T11:06:31+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zaXQ3VnQydkVjUmE0bGlNX2poaGFqb0JhQ1VMZnFOTU1BOGZwMHN4QUxlYVRob05rbTdISGtHRWlVX21rOVZ1UTlyZw?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "이기인, '보수연대' 일축한 장동혁 향해 \"張 아니어도 상관없다…누구든 함께\"",
-     "source": "데일리안",
-     "published_at": "2026-12-28T11:06:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mSy1qYm81dy12SHFBVEVPV0NlMHhNV0c0QjIyRENGX2pWOW9hWDhTYjhPalVFbnFVZ083aHZGbXpWY29rWmVtOGExUVo0WlJRRVdibw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-28T11:50:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 6,
    "keyword": "한국고속철도",
    "prev_rank": 2,
-   "rank_change": "-",
+   "rank_change": "▼4",
    "traffic": "500+",
-   "heat_score": 81,
-   "news_count": 24,
+   "heat_score": 68,
+   "news_count": 23,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"[횡성뉴스] 횡성 KTX 이용객 5년 새 2배 껑충 뛰었다\" — 횡성신문 등 24건이 함께 보도됐어요.",
+   "summary": "\"[횡성뉴스] 횡성 KTX 이용객 5년 새 2배 껑충 뛰었다\" — 횡성신문 등 23건이 함께 보도됐어요.",
    "related_naver": [
     "한국 고속철도 역사",
     "한국 고속철도 속도",
@@ -219,16 +591,16 @@
    "pub_at": "2026-12-28T11:50:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 7,
    "keyword": "고성군",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "▼4",
    "traffic": "100+",
-   "heat_score": 78,
-   "news_count": 94,
-   "news_new_1h": 5,
+   "heat_score": 66,
+   "news_count": 99,
+   "news_new_1h": 8,
    "news_provider": "Google News",
-   "summary": "\"고성군, 새해부터 산후조리비 120만 원으로 인상 > 뉴스데스크\" — MBC 강원영동 등 94건이 함께 보도됐어요.",
+   "summary": "\"경남 고성동부농협, 청년조합원 활성화 간담회\" — 농민신문 등 99건이 함께 보도됐어요.",
    "related_naver": [
     "경남고성군청",
     "고성군 날씨",
@@ -257,72 +629,72 @@
      "from": "news"
     },
     {
-     "label": "고성군 날씨",
-     "from": "suggest"
-    },
-    {
      "label": "고성군청",
      "from": "suggest"
     },
     {
-     "label": "고성군청 홈페이지",
+     "label": "고성군 날씨",
      "from": "suggest"
     },
     {
      "label": "고성군 인구",
      "from": "suggest"
+    },
+    {
+     "label": "고성군수",
+     "from": "suggest"
     }
    ],
    "articles": [
     {
+     "title": "경남 고성동부농협, 청년조합원 활성화 간담회",
+     "source": "농민신문",
+     "published_at": "2026-12-28T13:19:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hU3RTcWY2MHNhZGtLbkp3Nk5GeXFXZ0N2VG5CTVVwVXk0MlUwOHNQOEtPal9zMm5ZdGhOUlRMcGRHU2o3NHZ3M3dNOXVWM0lnN3VHVTdmVHhmQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "고성군 '레미콘 업종 변경 불가처분' 행소 2심도 승소",
+     "source": "뉴시스",
+     "published_at": "2026-12-28T13:16:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Fc2h0N2JUcDJxdmRIX3ZZUmZGM21IYS1wbHpwdVhBWHFWMFNWU0xRVlJPVVBYaTBEU3ZjNldMM3JhVFROc1JCZmtMemVYc2d6eHF3TkdrMWxXSGRaZWR5LdIBeEFVX3lxTE5hSDNNdzJhMzRlQ1FBOEtOeDJjbERTZVhjeXJMajZwTkxMMVZ5aXNZdHgzWVNnN1REU1FVQ01kRzNwbERYZzROUDMzRDhyZUQzTzItenBSdm9rSE5lWUUxSUVtRl91aHNsZXZnTjJVTzhINE1QbnhCQg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "정점식 의원, 통영·고성에 이웃돕기 성금…누적 1억",
+     "source": "뉴시스",
+     "published_at": "2026-12-28T13:14:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50bXExVHY5blpJeU9ZcUh6ZnI0OW1uLUNzV1FuWlc3UVB1cFFVeFdTNWRpOUZBdVJBX19hWFRzTEExOGxoSENsbnAzcEVUX3QyR3I4bkw2YkdtWHpzSThBbtIBeEFVX3lxTE1sb0tlQkZpY2ZhU25OVXhzT2l1TnBfTk40OWxKeklCWDJDanY3VGRPU1U4bEc3alBYYzNtbXIyTEpIX201ZkROWjdXaGt4WjFlU21uQjJJV2RZak92TVZNc3FLb0tteFBBXzVHajlXMldBZ3BzcFgxeg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "고성군 2027년부터 산후조리비 지원금 120만원으로 인상",
+     "source": "강원일보",
+     "published_at": "2026-12-28T13:13:49+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aVFU2a215QjUyRjB5bVdfUU4xbndGWU4tb1JiOXBibGpOLWhkYk9FZkxjbVBCT2hOVkFFNGc4TmZiUmJPZ0hIMkRGSzNNWlVnQUZ0LXU3V3Y3Rk0?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "고성군, 새해부터 산후조리비 120만 원으로 인상 > 뉴스데스크",
      "source": "MBC 강원영동",
      "published_at": "2026-12-28T13:05:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pYV9fdWN3NXFPSS1qUEN2SG1fYlBfQjFBWkJaa2JySUZIY252enJkdmh4Zm50aUxVaFdtM2diSm96cENHYUQtUHJiVGc1dnZDeFZGYTIxUm4xM25DT3c?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[동정] 함명준 고성군수, 송지호 동해북부권 거점관광자원화사업 현장점검",
-     "source": "전국매일신문",
-     "published_at": "2026-12-28T12:48:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQUHFGNHNiZDVOTFRYMEV1cktjai1acGVCaEFmVng1V2dlN2JUYm1ORnZINVVFWE9Ua29KVXdMN0ZJNEVtZjBBb3ZsQ3E1aUd5b2J1UFRZM1JCRmc4MkFTVlN2cWNIME5TSGVBY2N3?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "고성군, 레미콘 업종변경 불가처분 행정소송 2심 승소",
-     "source": "웹이코노미",
-     "published_at": "2026-12-28T12:37:12+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50dHNkYV9UQXhyeU5vYnJZNHBSd2lycGhrUmIzQ0RrMU10TnZscTI2djFTd0tPZE9CZVVQenZXX0xkdEpZRjBXcExlRENQOXdnUGw2U1ZJYXF5S2lDX1pmeFplTWtsR2kyRXBnQlVZd3d5dw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "고성군, 청소년 25명과 함께한 안보‧진로 탐험의 시간",
-     "source": "웹이코노미",
-     "published_at": "2026-12-28T12:36:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yZlRBSTBBZlFOT2tRbDQzaHgzX1VPYzRESGJPRVJSNDV0MmNGZ2FadEROZzNSX0tGaXI4WUVTTWcxeTZCT1NLbkdOU2RxRFNDb1FORVc0eDlKaGl3MUYtRUFiNkQ4cl9yV1c4UkdCWjBUdw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "고성군, 레미콘 업종변경 불가처분 행정소송 2심 승소",
-     "source": "글로벌뉴스통신GNA",
-     "published_at": "2026-12-28T12:21:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83dmxTTncxbHNBSnNIaHA1a1psQThBZ2ZiZDlscGhkOUEyWjc0clkyRDFkTGNzTFlKcDNtTHJacTJQbVZFWEZMNk04V0RqaEt0LV92MWxCZVpBeWhuandfS0hSa0hzaWlMWC1tOXA4djFkY3I3?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kc2xlU1Z6V3hLNW5rRjlGRE12ZjJ4NG41TDMxX2pscHkyZ2ZvRlYtYUdIY21vMVRxWGpNdEJwUnVkZHlieTl1c1UxQQ?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-28T11:50:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 8,
    "keyword": "로봇",
-   "prev_rank": 3,
-   "rank_change": "▼1",
+   "prev_rank": 4,
+   "rank_change": "▼4",
    "traffic": "2000+",
-   "heat_score": 91,
+   "heat_score": 79,
    "news_count": 100,
    "news_new_1h": 6,
    "news_provider": "Google News",
-   "summary": "\"한국외과로봇수술학회·인튜이티브, 로봇수술 인재 양성…수술 영상으로 역량 인증\" — 전자신문 등 100건이 함께 보도됐어요.",
+   "summary": "\"GPT가 로봇 AI를 이겼는데도 왜 살 만한 로봇주는 아직 없을까?\" — 네이버 프리미엄콘텐츠 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "로봇청소기",
     "로봇 관련주",
@@ -359,20 +731,27 @@
      "from": "suggest"
     },
     {
-     "label": "로봇랜드",
+     "label": "로봇청소기 추천",
      "from": "suggest"
     },
     {
-     "label": "로봇청소기 추천",
+     "label": "로봇아빠",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "한국외과로봇수술학회·인튜이티브, 로봇수술 인재 양성…수술 영상으로 역량 인증",
-     "source": "전자신문",
-     "published_at": "2026-12-28T13:01:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcXpmQ05KX1l3SWtGa1U5VlAxRkI2RnNoWFU3UEVVb0M5ZWpuU0tfWlJDYVFTVHFrbXVxVkRSMk51d3hnQjFwVDJmempYZVVRdm9nOXdVN0FKNnVKU0xVcEdDX0NJd0pMY2stYTByTmRVY0w2RDNKX1JPNE1idUJFakVhZVpXWTBUSmdKOUlHbDh2bDNrY0NCZHUtSUZTcVh2U1FteWVfVzl2cXBFRDhxR2k0RkJDbmFpaVZjSF9TWjdzbi1KdkQyWmRSNzFpbG1YV1RPb3JtVQ?oc=5",
+     "title": "GPT가 로봇 AI를 이겼는데도 왜 살 만한 로봇주는 아직 없을까?",
+     "source": "네이버 프리미엄콘텐츠",
+     "published_at": "2026-12-28T13:11:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90al9Dc2o4TlJOYlFiTGpJb2tGRHF3YVdVSGR0MVpTUmp6cmt0QmZYYkcwMjhJUWd3bTBnMDZadzl1ZnFiZmRDWGMtV3BxdWVFcW1wM2owM0QxWWFfQ3Ytd0ZJdjZod19iVEczT19tX0FvRVdMaktFWlRfa1g?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "운전석 비우고 배달도 로봇이…새해 무인 운송 시대 열린다",
+     "source": "지디넷코리아",
+     "published_at": "2026-12-28T13:09:10+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2bVpSMGZQTDI3YXN0dUhfV21qYVRYOFY3d1RSME5PWjRrZkt0bEp0LTBJaUNBb0NjZ2hWcTZVUGVnTC0tUFNOWEZ6cTNzMkFQamUyeEhR?oc=5",
      "provider": "google_news"
     },
     {
@@ -383,36 +762,29 @@
      "provider": "google_news"
     },
     {
+     "title": "해운대백병원, 다빈치 SP 로봇수술 1000례 달성",
+     "source": "의학신문",
+     "published_at": "2026-12-28T13:00:40+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OaHdPMUNsT0lURFppTXBjNWxCZXZ6Q0t3V0tEanduMkdhaGtLb1UyLV8zY2haU0VNV3BWWUZlbU5NLVVKelI0YmxzTVN6ampGQnVyZUMxQTJLb2NFXzlJREhVVmJHYXFpVmc?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "포항에 주문형 로봇 생산시설 구축…1천800억원 투자",
      "source": "매일경제 마켓",
      "published_at": "2026-12-28T12:37:16+09:00",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96R29Md3RMOE1ScUV3ekhsM3phQkFiUjEtOUk2T090T0h3bm1jQXFNRFAyaDJZMVBNSjFoMXVsalZ0eUQ0WGlGMmIxRm1fUkxhV2c?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "로봇에 ‘반사신경’ 구현한 에이드올, MYSC서 10억 원 투자 유치",
-     "source": "벤처스퀘어",
-     "published_at": "2026-12-28T12:26:12+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8yaEgzUUJfc1BwaFVKSGp3N3R1eW5wZXd5ZlVIVi1BN2pLZlpkZ3ZuVHdreFlBTlVhaUMyQVZvSDNYS0swVHdUZ3NwanUxcTQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "영유아 재활로봇, 병원 넘어 복지관 뚫었다…국내 첫 도입",
-     "source": "동행일보",
-     "published_at": "2026-12-28T12:13:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0ya05JbFlyajc4Wl83ZXF0VnZZanRZaWlsOTBXWDlzZkFYOUdVaHphZk04aTk2RF8xWHBRdFkwcTBUaE9CNDh5SnZsN2RSaWRXX3JkWWtLNmJqY1M3ZDluUFRrNjNlTkpv?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-28T11:30:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 9,
    "keyword": "이지현",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "prev_rank": 5,
+   "rank_change": "▼4",
    "traffic": "1000+",
-   "heat_score": 80,
+   "heat_score": 68,
    "news_count": 52,
    "news_new_1h": 1,
    "news_provider": "Google News",
@@ -501,16 +873,16 @@
    "pub_at": "2026-12-28T11:30:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 10,
    "keyword": "포포비치",
-   "prev_rank": 5,
-   "rank_change": "▼1",
+   "prev_rank": 6,
+   "rank_change": "▼4",
    "traffic": "1000+",
-   "heat_score": 69,
-   "news_count": 13,
-   "news_new_1h": 1,
+   "heat_score": 57,
+   "news_count": 14,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"[오피셜] ‘월드컵 토너먼트 진출’ 사령탑이 K리그에 온다? “클럽 축구에서…\" — 인터풋볼 등 13건이 함께 보도됐어요.",
+   "summary": "\"포포비치, 호주 대표팀 감독직 사임…K리그1 울산 부임설\" — 뉴시스 등 14건이 함께 보도됐어요.",
    "related_naver": [
     "포포비치 수영",
     "포포비치 축구"
@@ -521,15 +893,15 @@
      "from": "news"
     },
     {
+     "label": "클럽팀",
+     "from": "news"
+    },
+    {
      "label": "감독",
      "from": "news"
     },
     {
      "label": "축구대표팀",
-     "from": "news"
-    },
-    {
-     "label": "클럽팀",
      "from": "news"
     },
     {
@@ -551,6 +923,20 @@
    ],
    "articles": [
     {
+     "title": "포포비치, 호주 대표팀 감독직 사임…K리그1 울산 부임설",
+     "source": "뉴시스",
+     "published_at": "2026-12-28T13:10:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94dHRGcU1ya0hDSWhkNTF0aFpnS3pITGdKNUxjbjdUOXlsS0IxRi04QnV2RXZYQkxMREpBQnNfVTQtdndGaVdrS3J4WXNsbXhYTE9jUGdxNVM4cy1iaC1DVNIBeEFVX3lxTE5wb045REplV3dyTUNtdW9CQkRlcUZZRlhkWnRuSy1qZlhxWF9VTVFMUU5HNDh1OUR0LUp6NHpmeUpGd3ZSbWRNN1lJLUVLUGFId1J5Q1d2UEtoU0lnTHZFTGVQMFZSbGM5bkJESFVBUEtwTnVsckF0TA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "토니 포포비치, 호주 대표팀 떠나 K리그행 합의 보도",
+     "source": "재경일보",
+     "published_at": "2026-12-28T12:49:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5pSjVTQW9NbFVpaUlwVW1TUWd6Q2RmM0R0UmVCd0U0eGJabUN0bTZyZ0lqd0xLUUU3ZkFFSVVpUnJ0RTc1LVRYbWtlaw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "[오피셜] ‘월드컵 토너먼트 진출’ 사령탑이 K리그에 온다? “클럽 축구에서 새로운 기회 모색하기 위해 호주 국대 감독직에서 물러난다” 발표",
      "source": "인터풋볼",
      "published_at": "2026-12-28T12:45:00+09:00",
@@ -565,362 +951,14 @@
      "provider": "google_news"
     },
     {
-     "title": "포포비치 호주 축구대표팀 감독 사임…K리그1 울산 지휘봉 잡나(종합)",
-     "source": "연합뉴스",
-     "published_at": "2026-12-28T11:36:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQU0diZS01UFpENTBKeVh1NFBJMWJZRUQ5X0R1M1E4dzkyUmNzVDZiay1uMkVFdlA4elNWNDM2QzFEYkZjOXlLellVZVJicjFOOUg1Zzhjd1BUaGvSAWBBVV95cUxNd3BEMnZDTHFKOTZSMEJBVzdnZkRPeUJfcUlGaUlsZVppbTdsWXdvYTZHSUtSSWJJU2IyQUlPbXdFaGNXaWtXR3RYUmFBeTJaOFpWeUt2Wi1zTXc0c2tPck0?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "호주 포포비치 축구대표팀 감독 사임…클럽팀 복귀 추진",
      "source": "재경일보",
      "published_at": "2026-12-28T11:30:44+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBmMGtqeDlEd2g1OWRLbDcxdDVCem5ZdkRQYjhvYzBtWVJ6bWx3cWo1THQtR3BQakhNOXBCMldqaGprRjJKVzdSSTQ3WQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "[오피셜] 벤투 이어 외국인 감독 ‘또’ 탄생하나…호주 대표팀과 작별한 포포비치, K리그 입성 유력",
-     "source": "포포투",
-     "published_at": "2026-12-28T11:07:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCYUxzdXVOMWZ6ZEdTZHpSRWdyZy0tajYxMEc4OTcxY0J1ZnpwTVlQenp5SlhDOFFTakhGa1NpbW5GaC1TMURBNF8tNGxfX1NUdC1FMmNkbDk0OTlySDVabDlOS0EwdXdrcTNlaWJfNm1mdw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-28T11:30:00+09:00"
-  },
-  {
-   "rank": 7,
-   "keyword": "la 클리퍼스 대 필라데피아",
-   "prev_rank": 6,
-   "rank_change": "▼1",
-   "traffic": "500+",
-   "heat_score": 56,
-   "news_count": 5,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"르브론 제임스, 허리·좌골신경통으로 클리퍼스전 결장…시즌 8번째\" — 이투데이 등 5건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "르브론",
-     "from": "news"
-    },
-    {
-     "label": "NBA",
-     "from": "news"
-    }
-   ],
-   "articles": [
-    {
-     "title": "르브론 제임스, 허리·좌골신경통으로 클리퍼스전 결장…시즌 8번째",
-     "source": "이투데이",
-     "published_at": "2026-12-27T21:40:00+09:00",
-     "url": "https://www.etoday.co.kr/news/view/2665749",
-     "provider": "bing_news"
-    },
-    {
-     "title": "르브론 슛 앞에 선 아들…브로니와 첫 맞대결 결과는",
-     "source": "재경일보",
-     "published_at": "2026-12-26T22:25:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1199611",
-     "provider": "bing_news"
-    },
-    {
-     "title": "'NBA 동부 1위' 보스턴, 포틀랜드와 연장 끝에 10연승",
-     "source": "뉴시스",
-     "published_at": "2026-12-24T16:36:00+09:00",
-     "url": "https://www.newsis.com/view/NISX20261224_0003922947",
-     "provider": "bing_news"
-    },
-    {
-     "title": "덴버, 레이커스에 132-110 완승…머리 39점 7리바운드",
-     "source": "재경일보",
-     "published_at": "2026-12-24T16:10:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1193075",
-     "provider": "bing_news"
-    },
-    {
-     "title": "NBA 샌안토니오, 밀워키 꺾고 2연승…서부 선두 굳혀",
-     "source": "뉴시스 on MSN",
-     "published_at": "2026-12-22T07:53:19+09:00",
-     "url": "https://www.msn.com/ko-kr/sports/basketball/nba-%EC%83%8C%EC%95%88%ED%86%A0%EB%8B%88%EC%98%A4-%EB%B0%80%EC%9B%8C%ED%82%A4-%EA%BA%BE%EA%B3%A0-2%EC%97%B0%EC%8A%B9-%EC%84%9C%EB%B6%80-%EC%84%A0%EB%91%90-%EA%B5%B3%ED%98%80/ar-AA2k6Knf",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-28T11:10:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "경남신문",
-   "prev_rank": 7,
-   "rank_change": "▼1",
-   "traffic": "200+",
-   "heat_score": 67,
-   "news_count": 99,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"창녕군학교밖지원센터, 졸업여행 ‘다시! 우리 꿈드림’ 운영\" — 경남신문 등 99건이 함께 보도됐어요.",
-   "related_naver": [
-    "경남신문 신춘문예",
-    "경남신문 뉴스",
-    "경남신문사",
-    "경남신문보기",
-    "경남신문사 구내식당",
-    "경남신문 운세",
-    "서부경남신문",
-    "경남신문 홈페이지"
-   ],
-   "related_topics": [
-    {
-     "label": "공공기관",
-     "from": "news"
-    },
-    {
-     "label": "이전",
-     "from": "news"
-    },
-    {
-     "label": "경남지역",
-     "from": "news"
-    },
-    {
-     "label": "창녕군",
-     "from": "news"
-    },
-    {
-     "label": "경남신문 오늘의 운세",
-     "from": "suggest"
-    },
-    {
-     "label": "경남신문 신춘문예",
-     "from": "suggest"
-    },
-    {
-     "label": "경남신문 홈페이지",
-     "from": "suggest"
-    },
-    {
-     "label": "경남신문 지면보기",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "창녕군학교밖지원센터, 졸업여행 ‘다시! 우리 꿈드림’ 운영",
-     "source": "경남신문",
-     "published_at": "2026-12-28T13:06:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sdzZzSWRiNEZtM2liZEJkZzloM0ZHbFRKRWdoREZUTFJPbDBvWDNlZ0x2RWd3Z1MyM2xSVV9WampnWjZ1RVhGY05vdW1VY2hqS3BEYlpOak91QQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "경남변호사협회, 우수 사법경찰관 3명 선정",
-     "source": "경남신문",
-     "published_at": "2026-12-28T13:03:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDX09uVGZOT0RkQkZCbXByMTY5U2huRUZmZl9YbWVxTGtBaHgzUHIxRjcyMEZMSEtFYUNiWXVJRWxHUS02T3U1N1R4Q0l5LV9pZkNCLV95aEpjQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "박 지사 “정부 공공기관 이전 이유 설명 대신 현안 지원 제시”",
-     "source": "경남신문",
-     "published_at": "2026-12-28T11:53:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81RkdEUHNzNVJRVW4yUU1YOEJQMTRiY0hJZVlDdU55WURwRGNhTURTYTdnaWtBM01vUlNUX3VzRE9fWTZrZjBEdXhZT3RhQmZOTVNxZkZKZU9PUjhhamFka1kxZFktLXp3OHlF?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "내년 경남교육 사자성어 ‘보조무사’, ‘일월무사’",
-     "source": "경남신문",
-     "published_at": "2026-12-28T11:23:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfeDJKT0NfaGlwcnozeC1ueF9RVXpuSlRDMFgwUktLcm9lVnB1VmZWVEpuQnRkSnVlUkxpSHFSVXY5enFldUZRekZ5cVl3bXY5S2w4N1E1QW90ZDFyTzAxVWVIazRjSXVTbHRj?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "남해 ‘다같이키움센터’ 새해 운영",
-     "source": "경남신문",
-     "published_at": "2026-12-28T11:20:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kM2pFSm1xc2taN3N3VTRlMVZYa1JQOHMzU2c1TDUyNE1EWnJGVVVYZnhlaEZta3lOQ1FpcjFfZUo2MEttX2JFRmlDX0tQelFMOFdIcWFpbXpjMldubFk0WWwxN0NVU1pJM3h3?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-28T11:10:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "제프리 힌턴",
-   "prev_rank": 8,
-   "rank_change": "▼1",
-   "traffic": "200+",
-   "heat_score": 59,
-   "news_count": 45,
-   "news_new_1h": 3,
-   "news_provider": "Google News",
-   "summary": "\"제프리 힌턴 \"내년 체르노빌급 AI 대재앙 가능성\"\" — 재경일보 등 45건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "AI",
-     "from": "news"
-    },
-    {
-     "label": "대부",
-     "from": "news"
-    },
-    {
-     "label": "내년",
-     "from": "news"
-    },
-    {
-     "label": "경고",
-     "from": "news"
-    },
-    {
-     "label": "제프리 힌턴 노벨상",
-     "from": "suggest"
-    },
-    {
-     "label": "제프리 힌턴 업적",
-     "from": "suggest"
-    },
-    {
-     "label": "제프리 힌턴 ai",
-     "from": "suggest"
-    },
-    {
-     "label": "제프리 힌턴 도서",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "제프리 힌턴 \"내년 체르노빌급 AI 대재앙 가능성\"",
-     "source": "재경일보",
-     "published_at": "2026-12-28T12:19:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wZ1ktSndpcFp3RTM4UGdNX1ZJTF9RNUtuTWVIaDdqcEoxRy04ajJzdW82bXZleEh2b3RFQjZzUEUzVXY4ZlNCei1SOA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "\"내년에 체르노빌 같은 AI 대재앙 발생할 수도\"",
-     "source": "연합뉴스TV",
-     "published_at": "2026-12-28T12:11:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMSDlkc0VwcnVKTjRwbUxfdDZkRGtHeE12SG9hXzJqY1ltUHdfWkpfdW1FbEpDS1hRUml1THhrX2dnekMzcm0tMkdwWTUyd1h6V25pTE5PUE9IQkNIQWpLeDdEU01YV3c?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "제프리 힌턴 '내년 체르노빌급 AI 대재앙 가능성'",
-     "source": "재경일보",
-     "published_at": "2026-12-28T12:10:37+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14Yy1JaTBlNmVsd08zWU95a05PR3BHckE1Vk50LWNwd1JlQVpJM1NndTJlakRGOUdRc19sdW51dTA0VUFSZHBPQ0lNZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "AI 대부' 힌턴 \"내년엔 체르노빌급 사고 날 수도\"…7월 해킹은 '초기 경고'",
-     "source": "뉴시스",
-     "published_at": "2026-12-28T11:55:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxeklsZEZOenM2NFNKZ1d4Z0R2ZEpaSk1obXFtZ1U3a0g2YU82ei1HTmtmYkdtdERGWWR2Rk1IM1NmR2JkNmZoQ0oxZ3NTZ1NnU2Y4UklkeTVQUlI1Z1ppU9IBeEFVX3lxTFBNV2ZDalNXMENDclktY1NuOC1TZjRjcGViVVI5WGVadnVQcHc3RVBHMURaQnFaMmNQbE9yNlJ2a3JzWnJEVGIxUDBRYndaaXk5SDJZT25WTlVkOUtVN2ppODF2OVdjNWZZalByc2JIVHl2Z2p6MHZseA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“내년 ‘체르노빌’ 맞먹는 AI참사 벌어질 수도”",
-     "source": "문화일보",
-     "published_at": "2026-12-28T11:43:16+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iU2owcTVtYl9xd0VHektUNHFNT0ExWEppWlF0LXcyTGEwS1c3TTlDLV9hTzd3dDhwa3ZEb0QzcUcxNVVMdGJBWkR1ZlZ6ZFpO?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-28T11:00:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "한전",
-   "prev_rank": 9,
-   "rank_change": "▼1",
-   "traffic": "100+",
-   "heat_score": 57,
-   "news_count": 100,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"한전 경인건설본부, 국가유공자 140가구에 온정 나눔\" — 기호일보 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "한전 고객센터",
-    "한전on",
-    "한전kps",
-    "한전 전기요금",
-    "한전주가",
-    "한전 연봉",
-    "한전온",
-    "한전기술"
-   ],
-   "related_topics": [
-    {
-     "label": "한전KPS",
-     "from": "news"
-    },
-    {
-     "label": "원전",
-     "from": "news"
-    },
-    {
-     "label": "비공개",
-     "from": "news"
-    },
-    {
-     "label": "유출",
-     "from": "news"
-    },
-    {
-     "label": "한전온",
-     "from": "suggest"
-    },
-    {
-     "label": "한전on",
-     "from": "suggest"
-    },
-    {
-     "label": "한전kps",
-     "from": "suggest"
-    },
-    {
-     "label": "한전 채용",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "한전 경인건설본부, 국가유공자 140가구에 온정 나눔",
-     "source": "기호일보",
-     "published_at": "2026-12-28T12:57:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IMmpiMk5OUXRsZWk3bjhwMlUtbmphZWhheFFhSjQxYldtejhZN2haaC12MmhkZXlVYXdFbF8wUy14MGFkRmQ5MG9Ha0VNbU1zNUEwYUVWUTBHb0xtd0RMdEtoRFdCNUxodHpzdThUaw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "인선 갈등만 2년…허상국 한전KPS 사장 취임",
-     "source": "Chosunbiz",
-     "published_at": "2026-12-28T11:32:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWmVYTm92ZkN4b1p4ZER2MmV0QUU0ZXJRYjlkN2s4NjZIVTFwYXlZd05lWFVqaFIwU25sX29oU0t1TVhMR0lSeXhlSWp2a1F4UXZLQWQ1WFdsX1hPMGUtNVc2WWJrUHhUWDJDbl9TRGZ0VkVsYzZUWWI1d3lfSXQ4bExWZ3HSAZgBQVVfeXFMT0VTV3puUkgzcEN4QVRYc0VmU25fT2ttZnhEODhzdFQwOW44NmlyZEZNdnNQY1hsdDhuQzZvX25MdlppN3F5eEhIc1pWRUNhLTl2WXZFanp2QjY0VEN4YnFvS1d2cjVsdUtacF9zc2lQX3ZCdy1kbzZmWVVNRUcyMHJwel9qX2ZLcDNkRzRxOTY4OEI0QkQ4MlM?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "한국전력 조달 보안 미흡…공군 전력설비 도면 6건 유출",
-     "source": "스페셜경제",
-     "published_at": "2026-12-28T11:25:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlZHZYTjBLcFdKN0FZR2VyNERGX3pYaTF6M09TWjhkdl9BSmJOd191VFR5Y3dueXpDZzhVcVNzUWc4Nk1VcnkzeDdlZ0U1cnhrSHhUUFVXamtsSWYtb285TVNPWHJmQ0RCbzNpQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[특징주] 한전KPS, 원전 정비 확대 주목…4분기 영업익 410억 전망",
-     "source": "뉴스티앤티",
-     "published_at": "2026-12-28T11:25:29+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSajY1b2UyWHN1eFM0ZTlMclVERFhpRk5FUHNXUkVCR0JVdlpBRHYyX25QdmkzZ3Z2VllYWVRSSXk1UGgwQUZvdTF1UEdFUzc4YTd3VEhOVWlvNFVWeUFWUTJJdUtmOEZ0cHc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "한수원·한전기술 임원 지원했던 양이원영, 환경보전원장 취임",
-     "source": "뉴스1",
-     "published_at": "2026-12-28T11:22:24+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52elAzdGdmVWV3REZFMTVvWGlsc0NsSWdOSGNhMzdZdmFYd19iQVM2WTZsaVo5cjNqWnZ2OXpQaFJ3M0xSV2puMS10R0Z4MUg1N1lHRENPOEhhU2s?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-28T11:00:00+09:00"
   }
  ],
  "daily": [
@@ -994,23 +1032,6 @@
   },
   {
    "rank": 5,
-   "keyword": "맨유 대 노팅엄 포레스트",
-   "heat_score": 85,
-   "peak_heat": 97,
-   "appearances": 12,
-   "best_rank": 2,
-   "total_heat": 985.0,
-   "news_count": 71,
-   "traffic": "20000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-28T02:10:22+09:00",
-   "last_seen": "2026-12-28T04:40:25+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 6,
    "keyword": "프리미어리그",
    "heat_score": 84,
    "peak_heat": 93,
@@ -1024,6 +1045,23 @@
    "related_topics": [],
    "first_seen": "2026-12-28T04:40:25+09:00",
    "last_seen": "2026-12-28T07:10:23+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 6,
+   "keyword": "맨유 대 노팅엄 포레스트",
+   "heat_score": 77,
+   "peak_heat": 87,
+   "appearances": 11,
+   "best_rank": 5,
+   "total_heat": 888.0,
+   "news_count": 71,
+   "traffic": "20000+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-28T02:25:42+09:00",
+   "last_seen": "2026-12-28T04:40:25+09:00",
    "in_realtime": false
   },
   {
@@ -1062,23 +1100,6 @@
   },
   {
    "rank": 9,
-   "keyword": "man utd vs nottm forest",
-   "heat_score": 68,
-   "peak_heat": 79,
-   "appearances": 12,
-   "best_rank": 1,
-   "total_heat": 782.0,
-   "news_count": 27,
-   "traffic": "1000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-28T02:10:22+09:00",
-   "last_seen": "2026-12-28T04:40:25+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 10,
    "keyword": "재판",
    "heat_score": 65,
    "peak_heat": 84,
@@ -1092,6 +1113,23 @@
    "related_topics": [],
    "first_seen": "2026-12-28T05:40:30+09:00",
    "last_seen": "2026-12-28T07:40:24+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 10,
+   "keyword": "man utd vs nottm forest",
+   "heat_score": 61,
+   "peak_heat": 73,
+   "appearances": 11,
+   "best_rank": 4,
+   "total_heat": 703.0,
+   "news_count": 27,
+   "traffic": "1000+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-28T02:25:42+09:00",
+   "last_seen": "2026-12-28T04:40:25+09:00",
    "in_realtime": false
   }
  ],
