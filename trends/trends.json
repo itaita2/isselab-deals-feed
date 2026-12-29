@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-29",
- "updated_at": "2026-12-29T08:40:34+09:00",
- "updated_at_unix": 1798501234,
+ "updated_at": "2026-12-29T09:00:02+09:00",
+ "updated_at_unix": 1798502402,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 575,
+   "total": 382,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,20 +33,396 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-29T08:40:34+09:00"
+  "fetched_at": "2026-12-29T09:00:02+09:00"
  },
  "realtime": [
   {
    "rank": 1,
+   "keyword": "육군",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 91,
+   "news_count": 90,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"휴가 첫날 숨진 21살 육군 병장, 연 2만3000% 사채에 시달리다 유족까지…\" — 스페셜타임스 등 90건이 함께 보도됐어요.",
+   "related_naver": [
+    "육군훈련소",
+    "육군사관학교",
+    "육군휴드림",
+    "육군체력단련장",
+    "육군 복무기간",
+    "육군 모집",
+    "육군3사관학교",
+    "육군 복무신조"
+   ],
+   "related_topics": [
+    {
+     "label": "비레디",
+     "from": "news"
+    },
+    {
+     "label": "기부",
+     "from": "news"
+    },
+    {
+     "label": "32사단에",
+     "from": "news"
+    },
+    {
+     "label": "투입",
+     "from": "news"
+    },
+    {
+     "label": "육군사관학교",
+     "from": "suggest"
+    },
+    {
+     "label": "육군훈련소",
+     "from": "suggest"
+    },
+    {
+     "label": "육군 기술행정병",
+     "from": "suggest"
+    },
+    {
+     "label": "육군 모집",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "휴가 첫날 숨진 21살 육군 병장, 연 2만3000% 사채에 시달리다 유족까지 협박",
+     "source": "스페셜타임스",
+     "published_at": "2026-12-29T06:39:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Deko5eUFPX0VHcFBoNnlVOEJxY2E4MlJnME1PMU5ROHBHcWNFX1FRM1JkU1hvajNvZkJTektDSUd2MjRKT1lNV01MaTFlYzBZY0VIaDNfR3U2SFJaVUpxTzQ0Z0dKektPVDJNQ2dGNHY3TTA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'연 2만%' 사채 쓴 군장병 사망…장례 중인데 \"죽었냐\" 빚 독촉",
+     "source": "머니투데이",
+     "published_at": "2026-12-29T05:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0NWZsNmQ4RlRKS2Y4ekRTX3RKU2pnOGFWVGU3LTBCMFRfVVQtRERmb0ppRU1tUHd0VEtDSmRkX0FrNWhFY01tM2xac0RpZ3RxNkpic05UVUJKTHdwOVdfR2thUUpZTGduUUVB0gFwQVVfeXFMT1gtLU5BWGNVNzUxV2FQZ0REYzZPcDYwSno2ZUljdG5RWXltUG1yb3VXNjJpOTQ5R1E3dFZjNVl1OC10MWEwcjU0RkNnWFFLUjdhSkdpY1I2aGVBUXNGa203WjBSX29rVlZVUWRsSkVsMA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "현대로템, 해병대에도 육군용 K2 그대로 공급…해안·해상 운용 문제없나",
+     "source": "녹색경제신문",
+     "published_at": "2026-12-29T04:14:30+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13MFFDTDdDRk9yOVhYRTl0cVlpbV90VE0xU0dHV2FGSWVxeWJyN3d6U0tBY0J6Q2JHZk1WMElYMG5uczM4Z1lzT2kzNUZBSmVQMFZ1X0hKTklpUGxyMGlieF9VM3NMeE9p?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "중국 육군, 공격·수송 헬기 해상 합동 실사격...도서·상륙 작전 역량 시험",
+     "source": "글로벌이코노믹",
+     "published_at": "2026-12-29T03:18:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdVVsVVp4Tkp3RWEtS1pwNGlaWDloOGhRYnZZR0otdl9LazZhTVFhSFJSY2VxYlpUci01V2RkNWp5akJUT3R3NDBWTXNrZ2FIX3dNNkc2UlpydWZsTEoyc0VDQTJPVTFDVExubHdodnhoanJvVEJidDRkaWVqX1hHbFNn?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "육군 준장 심사반 3개…육사 2명·비육사 3명",
+     "source": "재경일보",
+     "published_at": "2026-12-29T00:50:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pV28wdDJ5RUdLR2pUNFdlQm91cjA0MXRGRkY2TzdiYk01WDNZRGlSOU5kQ0Q3N00tcllSOEg3cldpNkUyc01Ja0NORQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-29T07:50:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "가스 터빈",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 80,
+   "news_count": 27,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"[단독] HD현대 변압기·두산 터빈…텍사스서 일감 챙긴다\" — 매일경제 등 27건이 함께 보도됐어요.",
+   "related_naver": [
+    "가스 터빈 방식",
+    "가스터빈",
+    "두산 가스터빈",
+    "가스터빈 엔진",
+    "가스터빈 뜻",
+    "가스터빈수주",
+    "가스터빈 회사",
+    "가스터빈 발전기"
+   ],
+   "related_topics": [
+    {
+     "label": "가스터빈",
+     "from": "news"
+    },
+    {
+     "label": "두산에너빌리티",
+     "from": "news"
+    },
+    {
+     "label": "두산에너빌",
+     "from": "news"
+    },
+    {
+     "label": "원전",
+     "from": "news"
+    },
+    {
+     "label": "가스 터빈 원리",
+     "from": "suggest"
+    },
+    {
+     "label": "가스 터빈 관련주",
+     "from": "suggest"
+    },
+    {
+     "label": "가스 터빈 엔진",
+     "from": "suggest"
+    },
+    {
+     "label": "가스 터빈 시장 점유율",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "[단독] HD현대 변압기·두산 터빈…텍사스서 일감 챙긴다",
+     "source": "매일경제",
+     "published_at": "2026-12-28T23:17:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zWDJaLTdsM09DWWFYdzNIU1pYR2xfYTBia0UtbmhfUVRtMmVvQ1NJSTZJRU9nY05FSngyTVV0UmtBV3JJbm1jQ3lVSUVfQUZMRm1RT1ZR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "미국 발전소 투자 다시 불붙나…두산에너빌리티, 가스터빈 수주 기대 커진다",
+     "source": "핀포인트뉴스",
+     "published_at": "2026-12-28T17:08:37+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BU2hsVWVkOERxUTc5Q0h4a2l0V2dVZ2NmZjV2VHdjdDBad196OVR4aW5Pb0l6OUVnd3pJNU5tT1BuRHlOWjB2RHdVUWNSUTFmUnhSbXR4cDZuT1M0NFBtdWp6dmo2TEdfUm12N3BQVGI1YUE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "가스터빈 2031년 물량까지 예약…두산",
+     "source": "이투데이",
+     "published_at": "2026-12-28T15:51:35+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2T2dRZFVWcHlybWM1Ujc5am1IMGlrZG1kd2VXZVNBSXU2UFdwQVdSQzBjaWFkMk5EZlZyTGp5NnljXzA3S081Ul9Vd0JDQTQ3WmREcElUcnl4WGlaT3R5TTBNTmRFZTNL?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "두산에너빌리티, 가스터빈 2031년 물량 예약에 내년 영업익 1.5조 전망",
+     "source": "데이터투자",
+     "published_at": "2026-12-28T14:45:40+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ubXFCNVJVUzFnTTNnb3JmVlpzeEhKaGVFWldiZkFKS0ZyaThOYWpCUzFYZVVyWWVXZGk2OU9xNnoxeFBHbEMtMkJYaVhpbDZBNGdpNlo4QTJncEtFTEoxNExMTEdpX3JoQ2FEQnk1LWgxLTA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "가스터빈 2031년 물량까지 예약…두산에너빌리티, 원전 수주 공백 메운다",
+     "source": "이투데이",
+     "published_at": "2026-12-28T14:11:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6NjgyRU1KaXhERWRkOVV6MlFxd2NtT0VXRmRCUE9IeVNsdWtmbU1Oek1hWmEzM2FDclQzNXhSQmlBSUtEdlprb3hIRmhpbWxtRzFnRw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-29T07:50:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "김은지",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 75,
+   "news_count": 36,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"여자국수전 2연패 김은지 '매판 좋은 바둑 두겠다'\" — 타이젬바둑 등 36건이 함께 보도됐어요.",
+   "related_naver": [
+    "김은지 바둑",
+    "김은진",
+    "김은지9단",
+    "김은지 기자",
+    "김은진 기자",
+    "김은진산부인과",
+    "바둑 김은지",
+    "김은지한자"
+   ],
+   "related_topics": [
+    {
+     "label": "연속",
+     "from": "news"
+    },
+    {
+     "label": "신진서",
+     "from": "news"
+    },
+    {
+     "label": "7년",
+     "from": "news"
+    },
+    {
+     "label": "바둑대상",
+     "from": "news"
+    },
+    {
+     "label": "김은진",
+     "from": "suggest"
+    },
+    {
+     "label": "김은지 나이",
+     "from": "suggest"
+    },
+    {
+     "label": "김은지 기자",
+     "from": "suggest"
+    },
+    {
+     "label": "김은지 9단",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "여자국수전 2연패 김은지 '매판 좋은 바둑 두겠다'",
+     "source": "타이젬바둑",
+     "published_at": "2026-12-28T21:23:53+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16YTlJOUF0czg2NG9BY0F0aE05TjIwdVRrSlMtaG5WUU02X0NRdm84YmtNVFZEZEczazZkMnZvZTRDWXEtdGdxclVCOHAyUi1UelF4MTBnbGlfSUl5NjZuTEEtdHFwX0Z2?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김은지 9단, 하림배 프로여자국수전 2연패…“정상에 오르는 것보다 지키는 것이 더 어렵다”",
+     "source": "아시아통신",
+     "published_at": "2026-12-28T20:08:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wOWFwQjlJU2xUb1dnRmN1ek02Rlp2Ml9uVFczeXB1VEdTYlA4djF0aTNST21vaUNvUGxBNzFxaFpwNzZNUTdGRnRGaWlOaGZsRlVnOWM3U3FJdGc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김은지, 여자국수 두 번째 우승 트로피",
+     "source": "사이버오로",
+     "published_at": "2026-12-28T18:38:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSVzVWa1hPMmdFdHVrZGpEd0NMeUdKN2h0NVB4SVAwQ29ETXprUkM4SzJYWmNZZG0tWnJVbmppRDc0R3lkcnJvNXdrY01feGlIQjBiQlRzUnVDQi13RU5FRmxKb2I?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김은지 9단 \"도전 입장이 부담 덜해…내년엔 매 대국 좋은 바둑 두겠다\"",
+     "source": "https://www.asportstv.kr/",
+     "published_at": "2026-12-28T18:24:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qellDdmZQYUF0dlh1Nm92LWtqT3Y3SnNaUDRhTkQtQTF0TGZ1QXQ4SlltZUZYT1FDeG9tbkpRNHh4M20zQ2FvTlljR0xEWkwxQWMxUXp5NlhMWWJGMmNpUHNtX0NsR01v?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김은지, 최정 꺾고 여자국수전 2연패...‘우승 트로피 품었다’",
+     "source": "EPN엔피나우",
+     "published_at": "2026-12-28T17:49:10+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYemFTdFVQdWctalFLQk9tMngzYkxlXzg1RVNKSWtycWZIVE9LMDhjaTkycDVPdlVJbFJ3ZThLWFhBcnM2bkZSWXlxbkFsZGlsSWNrYmc2MW1xN2hFeGctdG9iS1pkVkN50gFsQVVfeXFMUGtyR3ZiU01lcjAxaVNsanh2SEs1c1pJRGVfU0JHcFBrdkI5bnZjU0hiMk9reXI0UVdyVUpzUHRDOW5WbDhJTkRZTFd6WnBxNmxwVFRFV1NVYWhscEEzTlVyUUdodG1zME9jbGR6?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-29T07:50:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "schd",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 63,
+   "news_count": 9,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"[ETF 특징주] 같은 배당주 펀드? 빅테크 품은 FDVV가 SCHD 이겨\" — 뉴스핌 등 9건이 함께 보도됐어요.",
+   "related_naver": [
+    "schd 배당금",
+    "schd 주가",
+    "schd etf",
+    "schd 배당일",
+    "schd 배당률",
+    "schd 배당락일",
+    "schd갤",
+    "schd 국내 etf"
+   ],
+   "related_topics": [
+    {
+     "label": "ETF",
+     "from": "news"
+    },
+    {
+     "label": "수익률",
+     "from": "news"
+    },
+    {
+     "label": "담은",
+     "from": "news"
+    },
+    {
+     "label": "잦은",
+     "from": "news"
+    },
+    {
+     "label": "schd 주가",
+     "from": "suggest"
+    },
+    {
+     "label": "schd stock",
+     "from": "suggest"
+    },
+    {
+     "label": "schd 배당률",
+     "from": "suggest"
+    },
+    {
+     "label": "schd 배당",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "[ETF 특징주] 같은 배당주 펀드? 빅테크 품은 FDVV가 SCHD 이겨",
+     "source": "뉴스핌",
+     "published_at": "2026-12-28T16:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qVXVITVlKWFdweG96S0plQl9ZTTVNckZ3cU9HVXgycXNsMHV5VXhOQXRpSGFYWE9EQnlPMkx0U191X0JoOFRhV0NTRHlMaVBNcGxOTlZhMXJTRGR5?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "SCHD ETF, 수년 만에 최고 수익률 기록···2027년 상승세 이어갈까?",
+     "source": "Benzinga",
+     "published_at": "2026-12-28T12:50:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPcFNGREpFam82a2NjLWxQNzhzLXlBUTVPblBYOTVrOUU2VWxmUmg2T24zQm9MeXhVR0JDa1pwSWNYV1NEUnRuSkxyeUZsWWpVemptdmNrTGNvNGhkUFBnazBrN2YzdVBsZF80dUF0ZGZXQUxtUlFqUUc1NDhqMWE4Rnc4b1U0RnVFWHhucDJ6SlNva1pJMFJpT3ltWTVjUGx3T05PUU8yQnpid1lUYVA3d0ktLU9rZUl6TzZZakRyV2R3OXUwOGFvOThBU0UybFhIcHZ2SHFEcVg1azZyTDVNMUhBbHl4OTh0WGxpbjJPZzFIeTdIYUVmRnhMNGhhckhvZVU2RTVoY3NsSjZxS09WSXNFa0NaWm43c2tHdzJkZUhGaXRocXptZWJQNDRFaGRkTmZJRG9yVTlQcDFnVGNYMzhaTElvUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[시즌3: 성채의 무기고 - 01]",
+     "source": "브런치",
+     "published_at": "2026-12-27T21:30:37+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE95V25yNVdneUVCc2ZFeE8zeFljVW9VYXEtM3J1TUJwVGZNMng3dXRUY0xHcmF4OUowSTJqcEtvR1g2eVYydHZEMw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "SCHD 계속해서 신고가 뚫고 있네요 Piemonte",
+     "source": "Fathom Journal",
+     "published_at": "2026-12-27T10:33:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zcnljd3J5ZnNXdjFmR1lNU2dSZ3RacHhkSU1jeml2WTVudTdWdXlHdTBmQ1RoR2NLR1pJMS1scjVVQVh4dEMxM3NHbEUwX0QtckE4Nk5Pa3pZeC1P?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "SCHD 4분기 분배금 사상 최대…연간 배당금은 0.8%↑",
+     "source": "재경일보",
+     "published_at": "2026-12-25T10:20:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9VRm05b2lPNHVtaW5lNnZZMU1FXzVqUFNkYnZ3bkg2ekg0TThONlZaUTRaMmdlUl9fYzVXWDd6cmlpVlZSUnBNTjQyUQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-29T07:50:00+09:00"
+  },
+  {
+   "rank": 5,
    "keyword": "스크린골프",
    "prev_rank": 1,
-   "rank_change": "-",
+   "rank_change": "▼4",
    "traffic": "1000+",
-   "heat_score": 83,
-   "news_count": 21,
+   "heat_score": 79,
+   "news_count": 22,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"김시우의 웨지 샷으로 다시 불거진 TGL 시뮬레이터 정확도 논란\" — 와이드스포츠 등 21건이 함께 보도됐어요.",
+   "summary": "\"김시우의 웨지 샷으로 다시 불거진 TGL 시뮬레이터 정확도 논란\" — 와이드스포츠 등 22건이 함께 보도됐어요.",
    "related_naver": [
     "스크린골프장",
     "스크린골프 가격",
@@ -131,16 +507,16 @@
    "pub_at": "2026-12-29T07:20:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 6,
    "keyword": "이동건",
    "prev_rank": 2,
-   "rank_change": "-",
+   "rank_change": "▼4",
    "traffic": "1000+",
-   "heat_score": 80,
+   "heat_score": 76,
    "news_count": 24,
-   "news_new_1h": 4,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"조윤희 방송서 재혼 질문에 선 그어…“한 번으로 족하다”\" — 재경일보 등 24건이 함께 보도됐어요.",
+   "summary": "\"'솔로라서2' 조윤희, 딸이 '윤희야'-이동건은 이동차로 불러\" — 미디어파인 등 24건이 함께 보도됐어요.",
    "related_naver": [
     "이동건 조윤희",
     "이동건 강해림",
@@ -165,7 +541,7 @@
      "from": "news"
     },
     {
-     "label": "로아에",
+     "label": "이혼",
      "from": "news"
     },
     {
@@ -187,24 +563,17 @@
    ],
    "articles": [
     {
-     "title": "조윤희 방송서 재혼 질문에 선 그어…“한 번으로 족하다”",
-     "source": "재경일보",
-     "published_at": "2026-12-29T08:37:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5hRy1JOWd5VlZRamM4elZGRzRRMnJoMHVyZnBWZF9mTnp2N0tqelZnNUpwUFNFNnZGSWtDcV9SdUxXOE4zWlpGeFNXYw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "조윤희, 이동건과 이혼했어도 결혼 추천…정작 재혼은 “한 번으로 족해”",
-     "source": "스포츠동아",
-     "published_at": "2026-12-29T08:36:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91anBBdmp3Z1BpajhxaFVDSTdsSVlCM3BRU21KWmo5Nk5kV2xxamVJTHdCSlVVV0llZVFUMTlWR0VnWlNqTGJhRzJiem9YeUpGNUp4dmt3em5MbUc5VmdwMnVQX04ydE1SdVRYSmFB?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "'솔로라서2' 조윤희, 딸이 '윤희야'-이동건은 이동차로 불러",
      "source": "미디어파인",
      "published_at": "2026-12-29T08:01:43+09:00",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03MWg2WGc5Qk84Y3NGSkczYUZOdDYwVmZFdkFXRW9zdWRaX0cxQjZrcmsxYUo3TTVHNDNkS2d1dU9HX2owdlh4SU5yT0RqY2owNGpYUU9nVm90M0VWanA0N0VjTGxrN2Y2dDFQV3ZR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘이혼’ 조윤희, 결국 이동건과 결혼생활 입 열었다 “재혼 안해…한 번으로 족해”[핫피플]",
+     "source": "조선일보",
+     "published_at": "2026-12-29T07:50:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ3haX3Z6WXQ5SnQ1b3ZpS29qRlU5dXlXVkxQaGdDNkFnNUpHNy1nN1BCdXNWbWY2dGpDVkxjRDdrVXp4NThaNTJwbFdjejVtWmw3bHFRLVlRWG5XNnAteEZVdVo0U2YwVmo0azYwVkxBYlBxRW04YUwwNFpwVXh1UGhTaEU5MHhrWGhRcEZOVQ?oc=5",
      "provider": "google_news"
     },
     {
@@ -220,21 +589,28 @@
      "published_at": "2026-12-29T07:35:02+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16NENzdDdjako1UVM2MGRseDVRNWM4RGltYUNtaHRvUDZxY3lFNDRXX1Nac245ZWxhcEt6a09veV9RQWpzb2lFMEhHNkxJbE9GNE5peA?oc=5",
      "provider": "google_news"
+    },
+    {
+     "title": "이혼 조윤희, 딸 로아에 아빠 이름 못 부르게 했다 “엄마가 부끄러운데‥” (솔로라서2)[결정적장면]",
+     "source": "뉴스엔",
+     "published_at": "2026-12-29T06:19:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtS25BVjlFOUVrakNNbV9RVVVWNUxQQlZ2T3AwY2VRbU9URWlpUmtYVmgzX3lUUlNvY3RuNWVQNldJbVZSdkNDSFljaDRBdF9kOXBNRXExVDktcUNBMzFCVGxBM1BQcTFuVFRJ?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-29T07:20:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 7,
    "keyword": "대중교통",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "200+",
+   "prev_rank": 3,
+   "rank_change": "▼4",
+   "traffic": "500+",
    "heat_score": 78,
-   "news_count": 88,
-   "news_new_1h": 6,
+   "news_count": 89,
+   "news_new_1h": 7,
    "news_provider": "Google News",
-   "summary": "\"성남시, 친환경·대중교통 연계 정책 국토부 평가 대상\" — 디스커버리뉴스(DISCOVERYNEWS) 등 88건이 함께 보도됐어요.",
+   "summary": "\"성남시, '2026 지속가능 교통도시 평가'에서 4년 연속 대상\" — 매일일보 등 89건이 함께 보도됐어요.",
    "related_naver": [
     "대중교통길찾기",
     "대중교통 환급",
@@ -281,6 +657,27 @@
    ],
    "articles": [
     {
+     "title": "성남시, '2026 지속가능 교통도시 평가'에서 4년 연속 대상",
+     "source": "매일일보",
+     "published_at": "2026-12-29T08:40:09+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RemxHOVJXVEloMlZsanlDd2hRQTRheGFlTDhNM2JaNHFsMC11cy1MS2VMZ0Y5RHhtY1R3ckZBT294dnJBLWduMmpxd0Q4UGkyb2VVYklOZVQxazdVZUxrR0llbHU?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“성인 2명입니다”…서울 버스, 한 카드 탈 땐 태그 전 인원 알려야",
+     "source": "비건뉴스",
+     "published_at": "2026-12-29T08:37:37+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0WEhoSmF3MV9JWHplcmZxWWptZ01fYW5ORGZuakZfdzkyMHB5S1k3ZThScWx0SDcxODB6RHdGTVNrX3BuVHE4UzVnR2JpM2lMSVc5NGVscm1QTVRaOGhTY3JvZFA0dw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "부산시, 지속가능 교통도시 평가 2년 연속 최우수상…시민 이동권 강화 성과",
+     "source": "복지TV부울경방송",
+     "published_at": "2026-12-29T08:35:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tNDFELS1Dd3E4R3l0dUduelRaQ1lDQ2JVXzg0ZS1LZHVqRjExSnViX3EzSHpwOUhoU0g3Q29RQWY2bzR3cU03bGs5akcxRHN1anFGbkdvc0JITGhZRlN6UWtIZzF5SjNz?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "성남시, 친환경·대중교통 연계 정책 국토부 평가 대상",
      "source": "디스커버리뉴스(DISCOVERYNEWS)",
      "published_at": "2026-12-29T08:13:46+09:00",
@@ -293,42 +690,21 @@
      "published_at": "2026-12-29T08:10:36+09:00",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nNjNjNlU5WWJibHJRV25PVEVrVHBxWHJFSGVsdjhjalVaQmJSeUlGaDdSVXd5VzhtTjV5S0w1djFxTjVveXU5bW1vcFo4bmVWcXNVLXc5TE5WblhuRHM2MQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "부산시, '2026 지속가능 교통도시 평가' 2년 연속 '최우수상' 수상",
-     "source": "경남도민뉴스",
-     "published_at": "2026-12-29T08:10:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kTFdEcFpMc3RfN0xWcUxJdkNqcElSYXVQdEJpYll5RzJIRUp5aWFTNmQzV3dKWDQwbXVpdnVSTkxuOVBfVktSbFJBa3FKV0R0S25IZFJXNjRLQ2pBVHh1QlJlSQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "부산시, 지속가능 교통도시 평가 2년 연속 최우수…교통약자 정책 효과",
-     "source": "뉴스핌",
-     "published_at": "2026-12-29T08:02:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhb01neDM4bEk4REpuSGdscktMR3BJeHJWdGZySXYxSkhra2w1bXp2M1V3cXJPSDYyd3E2dFRocUlKa2FYcXE1NncyOXJfc3lZbE02bGl5QXB6aGQy?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "진천군, 내년부터 증평까지 무료버스 확대한다… 지역 간 교통 편의 개선",
-     "source": "Queen 이코노미퀸",
-     "published_at": "2026-12-29T08:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKbmpDSk9tOUlxNEo3NVNwaXhhR3o3RktQRUV6VGJBUXRUV3RSeG5oNGpmSDdyUEtqRGZQMWRTT3NRdGlOSzVfdlppMndSY3gwT0tNY1ZVMXU4TmRNdVBMSG9iQ1d0bmoz?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-29T07:20:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 8,
    "keyword": "skhy",
-   "prev_rank": 3,
-   "rank_change": "▼1",
+   "prev_rank": 4,
+   "rank_change": "▼4",
    "traffic": "500+",
-   "heat_score": 62,
-   "news_count": 5,
+   "heat_score": 56,
+   "news_count": 4,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"[美특징주]SK하이닉스, HBM4E 개발 완료·양산 돌입…개장 전 주가는↓\" — 이데일리 등 5건이 함께 보도됐어요.",
+   "summary": "\"[美특징주]SK하이닉스, HBM4E 개발 완료·양산 돌입…개장 전 주가는↓\" — 이데일리 등 4건이 함께 보도됐어요.",
    "related_naver": [
     "skhy주가",
     "skhyv",
@@ -340,10 +716,6 @@
     "bpshe.skhynix.com"
    ],
    "related_topics": [
-    {
-     "label": "청산",
-     "from": "news"
-    },
     {
      "label": "SK하이닉스",
      "from": "news"
@@ -370,6 +742,10 @@
     },
     {
      "label": "skhy adr",
+     "from": "suggest"
+    },
+    {
+     "label": "skhynixusdt",
      "from": "suggest"
     }
    ],
@@ -401,28 +777,21 @@
      "published_at": "2026-12-23T17:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdGc4VW4yZXRWWllhSVhHcmtIdTBhdk9wNXNVa1pXcFkwZjVPZ2pHNFdQTkRPTmUwZjg4bUtzU2RJc05INUgzaW10TEJ2d3VObDY4eVpOdXQyT2laZk5STjdBb05KVFkwNTUwdTZBQnlYRXJOWm5qa0NDUW5TRVB3SUhZQkxwQlMyMGRTMGhqQQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "SKHY 청산 수준, 청산 수준선, 청산 가격, 청산 분포",
-     "source": "CoinGlass",
-     "published_at": "2026-12-22T14:40:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0TDI4RnN0NWdwdk1pMnphRk1kMEJDNFotakp2R0JHWEV1blI3dE1pbXdZQTlBUDNKcUJ6SmZLTjFxZHpta05FZkJkMlpJU3JsMkVuNFBzTjUwbzB1TWJLY0hR?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-29T07:10:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 9,
    "keyword": "광주경찰청",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "prev_rank": 5,
+   "rank_change": "▼4",
    "traffic": "200+",
-   "heat_score": 64,
+   "heat_score": 59,
    "news_count": 26,
-   "news_new_1h": 0,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"`이럴 줄 알았다`…지난해 경찰이 일축한 `여경 70%설`, 광주서 현실로\" — 매일신문 등 26건이 함께 보도됐어요.",
+   "summary": "\"광주경찰청 순경 합격자 70% 여성…양영우 청장·경찰직협 엇갈린 입장\" — 톱스타뉴스 등 26건이 함께 보도됐어요.",
    "related_naver": [
     "광주경찰청장",
     "전남광주경찰청",
@@ -469,6 +838,13 @@
    ],
    "articles": [
     {
+     "title": "광주경찰청 순경 합격자 70% 여성…양영우 청장·경찰직협 엇갈린 입장",
+     "source": "톱스타뉴스",
+     "published_at": "2026-12-29T08:47:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVdHk4SEEwclB1WHloQ0xFejVzZ1BFQmdMODNnWjZHWGgwY3hMQkhGOUx4VjdvS2lUYzZGcDdlUFQxN3FKV3hlanBlb0FjQzVZZXZYZWYwdkxuQnRKazg5TDZhUGtDWTItMlB5QVVfR2pJZw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "`이럴 줄 알았다`…지난해 경찰이 일축한 `여경 70%설`, 광주서 현실로",
      "source": "매일신문",
      "published_at": "2026-12-29T07:23:28+09:00",
@@ -495,28 +871,21 @@
      "published_at": "2026-12-28T18:24:02+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DM0dpV0tSSGw3cFZJQTNRMy1EMkJSRXZ0ajFobzlRSVpiOV9ja1B0dkh0NkxKcVJHS3F3TV9RYlh3TS1TZ29RQ0w5MA?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "순경 합격자 70%가 여성인 광주... 광주경찰청장이 오히려 긍정적일 수 있다며 자신 있게 한 말",
-     "source": "위키트리",
-     "published_at": "2026-12-28T18:24:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUalQyNFFEUFJZd2lURGhBZUNOZFVaaTV2el9hM2NJU1FZd1g5Uy0ydVowV3Rqak5jQjlZNWlwa2tycW9pX0I4WUlNVHZzSGVHZE1KVmt3?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-29T06:40:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 10,
    "keyword": "연차",
-   "prev_rank": 5,
-   "rank_change": "▼1",
+   "prev_rank": 6,
+   "rank_change": "▼4",
    "traffic": "200+",
-   "heat_score": 66,
-   "news_count": 52,
-   "news_new_1h": 1,
+   "heat_score": 60,
+   "news_count": 55,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"‘틈만나면’ 유재석·김원희, 30년차 직장인 만남에 충격…“이미 퇴직할 연차”\" — 싱글리스트 등 52건이 함께 보도됐어요.",
+   "summary": "\"\"이미 퇴직했을 연차\"…유재석, 직장인 팩폭에 \"아찔하네\"\" — 마이데일리 등 55건이 함께 보도됐어요.",
    "related_naver": [
     "연차발생기준",
     "연차계산기",
@@ -529,15 +898,15 @@
    ],
    "related_topics": [
     {
+     "label": "직장인",
+     "from": "news"
+    },
+    {
      "label": "휴가",
      "from": "news"
     },
     {
      "label": "열흘",
-     "from": "news"
-    },
-    {
-     "label": "직장인",
      "from": "news"
     },
     {
@@ -563,6 +932,20 @@
    ],
    "articles": [
     {
+     "title": "\"이미 퇴직했을 연차\"…유재석, 직장인 팩폭에 \"아찔하네\"",
+     "source": "마이데일리",
+     "published_at": "2026-12-29T08:49:27+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FazRvZ1NFWG5sZjhsWHVkUkRBVFVDN3dGTE9mODlXckRMbUg2aVJ5NnZCN1E4dmFwYS00TTI2Wks0WmFnT2JNMnM0ZHhUM2tRN0Nyd1dsMXVEU0hobThQQnRwRzFkUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "입사 34년 훌쩍 넘긴 유재석·김원희, 현실 연차에 깜짝…'틈만나면' 동반 출격",
+     "source": "SBS연예뉴스",
+     "published_at": "2026-12-29T08:29:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVNHN1ZnNlZVpxOXdld0Jydmo5Y2dIc3E4UEcwcDNPNlhHZGFfV2RPZ3ZraXk0OTlJNVYwdDdUYmItS0kzRVJPX2hyblRocUJ4cHJId1dqdzM1OGI3d3l3ZGFzU3Uxa1J3SmV5MDdB0gFsQVVfeXFMTjFuOEIzb2ZqTHBKRGk1Z0VhLUpQNmtoVGdwb0xDRkVjUzhWSDYwSDJvQXZmRW5FUmtjMU0zMThta1o4WWo3bXg3cHNoMkRkaDlHSW5UMEVYbHNEVzRWeUNkaFd3NktLbkF1cHY1?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "‘틈만나면’ 유재석·김원희, 30년차 직장인 만남에 충격…“이미 퇴직할 연차”",
      "source": "싱글리스트",
      "published_at": "2026-12-29T08:02:51+09:00",
@@ -582,399 +965,9 @@
      "published_at": "2026-12-28T17:58:55+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZVDJkVWpLWlM2cnFsbkpINzhoeDczVy1yVWJiMm90NUZiYko5aDRLVnFJQ0xGU3djcUx5NDhkSkpkdjB2NEdpSjVDZFRMVXZKcjhSMFluYTA?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "2027 월별 좋은 달, 띠별로 연차 계획 짜기",
-     "source": "브런치",
-     "published_at": "2026-12-28T15:39:20+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YOFp1cXBrRlFlblQ4Z3BkeFotdTFfRkpHcjByb0w2SU9SdWlmQkp4Vl9DOWM5RDlWYTVyajMtaW1raXI1V3d3YkFTdzBNblhLVUE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "직장인 연차 사용 늘었지만 여행보다 휴식 선호",
-     "source": "숙박매거진",
-     "published_at": "2026-12-28T14:55:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PSFdCVDd2VHlYNGdaUDBLZGJTNTFaeVE4b2V6bWZzTGdJd3VRV0ZQTk9ROHZ1bUxTbFJsaXIyNkYyTVFmRGhsSTJfbHY4TkdfZUdfMlhoUXJkSjg5T0dRZGZIWml6clRaX2laNTdheko?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-29T06:40:00+09:00"
-  },
-  {
-   "rank": 7,
-   "keyword": "반도체",
-   "prev_rank": 6,
-   "rank_change": "▼1",
-   "traffic": "5000+",
-   "heat_score": 82,
-   "news_count": 100,
-   "news_new_1h": 15,
-   "news_provider": "Google News",
-   "summary": "\"코스피, 美 쿠바 공습·반도체 규제 부담…장중 반등 가능성\" — 산경투데이 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "반도체 뜻",
-    "반도체 전망",
-    "반도체 etf",
-    "한미반도체",
-    "제주반도체",
-    "필라델피아 반도체",
-    "반도체 수출통제법",
-    "sfa반도체"
-   ],
-   "related_topics": [
-    {
-     "label": "쿠바",
-     "from": "news"
-    },
-    {
-     "label": "하락",
-     "from": "news"
-    },
-    {
-     "label": "뉴욕증시",
-     "from": "news"
-    },
-    {
-     "label": "공습",
-     "from": "news"
-    },
-    {
-     "label": "반도체 수출 통제 법",
-     "from": "suggest"
-    },
-    {
-     "label": "반도체 메모리",
-     "from": "suggest"
-    },
-    {
-     "label": "반도체산업",
-     "from": "suggest"
-    },
-    {
-     "label": "반도체 영어로",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "코스피, 美 쿠바 공습·반도체 규제 부담…장중 반등 가능성",
-     "source": "산경투데이",
-     "published_at": "2026-12-29T08:34:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wZ25OQ3pkRWF3dm5vN3pmRTI0MUZUMVZnMUExVTRMRzJxeU1CT1lCc0tOc2dNVXlYNl9TT2pnY0N6Y0lQVDN3aDFJcXZRMWZFRzBnc1RaUTFOeVRKVWRFempodEZWNjZEbnFHZklvelfSAXRBVV95cUxQVy1DcDNLaXBiLW1NcnhzQkl2djlBTkpwLThjTzF3RVhHY2pYQ2VZdDg0UGlGMXpObGJPa1FpMW9ITElHd3hILUducFJjYTBwcUhIMTRzMEo5Mm1ZZFI0N05EVExfRWhWVEhWZlZMMllMenpYZQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "트럼프 \"반도체 수출 통제법 서명 안 해…발효되게 둘 것\"",
-     "source": "머니투데이",
-     "published_at": "2026-12-29T08:30:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RcGVQWkV5N0RlZWVzOFppRFo1aVVOem56OXFZQ21BeDRXaUx2S2c1NVl6SjlOSmNwcm90Vjd3WlphaHJycUNBeWRUVk54bUpyODkzSUNaVkpHSFVJT0NyU0pURk5QZmJV0gFuQVVfeXFMTXRmRmVUY1JJbV9JY25vWEtKSnpDcElfUUtuM2h2SHRPR3lfUXdOR1RuaHpoX055cE5lN1ZpMDBSRllORmJRd1hXZ1JNUWpwSHlaZGJFNmhTemxQeDZtTE5PYm0ybUNhZ1ZkblpCUGc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[김대호 진단] 뉴욕증시 메모리 주가 돌연 급락... XCMT 중국 반도체 충격?",
-     "source": "글로벌이코노믹",
-     "published_at": "2026-12-29T08:27:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPX05tMFlIaG45em0wMjBtV1J5YzljUFEzU3MyT1BzdEh0ZWdFSUowWVJDVjRTR3lpRUI0OEZaTUE5S3JaUHFubDZsdUNMcVNFSU9xMi1CRlBtNmViV0I2OTlldFA3Ym5hTkRNU3NfZnNVR21ndmllVnlBeTN6eWZnVTlxS2w?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[마켓뷰] 미중 반도체 전운·쿠바 공습…코스피 부담 키우나",
-     "source": "연합뉴스",
-     "published_at": "2026-12-29T08:15:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zZ01XcEJ1UFRJYnA5RmptWkNSUnhFTXlOVzVVanBHTmJNVFA0cTdhTzlHQ1VYWWx4a2EyWWtqQUptZnV0QmpfN18zMUZyZzhCcTJSMXNIUG1qM03SAWBBVV95cUxPVFNhdzBNRmR1UXRja0JwRHROTldUZV9oT2YwMDh6Z0FyWUg0ZjZlX2hWRVVrLVVpOE52X1BrcWQya0VocXhnU0NLWU43d3R0Nl8zd3BKWlNjU09Kdzg3dk4?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[잠든 사이 월가] 쿠바 공습·반도체 규제법 겹악재…희토류주만 웃었다",
-     "source": "중기이코노미",
-     "published_at": "2026-12-29T08:14:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LY01lRWYtNTBwR0NzcktZWDVsdHp3ekxlcUdVOEdacHRFYlpYdGxVVmxaQVpaM29BVDdTQTM3bjN1M2o3QVRVYXN4RVZ2WHY2T3BCSjQ1VG5vN1Z4bkI3MzdEWVpTM1NQMVE?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-29T06:20:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "kbo 리그",
-   "prev_rank": 7,
-   "rank_change": "▼1",
-   "traffic": "1000+",
-   "heat_score": 71,
-   "news_count": 88,
-   "news_new_1h": 3,
-   "news_provider": "Google News",
-   "summary": "\"병살타 최다 34개, 삼중살 두 번…야구가 만든 진기록\" — 뉴시안 등 88건이 함께 보도됐어요.",
-   "related_naver": [
-    "2027 KBO 리그",
-    "2026 KBO 리그",
-    "2025 KBO 리그 팀 순위",
-    "2026 KBO 리그 팀 순위",
-    "KBO 리그 순위",
-    "2024 KBO 리그 팀 순위",
-    "2027 신한 SOL KBO 리그",
-    "kbo 리그 개막"
-   ],
-   "related_topics": [
-    {
-     "label": "계약",
-     "from": "news"
-    },
-    {
-     "label": "MLB",
-     "from": "news"
-    },
-    {
-     "label": "NC",
-     "from": "news"
-    },
-    {
-     "label": "우드포드",
-     "from": "news"
-    },
-    {
-     "label": "kbo 리그 신인 드래프트",
-     "from": "suggest"
-    },
-    {
-     "label": "kbo 리그 순위",
-     "from": "suggest"
-    },
-    {
-     "label": "kbo 리그 일정",
-     "from": "suggest"
-    },
-    {
-     "label": "kbo 리그 역사상 9회말 2아웃 때 대타로 들어온 타자가 역전 만루 홈런을 기록한 기록은 없다",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "병살타 최다 34개, 삼중살 두 번…야구가 만든 진기록",
-     "source": "뉴시안",
-     "published_at": "2026-12-29T08:32:34+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zZlpERTl3UHBTc3hYYUZqcTF1WlpBbmlZSzlpV0k3T1E5NjhKZExsdGpPbHd0dGxhaHVacHROLVROZmpBdE84cGtIRlJ3dnpKWmh6SXlHMkxJMTRxN3hVeE1Ma2JfY1c3MzlIcQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'안우진, 내구성 증명 없이 MLB 진출도 없다'…160km 강속구보다 시급한 '풀타임 완주'",
-     "source": "www.maniareport.com",
-     "published_at": "2026-12-29T08:15:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5PUU1RaGtqckRBUTg2SW12bnVjamVzUVZ5Y3ZiWmxJWk4tYk9lbVVxWkR6dFBnLWltMWp6OUcwREplcVpoN0VLU1NEOXVINmkxWm9LZ1lkeVdvUGRrR21vQjlvaklMYjlJWFFMZjZHYnFERzJFVmV5SnE1QQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘오늘이 제일 싸다’…비FA 다년 계약 두려워하지 않는 구단",
-     "source": "스포츠동아",
-     "published_at": "2026-12-29T08:04:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hUHNLS1NIbVhoVG04RzRQcmo1VkVsbDg4a0NERWN6ZlJ6d20wejJtNWdSVUhxVzZZUHY3cjVkb3o2ZkFhY3pfY0w3eU95cGFkR2llSkZJczhjbkFQSS1qWHB2ZlNDUzlkR2g5Smh0cTJSdw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "KBO 리그 중계권, CJ ENM이 2031년까지 독점 계약",
-     "source": "재경일보",
-     "published_at": "2026-12-29T07:34:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QOWxhTEFLazNaeUktRkhudkxLSU5JdmpJTG5xYXZORGhVSDZQVlhZUGgwR3RoTXU2NlV2Z21ubmMwUFdKTXRBYjNXYw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "SF 전문 매체가 소환한 한화 새 외인의 흑역사…\"5G 8타석 무안타, 출루조차 못했다\"",
-     "source": "조선일보",
-     "published_at": "2026-12-29T07:10:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVGIxV193dFVHSmJET2hxd0lDU0pPeFRjaFhpdnF5MDV5MGhkSS1GMXphRmtRYnVGbHpTd29ialJ4OVJxX0JQaUJ2ZzVMTE5GbFFYWVhNd1poR0MzTG5idng5d2ZoR2oxT2xvWUVFbHNkVkpmdXdjdzd1QkZ5WTFVRXlSTQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-29T06:10:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "매일경제",
-   "prev_rank": 8,
-   "rank_change": "▼1",
-   "traffic": "200+",
-   "heat_score": 61,
-   "news_count": 100,
-   "news_new_1h": 9,
-   "news_provider": "Google News",
-   "summary": "\"이효리, 아찔했던 ‘개물림 사고’…“반려견 싸움 말리다 손 부러져”\" — 매일경제 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "매일경제신문",
-    "아침 & 매일경제",
-    "매일경제tv",
-    "매일경제 구독",
-    "매일경제신문 구독",
-    "틴매일경제",
-    "매일경제테스트",
-    "매일경제 서포터즈"
-   ],
-   "related_topics": [
-    {
-     "label": "쿠바",
-     "from": "news"
-    },
-    {
-     "label": "트럼프",
-     "from": "news"
-    },
-    {
-     "label": "공습",
-     "from": "news"
-    },
-    {
-     "label": "대통령",
-     "from": "news"
-    },
-    {
-     "label": "매일경제신문",
-     "from": "suggest"
-    },
-    {
-     "label": "매일경제 오늘의 운세",
-     "from": "suggest"
-    },
-    {
-     "label": "매일경제 구독",
-     "from": "suggest"
-    },
-    {
-     "label": "매일경제 운세",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "이효리, 아찔했던 ‘개물림 사고’…“반려견 싸움 말리다 손 부러져”",
-     "source": "매일경제",
-     "published_at": "2026-12-29T08:23:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02Z1VBWEJHaWktWml0ZjY0NnJnQy1XSzZBZERrRG5FNnJ6cDA3M3EyS1dWcHNrRmlIZjlTV29mSWN2bE55d2N4eVczUTlvWHZqR1EzZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“30분 동안 6곡 부르고 4억원?”…화사 초청한 대만 대기업의 정체",
-     "source": "매일경제",
-     "published_at": "2026-12-29T08:23:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PclRYRHNfMnFUejY3UFM5X0h4cmhuaG1oT0tPV09GclN1NTJjUjBDc0VObjBCaGlBWnRsX0Y3bmhXWkFiaENQMHM5Q0h0N1UwYnc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "李대통령 “대통령 권한으로 할 일 꿈꿔…서울의 사무실과 주택 비우겠다”",
-     "source": "매일경제",
-     "published_at": "2026-12-29T08:20:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45cnFhSUdKdnZxS0tFTk5fX3AtemE3REl3c0NkcFV4NVl1XzhQZFhCQlF2T1RkYlVZLWpBNFhqWVZzcmhQdk5CYXlpaVRHbTctY0ZFVzdR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "또 불거진 오픈AI 매출 논란 ... 코어위브 주가는 선방했다",
-     "source": "매일경제",
-     "published_at": "2026-12-29T08:16:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15Mm15NHgxbUxCNVZGV0RuZ0JqblNGMFRnanVKYVI3RndWWTRiNFBGamhHckM0RzBjRXdPdVVGSUNxOXlzNHdxdkZWM1VxLTMxamlWcFRR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "새벽 아파트 ‘와르르’…화재 후 폭발 6명사상·10여명 매몰, 독일 발칵",
-     "source": "매일경제",
-     "published_at": "2026-12-29T08:05:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VbFVteVJHZ2c3RGhnOFo4blpDNHUyWFFJOTc4VzN2SGxOZ1Fsc09FeEJ3MWVubHhDeHIzaEQtOXgxWFlVeHNCTXRRcWJnM2lGbXc?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-29T06:00:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "한화오션",
-   "prev_rank": 9,
-   "rank_change": "▼1",
-   "traffic": "100+",
-   "heat_score": 52,
-   "news_count": 71,
-   "news_new_1h": 3,
-   "news_provider": "Google News",
-   "summary": "\"[개장 전 주요 공시] 유한양행·CJ·CJ ENM·한화오션·앱클론 등\" — 글로벌이코노믹 등 71건이 함께 보도됐어요.",
-   "related_naver": [
-    "한화오션 주가",
-    "한화오션 채용",
-    "한화오션 주가전망",
-    "한화오션 압수수색",
-    "한화오션 연봉",
-    "거제 한화오션",
-    "한화오션 성과급",
-    "한화오션 하청"
-   ],
-   "related_topics": [
-    {
-     "label": "40대",
-     "from": "news"
-    },
-    {
-     "label": "노동자",
-     "from": "news"
-    },
-    {
-     "label": "추락사",
-     "from": "news"
-    },
-    {
-     "label": "근로자",
-     "from": "news"
-    },
-    {
-     "label": "한화오션 주가",
-     "from": "suggest"
-    },
-    {
-     "label": "한화오션 사망",
-     "from": "suggest"
-    },
-    {
-     "label": "한화오션 사고",
-     "from": "suggest"
-    },
-    {
-     "label": "한화오션 주가 전망",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "[개장 전 주요 공시] 유한양행·CJ·CJ ENM·한화오션·앱클론 등",
-     "source": "글로벌이코노믹",
-     "published_at": "2026-12-29T08:04:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSjczc1NPazdQYWJ3VEQwOW42QV91MUwwa2MtakpZWUQ5ZThKNlVYd2FxbDF0bGhjN2Jha1p0TDVWQVJhVHoyMUxCZHBLSTYzdHlYcUowRFc2VG5oWm1mQ0oteTJrUGxUV3dVWTlkS1F0eUNUOXphc1VkSmppb0pLbjRtNjE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "한화오션, 브라질서 FPSO 후속 일감 잡나…기존 설비 증산 검토에 신규 입찰까지",
-     "source": "핀포인트뉴스",
-     "published_at": "2026-12-29T08:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jOWpNQlpEUmRaSVljSzVXcHNyeWEwRGVoWW4yNTVzUzVPLTBPVml3TFZXajZLUEZKNjByb3dyS2xlRWdfZzJOSVJYLUtfRXNzclYyVkpDSkk4LWtkSjZmaG5TS05KQ3lIVVpKRWwxSlBBSHc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[코스피·코스닥,현대로템 한화오션 브이엠 SNT에너지 IPARK현대산업개발 애드바이오텍 오늘이엔엠 일성건설 아센디오 등 28일 주요공시]",
-     "source": "퍼블릭타임스",
-     "published_at": "2026-12-29T07:43:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0aElIRHRnX3hhb2Zvel93aVNZRGlfTlo0VTVIdnJrcm1INUlRVHlsZ1hoSG5KYTJyWF9vTkpUMXFScWlqcS13UkUwRERlX19NNkcxazRHWjhuRHlFVE9XN19pdWFWTXdPMkHSAW5BVV95cUxQRERDRkNsaThrNlh0R3VXQWF3Z1k0WXJ5NHVtdDZZY2pzdWlPaTlSMUtqbmZhMDlqM3pCdUVkWllQRkJSNUJhWUFqRG0tNkRGRUVWcnpKb0ttZDRxdEwwZ3dxNTNBTk1pSUFCUW1HZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "글로벌 오일메이저 투자 방향 바뀌나…한화오션·성광벤드 수주 기대",
-     "source": "핀포인트뉴스",
-     "published_at": "2026-12-29T07:22:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BQW05NGQ2SHVFNWdTQ0dQdjlaQWJtbkNBWjVyWE5nN0NNdFZpR2ZRTzdMNUpNZWo3Z2hDSjhBckhhSDR0ZDBjTGpKVXNlcjV1VzBHLWV3QTI4d0lQd3dSWVRBME9mai1fdlpmaXk1VGp1bHc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "강정 주민·시민단체 “해군·한화오션 정비 계약, 제주 군사화 심화시킬 것”",
-     "source": "채널제주",
-     "published_at": "2026-12-29T06:48:30+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSUGpKVVBpaGN1ZE4tRHRPTXl4NTI0eDRpcnJ2cVlCZUhaUS1BZ3liU3ZicW9Zc3lMVTB5OWg4OFlEZTVjNmtma250TlV4VTNzei1yandEZjJqZjVGUXYxSkFBVDF1eG5JVG5sOUt3cw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-29T06:00:00+09:00"
   }
  ],
  "daily": [
@@ -1155,5 +1148,5 @@
   "news_count": 25,
   "at": "2026-12-28T23:55:25+09:00"
  },
- "daily_runs": 36
+ "daily_runs": 37
 }
