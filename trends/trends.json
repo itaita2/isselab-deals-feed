@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-30",
- "updated_at": "2026-12-30T04:55:39+09:00",
- "updated_at_unix": 1798574139,
+ "updated_at": "2026-12-30T05:10:25+09:00",
+ "updated_at_unix": 1798575025,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,25 +22,25 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 10,
-   "total": 536,
+   "ok": 9,
+   "total": 439,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": null
+   "ok": 1,
+   "total": 12,
+   "http": 200
   },
   "news_provider_last": "google_news",
-  "news_provider": "Google News",
-  "fetched_at": "2026-12-30T04:55:39+09:00"
+  "news_provider": "Bing News · Google News",
+  "fetched_at": "2026-12-30T05:10:25+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "토트넘 대 브라이턴",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "5000+",
    "heat_score": 90,
    "news_count": 20,
@@ -124,14 +124,14 @@
   {
    "rank": 2,
    "keyword": "설현",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 81,
-   "news_count": 88,
+   "heat_score": 82,
+   "news_count": 87,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"'천천히 강렬하게' 설현, 민희로 무대 섰다..'별이 떨어지네' 라이브 영상…\" — 스타뉴스 등 88건이 함께 보도됐어요.",
+   "summary": "\"'천천히 강렬하게' 설현, 민희로 무대 섰다..'별이 떨어지네' 라이브 영상…\" — 스타뉴스 등 87건이 함께 보도됐어요.",
    "related_naver": [
     "설현 나무위키",
     "설현 나락",
@@ -152,11 +152,11 @@
      "from": "news"
     },
     {
-     "label": "천강",
+     "label": "차승원",
      "from": "news"
     },
     {
-     "label": "차승원",
+     "label": "천강",
      "from": "news"
     },
     {
@@ -172,7 +172,7 @@
      "from": "suggest"
     },
     {
-     "label": "설현 키",
+     "label": "설현 드라마",
      "from": "suggest"
     }
    ],
@@ -218,14 +218,14 @@
   {
    "rank": 3,
    "keyword": "ai",
-   "prev_rank": 2,
-   "rank_change": "▼1",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 79,
-   "news_count": 100,
-   "news_new_1h": 3,
-   "news_provider": "Google News",
-   "summary": "\"구글 \"해커에 제미나이 AI 코드 탈취…모델 변조·데이터 접근 흔적은 없어\"\" — 뉴스핌 등 100건이 함께 보도됐어요.",
+   "heat_score": 66,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"[포토타임] 눈 치우고 제설제 뿌리고…서울 강서구, 전국 첫 AI 제설 로봇…\" — 중앙일보 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "AI 안경",
     "ai 뜻",
@@ -238,19 +238,19 @@
    ],
    "related_topics": [
     {
-     "label": "활용",
+     "label": "시장",
      "from": "news"
     },
     {
-     "label": "AI로",
+     "label": "보안",
      "from": "news"
     },
     {
-     "label": "내년",
+     "label": "수석",
      "from": "news"
     },
     {
-     "label": "AI에이전트",
+     "label": "커닝",
      "from": "news"
     },
     {
@@ -262,49 +262,49 @@
      "from": "suggest"
     },
     {
-     "label": "ai 에이전트",
+     "label": "ai모드",
      "from": "suggest"
     },
     {
-     "label": "ai모드",
+     "label": "ai비서",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "구글 \"해커에 제미나이 AI 코드 탈취…모델 변조·데이터 접근 흔적은 없어\"",
-     "source": "뉴스핌",
-     "published_at": "2026-12-30T04:41:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tSmFQUzRxLXo5MGRlbVBNNThFRGU2eUtVZHAzVlp5Mk5vOEdaeFgwYm9UMVFvei1kUFpQRzl2XzBlc1M3cEJnYktaTTdnZ0h6OFhqUHQ4c0dIV09s?oc=5",
-     "provider": "google_news"
+     "title": "[포토타임] 눈 치우고 제설제 뿌리고…서울 강서구, 전국 첫 AI 제설 로봇 투입",
+     "source": "중앙일보",
+     "published_at": "2026-12-29T17:10:00+09:00",
+     "url": "https://www.joongang.co.kr/article/25491565",
+     "provider": "bing_news"
     },
     {
-     "title": "“시민 민원 24시간 답변” 부천 AI 챗봇 내달 운영",
-     "source": "동아일보",
-     "published_at": "2026-12-30T04:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Id0pSRUJNcGlIQWRjVmxaQ1ZuVk9fMGhjZmV1MHR1SmlRakJSQ3hZaDlkVXBHTFBjc1FBUDhXS1VmOVRLb3VwSEZkWDFnVW1LeEpBNmtFYWRFUWJHb0U0RTB3OVh5Nng4MHhoTkQ2aDVHUTFHLVHSAWZBVV95cUxPc01NYjRvV21BNzBLVGxsRVZrbnNtTGQ1dHAtLXgtVGRrT05Qa1dKLTFtRnhMY2QwZmdJcGRKNTRROVEyTzN2cHdWTXlNTjhMb1RlOE1nc0FCT0ZGdkZWV3BsNXhlSXc?oc=5",
-     "provider": "google_news"
+     "title": "[AI대격변 2026] '행동하는 AI'의 등장… PC 시장 판도를 바꾸다",
+     "source": "IT 조선",
+     "published_at": "2026-12-29T15:29:00+09:00",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004210",
+     "provider": "bing_news"
     },
     {
-     "title": "구글, 해킹에 제미나이 코드 뚫렸다…빅테크 첫 AI 기술 유출",
-     "source": "연합인포맥스",
-     "published_at": "2026-12-30T04:08:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCb2Y3ZkNqOHNxWG82RnNRR2JsWWJ5T3lZMW90WXREeUlja1NWRGIwaWd2Ymh1emU3TkNTWEstbVlTNU5GT2N5S2lpTEo5c0wzQmRXYzFUSUhEQVJOOVZhd2tnaHpwYjJkZndWSWptMzE?oc=5",
-     "provider": "google_news"
+     "title": "금융보안원 \"범용 AI 보안 장치 한계\"…금융 특화 보안 시장 열린다",
+     "source": "블로터",
+     "published_at": "2026-12-29T15:11:00+09:00",
+     "url": "https://www.bloter.net/news/articleView.html?idxno=682654",
+     "provider": "bing_news"
     },
     {
-     "title": "올해 전 세계 M&A 6797조원…AI 붐이 동력",
-     "source": "파이낸셜뉴스",
-     "published_at": "2026-12-30T03:46:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oY01WbW1acWd4aG9ObHcxOVpTZkhNT090SXZJb2VpRlNNYjA2Z0dNbjExOTFaUFMwNHFBXzk1UG9wMG1SNGxSMXBfcmhsMHc0V18yc0V0eVVVQQ?oc=5",
-     "provider": "google_news"
+     "title": "국정원 “AI 자율해킹, 변곡점 진입”…내년 대규모 연쇄 피해 경고",
+     "source": "한겨레",
+     "published_at": "2026-12-29T12:54:00+09:00",
+     "url": "https://www.hani.co.kr/arti/politics/politics_general/1294129.html",
+     "provider": "bing_news"
     },
     {
-     "title": "이카리스크 랩스, 로봇·드론용 저전력 피지컬 AI 반도체 개발",
-     "source": "로봇신문",
-     "published_at": "2026-12-30T02:48:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51YXFPbDVWbFpFeHJTVlA2MjlHSy01TjBCZ1FmLXBJUDFPaF8ySy1TTDNUZzVISlRnVFpnTXpUUWN5QXdZczI5WHJJZDlkNjBzT0xnUHZFX0NpODRyMkNWbFBZbmozQVNmbkhuSg?oc=5",
-     "provider": "google_news"
+     "title": "세무사 수석 여자친구가 ‘AI 커닝’ 도왔나···공범 정황 포착한 경찰, 주거지 등 압수수색",
+     "source": "경향신문",
+     "published_at": "2026-12-29T12:25:00+09:00",
+     "url": "https://www.khan.co.kr/article/202612291121011",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-30T00:10:00+09:00"
@@ -312,10 +312,10 @@
   {
    "rank": 4,
    "keyword": "종합 부동산 세",
-   "prev_rank": 3,
-   "rank_change": "▼1",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 64,
+   "heat_score": 65,
    "news_count": 16,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -406,14 +406,14 @@
   {
    "rank": 5,
    "keyword": "김진수",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 69,
-   "news_count": 56,
-   "news_new_1h": 1,
+   "heat_score": 70,
+   "news_count": 58,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"'동상이몽2' 김진수, 3살 아들의 '남다른 축구 실력'에 \"축구시켜야 하나…\" — SBS연예뉴스 등 56건이 함께 보도됐어요.",
+   "summary": "\"'동상이몽2' 김진수, 3살 아들의 '남다른 축구 실력'에 \"축구시켜야 하나…\" — SBS연예뉴스 등 58건이 함께 보도됐어요.",
    "related_naver": [
     "김진수 개그맨",
     "김진수 축구선수",
@@ -454,7 +454,7 @@
      "from": "suggest"
     },
     {
-     "label": "김진수 와이프",
+     "label": "김진수 와이프 나이",
      "from": "suggest"
     }
    ],
@@ -500,10 +500,10 @@
   {
    "rank": 6,
    "keyword": "감염",
-   "prev_rank": 5,
-   "rank_change": "▼1",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 73,
+   "heat_score": 74,
    "news_count": 88,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -536,6 +536,10 @@
      "from": "news"
     },
     {
+     "label": "감염 도시 의 마법사",
+     "from": "suggest"
+    },
+    {
      "label": "감염된 테란",
      "from": "suggest"
     },
@@ -545,10 +549,6 @@
     },
     {
      "label": "감염내과",
-     "from": "suggest"
-    },
-    {
-     "label": "감염학회",
      "from": "suggest"
     }
    ],
@@ -568,6 +568,13 @@
      "provider": "google_news"
     },
     {
+     "title": "새해 입술에 물집 잡혔다면 이미 늦었다…전염 기준은 '따끔한 첫날'이었다",
+     "source": "제민일보",
+     "published_at": "2026-12-29T21:08:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nNHFwSHptdGJqVTg0cUw4MS1xeVVOZ3RaWjMxOG5WZXYyME5veHhSeFgtbFdlanM4WG1Sa25wM3dIM3EyT212YUNWdVhuaWJudGtFUWNQa21xZ2NMWDFsejZuU2RjNWM?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "의정부시, 중국 메르스 발생에 해외여행객 감염 예방수칙 준수 당부",
      "source": "내외뉴스통신",
      "published_at": "2026-12-29T20:40:09+09:00",
@@ -580,13 +587,6 @@
      "published_at": "2026-12-29T20:37:16+09:00",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LR0tKX0VRVElKLXNPZlJvWjg5MjdSN2VRTVpZNFpyVDdtdjk1bXJHVjJIWHluakVhTDdHdWJ5NW5mdy1CUGxicHdKaVQ1YmdCdDJYZWppTTRNajhTY2JWVVV6anpSRlFKMWh3NNIBcEFVX3lxTE1zcTV5YWVybkRiUHo2M3ZybnBmSjFvYTA0VDJtUkxiVGpKWng0WWlvZEotSG1mdmx3aWhlekxqVzJSMnVpbXRIZHdKSzJTRGx2Y2dzYUdVTEh5ZzBFY0dFVGZqUl9sVkpsZTBPazVOYmU?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "구제역 방역, 현장은 답답하다…업계 \"정보 공유하고 과학적으로 대응해야\"",
-     "source": "돼지와사람",
-     "published_at": "2026-12-29T20:29:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9WSmY5SjFBQWhoZUJGMmhXTUxhYUFIcEdGN2NEZ0duU2xCOTk1SXF0cHdPTko2d1I0dFJ3RkhOVGdWejhCaGdkazRLTkVKNjZGd2dZeFJSN0M2U181WVdJcWlB?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-29T22:50:00+09:00"
@@ -594,8 +594,8 @@
   {
    "rank": 7,
    "keyword": "영덕군청",
-   "prev_rank": 6,
-   "rank_change": "▼1",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 59,
    "news_count": 28,
@@ -634,11 +634,11 @@
      "from": "suggest"
     },
     {
-     "label": "영덕군청 자유게시판",
+     "label": "영덕군청 조직도",
      "from": "suggest"
     },
     {
-     "label": "영덕군청 조직도",
+     "label": "영덕군청 자유게시판",
      "from": "suggest"
     },
     {
@@ -688,8 +688,8 @@
   {
    "rank": 8,
    "keyword": "장동민",
-   "prev_rank": 7,
-   "rank_change": "▼1",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 49,
    "news_count": 15,
@@ -732,11 +732,11 @@
      "from": "suggest"
     },
     {
-     "label": "장동민 아이큐",
+     "label": "장동민 서바이벌",
      "from": "suggest"
     },
     {
-     "label": "장동민 서바이벌",
+     "label": "장동민 아이큐",
      "from": "suggest"
     }
    ],
@@ -782,14 +782,14 @@
   {
    "rank": 9,
    "keyword": "우물",
-   "prev_rank": 8,
-   "rank_change": "▼1",
+   "prev_rank": 9,
+   "rank_change": "-",
    "traffic": "100+",
-   "heat_score": 53,
-   "news_count": 46,
+   "heat_score": 54,
+   "news_count": 48,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"왕실 우물, 제사에 쓰인 토기… 백제 한성 역사 한눈에\" — 동아일보 등 46건이 함께 보도됐어요.",
+   "summary": "\"왕실 우물, 제사에 쓰인 토기… 백제 한성 역사 한눈에\" — 동아일보 등 48건이 함께 보도됐어요.",
    "related_naver": [
     "우물집",
     "우물정자",
@@ -830,7 +830,7 @@
      "from": "suggest"
     },
     {
-     "label": "우물천장",
+     "label": "우물안 개구리 사자성어",
      "from": "suggest"
     }
    ],
@@ -876,10 +876,10 @@
   {
    "rank": 10,
    "keyword": "피싱",
-   "prev_rank": 9,
-   "rank_change": "▼1",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 56,
+   "heat_score": 57,
    "news_count": 79,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -916,7 +916,7 @@
      "from": "suggest"
     },
     {
-     "label": "피싱 사이트",
+     "label": "피싱안심sos",
      "from": "suggest"
     },
     {
@@ -924,7 +924,7 @@
      "from": "suggest"
     },
     {
-     "label": "피싱안심sos",
+     "label": "피싱안심올케어 해지",
      "from": "suggest"
     }
    ],
@@ -974,9 +974,9 @@
    "keyword": "감염",
    "heat_score": 100,
    "peak_heat": 87,
-   "appearances": 21,
+   "appearances": 22,
    "best_rank": 1,
-   "total_heat": 1623.0,
+   "total_heat": 1697.0,
    "news_count": 88,
    "traffic": "500+",
    "summary": "\"일리노이주 20대 남성, 진드기에 물려 포와산 바이러스 감염…투병 끝에 사망\" — Korea Times Chicago 등 88건이 함께 보도됐어요.",
@@ -991,20 +991,20 @@
     "7주째"
    ],
    "first_seen": "2026-12-30T00:10:23+09:00",
-   "last_seen": "2026-12-30T04:55:39+09:00",
+   "last_seen": "2026-12-30T05:10:25+09:00",
    "in_realtime": true
   },
   {
    "rank": 2,
    "keyword": "김진수",
-   "heat_score": 90,
+   "heat_score": 91,
    "peak_heat": 81,
-   "appearances": 20,
+   "appearances": 21,
    "best_rank": 1,
-   "total_heat": 1468.0,
-   "news_count": 56,
+   "total_heat": 1538.0,
+   "news_count": 58,
    "traffic": "200+",
-   "summary": "\"'동상이몽2' 김진수, 3살 아들의 '남다른 축구 실력'에 \"축구시켜야 하나…\" — SBS연예뉴스 등 56건이 함께 보도됐어요.",
+   "summary": "\"'동상이몽2' 김진수, 3살 아들의 '남다른 축구 실력'에 \"축구시켜야 하나…\" — SBS연예뉴스 등 58건이 함께 보도됐어요.",
    "related_naver": [
     "김진수 개그맨",
     "김진수 축구선수",
@@ -1016,7 +1016,7 @@
     "김정아"
    ],
    "first_seen": "2026-12-30T00:25:25+09:00",
-   "last_seen": "2026-12-30T04:55:39+09:00",
+   "last_seen": "2026-12-30T05:10:25+09:00",
    "in_realtime": true
   },
   {
@@ -1024,37 +1024,37 @@
    "keyword": "ai",
    "heat_score": 81,
    "peak_heat": 91,
-   "appearances": 16,
+   "appearances": 17,
    "best_rank": 1,
-   "total_heat": 1310.0,
-   "news_count": 100,
+   "total_heat": 1376.0,
+   "news_count": 12,
    "traffic": "200+",
-   "summary": "\"구글 \"해커에 제미나이 AI 코드 탈취…모델 변조·데이터 접근 흔적은 없어\"\" — 뉴스핌 등 100건이 함께 보도됐어요.",
+   "summary": "\"[포토타임] 눈 치우고 제설제 뿌리고…서울 강서구, 전국 첫 AI 제설 로봇…\" — 중앙일보 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "AI 안경",
     "ai 뜻",
     "ai 판독기"
    ],
    "related_topics": [
-    "활용",
-    "AI로",
-    "내년"
+    "시장",
+    "보안",
+    "수석"
    ],
    "first_seen": "2026-12-30T01:25:25+09:00",
-   "last_seen": "2026-12-30T04:55:39+09:00",
+   "last_seen": "2026-12-30T05:10:25+09:00",
    "in_realtime": true
   },
   {
    "rank": 4,
    "keyword": "우물",
-   "heat_score": 80,
+   "heat_score": 79,
    "peak_heat": 71,
-   "appearances": 21,
+   "appearances": 22,
    "best_rank": 3,
-   "total_heat": 1295.0,
-   "news_count": 46,
+   "total_heat": 1349.0,
+   "news_count": 48,
    "traffic": "100+",
-   "summary": "\"왕실 우물, 제사에 쓰인 토기… 백제 한성 역사 한눈에\" — 동아일보 등 46건이 함께 보도됐어요.",
+   "summary": "\"왕실 우물, 제사에 쓰인 토기… 백제 한성 역사 한눈에\" — 동아일보 등 48건이 함께 보도됐어요.",
    "related_naver": [
     "우물집",
     "우물정자",
@@ -1066,17 +1066,42 @@
     "숨진"
    ],
    "first_seen": "2026-12-30T00:10:23+09:00",
-   "last_seen": "2026-12-30T04:55:39+09:00",
+   "last_seen": "2026-12-30T05:10:25+09:00",
    "in_realtime": true
   },
   {
    "rank": 5,
+   "keyword": "설현",
+   "heat_score": 79,
+   "peak_heat": 93,
+   "appearances": 16,
+   "best_rank": 1,
+   "total_heat": 1340.0,
+   "news_count": 87,
+   "traffic": "200+",
+   "summary": "\"'천천히 강렬하게' 설현, 민희로 무대 섰다..'별이 떨어지네' 라이브 영상…\" — 스타뉴스 등 87건이 함께 보도됐어요.",
+   "related_naver": [
+    "설현 나무위키",
+    "설현 나락",
+    "설현 노래"
+   ],
+   "related_topics": [
+    "강렬하게",
+    "천천히",
+    "차승원"
+   ],
+   "first_seen": "2026-12-30T01:40:41+09:00",
+   "last_seen": "2026-12-30T05:10:25+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 6,
    "keyword": "피싱",
    "heat_score": 78,
    "peak_heat": 68,
-   "appearances": 21,
+   "appearances": 22,
    "best_rank": 6,
-   "total_heat": 1265.0,
+   "total_heat": 1322.0,
    "news_count": 79,
    "traffic": "200+",
    "summary": "\"연말연시 피싱 기승…신고·예방법?\" — 톱스타뉴스 등 79건이 함께 보도됐어요.",
@@ -1091,32 +1116,7 @@
     "연말연시"
    ],
    "first_seen": "2026-12-30T00:10:23+09:00",
-   "last_seen": "2026-12-30T04:55:39+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 6,
-   "keyword": "설현",
-   "heat_score": 78,
-   "peak_heat": 93,
-   "appearances": 15,
-   "best_rank": 1,
-   "total_heat": 1258.0,
-   "news_count": 88,
-   "traffic": "200+",
-   "summary": "\"'천천히 강렬하게' 설현, 민희로 무대 섰다..'별이 떨어지네' 라이브 영상…\" — 스타뉴스 등 88건이 함께 보도됐어요.",
-   "related_naver": [
-    "설현 나무위키",
-    "설현 나락",
-    "설현 노래"
-   ],
-   "related_topics": [
-    "강렬하게",
-    "천천히",
-    "천강"
-   ],
-   "first_seen": "2026-12-30T01:40:41+09:00",
-   "last_seen": "2026-12-30T04:55:39+09:00",
+   "last_seen": "2026-12-30T05:10:25+09:00",
    "in_realtime": true
   },
   {
@@ -1124,9 +1124,9 @@
    "keyword": "종합 부동산 세",
    "heat_score": 76,
    "peak_heat": 79,
-   "appearances": 18,
+   "appearances": 19,
    "best_rank": 1,
-   "total_heat": 1228.0,
+   "total_heat": 1293.0,
    "news_count": 16,
    "traffic": "200+",
    "summary": "\"[춘추세평] 집, 이제는 '얼마나 오래 살았나'로 세금 매겨진다\" — 인천일보 등 16건이 함께 보도됐어요.",
@@ -1141,7 +1141,7 @@
     "아파트"
    ],
    "first_seen": "2026-12-30T00:55:24+09:00",
-   "last_seen": "2026-12-30T04:55:39+09:00",
+   "last_seen": "2026-12-30T05:10:25+09:00",
    "in_realtime": true
   },
   {
@@ -1149,9 +1149,9 @@
    "keyword": "영덕군청",
    "heat_score": 70,
    "peak_heat": 64,
-   "appearances": 20,
+   "appearances": 21,
    "best_rank": 4,
-   "total_heat": 1134.0,
+   "total_heat": 1193.0,
    "news_count": 28,
    "traffic": "200+",
    "summary": "\"경북경찰청 '산림사업 뇌물 혐의' 영덕군청 산림과 압수수색\" — 파이낸셜뉴스 등 28건이 함께 보도됐어요.",
@@ -1166,7 +1166,7 @@
     "산림과"
    ],
    "first_seen": "2026-12-30T00:25:25+09:00",
-   "last_seen": "2026-12-30T04:55:39+09:00",
+   "last_seen": "2026-12-30T05:10:25+09:00",
    "in_realtime": true
   },
   {
@@ -1174,9 +1174,9 @@
    "keyword": "장동민",
    "heat_score": 65,
    "peak_heat": 61,
-   "appearances": 21,
+   "appearances": 22,
    "best_rank": 4,
-   "total_heat": 1053.0,
+   "total_heat": 1102.0,
    "news_count": 15,
    "traffic": "100+",
    "summary": "\"장동민, MBC 연예대상 멀티 플레이어상 수상\" — 제주교통복지신문 등 15건이 함께 보도됐어요.",
@@ -1191,13 +1191,13 @@
     "멀티플레이어상"
    ],
    "first_seen": "2026-12-30T00:10:23+09:00",
-   "last_seen": "2026-12-30T04:55:39+09:00",
+   "last_seen": "2026-12-30T05:10:25+09:00",
    "in_realtime": true
   },
   {
    "rank": 10,
    "keyword": "삼성전기",
-   "heat_score": 64,
+   "heat_score": 61,
    "peak_heat": 76,
    "appearances": 15,
    "best_rank": 7,
@@ -1218,5 +1218,5 @@
   "news_count": 89,
   "at": "2026-12-29T23:55:23+09:00"
  },
- "daily_runs": 21
+ "daily_runs": 22
 }
