@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-30",
- "updated_at": "2026-12-30T03:25:40+09:00",
- "updated_at_unix": 1798568740,
+ "updated_at": "2026-12-30T03:40:24+09:00",
+ "updated_at_unix": 1798569624,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 547,
+   "total": 612,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,7 +33,7 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-30T03:25:40+09:00"
+  "fetched_at": "2026-12-30T03:40:24+09:00"
  },
  "realtime": [
   {
@@ -42,7 +42,7 @@
    "prev_rank": 1,
    "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 82,
+   "heat_score": 84,
    "news_count": 88,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -136,7 +136,7 @@
    "prev_rank": 2,
    "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 80,
+   "heat_score": 82,
    "news_count": 100,
    "news_new_1h": 1,
    "news_provider": "Google News",
@@ -153,10 +153,6 @@
    ],
    "related_topics": [
     {
-     "label": "AI로",
-     "from": "news"
-    },
-    {
      "label": "활용",
      "from": "news"
     },
@@ -165,7 +161,11 @@
      "from": "news"
     },
     {
-     "label": "데이터센터",
+     "label": "AI로",
+     "from": "news"
+    },
+    {
+     "label": "비서",
      "from": "news"
     },
     {
@@ -173,15 +173,15 @@
      "from": "suggest"
     },
     {
-     "label": "airbnb",
-     "from": "suggest"
-    },
-    {
      "label": "aion2",
      "from": "suggest"
     },
     {
-     "label": "ai 데이터 센터",
+     "label": "ai 에이전트",
+     "from": "suggest"
+    },
+    {
+     "label": "ai모드",
      "from": "suggest"
     }
    ],
@@ -191,6 +191,13 @@
      "source": "로봇신문",
      "published_at": "2026-12-30T02:48:38+09:00",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51YXFPbDVWbFpFeHJTVlA2MjlHSy01TjBCZ1FmLXBJUDFPaF8ySy1TTDNUZzVISlRnVFpnTXpUUWN5QXdZczI5WHJJZDlkNjBzT0xnUHZFX0NpODRyMkNWbFBZbmozQVNmbkhuSg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“AI를 배우는 시민, 미래를 준비하는 서귀포”…2027년 시민교육 대전환",
+     "source": "뉴스N제주",
+     "published_at": "2026-12-30T01:39:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oSzE4UG5sa19fb2lRanY1Nkw4QW5EMXNtU2dORURmbUdjRElienlreWxXM1VYLWV6eEstUzEzUnVGX2NFUnc1ZDdOYXFmTDd1THFtWUtiVndYbi1hdjgyUkg2RjJHYkRLNlVLbw?oc=5",
      "provider": "google_news"
     },
     {
@@ -213,13 +220,6 @@
      "published_at": "2026-12-30T01:16:30+09:00",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOHN0bHVDSlRlakhFRGVXWHpUZExRZnJ3NnpvMzRmZ1cyRTg2am5WRXZaSDZfZnpNbl9ROG16OGJ0ZVFiSHl4SnJic3hDOEVFRHZKeV9FdU5JY3MyQVNnOEkwUVhUc2xOM3hLRm1ESF9rSXhHVFd2X2h6Tjk4eC1xWg?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "[AI 도구 탐구] 촬영하지 않고 유튜브 영상을 만들 수 있을까",
-     "source": "강릉뉴스",
-     "published_at": "2026-12-30T01:08:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PQ0k3YXpYek1Wa3ZZNmVGODBFTVBRTU03VF9nOW9HT19sc3Rra1hwNTNJR3pxbW5aWldIYU92Q21tNHdMcWJOakpfUWZUNnMtRV9nSFA5M0Z0TFAzTHVlZWhKNXdhM0pLVWpPSXJPYw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T00:10:00+09:00"
@@ -230,7 +230,7 @@
    "prev_rank": 3,
    "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 65,
+   "heat_score": 67,
    "news_count": 15,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -324,7 +324,7 @@
    "prev_rank": 4,
    "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 70,
+   "heat_score": 72,
    "news_count": 53,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -418,7 +418,7 @@
    "prev_rank": 5,
    "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 74,
+   "heat_score": 76,
    "news_count": 88,
    "news_new_1h": 1,
    "news_provider": "Google News",
@@ -512,7 +512,7 @@
    "prev_rank": 6,
    "rank_change": "-",
    "traffic": "100+",
-   "heat_score": 60,
+   "heat_score": 62,
    "news_count": 47,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -606,11 +606,11 @@
    "prev_rank": 7,
    "rank_change": "-",
    "traffic": "100+",
-   "heat_score": 53,
-   "news_count": 26,
+   "heat_score": 55,
+   "news_count": 27,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"경북경찰청 '산림사업 뇌물 혐의' 영덕군청 산림과 압수수색\" — 파이낸셜뉴스 등 26건이 함께 보도됐어요.",
+   "summary": "\"경북경찰청 '산림사업 뇌물 혐의' 영덕군청 산림과 압수수색\" — 파이낸셜뉴스 등 27건이 함께 보도됐어요.",
    "related_naver": [
     "영덕군청 자유게시판",
     "영덕군청 홈페이지",
@@ -627,15 +627,15 @@
      "from": "news"
     },
     {
-     "label": "산림과",
-     "from": "news"
-    },
-    {
      "label": "경북경찰청",
      "from": "news"
     },
     {
-     "label": "뇌물",
+     "label": "산림과",
+     "from": "news"
+    },
+    {
+     "label": "피해목",
      "from": "news"
     },
     {
@@ -671,6 +671,13 @@
      "provider": "google_news"
     },
     {
+     "title": "경북경찰청, 경북산불 피해목 벌목사업 관련 영덕군청 압수수색",
+     "source": "뉴시스",
+     "published_at": "2026-12-29T23:30:42+09:00",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Kdl9Qc3M1Q0Nta3puSlJkY3Jfdm12dmlTQWlLMHA3bzJlUml6RldxNERPOFJkYkRKbEIycERNZWRpZFJRUnNMemc4dTdITk1rd1FlV1c2ZDFXZWF0endnMklmNzZZelBSZ3JhVnNEWGFoWjVTaUlkVtIBeEFVX3lxTE1Kdl9Qc3M1Q0Nta3puSlJkY3Jfdm12dmlTQWlLMHA3bzJlUml6RldxNERPOFJkYkRKbEIycERNZWRpZFJRUnNMemc4dTdITk1rd1FlV1c2ZDFXZWF0endnMklmNzZZelBSZ3JhVnNEWGFoWjVTaUlkVg?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "경찰, 영덕군청 산림과 압수수색…뇌물 의혹",
      "source": "OBC 뉴스",
      "published_at": "2026-12-29T22:01:04+09:00",
@@ -683,13 +690,6 @@
      "published_at": "2026-12-29T21:12:56+09:00",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iUk5GS0N1aGZmcDduNkJ3VUotUTlXeUJzajktclRLa0RxMjZYTmhaRy1lTDhYOExLTUJKX0tGZXNtOXFmT2YtUjIwOGVmV0ZJWC0yRjB5U2REaHdUZGx1aTUtOGhKb0FxWkdoWHM4bw?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "경찰, 영덕군청 압수수색…‘산불 위험목 제거 사업’ 비리 의혹 수사",
-     "source": "경향신문",
-     "published_at": "2026-12-29T20:37:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ueGF3Y1VYcVRndzNldXE4RmQxbG5fRmZEUFZESlZoNTNXYkxaa3V3STFlaGswUERudGs1emJ5Z2hqeUVUZTNmLTJheGNuRnJTTmphVktsUTFGQdIBX0FVX3lxTE01ZF9rY3BXQ3dMS0tma1kxR0Fqd25LeDBWYTJvdVRrVE1TOFYzMGpVY2QtUVlQZXlKNk9WVXpRcXpnMDlXQXVVVkZyMUZNYWgxV0ctNWpMbU1qYTU2ZS0w?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-29T22:30:00+09:00"
@@ -700,11 +700,11 @@
    "prev_rank": 8,
    "rank_change": "-",
    "traffic": "100+",
-   "heat_score": 45,
-   "news_count": 10,
+   "heat_score": 49,
+   "news_count": 15,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"장동민, MBC 연예대상 멀티 플레이어상 수상\" — 제주교통복지신문 등 10건이 함께 보도됐어요.",
+   "summary": "\"장동민, MBC 연예대상 멀티 플레이어상 수상\" — 제주교통복지신문 등 15건이 함께 보도됐어요.",
    "related_naver": [
     "장동민 와이프",
     "장동민 아이큐",
@@ -717,15 +717,15 @@
    ],
    "related_topics": [
     {
+     "label": "놀이전쟁",
+     "from": "news"
+    },
+    {
+     "label": "감동",
+     "from": "news"
+    },
+    {
      "label": "멀티플레이어상",
-     "from": "news"
-    },
-    {
-     "label": "수상",
-     "from": "news"
-    },
-    {
-     "label": "MBC방송연예대상",
      "from": "news"
     },
     {
@@ -790,11 +790,102 @@
   },
   {
    "rank": 9,
+   "keyword": "저축은행",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "5000+",
+   "heat_score": 76,
+   "news_count": 100,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"예금 최고금리 역전… 저축銀 제친 은행\" — 머니투데이 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "저축은행금리비교",
+    "저축은행중앙회",
+    "저축은행정기예금금리",
+    "저축은행특판",
+    "상호저축은행"
+   ],
+   "related_topics": [
+    {
+     "label": "OK저축은행",
+     "from": "news"
+    },
+    {
+     "label": "KOVO",
+     "from": "news"
+    },
+    {
+     "label": "해체",
+     "from": "news"
+    },
+    {
+     "label": "저축은행중앙회",
+     "from": "news"
+    },
+    {
+     "label": "저축은행 금리 높은 곳 2026",
+     "from": "suggest"
+    },
+    {
+     "label": "저축은행 금리",
+     "from": "suggest"
+    },
+    {
+     "label": "저축은행 예금 금리",
+     "from": "suggest"
+    },
+    {
+     "label": "저축은행 대출",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "예금 최고금리 역전… 저축銀 제친 은행",
+     "source": "머니투데이",
+     "published_at": "2026-12-30T03:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Bb0JZcWlFYVEyOEhpclpma1VXZ2pLVGtwNHdqdTNoRGpHakRmVkNxa3F0ekxWMVdseXNmTUxxWlU0ZUJrLVBWc2VfQXNTWEdXbHgtTm1VaHlnLXZvUzBoSnQ3U2VvV2RzY2Z30gFwQVVfeXFMTThzUUFpdlNTdWk1UmNlcjcyaVdrcTBuMTFkZFRTV0lIemRBOFdTNFQtRmRfWjA2NXhPajJXRmYzQ0pPZWh2VkdNVE5HTHJKYzV2WTdYMmNCTXhubm9vYndaRlREdkZ1ZGZ6QlhrWV9DYQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "PF 부실에 다시 고금리…부동산신탁·저축은행 회복 요원",
+     "source": "이데일리",
+     "published_at": "2026-12-30T01:07:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOXzhTUzFJbURXNjlHZ0hzX0plc2ROLXY0UGlhWTRpeVVpaGVYWGk2Y29GZmZMTTZVRG1CeW5MNW1pb0h1Q0w2Ui1QUVdaVlZLeFRWdnBGQWxPOGdzR0oxSzZiVVc3d2dkSlFOR1BZdkhKUTVCSDZRT2dnYUlDUTZYQw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "애큐온저축은행, 빅데이터 플랫폼 자체 구축…AI 업무 활용 확대",
+     "source": "비즈월드",
+     "published_at": "2026-12-30T00:24:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0UkpsVFNiSlhaNHVaVEg5OXRxdG9YQzE3UXkyODcyRkJUR2RXNzNYQzBQWk1ONGd3T0lNQTlpd1BpYkxwT2Y1b1pTUkNoSWVzUFlrZlBZcFpYTEVydjZhcDgxTjNYVlBZalE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "노명문 대신저축은행 대표, '사람 살리는 금융' 릴레이 동참",
+     "source": "코리아리포트",
+     "published_at": "2026-12-30T00:04:47+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoSUVXOVNjT3d6TlpBUGNmMlE1ME9NcWhLVTdHTURGRGNQZ09rQjFCTTJuVEhPam90OGNnN3QzX3pjWERBa1FBQjEwN3ljbERYRkVjRENTSWd3VWRNSWkyUjJHckg1amVyUkl5Yzh2aFA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"구단 해체 협박\" vs \"총재가 반말·고성\"…배구연맹·OK저축은행 정면충돌",
+     "source": "연합뉴스TV",
+     "published_at": "2026-12-29T23:31:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0a0x1ZWVnRTYybklfZmxlSm0yOVQwWVoydkxjbGdxU1dvb0xGVzVwVnVPNmNYNUswZHNqNGV5aFVzclV0cUFCeXRmT3BsbU5hTS0xd3I2bXFoS0s4dGNrUkFDVDFXM0E?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-29T22:20:00+09:00"
+  },
+  {
+   "rank": 10,
    "keyword": "피싱",
-   "prev_rank": 10,
-   "rank_change": "▲1",
+   "prev_rank": 9,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 58,
+   "heat_score": 56,
    "news_count": 79,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -881,100 +972,6 @@
     }
    ],
    "pub_at": "2026-12-29T22:20:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "삼성전기",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "10000+",
-   "heat_score": 67,
-   "news_count": 41,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"고점 물린 개미들 울상…주가 74% 오르고도 ‘손실권’\" — 아시아투데이 등 41건이 함께 보도됐어요.",
-   "related_naver": [
-    "삼성전기 주가",
-    "삼성전기 배당금",
-    "삼성전기 채용",
-    "삼성전기 주가전망",
-    "삼성전기우",
-    "삼성전기 연봉",
-    "삼성전기 성과급",
-    "삼성전기 특별보너스"
-   ],
-   "related_topics": [
-    {
-     "label": "AI",
-     "from": "news"
-    },
-    {
-     "label": "MLCC",
-     "from": "news"
-    },
-    {
-     "label": "LG이노텍",
-     "from": "news"
-    },
-    {
-     "label": "기판",
-     "from": "news"
-    },
-    {
-     "label": "삼성전기 주가",
-     "from": "suggest"
-    },
-    {
-     "label": "삼성전기 주가 전망",
-     "from": "suggest"
-    },
-    {
-     "label": "삼성전기 채용",
-     "from": "suggest"
-    },
-    {
-     "label": "삼성전기 주가 하락 이유",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "고점 물린 개미들 울상…주가 74% 오르고도 ‘손실권’",
-     "source": "아시아투데이",
-     "published_at": "2026-12-29T18:14:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtTEJsVGZ2V28weHQzMDU0RTFyOC14RENadlNUX2dRTWFyQ1VZMHJHUXhrdUloQjFvYnE5d2w4bkx1RFR2MXRxcXVQQWxDNG1mX2loRzVqSjE3WWZQemhOcXRSVngwUTdZbkFMUm9B?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "마이크론도 손잡았다…사상 초유 '2조 잭팟' 터진 한국 회사",
-     "source": "한국경제",
-     "published_at": "2026-12-29T17:38:29+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtalNDczdRWFd5ZXNlNUpZQlZ6bG0zeTNCMnlpTjBwVDRfSUJwNUcyNERvSHBaa05WcU9YNHM2LW9ZYmV2bkVmR052MEZ5NVRKT0MwN044SHlSdw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "MLCC 이을 장덕현의 선택…삼성전기, 실리콘 커패시터 1.5조 공급 임박",
-     "source": "이지경제",
-     "published_at": "2026-12-29T17:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6clBiOE9RVFpwQnNYX1VIX0x3eGl4VE05YTd4eGhBbzY5WVY1Wnplc0pxRzhIOUxZOV9UZmRzWWRLRGFqY0hSbjdXeTZfVnh3TTA0V0xRS2E2U0RfQXlvdl9WQVE4ZkcxT0pRbUVB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "포스트반도체라더니…코스피 톱10, '조·방·원' 동반 이탈",
-     "source": "이데일리",
-     "published_at": "2026-12-29T16:24:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYmRYdk1RdDFQVWJlVjNUalY0OVl2QUFla0NZZUJUeHgwVi1XMGdnZk9Lc0RzNVFSdzlvb2pBMDFtc2ZrdGJIWHVWbTBLcWVfUlBPRm94VHNteDlZSVFiZUpjM3RVd2xFSjloNGE5M1JzWlJVdzJqdGpKV2dwOFIzWg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "삼성전기 29일 1.09% 하락…90만7,000원 마감",
-     "source": "재경일보",
-     "published_at": "2026-12-29T15:50:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tREpXTWk0My1YakNkT0J0R05JaUxaT0JZRXdvdC1NUFkyUFhlUzhoQmw5VGdoZndGQktfUnZyYndES2ZvR2ZNVjQ3Yw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-29T22:00:00+09:00"
   }
  ],
  "daily": [
@@ -983,9 +980,9 @@
    "keyword": "감염",
    "heat_score": 100,
    "peak_heat": 87,
-   "appearances": 14,
+   "appearances": 15,
    "best_rank": 1,
-   "total_heat": 1102.0,
+   "total_heat": 1178.0,
    "news_count": 88,
    "traffic": "500+",
    "summary": "\"일리노이주 20대 남성, 진드기에 물려 포와산 바이러스 감염…투병 끝에 사망\" — Korea Times Chicago 등 88건이 함께 보도됐어요.",
@@ -1000,17 +997,17 @@
     "7주째"
    ],
    "first_seen": "2026-12-30T00:10:23+09:00",
-   "last_seen": "2026-12-30T03:25:40+09:00",
+   "last_seen": "2026-12-30T03:40:24+09:00",
    "in_realtime": true
   },
   {
    "rank": 2,
    "keyword": "김진수",
-   "heat_score": 88,
+   "heat_score": 89,
    "peak_heat": 81,
-   "appearances": 13,
+   "appearances": 14,
    "best_rank": 1,
-   "total_heat": 975.0,
+   "total_heat": 1047.0,
    "news_count": 53,
    "traffic": "200+",
    "summary": "\"김진수, FC서울 주장으로 10년 만의 K리그1 우승\" — 재경일보 등 53건이 함께 보도됐어요.",
@@ -1025,7 +1022,7 @@
     "아내"
    ],
    "first_seen": "2026-12-30T00:25:25+09:00",
-   "last_seen": "2026-12-30T03:25:40+09:00",
+   "last_seen": "2026-12-30T03:40:24+09:00",
    "in_realtime": true
   },
   {
@@ -1033,9 +1030,9 @@
    "keyword": "우물",
    "heat_score": 82,
    "peak_heat": 71,
-   "appearances": 14,
+   "appearances": 15,
    "best_rank": 3,
-   "total_heat": 902.0,
+   "total_heat": 964.0,
    "news_count": 47,
    "traffic": "100+",
    "summary": "\"[어제의 상식, 오늘의 선택] ② '한 우물'만 파던 시대는 옛말…이직도 '스…\" — 월요신문 등 47건이 함께 보도됐어요.",
@@ -1050,7 +1047,7 @@
     "숨진"
    ],
    "first_seen": "2026-12-30T00:10:23+09:00",
-   "last_seen": "2026-12-30T03:25:40+09:00",
+   "last_seen": "2026-12-30T03:40:24+09:00",
    "in_realtime": true
   },
   {
@@ -1058,9 +1055,9 @@
    "keyword": "피싱",
    "heat_score": 78,
    "peak_heat": 68,
-   "appearances": 14,
+   "appearances": 15,
    "best_rank": 6,
-   "total_heat": 865.0,
+   "total_heat": 921.0,
    "news_count": 79,
    "traffic": "200+",
    "summary": "\"연말연시 피싱 기승…신고·예방법?\" — 톱스타뉴스 등 79건이 함께 보도됐어요.",
@@ -1075,17 +1072,17 @@
     "연말연시"
    ],
    "first_seen": "2026-12-30T00:10:23+09:00",
-   "last_seen": "2026-12-30T03:25:40+09:00",
+   "last_seen": "2026-12-30T03:40:24+09:00",
    "in_realtime": true
   },
   {
    "rank": 5,
    "keyword": "종합 부동산 세",
-   "heat_score": 70,
+   "heat_score": 71,
    "peak_heat": 79,
-   "appearances": 11,
+   "appearances": 12,
    "best_rank": 1,
-   "total_heat": 770.0,
+   "total_heat": 837.0,
    "news_count": 15,
    "traffic": "200+",
    "summary": "\"[춘추세평] 집, 이제는 '얼마나 오래 살았나'로 세금 매겨진다\" — 인천일보 등 15건이 함께 보도됐어요.",
@@ -1100,42 +1097,17 @@
     "아파트"
    ],
    "first_seen": "2026-12-30T00:55:24+09:00",
-   "last_seen": "2026-12-30T03:25:40+09:00",
+   "last_seen": "2026-12-30T03:40:24+09:00",
    "in_realtime": true
   },
   {
    "rank": 6,
-   "keyword": "삼성전기",
-   "heat_score": 70,
-   "peak_heat": 76,
-   "appearances": 11,
-   "best_rank": 7,
-   "total_heat": 770.0,
-   "news_count": 41,
-   "traffic": "10000+",
-   "summary": "\"고점 물린 개미들 울상…주가 74% 오르고도 ‘손실권’\" — 아시아투데이 등 41건이 함께 보도됐어요.",
-   "related_naver": [
-    "삼성전기 주가",
-    "삼성전기 배당금",
-    "삼성전기 채용"
-   ],
-   "related_topics": [
-    "AI",
-    "MLCC",
-    "LG이노텍"
-   ],
-   "first_seen": "2026-12-30T00:10:23+09:00",
-   "last_seen": "2026-12-30T03:25:40+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 7,
    "keyword": "ai",
-   "heat_score": 68,
+   "heat_score": 70,
    "peak_heat": 91,
-   "appearances": 9,
+   "appearances": 10,
    "best_rank": 1,
-   "total_heat": 747.0,
+   "total_heat": 829.0,
    "news_count": 100,
    "traffic": "200+",
    "summary": "\"이카리스크 랩스, 로봇·드론용 저전력 피지컬 AI 반도체 개발\" — 로봇신문 등 100건이 함께 보도됐어요.",
@@ -1145,25 +1117,25 @@
     "ai 판독기"
    ],
    "related_topics": [
-    "AI로",
     "활용",
-    "내년"
+    "내년",
+    "AI로"
    ],
    "first_seen": "2026-12-30T01:25:25+09:00",
-   "last_seen": "2026-12-30T03:25:40+09:00",
+   "last_seen": "2026-12-30T03:40:24+09:00",
    "in_realtime": true
   },
   {
-   "rank": 8,
+   "rank": 7,
    "keyword": "영덕군청",
    "heat_score": 68,
    "peak_heat": 64,
-   "appearances": 13,
+   "appearances": 14,
    "best_rank": 4,
-   "total_heat": 745.0,
-   "news_count": 26,
+   "total_heat": 800.0,
+   "news_count": 27,
    "traffic": "100+",
-   "summary": "\"경북경찰청 '산림사업 뇌물 혐의' 영덕군청 산림과 압수수색\" — 파이낸셜뉴스 등 26건이 함께 보도됐어요.",
+   "summary": "\"경북경찰청 '산림사업 뇌물 혐의' 영덕군청 산림과 압수수색\" — 파이낸셜뉴스 등 27건이 함께 보도됐어요.",
    "related_naver": [
     "영덕군청 자유게시판",
     "영덕군청 홈페이지",
@@ -1171,46 +1143,38 @@
    ],
    "related_topics": [
     "압수수색",
-    "산림과",
-    "경북경찰청"
+    "경북경찰청",
+    "산림과"
    ],
    "first_seen": "2026-12-30T00:25:25+09:00",
-   "last_seen": "2026-12-30T03:25:40+09:00",
+   "last_seen": "2026-12-30T03:40:24+09:00",
    "in_realtime": true
+  },
+  {
+   "rank": 8,
+   "keyword": "삼성전기",
+   "heat_score": 65,
+   "peak_heat": 76,
+   "appearances": 11,
+   "best_rank": 7,
+   "total_heat": 770.0,
+   "news_count": 41,
+   "traffic": "10000+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-30T00:10:23+09:00",
+   "last_seen": "2026-12-30T03:25:40+09:00",
+   "in_realtime": false
   },
   {
    "rank": 9,
-   "keyword": "장동민",
-   "heat_score": 64,
-   "peak_heat": 61,
-   "appearances": 14,
-   "best_rank": 4,
-   "total_heat": 700.0,
-   "news_count": 10,
-   "traffic": "100+",
-   "summary": "\"장동민, MBC 연예대상 멀티 플레이어상 수상\" — 제주교통복지신문 등 10건이 함께 보도됐어요.",
-   "related_naver": [
-    "장동민 와이프",
-    "장동민 아이큐",
-    "장동민 서바이벌"
-   ],
-   "related_topics": [
-    "멀티플레이어상",
-    "수상",
-    "MBC방송연예대상"
-   ],
-   "first_seen": "2026-12-30T00:10:23+09:00",
-   "last_seen": "2026-12-30T03:25:40+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 10,
    "keyword": "설현",
-   "heat_score": 62,
+   "heat_score": 65,
    "peak_heat": 93,
-   "appearances": 8,
+   "appearances": 9,
    "best_rank": 1,
-   "total_heat": 681.0,
+   "total_heat": 765.0,
    "news_count": 88,
    "traffic": "200+",
    "summary": "\"'천천히 강렬하게' 설현, 민희로 무대 섰다..'별이 떨어지네' 라이브 영상…\" — 스타뉴스 등 88건이 함께 보도됐어요.",
@@ -1225,7 +1189,32 @@
     "차승원"
    ],
    "first_seen": "2026-12-30T01:40:41+09:00",
-   "last_seen": "2026-12-30T03:25:40+09:00",
+   "last_seen": "2026-12-30T03:40:24+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 10,
+   "keyword": "장동민",
+   "heat_score": 64,
+   "peak_heat": 61,
+   "appearances": 15,
+   "best_rank": 4,
+   "total_heat": 749.0,
+   "news_count": 15,
+   "traffic": "100+",
+   "summary": "\"장동민, MBC 연예대상 멀티 플레이어상 수상\" — 제주교통복지신문 등 15건이 함께 보도됐어요.",
+   "related_naver": [
+    "장동민 와이프",
+    "장동민 아이큐",
+    "장동민 서바이벌"
+   ],
+   "related_topics": [
+    "놀이전쟁",
+    "감동",
+    "멀티플레이어상"
+   ],
+   "first_seen": "2026-12-30T00:10:23+09:00",
+   "last_seen": "2026-12-30T03:40:24+09:00",
    "in_realtime": true
   }
  ],
@@ -1235,5 +1224,5 @@
   "news_count": 89,
   "at": "2026-12-29T23:55:23+09:00"
  },
- "daily_runs": 14
+ "daily_runs": 15
 }
