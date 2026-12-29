@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-30",
- "updated_at": "2026-12-30T07:40:24+09:00",
- "updated_at_unix": 1798584024,
+ "updated_at": "2026-12-30T07:55:22+09:00",
+ "updated_at_unix": 1798584922,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 6,
+   "ok": 8,
    "total": 10
   },
   "google_suggest": {
@@ -22,27 +22,370 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 10,
-   "total": 468,
+   "ok": 9,
+   "total": 563,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": null
+   "ok": 1,
+   "total": 10,
+   "http": 200
   },
   "news_provider_last": "google_news",
-  "news_provider": "Google News",
-  "fetched_at": "2026-12-30T07:40:24+09:00"
+  "news_provider": "Bing News · Google News",
+  "fetched_at": "2026-12-30T07:55:22+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "최불암",
+   "keyword": "엄지성",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 93,
+   "news_count": 67,
+   "news_new_1h": 4,
+   "news_provider": "Google News",
+   "summary": "\"미쳤다! ‘韓 축구 공격의 미래’ 엄지성, 폭풍 질주 도움부터 환상적인 발리…\" — 베스트일레븐 등 67건이 함께 보도됐어요.",
+   "related_naver": [
+    "엄지성 나무위키",
+    "엄지성 군대",
+    "엄지성선수",
+    "엄지성 연봉",
+    "엄지성 배우",
+    "엄지성소속팀",
+    "엄지성국적",
+    "엄지성포지션"
+   ],
+   "related_topics": [
+    {
+     "label": "연속",
+     "from": "news"
+    },
+    {
+     "label": "3경기",
+     "from": "news"
+    },
+    {
+     "label": "도움",
+     "from": "news"
+    },
+    {
+     "label": "공격포인트",
+     "from": "news"
+    },
+    {
+     "label": "엄지성 통계",
+     "from": "suggest"
+    },
+    {
+     "label": "엄지성 나이",
+     "from": "suggest"
+    },
+    {
+     "label": "엄지성 군대",
+     "from": "suggest"
+    },
+    {
+     "label": "엄지성 연봉",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "미쳤다! ‘韓 축구 공격의 미래’ 엄지성, 폭풍 질주 도움부터 환상적인 발리 역전골까지… ‘시즌 7호 골·6호 도움’→ 4경기 연속 공격포인트+MOM 선정, 스완지는 QPR과 2-2 무승부",
+     "source": "베스트일레븐",
+     "published_at": "2026-12-30T07:33:43+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JU3VGaFl3ZUJRQ3BleFdJRVRNOGM5NGc5QVd6T3B1RHluendFNFBLOXZybklkX3kwRllfTTN5TWI3MG1XUjdISV9ZS3NESk5IWEp5YkoxZVh2Q2Q3WUxpcjdyWHNrdnBHbC15RmVB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "스완지시티 엄지성, 1골 1도움 맹활약‥12월에만 5골 2도움",
+     "source": "MBC 뉴스",
+     "published_at": "2026-12-30T07:32:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTY2FyczYyYndKR1RWRk1QSzBLUy1sMWxyTUFHWHl2S0Vwb3o4MG9pQmtYLWQxVjdOQUZlOEpqR25GV1VVWlNlblFPanJ4ODFTQnoxaG1sRThKeUlRb2YxYkxZdEFJajRRZzJleTlvUGczVWl1ZVBz0gF3QVVfeXFMTUo4a1hBRXhQa3lxLVlRVDVVbVBwZFFRNVIwcncyeVctRFhKYTlwTkwzU2Y0Wm1MZ0tjNExBYWUxbHZrRXpnMlUtam91TFJ0cEFpZWxudVdrSnNkQTZUNEZsejl3TDZkSTBuMHJrS0hXOXY5SkhQLWc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "엄지성, 시즌 7호골에 도움까지…4경기 연속 공격 포인트",
+     "source": "조선일보",
+     "published_at": "2026-12-30T07:25:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcWsyWkt3SVdUMkRSUERYRHdKeExSYnlyV1BrVEV6S2pIZXNpWExySEJzeWVrRzhBUWtFOWJRakhvR01YalZmWV8xX2RXX3ZtcEdJR1ZTaUhrU2podDBJbl9wTnlBcFFwRko2ZHl4QlpHeGJTSjl2UGE0OEhVY01PUDkzcncwcnNOVkpr?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'와' 엄지성 제대로 물올랐다! QPR전서 1골 1도움 폭발→4경기 연속 공격 포인트 기록…스완지는 2-2 무승부",
+     "source": "Goal.com",
+     "published_at": "2026-12-30T07:24:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMi7AlBVV95cUxPV3dDT0hLMWxnd3RkTjZIdzNoX1NEa0FQY3VtMnNtLVZDVXFRX2VsZGo1Yy1mOGxiemZjLTJ4emVXdmJWQUFrT1FJeVlSWm5SNWlSUGQ4NzZwaFJuc3B3NkV4d0w4OVVCRFI0Q0ZiWWpOS1hKbXdkTVVSemFrSElrU1B1SDJoY19WVzROZVlwdlNHTFpfMHp0NkVZUndmQWYyZ3R5b1NHQ2cwNnVFdWxYVTRHMXNaRnBWNlFpanY2cmYxZTlrRVpyQmUtZllTSWJaVWpvbW9LWDROblhoblVNU0VPRzdJU1lxV3RsdEFuSGItOFdWbGJrY2wzbTVBVnpTOG9jaWl2bHNwcldYaTdMRVZFS0lDSmVxSlhDbmJRb1k3UDR1c0F4bHU4WEJWNE41RkhVVzhOVjR3OVpsQ1JEZDNzMDVBSEVDOWV1b20yM1hLMjZCYVhXYm1mZHp4QUVNYVlfUnBJS0JTMlhZVlEtNHZlLUZiUkwtODk2aE5PRXVPeXBlMzFlVWZHS2phanZOUm9PZFlsZWgwT0Joc3BURjdLaGk3Mlg5SWtPN194cFdQVk8xWUxzTUY1NVRFdlYxQkRranhZQUdJVTZHVmFfbzVlT0ZHVThNbS1odmJsREl1bXFQRGROa3pWSmJvRzRXSHlySWQ3R2YwRHZLZ2RTWm9nZ09PTGYzeV92Z21nbEwxVV9raXJNR0R6Q2F1R0pSLU1YQ3hGZEhkZFRKSTJOUk1seGpxRUxtWWFLZ214TkVfZ0JXZlRMZ3dWM3BMRy1GWjllTVVYSUFsUW9HQ0dRbHhoN1ZZRTNETlpZZ2h2TTRSZ0xTWVd6aVYyRV9sOXozVmV4bVRQTW1nX0pKUmpQNlN4a2ZRUzVoOW9HaTZLTDlkSXFONUVhX2pEa3prcmlHN09oSWhpTW1ucUpIdHNISDNrblpXMUpuX0hFVnk2SFFtSGNqWkJ3ZVZQUUVNNEZKZ3ZydDkyN1MxMEgzM0ozTVE4a3REQlR1OG9BVEZZVzhUeHVmdEJEamhUUlR3MWluX0l5MXp6LUhQeDVjN0M4ZkstQXdoeUUwR3JhLVNVSnZUNU9LS0xSRDVKWGtST0x5Rkl5dklOWlNUd2lvTkwtTnNNS3U5MnRPaHR2aEZLSmNJRVZRVUhPNVU3dGI4WEFJQ0JiLUN6RmZLTUV6MUd1Zzd3anpKS2xkNkM5ajB0R1hqb1NoUzY1eFhoZXhQZkNfckJlUTRqZG9KTHplMHlodGpaUU5ENVMyNEZUSGVBTFdsX2JPLW9CYWxTa1dMbF9uLXRydVl4OTJZZVdUczhfWmVQaXJNU2FfS1NRS2xKNmphTVYxS3dDUlowbHNoOUduaGd0cTZVVUpFYTV3YlJGWGZkbXlNdzBERF82Vk4yUzlPT3U5MkV1RlRSellxajZBTFk4cmx2MUdWSngzeUhxTlBpM1RyTjRhbm1xVl9Bcnhmcy16LWs0bUpEck9hNlIzbFhIRlJLdXhDdWJNQ1Q0c3pTblpKcVFkc05vZkJOQWtkUVp4MEpsdXhQZlVEaTZHSzZaZEZVeHJCMS11ckVzMWJoSHZPaks0RFU0dEdsZHV6M3BIQUFFcENvUF80UE9aUGJicFQybWQ0aG5KTTFBaTg3MVZFZ3VXNkstajhxc0hOaFlvb0JlaWRvX1o?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[ec.review] '1골 1도움 폭발' 엄지성 미쳤다! 4경기 연속 공격P 작렬...스완지는 QPR과 2-2 무승부",
+     "source": "포포투",
+     "published_at": "2026-12-30T06:41:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zQXN0U1RyZ0QtNVprYi14dzVuTVNZOEdnTThJWUdha250SUxFR1BjdDZNcHFibUlhODlqSmFIdEFGSVRZLWlvNkZmY001dmVwdE80TnJqbGE3azFxSFBHb0FRQTdtZHlHR0lMUjhQdEdZUQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T06:50:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "예금",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "1000+",
+   "heat_score": 97,
+   "news_count": 98,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"[Tech Insight] 은행들, 구체적 활용 사례 없이 토큰화 예금판 뛰어…\" — 디지털투데이 등 98건이 함께 보도됐어요.",
+   "related_naver": [
+    "예금이자계산기",
+    "예금 금리",
+    "정기예금 금리",
+    "예금 추천",
+    "예금금리비교",
+    "예금 뜻",
+    "예금 이자 계산",
+    "예금보험공사"
+   ],
+   "related_topics": [
+    {
+     "label": "외화예금",
+     "from": "news"
+    },
+    {
+     "label": "최대",
+     "from": "news"
+    },
+    {
+     "label": "11월",
+     "from": "news"
+    },
+    {
+     "label": "달러",
+     "from": "news"
+    },
+    {
+     "label": "예금보험공사",
+     "from": "suggest"
+    },
+    {
+     "label": "예금 금리",
+     "from": "suggest"
+    },
+    {
+     "label": "예금보험공사 지방이전",
+     "from": "suggest"
+    },
+    {
+     "label": "예금주",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "[Tech Insight] 은행들, 구체적 활용 사례 없이 토큰화 예금판 뛰어들고 있다",
+     "source": "디지털투데이",
+     "published_at": "2026-12-30T07:05:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TLUVPWlNfZE55clhpMVo2ZWtxNFZ4VWFVNEczNHowYWNfazBNYzJwZ2REQ0p5cVVWY0tndk1zV0IzOFg3MXVuOVFsQkNqY2RHR2tJLWtLVENJY2JiNUNReHJCLXRoaWFfSWc5RXNrWVNZQ0k?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "예금 최고금리 역전… 저축銀 제친 은행",
+     "source": "머니투데이",
+     "published_at": "2026-12-30T03:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Bb0JZcWlFYVEyOEhpclpma1VXZ2pLVGtwNHdqdTNoRGpHakRmVkNxa3F0ekxWMVdseXNmTUxxWlU0ZUJrLVBWc2VfQXNTWEdXbHgtTm1VaHlnLXZvUzBoSnQ3U2VvV2RzY2Z30gFwQVVfeXFMTThzUUFpdlNTdWk1UmNlcjcyaVdrcTBuMTFkZFRTV0lIemRBOFdTNFQtRmRfWjA2NXhPajJXRmYzQ0pPZWh2VkdNVE5HTHJKYzV2WTdYMmNCTXhubm9vYndaRlREdkZ1ZGZ6QlhrWV9DYQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "엔화 예금 105억8,000만 달러 역대 최대…19년 만의 엔저에 ‘엔테크’ 몰렸다",
+     "source": "이뉴스코리아",
+     "published_at": "2026-12-29T20:16:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5KRDUyN21kZExmS1p3bXlmblRoRTlGWHZ3dm5vM0JYUjhKamZWLVg2Z0tVcmM1YVM0dWZpREJ6cVZOa0tBRFpxU1pzT3d4ZTQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[단독] 예금 77억 빠지고 적자 두 배…군산산림조합 경영 '빨간불'",
+     "source": "한스경제",
+     "published_at": "2026-12-29T18:54:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5cFRVMVN0MzNQdEpfU3Y2V3J6TllrcHFhUjFHSGxwQTZIckpnMVlVZFhKOXNpeHdhb0JfZmFQUmJlY2xyWjJxWkdZZGRGYVZxcjRhMjNLOXV3bEYyb0NRZDZ1UFhUZHEzYmpV0gFvQVVfeXFMTTVsNm43aDM4SHNKOTRNR3VReWxibGstdnZmTTREWTF4SHg4RXV5ckRYQ1hYNkN5c3NXS2VzLUFhZFFKVlZSQWtkaEtxMTQwSXZzQk5EcmJ1TGJDWGk1T0xCbUxzclNNZzBjS09tMDhz?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김재섭 의원 “금융안전망 빈틈 생겨선 안돼”… 예보 강제 이전 방지법 발의",
+     "source": "한국보험신문",
+     "published_at": "2026-12-29T18:30:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YN1lJMHA5Y3JUZ1BUdzFkcjVyRlpVbUNoS1ZJdTVncWlZYS1zSmpZSEs0SzBPSW8tclJVSnBKdUJ0VkYxSndSR3lsNTRVZEN3dG1mVkR5QjFuUEpqRDVYaEswZ3dFaldxNXN30gFvQVVfeXFMT1VESnl1dWU3UlA4a0xzQzVLZ0daNkhfT2htd1cwbDg4bzJiOFA5N2JyU0VfX2dxYXM2Qkg0Z3ROLWNma1NpWEdSX3VyMGVtYzRjdGN0SS1CUnl0a2lhN0pqdnBmb1RZUUpKa0ZxTTRJ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T06:50:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "박수홍",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 68,
+   "news_count": 14,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"'기내 민폐 논란' 박수홍·김다예, 4개월 만에 딸 재이와 비행기 탔다…\"힘든…\" — MHN스포츠 등 14건이 함께 보도됐어요.",
+   "related_naver": [
+    "박수홍 친형 별세",
+    "박수홍 엄마",
+    "박수홍 와이프",
+    "박수홍 갈비탕",
+    "박수홍 앰플",
+    "박수홍 엄마별세",
+    "박수홍 아기",
+    "박수홍어머니"
+   ],
+   "related_topics": [
+    {
+     "label": "김다예",
+     "from": "news"
+    },
+    {
+     "label": "기내",
+     "from": "news"
+    },
+    {
+     "label": "민폐",
+     "from": "news"
+    },
+    {
+     "label": "논란",
+     "from": "news"
+    },
+    {
+     "label": "박수홍 친모 근황",
+     "from": "suggest"
+    },
+    {
+     "label": "박수홍 엄마",
+     "from": "suggest"
+    },
+    {
+     "label": "박수홍 모친상",
+     "from": "suggest"
+    },
+    {
+     "label": "박수홍 어머니 별세",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "'기내 민폐 논란' 박수홍·김다예, 4개월 만에 딸 재이와 비행기 탔다…\"힘든 일도 딸 보며 이겨내\" [MHN:픽]",
+     "source": "MHN스포츠",
+     "published_at": "2026-12-29T13:12:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9obXZheU8tbEo1dEtIdHFMU0JJRnA4S0tpNnJJeXRwSGdnU0pnY2FhazdLR2hJcS1nb05pRngyRmRPeGRkT0NWcTV2RlBxYlQ3cEpLS24wVV9hRUtHdTc1ek5MTQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'기내 민폐 논란' 박수홍 딸, 비행기서 반전 친화력…승무원에 '방긋' 인사",
+     "source": "www.xportsnews.com",
+     "published_at": "2026-12-29T10:34:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5peEdPNTdLSnBVWlhNOTFvQzFsMDlHTmdBWWEtakJ0aTJ0d3B5ZzFqM1ZGU19qZDNfRE1jN3FhOHJEN2xTTWcza1BUVVFOeU16d01kOQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "`박수홍♥` 김다예, 얼마나 쌓였길래…결국 \"정리하고 2027 새롭게\"",
+     "source": "마이데일리",
+     "published_at": "2026-12-29T08:55:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KWW1UVVloOE1UOXA5NXkzSktPaGlWUTE1VjhHSmVNR1ktVlhFYlZoLUxvWnNPUFY2eW9KcnZxVVE3aTVreG44VVN4MFd1MEZLSlFiRms2SVNGS0FtcjV6Yw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "박수홍 근황 공개…딸 재이 “엄마 사랑해요”",
+     "source": "재경일보",
+     "published_at": "2026-12-29T07:48:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KQ2hQMmNlTm40bXliaEdXeFIwQ3pxY0hpUWxzalRYc3B5Qk9XVkRHNU04QXVlUWNLSXFzX0lzdmdqMEdEZEZDU0Q4aw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'기내 민폐 논란' 박수홍♥김다예, 딸 재이 비행기 탄 모습 공개…승무원도 반한 친화력 ('행복해다홍')",
+     "source": "텐아시아",
+     "published_at": "2026-12-28T20:57:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94V3ZNSUtJZ2ZLT2M1RlNtQXFMSEFXMnRLRU84ay11Qk5fTmhXaTM1aS1JU1ROZXNNekdzelpmOXVNME1kTGZUTGVKOXEyaGFHcExkWFVHbVlLems?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T06:50:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "เอฟเวอร์ตัน พบ แมนซิตี",
    "prev_rank": null,
    "rank_change": "NEW",
    "traffic": "200+",
-   "heat_score": 70,
+   "heat_score": 67,
+   "news_count": 10,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"แมนฯ ยูไนเต็ด เปิดบ้านพบ ซันเดอร์แลนด์ ลุ้น…\" — th.headtopics.com 등 10건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "เอฟเวอร์ตัน พบ แมนซิตี้",
+     "from": "suggest"
+    },
+    {
+     "label": "เอฟเวอร์ตัน พบ แมนซิตี้ รายชื่อผู้เล่น",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "แมนฯ ยูไนเต็ด เปิดบ้านพบ ซันเดอร์แลนด์ ลุ้นชัยเกมเหย้า 3 นัดติด ...",
+     "source": "th.headtopics.com",
+     "published_at": "2026-12-29T23:23:00+09:00",
+     "url": "https://th.headtopics.com/news/364936173609363181528-91129951",
+     "provider": "bing_news"
+    },
+    {
+     "title": "วิเคราะห์บอล แมนยู พบ ซันเดอร์แลนด์ 30 ธ.ค. 69 ผีแดงล่าชัยต่อเนื่อง ...",
+     "source": "SIAMSPORT",
+     "published_at": "2026-12-29T14:07:00+09:00",
+     "url": "https://www.siamsport.co.th/football-international/premierleague/113856/",
+     "provider": "bing_news"
+    },
+    {
+     "title": "พรีเมียร์ลีกไม่หยุดเตะปีใหม่ 2570 เช็กโปรแกรมนัดที่ 18 และ 19 คืนไหน ...",
+     "source": "The Thaiger",
+     "published_at": "2026-12-28T21:01:00+09:00",
+     "url": "https://thethaiger.com/th/news/1649002/",
+     "provider": "bing_news"
+    },
+    {
+     "title": "ฟอร์มล่าสุด แมนเชสเตอร์ ยูไนเต็ด",
+     "source": "The Thaiger",
+     "published_at": "2026-12-28T00:30:00+09:00",
+     "url": "https://thethaiger.com/th/news/1648243/",
+     "provider": "bing_news"
+    },
+    {
+     "title": "\"ดูบอลสด\" แมนยู vs ฟอเรสต์ MONOMAX ถ่ายทอดสด แมนยูไนเต็ด พบ ฟอเรสต์",
+     "source": "ทีนิวส์",
+     "published_at": "2026-12-27T16:39:00+09:00",
+     "url": "https://www.tnews.co.th/sport/european-football/666506",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-30T06:40:00+09:00"
+  },
+  {
+   "rank": 5,
+   "keyword": "최불암",
+   "prev_rank": 1,
+   "rank_change": "▼4",
+   "traffic": "500+",
+   "heat_score": 66,
    "news_count": 5,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -131,16 +474,16 @@
    "pub_at": "2026-12-30T06:30:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 6,
    "keyword": "사고",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "200+",
-   "heat_score": 85,
+   "prev_rank": 2,
+   "rank_change": "▼4",
+   "traffic": "500+",
+   "heat_score": 81,
    "news_count": 100,
    "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"서소문 고가 97% 부식‥\"사고 전 사실상 붕괴\"\" — MBC 뉴스 등 100건이 함께 보도됐어요.",
+   "summary": "\"양산 동면서 5중 추돌사고…70대 보행자 사망\" — 양산신문 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "교통사고",
     "사공성근",
@@ -153,11 +496,11 @@
    ],
    "related_topics": [
     {
-     "label": "보안",
+     "label": "서소문고가",
      "from": "news"
     },
     {
-     "label": "서소문고가",
+     "label": "사망",
      "from": "news"
     },
     {
@@ -165,7 +508,7 @@
      "from": "news"
     },
     {
-     "label": "사망",
+     "label": "정부",
      "from": "news"
     },
     {
@@ -181,11 +524,25 @@
      "from": "suggest"
     },
     {
-     "label": "사과대추",
+     "label": "사과해요 나한테",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "양산 동면서 5중 추돌사고…70대 보행자 사망",
+     "source": "양산신문",
+     "published_at": "2026-12-30T07:41:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JX2U5OERObm5EYmhXdFJzM2EyZXB4SlhXU3haMjlXWENyWS1vcTNFRmV5NFpNMW1NY2NfVEl1TWRmdVZJbWJRLTNvckc2ZGtSZkZ5dmpHdnVnLVR5ZEZmWVY3V0hHMlFDLUhrTHAwZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "용산구, 주차장 디자인 바꿨더니 근접사고 86% 급감",
+     "source": "전국매일신문",
+     "published_at": "2026-12-30T07:39:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04alhrVkFhekRVUldzZ2JKVkpVX3ZhYzM0VklOOHZHa1hLcW8yZGlwaWhRZWk4SjREVzJfUjkxQ3Z0Xy0tUkctTllXU0x2Q2JuME5OUXM4V0JvOFBsRVFfS2k3bVFQcGdfUE9ZdlBn?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "서소문 고가 97% 부식‥\"사고 전 사실상 붕괴\"",
      "source": "MBC 뉴스",
@@ -206,95 +563,17 @@
      "published_at": "2026-12-30T06:09:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GTzlWQjdpSWE4cmZKMFVkQU00NEgwX2E0b3o4bzBRaTJrN3VmNlVkTzJvM2JaWGFDX3d2aDAycUFkeGtTTGFVX2VxeGNFMWlPWlk4Vi1sUmNTcHhQMk9ZOEhIZnZfMHpBSEpsdHJRYw?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "모듈링크, 장애인·고령자 이동수단에 ‘링콜’ 부착… 사고 나면 119 자동 연결",
-     "source": "한국일보",
-     "published_at": "2026-12-30T06:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2SmRuNzJSQUxCYXB6bklhSFY2S0J5RkdCZTVEZnI1VFlzbFdhRklFU2RPZUNMZno2Qmp2RnlyZFZ2OW1uLWM0YlBLNGZRMjhHREZtcjQ5UTNiWjNnbGxFaXBJSEplM0V3V1NUaFJ30gFzQVVfeXFMUDVEb1MxdTFyR0VLX0IyaTJaTG92ZjlteHo1M1FLNzBncXMteGJBSXpzVnNGeHo5VVB5RGpvTVB3OThrcHh2dnNpQWRIZTNDcFJhVlVPQmdnWWVoVV9iRVE1M2UtaGVmRzNDa3RCZGR1ZmxyQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "신해철 사망 의료사고 낸 병원의 최후…경매로 넘어간 병원장의 아파트",
-     "source": "땅집고",
-     "published_at": "2026-12-30T06:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lRUs3WEJCcXptMXl4VXA1OEo1eXhMa3N0eVBWNGZKQWI0V28tOTlZWFBxaG5yS1NKcDdINktXbEgwbEp4UDQ2RHdKNXNjRjJfQmN3S1NjSkdMYXA5Y0VZZDNxTHlTTktYOW8zSEduZlB2VTE3bnJ4MndOeUJFRE3SAXNBVV95cUxOQlRxaE1Qbi1rNUMzM3VoRG0tU25Tb1lrbWxjc3d5dTcxazN4N1gxdktRbFVwVmNTVHJsZW1nOUsxRW5CSlZtNXViejdsUjh6RVEtUDVlV3NOWXNSbTRmbnFULVFiNFh1WHl5TEZWaGJOM21Z?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T06:30:00+09:00"
   },
   {
-   "rank": 3,
-   "keyword": "everton đấu với man city",
-   "prev_rank": 1,
-   "rank_change": "▼2",
-   "traffic": "200+",
-   "heat_score": 59,
-   "news_count": 2,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"에버튼 대 맨체스터 시티 경기 생중계: 경기가 진행 중입니다.\" — Vietnam.vn 등 2건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "맨체스터",
-     "from": "news"
-    },
-    {
-     "label": "에버튼",
-     "from": "news"
-    },
-    {
-     "label": "생중계",
-     "from": "news"
-    },
-    {
-     "label": "시티",
-     "from": "news"
-    },
-    {
-     "label": "everton đấu với man city trực tiếp kênh nào",
-     "from": "suggest"
-    },
-    {
-     "label": "everton đấu với man city nhận định",
-     "from": "suggest"
-    },
-    {
-     "label": "man city đấu với everton kèo",
-     "from": "suggest"
-    },
-    {
-     "label": "man city đấu với everton soi kèo",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "에버튼 대 맨체스터 시티 경기 생중계: 경기가 진행 중입니다.",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-30T06:29:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSW5sTDliV0EtUi1Uc1hLOVlUT0pfN1k3OUd4THlRQjN6QmVkOWRJSDhUWjJtQjQwSFJST2dvMGRDMUdtTWFSa0IyblQwUlppT3ZPUVV2TlcyRThSWW1BeXN4RkFiTnp2R1ZUX0hsS0FnSVNyZWxLQXRVRzI2UzUzYlpZMzM3bEkwWDFlMTNXekcwZVYwTjFWcw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "에버튼 대 맨체스터 시티 생중계: 맨시티가 점유율을 압도하고 있지만, 에버튼은 골문 앞에서 더 효과적인 모습을 보이고 있음에도 불구하고 아직 득점은 나오지 않고 있습니다.",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-30T06:29:16+09:00",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNM3p2SUdSSDFSRzZ6NHQtb0RZUkxrUkFrWnBKc09wYWV3aDlncER2STZpM292LS1ZX2k0VEd2T2VCLW53ZXJZZ1I2ZC1tdEtyYVVwVmVRbGpTeElrSWE4ckk1LUlMRTcwUk9hU3hUbzBjT2FVWDdvelZETEFfR2kwU1ZIeGY0TzcxekptMkxZR2Nac3lUeEl5ME9USUdJUXVJVFl4WDg5YnRHaVFEa2d5anFQMlI4RWlmTmJUZmlDVGVYYlNlNVI4cDUzUzZ1YThxM25R?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T06:20:00+09:00"
-  },
-  {
-   "rank": 4,
+   "rank": 7,
    "keyword": "의사",
-   "prev_rank": 2,
-   "rank_change": "▼2",
+   "prev_rank": 4,
+   "rank_change": "▼3",
    "traffic": "200+",
-   "heat_score": 79,
+   "heat_score": 73,
    "news_count": 98,
    "news_new_1h": 1,
    "news_provider": "Google News",
@@ -323,7 +602,7 @@
      "from": "news"
     },
     {
-     "label": "365건",
+     "label": "해킹",
      "from": "news"
     },
     {
@@ -335,11 +614,11 @@
      "from": "suggest"
     },
     {
-     "label": "의사 뜻",
+     "label": "의사중계시스템",
      "from": "suggest"
     },
     {
-     "label": "의사 영어로",
+     "label": "의사면허신고",
      "from": "suggest"
     }
    ],
@@ -383,16 +662,80 @@
    "pub_at": "2026-12-30T06:20:00+09:00"
   },
   {
-   "rank": 5,
-   "keyword": "경제",
+   "rank": 8,
+   "keyword": "everton đấu với man city",
    "prev_rank": 3,
-   "rank_change": "▼2",
-   "traffic": "500+",
-   "heat_score": 81,
-   "news_count": 100,
-   "news_new_1h": 8,
+   "rank_change": "▼5",
+   "traffic": "200+",
+   "heat_score": 47,
+   "news_count": 2,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"ING, 2027년 한국 경제 수출 성장세 지속·원화 강세 전망\" — 미디어데일 등 100건이 함께 보도됐어요.",
+   "summary": "\"에버튼 대 맨체스터 시티 생중계: 맨시티가 점유율을 압도하고 있지만, 에버튼은…\" — Vietnam.vn 등 2건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "맨체스터",
+     "from": "news"
+    },
+    {
+     "label": "에버튼",
+     "from": "news"
+    },
+    {
+     "label": "생중계",
+     "from": "news"
+    },
+    {
+     "label": "시티",
+     "from": "news"
+    },
+    {
+     "label": "everton đấu với man city trực tiếp kênh nào",
+     "from": "suggest"
+    },
+    {
+     "label": "everton đấu với man city nhận định",
+     "from": "suggest"
+    },
+    {
+     "label": "man city đấu với everton kèo",
+     "from": "suggest"
+    },
+    {
+     "label": "man city đấu với everton soi kèo",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "에버튼 대 맨체스터 시티 생중계: 맨시티가 점유율을 압도하고 있지만, 에버튼은 골문 앞에서 더 효과적인 모습을 보이고 있음에도 불구하고 아직 득점은 나오지 않고 있습니다.",
+     "source": "Vietnam.vn",
+     "published_at": "2026-12-30T06:29:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNM3p2SUdSSDFSRzZ6NHQtb0RZUkxrUkFrWnBKc09wYWV3aDlncER2STZpM292LS1ZX2k0VEd2T2VCLW53ZXJZZ1I2ZC1tdEtyYVVwVmVRbGpTeElrSWE4ckk1LUlMRTcwUk9hU3hUbzBjT2FVWDdvelZETEFfR2kwU1ZIeGY0TzcxekptMkxZR2Nac3lUeEl5ME9USUdJUXVJVFl4WDg5YnRHaVFEa2d5anFQMlI4RWlmTmJUZmlDVGVYYlNlNVI4cDUzUzZ1YThxM25R?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "에버튼 vs 맨체스터 시티 생중계: 선발 라인업",
+     "source": "Vietnam.vn",
+     "published_at": "2026-12-30T05:23:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSVNFb0JLZUxXZDRlWFYzQmt0X0JWMTFtUFB6ZlY4YkRUZnF4d0NheUdlQ0R1amsxc3VWc0pteVBQLUF0WEltOXNVRXhheWY2M3NFWHUyMm1DUWFKVnF4QUszaXduUzNRYjdBdE5memZ4b2xmTUFGbmkxT1VQaThPeXFlREpWUTFFNkJLODhrMEFyYzNZ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T06:20:00+09:00"
+  },
+  {
+   "rank": 9,
+   "keyword": "경제",
+   "prev_rank": 5,
+   "rank_change": "▼4",
+   "traffic": "500+",
+   "heat_score": 72,
+   "news_count": 100,
+   "news_new_1h": 10,
+   "news_provider": "Google News",
+   "summary": "\"충북道, 2025년 경제성장률 5.5%로 전국 1위\" — 오늘의한국 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "경제뉴스",
     "매일경제",
@@ -425,11 +768,11 @@
      "from": "suggest"
     },
     {
-     "label": "경제성장",
+     "label": "경제야 살아라",
      "from": "suggest"
     },
     {
-     "label": "경제야 살아라",
+     "label": "경제성장",
      "from": "suggest"
     },
     {
@@ -439,10 +782,24 @@
    ],
    "articles": [
     {
+     "title": "충북道, 2025년 경제성장률 5.5%로 전국 1위",
+     "source": "오늘의한국",
+     "published_at": "2026-12-30T07:47:53+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jVGRsQU1tMDVVVVdTMV9vR2NienlRYjFTbUI1VG8tbTA3M1MySG1LZm1mNDNjOUtUOU02WDBQbzZmRnBTaDZhSFAtSFhsWThRMkd2WjhwYnRTeGRfQzJsU1FNYk1adkFV?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "ING, 2027년 한국 경제 수출 성장세 지속·원화 강세 전망",
      "source": "미디어데일",
      "published_at": "2026-12-30T07:31:03+09:00",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wN3ZUTzFHOE9XQWZWTW04TGFuY3dQME5RYl9mOVJyVnRvMzFMSWFpQl9uR3RUSmNqTnZVT0tGZjVyMVFrdEtWU1BzR2dWOGdrLVpmRTRBWndxOEdFSUdZRGJQVEJPTWQwYUlZ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "내년 집값 하락 vs 상승?...2027년 새해 부동산 시장 전망은 [스타트 경제]",
+     "source": "YTN",
+     "published_at": "2026-12-30T07:27:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvRTJoS2ZZSTdfRmd4OVNQZUlMeU1tM1hlck5yZXFySkdPYnFqT18wa01pSEQ3YXlhLURjd2gwUGVUbHRQRjBGUUx5dUVMc2RObWRJSWdsa3FsemlMaUE?oc=5",
      "provider": "google_news"
     },
     {
@@ -458,31 +815,17 @@
      "published_at": "2026-12-30T07:10:13+09:00",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yR3RMT1hadjBqR2F5TEZ2UlQzQlFyd1k5emNWM0xYM0R6VFlvb2hsVUV1YnBDVFNZaHNOLTVjdVhMRjZIX29rRWRvQmsxcHFjUFNiV0hLV0k2ZjjSAWBBVV95cUxOTjNTWTdEWFBiTjRyNXRyWkQ5eUgxVC1UT2xoZFVVdER5UlB2N3BpX2gyalRrT3VYdXdrdE1qeE1HX2FCVXgzdklXTmxFT1U0R3kyZm03WWM4QTFBM0JiN2g?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "고양시민 10명 중 8명 “고양시 생활 만족”… 지역경제·일자리, 교통 개선 요구 높아",
-     "source": "서프라이즈뉴스",
-     "published_at": "2026-12-30T07:08:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XbWQ0QVRKR0RpT3JyN054TlB0RFl6T29qQ3p4NHNnWDBJdUJTNGlqeXJoQnF5R1hrYTRFY2VIUUxXajhaY3RGTUltSGM1YXEyUXE2S2o2bUZJQ0FvQ0ZkdzJxVTEzaERtczRzN19R?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[사계절 스키장] ③ 스키장이 살아야 지역경제도 산다(끝)",
-     "source": "연합뉴스",
-     "published_at": "2026-12-30T07:00:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EYWJNX05lTkl2cXVSNmJ2YlRYTEFhZ3J6OEZoT1RhUEZ4eFFBX0JRVU4xeFRBMjlKdXNSRmw1SW1zVkRpeXY3bmx1Wjh3OGZ5THAtZl9KNkpjUEnSAWBBVV95cUxOT3ZLcDE1NUxtTnFYNDZJYmlsVUJPYVQ4R0FqdGI0RVlEdDdEQWJ0c1lMMlRaa1QyaDJPSF9jRDU4TWFKMHUxUGM5VFJSdkx3Wm11NDlUazlnWVlramsybVo?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T06:10:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 10,
    "keyword": "세르비아",
-   "prev_rank": 4,
-   "rank_change": "▼2",
-   "traffic": "100+",
-   "heat_score": 68,
+   "prev_rank": 6,
+   "rank_change": "▼4",
+   "traffic": "200+",
+   "heat_score": 62,
    "news_count": 79,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -569,322 +912,6 @@
     }
    ],
    "pub_at": "2026-12-30T06:10:00+09:00"
-  },
-  {
-   "rank": 7,
-   "keyword": "spurs vs brighton",
-   "prev_rank": 5,
-   "rank_change": "▼2",
-   "traffic": "100+",
-   "heat_score": 53,
-   "news_count": 13,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"Tottenham 1-1 Brighton: Marmoush 선제골, Gross…\" — 懂球帝 등 13건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "Wembanyama",
-     "from": "news"
-    },
-    {
-     "label": "Tottenham",
-     "from": "news"
-    },
-    {
-     "label": "Maddison",
-     "from": "news"
-    },
-    {
-     "label": "Victor",
-     "from": "news"
-    },
-    {
-     "label": "spurs vs brighton tickets",
-     "from": "suggest"
-    },
-    {
-     "label": "spurs vs brighton prediction",
-     "from": "suggest"
-    },
-    {
-     "label": "spurs vs brighton highlights",
-     "from": "suggest"
-    },
-    {
-     "label": "spurs vs brighton live",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "Tottenham 1-1 Brighton: Marmoush 선제골, Gross 도움으로 Kostoulas 동점",
-     "source": "懂球帝",
-     "published_at": "2026-12-30T05:18:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwbVR5d0FsekNQLUNkVU9pcmdmSTZyNWw1b0hHUy1qbXEzM2djUHRaWE1HWFA3QzNHYUkwbThIZ0d6eFZnOV9qR05xY0xqblk?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "De Zerbi, Brighton전 6명 교체…Marmoush 복귀·Maddison 벤치",
-     "source": "懂球帝",
-     "published_at": "2026-12-30T04:32:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zYWJQblNMVnJqM1c2dExZc01UWXJYMW9na0xfOC1UUHRuS29zWk9GYUh1MEFCZTNUTDNkVjhFN2lMLXBET0R5aWwwTWp1X2s?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Wembanyama 빠진 Spurs, 3점슛 20개로 Hawks 132-96 완파…28승 6패 리그 선두",
-     "source": "懂球帝",
-     "published_at": "2026-12-28T22:21:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SbkhtejZ2VGZMeTFtNHBILTV0dW9Fc1VMMURNV1ExTFVVRVJXdGVtWmFOVzJBbmlYbmQxbHhIWXFIcTdESTFBNC1OZ3BUekE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Tottenham, Maddison 결승골로 Bournemouth 1-0 제압…Liverpool은 Hull City와 무승부",
-     "source": "懂球帝",
-     "published_at": "2026-12-28T07:33:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KNEUzSllkNEJuQTFjUGN1NTRzSDJPWWJaSjdLSlk2Z2NKWWpWRXNwaGYyOTV1ZHJQTXdXT3UzUHJiRWJWQmZhVFY0QnU0bWM?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Victor Wembanyama, 왼쪽 발목 염좌로 애틀랜타전 출전 불투명…뉴욕전서 41점",
-     "source": "懂球帝",
-     "published_at": "2026-12-27T22:34:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jOFNBY1hNM1ZCZXdRUEJwVGRBMmYxNTRFdEZtNmU0M0JITXE5dmZGTEs3el9GS2hwTzBFYW9xeVpKbmMwT09saGpMSE9rdWc?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T06:10:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "kia 타이거즈",
-   "prev_rank": 6,
-   "rank_change": "▼2",
-   "traffic": "2000+",
-   "heat_score": 74,
-   "news_count": 49,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"KIA 타이거즈 김대유, 은퇴 선언…\"팬 여러분 덕분에 여기까지 왔다\"\" — 아주경제 등 49건이 함께 보도됐어요.",
-   "related_naver": [
-    "KIA 타이거즈",
-    "KIA 타이거즈 선수단",
-    "KIA 타이거즈 선수",
-    "KIA 타이거즈 갤러리",
-    "KIA 타이거즈 선수단 2027",
-    "KIA 타이거즈 유니폼",
-    "KIA 타이거즈 라인업",
-    "KIA 타이거즈 순위"
-   ],
-   "related_topics": [
-    {
-     "label": "위즈덤",
-     "from": "news"
-    },
-    {
-     "label": "LG",
-     "from": "news"
-    },
-    {
-     "label": "유니폼",
-     "from": "news"
-    },
-    {
-     "label": "경쟁",
-     "from": "news"
-    },
-    {
-     "label": "kia 타이거즈 대 삼성 라이온즈 경기",
-     "from": "suggest"
-    },
-    {
-     "label": "kia 타이거즈 대 lg 트윈스 경기",
-     "from": "suggest"
-    },
-    {
-     "label": "kia 타이거즈 선수 명단",
-     "from": "suggest"
-    },
-    {
-     "label": "kia 타이거즈 대 lg 트윈스 방송 채널",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "KIA 타이거즈 김대유, 은퇴 선언…\"팬 여러분 덕분에 여기까지 왔다\"",
-     "source": "아주경제",
-     "published_at": "2026-12-30T07:36:14+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwVHd1dnJta2tEUlJsb1h2Z05WZVdKYWVzaU05TkdYNHpWeWY3bDFNa1ZiNmNOOVhacEJ6cE5fZnBVMjUwT2U0d1FUaDg2S04zdTdCdnB2WU5ndw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[오피셜] 아! '전격 은퇴' 공식발표, KIA 유니폼 벗는다 '17년 현역 생활' 아듀!... \"팬 여러분 덕분에 여기까지 올 수 있었다\"",
-     "source": "머니투데이",
-     "published_at": "2026-12-30T02:25:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MNk1JV2x4NVI5RFZnOXB6ZHhYN0M4eTdIUDFTM0RLUmRFU0VMVldQLXhpLWY5N2hvQ2p4cy1YTEROaERZQWZBUGZWTl9PQW9qTDRJZmh2Yk9nVGRNN2Ffa2ZWTkNNaURaMUHSAW9BVV95cUxPMG9rM2xTbGk3d040NE9oUTB6Y2h2eUE1VmhYSUdXazZuV08xaVM4UGprWkxpbjUzT1gxSUNTZGNsamZDUnU4UllsRW1GWXNWQjZxdzhpRTRiemxhTUExNEpLUTdHLXhNM09vZlpteGs?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'만능 내야수' 구본혁 있는데 박민·박지훈까지 품었다!…LG 내야진 무한 경쟁 돌입, 염경엽 감독 '행복한 고민' 시작되나",
-     "source": "엑스포츠뉴스",
-     "published_at": "2026-12-30T01:41:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPbmpMa2pLbnlIRHFfTmZxQ2VBd1FSbzU5ZlNhR3JoU2NfLXBHTFY1YXJOb01XaGl3dmRNNjJWRzA5bGVvQU5VQXBSN0gtTGphc3dHWA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "전격 선언! '넥센→SK→KT→LG→KIA' 35살 투수, 충격 방출→결국 유니폼 벗는다…\"선수 김대유 시간 마무리되지만, 팬들 덕분에\"",
-     "source": "마이데일리",
-     "published_at": "2026-12-30T01:41:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yOF9EdzFNbGxVQXZqY1lRVEVkbkdibEJ5RVZLRlN1VjFYMVNUeHhXZDQxcmF6M0lXY29KZHVZbmh3aUR1TGlBc3dQYjNJcUJ5WmhXVGxkNHNnc29HeHZsQg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[오피셜] 네가 거기서 왜 나와! 'KIA 통산 9승' 투수의 반전…9년 만의 퍼펙트게임→MLB 선정 '올해의 명장면'",
-     "source": "스포탈코리아",
-     "published_at": "2026-12-30T00:35:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUjVQRUo4WjVXM0QtSjBCcUNGSnhkam1zZUs3OG5BeTNxNldkeHl5QlNfY2lwczFqMHNkS0dLXzI1Mi1PYWpSeDVxaWRjQ1N4TmhKN0ZSOUo5SmpHZ0xmUXR2dDRrSGozN0U0VlZmN3p6b0pTV082YVZrRXJwZHBsaXV3?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T05:50:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "브리스틀 시티 대 스토크 시티",
-   "prev_rank": 7,
-   "rank_change": "▼2",
-   "traffic": "500+",
-   "heat_score": 46,
-   "news_count": 2,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"브리스틀 시티 대 스토크 시티 킥오프 시간·방송·성적·맞대결·부상 | 챔피언십\" — 懂球帝 등 2건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "브리스틀 시티 대 스토크 시티 통계",
-     "from": "suggest"
-    },
-    {
-     "label": "브리스틀 시티 대 스토크 시티 순위",
-     "from": "suggest"
-    },
-    {
-     "label": "브리스틀 시티 대 스토크 시티 라인업",
-     "from": "suggest"
-    },
-    {
-     "label": "브리스틀 시티 대 스토크 시티 타임라인",
-     "from": "suggest"
-    },
-    {
-     "label": "브리스틀 시티 대 스토크 시티 경기",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "브리스틀 시티 대 스토크 시티 킥오프 시간·방송·성적·맞대결·부상 | 챔피언십",
-     "source": "懂球帝",
-     "published_at": "2026-12-29T15:47:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02dG81Rk9tUG1nNEZFdGI1RUd5Y2NRdHphQzh0V05sUnFkQm5xTHlkY2pmTFN0VEUtQmF3SGs1b21FaUlLRUd3dTBSNFdKSmprdmNfbUlSRQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "레스터 시티 대 윔블던 중계 – 리그1(잉글랜드) 실시간 무료 생중계 | All Football",
-     "source": "懂球帝",
-     "published_at": "2026-12-27T00:23:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RWDBCUzNiMEFBVVZDLXJ0bW5VeU9OdmFnQ3NxLVB0cXBpdjEtOVhfSmdSdDBxdzFYVDFsWjduN19uOUplMjVfeExCMWtfeUlL?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T05:50:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "everton vs man city",
-   "prev_rank": 8,
-   "rank_change": "▼2",
-   "traffic": "1000+",
-   "heat_score": 59,
-   "news_count": 20,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"에버튼 대 맨체스터 시티 경기 생중계: 경기가 진행 중입니다.\" — Vietnam.vn 등 20건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "에버튼",
-     "from": "news"
-    },
-    {
-     "label": "맨시티",
-     "from": "news"
-    },
-    {
-     "label": "경기",
-     "from": "news"
-    },
-    {
-     "label": "Donnarumma",
-     "from": "news"
-    },
-    {
-     "label": "everton vs man city last season",
-     "from": "suggest"
-    },
-    {
-     "label": "everton vs man city tickets",
-     "from": "suggest"
-    },
-    {
-     "label": "everton vs man city 2026",
-     "from": "suggest"
-    },
-    {
-     "label": "everton vs man city last match",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "에버튼 대 맨체스터 시티 경기 생중계: 경기가 진행 중입니다.",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-30T06:29:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSW5sTDliV0EtUi1Uc1hLOVlUT0pfN1k3OUd4THlRQjN6QmVkOWRJSDhUWjJtQjQwSFJST2dvMGRDMUdtTWFSa0IyblQwUlppT3ZPUVV2TlcyRThSWW1BeXN4RkFiTnp2R1ZUX0hsS0FnSVNyZWxLQXRVRzI2UzUzYlpZMzM3bEkwWDFlMTNXekcwZVYwTjFWcw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "에버튼 대 맨체스터 시티 생중계: 맨시티가 점유율을 압도하고 있지만, 에버튼은 골문 앞에서 더 효과적인 모습을 보이고 있음에도 불구하고 아직 득점은 나오지 않고 있습니다.",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-30T06:29:16+09:00",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNM3p2SUdSSDFSRzZ6NHQtb0RZUkxrUkFrWnBKc09wYWV3aDlncER2STZpM292LS1ZX2k0VEd2T2VCLW53ZXJZZ1I2ZC1tdEtyYVVwVmVRbGpTeElrSWE4ckk1LUlMRTcwUk9hU3hUbzBjT2FVWDdvelZETEFfR2kwU1ZIeGY0TzcxekptMkxZR2Nac3lUeEl5ME9USUdJUXVJVFl4WDg5YnRHaVFEa2d5anFQMlI4RWlmTmJUZmlDVGVYYlNlNVI4cDUzUzZ1YThxM25R?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Man City, Donnarumma 대신 Rulli 선발 유력…Donnarumma 프리미어리그 실책 4회로 최다",
-     "source": "懂球帝",
-     "published_at": "2026-12-30T06:17:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GdF90ZFJ0QmsySmx5SFJCUndYaWR1RXhQY3Y2bTlkMC1SZ19NY3pEUThhMEZUMS1rRWZmenhEMjdiSE1fYmpQRm92MkR5U0k?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Nhận định Everton vs Manchester City: Cơ hội bám đuổi ngôi đầu",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-30T01:29:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZnB3YUVsX3FuS1hBNFZhdkJMU3NOVnZRMUZqVkM5aGxRMVh3WjlrR3NPM2MxOW9vcWhoVUk2cllWcFRTNUxNUlA3RWQ3alJSX2VDbWxqb2V4SGdjTXo0NV8wb2dYU2hHZmIyRTNCVXBDQzY1N2wxTW9JMUJpa1IzUXpqcGlmTVpyZGJoTDZ0TDA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Maresca \"3일마다 경기하는 건 비정상\"… Mitoma는 훈련 복귀에도 복귀 시점 미정",
-     "source": "懂球帝",
-     "published_at": "2026-12-29T22:51:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BcGtkUWQ2Qi1CWm13NEJNN3Njb0VxS1pHdnNWSjZzcFFEWFNNSElYSHBaSEZtNmhPRFVRSG50RHJpVW5uZnp2V0lrczlYREU?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T05:30:00+09:00"
   }
  ],
  "daily": [
@@ -1065,5 +1092,5 @@
   "news_count": 89,
   "at": "2026-12-29T23:55:23+09:00"
  },
- "daily_runs": 32
+ "daily_runs": 33
 }
