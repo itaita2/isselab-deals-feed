@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-30",
- "updated_at": "2026-12-30T01:40:41+09:00",
- "updated_at_unix": 1798562441,
+ "updated_at": "2026-12-30T01:55:25+09:00",
+ "updated_at_unix": 1798563325,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,25 +22,25 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 9,
-   "total": 512,
+   "ok": 10,
+   "total": 613,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 1,
-   "total": 12,
-   "http": 200
+   "ok": 0,
+   "total": 0,
+   "http": null
   },
   "news_provider_last": "google_news",
-  "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-30T01:40:41+09:00"
+  "news_provider": "Google News",
+  "fetched_at": "2026-12-30T01:55:25+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "설현",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 93,
    "news_count": 89,
@@ -87,7 +87,7 @@
      "from": "suggest"
     },
     {
-     "label": "설현 레전드",
+     "label": "설현 키",
      "from": "suggest"
     }
    ],
@@ -133,8 +133,8 @@
   {
    "rank": 2,
    "keyword": "ai",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 91,
    "news_count": 100,
@@ -177,11 +177,11 @@
      "from": "suggest"
     },
     {
-     "label": "ai모드",
+     "label": "ai 에이전트",
      "from": "suggest"
     },
     {
-     "label": "ai 에이전트",
+     "label": "ai모드",
      "from": "suggest"
     }
    ],
@@ -190,7 +190,14 @@
      "title": "경복대 AID사업단, P-AI Automation 공모 성료…8개 팀 수상",
      "source": "에너지경제신문",
      "published_at": "2026-12-30T01:34:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFcWtJeTR1eDIzUVBFZ0tFRGlBVEFXbExtQlVtUy1zN3hoNloxTnduYVNrMzdHSGxEMzZicG9nNW9MVTQ1aDRqQkZMSkM3N2tTSUY0djdvRlJmZl91QWtYSzdn?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPblJoQTRtMDFyYWstb2xzOUlGZ3NOTmxIc1hHSWdWSzNBZTlqMEM1OU84ZkZ1MWNXbjNka1VkUmNkUXR6aF9xbGdHQTlPTHlZMTE5LVhfLW12QWs?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[김승주 교수 칼럼] AI 해킹, 공포를 조장할 때가 아니라 대비할 때다",
+     "source": "데일리시큐",
+     "published_at": "2026-12-30T01:31:49+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JakNrbTNKd2c0azJSWmszREpUa29rVGlYUDJRYWpQWThiRDBSaEQzVk9fdVMxVkh4X0JnVDlNSEd0WGFnWnN3N0tSLVljRVVXZ201N0pMTXFiS2pGUzBWb1h6SHdNb0dWQjIxTQ?oc=5",
      "provider": "google_news"
     },
     {
@@ -201,24 +208,17 @@
      "provider": "google_news"
     },
     {
+     "title": "[2027 해외 유망주] 세레브라스 ② 오픈AI 의존과 데이터센터 확보는 변수",
+     "source": "뉴스핌",
+     "published_at": "2026-12-30T00:57:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JQkVPQXlMSW93WmlDZFNGUVhXVXBpVV9vZC05cUpiaDBJQk5heTdZdWc5LTBZVmhfaEkxNU43blJNYk5CVy1BQ2tyblNEbkFfVkVaZ1hkb3dHNmN6?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "美 플러스 AI, T2와 손잡고 일본에 레벨 4 자율주행 트럭 도입",
      "source": "로봇신문",
      "published_at": "2026-12-30T00:56:46+09:00",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxVjR5d3FQODZxOEgwVFJxZkZWV25qZjN1R19pTzN0TFFOZlFYMGhMOHFuRWJ0clJCY0txMWVPcGRic0VPa3piWXpSeE1KSUwzOTV4NDA0TDcxbC1JTU1vQklJOVhqRllNYjBTdQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "국가 핵심자산 ‘AI 데이터센터’… 학계와 손잡고 사이버위험 공동 대응",
-     "source": "조선일보",
-     "published_at": "2026-12-30T00:53:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdlVrRkUxWVJ3dXZoc1lLdllydUQ0cWZfS0ZFaEhnblFmaFlxREQ5RGFtYi1DVWxlVzhMQS11OUZTVDQ4YUdCdkduSkVkbDZTejJlWS1Na2tYVHBWcjZFUU9tSGlaYVhQYWs3Qmp1Nmc3QnkwU1FtSTBvbzhhQW96TzJqYi1yRjNXU0Y3SENR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "네이처·석학 논문도 조작? AI, 1만편 의혹 제기",
-     "source": "조선일보",
-     "published_at": "2026-12-30T00:44:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT1FFQVJzRUtXRmMwemtrMXhZLXlhdUxiYVN3VGx1WWtxRVFNNXc3T0JUUW9zSkhaQmZyOWoycUxrU0lXYUJDYUkwT054N2UwdVZua0Mxa09JYXFNUHVmRE5KTVFFQWFfNmxDZFZ2VVpySDU1WTgyNTNXVXZ3WVd4MmRGSQ?oc=5",
      "provider": "google_news"
     }
    ],
@@ -227,8 +227,8 @@
   {
    "rank": 3,
    "keyword": "종합 부동산 세",
-   "prev_rank": 2,
-   "rank_change": "▼1",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 77,
    "news_count": 16,
@@ -321,14 +321,14 @@
   {
    "rank": 4,
    "keyword": "김진수",
-   "prev_rank": 3,
-   "rank_change": "▼1",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 81,
-   "news_count": 54,
-   "news_new_1h": 1,
+   "news_count": 55,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"김진수, FC서울 주장으로 10년 만의 K리그1 우승\" — 재경일보 등 54건이 함께 보도됐어요.",
+   "summary": "\"김진수, FC서울 주장으로 10년 만의 K리그1 우승\" — 재경일보 등 55건이 함께 보도됐어요.",
    "related_naver": [
     "김진수 개그맨",
     "김진수 축구선수",
@@ -415,8 +415,8 @@
   {
    "rank": 5,
    "keyword": "감염",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 87,
    "news_count": 90,
@@ -509,14 +509,14 @@
   {
    "rank": 6,
    "keyword": "방송",
-   "prev_rank": 5,
-   "rank_change": "▼1",
-   "traffic": "500+",
-   "heat_score": 72,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"김신영, 우수상 수상 울컥 “작년에 故 전유성 공로상 대리수상‥보고 계실 것”…\" — 뉴스엔 on MSN 등 12건이 함께 보도됐어요.",
+   "prev_rank": 6,
+   "rank_change": "-",
+   "traffic": "200+",
+   "heat_score": 79,
+   "news_count": 100,
+   "news_new_1h": 5,
+   "news_provider": "Google News",
+   "summary": "\"김연경, MBC 방송연예대상 '대상'…\"예능인 존경\" (종합)\" — 뉴스1 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "방송편성표",
     "방송통신대학교",
@@ -541,7 +541,7 @@
      "from": "news"
     },
     {
-     "label": "대상",
+     "label": "김민",
      "from": "news"
     },
     {
@@ -553,49 +553,49 @@
      "from": "suggest"
     },
     {
-     "label": "방송대학교",
+     "label": "방송통신대",
      "from": "suggest"
     },
     {
-     "label": "방송통신대",
+     "label": "방송미디어통신위원회",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "김신영, 우수상 수상 울컥 “작년에 故 전유성 공로상 대리수상‥보고 계실 것” (MBC 방송연예대상)",
-     "source": "뉴스엔 on MSN",
-     "published_at": "2026-12-29T16:32:47+09:00",
-     "url": "https://www.msn.com/ko-kr/entertainment/tv/%EA%B9%80%EC%8B%A0%EC%98%81-%EC%9A%B0%EC%88%98%EC%83%81-%EC%88%98%EC%83%81-%EC%9A%B8%EC%BB%A5-%EC%9E%91%EB%85%84%EC%97%90-%E6%95%85-%EC%A0%84%EC%9C%A0%EC%84%B1-%EA%B3%B5%EB%A1%9C%EC%83%81-%EB%8C%80%EB%A6%AC%EC%88%98%EC%83%81-%EB%B3%B4%EA%B3%A0-%EA%B3%84%EC%8B%A4-%EA%B2%83-mbc-%EB%B0%A9%EC%86%A1%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81/ar-AA2kyHgG",
-     "provider": "bing_news"
+     "title": "김연경, MBC 방송연예대상 '대상'…\"예능인 존경\" (종합)",
+     "source": "뉴스1",
+     "published_at": "2026-12-30T01:23:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9USWE5V2FqV00wc1hrWXNyT2g4NUdQd2tYNnFTcWdZNDR4SW5qZGNUVEo4OTl1V0tHN2lYVjg4RW42NWFDOENxdnZnUGstVkFrTGlCVlFPMmFkWk9qbUFvbw?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "[공식] 황신혜, 결국 1년 만에 하차한다…동거 생활 마침표, 마지막 방송 \"행복했고 감사했다\" ('같이 삽시다')",
-     "source": "tenasia.co.kr",
-     "published_at": "2026-12-29T16:32:00+09:00",
-     "url": "https://www.tenasia.co.kr/article/2026122975074",
-     "provider": "bing_news"
+     "title": "[포토] 김연경, MBC 방송연예대상 대상 수상",
+     "source": "아주경제",
+     "published_at": "2026-12-30T01:17:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Vb3gwcXVDaTJINnNjMzNCT3pTWk4yT0ltUmNiR01iZDlsNkdEZ1NmNWFaZ3doaGU1ZXJ5UlB1NDhMUEVCdm5lRWphNGpObmtKMWkzdkVPbkZrZw?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "[2026 방송 결산] '김부장'부터 '재혼황후'까지 흥행 공식 바뀐 안방극장",
-     "source": "아주경제 on MSN",
-     "published_at": "2026-12-29T16:00:00+09:00",
-     "url": "https://www.msn.com/ko-kr/entertainment/tv/2026-%EB%B0%A9%EC%86%A1-%EA%B2%B0%EC%82%B0-%EA%B9%80%EB%B6%80%EC%9E%A5-%EB%B6%80%ED%84%B0-%EC%9E%AC%ED%98%BC%ED%99%A9%ED%9B%84-%EA%B9%8C%EC%A7%80-%ED%9D%A5%ED%96%89-%EA%B3%B5%EC%8B%9D-%EB%B0%94%EB%80%90-%EC%95%88%EB%B0%A9%EA%B7%B9%EC%9E%A5/ar-AA2kyx5W",
-     "provider": "bing_news"
+     "title": "코드 쿤스트, 남자 우수상 \"올해는 아닐 줄\" (방송연예대상)",
+     "source": "iMBC 연예",
+     "published_at": "2026-12-30T01:16:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUY185SlB0MVRDNzRaRThWdE91WGROak5CYWRSUkRPV3Fmd21YM09qUjZ4emJBMjJwTjM0dS1ES0FDU0VJX0V6azZZRnZPdy15TlBCY2FtV3l4Z0xOcDkzWg?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "고3 담임과 결혼한 8살 연하 제자... \"첫째가 내년 초2\" 방송서 근황 공개",
-     "source": "인사이트",
-     "published_at": "2026-12-29T14:54:00+09:00",
-     "url": "https://www.insight.co.kr/news/587861",
-     "provider": "bing_news"
+     "title": "\"30만원 주고 이틀 걸리던 일이 5분 만에\"…방송사 PD '날벼락'",
+     "source": "한국경제",
+     "published_at": "2026-12-30T01:03:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TVXloMk5Ic2VrazNpa0lJWHBoUnJxd19RREJkbUJFN19vWkxKMjl0RUJFa1d4M2RyX2R3aC1mWFBlNTBhMnlsU1pZRkpZa05VWHhrNGFBUDhpdw?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "방송 협찬 규제 풀고, 온라인 폐차 중개 허용…‘경쟁제한 규제’ 20건 개선",
-     "source": "한겨레",
-     "published_at": "2026-12-29T13:05:00+09:00",
-     "url": "https://www.hani.co.kr/arti/economy/economy_general/1294131.html",
-     "provider": "bing_news"
+     "title": "'MBC 방송연예대상' 허경환, 오열 속 사랑 고백 \"집에 있을 예비 신부와 아이… \"",
+     "source": "한국일보",
+     "published_at": "2026-12-30T00:57:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZdlNPN1FYSjJYOS05Wmt6dmJQWWRPelBTSDEyMnRPOTlWWjVhSkk3YlYtVWtLNm53RWdaRGt4eXNWdU9vbDFwMVoySEFnVzM3SjFJeUp6WEhMem8tNFpQY25OUW1PMTBvdHdKSUNR0gFzQVVfeXFMTlRqLXpFWUkzTTNPcl9ERFJWc3Y4TV9CY3Y4RXNLOG9QbDBPMVJFTEJOWF80cVFMUnNGQkd2TDl2MDFIUUxVeGZoRHA0YWUwT3dLMzF5X0RISk84Z3pOeFk5M3czQWtsMnkxaDNOX3JHdE50WQ?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-29T22:50:00+09:00"
@@ -603,8 +603,8 @@
   {
    "rank": 7,
    "keyword": "우물",
-   "prev_rank": 6,
-   "rank_change": "▼1",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 67,
    "news_count": 46,
@@ -697,8 +697,8 @@
   {
    "rank": 8,
    "keyword": "영덕군청",
-   "prev_rank": 7,
-   "rank_change": "▼1",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 60,
    "news_count": 26,
@@ -737,11 +737,11 @@
      "from": "suggest"
     },
     {
-     "label": "영덕군청 조직도",
+     "label": "영덕군청 자유게시판",
      "from": "suggest"
     },
     {
-     "label": "영덕군청 자유게시판",
+     "label": "영덕군청 조직도",
      "from": "suggest"
     },
     {
@@ -791,8 +791,8 @@
   {
    "rank": 9,
    "keyword": "장동민",
-   "prev_rank": 8,
-   "rank_change": "▼1",
+   "prev_rank": 9,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 52,
    "news_count": 11,
@@ -831,7 +831,7 @@
      "from": "suggest"
     },
     {
-     "label": "장동민 서바이벌",
+     "label": "장동민 아이큐",
      "from": "suggest"
     },
     {
@@ -839,7 +839,7 @@
      "from": "suggest"
     },
     {
-     "label": "장동민 아이큐",
+     "label": "장동민 서바이벌",
      "from": "suggest"
     }
    ],
@@ -885,12 +885,12 @@
   {
    "rank": 10,
    "keyword": "피싱",
-   "prev_rank": 9,
-   "rank_change": "▼1",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 66,
    "news_count": 80,
-   "news_new_1h": 1,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"연말연시 피싱 기승…신고·예방법?\" — 톱스타뉴스 등 80건이 함께 보도됐어요.",
    "related_naver": [
@@ -929,11 +929,11 @@
      "from": "suggest"
     },
     {
-     "label": "피싱안심sos",
+     "label": "피싱아이즈",
      "from": "suggest"
     },
     {
-     "label": "피싱아이즈",
+     "label": "피싱안심sos",
      "from": "suggest"
     }
    ],
@@ -983,9 +983,9 @@
    "keyword": "감염",
    "heat_score": 100,
    "peak_heat": 87,
-   "appearances": 7,
+   "appearances": 8,
    "best_rank": 1,
-   "total_heat": 568.0,
+   "total_heat": 655.0,
    "news_count": 90,
    "traffic": "500+",
    "summary": "\"과수화상병 방제, 개화율 20%부터 감염 위험 경보 확인해야\" — 한국영농신문 등 90건이 함께 보도됐어요.",
@@ -1000,20 +1000,20 @@
     "7주째"
    ],
    "first_seen": "2026-12-30T00:10:23+09:00",
-   "last_seen": "2026-12-30T01:40:41+09:00",
+   "last_seen": "2026-12-30T01:55:25+09:00",
    "in_realtime": true
   },
   {
    "rank": 2,
    "keyword": "김진수",
-   "heat_score": 82,
+   "heat_score": 84,
    "peak_heat": 81,
-   "appearances": 6,
+   "appearances": 7,
    "best_rank": 1,
-   "total_heat": 468.0,
-   "news_count": 54,
+   "total_heat": 549.0,
+   "news_count": 55,
    "traffic": "200+",
-   "summary": "\"김진수, FC서울 주장으로 10년 만의 K리그1 우승\" — 재경일보 등 54건이 함께 보도됐어요.",
+   "summary": "\"김진수, FC서울 주장으로 10년 만의 K리그1 우승\" — 재경일보 등 55건이 함께 보도됐어요.",
    "related_naver": [
     "김진수 개그맨",
     "김진수 축구선수",
@@ -1025,7 +1025,7 @@
     "김정아"
    ],
    "first_seen": "2026-12-30T00:25:25+09:00",
-   "last_seen": "2026-12-30T01:40:41+09:00",
+   "last_seen": "2026-12-30T01:55:25+09:00",
    "in_realtime": true
   },
   {
@@ -1033,9 +1033,9 @@
    "keyword": "우물",
    "heat_score": 82,
    "peak_heat": 71,
-   "appearances": 7,
+   "appearances": 8,
    "best_rank": 3,
-   "total_heat": 468.0,
+   "total_heat": 535.0,
    "news_count": 46,
    "traffic": "100+",
    "summary": "\"[어제의 상식, 오늘의 선택] ② '한 우물'만 파던 시대는 옛말…이직도 '스…\" — 월요신문 등 46건이 함께 보도됐어요.",
@@ -1050,7 +1050,7 @@
     "숨진"
    ],
    "first_seen": "2026-12-30T00:10:23+09:00",
-   "last_seen": "2026-12-30T01:40:41+09:00",
+   "last_seen": "2026-12-30T01:55:25+09:00",
    "in_realtime": true
   },
   {
@@ -1058,9 +1058,9 @@
    "keyword": "피싱",
    "heat_score": 79,
    "peak_heat": 68,
-   "appearances": 7,
+   "appearances": 8,
    "best_rank": 6,
-   "total_heat": 451.0,
+   "total_heat": 517.0,
    "news_count": 80,
    "traffic": "200+",
    "summary": "\"연말연시 피싱 기승…신고·예방법?\" — 톱스타뉴스 등 80건이 함께 보도됐어요.",
@@ -1075,13 +1075,38 @@
     "연말연시"
    ],
    "first_seen": "2026-12-30T00:10:23+09:00",
-   "last_seen": "2026-12-30T01:40:41+09:00",
+   "last_seen": "2026-12-30T01:55:25+09:00",
    "in_realtime": true
   },
   {
    "rank": 5,
+   "keyword": "방송",
+   "heat_score": 71,
+   "peak_heat": 82,
+   "appearances": 6,
+   "best_rank": 2,
+   "total_heat": 462.0,
+   "news_count": 100,
+   "traffic": "200+",
+   "summary": "\"김연경, MBC 방송연예대상 '대상'…\"예능인 존경\" (종합)\" — 뉴스1 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "방송편성표",
+    "방송통신대학교",
+    "방송대"
+   ],
+   "related_topics": [
+    "방송연예대상",
+    "MBC방송연예대상",
+    "MBC"
+   ],
+   "first_seen": "2026-12-30T00:10:23+09:00",
+   "last_seen": "2026-12-30T01:55:25+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 6,
    "keyword": "삼성전기",
-   "heat_score": 77,
+   "heat_score": 66,
    "peak_heat": 76,
    "appearances": 6,
    "best_rank": 7,
@@ -1096,63 +1121,13 @@
    "in_realtime": false
   },
   {
-   "rank": 6,
-   "keyword": "방송",
-   "heat_score": 67,
-   "peak_heat": 82,
-   "appearances": 5,
-   "best_rank": 2,
-   "total_heat": 383.0,
-   "news_count": 12,
-   "traffic": "500+",
-   "summary": "\"김신영, 우수상 수상 울컥 “작년에 故 전유성 공로상 대리수상‥보고 계실 것”…\" — 뉴스엔 on MSN 등 12건이 함께 보도됐어요.",
-   "related_naver": [
-    "방송편성표",
-    "방송통신대학교",
-    "방송대"
-   ],
-   "related_topics": [
-    "방송연예대상",
-    "MBC방송연예대상",
-    "MBC"
-   ],
-   "first_seen": "2026-12-30T00:10:23+09:00",
-   "last_seen": "2026-12-30T01:40:41+09:00",
-   "in_realtime": true
-  },
-  {
    "rank": 7,
-   "keyword": "장동민",
-   "heat_score": 64,
-   "peak_heat": 58,
+   "keyword": "영덕군청",
+   "heat_score": 63,
+   "peak_heat": 64,
    "appearances": 7,
    "best_rank": 4,
-   "total_heat": 362.0,
-   "news_count": 11,
-   "traffic": "100+",
-   "summary": "\"장동민, MBC 연예대상 멀티 플레이어상 수상\" — 제주교통복지신문 등 11건이 함께 보도됐어요.",
-   "related_naver": [
-    "장동민 와이프",
-    "장동민 아이큐",
-    "장동민 서바이벌"
-   ],
-   "related_topics": [
-    "멀티플레이어상",
-    "수상",
-    "감동"
-   ],
-   "first_seen": "2026-12-30T00:10:23+09:00",
-   "last_seen": "2026-12-30T01:40:41+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 8,
-   "keyword": "영덕군청",
-   "heat_score": 62,
-   "peak_heat": 64,
-   "appearances": 6,
-   "best_rank": 4,
-   "total_heat": 355.0,
+   "total_heat": 415.0,
    "news_count": 26,
    "traffic": "100+",
    "summary": "\"경북경찰청 '산림사업 뇌물 혐의' 영덕군청 산림과 압수수색\" — 파이낸셜뉴스 등 26건이 함께 보도됐어요.",
@@ -1167,34 +1142,42 @@
     "경북경찰청"
    ],
    "first_seen": "2026-12-30T00:25:25+09:00",
-   "last_seen": "2026-12-30T01:40:41+09:00",
+   "last_seen": "2026-12-30T01:55:25+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 8,
+   "keyword": "장동민",
+   "heat_score": 63,
+   "peak_heat": 58,
+   "appearances": 8,
+   "best_rank": 4,
+   "total_heat": 414.0,
+   "news_count": 11,
+   "traffic": "100+",
+   "summary": "\"장동민, MBC 연예대상 멀티 플레이어상 수상\" — 제주교통복지신문 등 11건이 함께 보도됐어요.",
+   "related_naver": [
+    "장동민 와이프",
+    "장동민 아이큐",
+    "장동민 서바이벌"
+   ],
+   "related_topics": [
+    "멀티플레이어상",
+    "수상",
+    "감동"
+   ],
+   "first_seen": "2026-12-30T00:10:23+09:00",
+   "last_seen": "2026-12-30T01:55:25+09:00",
    "in_realtime": true
   },
   {
    "rank": 9,
-   "keyword": "철도망",
-   "heat_score": 60,
-   "peak_heat": 71,
-   "appearances": 5,
-   "best_rank": 8,
-   "total_heat": 340.0,
-   "news_count": 92,
-   "traffic": "1000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-30T00:10:23+09:00",
-   "last_seen": "2026-12-30T01:10:44+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 10,
    "keyword": "종합 부동산 세",
-   "heat_score": 51,
+   "heat_score": 56,
    "peak_heat": 77,
-   "appearances": 4,
+   "appearances": 5,
    "best_rank": 1,
-   "total_heat": 289.0,
+   "total_heat": 366.0,
    "news_count": 16,
    "traffic": "200+",
    "summary": "\"[춘추세평] 집, 이제는 '얼마나 오래 살았나'로 세금 매겨진다\" — 인천일보 등 16건이 함께 보도됐어요.",
@@ -1209,8 +1192,25 @@
     "아파트"
    ],
    "first_seen": "2026-12-30T00:55:24+09:00",
-   "last_seen": "2026-12-30T01:40:41+09:00",
+   "last_seen": "2026-12-30T01:55:25+09:00",
    "in_realtime": true
+  },
+  {
+   "rank": 10,
+   "keyword": "철도망",
+   "heat_score": 52,
+   "peak_heat": 71,
+   "appearances": 5,
+   "best_rank": 8,
+   "total_heat": 340.0,
+   "news_count": 92,
+   "traffic": "1000+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-30T00:10:23+09:00",
+   "last_seen": "2026-12-30T01:10:44+09:00",
+   "in_realtime": false
   }
  ],
  "yesterday": {
@@ -1219,5 +1219,5 @@
   "news_count": 89,
   "at": "2026-12-29T23:55:23+09:00"
  },
- "daily_runs": 7
+ "daily_runs": 8
 }
