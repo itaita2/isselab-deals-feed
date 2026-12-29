@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-29",
- "updated_at": "2026-12-29T16:40:23+09:00",
- "updated_at_unix": 1798530023,
+ "updated_at": "2026-12-29T16:47:32+09:00",
+ "updated_at_unix": 1798530452,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 651,
+   "total": 624,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,20 +33,202 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-29T16:40:23+09:00"
+  "fetched_at": "2026-12-29T16:47:32+09:00"
  },
  "realtime": [
   {
    "rank": 1,
+   "keyword": "주가조작",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 74,
+   "news_count": 20,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"베스트셀러 낸 유명 주식투자 강사, 8년간 주가조작해 94억 '꿀꺽'\" — 한국일보 등 20건이 함께 보도됐어요.",
+   "related_naver": [
+    "주가조작범",
+    "주가조작범 공소시효"
+   ],
+   "related_topics": [
+    {
+     "label": "94억",
+     "from": "news"
+    },
+    {
+     "label": "베스트셀러",
+     "from": "news"
+    },
+    {
+     "label": "8년간",
+     "from": "news"
+    },
+    {
+     "label": "강사",
+     "from": "news"
+    },
+    {
+     "label": "주가조작 원리",
+     "from": "suggest"
+    },
+    {
+     "label": "주가조작 사례",
+     "from": "suggest"
+    },
+    {
+     "label": "주가조작 형량",
+     "from": "suggest"
+    },
+    {
+     "label": "주가조작 레전드",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "베스트셀러 낸 유명 주식투자 강사, 8년간 주가조작해 94억 '꿀꺽'",
+     "source": "한국일보",
+     "published_at": "2026-12-29T14:44:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92Z2h0NXRwTmE5VDd4NngyMzl4Mmx0a2x4b0RqN3ZZSEFYYlBJa25ObVUyeklpal9tSERrSjlVeml1YmtNNVlHZ0w5LXl2cmYwQXNUb2FPRG5fV190TEhNRkVPUmFCMWZFa21oU1930gFzQVVfeXFMUEVENmF3cGhLTDYzRlg1bEpudHphbU9YZ0o4bkJpbEV6Z215UXhrYWtFQTY4MEhwWjVDVUxxNnJwTFdSUDBCWTNVNW1nSEVzQ0gyM19oeDVRWmJ5XzVIaUpTZGZ5U2FocTkxdlZDQ2RQNkNQQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "주식투자 가르치던 유명 강사, 뒤에선 주가조작…94억 부당이득 혐의",
+     "source": "농민신문",
+     "published_at": "2026-12-29T14:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WX1BROG1zeTBTZ3BndVdtQkNGWEwxU1JnV05HYzZlQzdBazM5dzRBU2lwR1JVaGFPNEFtS2ZPV3hWTTJIckVpNFFHTlhxZXJ1RjctVVZ2ampMQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "베스트셀러 쓴 주식 강사 등 3명 재판행…8년간 주가조작으로 94억 챙겨",
+     "source": "파이낸셜뉴스",
+     "published_at": "2026-12-29T14:24:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUbXhmUHI0aHdDLTJWTlF4eDEwbVNEc2Vqay1lcjA5Mm9JaXB1Y3BuaHFzQXl2aUtqampEaWVoWTFCWVlWNDByaXhZWjh6WjVmNGh2MDNveVVMUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'베스트셀러' 저자의 두얼굴…주가조작 94억 챙긴 주식강사 기소",
+     "source": "머니투데이",
+     "published_at": "2026-12-29T13:44:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aYl9Jcm5uTEdPdklvdGlGbm1vVm1nYzRyc09QY2FQUGphYy0ySFFfY25oMVRnbmluNzhMbEtwUlA5QTlUOXpwTWRZeXpaLV9faHl1ck1JM0hWMkpCMzdwS3NjdHFQRkh5aWJ30gFwQVVfeXFMTVNLUjJGWXpJOTRxRnJZTXlkZktwT0RFdWFPSUVsM2tlM1Z4cDZvQXlRU2YyQ1QtVFZjbEtDTnFpRDZiTDJGdk5JcTlpdGthUFN3VHY0REY0VmRfcWNsMENjeTZ5R0RVNkJfMEVJN0ZJRA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "유명 주식투자 강사, 주가조작해 94억 원 챙긴 혐의로 재판행",
+     "source": "SBS 뉴스",
+     "published_at": "2026-12-29T13:40:10+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmd2xNeFJxLTMxekYzR2k0TWZfZFB2WTFyNXRFRzVnTWpKclY0UUtJSlFTcUEtYW15S1FGSkRmOUd0cGREUkdON1VpeUNteDBuM0lRVmVUMnFyWEpjREFOUE9fV1o2cnd5bmc?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-29T15:40:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "카카오클라우드",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 87,
+   "news_count": 65,
+   "news_new_1h": 6,
+   "news_provider": "Google News",
+   "summary": "\"카카오, AI·클라우드 개발 인재 152명 양성…부트캠프 5기 시작\" — 중앙이코노미뉴스 등 65건이 함께 보도됐어요.",
+   "related_naver": [
+    "카카오 클라우드",
+    "카카오 클라우드 해지",
+    "카카오 클라우드 가격",
+    "카카오 클라우드 용량",
+    "카카오 클라우드 구독",
+    "카카오 클라우드 복구",
+    "카카오 클라우드 환불",
+    "카카오 클라우드 결제"
+   ],
+   "related_topics": [
+    {
+     "label": "유출",
+     "from": "news"
+    },
+    {
+     "label": "해킹",
+     "from": "news"
+    },
+    {
+     "label": "카카오클라우드도",
+     "from": "news"
+    },
+    {
+     "label": "개인정보",
+     "from": "news"
+    },
+    {
+     "label": "카카오클라우드 해킹",
+     "from": "suggest"
+    },
+    {
+     "label": "카카오클라우드 콘솔",
+     "from": "suggest"
+    },
+    {
+     "label": "카카오클라우드 채용",
+     "from": "suggest"
+    },
+    {
+     "label": "카카오클라우드 마켓플레이스",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "카카오, AI·클라우드 개발 인재 152명 양성…부트캠프 5기 시작",
+     "source": "중앙이코노미뉴스",
+     "published_at": "2026-12-29T16:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UdUdBWHdiMy1seDdISFExZXBPbVpxajZlWTNOUHBvQ0pVLVVXMDJCVTZCaGhHTFk5WDZGbFZ2eGJWQnBDbEdQR3BCZGt3OU1CTVNRekUtSkRHcUdYWjBOODRESlRNdUJpSnRJa0gtYUxGQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "네이버·NHN 이어 카카오클라우드도 해킹 당해…정보 유출",
+     "source": "대한경제",
+     "published_at": "2026-12-29T16:28:23+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKb3hacWxyM3N5cVN0Z1JFWjA1UHBLeTFESjZFS3Z1LXl0VXBBNHdzQ2JRX1I3a2M4NU8ySnZrazU5M3Q2cGMwYnJrWHZ5Nmt2cEdMdnpJVG9mczQ2bmJaWUFzWG9wRGJ0aHpuRzhNOElBeTQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘NHN 570만·네이버 200곳·카카오·RISS 55만’…클라우드 해킹 연쇄, 정부 긴급소집",
+     "source": "얼리어답터뉴스",
+     "published_at": "2026-12-29T16:17:41+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8wekUyNkJ4TDBmNjRZSV8wWnZOUlRPNlV2MXotR09MVVdwX2FhU2FCOExVYzExSnZyRjhuVE0yeHlaRTVta3VmR1B3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "한 달 새 국내 클라우드 4곳 해킹…개인정보 유출 넘어 ‘연쇄 피해’ 우려",
+     "source": "리더스팩트",
+     "published_at": "2026-12-29T16:15:17+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BN3FRQVhQV3BoZlhXS0d0R2w5NmoxcVJEcHZkZ3hNRHVHckhFaU9kdHdpTzVFeDlPUDNMNE9TUHZhZS1XOVFsTE9VRG1VdlZkTk1qbExnZGxuZ3JVMDRGNEUtNW1IUFNnSmN5U1MyNkY?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "네이버·카카오 클라우드 연쇄 해킹…정부, 긴급 보안점검 회의",
+     "source": "MTN 머니투데이방송",
+     "published_at": "2026-12-29T16:15:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwQ1Jnck5qenM4REFXUFMxTEIzYTk0TXVibGhILUhPMTMtVzBNMTJZM051ZjFVM1lGMnpXX0dlVUJsVC1VUzE0ZkFHWEhkTlpFbUhrTWZNMlhSdDBwSkg4?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-29T15:40:00+09:00"
+  },
+  {
+   "rank": 3,
    "keyword": "휴머노이드",
    "prev_rank": null,
    "rank_change": "NEW",
    "traffic": "100+",
-   "heat_score": 84,
+   "heat_score": 78,
    "news_count": 100,
-   "news_new_1h": 3,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"[포토] 출고준비하는 휴머노이드 AI사피엔스\" — 브릿지경제 등 100건이 함께 보도됐어요.",
+   "summary": "\"자동차 3만 대 생산 도왔는데…제조업 현장서 휴머노이드 ‘무용론’ 불거진 이유\" — 헬로티 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "휴머노이드 뜻",
     "휴머노이드 로봇",
@@ -93,6 +275,13 @@
    ],
    "articles": [
     {
+     "title": "자동차 3만 대 생산 도왔는데…제조업 현장서 휴머노이드 ‘무용론’ 불거진 이유",
+     "source": "헬로티",
+     "published_at": "2026-12-29T16:39:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wVEFXTnJGdkV6c3lzWXBsbFUxREUzSm1OTTZFWjRjaDJUQWJ2aEZJd01JLUcydFFVUlNFbl9sQ3hlbkVQVDRrWlhzMHNKVUttN0ZLY0RJeFRyazhzWXZB?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "[포토] 출고준비하는 휴머노이드 AI사피엔스",
      "source": "브릿지경제",
      "published_at": "2026-12-29T15:51:00+09:00",
@@ -119,28 +308,21 @@
      "published_at": "2026-12-29T15:32:24+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IeTYxZnpacHZBVkt2RGJoQ2NjUWc4MFFkenlySHdvMWRSWXRnckNJWWRsa2YxNE12dkZrc2xUR05vSnVtUGpxV3RYakJvTkdpamMwUnBJR0YyLUk5UUFfRmx6OWExeGc?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "뉴로메카, CES 2027서 양팔 휴머노이드 '에이르' 공개",
-     "source": "지디넷코리아",
-     "published_at": "2026-12-29T15:17:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NdWxoOG5NUUo5OWxhVE93ZjVhNzlMMEttM1B1R0F4VjhmZUl0SDBUTi1XVHpKbXo5TTFsbnZ2YUpRRE9sQk4wSEVZeHQyemxBNmhBSnR3?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-29T15:30:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 4,
    "keyword": "술",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": null,
+   "rank_change": "NEW",
    "traffic": "200+",
-   "heat_score": 84,
-   "news_count": 93,
+   "heat_score": 78,
+   "news_count": 92,
    "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"하리수, 모임 끊은 이유 \"술 마시면 남자 목소리라고\"\" — iMBC 연예 등 93건이 함께 보도됐어요.",
+   "summary": "\"하리수, 모임 끊은 이유 \"술 마시면 남자 목소리라고\"\" — iMBC 연예 등 92건이 함께 보도됐어요.",
    "related_naver": [
     "술 빨리 깨는법",
     "근처 술집",
@@ -225,16 +407,16 @@
    "pub_at": "2026-12-29T15:20:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 5,
    "keyword": "농구",
-   "prev_rank": 2,
-   "rank_change": "▼1",
+   "prev_rank": null,
+   "rank_change": "NEW",
    "traffic": "100+",
-   "heat_score": 78,
+   "heat_score": 72,
    "news_count": 100,
-   "news_new_1h": 2,
+   "news_new_1h": 4,
    "news_provider": "Google News",
-   "summary": "\"NBA 변동성 커지는 1월… 이현중 '대이동' 기회 잡아라\" — 중앙일보 등 100건이 함께 보도됐어요.",
+   "summary": "\"코웨이 ‘비렉스 세렌토 프레임’ 출시·블루휠스 ‘휠체어농구 체험교실’ 진행\" — 여성소비자신문 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "프로농구 순위",
     "농구 일정",
@@ -281,10 +463,24 @@
    ],
    "articles": [
     {
+     "title": "코웨이 ‘비렉스 세렌토 프레임’ 출시·블루휠스 ‘휠체어농구 체험교실’ 진행",
+     "source": "여성소비자신문",
+     "published_at": "2026-12-29T16:46:10+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GbzQ3RmtjQ0VWel9sN2Fkc1E1N1Zqb1R1eFloRktYazd6YUVtRmp2bDI3RGNlV0htWnVydXJ5ZldINndza0xCMHhIUS03UHUxOW8zOHZQSElSWll0bHhoc2VuVlMyNWs?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "NBA 변동성 커지는 1월… 이현중 '대이동' 기회 잡아라",
      "source": "중앙일보",
      "published_at": "2026-12-29T16:02:55+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xaGljRzY2VUJUaHk4RXJVdTdHSE4wenFSRTk0VVZlV3NaWmRnZE9oZjIzY1dybEZ2NnhHX0VnLUVkZGNaX1lqS1JlNlFNel9CWjQzY0Vn?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "NBA 변동성 커지는 1월… 이현중 '대이동' 기회 잡아라",
+     "source": "미주중앙일보",
+     "published_at": "2026-12-29T16:02:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OWXl1WWhleDFjSEZ0MWpwemZIeUZ5ZTB4Uk9WSFJaa3VrTS1rNDNRemdhSUhsZWI3ODRWYkRrbFlnTTJmcFRubDkwQlZOMm5GeFJEeXgyckVEMFNURUNDQVVR?oc=5",
      "provider": "google_news"
     },
     {
@@ -300,31 +496,17 @@
      "published_at": "2026-12-29T15:30:51+09:00",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXd1h2SXk1TC1aQ0tyd1ZpNl9GSW95aUIyMFNQUUZsTktCTENpM3FXZ3Zra283SjhYeFJaSV8zM0hkemVQYkM0TTlSY1ZBYldGTU9valF2NGZqUW52ZERPa9IBeEFVX3lxTE45NU5IMVVIMkRTQV92akF2MDdtZ2NUUEQ5bEJQaUJqeDYzOEhiZXp4cVFWYmVnTjgybDdidFc4dlRzZ0pQTUY4M2xYanpjaGNzVHpDTktEekJKUUo0Y28wcWJFTmp2ZURpNFJXZUhucjg5SjQ0LTZZNA?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "고양 소노 이정현, 생애 첫 프로농구 올스타 투표 1위",
-     "source": "한스경제",
-     "published_at": "2026-12-29T15:12:24+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tUHJvalBpeU9IZjNwMnB2VG8wdHVaYmxud2lpOTlpODVSRnk4aGlCUkhpS1MwM0NHQWxYRUw2alc3V2xtX2FiTC1lNDBHT3BPWkJYMlA0akhzaUdoN0hzdTdDdXowVDNaQ2FrONIBb0FVX3lxTFA4czlOcXpveEJUd2lLSU80N1JCTDctZE9teS1yY0llWFllZHB6d1d2eEhsa2lCOHMxUVMxTkl4bDRfTVp5RnIyQzRfY0xoSU82c2NKWnFLMWZCcHplMGxKVlhFa1hfTnZ6dVoyWU1Qcw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "프로농구 오늘(29일) 경기 일정…정관장 VS LG",
-     "source": "톱스타뉴스",
-     "published_at": "2026-12-29T14:47:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YcXNqNVBpM19zWlJmWEcycnpJU3lMUXJRLXlUQTF1bWo4cHF3SnkzRGwweHdWOVRZY0xnME1SbjZYTDFidTc1dmJpamZ3Qm9TQnR3T2JoTnVybE11VnUtWEpTa05DRmNpdHdWR04tdklOUQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-29T15:20:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 6,
    "keyword": "두산 베어스",
-   "prev_rank": 3,
-   "rank_change": "▼1",
-   "traffic": "1000+",
-   "heat_score": 85,
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "2000+",
+   "heat_score": 83,
    "news_count": 74,
    "news_new_1h": 2,
    "news_provider": "Google News",
@@ -413,14 +595,14 @@
    "pub_at": "2026-12-29T15:10:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 7,
    "keyword": "가덕도신공항",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "prev_rank": null,
+   "rank_change": "NEW",
    "traffic": "500+",
-   "heat_score": 75,
+   "heat_score": 69,
    "news_count": 44,
-   "news_new_1h": 3,
+   "news_new_1h": 2,
    "news_provider": "Google News",
    "summary": "\"가덕도신공항, 설계부터 AI 입힌다…스마트공항 과제 24개 선정\" — 아이뉴스24 등 44건이 함께 보도됐어요.",
    "related_naver": [
@@ -439,15 +621,15 @@
      "from": "news"
     },
     {
-     "label": "2035년",
-     "from": "news"
-    },
-    {
      "label": "개발에",
      "from": "news"
     },
     {
-     "label": "개항",
+     "label": "스마트공항",
+     "from": "news"
+    },
+    {
+     "label": "2035년",
      "from": "news"
     },
     {
@@ -483,13 +665,6 @@
      "provider": "google_news"
     },
     {
-     "title": "가덕도신공항 2035년 개항 재확인… 시민단체 “국가관문 위계·제2활주로 빠져 유감”",
-     "source": "스포츠동아",
-     "published_at": "2026-12-29T15:59:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9icWhCUkNJTnJOWVVFTHV1UTFmS2ZhdkZGSHJ0bUM4c2xsT0NmVzZlUTkxQXN2Rm80Z3pGT0RMalJaNXk5SUhoanRmb1RTM281X2ZEQXVaUXVkSGNHeDJTaTc5TXczbDBOZFBKVVdfbmpMZw?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "공항 개발에 5년간 16.4조원 투입…인천공항 5활주로·3터미널 확장 검토",
      "source": "핀포인트뉴스",
      "published_at": "2026-12-29T15:18:54+09:00",
@@ -502,17 +677,24 @@
      "published_at": "2026-12-29T14:58:36+09:00",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03blZ0dFVJM2I2X2dhdVAyTEhVWHFHM1E1UWxiMVVFbFBiZVhQR3ZJQlRjSTZMM2F0aGFJR2w2MHlER0IxeldtODZyZWdad0txWEY2dnJTR0Vza1c2NUJjVVpaNnRicnVHR3hz?oc=5",
      "provider": "google_news"
+    },
+    {
+     "title": "[국토부] 국가 공항인프라 구축",
+     "source": "국토교통신문",
+     "published_at": "2026-12-29T14:57:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LMGpGTjN4YUxCMnUxUWRwdU5vRGhRaG5iR2pmbzR2US1JT2RJOXE2ZUtOZk1WMTd1TERXdEtZVjM5azBSQ2hOeVJDZC1WczFqR3pmdkhtQWN4ZXdJOFc5Yjd2OUE3dTg?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-29T15:00:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 8,
    "keyword": "엔화",
-   "prev_rank": 5,
-   "rank_change": "▼1",
+   "prev_rank": null,
+   "rank_change": "NEW",
    "traffic": "200+",
-   "heat_score": 71,
+   "heat_score": 65,
    "news_count": 71,
    "news_new_1h": 5,
    "news_provider": "Google News",
@@ -601,12 +783,12 @@
    "pub_at": "2026-12-29T15:00:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 9,
    "keyword": "임창정",
-   "prev_rank": 6,
-   "rank_change": "▼1",
+   "prev_rank": 1,
+   "rank_change": "▼8",
    "traffic": "500+",
-   "heat_score": 63,
+   "heat_score": 57,
    "news_count": 16,
    "news_new_1h": 2,
    "news_provider": "Google News",
@@ -695,12 +877,12 @@
    "pub_at": "2026-12-29T14:40:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 10,
    "keyword": "사랑이 온다",
-   "prev_rank": 7,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "▼8",
    "traffic": "1000+",
-   "heat_score": 70,
+   "heat_score": 64,
    "news_count": 42,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -787,194 +969,6 @@
     }
    ],
    "pub_at": "2026-12-29T14:30:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "노동조합",
-   "prev_rank": 8,
-   "rank_change": "▼1",
-   "traffic": "2000+",
-   "heat_score": 76,
-   "news_count": 100,
-   "news_new_1h": 12,
-   "news_provider": "Google News",
-   "summary": "\"산은 노조, 지방이전 반대 의원에 후원 '독려'\" — 매일일보 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "초등교사노동조합",
-    "현대중공업 노동조합",
-    "포스코노동조합",
-    "한국은행 노동조합",
-    "한국지엠 노동조합",
-    "노동조합법",
-    "현대삼호 노동조합",
-    "전국공무원노동조합"
-   ],
-   "related_topics": [
-    {
-     "label": "노조",
-     "from": "news"
-    },
-    {
-     "label": "이전",
-     "from": "news"
-    },
-    {
-     "label": "전달",
-     "from": "news"
-    },
-    {
-     "label": "부시장에",
-     "from": "news"
-    },
-    {
-     "label": "노동조합 및 노동관계조정법",
-     "from": "suggest"
-    },
-    {
-     "label": "노동조합법",
-     "from": "suggest"
-    },
-    {
-     "label": "노동조합 뜻",
-     "from": "suggest"
-    },
-    {
-     "label": "노동조합 영어로",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "산은 노조, 지방이전 반대 의원에 후원 '독려'",
-     "source": "매일일보",
-     "published_at": "2026-12-29T16:25:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBweThVMHplWnkwYWx2dTNleUxmQVk4VGotaG1ENmZSRjEtcjdnbXVpTlprWjk3clFpellPVTczRnRJb0RnQ0NTZTh0LUJNOGFaNWp6bmxESkxvcUVBQTNhR0hYOEI?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "보도자료 - 2027 위원장 신년사 발표",
-     "source": "보건의료노조",
-     "published_at": "2026-12-29T16:24:40+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TSnd3RlhuQ2d2SUhaX2ptSERtZnVaZU80M1lUY2gwLVh2d1pEZS1ZbGQ4cWpBN0JVWTI3U29PRURoQTlmLTdwWHZGcm8tYmhLblExdUM5Yw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "용인공무원노조, 일부 시의원 부적절 의정 관행 비판",
-     "source": "뉴시스",
-     "published_at": "2026-12-29T16:21:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0bXdKZWxsenNmNEVkTkhTekVnRnBEREdaMi12RzFjeUJ5NHZfUVBWUFNRYlZvTlppSFJEZm1FTmtUSEx2M0dIY1FkbWpDQm81aFZPYUdYeHV0Z0UwWV9hMdIBeEFVX3lxTE1oX2FUSjl5UzAxbkc2eVJzMmxwWVV6ZndrYnprdU55Z2IwWEhiVVBnV2lESW9CVzNzN2NTVWZjcWZ2NHZvVDFreVJ3eHB4OC1BOVkyQV9kUFdJWVNBQkJ5TnRDR1dkTkxPanktaldoV2tmd3VUWFpCbw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "김민석 후원 권유한 산은 노조…박성훈 “산은 이전 제외 배경 진상규명해야”",
-     "source": "부산일보",
-     "published_at": "2026-12-29T16:21:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sMi1iNTR5SVdzYTBEMzdORlRZbUttNUpuVlA0Tk1tVkpHXzNUMWJjSzJWS09WcWQzeTN4TklVdkpBQU9OaGV1dFExa2s4UHk5S0xqc1FITmRJYlliRzdjcUZTTzU1Z20xQV9XMGI5ZmVaWWF3ek80?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘무한 민원’ 갑질에…공무원노조 “AI 비서 전화 차단하라”",
-     "source": "경향신문",
-     "published_at": "2026-12-29T16:20:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yTFhySHZaaG9sc29FYXVEYUhQN1NFZlNuRTRlTXhkNHRoVGpmMTFnaFhLMDNMVW5KMGNBQ0x2LXBsWGYtQlNyc05jM05KaTJ3T0plYTMzcklRd9IBX0FVX3lxTFBFNktIcUxJX2ZUYmNGX1FTNmNaMUgwUjlkanFnRDhTZEw5X0MxWmU3M0xLd2pYcFJXZmllbVVOSFFUc2w5c0ZQUlBoUEJIVkJ5aTY4ZkJ1aG9CR21wTUdj?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-29T14:10:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "풍자",
-   "prev_rank": 9,
-   "rank_change": "▼1",
-   "traffic": "200+",
-   "heat_score": 47,
-   "news_count": 11,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"J.K. 롤링, 성소수자 풍자 계정에 댓글 논란\" — 재경일보 등 11건이 함께 보도됐어요.",
-   "related_naver": [
-    "풍자 다이어트",
-    "풍자 성전환",
-    "풍자 나무위키",
-    "풍자 뜻",
-    "풍자 남자였을때",
-    "풍자 또간집",
-    "풍자 디바이스",
-    "풍장"
-   ],
-   "related_topics": [
-    {
-     "label": "37kg",
-     "from": "news"
-    },
-    {
-     "label": "감량",
-     "from": "news"
-    },
-    {
-     "label": "몰라보게",
-     "from": "news"
-    },
-    {
-     "label": "다이어트",
-     "from": "news"
-    },
-    {
-     "label": "풍자 다이어트",
-     "from": "suggest"
-    },
-    {
-     "label": "풍자 뜻",
-     "from": "suggest"
-    },
-    {
-     "label": "풍자 남자 시절",
-     "from": "suggest"
-    },
-    {
-     "label": "풍자 몸무게",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "J.K. 롤링, 성소수자 풍자 계정에 댓글 논란",
-     "source": "재경일보",
-     "published_at": "2026-12-29T15:21:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvc3hWZW52aGpDMWpOVzNRS1NtcmhFcWNSYmxHQnJ4bXdabmNuTVNnLWh1ZHc5bTBEbGpYUmsxUUJFTUptYkpucEJSQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "’37kg 감량’ 풍자, 몰라보게 예뻐지더니→’다이어트 중단’…”마무리하고 싶어” [MHN:픽]",
-     "source": "mhnse.com",
-     "published_at": "2026-12-29T11:48:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vY3pPV0xHOVBIcS15US1oOWVHYVQyajBZVnZGUVNpRmNoNGdhZkZkUVRkSWZIUDRFVU1TNEtlYkk2TlJQb29jdVVvRkpvWjI5d25BdHg1OVREMmNabktjSGQ5SQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'37kg 감량' 풍자, 몰라보게 예뻐졌는데..다이어트 중단 선언 \"내년 관둘것\" [핫피플]",
-     "source": "Chosunbiz",
-     "published_at": "2026-12-29T06:10:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSHdMRVdyUnZzWUplb2VDZ0J2WnJvSFhwVWZuaHNibUZPcmZqZnNsQlZQdXBQcC1IaWVVRFIyMDQ0LU9oUDZRWktDMUdMc2JVdldhUDJRb3pDY01zQVpKcGZBbVVLcV80YVJVd3F5ZnFQU0lNRHFSTXVSUWNfYzNySHAwZllrWDVWZ1FfdkNOUUFTMUHSAacBQVVfeXFMT0VtZ0xta2V1ZVl6ZzRUT200T3BHQW9weWV5RFdHYXo3Y0NRMFB0dWZrQWQ5dG1idmJUQWlnT3Q1VzlEbEZIMmVXVGMxLVFsb0VTZ1Y1d01HNEpkcC1ZSTNMa1JibVl2ajNpV2dfTHJ1WXQySGNxSWI3NnlNODhBcE1TUU5lRGtfb08xa3ZVbXF1UjhqZEQ4NXl3UDlTNW4yZmh4ZzRuR3c?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "\"나 빼고 다 속고 있다\" 풍자, 한라산 등반 중 혼자 거짓말 알아채",
-     "source": "OSEN",
-     "published_at": "2026-12-28T21:55:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96YW9CT3dNNDV2YlZLak9wZFRQSlJTYjlqR1U2V09vcWdyZGVhSnkyV3o3N3p6RmxScU82eHJSYXA3LVhTMkVQT2MwTjJiMlFpTHJSOQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이재명은 왕이 아니다 '독재학교 입학식' 풍자에 야유 터졌다",
-     "source": "펜앤마이크",
-     "published_at": "2026-12-28T19:41:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mZWVPTTBLOFNVWk9OOC14Xy02b2VoUWVjS1RfWWtMM2k1WjJ2eGJsX1U4NlFYMFpmN1RSMlFwNDRyUUN6c3dZTWFRRTMwT1hRaWJBMjVWdGV4ZEIyOWVMVlE5RlM1djcyb2Nr0gFvQVVfeXFMUENQbWNwUFY3c2JQNWI2bWxESk5vTmJDVDJScEl3NVktdDF5Q0QtejFiQnpubmVhUTF5R29wNy1rQ181dllUX2dZbmZFcUgzN2lPeFBpdEdWdTR0Z3Q4UUVGVVNQM2RjZjR1WUdGajFV?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-29T13:50:00+09:00"
   }
  ],
  "daily": [
@@ -983,32 +977,32 @@
    "keyword": "삼성",
    "heat_score": 100,
    "peak_heat": 94,
-   "appearances": 12,
+   "appearances": 13,
    "best_rank": 3,
-   "total_heat": 1077.0,
+   "total_heat": 1171.0,
    "news_count": 100,
    "traffic": "5000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-29T04:40:24+09:00",
+   "first_seen": "2026-12-29T04:25:35+09:00",
    "last_seen": "2026-12-29T07:10:23+09:00",
    "in_realtime": false
   },
   {
    "rank": 2,
    "keyword": "전라남도",
-   "heat_score": 91,
+   "heat_score": 90,
    "peak_heat": 78,
-   "appearances": 14,
+   "appearances": 15,
    "best_rank": 1,
-   "total_heat": 976.0,
+   "total_heat": 1054.0,
    "news_count": 37,
    "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-29T04:40:24+09:00",
+   "first_seen": "2026-12-29T04:25:35+09:00",
    "last_seen": "2026-12-29T07:40:22+09:00",
    "in_realtime": false
   },
@@ -1017,15 +1011,15 @@
    "keyword": "옥주현",
    "heat_score": 85,
    "peak_heat": 82,
-   "appearances": 12,
+   "appearances": 13,
    "best_rank": 4,
-   "total_heat": 917.0,
+   "total_heat": 999.0,
    "news_count": 26,
    "traffic": "2000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-29T04:40:24+09:00",
+   "first_seen": "2026-12-29T04:25:35+09:00",
    "last_seen": "2026-12-29T07:10:23+09:00",
    "in_realtime": false
   },
@@ -1034,39 +1028,56 @@
    "keyword": "롯데그룹",
    "heat_score": 76,
    "peak_heat": 72,
-   "appearances": 12,
+   "appearances": 13,
    "best_rank": 2,
-   "total_heat": 815.0,
+   "total_heat": 887.0,
    "news_count": 27,
    "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-29T04:40:24+09:00",
+   "first_seen": "2026-12-29T04:25:35+09:00",
    "last_seen": "2026-12-29T07:10:23+09:00",
    "in_realtime": false
   },
   {
    "rank": 5,
    "keyword": "카카오",
-   "heat_score": 66,
+   "heat_score": 67,
    "peak_heat": 73,
-   "appearances": 10,
+   "appearances": 11,
    "best_rank": 6,
-   "total_heat": 706.0,
+   "total_heat": 779.0,
    "news_count": 95,
    "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-29T04:40:24+09:00",
+   "first_seen": "2026-12-29T04:25:35+09:00",
    "last_seen": "2026-12-29T06:40:25+09:00",
    "in_realtime": false
   },
   {
    "rank": 6,
-   "keyword": "서울시교육청",
+   "keyword": "달 착륙",
    "heat_score": 64,
+   "peak_heat": 67,
+   "appearances": 12,
+   "best_rank": 5,
+   "total_heat": 752.0,
+   "news_count": 10,
+   "traffic": "500+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-29T04:25:35+09:00",
+   "last_seen": "2026-12-29T07:10:23+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 7,
+   "keyword": "서울시교육청",
+   "heat_score": 59,
    "peak_heat": 88,
    "appearances": 9,
    "best_rank": 1,
@@ -1081,26 +1092,9 @@
    "in_realtime": false
   },
   {
-   "rank": 7,
-   "keyword": "달 착륙",
-   "heat_score": 64,
-   "peak_heat": 67,
-   "appearances": 11,
-   "best_rank": 5,
-   "total_heat": 686.0,
-   "news_count": 10,
-   "traffic": "500+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-29T04:40:24+09:00",
-   "last_seen": "2026-12-29T07:10:23+09:00",
-   "in_realtime": false
-  },
-  {
    "rank": 8,
    "keyword": "셀트리온",
-   "heat_score": 58,
+   "heat_score": 54,
    "peak_heat": 88,
    "appearances": 8,
    "best_rank": 2,
@@ -1116,31 +1110,31 @@
   },
   {
    "rank": 9,
+   "keyword": "에이티즈",
+   "heat_score": 52,
+   "peak_heat": 63,
+   "appearances": 10,
+   "best_rank": 8,
+   "total_heat": 610.0,
+   "news_count": 98,
+   "traffic": "100+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-29T04:25:35+09:00",
+   "last_seen": "2026-12-29T06:25:22+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 10,
    "keyword": "추미애",
-   "heat_score": 56,
+   "heat_score": 52,
    "peak_heat": 79,
    "appearances": 8,
    "best_rank": 2,
    "total_heat": 607.0,
    "news_count": 68,
    "traffic": "100+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-29T10:55:37+09:00",
-   "last_seen": "2026-12-29T12:25:23+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 10,
-   "keyword": "방학",
-   "heat_score": 54,
-   "peak_heat": 79,
-   "appearances": 8,
-   "best_rank": 4,
-   "total_heat": 580.0,
-   "news_count": 100,
-   "traffic": "500+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
