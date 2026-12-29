@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-30",
- "updated_at": "2026-12-30T08:25:24+09:00",
- "updated_at_unix": 1798586724,
+ "updated_at": "2026-12-30T08:40:23+09:00",
+ "updated_at_unix": 1798587623,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 8,
+   "ok": 9,
    "total": 10
   },
   "google_suggest": {
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 522,
+   "total": 526,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,18 +33,293 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-30T08:25:24+09:00"
+  "fetched_at": "2026-12-30T08:40:23+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "출연료",
+   "keyword": "간호사",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "1000+",
-   "heat_score": 96,
+   "traffic": "200+",
+   "heat_score": 87,
+   "news_count": 86,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"은평성모병원, 사망 간호사 직장 내 괴롭힘 인정…관리자는 알고도 즉각 조치 안…\" — 메디컬투데이 등 86건이 함께 보도됐어요.",
+   "related_naver": [
+    "간호사 국가고시",
+    "간호사 보수교육",
+    "아날로그 간호사 ~디지털이 대체 뭐야!?~",
+    "간호사 연봉",
+    "간호사 채용",
+    "간호사 면허신고",
+    "간호사 태움",
+    "간호사 신발"
+   ],
+   "related_topics": [
+    {
+     "label": "진료지원전담간호사",
+     "from": "news"
+    },
+    {
+     "label": "교육",
+     "from": "news"
+    },
+    {
+     "label": "숙련간호사",
+     "from": "news"
+    },
+    {
+     "label": "의사",
+     "from": "news"
+    },
+    {
+     "label": "간호사 보수교육",
+     "from": "suggest"
+    },
+    {
+     "label": "간호사 태움",
+     "from": "suggest"
+    },
+    {
+     "label": "간호사 면허신고",
+     "from": "suggest"
+    },
+    {
+     "label": "간호사 보수교육 에듀센터",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "은평성모병원, 사망 간호사 직장 내 괴롭힘 인정…관리자는 알고도 즉각 조치 안 해",
+     "source": "메디컬투데이",
+     "published_at": "2026-12-30T08:02:12+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92Q3prZWpFMzBJcnoyeTBqdUdRUEFxRzM4SVktNWo2MGRTWDZmOEFralZHX1BXaUdZV3RETFVrXzdKelZYa2hIT1RqeG5kWHA1dndPNnppdnBjeWFPeEc3RzlzNjl3NUgwVmVVSg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "간무협 “방문간호 가산 차별”…간호조무사 1,500원 동결 반발",
+     "source": "후생신보",
+     "published_at": "2026-12-30T07:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE50Q0tXOXZjak5WTTgwRDl2b0dSdy16UmFUZE83cGJkVkpFMV9UbUdma1QzV3ZPNTBKdms0em1udV9IUzBs?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "의사·간호사·약사 등 의료인력 업무 범위 재검토… 6개 전문분과 운영",
+     "source": "고령자주택신문",
+     "published_at": "2026-12-30T00:09:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpd1ZoaE1uWTB3M2JjblJFRlZpZDVXZFQ0TGR3ZEhmT1luMHdSRUYtbXZVZXpJVWNRQWIyZ1FEdHMyMnNIVHhsRlhQell6R0VqN2tBbkxpWVNUZmp0WFdxV1pubm5rU25WNHNmOXBiZnJDQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "간호사에게 진료지원 일부터 맡기고 교육 기준은 넉 달 뒤, 119 간호사는 3년째 업무범위 공백",
+     "source": "서울일보",
+     "published_at": "2026-12-29T20:31:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3OC1ZNy1wbkxYbTFrY0JjRUcySC1CMXJDb0FLZG5vME9JeVVROFV6YnBPMjZRVXFWaDBia0dzNTVnTktibTd4UnBvdzhpaWxJOXJZTENieV84aEpkbEZoUWItNmNnMUZld1Jr0gFvQVVfeXFMTlN0Sm9XcHdKUVRUUG1ST0dXdmF2VWZRazRBV0Z4MTUySVhhaXRBM01ndUMxRDBCMEFlemMwaERDM2pUaU9UWlpkeXRhbVE2RFdkTDhlNTBSSi1leElfU0ZtclNhYm5veHJkM2RWOE9N?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“같은 제복 입고 다른 업무?”…간호사 119구급대원 업무범위 개선 요구",
+     "source": "간호사신문",
+     "published_at": "2026-12-29T19:00:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLZ2pTWkJieTVqQjU1LUpYZWJjeFAyVHBfb0RIV2kzOVJrV0JVSVk4aWxxR2REWG5JM19yMF9OX1NQWmhyTnZkUDJ6NDZmdXpkLXdTQ0JGRDBvWDZlUi1wMmxVMkZhZHpfcUtpQkt3?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T07:30:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "skhy",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 67,
+   "news_count": 5,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"코스피 약 2% 급등, 닛케이 225 60,000선 탈환; SK하이닉스 및 키…\" — TradingKey 등 5건이 함께 보도됐어요.",
+   "related_naver": [
+    "skhy주가",
+    "skhyv",
+    "sk hy five",
+    "sk hynix",
+    "welcome.skhynix.com",
+    "ssm.skhynix.com",
+    "bpshe.skhynix.com",
+    "sk hynix 주가"
+   ],
+   "related_topics": [
+    {
+     "label": "SK하이닉스",
+     "from": "news"
+    },
+    {
+     "label": "000선",
+     "from": "news"
+    },
+    {
+     "label": "코스피",
+     "from": "news"
+    },
+    {
+     "label": "닛케이",
+     "from": "news"
+    },
+    {
+     "label": "skhy 주가",
+     "from": "suggest"
+    },
+    {
+     "label": "skhy stock",
+     "from": "suggest"
+    },
+    {
+     "label": "skhynix",
+     "from": "suggest"
+    },
+    {
+     "label": "skhy adr 주가",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "코스피 약 2% 급등, 닛케이 225 60,000선 탈환; SK하이닉스 및 키오시아 약 2% 상승",
+     "source": "TradingKey",
+     "published_at": "2026-12-29T06:50:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdkVJQWZYVXBRNVVjc3pteG5abkp5YkdWbGE0U3BYY2pKenVkTXJFNWFOZ0lvenc2Z2VvVkUzdlZsWnRVb2hqbWlmSlRiYmg1MXlLanJkdG9OUVYybGNZSERwYTVOR1hET1BkRzRHa2tKMW1iaWFGVGlhSncyUmoxNW8wbEdWY0pMb1RRZzJZM2UxTVFnM1pVa2ZNeFl6ZERhSkdLWDBnSjRQQUFqUlNzNWp1T0hJMXJlRk1HbTFFeW9hZm91cmk3bHU5Y3kxRlBTQ0h2Mm1OVFp5MGNvd2Z6TXc3Zw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[美특징주]SK하이닉스, HBM4E 개발 완료·양산 돌입…개장 전 주가는↓",
+     "source": "이데일리",
+     "published_at": "2026-12-28T20:30:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWjduQlYyMUZ4blQ0bUtGVndPREhLWExJaEw0THVnS0RKT2FiSWpQN2MwTzI0eFdTYzZCOTZxR3h3akpUaVV6c0VDckxjV1NvdHcxY2NXcHZnbFJtUXljSjc0Wk5ELVMzVW1HTmpJRFRmNjQ5bGVxWjFYdjYtTXBBYQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "SK하이닉스와 키옥시아가 3% 넘게 급락하면서 코스피 2% 이상 하락, 닛케이 225 60,000선 하회",
+     "source": "TradingKey",
+     "published_at": "2026-12-27T22:52:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONzVERHdQdG02Q2MzMTl1VFVEUVdMMzZSVkwxUGlsR1RwNlFsbGRoSDl3dm9yZUxQT19TRzVNenNnNHNoWFVXZnQ4eGlJTzN6bUxyVlhDR2M4c2NRY0JGWWRWcVB3MmxhMHI3RThXc1g4enpKVFdCaDBIdDlTUFVzb0dyT0lTbXRpRkc2U0xlTDlHdXdvZTlTd0s3dnZVUjhndUl2QUNfS1ZWdWhMbnZFVjN2STBFbV9KcERBZFNfMDNNZWpGOHZoTVAzdFN3REkyS2xER01vc0xGY09XbF8wajR1N29vN0lvU2xJY1h3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[美특징주]SK하이닉스, AI 펀드 100억달러 투자 계획에 약보합",
+     "source": "이데일리",
+     "published_at": "2026-12-25T00:00:35+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdXNPeHhQWHVwQmtOSzhsREtoYkhvRmFybUV3dm9yelZMOFRHRFppSzI2TGFRNlFCUDNrQ005bFpkN3p4UU1DeTBsTnNqWXA1dUloLThId2swN2x0UXVwbk1teTRpSUJpWFdDZS1EUHpKWU4tSUlhYTN5ZnljaG1CcA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "SK하이닉스 미국 상장(SKHY) 주가 전망 2026: 목표주가 $253.07, 본주 대비 프리미엄의 의미",
+     "source": "Mitrade",
+     "published_at": "2026-12-23T17:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdGc4VW4yZXRWWllhSVhHcmtIdTBhdk9wNXNVa1pXcFkwZjVPZ2pHNFdQTkRPTmUwZjg4bUtzU2RJc05INUgzaW10TEJ2d3VObDY4eVpOdXQyT2laZk5STjdBb05KVFkwNTUwdTZBQnlYRXJOWm5qa0NDUW5TRVB3SUhZQkxwQlMyMGRTMGhqQQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T07:30:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "배준호",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 75,
+   "news_count": 35,
+   "news_new_1h": 7,
+   "news_provider": "Google News",
+   "summary": "\"드디어 터진 배준호 시즌 ‘첫 골’…스토크시티도 브리스틀 3-0 제압\" — 스포츠서울 등 35건이 함께 보도됐어요.",
+   "related_naver": [
+    "배준환"
+   ],
+   "related_topics": [
+    {
+     "label": "엄지성",
+     "from": "news"
+    },
+    {
+     "label": "박싱데이",
+     "from": "news"
+    },
+    {
+     "label": "백승호",
+     "from": "news"
+    },
+    {
+     "label": "출격",
+     "from": "news"
+    },
+    {
+     "label": "배준호 통계",
+     "from": "suggest"
+    },
+    {
+     "label": "배준호 나이",
+     "from": "suggest"
+    },
+    {
+     "label": "배준호 이적",
+     "from": "suggest"
+    },
+    {
+     "label": "배준호 아시안게임",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "드디어 터진 배준호 시즌 ‘첫 골’…스토크시티도 브리스틀 3-0 제압",
+     "source": "스포츠서울",
+     "published_at": "2026-12-30T08:35:37+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5nVGlzaUROZEFpd3BBejdHZWRGNnM0TUhGZVpoeFc5TzBDeXhSXzY3ejRtdGs1VlA0YlEwd2JxUl9OaHNza0dEblhWbWowODFlRDlDbmtZOFE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "해 넘기지 않았다… 배준호, 기다리던 마수걸이포가 결승골로",
+     "source": "스포츠월드",
+     "published_at": "2026-12-30T08:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DVEY2SW9SSHV6ZGYzcHVmcjRxR08yR011YnpFaXFreE41Zm1KVXF1TzRlMGprN09BWnpEb1FEODRtWHZydVVyXzMyT08ydVl3Um52YmZMOThIZkc1bk1fLTlB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "엄지성 1골 1도움 폭발…챔피언십 4경기 연속 공격포인트",
+     "source": "톱스타뉴스",
+     "published_at": "2026-12-30T08:29:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwTjR0dlRIaVM4d182Rm5lSEcwMHgwUVRvUm9DRFFXOHVjbGw0ZXdlTWlmSzBxQXlaZ2NuTmhWREEwU21vemV2ZEFHWWxEb1ZfU29nVGpCOHFRYURjSkJrejIwSjFmR1VUa01qQTBEZWdPUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "배준호, 올해 마지막 경기서 시즌 첫 골...스토크는 브리스톨 꺾고 2위 도약",
+     "source": "뉴스핌",
+     "published_at": "2026-12-30T08:22:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80MzJCTElJY1RDYXRkMlpLNy1vSmdSVnRabnp2N2E1Y284ZUhMV19hdVBjYW5jeWVncTJOYTc4OEpqTWNxMzlrd0xoYnBMU2FobWlCZVQ3NmRfMWht?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "엄지성, '1골 1도움'으로 4경기 연속 공격포인트…배준호는 첫골",
+     "source": "연합뉴스",
+     "published_at": "2026-12-30T08:18:09+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzZ3RnZWt4YWhVZjBOM0tyRWtoNTEzUDMtNnZodTRwT3IxdTNIS3p5MGxfYU9TbmR3NTlJZVJjNUI0RGJoTEUzSzhUaXNUWUhWQzQydXpfM2NKUm_SAWBBVV95cUxOMFdOaVI4UndkdFZ0UVltbVhma0V6bi11bXJxSjc5cFBZQzE0UWJFazlLYU5hQWhrMEdvMGtIRTJKRk1CNEkwdFhycGlLZFhKTHlINWJ2RlYyLV81UUpyYjc?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T07:30:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "출연료",
+   "prev_rank": 1,
+   "rank_change": "▼3",
+   "traffic": "2000+",
+   "heat_score": 91,
    "news_count": 94,
-   "news_new_1h": 2,
+   "news_new_1h": 1,
    "news_provider": "Google News",
    "summary": "\"\"하룻밤 출연료에 수십년 쌓은 명성 걸 건가\"…아웅산 수치 아들, 가수 비에…\" — 아시아경제 등 94건이 함께 보도됐어요.",
    "related_naver": [
@@ -71,7 +346,7 @@
      "from": "news"
     },
     {
-     "label": "나혼산",
+     "label": "화사",
      "from": "news"
     },
     {
@@ -131,14 +406,108 @@
    "pub_at": "2026-12-30T07:20:00+09:00"
   },
   {
-   "rank": 2,
-   "keyword": "필라델피아 반도체 지수",
+   "rank": 5,
+   "keyword": "sbs 연예대상",
    "prev_rank": null,
    "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 71,
+   "news_count": 84,
+   "news_new_1h": 2,
+   "news_provider": "Google News",
+   "summary": "\"유재석이냐 이서진이냐…시즌제 살린 2人, 오늘(30일) 'SBS 연예대상' 격돌\" — 조이뉴스24 등 84건이 함께 보도됐어요.",
+   "related_naver": [
+    "2026 sbs 연예대상 후보",
+    "2026 sbs 연예대상",
+    "sbs 연예대상 후보",
+    "2025 sbs 연예대상",
+    "sbs 연예대상 방청",
+    "sbs 연예대상 대상",
+    "sbs 연예대상 리센느",
+    "2024 sbs 연예대상"
+   ],
+   "related_topics": [
+    {
+     "label": "이서진",
+     "from": "news"
+    },
+    {
+     "label": "유재석",
+     "from": "news"
+    },
+    {
+     "label": "후보",
+     "from": "news"
+    },
+    {
+     "label": "전현무",
+     "from": "news"
+    },
+    {
+     "label": "sbs 연예대상 2026",
+     "from": "suggest"
+    },
+    {
+     "label": "sbs 연예대상 후보",
+     "from": "suggest"
+    },
+    {
+     "label": "sbs 연예대상 대상",
+     "from": "suggest"
+    },
+    {
+     "label": "sbs 연예대상 리센느",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "유재석이냐 이서진이냐…시즌제 살린 2人, 오늘(30일) 'SBS 연예대상' 격돌",
+     "source": "조이뉴스24",
+     "published_at": "2026-12-30T08:24:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iX2g2bkFVT3JIRkFaTGJacFdYaFpVdjFuYjdPaFhvdnhZREE0bkxXaWdJQWxUNlJXTExkVTlXZ2hqMno2aHRhYXdsZHdPZDA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"욕 나올 뻔\" 이서진, 불참 선언 뒤집었다…오늘(30일) SBS 연예대상 참석",
+     "source": "스포츠조선",
+     "published_at": "2026-12-30T07:42:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYWdJMXJWWWFJQUpSZ3B4Rmtad0JWZHFlS2N3YURpN2c2ZWpGZVlBeTJ3ekw3dG84ZExDQ1R1dWVEaFNCWTl1SXI3ZmRHMFFqTlFXYzV1NHlEQkd5WXNsVV9LRnRPRFQ2Y1ptTU5pSGtjSDZCMVZVOWh2U2EydFhMR0RmSjg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이상민, '이혜영과 빚 공방' 털어낸 후…오늘(30일) 첫 공식석상, 'SBS 연예대상' 참석 [엑's 이슈]",
+     "source": "엑스포츠뉴스",
+     "published_at": "2026-12-30T07:29:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1NTlrRmNraHNIVFQ0clhBQzhzZU01ci1yVG1IQms4ZmpfcEMtVnVkLUFSN2tpV3dHTGF2S3NTcTJQeWtpMUZ4NUhnSzZjYW9DVnM0cw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[단독] 이서진, 오늘(30일) 'SBS 연예대상' 생방송 출격..\"불참, 농담이었다\" [종합]",
+     "source": "미주중앙일보",
+     "published_at": "2026-12-30T07:23:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZckNjZGpUeGVRaWtLSTZYTDN4VE9zczdZQWt4Y1JaZVVBYWx4bEVZQlRVYVNaRk5CRzVBOTdVaTVWS2Q0YWRuSWdpS2RMbHR5QVo5RHZpOWtqUmcyRWdvczRR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[단독] 이서진, 오늘(30일) 'SBS 연예대상' 생방송 출격..\"불참, 농담이었다\" [종합]",
+     "source": "OSEN",
+     "published_at": "2026-12-30T07:23:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fREJZN0RBQnVlY0V3VkhsSENPZ19BbHVFMWhEb1ZiclNwXzFxWHVxeVJ0QjM3WlVwQm1KajVJREUyYTJDSlpYMHYzZUx5WU9zM1JtSw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T07:20:00+09:00"
+  },
+  {
+   "rank": 6,
+   "keyword": "필라델피아 반도체 지수",
+   "prev_rank": 2,
+   "rank_change": "▼4",
    "traffic": "500+",
-   "heat_score": 85,
+   "heat_score": 73,
    "news_count": 50,
-   "news_new_1h": 5,
+   "news_new_1h": 4,
    "news_provider": "Google News",
    "summary": "\"머스크·올트먼 등 AI CEO, 2/9 하원 청문회…반도체지수 1.9%↓ (1…\" — 네이버 프리미엄콘텐츠 등 50건이 함께 보도됐어요.",
    "related_naver": [
@@ -225,12 +594,12 @@
    "pub_at": "2026-12-30T07:20:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 7,
    "keyword": "원혜영",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "▼4",
    "traffic": "1000+",
-   "heat_score": 77,
+   "heat_score": 65,
    "news_count": 11,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -310,16 +679,16 @@
    "pub_at": "2026-12-30T07:10:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 8,
    "keyword": "농협",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 4,
+   "rank_change": "▼4",
    "traffic": "1000+",
-   "heat_score": 87,
+   "heat_score": 75,
    "news_count": 100,
-   "news_new_1h": 5,
+   "news_new_1h": 8,
    "news_provider": "Google News",
-   "summary": "\"은행들 이익 늘자 성과급도 껑충…신한 최대 520% 전망·NH농협 500만원…\" — Chosunbiz 등 100건이 함께 보도됐어요.",
+   "summary": "\"NH농협 홍성군지부, 장학금 1천만 원 기탁\" — 충남내포뉴스 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "농협은행",
     "농협 고객센터",
@@ -344,7 +713,7 @@
      "from": "news"
     },
     {
-     "label": "강호동",
+     "label": "지원",
      "from": "news"
     },
     {
@@ -366,6 +735,27 @@
    ],
    "articles": [
     {
+     "title": "NH농협 홍성군지부, 장학금 1천만 원 기탁",
+     "source": "충남내포뉴스",
+     "published_at": "2026-12-30T08:36:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NNjJKSUhYcU8yLUFFa1NrSEpzSTZkSDhxU0FMWUpSNjVFaEFmS19QeThZU242M3VTbkt2UU56ekI0c2tGcmRJcVMwR256YTBTenpySlctYVdCREhyMWRLLXYwMHROb2xNd2UxVVl3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "NH농협손해보험 차기 대표에 김철회 부사장 내정",
+     "source": "아주경제",
+     "published_at": "2026-12-30T08:34:47+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYWTBUcW9qRVN1eTg1ODlCMEJDS19JcHcteXpFVkVXeWdSUG1xMWdSWnVzSGlwN3pRUWx5ZVVfSFpyaUZLVHpDb3JuVnB0dGpfWkkwb2xXaTZjQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[단독] 농협중앙회 예치금 추가이자 금일 중 지급 전망",
+     "source": "팜인사이트",
+     "published_at": "2026-12-30T08:24:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03OXdLeWNTUGhXVFhyU3dhSkpBckNJcVQwNEZkZ0ZaRkI5bGRxNzVGN1FLWmVmbkRuX0RsT2pDUFA3MWczcU8tSTlHY1JOUV9zR0pia0Nqa2lMN0ZqVHV5a0VNWjhlLTdHTkVsb3NR?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "은행들 이익 늘자 성과급도 껑충…신한 최대 520% 전망·NH농협 500만원 추가",
      "source": "Chosunbiz",
      "published_at": "2026-12-30T08:15:00+09:00",
@@ -378,38 +768,17 @@
      "published_at": "2026-12-30T08:11:30+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JRWV3cUVkY2FicEdlQ2tzRExRZXo1Z2FwWEhRRlJlRmdSNnFTRUYzWGZMNElidFp3UUQzVWcwVi1QQUJhbXM1a2pVQWpYczN6TWUtZGlobGU2dUNLa1hzTXN3bEQyZkU?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "NH농협 부천시지부, 지역사회 발전 위해 성금 4,800만 원 기탁",
-     "source": "부천포커스",
-     "published_at": "2026-12-30T07:56:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RdlFOZ0tKbHAwLW1mbGsxVkMtd09sQXJYZG5udS1VR00tS1c3dk1KVzBKTEZKNlpoVm9jQVhiX01JWkZNdHZQVG1RVDlaUVFvSHI1cGF6TExiM1JqZk42OEk2Nnd3T2d3MXc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "NH농협캐피탈, 양재영 신임 대표이사 선임",
-     "source": "신아일보",
-     "published_at": "2026-12-30T07:55:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14YkJwWHd4U1VLZkR6WmxTUkdXbGVVcmFZU0RuOXBhZDRLRS1NdnljdDRsYVA1QzE1ZFp3Y1ZabTBkdGpSNEpjcUNnOFBOZFN3cWNsZzUtaUdlcjR1dDNKTk5TdUFlWkt1RGJtTDR1MmY?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘돈 되는 길’ 대신 ‘농민이 살길’ 걸어온 54년, 태안농협이 써 내려간 희망의 기록",
-     "source": "태안미래",
-     "published_at": "2026-12-30T07:49:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SQWJHS05McnFGQ2YybHMya0dQZVRNWnFmMlA5VjVBV3d0MUNmUUM4OVNjOVZqTTVodTRpTlJIYkhRNVdOSFFacXBxc2FnSkx5OV83d1dhTXRBUFE0aDNSSzk4YWdtU21hbUE?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T07:10:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 9,
    "keyword": "두산에너빌리티",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 5,
+   "rank_change": "▼4",
    "traffic": "500+",
-   "heat_score": 75,
+   "heat_score": 63,
    "news_count": 39,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -498,12 +867,12 @@
    "pub_at": "2026-12-30T07:10:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 10,
    "keyword": "mu",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 6,
+   "rank_change": "▼4",
    "traffic": "200+",
-   "heat_score": 63,
+   "heat_score": 51,
    "news_count": 22,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -590,368 +959,6 @@
     }
    ],
    "pub_at": "2026-12-30T07:10:00+09:00"
-  },
-  {
-   "rank": 7,
-   "keyword": "보안뉴스",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "100+",
-   "heat_score": 65,
-   "news_count": 80,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"네오위즈 피망, 클라우드 접근 키 악용으로 개인정보 유출\" — 보안뉴스 등 80건이 함께 보도됐어요.",
-   "related_naver": [
-    "보안뉴스 채용",
-    "보안뉴스 매출",
-    "보안뉴스 나무위키",
-    "보안뉴스 본사",
-    "보안뉴스 근무 시간",
-    "보안뉴스 본사 위치",
-    "보안뉴스 직원수",
-    "보안 뉴스 볼 수 있는 곳"
-   ],
-   "related_topics": [
-    {
-     "label": "유출",
-     "from": "news"
-    },
-    {
-     "label": "개인정보",
-     "from": "news"
-    },
-    {
-     "label": "AI",
-     "from": "news"
-    },
-    {
-     "label": "해킹",
-     "from": "news"
-    },
-    {
-     "label": "보안뉴스 rss",
-     "from": "suggest"
-    },
-    {
-     "label": "보안뉴스레터",
-     "from": "suggest"
-    },
-    {
-     "label": "보안뉴스 사이트",
-     "from": "suggest"
-    },
-    {
-     "label": "보안뉴스 php",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "네오위즈 피망, 클라우드 접근 키 악용으로 개인정보 유출",
-     "source": "보안뉴스",
-     "published_at": "2026-12-29T18:04:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PUWFqYWxNbFJEVVNjWWJnTEVHbVRiOG9LQ2xrQ2F0ZUFpUTkxcG4zdFlIeVFSX1pjZERveXduTlpwWDlXR1hiaHZfWFFrVjlkU3FuZjJEOHlWemhGRGhOY3hHV1JNLTRoNEpj?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이와이엘, 양자 기술 기반 보안 반도체 IP 사업 나서",
-     "source": "보안뉴스",
-     "published_at": "2026-12-29T17:52:12+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5iUkhoaDlGY1dLRGRGV1UzVmdMb1pUNDBzRkZTUUVielpiNE03bnhMOXFvREs2eVRiQk83UjZ1eGI4ZVEyU2R0UWZ6dFl5M0pCUjJwNWtTZDMwdXozb3BuTm1TR0hiRmhZLWhj?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "벨기에 프랑스어권 정부 ‘중대 사고’ 발표... 전산 서비스 차질",
-     "source": "보안뉴스",
-     "published_at": "2026-12-29T17:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jdlM2S2lNUHlTSlNBUVBVbVo0MlpPczIwX3p2LTFXT0Q3X240UUtGNDdUQ2NlY0dPeGNxajg4WDVxVDUwcDdJdFJvckkxNnFwM0F4T1NPMUhOMFpFX1hScEdvTzE5cUNBU09v?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "공공부문 개인정보 보호 전담인력 2배 늘렸다... 402명 확충",
-     "source": "보안뉴스",
-     "published_at": "2026-12-29T17:29:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsU25sUl9nS1RwUzJGV2FocGhMdXpLOWx2RGZoQzVyZnpscnN1Rm5ibHZOam82cXZ1TlJvbjBHVzJwYWtWZUpTMXBUT2V6TU1TYWdwMUFJV2t4cmRmVWZhc1oyQkNKbkN4UWVV?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘엽떡’ 웹 서버 파일 업로드 공격 당했다... 개인정보 유출 가능성",
-     "source": "보안뉴스",
-     "published_at": "2026-12-29T17:26:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Uc196ZEotVW9jNmRKak96N1hmZ1oyUnhmX1lrNnRNQU03eVRURVlYWS0tRnBvVndqelVaVzZ4MzlURXRsbm9SRmV2ZjNvaktzVDVid3BBS3RtMkZTM2JIMUJBdlZrQUJ1MDFN?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T07:10:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "운세",
-   "prev_rank": 1,
-   "rank_change": "▼7",
-   "traffic": "2000+",
-   "heat_score": 78,
-   "news_count": 92,
-   "news_new_1h": 3,
-   "news_provider": "Google News",
-   "summary": "\"[오늘의 운세] 2026년 12월30일 수요일\" — 농민신문 등 92건이 함께 보도됐어요.",
-   "related_naver": [
-    "오늘띠별운세",
-    "닭띠오늘의운세",
-    "양띠오늘의운세"
-   ],
-   "related_topics": [
-    {
-     "label": "오늘의",
-     "from": "news"
-    },
-    {
-     "label": "12월",
-     "from": "news"
-    },
-    {
-     "label": "30일",
-     "from": "news"
-    },
-    {
-     "label": "2026년",
-     "from": "news"
-    },
-    {
-     "label": "운세의신",
-     "from": "suggest"
-    },
-    {
-     "label": "운세보기",
-     "from": "suggest"
-    },
-    {
-     "label": "운세박람회",
-     "from": "suggest"
-    },
-    {
-     "label": "운세위키",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "[오늘의 운세] 2026년 12월30일 수요일",
-     "source": "농민신문",
-     "published_at": "2026-12-30T08:02:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LMmlweWZsSmdIRDNFUU1McUJ5Y2xGQldaTURIZFpvLUk0anpoQnp0SEVXR1YwbGdwVVI0RC1ESDNxSWlkaVJWNXhhVEQxdDlUQ2RlU2F2QnI3Zw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[오늘의 띠별 운세] 2026년 12월 30일 수요일",
-     "source": "더쎈뉴스",
-     "published_at": "2026-12-30T08:02:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NRkxBWU52eWlMLS1tZFdqUFhKWTA5T2FRTGdmOGlka05xVFlqR25nWHRweHBYa1FwMlFjZXdCTktlZUpzQ3pLYWVld0lMMkg0cGVOOFpkNzhJYy1vRldqSnhleFVSN1U?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "2026년 12월 30일, 오늘의 띠별 운세 [인포그래픽]",
-     "source": "시선뉴스",
-     "published_at": "2026-12-30T07:59:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tWm51RW9vSEZoZUtVdkM4OVJOQ2lRS3pHR1Z4MzRTQjFjSU85MnoxdVlMdGt2NXljbXprNnN4TlE1WGltc3JKYTAzWVBKeGp1TU9YN1FtcHR3RzNtVmtvNTZiZE9HN1FvZnhZb0F30gFyQVVfeXFMTTlMZGthZklXUnBhQ2wydkRNU1FDZlM1ajlmTk9jYnBkZnVtaHdyM2I5ZkctMzVuRXQyNzB1NW1Na0VYRnJVeGVabklSWnJQX21taE1EV3RsNFR2SUJQcHUyXzRfbk1mal9FdmY2ci13dVZB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[오늘의 운세] 12월 30일 水(음력 11월 22일) 띠별 운세",
-     "source": "한국금융신문",
-     "published_at": "2026-12-30T07:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1SQkM0OXVrVDJCdDlPOXNtSGhUX1pXUWs1VzlXdmk3bVVDazQtX3ZBQ2p1ZFV6dEFwUndfTnhwME9BRVFDMHJzWlBvc0VZclFZSG9DTlE2S0wxTWVnOEc0b2VkV1pnREhBRTVNZFV3UTVfVDRVNGFOcVpicjU?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "12월 30일 별자리 운세, 염소자리에 머무는 해의 마지막 숨결",
-     "source": "한국투데이",
-     "published_at": "2026-12-30T06:04:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mTjhwZ21zWHJYMTY4WkRjVmZPejA3NVlicTRCUk50MDRuY05yd0RYWEFfXzAzeGZhdzQxOWhIUW1ycHZmNzlleVVzUS1EQm9SZzJtRGVRc0c5Z2F4aldfOVh0RXFIVzNjRUE?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T07:00:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "ionq",
-   "prev_rank": 3,
-   "rank_change": "▼6",
-   "traffic": "200+",
-   "heat_score": 55,
-   "news_count": 24,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"D-Wave Soars 7% as IonQ’s S&P MidCap Inclus…\" — TIKR.com 등 24건이 함께 보도됐어요.",
-   "related_naver": [
-    "ionq 주가",
-    "ionq 종토방",
-    "ionq 토스",
-    "ionq 관련주",
-    "ionq 실적",
-    "ionq 주식 사는법",
-    "ionq 한국",
-    "ionq 실적발표"
-   ],
-   "related_topics": [
-    {
-     "label": "아이온큐",
-     "from": "news"
-    },
-    {
-     "label": "편입",
-     "from": "news"
-    },
-    {
-     "label": "MidCap",
-     "from": "news"
-    },
-    {
-     "label": "상승",
-     "from": "news"
-    },
-    {
-     "label": "ionq stock",
-     "from": "suggest"
-    },
-    {
-     "label": "ionq 주가",
-     "from": "suggest"
-    },
-    {
-     "label": "ionq x",
-     "from": "suggest"
-    },
-    {
-     "label": "ionq 상장폐지",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "D-Wave Soars 7% as IonQ’s S&P MidCap Inclusion Lifts Quantum Stocks: “A Big Moment”",
-     "source": "TIKR.com",
-     "published_at": "2026-12-30T01:09:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWm1Vdi1rRGpjQUk2VGJVUEFMNW9xYkJINFljd0k5bndsSDJqS3cwWEZZb25sNkE1MGVMM3JVcmRGMlZoem9malMzNXNtNDZwWFA5ejdJb3Q4TExkYVRodTU3eVNYNWJWdlhyY2U1OVVmWTZELVB5MzdYeTRyQTdKekZxSnpWcGg5NXZsLWhReXhBZUZ2S0N5b0J2YTRDMjdoZEx4VFRldDBHQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Quantum Computing Inc. 4% 상승, Rigetti 상승, IonQ의 S&P MidCap 400 편입으로 양자 컴퓨팅 주식 상승",
-     "source": "TIKR.com",
-     "published_at": "2026-12-30T01:09:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLUlCSXNYbTdoSktCMi1leWpwVU9PdWcxa3NfYkFBay00S29XTGFpaHJrQVFKeGN2SWVSR3BvOElxeWFwenRkakhYSDBUUzNnUGZKMWZCUXkzQ0ktVnFDSEJwQ2Fpb3NNVTB1MnJRQlNqaG5VazhrYzRGdWNlampqMC1UWUJLYmhLelBGMVB1Qi1hdXRqRXlvR1p3azdPc25jakVZeUFyVDdJNHhBTGw0OEhfNXo2aG9oaVJMUEFENA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[美특징주]아이온큐, S&P미드캡400지수 편입 소식에 급등",
-     "source": "이데일리",
-     "published_at": "2026-12-30T00:35:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOHc0SFJDRVNhbVRiejRyT3FydDJJR01HNzlFMm9fSXhHbjJwWk1tREJXZERRNG51YlZiWWxvNU02b2pYc2xFTjBpb2t6MkI1X3BOUVl1RUQ1X3BKUXp3LVJwTVhkTUJSZ014aDBXZ0FHWE43Z0RKZ1NHdTNPQktQYg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "아이온큐, S&P 미드캡 400 입성…글로벌 사업 확장 가속",
-     "source": "더페어",
-     "published_at": "2026-12-30T00:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IcVp1QXFLdWoyejhjS1J5Y2VqclpjbGFpdE1HNml0QkhCVG5uN1VyR2plV2dUZU4yRmNYRjBlSkpiYUZkRV9DaThzTnI3WWZOdVozZE5TMGs0aHY5QVozZXhuRjB2Mktva3E1eFVkUUPSAXRBVV95cUxObEpDRV8yTjBGaHZwM1kzOWYzOHhIMXM0R3hSZUZtdlJfa3dwdS0tUTl0N0YxX3BaZ0lJQWE3US1seUtTd2pQTDBwdFh3N3VQMVl2YnpSTXNZeGNoMzRxLXZsXzBUWDBZdUxuYTFmRHFMRzQ2eg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "아이온큐, S&P 미드캡 400 편입 소식에 15.69% 급등",
-     "source": "데일리바이트",
-     "published_at": "2026-12-29T23:55:07+09:00",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWXZxS3p2VVJJTVVMMWUza3RHYzB3REJla0dVX3ZMQkthLVI4MFFLMGF6REFRa0VKOGVQZ1VoVFc2bkthNV9kR0NXN2FRcWxfVkFWT3BDVV9ybUdESkhwWWVua1AxS3ZmRGpjWU8wdV9uZVJZM3JvcUgxamZ6a29rY0w3cWFFZ1c5azJBZEpIR2ZraXM?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T07:00:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "사우샘프턴 대 웨스트 햄",
-   "prev_rank": 2,
-   "rank_change": "▼8",
-   "traffic": "200+",
-   "heat_score": 46,
-   "news_count": 10,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"더비 카운티 대 셰필드 유나이티드 (2-2) 경기 결과, 통계, H2H & 다…\" — 懂球帝 등 10건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "경기",
-     "from": "news"
-    },
-    {
-     "label": "유나이티드",
-     "from": "news"
-    },
-    {
-     "label": "챔피언십",
-     "from": "news"
-    },
-    {
-     "label": "H2H",
-     "from": "news"
-    },
-    {
-     "label": "사우샘프턴 fc 대 웨스트 햄 통계",
-     "from": "suggest"
-    },
-    {
-     "label": "사우샘프턴 fc 대 웨스트 햄 타임라인",
-     "from": "suggest"
-    },
-    {
-     "label": "사우샘프턴 fc 대 웨스트 햄 경기",
-     "from": "suggest"
-    },
-    {
-     "label": "사우샘프턴 fc 대 웨스트 햄 방송 채널",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "더비 카운티 대 셰필드 유나이티드 (2-2) 경기 결과, 통계, H2H & 다음 경기",
-     "source": "懂球帝",
-     "published_at": "2026-12-30T07:27:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYVVpZkwtRUxKQWVzSzNoY1l5bU1Td3liTk1ybFl3anZINXVUNGpwN1JzdUxuWFRkbzJyWk4tNTVrT21KbWtybEs1blg0NHdpbW1HaWdXUk5yWE8xeTV3OW1lNHBtT1YzRjFZdS1lRFlvdUk4MlY5Y0NidUpFQ21lQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "챔피언십: 사우샘프턴 0-3 웨스트 햄 유나이티드, 수체크 멀티골·카스테야노스 쐐기골",
-     "source": "懂球帝",
-     "published_at": "2026-12-30T07:08:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE83UFcxd01MOXpFZTlseDhEY3hmTGl4NFYtazV4UjBnVzQ3SGVXXzhyRW9sRG5maTdYSUN4bEptNGZ2RUo0OWFLS2lEd01LeTRVTG5sSXdCYw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "뉴포트 카운티 대 슈루즈베리 타운 (0-0) 경기 결과, 통계, H2H & 다음 경기",
-     "source": "懂球帝",
-     "published_at": "2026-12-30T06:30:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdW9VUkRGQ21rRDdIbEJVQmI4THp6LW9TX01tUjgyX0FpbVNabEFMWE1JUHJtZklqdUpKd1ZxYmpOcDV0Z2hOX3Z2YzdydkNRaTN6S3FWWHVEanBVN2V0TkVPdXYyTWVORFl3aHVNdTdycFVUOUFIUlNudUp2R1NFcUo5UGJDeWhLVWRj?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "렉섬 대 블랙번 로버스 (0-1) 경기 결과, 통계, H2H & 다음 경기",
-     "source": "懂球帝",
-     "published_at": "2026-12-30T06:27:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRkdCQkI2dVFkeUF2enJlWHJ6d0lkMjA1NENUaGU3bTZiUmFKb01LSUlST0JHWkhDWEJIbUw0MTFrV0ZPMDVOUU1OYjA1OUZvNzduVkZUVUMwUE9YcWJBeFhQTnowbXluRzBsY1JGSEpqUXBiWEJxc21TbUhvV2hSSnI5WQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "사우샘프턴 대 웨스트햄 킥오프 시간·방송·성적·맞대결·부상 | 챔피언십",
-     "source": "懂球帝",
-     "published_at": "2026-12-30T01:35:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5wQnRMbUdza1hZai1iRWpnUXhNS0ZYbnd4aE0tZ3RGUUpYSUs5cVZBemlCY3pRYUppU0FnU0N4YkFsdUF0T1JYNldibm1UNGRpT1A2WEg3OA?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T07:00:00+09:00"
   }
  ],
  "daily": [
@@ -1132,5 +1139,5 @@
   "news_count": 89,
   "at": "2026-12-29T23:55:23+09:00"
  },
- "daily_runs": 35
+ "daily_runs": 36
 }
