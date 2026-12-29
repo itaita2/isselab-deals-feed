@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-30",
- "updated_at": "2026-12-30T02:55:24+09:00",
- "updated_at_unix": 1798566924,
+ "updated_at": "2026-12-30T03:10:39+09:00",
+ "updated_at_unix": 1798567839,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,18 +22,18 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 10,
-   "total": 550,
-   "http": 200
-  },
-  "bing_news_rss": {
    "ok": 0,
    "total": 0,
-   "http": null
+   "http": 503
   },
-  "news_provider_last": "google_news",
-  "news_provider": "Google News",
-  "fetched_at": "2026-12-30T02:55:24+09:00"
+  "bing_news_rss": {
+   "ok": 10,
+   "total": 120,
+   "http": 200
+  },
+  "news_provider_last": "bing_news",
+  "news_provider": "Bing News",
+  "fetched_at": "2026-12-30T03:10:39+09:00"
  },
  "realtime": [
   {
@@ -42,11 +42,11 @@
    "prev_rank": 1,
    "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 82,
-   "news_count": 89,
+   "heat_score": 85,
+   "news_count": 12,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"'천천히 강렬하게' 설현, 민희로 무대 섰다..'별이 떨어지네' 라이브 영상…\" — 스타뉴스 등 89건이 함께 보도됐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"[노규민의 연예기자 시점] 리센느·베스티·설현·구자욱...'대상' 보다 시상자…\" — nc 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "설현 나무위키",
     "설현 나락",
@@ -67,11 +67,11 @@
      "from": "news"
     },
     {
-     "label": "천강",
+     "label": "모임만",
      "from": "news"
     },
     {
-     "label": "차승원",
+     "label": "3개",
      "from": "news"
     },
     {
@@ -93,39 +93,39 @@
    ],
    "articles": [
     {
+     "title": "[노규민의 연예기자 시점] 리센느·베스티·설현·구자욱...'대상' 보다 시상자가 기다려지는 시상식",
+     "source": "nc",
+     "published_at": "2026-12-29T17:40:00+09:00",
+     "url": "https://www.nc.press/news/articleView.html?idxno=634220",
+     "provider": "bing_news"
+    },
+    {
+     "title": "‘입간판 여신’ 설현, 47kg 슬림 탄탄 몸매 비결은 ‘이 운동’?",
+     "source": "코메디닷컴",
+     "published_at": "2026-12-29T16:06:00+09:00",
+     "url": "https://kormedi.com/2932433/",
+     "provider": "bing_news"
+    },
+    {
+     "title": "설현, 알고보니 '독서왕'이었다…참여 중인 모임만 무려 3개, 배우로서 느낀 불안 고백 ('억독클')",
+     "source": "tenasia.co.kr",
+     "published_at": "2026-12-29T15:29:00+09:00",
+     "url": "https://www.tenasia.co.kr/article/2026122976454",
+     "provider": "bing_news"
+    },
+    {
+     "title": "'천천히 강렬하게' 설현, 반전 취미생활 공개…참여 중인 독서 모임만 3개",
+     "source": "조선비즈",
+     "published_at": "2026-12-29T12:32:00+09:00",
+     "url": "https://biz.chosun.com/entertainment/tv/2026/12/29/GE2WEZJSMYYTEMJZMMZDMNTCMU/",
+     "provider": "bing_news"
+    },
+    {
      "title": "'천천히 강렬하게' 설현, 민희로 무대 섰다..'별이 떨어지네' 라이브 영상 공개",
      "source": "스타뉴스",
-     "published_at": "2026-12-30T00:27:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CVi1JNFhyVEg4MUVSNXJwN0I4UjNwNlBPX3A2VUYtOW5LLWdaRjJwUEttd0lPaGVSLWNua2JBdlloak91eWp4OUc2WDZlN3JHT2dwT3QxbFgwalpNaVFsdmpMdk8zOVVsa25MbW01NzNESms?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘천천히 강렬하게’ 김설현, 화제성 1위…‘민희’로 음원 차트까지 점령",
-     "source": "동아일보",
-     "published_at": "2026-12-29T21:51:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1yb3NUTGZwQ1BPZGpVWnVhYUQxb0VhMGZYRkVHYW9hMW1ITlctcmRIX2hmbUZaa0Q1dzUtdmIzMVR6YVpUc3NLZlFMOEtXeUd0bFVSM0kyQ2lfM0xhT3BFTGhCSThnTVlncnhDNTg1b2hjVF9tOU9zeHRkTzJVUdIBZkFVX3lxTE5xNE9YNDk1V2ptM2ZENXU0Um9iTG1mWjF1MVp6XzcwZWgteEs2cU8yWG1odGZBZjZLQmwzY1Z0NERkNXByVUZqeGI4YWgxMVpzUHo4alVIR1Q0RE5Dc01VNEtyd3FCZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "설현, `천천히 강렬하게` 화제성 1위 찍더니…\"까짓것 해 보지 뭐!\"",
-     "source": "마이데일리",
-     "published_at": "2026-12-29T19:15:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10aE42c1VTb2I2eDVBUmlVTTc1VnFTdGUtbVFqd3NvRU15N1RhTVh4cnJOeTVUNDNndXQxT25zMDhTdVVVUDJ2VTBOck1nM2xrbUhFZTBrUnp6aHlOcUNsZg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘AOA 출신’ 설현, '천천히 강렬하게' 가수로도 다시 터졌다…이름 바꾸고 음원 차트 42계단 급등 [핫피플]",
-     "source": "미주중앙일보",
-     "published_at": "2026-12-29T18:44:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tZmsyRGhSdVhNMDBMWXBRTDQ4R29aNlY3UEJIaktUMHJETFpJbzIwWWhYMkZUTmt1TncyeDNraTlMMzJvemx0Umx4Vmd5bGpxa1RLcGtJM2J2Q05zMjVTNXh3?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘AOA 출신’ 설현, '천천히 강렬하게' 가수로도 다시 터졌다…이름 바꾸고 음원 차트 42계단 급등 [핫피플]",
-     "source": "OSEN",
-     "published_at": "2026-12-29T18:44:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55N3VybGE4bUNJNDJKVXFNd2ZsbVhqdWlZWHpDTGJTdUJXSHE1OXZKaEk0Y0hseFRyUExuTHJHWUhIa2VsUGlkQXBheUlETEI2WmRoeA?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-29T11:27:00+09:00",
+     "url": "https://www.starnewskorea.com/star/2026/12/30/2026123000113533592",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-30T00:30:00+09:00"
@@ -136,11 +136,11 @@
    "prev_rank": 2,
    "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 80,
-   "news_count": 100,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"이카리스크 랩스, 로봇·드론용 저전력 피지컬 AI 반도체 개발\" — 로봇신문 등 100건이 함께 보도됐어요.",
+   "heat_score": 82,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"[포토타임] 눈 치우고 제설제 뿌리고…서울 강서구, 전국 첫 AI 제설 로봇…\" — 중앙일보 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "AI 안경",
     "ai 뜻",
@@ -153,19 +153,19 @@
    ],
    "related_topics": [
     {
-     "label": "AI로",
+     "label": "시장",
      "from": "news"
     },
     {
-     "label": "내년",
+     "label": "보안",
      "from": "news"
     },
     {
-     "label": "활용",
+     "label": "수석",
      "from": "news"
     },
     {
-     "label": "데이터센터",
+     "label": "커닝",
      "from": "news"
     },
     {
@@ -187,39 +187,39 @@
    ],
    "articles": [
     {
-     "title": "이카리스크 랩스, 로봇·드론용 저전력 피지컬 AI 반도체 개발",
-     "source": "로봇신문",
-     "published_at": "2026-12-30T02:48:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51YXFPbDVWbFpFeHJTVlA2MjlHSy01TjBCZ1FmLXBJUDFPaF8ySy1TTDNUZzVISlRnVFpnTXpUUWN5QXdZczI5WHJJZDlkNjBzT0xnUHZFX0NpODRyMkNWbFBZbmozQVNmbkhuSg?oc=5",
-     "provider": "google_news"
+     "title": "[포토타임] 눈 치우고 제설제 뿌리고…서울 강서구, 전국 첫 AI 제설 로봇 투입",
+     "source": "중앙일보",
+     "published_at": "2026-12-29T17:10:00+09:00",
+     "url": "https://www.joongang.co.kr/article/25491565",
+     "provider": "bing_news"
     },
     {
-     "title": "경복대 AID사업단, P-AI Automation 공모 성료…8개 팀 수상",
-     "source": "에너지경제신문",
-     "published_at": "2026-12-30T01:34:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPblJoQTRtMDFyYWstb2xzOUlGZ3NOTmxIc1hHSWdWSzNBZTlqMEM1OU84ZkZ1MWNXbjNka1VkUmNkUXR6aF9xbGdHQTlPTHlZMTE5LVhfLW12QWs?oc=5",
-     "provider": "google_news"
+     "title": "[AI대격변 2026] '행동하는 AI'의 등장… PC 시장 판도를 바꾸다",
+     "source": "IT 조선",
+     "published_at": "2026-12-29T15:29:00+09:00",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004210",
+     "provider": "bing_news"
     },
     {
-     "title": "[김승주 교수 칼럼] AI 해킹, 공포를 조장할 때가 아니라 대비할 때다",
-     "source": "데일리시큐",
-     "published_at": "2026-12-30T01:31:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JakNrbTNKd2c0azJSWmszREpUa29rVGlYUDJRYWpQWThiRDBSaEQzVk9fdVMxVkh4X0JnVDlNSEd0WGFnWnN3N0tSLVljRVVXZ201N0pMTXFiS2pGUzBWb1h6SHdNb0dWQjIxTQ?oc=5",
-     "provider": "google_news"
+     "title": "금융보안원 \"범용 AI 보안 장치 한계\"…금융 특화 보안 시장 열린다",
+     "source": "블로터",
+     "published_at": "2026-12-29T15:11:00+09:00",
+     "url": "https://www.bloter.net/news/articleView.html?idxno=682654",
+     "provider": "bing_news"
     },
     {
-     "title": "광주 AI교육원, 초·중·고 맞춤형 ‘인공지능 윤리’ 교수·학습자료 보급",
-     "source": "호남타임즈",
-     "published_at": "2026-12-30T01:17:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yRU5lZjVDZjNPLXNmVkVxd2hBZ1FIOEFkOW1yWmNmUDhySThiSVhGMk0zWVBRUmJwN1E2a2J4dVdhbVF1TE9QV0kwaWQxaC04eS1vN3hEenRUa3kxeklQbVZCSk50R2JIcmRoUQ?oc=5",
-     "provider": "google_news"
+     "title": "국정원 “AI 자율해킹, 변곡점 진입”…내년 대규모 연쇄 피해 경고",
+     "source": "한겨레",
+     "published_at": "2026-12-29T12:54:00+09:00",
+     "url": "https://www.hani.co.kr/arti/politics/politics_general/1294129.html",
+     "provider": "bing_news"
     },
     {
-     "title": "[美특징주]사이버보안주, 동반 랠리…AI 기업 보안 문제 부각",
-     "source": "이데일리",
-     "published_at": "2026-12-30T01:16:30+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOHN0bHVDSlRlakhFRGVXWHpUZExRZnJ3NnpvMzRmZ1cyRTg2am5WRXZaSDZfZnpNbl9ROG16OGJ0ZVFiSHl4SnJic3hDOEVFRHZKeV9FdU5JY3MyQVNnOEkwUVhUc2xOM3hLRm1ESF9rSXhHVFd2X2h6Tjk4eC1xWg?oc=5",
-     "provider": "google_news"
+     "title": "세무사 수석 여자친구가 ‘AI 커닝’ 도왔나···공범 정황 포착한 경찰, 주거지 등 압수수색",
+     "source": "경향신문",
+     "published_at": "2026-12-29T12:25:00+09:00",
+     "url": "https://www.khan.co.kr/article/202612291121011",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-30T00:10:00+09:00"
@@ -230,11 +230,11 @@
    "prev_rank": 3,
    "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 65,
-   "news_count": 16,
+   "heat_score": 79,
+   "news_count": 12,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"[춘추세평] 집, 이제는 '얼마나 오래 살았나'로 세금 매겨진다\" — 인천일보 등 16건이 함께 보도됐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"이 대통령 \"방해·장애물 많지만 아무리 막아도 한다\"…지방이전 쐐기(종합)\" — 파이낸셜뉴스 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "종합부동산세 납부일",
     "종합부동산세",
@@ -247,19 +247,19 @@
    ],
    "related_topics": [
     {
-     "label": "종부세",
+     "label": "토지정보",
      "from": "news"
     },
     {
-     "label": "실거주",
+     "label": "경기도",
      "from": "news"
     },
     {
-     "label": "아파트",
+     "label": "용인특례시",
      "from": "news"
     },
     {
-     "label": "구미경찰서",
+     "label": "부동산공정",
      "from": "news"
     },
     {
@@ -281,39 +281,39 @@
    ],
    "articles": [
     {
-     "title": "[춘추세평] 집, 이제는 '얼마나 오래 살았나'로 세금 매겨진다",
-     "source": "인천일보",
-     "published_at": "2026-12-29T20:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tM3hmYnMydUdUMHVPbm9NbHZYd0JMcEhORXpSSVB5aWpkdExoZGtaOS1kRGgwTVdEenNqQ1BiWVY3RWtNYWZjb0dlbXB2WTVRNWxXTWhCQk1VNU5iY0RZdHFzX19KdU8tWVp2SGlkbFA?oc=5",
-     "provider": "google_news"
+     "title": "이 대통령 \"방해·장애물 많지만 아무리 막아도 한다\"…지방이전 쐐기(종합)",
+     "source": "파이낸셜뉴스",
+     "published_at": "2026-12-29T09:42:00+09:00",
+     "url": "https://www.fnnews.com/news/202612290842218487",
+     "provider": "bing_news"
     },
     {
-     "title": "2027년 넘기면 양도세 수억원 '껑충'…현직 세무사의 조언",
+     "title": "용인특례시, 경기도 토지정보 종합평가 부동산공정 분야 최우수",
+     "source": "매일일보",
+     "published_at": "2026-12-29T09:39:00+09:00",
+     "url": "https://www.m-i.kr/news/articleView.html?idxno=2036055",
+     "provider": "bing_news"
+    },
+    {
+     "title": "용인특례시, 경기도 토지정보 종합평가서 부동산공정 분야 최우수기관 선정",
+     "source": "cfnews",
+     "published_at": "2026-12-29T08:57:00+09:00",
+     "url": "https://www.cfnews.kr/news/article.html?no=114693",
+     "provider": "bing_news"
+    },
+    {
+     "title": "[12월29일 부고종합] 박순원(디지털타임스 부동산유통부 기자)씨 조부상 외",
+     "source": "디지털타임스",
+     "published_at": "2026-12-29T08:52:00+09:00",
+     "url": "https://www.dt.co.kr/article/12103100",
+     "provider": "bing_news"
+    },
+    {
+     "title": "30억원 건물 물려받은 세 자녀…내 지분 3분의 1은 정말 10억원일까?",
      "source": "한국경제",
-     "published_at": "2026-12-29T15:28:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GNjdoY2pyQ3lXR05lbEZvckJEb0hLdlR5LXI0UjZGUU1lUVNSYzlaaG9LLUstR2R5WXB4T0ZiLVUweEQ3T1FVY0ppbEJsU2RQYldFeE45dUVsUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "종부세·대출 '실거주' 중심 재편…새해 달라지는 부동산 제도",
-     "source": "뉴스토마토",
-     "published_at": "2026-12-29T15:05:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sSEp6czVRdjhfdHNsazFVWC1PNzhBdTJ1dWVjRGx5UFB2MzZMbzVpRV9BclJCakJBZmwwUHF3ekl6YnhOcVRqR2VrVUNfb0drTWdaRC1XUWpEM2dKblJSdg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "구미경찰서 부동산 명의신탁등 부동산 실명법 위반 피의자 4명 공소청 송치",
-     "source": "경북 탑 뉴스",
-     "published_at": "2026-12-29T09:35:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BakMwLTdtMG1hLVRTRkV3cU5NTUd5Nk5zWTJXSHFac0JwUnJsSXhrcktqQWRFNG91amVRUi1IblpwbkZGQ2tEazhKVS11ekhZTTM2bzJtU1pyNC1UUHNjRjduQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "2024년 종합부동산세, 12월 16일까지 납부하세요",
-     "source": "서울Pn",
-     "published_at": "2026-12-29T02:13:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZnA1aUJpYTF5N3VoOXUyUnR2SHl2RkFlZnRoVl9XRkV1OFFQY29nNFEwRjZDdHlXWlJPX3RxSDFVaDhKaUc5U2VfMHA3Q3FwMFFtMzlEbXlrVXY4UUtrU2piVUg5dk5pMXZ0U2xUX3JJY25maHhJVzJyQmN0Y0pWOEJzeWo?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-29T08:29:00+09:00",
+     "url": "https://www.hankyung.com/article/202612285482O",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-29T23:50:00+09:00"
@@ -324,11 +324,11 @@
    "prev_rank": 4,
    "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 70,
-   "news_count": 55,
+   "heat_score": 76,
+   "news_count": 12,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"김진수, FC서울 주장으로 10년 만의 K리그1 우승\" — 재경일보 등 55건이 함께 보도됐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"“미안해요 누나”…김진수, 6살 연상 아내 패싱 사과하고 서울 새집 공개\" — diarypoint.com 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "김진수 개그맨",
     "김진수 축구선수",
@@ -353,7 +353,7 @@
      "from": "news"
     },
     {
-     "label": "공개",
+     "label": "대형",
      "from": "news"
     },
     {
@@ -375,39 +375,39 @@
    ],
    "articles": [
     {
-     "title": "김진수, FC서울 주장으로 10년 만의 K리그1 우승",
-     "source": "재경일보",
-     "published_at": "2026-12-30T00:47:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1wdXU5eDA1OG9mMElaWDVtZzVTVm5FUHJxRmJkMXFtWklfUGFWaW9TUTliWGEyazd0b0NVRXhmQ1FmMU5lOEJyaFkxcw?oc=5",
-     "provider": "google_news"
+     "title": "“미안해요 누나”…김진수, 6살 연상 아내 패싱 사과하고 서울 새집 공개",
+     "source": "diarypoint.com",
+     "published_at": "2026-12-29T16:43:00+09:00",
+     "url": "https://www.diarypoint.com/news/articleView.html?idxno=8952",
+     "provider": "bing_news"
     },
     {
-     "title": "동상이몽2, 김진수♥김정아",
-     "source": "bnt뉴스",
-     "published_at": "2026-12-30T00:37:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JUkEyZXg0MmJXOTFFV0JOcE5SVUlUVDNUemdDdVc1VXBIMURmeEctNGtBOXoyVTJUR2dtT3dtRUY0ZTI2akhsQjlIYVR0QTR2aWlCcnZKOTkwNDhuRUdJTTAtQjk?oc=5",
-     "provider": "google_news"
+     "title": "\"무릎 꿇어야 하나\" 집에선 찬밥 신세 될 판이네…김진수, ♥아내 앞 대형 사고 ('동상이몽2')",
+     "source": "tenasia.co.kr",
+     "published_at": "2026-12-29T16:30:00+09:00",
+     "url": "https://www.tenasia.co.kr/article/2026122972834",
+     "provider": "bing_news"
     },
     {
-     "title": "'식비 250만원' 김정아, ♥김진수 우승에 또 통 큰 내조[동상이몽2][★밤TView]",
-     "source": "스타뉴스",
-     "published_at": "2026-12-30T00:26:15+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSkpqV1dtWWJpT3VtY2RjQ2RYQXdrQjFlX0lGdVVZQWZrMzhNWlJzTXAwOUg3eXpxMFdXOGZ2OGhGanJPVWRSMXNXb0d4M1FkemplTnd1azNYdHgyY2swdEpVUE5EeVdtVUJrMWc2ekdOSGxLQzZTMVpWbjNzcUtmYg?oc=5",
-     "provider": "google_news"
+     "title": "'FC서울' 김진수, 시상식서 대형사고..수상소감 ♥아내 패싱 \"왜 그랬을까\" ('동상이몽2')",
+     "source": "조선비즈",
+     "published_at": "2026-12-29T16:11:00+09:00",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/30/GQZDIYZRMVRTINZWGI3WMYTEGI/",
+     "provider": "bing_news"
     },
     {
-     "title": "'동상이몽2' 축구선수 김진수, 손흥민 가면 장난 실패 후 반전 영상편지",
-     "source": "싱글리스트",
-     "published_at": "2026-12-30T00:25:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Ld3c4N0Z6OXQ5WjdwcTNZWXRYOWs1RlVESzNWUWJSTDBqRk5pYW1jUVU3eWJDSFVxZldDWWF4czBKT3BKUEZ1dnMyN0hiMDZhaUR1WTF6UXM4RUdhUnlpU2JIMFZiQQ?oc=5",
-     "provider": "google_news"
+     "title": "김진수, 시상식서 대형 사고 쳤다…여사님 챙기고 ♥아내 패스",
+     "source": "스포츠조선 on MSN",
+     "published_at": "2026-12-29T15:59:45+09:00",
+     "url": "https://www.msn.com/ko-kr/news/other/%EA%B9%80%EC%A7%84%EC%88%98-%EC%8B%9C%EC%83%81%EC%8B%9D%EC%84%9C-%EB%8C%80%ED%98%95-%EC%82%AC%EA%B3%A0-%EC%B3%A4%EB%8B%A4-%EC%97%AC%EC%82%AC%EB%8B%98-%EC%B1%99%EA%B8%B0%EA%B3%A0-%EC%95%84%EB%82%B4-%ED%8C%A8%EC%8A%A4/ar-AA2kyflR",
+     "provider": "bing_news"
     },
     {
-     "title": "김진수, ♥6살 연상 아내 향한 감동의 편지...\"희생 고마워, 사랑해\"(동상이몽2)[종합]",
-     "source": "www.xportsnews.com",
-     "published_at": "2026-12-30T00:22:34+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12M1JIcjF6SC1QdENRUzlNeTY1OTRSemd2UVl5UzFDTkRBazBBaENJcFZ0SlR1bnBuT1h0M1hXQzJLUmZ0VV9ZWEI4MXlqbWEtdmpjcw?oc=5",
-     "provider": "google_news"
+     "title": "미안해요 누나! 김진수, 6살 연상 아내 나이 폭로→소감 패싱까지 대참사 (동상이몽2) [종합]",
+     "source": "TV리포트 on MSN",
+     "published_at": "2026-12-29T15:56:55+09:00",
+     "url": "https://www.msn.com/ko-kr/sports/%EC%9D%BC%EB%B0%98/%EB%AF%B8%EC%95%88%ED%95%B4%EC%9A%94-%EB%88%84%EB%82%98-%EA%B9%80%EC%A7%84%EC%88%98-6%EC%82%B4-%EC%97%B0%EC%83%81-%EC%95%84%EB%82%B4-%EB%82%98%EC%9D%B4-%ED%8F%AD%EB%A1%9C-%EC%86%8C%EA%B0%90-%ED%8C%A8%EC%8B%B1%EA%B9%8C%EC%A7%80-%EB%8C%80%EC%B0%B8%EC%82%AC-%EB%8F%99%EC%83%81%EC%9D%B4%EB%AA%BD2-%EC%A2%85%ED%95%A9/ar-AA2kxO67",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-29T23:20:00+09:00"
@@ -418,11 +418,11 @@
    "prev_rank": 5,
    "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 74,
-   "news_count": 88,
+   "heat_score": 77,
+   "news_count": 12,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"과수화상병 방제, 개화율 20%부터 감염 위험 경보 확인해야\" — 한국영농신문 등 88건이 함께 보도됐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"노로바이러스 감염 환자 7주째 증가세...'30초 이상 손씻기·어패류 등 1분…\" — geojejournal 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "감염 영어로",
     "감염내과",
@@ -443,11 +443,11 @@
      "from": "news"
     },
     {
-     "label": "7주째",
+     "label": "위험",
      "from": "news"
     },
     {
-     "label": "겨울철",
+     "label": "증가세",
      "from": "news"
     },
     {
@@ -469,39 +469,39 @@
    ],
    "articles": [
     {
-     "title": "과수화상병 방제, 개화율 20%부터 감염 위험 경보 확인해야",
-     "source": "한국영농신문",
-     "published_at": "2026-12-29T23:37:40+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUNTZEZmNheWxSdUhNb2Z6N0hORnY3RlNMa0hwUVI0UzlSLUZIcnJmVk5qbEVaNzFVN0QySkk2b0E2bUNPY1gxdW5odWVlTWM5MGMyRHB1VlBDaDY2c3dFaWVCRzZzaEx3ckd5RkNB?oc=5",
-     "provider": "google_news"
+     "title": "노로바이러스 감염 환자 7주째 증가세...'30초 이상 손씻기·어패류 등 1분 이상 가열 섭취' 당부",
+     "source": "geojejournal",
+     "published_at": "2026-12-29T17:39:00+09:00",
+     "url": "https://www.geojejournal.co.kr/news/articleView.html?idxno=209881",
+     "provider": "bing_news"
     },
     {
-     "title": "새해 입술에 물집 잡혔다면 이미 늦었다…전염 기준은 '따끔한 첫날'이었다",
-     "source": "제민일보",
-     "published_at": "2026-12-29T21:08:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nNHFwSHptdGJqVTg0cUw4MS1xeVVOZ3RaWjMxOG5WZXYyME5veHhSeFgtbFdlanM4WG1Sa25wM3dIM3EyT212YUNWdVhuaWJudGtFUWNQa21xZ2NMWDFsejZuU2RjNWM?oc=5",
-     "provider": "google_news"
+     "title": "몸에 붙이는 패치로 소변량 확인…신경인성방광 환자 방광 과팽창·요로감염 예방 기대",
+     "source": "MEDI:GATE NEWS",
+     "published_at": "2026-12-29T17:27:00+09:00",
+     "url": "https://www.medigatenews.com/news/1259559069",
+     "provider": "bing_news"
     },
     {
-     "title": "구제역 방역, 현장은 답답하다…업계 \"정보 공유하고 과학적으로 대응해야\"",
-     "source": "돼지와사람",
-     "published_at": "2026-12-29T20:29:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9WSmY5SjFBQWhoZUJGMmhXTUxhYUFIcEdGN2NEZ0duU2xCOTk1SXF0cHdPTko2d1I0dFJ3RkhOVGdWejhCaGdkazRLTkVKNjZGd2dZeFJSN0M2U181WVdJcWlB?oc=5",
-     "provider": "google_news"
+     "title": "늙는 속도보다 빠른 ‘노인 성병’ 증가세… “에이즈·생식기 사마귀 위험”",
+     "source": "헬스조선",
+     "published_at": "2026-12-29T12:03:00+09:00",
+     "url": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122901253.html",
+     "provider": "bing_news"
     },
     {
-     "title": "성병 감염 알고도 성관계, 상해죄 성립의 고의와 인과관계",
-     "source": "로톡",
-     "published_at": "2026-12-29T18:30:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6T1ItNmxJeDFBeUZjZ2FFb2dQejJVM3YtbWJmQks2ekJuZVJBS19BZTBlTHE1LU56d2VDYUtWXzVwRTk1OVYxaVJya0llckE?oc=5",
-     "provider": "google_news"
+     "title": "美서 감염 공포 몰고온 ‘작은 벌레’…물렸더니 목 아래 마비, 23세男 숨져 [월드픽]",
+     "source": "twig24",
+     "published_at": "2026-12-29T12:01:00+09:00",
+     "url": "https://www.twig24.com/news/2026/12/29/20261229500058",
+     "provider": "bing_news"
     },
     {
-     "title": "(기고)다가올 감염병 위기에 대비하는 성숙한 시민의식",
-     "source": "제주환경일보",
-     "published_at": "2026-12-29T17:46:20+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XcFRyM3RHNnRUbEVwTGV3Uml2V2FYUzBqT0FMS3pVUHF3VFZwVm5DU08zMzZ4N1ByMEtzT1BEQmRlMy1YUS00MFdDa181RkNJQ2lUY2xyU1RPMDFqYUxLeDZLSmZvMWhC?oc=5",
-     "provider": "google_news"
+     "title": "초등생 70명 노로바이러스 집단 감염... 급식 메뉴 '오리 불고기'서 냄새 났다는 증언 나와",
+     "source": "인사이트",
+     "published_at": "2026-12-29T11:24:00+09:00",
+     "url": "https://www.insight.co.kr/news/587824",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-29T22:50:00+09:00"
@@ -512,11 +512,11 @@
    "prev_rank": 6,
    "rank_change": "-",
    "traffic": "100+",
-   "heat_score": 60,
-   "news_count": 46,
+   "heat_score": 67,
+   "news_count": 12,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"[어제의 상식, 오늘의 선택] ② '한 우물'만 파던 시대는 옛말…이직도 '스…\" — 월요신문 등 46건이 함께 보도됐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"목포시, ‘3·1독립운동탑’ 등 역사유산 2건 향토유산 지정\" — news21tongsin 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "우물집",
     "우물정자",
@@ -529,19 +529,19 @@
    ],
    "related_topics": [
     {
-     "label": "70대",
+     "label": "향토유산",
      "from": "news"
     },
     {
-     "label": "남성",
+     "label": "지정",
      "from": "news"
     },
     {
-     "label": "숨진",
+     "label": "1독립운동탑",
      "from": "news"
     },
     {
-     "label": "김포",
+     "label": "정명여학교",
      "from": "news"
     },
     {
@@ -563,39 +563,39 @@
    ],
    "articles": [
     {
-     "title": "[어제의 상식, 오늘의 선택] ② '한 우물'만 파던 시대는 옛말…이직도 '스펙'인 세상",
-     "source": "월요신문",
-     "published_at": "2026-12-30T00:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03NXVyN2xuRG9yZXMyN18xSlpOUzFld2k0dTc1LW1vcE1obnVBOE1TWFpQSDYxWEhqblA0YjRYR3ZJVmRqZzlQNDhfeENJSjdDMExUUS16TklKZHJHOUx2a0JpX1N5WFFPcnc?oc=5",
-     "provider": "google_news"
+     "title": "목포시, ‘3·1독립운동탑’ 등 역사유산 2건 향토유산 지정",
+     "source": "news21tongsin",
+     "published_at": "2026-12-29T18:00:00+09:00",
+     "url": "https://www.news21tongsin.co.kr/news/314369",
+     "provider": "bing_news"
     },
     {
-     "title": "미국인 부부가 침대 바로 아래에서 깊이 7미터의 고대 우물을 발견했습니다.",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-29T22:07:15+09:00",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZnZkWXp4Qm81RmFROUNTYmFfWkc1dXhnOURHVFdDOGlBdXJ4cDN4SDJlMzA3dHUzYk9kQ1kzeTZnNi12RF8yUi1DUXBFdTZ4UHZSNk50YmYxeDdPanNDN3RzanpmZ01NeEZaUlR0YjZfRGk1TVZUZ2w0RDlqZS1wdXo3cHY2OVZfRGhsTTJyRnVRcEtBeERYeFNpUTQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘목포 항일정신’ 새긴 탑과 우물…‘향토유산’ 지정",
-     "source": "전남타임스",
-     "published_at": "2026-12-29T20:24:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOaGVzcWhXZmdUQ3BOZ3ZYVzE3ZUt4UVZqaEJ0TXBSOTQyZmVvUDRUZExoNmtEZUJ2MHRwV1JyazVEbFNFSGdWc2dNcUNBX3VFckEzUnBfblZFNEtnc3hOUWpieTY0QQ?oc=5",
-     "provider": "google_news"
+     "title": "목포 '3·1독립운동탑' '정명여학교 구 선교사 우물' 향토유산 지정",
+     "source": "뉴시스",
+     "published_at": "2026-12-29T16:24:00+09:00",
+     "url": "https://www.newsis.com/view/NISX20261229_0003927858",
+     "provider": "bing_news"
     },
     {
      "title": "목포시, 3·1독립운동탑·정명여학교 구 선교사 우물 향토유산 지정",
-     "source": "호남타임즈",
-     "published_at": "2026-12-29T19:58:07+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DcVoza1RObF9OZ1VBbUdNOUl6aWRrM3dMbFJLLUhUYWpWUHRza0RyYUNMTmszcmV1b2c0ckZFN2pNdGNwMHRBYTVBeUdGcUx3WnRZWEJtaTFRNzVaVHdDT0NYZEViV2ZXZExyUnRB?oc=5",
-     "provider": "google_news"
+     "source": "ddnnews.kr",
+     "published_at": "2026-12-29T16:10:00+09:00",
+     "url": "https://www.ddnnews.kr/news/articleView.html?idxno=26231",
+     "provider": "bing_news"
     },
     {
-     "title": "“우물물이 왜 저절로 솟을까?”…점토층 아래 대수층의 압력",
-     "source": "비건뉴스",
-     "published_at": "2026-12-29T18:58:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zSGZ1QnlJVkowNndUNFNDZW1PWGF2ci1BRWpUS1RIWFJzUE9qY0FROENmZEhmSlVUcWFma09Xa3RSUGlEeDhzOXhhb1lsN2tzNVhUdzR0Z1ppc1FHUXY2YV9SV2s3dw?oc=5",
-     "provider": "google_news"
+     "title": "日, 재난재해시 절·신사 대피소로 활용 추진…종교법인 18만개",
+     "source": "연합뉴스",
+     "published_at": "2026-12-29T15:51:00+09:00",
+     "url": "https://www.yna.co.kr/view/AKR20261229119100009",
+     "provider": "bing_news"
+    },
+    {
+     "title": "물통이 사라진 자리…제주의 기억도 ‘희미’",
+     "source": "제민일보",
+     "published_at": "2026-12-29T15:47:00+09:00",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=856008",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-29T22:30:00+09:00"
@@ -606,11 +606,11 @@
    "prev_rank": 7,
    "rank_change": "-",
    "traffic": "100+",
-   "heat_score": 53,
-   "news_count": 26,
+   "heat_score": 64,
+   "news_count": 12,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"경북경찰청 '산림사업 뇌물 혐의' 영덕군청 산림과 압수수색\" — 파이낸셜뉴스 등 26건이 함께 보도됐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"[2보] 경북경찰청, 영덕군청 산림과 압수수색\" — 경북매일 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "영덕군청 자유게시판",
     "영덕군청 홈페이지",
@@ -631,7 +631,7 @@
      "from": "news"
     },
     {
-     "label": "경북경찰청",
+     "label": "경찰",
      "from": "news"
     },
     {
@@ -657,39 +657,39 @@
    ],
    "articles": [
     {
-     "title": "경북경찰청 '산림사업 뇌물 혐의' 영덕군청 산림과 압수수색",
-     "source": "파이낸셜뉴스",
-     "published_at": "2026-12-29T23:53:30+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DSTBxQ090X3BRbzhLRmM3UlpiSHk1OUVpTVJOcDBQME9TckxXM3o3UTBMeThUOFpabmpwLTNNb2J3X0NkU202WExxbGhNWnIzcWFHTmVxLWNtQQ?oc=5",
-     "provider": "google_news"
+     "title": "[2보] 경북경찰청, 영덕군청 산림과 압수수색",
+     "source": "경북매일",
+     "published_at": "2026-12-29T19:02:00+09:00",
+     "url": "https://www.kbmaeil.com/article/20261229500747",
+     "provider": "bing_news"
     },
     {
-     "title": "경북경찰청, 경북산불 피해목 벌목사업 관련 영덕군청 압수수색",
-     "source": "뉴시스",
-     "published_at": "2026-12-29T23:30:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yb3lONmNGbW42ckZTa0dmdDhGSEJGVUFKUFM1bURBRUVHNjRVb1p3aVVvZE1xU21qd2FOb0JablR2UDd3c2R1T1VpaXNJWjRJM3F3WU9IdmtDbkxQa3ptMNIBeEFVX3lxTE1Kdl9Qc3M1Q0Nta3puSlJkY3Jfdm12dmlTQWlLMHA3bzJlUml6RldxNERPOFJkYkRKbEIycERNZWRpZFJRUnNMemc4dTdITk1rd1FlV1c2ZDFXZWF0endnMklmNzZZelBSZ3JhVnNEWGFoWjVTaUlkVg?oc=5",
-     "provider": "google_news"
+     "title": "영덕군, 연말 맞아 지역사회 곳곳에서 따뜻한 나눔 이어져",
+     "source": "글로벌뉴스통신GNA",
+     "published_at": "2026-12-29T18:24:00+09:00",
+     "url": "https://www.globalnewsagency.kr/news/articleView.html?idxno=513851",
+     "provider": "bing_news"
     },
     {
-     "title": "경찰, 영덕군청 산림과 압수수색…뇌물 의혹",
-     "source": "OBC 뉴스",
-     "published_at": "2026-12-29T22:01:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wdV9wbHc4cDNLajExS014QUViREVTaTRsR2hINTFpVHFGUnZUNkRmY3l1NWpyZWk3WnpCNkRWblphWEVBYldGZ01udkN1dmJCVnRIYlNPQjlkbnBHdEhqNDZlLVFOSFdoOWc?oc=5",
-     "provider": "google_news"
+     "title": "영덕군청 산림과 전격 압수수색, 산불 피해목 처리 관련 뇌물수수 혐의",
+     "source": "대경일보",
+     "published_at": "2026-12-29T17:51:00+09:00",
+     "url": "https://www.dkilbo.com/news/articleView.html?idxno=566275",
+     "provider": "bing_news"
     },
     {
-     "title": "경찰, 영덕군청 압수수색…산림사업 뇌물 의혹 수사",
-     "source": "서울신문",
-     "published_at": "2026-12-29T21:12:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iUk5GS0N1aGZmcDduNkJ3VUotUTlXeUJzajktclRLa0RxMjZYTmhaRy1lTDhYOExLTUJKX0tGZXNtOXFmT2YtUjIwOGVmV0ZJWC0yRjB5U2REaHdUZGx1aTUtOGhKb0FxWkdoWHM4bw?oc=5",
-     "provider": "google_news"
+     "title": "경찰, 영덕군청 산림과 압수수색…산불 피해목 처리 관련 뇌물수수 혐의",
+     "source": "경북매일",
+     "published_at": "2026-12-29T15:43:00+09:00",
+     "url": "https://www.kbmaeil.com/article/20261229500499",
+     "provider": "bing_news"
     },
     {
-     "title": "경찰, 영덕군청 압수수색…‘산불 위험목 제거 사업’ 비리 의혹 수사",
-     "source": "경향신문",
-     "published_at": "2026-12-29T20:37:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ueGF3Y1VYcVRndzNldXE4RmQxbG5fRmZEUFZESlZoNTNXYkxaa3V3STFlaGswUERudGs1emJ5Z2hqeUVUZTNmLTJheGNuRnJTTmphVktsUTFGQdIBX0FVX3lxTE01ZF9rY3BXQ3dMS0tma1kxR0Fqd25LeDBWYTJvdVRrVE1TOFYzMGpVY2QtUVlQZXlKNk9WVXpRcXpnMDlXQXVVVkZyMUZNYWgxV0ctNWpMbU1qYTU2ZS0w?oc=5",
-     "provider": "google_news"
+     "title": "'산림사업 뇌물' 경찰, 영덕군청 압수수색",
+     "source": "YTN",
+     "published_at": "2026-12-29T13:12:00+09:00",
+     "url": "https://www.ytn.co.kr/_ln/0115_202612292112391319",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-29T22:30:00+09:00"
@@ -700,11 +700,11 @@
    "prev_rank": 8,
    "rank_change": "-",
    "traffic": "100+",
-   "heat_score": 45,
-   "news_count": 10,
+   "heat_score": 61,
+   "news_count": 12,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"장동민, MBC 연예대상 멀티 플레이어상 수상\" — 제주교통복지신문 등 10건이 함께 보도됐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"장동민, '2026 MBC 방송연예대상' 멀티플레이어상 수상\" — 국제뉴스 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "장동민 와이프",
     "장동민 아이큐",
@@ -721,7 +721,7 @@
      "from": "news"
     },
     {
-     "label": "수상",
+     "label": "플레이",
      "from": "news"
     },
     {
@@ -729,7 +729,7 @@
      "from": "news"
     },
     {
-     "label": "MBC",
+     "label": "결혼지옥",
      "from": "news"
     },
     {
@@ -751,54 +751,145 @@
    ],
    "articles": [
     {
-     "title": "장동민, MBC 연예대상 멀티 플레이어상 수상",
-     "source": "제주교통복지신문",
-     "published_at": "2026-12-30T01:29:30+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TY2NFSHlybVlnYVJ0Y1U4NTluVHB2YzJOeWRfX1lHTDRGRm8yb1JCUDYxd21aVnhVX3lxTm1ON3V2RlhwNnR5WnJRRk5jUnhQR1VxZGs3VGd5QmxPeVo2ag?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "장동민, '2026 MBC 방송연예대상' 멀티플레이어상 수상",
      "source": "국제뉴스",
-     "published_at": "2026-12-29T23:17:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyazRFRVVFS0xFSkVXY19GWm5LamQ5RUR2QWVKd21HYjdlQ3FCT19Ua21wMTVBTEdSbzh2QUhjaTEyaVFLVVdrY3dCeWdMTm1GT0pJQ250S1MxWEVfdWRqWXhOc0hKLXlfeTVfTkR3?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-29T10:30:00+09:00",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3796081",
+     "provider": "bing_news"
     },
     {
      "title": "장동민, 멀티플레이어상 수상에 \"도전하는 MBC의 정신 감사\"",
      "source": "iMBC 연예",
-     "published_at": "2026-12-29T23:16:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1paXFDYXNqSkFKSnh4ZTFRSFZ1TGhQR3IyN1BYV0R1V3pDY1dEQkQ5ZWRHeThVUTJCem9iWDFyVnE2WEJZZjd1TGVGRmh2clgzYjhmSjhXNDdXa3V1WG1GQQ?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-29T10:16:00+09:00",
+     "url": "https://enews.imbc.com/News/RetrieveNewsInfo/529838",
+     "provider": "bing_news"
     },
     {
      "title": "\"여보 사랑해\" 장동민, 멀티플레이어상 수상 [MBC방송연예대상]",
-     "source": "뉴스1",
-     "published_at": "2026-12-29T22:37:40+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tZ1pacnF4OHRqUklXV1I0aU5rVXprVy1pSjBXRHdSUnJ3ZkVBX3NYcTduNVM4d2k4UFpHWG55LUJQVG5sYlFIWV9FeVcxRkYwS2N0d1ZRWVotaWtsTW9tbQ?oc=5",
-     "provider": "google_news"
+     "source": "파이낸셜뉴스",
+     "published_at": "2026-12-29T09:38:00+09:00",
+     "url": "https://www.fnnews.com/news/202612292238340298",
+     "provider": "bing_news"
     },
     {
      "title": "장동민, 이런 모습은 처음…예상 밖 수상에 얼떨떨' \"여보 보고 있을지 모르겠는데\"[MBC연예대상]",
      "source": "SPOTV NEWS",
-     "published_at": "2026-12-29T22:32:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NeEpjVGptVlMtZXlVbFROd1ZiNUhqUkU1Q3J2dmktN0FQZ0lBVTJHclRyY1JxWm9jUV9USUtnMi13M1FMeXl5S0pwUHJGNDFJYXhuU0cwOHhFZklHM2RLTXdSZk5qZHROenpZVmswX1I?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-29T09:32:00+09:00",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027481",
+     "provider": "bing_news"
+    },
+    {
+     "title": "[MBC방송연예대상] 장동민, 멀티플레이어상 \"예상 못해, 와이프 키즈카페 갔는데\"",
+     "source": "조이뉴스24",
+     "published_at": "2026-12-29T09:32:00+09:00",
+     "url": "https://www.joynews24.com/view/9993244",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-29T22:30:00+09:00"
   },
   {
    "rank": 9,
+   "keyword": "저축은행",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "5000+",
+   "heat_score": 76,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"\"차라리 구단을 없애자\" vs \"시비 걸러 왔나\"…OK저축은행 '총재 상벌위…\" — 노컷뉴스 on MSN 등 12건이 함께 보도됐어요.",
+   "related_naver": [
+    "저축은행금리비교",
+    "저축은행중앙회",
+    "저축은행정기예금금리",
+    "저축은행특판",
+    "상호저축은행"
+   ],
+   "related_topics": [
+    {
+     "label": "OK저축은행",
+     "from": "news"
+    },
+    {
+     "label": "웰컴저축은행",
+     "from": "news"
+    },
+    {
+     "label": "KOVO",
+     "from": "news"
+    },
+    {
+     "label": "총재",
+     "from": "news"
+    },
+    {
+     "label": "저축은행중앙회",
+     "from": "suggest"
+    },
+    {
+     "label": "저축은행 금리 높은 곳 2026",
+     "from": "suggest"
+    },
+    {
+     "label": "저축은행 금리",
+     "from": "suggest"
+    },
+    {
+     "label": "저축은행 예금 금리",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "\"차라리 구단을 없애자\" vs \"시비 걸러 왔나\"…OK저축은행 '총재 상벌위 신고'로 번진 V리그 내홍",
+     "source": "노컷뉴스 on MSN",
+     "published_at": "2026-12-29T19:10:25+09:00",
+     "url": "https://www.msn.com/ko-kr/news/other/%EC%B0%A8%EB%9D%BC%EB%A6%AC-%EA%B5%AC%EB%8B%A8%EC%9D%84-%EC%97%86%EC%95%A0%EC%9E%90-vs-%EC%8B%9C%EB%B9%84-%EA%B1%B8%EB%9F%AC-%EC%99%94%EB%82%98-ok%EC%A0%80%EC%B6%95%EC%9D%80%ED%96%89-%EC%B4%9D%EC%9E%AC-%EC%83%81%EB%B2%8C%EC%9C%84-%EC%8B%A0%EA%B3%A0-%EB%A1%9C-%EB%B2%88%EC%A7%84-v%EB%A6%AC%EA%B7%B8-%EB%82%B4%ED%99%8D/ar-AA2kx8UF",
+     "provider": "bing_news"
+    },
+    {
+     "title": "OK저축은행, 연고 이전 1년 만에 '팀 해체' 언급… 대체 왜?",
+     "source": "한스경제",
+     "published_at": "2026-12-29T19:07:00+09:00",
+     "url": "https://www.hansbiz.co.kr/news/articleView.html?idxno=899183",
+     "provider": "bing_news"
+    },
+    {
+     "title": "OK저축은행, 연말에도 계열사에 부실채권 매각⋯공정위 심의 촉각",
+     "source": "이투데이",
+     "published_at": "2026-12-29T19:00:00+09:00",
+     "url": "https://www.etoday.co.kr/news/view/2666514",
+     "provider": "bing_news"
+    },
+    {
+     "title": "‘구단 해체’에 ‘총재 제소’로 맞불… KOVO-OK저축은행, 낯 뜨거운 전면전",
+     "source": "한국일보",
+     "published_at": "2026-12-29T18:30:00+09:00",
+     "url": "https://www.hankookilbo.com/news/article/A2026122917110001954",
+     "provider": "bing_news"
+    },
+    {
+     "title": "웰컴저축은행, 여름엔 무더위·겨울엔 한파 쉼터…전 영업점 개방",
+     "source": "e-science",
+     "published_at": "2026-12-29T18:26:00+09:00",
+     "url": "https://www.e-science.co.kr/news/articleView.html?idxno=143360",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-29T22:20:00+09:00"
+  },
+  {
+   "rank": 10,
    "keyword": "피싱",
    "prev_rank": 9,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "200+",
    "heat_score": 58,
-   "news_count": 79,
+   "news_count": 12,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"연말연시 피싱 기승…신고·예방법?\" — 톱스타뉴스 등 79건이 함께 보도됐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"경남 서창원농협, 장수대학생 보이스피싱 예방교육\" — 농민신문 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "피싱as",
     "피싱 뜻",
@@ -815,15 +906,15 @@
      "from": "news"
     },
     {
-     "label": "안랩",
-     "from": "news"
-    },
-    {
      "label": "연말연시",
      "from": "news"
     },
     {
-     "label": "예방",
+     "label": "연말정산",
+     "from": "news"
+    },
+    {
+     "label": "은행원",
      "from": "news"
     },
     {
@@ -845,136 +936,42 @@
    ],
    "articles": [
     {
-     "title": "연말연시 피싱 기승…신고·예방법?",
-     "source": "톱스타뉴스",
-     "published_at": "2026-12-30T00:43:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2RWU4b2I0dHprQTlQUF83akNfcWVLOERZZnBUbUV2QlVSeHNhZ1h6N2lXRnd4emZSZWpPMGtsTWJCWUI5QnY3QVlrMzhIemFzU0NobVFjT21fbm1QRm85VUpDaE8wS204dHQzODY5QlZfQQ?oc=5",
-     "provider": "google_news"
+     "title": "경남 서창원농협, 장수대학생 보이스피싱 예방교육",
+     "source": "농민신문",
+     "published_at": "2026-12-29T19:11:00+09:00",
+     "url": "https://www.nongmin.com/article/20261228500466",
+     "provider": "bing_news"
     },
     {
-     "title": "정읍署, 보이스피싱 예방 ‘농협 직원’ 감사장·포상금 수여",
-     "source": "전민일보",
-     "published_at": "2026-12-29T21:47:12+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLYmkwN09SbElGZ0Yyci1RX3ViVWN6dGZPN0V2WV9uNnpueUJ4ZGVYdTNnV3NfaGRSakRzVnJCcUVzTXc2SVFzOUgzSXFqSkJSV1JxaHJuQ1ZlZUp5UGRoZVZFNUdzcFU5RUdCQw?oc=5",
-     "provider": "google_news"
+     "title": "보이스피싱 속아 현금 인출하려던 고객 4명 끝까지 막아낸 은행원 2명, 경찰 표창",
+     "source": "인사이트",
+     "published_at": "2026-12-29T19:00:00+09:00",
+     "url": "https://www.insight.co.kr/news/587903",
+     "provider": "bing_news"
     },
     {
-     "title": "경산경찰, 보이스피싱 피해 예방 은행원 2명 표창",
-     "source": "대구신문",
-     "published_at": "2026-12-29T21:35:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jbmdmemxaenlVMTdFM2N6ZG1sdGQ3M1hSaEp6VF95c1lsOW5pZkFnb1JVb056ODBNWGpWYlNNMklTa1BaRWVsLXNDOXRYNV9odFpZZFAwS01xcXhGZ0dfemM4b01scTNuWUlz?oc=5",
-     "provider": "google_news"
+     "title": "경산 은행원 2명, 보이스피싱 막았다…5800만원 피해 예방",
+     "source": "경북도민일보",
+     "published_at": "2026-12-29T19:00:00+09:00",
+     "url": "https://www.hidomin.com/news/articleView.html?idxno=735828",
+     "provider": "bing_news"
     },
     {
-     "title": "“미수령 환급금 확인하세요”…연말연시 피싱 경고등 켜졌다",
+     "title": "\"출처 모르는 링크 열지 마세요\" … 연말연시 피싱 경고등 켜졌다",
      "source": "매일경제",
-     "published_at": "2026-12-29T19:40:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE12cXhsMG11QTRob2Q2dWNWa1NwNDRQeWdMQ1k2TXF5Wm4zdlhsb3ppNzFacFNSOGNtVG5QeGY4d2xDRkl0NU5HUW5tU0pqdw?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-29T18:19:00+09:00",
+     "url": "https://www.mk.co.kr/news/it/12245239",
+     "provider": "bing_news"
     },
     {
-     "title": "경산경찰, 은행원들의 세심한 대응으로 보이스피싱 피해 5800만 원 막아",
-     "source": "경북신문",
-     "published_at": "2026-12-29T18:59:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52NVY3bTg5SGh0Z283V0ljRHN2Y0dqckJ0elliUkFKOFE5aFhRS2szUG1kRFN3M1VCOGNORkt6QVJjT2h6eXVIMFlzcnhNSW5vLXZWelJwVTY?oc=5",
-     "provider": "google_news"
+     "title": "똑같은 인출 사유 ‘조카 결혼식 자금’…보이스피싱 막은 경산농협 직원들",
+     "source": "경북일보",
+     "published_at": "2026-12-29T17:47:00+09:00",
+     "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095944",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-29T22:20:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "삼성전기",
-   "prev_rank": 10,
-   "rank_change": "-",
-   "traffic": "10000+",
-   "heat_score": 67,
-   "news_count": 41,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"고점 물린 개미들 울상…주가 74% 오르고도 ‘손실권’\" — 아시아투데이 등 41건이 함께 보도됐어요.",
-   "related_naver": [
-    "삼성전기 주가",
-    "삼성전기 배당금",
-    "삼성전기 채용",
-    "삼성전기 주가전망",
-    "삼성전기우",
-    "삼성전기 연봉",
-    "삼성전기 성과급",
-    "삼성전기 특별보너스"
-   ],
-   "related_topics": [
-    {
-     "label": "AI",
-     "from": "news"
-    },
-    {
-     "label": "MLCC",
-     "from": "news"
-    },
-    {
-     "label": "LG이노텍",
-     "from": "news"
-    },
-    {
-     "label": "기판",
-     "from": "news"
-    },
-    {
-     "label": "삼성전기 주가",
-     "from": "suggest"
-    },
-    {
-     "label": "삼성전기 주가 전망",
-     "from": "suggest"
-    },
-    {
-     "label": "삼성전기 채용",
-     "from": "suggest"
-    },
-    {
-     "label": "삼성전기 주가 하락 이유",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "고점 물린 개미들 울상…주가 74% 오르고도 ‘손실권’",
-     "source": "아시아투데이",
-     "published_at": "2026-12-29T18:14:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtTEJsVGZ2V28weHQzMDU0RTFyOC14RENadlNUX2dRTWFyQ1VZMHJHUXhrdUloQjFvYnE5d2w4bkx1RFR2MXRxcXVQQWxDNG1mX2loRzVqSjE3WWZQemhOcXRSVngwUTdZbkFMUm9B?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "마이크론도 손잡았다…사상 초유 '2조 잭팟' 터진 한국 회사",
-     "source": "한국경제",
-     "published_at": "2026-12-29T17:38:29+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtalNDczdRWFd5ZXNlNUpZQlZ6bG0zeTNCMnlpTjBwVDRfSUJwNUcyNERvSHBaa05WcU9YNHM2LW9ZYmV2bkVmR052MEZ5NVRKT0MwN044SHlSdw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "MLCC 이을 장덕현의 선택…삼성전기, 실리콘 커패시터 1.5조 공급 임박",
-     "source": "이지경제",
-     "published_at": "2026-12-29T17:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6clBiOE9RVFpwQnNYX1VIX0x3eGl4VE05YTd4eGhBbzY5WVY1Wnplc0pxRzhIOUxZOV9UZmRzWWRLRGFqY0hSbjdXeTZfVnh3TTA0V0xRS2E2U0RfQXlvdl9WQVE4ZkcxT0pRbUVB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "포스트반도체라더니…코스피 톱10, '조·방·원' 동반 이탈",
-     "source": "이데일리",
-     "published_at": "2026-12-29T16:24:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYmRYdk1RdDFQVWJlVjNUalY0OVl2QUFla0NZZUJUeHgwVi1XMGdnZk9Lc0RzNVFSdzlvb2pBMDFtc2ZrdGJIWHVWbTBLcWVfUlBPRm94VHNteDlZSVFiZUpjM3RVd2xFSjloNGE5M1JzWlJVdzJqdGpKV2dwOFIzWg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "삼성전기 29일 1.09% 하락…90만7,000원 마감",
-     "source": "재경일보",
-     "published_at": "2026-12-29T15:50:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tREpXTWk0My1YakNkT0J0R05JaUxaT0JZRXdvdC1NUFkyUFhlUzhoQmw5VGdoZndGQktfUnZyYndES2ZvR2ZNVjQ3Yw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-29T22:00:00+09:00"
   }
  ],
  "daily": [
@@ -983,12 +980,12 @@
    "keyword": "감염",
    "heat_score": 100,
    "peak_heat": 87,
-   "appearances": 12,
+   "appearances": 13,
    "best_rank": 1,
-   "total_heat": 951.0,
-   "news_count": 88,
+   "total_heat": 1028.0,
+   "news_count": 12,
    "traffic": "500+",
-   "summary": "\"과수화상병 방제, 개화율 20%부터 감염 위험 경보 확인해야\" — 한국영농신문 등 88건이 함께 보도됐어요.",
+   "summary": "\"노로바이러스 감염 환자 7주째 증가세...'30초 이상 손씻기·어패류 등 1분…\" — geojejournal 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "감염 영어로",
     "감염내과",
@@ -997,23 +994,23 @@
    "related_topics": [
     "노로바이러스",
     "환자",
-    "7주째"
+    "위험"
    ],
    "first_seen": "2026-12-30T00:10:23+09:00",
-   "last_seen": "2026-12-30T02:55:24+09:00",
+   "last_seen": "2026-12-30T03:10:39+09:00",
    "in_realtime": true
   },
   {
    "rank": 2,
    "keyword": "김진수",
-   "heat_score": 87,
+   "heat_score": 88,
    "peak_heat": 81,
-   "appearances": 11,
+   "appearances": 12,
    "best_rank": 1,
-   "total_heat": 829.0,
-   "news_count": 55,
+   "total_heat": 905.0,
+   "news_count": 12,
    "traffic": "200+",
-   "summary": "\"김진수, FC서울 주장으로 10년 만의 K리그1 우승\" — 재경일보 등 55건이 함께 보도됐어요.",
+   "summary": "\"“미안해요 누나”…김진수, 6살 연상 아내 패싱 사과하고 서울 새집 공개\" — diarypoint.com 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "김진수 개그맨",
     "김진수 축구선수",
@@ -1025,32 +1022,32 @@
     "김정아"
    ],
    "first_seen": "2026-12-30T00:25:25+09:00",
-   "last_seen": "2026-12-30T02:55:24+09:00",
+   "last_seen": "2026-12-30T03:10:39+09:00",
    "in_realtime": true
   },
   {
    "rank": 3,
    "keyword": "우물",
-   "heat_score": 81,
+   "heat_score": 82,
    "peak_heat": 71,
-   "appearances": 12,
+   "appearances": 13,
    "best_rank": 3,
-   "total_heat": 775.0,
-   "news_count": 46,
+   "total_heat": 842.0,
+   "news_count": 12,
    "traffic": "100+",
-   "summary": "\"[어제의 상식, 오늘의 선택] ② '한 우물'만 파던 시대는 옛말…이직도 '스…\" — 월요신문 등 46건이 함께 보도됐어요.",
+   "summary": "\"목포시, ‘3·1독립운동탑’ 등 역사유산 2건 향토유산 지정\" — news21tongsin 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "우물집",
     "우물정자",
     "우물 정"
    ],
    "related_topics": [
-    "70대",
-    "남성",
-    "숨진"
+    "향토유산",
+    "지정",
+    "1독립운동탑"
    ],
    "first_seen": "2026-12-30T00:10:23+09:00",
-   "last_seen": "2026-12-30T02:55:24+09:00",
+   "last_seen": "2026-12-30T03:10:39+09:00",
    "in_realtime": true
   },
   {
@@ -1058,12 +1055,12 @@
    "keyword": "피싱",
    "heat_score": 79,
    "peak_heat": 68,
-   "appearances": 12,
+   "appearances": 13,
    "best_rank": 6,
-   "total_heat": 749.0,
-   "news_count": 79,
+   "total_heat": 807.0,
+   "news_count": 12,
    "traffic": "200+",
-   "summary": "\"연말연시 피싱 기승…신고·예방법?\" — 톱스타뉴스 등 79건이 함께 보도됐어요.",
+   "summary": "\"경남 서창원농협, 장수대학생 보이스피싱 예방교육\" — 농민신문 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "피싱as",
     "피싱 뜻",
@@ -1071,49 +1068,66 @@
    ],
    "related_topics": [
     "보이스피싱",
-    "안랩",
-    "연말연시"
+    "연말연시",
+    "연말정산"
    ],
    "first_seen": "2026-12-30T00:10:23+09:00",
-   "last_seen": "2026-12-30T02:55:24+09:00",
+   "last_seen": "2026-12-30T03:10:39+09:00",
    "in_realtime": true
   },
   {
    "rank": 5,
+   "keyword": "종합 부동산 세",
+   "heat_score": 69,
+   "peak_heat": 79,
+   "appearances": 10,
+   "best_rank": 1,
+   "total_heat": 705.0,
+   "news_count": 12,
+   "traffic": "200+",
+   "summary": "\"이 대통령 \"방해·장애물 많지만 아무리 막아도 한다\"…지방이전 쐐기(종합)\" — 파이낸셜뉴스 등 12건이 함께 보도됐어요.",
+   "related_naver": [
+    "종합부동산세 납부일",
+    "종합부동산세",
+    "종합부동산세 세율"
+   ],
+   "related_topics": [
+    "토지정보",
+    "경기도",
+    "용인특례시"
+   ],
+   "first_seen": "2026-12-30T00:55:24+09:00",
+   "last_seen": "2026-12-30T03:10:39+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 6,
    "keyword": "삼성전기",
-   "heat_score": 74,
+   "heat_score": 68,
    "peak_heat": 76,
    "appearances": 10,
    "best_rank": 7,
    "total_heat": 703.0,
    "news_count": 41,
    "traffic": "10000+",
-   "summary": "\"고점 물린 개미들 울상…주가 74% 오르고도 ‘손실권’\" — 아시아투데이 등 41건이 함께 보도됐어요.",
-   "related_naver": [
-    "삼성전기 주가",
-    "삼성전기 배당금",
-    "삼성전기 채용"
-   ],
-   "related_topics": [
-    "AI",
-    "MLCC",
-    "LG이노텍"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2026-12-30T00:10:23+09:00",
    "last_seen": "2026-12-30T02:55:24+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "영덕군청",
-   "heat_score": 66,
+   "heat_score": 67,
    "peak_heat": 64,
-   "appearances": 11,
+   "appearances": 12,
    "best_rank": 4,
-   "total_heat": 628.0,
-   "news_count": 26,
+   "total_heat": 692.0,
+   "news_count": 12,
    "traffic": "100+",
-   "summary": "\"경북경찰청 '산림사업 뇌물 혐의' 영덕군청 산림과 압수수색\" — 파이낸셜뉴스 등 26건이 함께 보도됐어요.",
+   "summary": "\"[2보] 경북경찰청, 영덕군청 산림과 압수수색\" — 경북매일 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "영덕군청 자유게시판",
     "영덕군청 홈페이지",
@@ -1122,48 +1136,48 @@
    "related_topics": [
     "압수수색",
     "산림과",
-    "경북경찰청"
+    "경찰"
    ],
    "first_seen": "2026-12-30T00:25:25+09:00",
-   "last_seen": "2026-12-30T02:55:24+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 7,
-   "keyword": "종합 부동산 세",
-   "heat_score": 66,
-   "peak_heat": 77,
-   "appearances": 9,
-   "best_rank": 1,
-   "total_heat": 626.0,
-   "news_count": 16,
-   "traffic": "200+",
-   "summary": "\"[춘추세평] 집, 이제는 '얼마나 오래 살았나'로 세금 매겨진다\" — 인천일보 등 16건이 함께 보도됐어요.",
-   "related_naver": [
-    "종합부동산세 납부일",
-    "종합부동산세",
-    "종합부동산세 세율"
-   ],
-   "related_topics": [
-    "종부세",
-    "실거주",
-    "아파트"
-   ],
-   "first_seen": "2026-12-30T00:55:24+09:00",
-   "last_seen": "2026-12-30T02:55:24+09:00",
+   "last_seen": "2026-12-30T03:10:39+09:00",
    "in_realtime": true
   },
   {
    "rank": 8,
+   "keyword": "ai",
+   "heat_score": 65,
+   "peak_heat": 91,
+   "appearances": 8,
+   "best_rank": 1,
+   "total_heat": 667.0,
+   "news_count": 12,
+   "traffic": "200+",
+   "summary": "\"[포토타임] 눈 치우고 제설제 뿌리고…서울 강서구, 전국 첫 AI 제설 로봇…\" — 중앙일보 등 12건이 함께 보도됐어요.",
+   "related_naver": [
+    "AI 안경",
+    "ai 뜻",
+    "ai 판독기"
+   ],
+   "related_topics": [
+    "시장",
+    "보안",
+    "수석"
+   ],
+   "first_seen": "2026-12-30T01:25:25+09:00",
+   "last_seen": "2026-12-30T03:10:39+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 9,
    "keyword": "장동민",
-   "heat_score": 62,
-   "peak_heat": 58,
-   "appearances": 12,
+   "heat_score": 64,
+   "peak_heat": 61,
+   "appearances": 13,
    "best_rank": 4,
-   "total_heat": 594.0,
-   "news_count": 10,
+   "total_heat": 655.0,
+   "news_count": 12,
    "traffic": "100+",
-   "summary": "\"장동민, MBC 연예대상 멀티 플레이어상 수상\" — 제주교통복지신문 등 10건이 함께 보도됐어요.",
+   "summary": "\"장동민, '2026 MBC 방송연예대상' 멀티플레이어상 수상\" — 국제뉴스 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "장동민 와이프",
     "장동민 아이큐",
@@ -1171,49 +1185,24 @@
    ],
    "related_topics": [
     "멀티플레이어상",
-    "수상",
+    "플레이",
     "MBC방송연예대상"
    ],
    "first_seen": "2026-12-30T00:10:23+09:00",
-   "last_seen": "2026-12-30T02:55:24+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 9,
-   "keyword": "ai",
-   "heat_score": 62,
-   "peak_heat": 91,
-   "appearances": 7,
-   "best_rank": 1,
-   "total_heat": 585.0,
-   "news_count": 100,
-   "traffic": "200+",
-   "summary": "\"이카리스크 랩스, 로봇·드론용 저전력 피지컬 AI 반도체 개발\" — 로봇신문 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "AI 안경",
-    "ai 뜻",
-    "ai 판독기"
-   ],
-   "related_topics": [
-    "AI로",
-    "내년",
-    "활용"
-   ],
-   "first_seen": "2026-12-30T01:25:25+09:00",
-   "last_seen": "2026-12-30T02:55:24+09:00",
+   "last_seen": "2026-12-30T03:10:39+09:00",
    "in_realtime": true
   },
   {
    "rank": 10,
    "keyword": "설현",
-   "heat_score": 54,
+   "heat_score": 58,
    "peak_heat": 93,
-   "appearances": 6,
+   "appearances": 7,
    "best_rank": 1,
-   "total_heat": 514.0,
-   "news_count": 89,
+   "total_heat": 599.0,
+   "news_count": 12,
    "traffic": "200+",
-   "summary": "\"'천천히 강렬하게' 설현, 민희로 무대 섰다..'별이 떨어지네' 라이브 영상…\" — 스타뉴스 등 89건이 함께 보도됐어요.",
+   "summary": "\"[노규민의 연예기자 시점] 리센느·베스티·설현·구자욱...'대상' 보다 시상자…\" — nc 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "설현 나무위키",
     "설현 나락",
@@ -1222,10 +1211,10 @@
    "related_topics": [
     "강렬하게",
     "천천히",
-    "천강"
+    "모임만"
    ],
    "first_seen": "2026-12-30T01:40:41+09:00",
-   "last_seen": "2026-12-30T02:55:24+09:00",
+   "last_seen": "2026-12-30T03:10:39+09:00",
    "in_realtime": true
   }
  ],
@@ -1235,5 +1224,5 @@
   "news_count": 89,
   "at": "2026-12-29T23:55:23+09:00"
  },
- "daily_runs": 12
+ "daily_runs": 13
 }
