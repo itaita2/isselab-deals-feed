@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-30",
- "updated_at": "2026-12-30T00:55:24+09:00",
- "updated_at_unix": 1798559724,
+ "updated_at": "2026-12-30T01:10:44+09:00",
+ "updated_at_unix": 1798560644,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 549,
+   "total": 555,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,16 +33,16 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-30T00:55:24+09:00"
+  "fetched_at": "2026-12-30T01:10:44+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "종합 부동산 세",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 73,
+   "heat_score": 71,
    "news_count": 16,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -133,14 +133,14 @@
   {
    "rank": 2,
    "keyword": "김진수",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 77,
-   "news_count": 50,
-   "news_new_1h": 8,
+   "heat_score": 76,
+   "news_count": 54,
+   "news_new_1h": 6,
    "news_provider": "Google News",
-   "summary": "\"동상이몽2, 김진수♥김정아\" — bnt뉴스 등 50건이 함께 보도됐어요.",
+   "summary": "\"김진수, FC서울 주장으로 10년 만의 K리그1 우승\" — 재경일보 등 54건이 함께 보도됐어요.",
    "related_naver": [
     "김진수 개그맨",
     "김진수 축구선수",
@@ -165,7 +165,7 @@
      "from": "news"
     },
     {
-     "label": "공개",
+     "label": "우승",
      "from": "news"
     },
     {
@@ -177,15 +177,22 @@
      "from": "suggest"
     },
     {
-     "label": "김진수 포스텍",
+     "label": "김진수 교수",
      "from": "suggest"
     },
     {
-     "label": "김진수 부인 김정아",
+     "label": "김진수 포스텍",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "김진수, FC서울 주장으로 10년 만의 K리그1 우승",
+     "source": "재경일보",
+     "published_at": "2026-12-30T00:47:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1wdXU5eDA1OG9mMElaWDVtZzVTVm5FUHJxRmJkMXFtWklfUGFWaW9TUTliWGEyazd0b0NVRXhmQ1FmMU5lOEJyaFkxcw?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "동상이몽2, 김진수♥김정아",
      "source": "bnt뉴스",
@@ -208,17 +215,10 @@
      "provider": "google_news"
     },
     {
-     "title": "김진수 동상이몽2 컴백 “희생은 저의 몫이라 생각했다”",
-     "source": "재경일보",
-     "published_at": "2026-12-30T00:17:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPTURPRi0yVXRuOXM4UksxYzhQZ20tVC13Sk14NUtaNTNGSE0xNFNoX292WXpZLTJueDJRMHdEa3ZRRU93TF83TnBZcw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘FC서울’ 김진수, 시상식서 대형사고..수상소감 ♥아내 패싱 “왜 그랬을까” (‘동상이몽2’)",
-     "source": "OSEN",
-     "published_at": "2026-12-30T00:09:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0ZE9ibFlKT1NuRnN1SnVtTWo2REZYclVuOE91YUZRel9xa1Z3cEtzR3JqcHpYSTR2UktwYzdsemNYUF96TzFKT3NUMEtRTmNkQWVfMQ?oc=5",
+     "title": "김진수, ♥6살 연상 아내 향한 감동의 편지...\"희생 고마워, 사랑해\"(동상이몽2)[종합]",
+     "source": "www.xportsnews.com",
+     "published_at": "2026-12-30T00:22:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12M1JIcjF6SC1QdENRUzlNeTY1OTRSemd2UVl5UzFDTkRBazBBaENJcFZ0SlR1bnBuT1h0M1hXQzJLUmZ0VV9ZWEI4MXlqbWEtdmpjcw?oc=5",
      "provider": "google_news"
     }
    ],
@@ -227,14 +227,14 @@
   {
    "rank": 3,
    "keyword": "감염",
-   "prev_rank": 2,
-   "rank_change": "▼1",
-   "traffic": "200+",
-   "heat_score": 78,
-   "news_count": 88,
+   "prev_rank": 3,
+   "rank_change": "-",
+   "traffic": "500+",
+   "heat_score": 80,
+   "news_count": 90,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"과수화상병 방제, 개화율 20%부터 감염 위험 경보 확인해야\" — 한국영농신문 등 88건이 함께 보도됐어요.",
+   "summary": "\"과수화상병 방제, 개화율 20%부터 감염 위험 경보 확인해야\" — 한국영농신문 등 90건이 함께 보도됐어요.",
    "related_naver": [
     "감염 영어로",
     "감염내과",
@@ -259,8 +259,12 @@
      "from": "news"
     },
     {
-     "label": "겨울철",
+     "label": "증가",
      "from": "news"
+    },
+    {
+     "label": "감염 도시 의 마법사",
+     "from": "suggest"
     },
     {
      "label": "감염된 테란",
@@ -272,10 +276,6 @@
     },
     {
      "label": "감염내과",
-     "from": "suggest"
-    },
-    {
-     "label": "감염충",
      "from": "suggest"
     }
    ],
@@ -321,12 +321,12 @@
   {
    "rank": 4,
    "keyword": "방송",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "500+",
-   "heat_score": 80,
+   "prev_rank": 4,
+   "rank_change": "-",
+   "traffic": "200+",
+   "heat_score": 74,
    "news_count": 100,
-   "news_new_1h": 5,
+   "news_new_1h": 2,
    "news_provider": "Google News",
    "summary": "\"[포토+] 구자욱, '멋진 모습으로 시상식 나들이' (MBC 방송연예대상)\" — 한국경제 등 100건이 함께 보도됐어요.",
    "related_naver": [
@@ -365,11 +365,11 @@
      "from": "suggest"
     },
     {
-     "label": "방송대학교",
+     "label": "방송통신대",
      "from": "suggest"
     },
     {
-     "label": "방송통신대",
+     "label": "방송대학교",
      "from": "suggest"
     }
    ],
@@ -415,12 +415,12 @@
   {
    "rank": 5,
    "keyword": "우물",
-   "prev_rank": 3,
-   "rank_change": "▼2",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "100+",
-   "heat_score": 65,
+   "heat_score": 63,
    "news_count": 47,
-   "news_new_1h": 1,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"[어제의 상식, 오늘의 선택] ② '한 우물'만 파던 시대는 옛말…이직도 '스…\" — 월요신문 등 47건이 함께 보도됐어요.",
    "related_naver": [
@@ -509,10 +509,10 @@
   {
    "rank": 6,
    "keyword": "영덕군청",
-   "prev_rank": 4,
-   "rank_change": "▼2",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "100+",
-   "heat_score": 58,
+   "heat_score": 56,
    "news_count": 26,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -549,11 +549,11 @@
      "from": "suggest"
     },
     {
-     "label": "영덕군청 조직도",
+     "label": "영덕군청 자유게시판",
      "from": "suggest"
     },
     {
-     "label": "영덕군청 자유게시판",
+     "label": "영덕군청 조직도",
      "from": "suggest"
     },
     {
@@ -603,10 +603,10 @@
   {
    "rank": 7,
    "keyword": "장동민",
-   "prev_rank": 5,
-   "rank_change": "▼2",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "100+",
-   "heat_score": 49,
+   "heat_score": 48,
    "news_count": 10,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -697,10 +697,10 @@
   {
    "rank": 8,
    "keyword": "피싱",
-   "prev_rank": 6,
-   "rank_change": "▼2",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 62,
+   "heat_score": 61,
    "news_count": 80,
    "news_new_1h": 1,
    "news_provider": "Google News",
@@ -741,11 +741,11 @@
      "from": "suggest"
     },
     {
-     "label": "피싱안심sos",
+     "label": "피싱아이즈",
      "from": "suggest"
     },
     {
-     "label": "피싱아이즈",
+     "label": "피싱안심sos",
      "from": "suggest"
     }
    ],
@@ -755,13 +755,6 @@
      "source": "톱스타뉴스",
      "published_at": "2026-12-30T00:43:47+09:00",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2RWU4b2I0dHprQTlQUF83akNfcWVLOERZZnBUbUV2QlVSeHNhZ1h6N2lXRnd4emZSZWpPMGtsTWJCWUI5QnY3QVlrMzhIemFzU0NobVFjT21fbm1QRm85VUpDaE8wS204dHQzODY5QlZfQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "안랩, 연말연시 피싱 주의보…예방 수칙 발표",
-     "source": "재경일보",
-     "published_at": "2026-12-29T23:49:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kd253djVGcUpIMXdKRGFGMVFHcFFZSE1CbWpQdHE3UVI0dFU3cmV4NU9YZC1pUGc1S0ZGRHJ2OTVUVVUwY25mS05iaw?oc=5",
      "provider": "google_news"
     },
     {
@@ -784,6 +777,13 @@
      "published_at": "2026-12-29T19:40:27+09:00",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE12cXhsMG11QTRob2Q2dWNWa1NwNDRQeWdMQ1k2TXF5Wm4zdlhsb3ppNzFacFNSOGNtVG5QeGY4d2xDRkl0NU5HUW5tU0pqdw?oc=5",
      "provider": "google_news"
+    },
+    {
+     "title": "누리랩 “스타벅스 5천원권 받으려다 스마트폰 해킹”…암호화폐 지갑까지 위협",
+     "source": "데일리시큐",
+     "published_at": "2026-12-29T18:20:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SWEl1RDFUSUFuajVjb3AxcTRGS3NYLVA0V3VWSWZnNnhDT3RvVzRnNkVXQklRaTJ2RENnRGZaVzdKMGpmTDN0TF9wZ29vSlVlMnFUTC10bUVoM2RBTUdKdXplZFk4aThOOE96aQ?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-29T22:20:00+09:00"
@@ -791,9 +791,9 @@
   {
    "rank": 9,
    "keyword": "삼성전기",
-   "prev_rank": 7,
-   "rank_change": "▼2",
-   "traffic": "5000+",
+   "prev_rank": 9,
+   "rank_change": "-",
+   "traffic": "10000+",
    "heat_score": 70,
    "news_count": 40,
    "news_new_1h": 0,
@@ -885,14 +885,14 @@
   {
    "rank": 10,
    "keyword": "철도망",
-   "prev_rank": 8,
-   "rank_change": "▼2",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "1000+",
-   "heat_score": 65,
+   "heat_score": 62,
    "news_count": 92,
-   "news_new_1h": 0,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"철도 투자 10년간 230.5조 원 '역대 최대'…지방 광역급행망 확충\" — 한국방송뉴스 등 92건이 함께 보도됐어요.",
+   "summary": "\"잠실~화성 30분대 이동·위례과천선은 의왕까지… 수도권 철도망 확 바뀐다\" — 머니투데이 등 92건이 함께 보도됐어요.",
    "related_naver": [
     "5차 국가철도망",
     "군산 철도마을",
@@ -925,19 +925,26 @@
      "from": "suggest"
     },
     {
-     "label": "철도망 지도",
-     "from": "suggest"
-    },
-    {
      "label": "철도망 구축계획",
      "from": "suggest"
     },
     {
-     "label": "철도망 뜻",
+     "label": "철도망 지도",
+     "from": "suggest"
+    },
+    {
+     "label": "철도망 공청회",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "잠실~화성 30분대 이동·위례과천선은 의왕까지… 수도권 철도망 확 바뀐다",
+     "source": "머니투데이",
+     "published_at": "2026-12-30T00:20:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zd2RyUmJvNEw3eTZGMW1wRUxyTDJWLV9ZM0dSd0ZtbW41UHNDUGpIR0s3ZGVVU0daeEk0UDZCQThJbEtuVFlqSG9UVk5VWGpaUlBNb19CMkItVDljQm5vTklwSHBvLVlrM0HSAW9BVV95cUxNU2tNTkN2UzhGc1NSQ3lGQ013Q0xnWVRab25ZaTI2U3J3QVVsR0JYMmEwdTA4R3JkSkp0eHFYNkRQd20tbGFXTnNCdEFVcUpSSUJrR2RUWTNVeGRvN09hRDZ2c2ZKOVJRcmp5YzBqSTg?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "철도 투자 10년간 230.5조 원 '역대 최대'…지방 광역급행망 확충",
      "source": "한국방송뉴스",
@@ -965,13 +972,6 @@
      "published_at": "2026-12-29T20:23:56+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBibjZKMzNsNkd1dlM0eDlZRkx6NmpoUDRxbzgxVW9TMG80amRENGtZVFVTRFZ3ZFNJRUhXWlkxZk4xWmNzczR6ampWMjRlRzB0eHZhUWFILWNDZkNmSEpZcmMzM3k?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "10년간 ‘역대 최대’ 230조 투입…전국 철도망 23% 늘린다",
-     "source": "경향신문",
-     "published_at": "2026-12-29T20:16:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiTE4yZVBsS1R6ZjM1R3Brb3I3eDdSbHlLcjNEbm5MUERZcmtzYTNybTY3cUpPTjBiVndPSEtNQWhuR2VPRndNNDBqLVN3NER2dXotNllRMW5xR21aWTBF0gFfQVVfeXFMUGJMTjJlUGxLVHpmMzVHcGtvcjd4N1JseUtyM0RubkxQRFlya3NhM3JtNjdxSk9OMGJWd09IS01BaG5HZU9Gd000MGotU3c0RHZ1ei02WVExbnFHbVpZMEU?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-29T22:00:00+09:00"
@@ -983,12 +983,12 @@
    "keyword": "감염",
    "heat_score": 100,
    "peak_heat": 84,
-   "appearances": 4,
+   "appearances": 5,
    "best_rank": 1,
-   "total_heat": 324.0,
-   "news_count": 88,
-   "traffic": "200+",
-   "summary": "\"과수화상병 방제, 개화율 20%부터 감염 위험 경보 확인해야\" — 한국영농신문 등 88건이 함께 보도됐어요.",
+   "total_heat": 404.0,
+   "news_count": 90,
+   "traffic": "500+",
+   "summary": "\"과수화상병 방제, 개화율 20%부터 감염 위험 경보 확인해야\" — 한국영농신문 등 90건이 함께 보도됐어요.",
    "related_naver": [
     "감염 영어로",
     "감염내과",
@@ -1000,19 +1000,19 @@
     "7주째"
    ],
    "first_seen": "2026-12-30T00:10:23+09:00",
-   "last_seen": "2026-12-30T00:55:24+09:00",
+   "last_seen": "2026-12-30T01:10:44+09:00",
    "in_realtime": true
   },
   {
    "rank": 2,
    "keyword": "삼성전기",
-   "heat_score": 92,
+   "heat_score": 91,
    "peak_heat": 76,
-   "appearances": 4,
+   "appearances": 5,
    "best_rank": 7,
-   "total_heat": 298.0,
+   "total_heat": 368.0,
    "news_count": 40,
-   "traffic": "5000+",
+   "traffic": "10000+",
    "summary": "\"고점 물린 개미들 울상…주가 74% 오르고도 ‘손실권’\" — 아시아투데이 등 40건이 함께 보도됐어요.",
    "related_naver": [
     "삼성전기 주가",
@@ -1025,17 +1025,17 @@
     "MLCC"
    ],
    "first_seen": "2026-12-30T00:10:23+09:00",
-   "last_seen": "2026-12-30T00:55:24+09:00",
+   "last_seen": "2026-12-30T01:10:44+09:00",
    "in_realtime": true
   },
   {
    "rank": 3,
    "keyword": "우물",
-   "heat_score": 86,
+   "heat_score": 84,
    "peak_heat": 71,
-   "appearances": 4,
+   "appearances": 5,
    "best_rank": 3,
-   "total_heat": 278.0,
+   "total_heat": 341.0,
    "news_count": 47,
    "traffic": "100+",
    "summary": "\"[어제의 상식, 오늘의 선택] ② '한 우물'만 파던 시대는 옛말…이직도 '스…\" — 월요신문 등 47건이 함께 보도됐어요.",
@@ -1050,20 +1050,20 @@
     "숨진"
    ],
    "first_seen": "2026-12-30T00:10:23+09:00",
-   "last_seen": "2026-12-30T00:55:24+09:00",
+   "last_seen": "2026-12-30T01:10:44+09:00",
    "in_realtime": true
   },
   {
    "rank": 4,
    "keyword": "철도망",
-   "heat_score": 86,
+   "heat_score": 84,
    "peak_heat": 71,
-   "appearances": 4,
+   "appearances": 5,
    "best_rank": 8,
-   "total_heat": 278.0,
+   "total_heat": 340.0,
    "news_count": 92,
    "traffic": "1000+",
-   "summary": "\"철도 투자 10년간 230.5조 원 '역대 최대'…지방 광역급행망 확충\" — 한국방송뉴스 등 92건이 함께 보도됐어요.",
+   "summary": "\"잠실~화성 30분대 이동·위례과천선은 의왕까지… 수도권 철도망 확 바뀐다\" — 머니투데이 등 92건이 함께 보도됐어요.",
    "related_naver": [
     "5차 국가철도망",
     "군산 철도마을",
@@ -1075,17 +1075,17 @@
     "반영"
    ],
    "first_seen": "2026-12-30T00:10:23+09:00",
-   "last_seen": "2026-12-30T00:55:24+09:00",
+   "last_seen": "2026-12-30T01:10:44+09:00",
    "in_realtime": true
   },
   {
    "rank": 5,
    "keyword": "피싱",
-   "heat_score": 82,
+   "heat_score": 81,
    "peak_heat": 68,
-   "appearances": 4,
+   "appearances": 5,
    "best_rank": 6,
-   "total_heat": 266.0,
+   "total_heat": 327.0,
    "news_count": 80,
    "traffic": "200+",
    "summary": "\"연말연시 피싱 기승…신고·예방법?\" — 톱스타뉴스 등 80건이 함께 보도됐어요.",
@@ -1100,20 +1100,20 @@
     "연말연시"
    ],
    "first_seen": "2026-12-30T00:10:23+09:00",
-   "last_seen": "2026-12-30T00:55:24+09:00",
+   "last_seen": "2026-12-30T01:10:44+09:00",
    "in_realtime": true
   },
   {
    "rank": 6,
    "keyword": "김진수",
-   "heat_score": 73,
+   "heat_score": 78,
    "peak_heat": 81,
-   "appearances": 3,
+   "appearances": 4,
    "best_rank": 1,
-   "total_heat": 238.0,
-   "news_count": 50,
+   "total_heat": 314.0,
+   "news_count": 54,
    "traffic": "200+",
-   "summary": "\"동상이몽2, 김진수♥김정아\" — bnt뉴스 등 50건이 함께 보도됐어요.",
+   "summary": "\"김진수, FC서울 주장으로 10년 만의 K리그1 우승\" — 재경일보 등 54건이 함께 보도됐어요.",
    "related_naver": [
     "김진수 개그맨",
     "김진수 축구선수",
@@ -1125,17 +1125,17 @@
     "김정아"
    ],
    "first_seen": "2026-12-30T00:25:25+09:00",
-   "last_seen": "2026-12-30T00:55:24+09:00",
+   "last_seen": "2026-12-30T01:10:44+09:00",
    "in_realtime": true
   },
   {
    "rank": 7,
    "keyword": "장동민",
-   "heat_score": 67,
+   "heat_score": 66,
    "peak_heat": 58,
-   "appearances": 4,
+   "appearances": 5,
    "best_rank": 4,
-   "total_heat": 217.0,
+   "total_heat": 265.0,
    "news_count": 10,
    "traffic": "100+",
    "summary": "\"장동민, '2026 MBC 방송연예대상' 멀티플레이어상 수상\" — 국제뉴스 등 10건이 함께 보도됐어요.",
@@ -1150,51 +1150,17 @@
     "MBC방송연예대상"
    ],
    "first_seen": "2026-12-30T00:10:23+09:00",
-   "last_seen": "2026-12-30T00:55:24+09:00",
+   "last_seen": "2026-12-30T01:10:44+09:00",
    "in_realtime": true
   },
   {
    "rank": 8,
-   "keyword": "새해",
-   "heat_score": 67,
-   "peak_heat": 72,
-   "appearances": 3,
-   "best_rank": 9,
-   "total_heat": 216.0,
-   "news_count": 100,
-   "traffic": "2000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-30T00:10:23+09:00",
-   "last_seen": "2026-12-30T00:40:24+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 9,
-   "keyword": "공공",
-   "heat_score": 60,
-   "peak_heat": 65,
-   "appearances": 3,
-   "best_rank": 10,
-   "total_heat": 195.0,
-   "news_count": 100,
-   "traffic": "1000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-30T00:10:23+09:00",
-   "last_seen": "2026-12-30T00:40:24+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 10,
    "keyword": "영덕군청",
-   "heat_score": 57,
+   "heat_score": 60,
    "peak_heat": 64,
-   "appearances": 3,
+   "appearances": 4,
    "best_rank": 4,
-   "total_heat": 186.0,
+   "total_heat": 242.0,
    "news_count": 26,
    "traffic": "100+",
    "summary": "\"경북경찰청 '산림사업 뇌물 혐의' 영덕군청 산림과 압수수색\" — 파이낸셜뉴스 등 26건이 함께 보도됐어요.",
@@ -1209,8 +1175,50 @@
     "경북경찰청"
    ],
    "first_seen": "2026-12-30T00:25:25+09:00",
-   "last_seen": "2026-12-30T00:55:24+09:00",
+   "last_seen": "2026-12-30T01:10:44+09:00",
    "in_realtime": true
+  },
+  {
+   "rank": 9,
+   "keyword": "방송",
+   "heat_score": 58,
+   "peak_heat": 82,
+   "appearances": 3,
+   "best_rank": 2,
+   "total_heat": 236.0,
+   "news_count": 100,
+   "traffic": "200+",
+   "summary": "\"[포토+] 구자욱, '멋진 모습으로 시상식 나들이' (MBC 방송연예대상)\" — 한국경제 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "방송편성표",
+    "방송통신대학교",
+    "방송대"
+   ],
+   "related_topics": [
+    "방송연예대상",
+    "MBC",
+    "MBC방송연예대상"
+   ],
+   "first_seen": "2026-12-30T00:10:23+09:00",
+   "last_seen": "2026-12-30T01:10:44+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 10,
+   "keyword": "새해",
+   "heat_score": 53,
+   "peak_heat": 72,
+   "appearances": 3,
+   "best_rank": 9,
+   "total_heat": 216.0,
+   "news_count": 100,
+   "traffic": "2000+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-30T00:10:23+09:00",
+   "last_seen": "2026-12-30T00:40:24+09:00",
+   "in_realtime": false
   }
  ],
  "yesterday": {
@@ -1219,5 +1227,5 @@
   "news_count": 89,
   "at": "2026-12-29T23:55:23+09:00"
  },
- "daily_runs": 4
+ "daily_runs": 5
 }
