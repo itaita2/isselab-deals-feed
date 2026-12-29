@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-29",
- "updated_at": "2026-12-29T17:40:26+09:00",
- "updated_at_unix": 1798533626,
+ "updated_at": "2026-12-29T17:55:25+09:00",
+ "updated_at_unix": 1798534525,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,31 +22,219 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 9,
-   "total": 492,
+   "ok": 10,
+   "total": 595,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 1,
-   "total": 12,
-   "http": 200
+   "ok": 0,
+   "total": 0,
+   "http": null
   },
   "news_provider_last": "google_news",
-  "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-29T17:40:26+09:00"
+  "news_provider": "Google News",
+  "fetched_at": "2026-12-29T17:55:25+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "김민",
+   "keyword": "코스피",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "5000+",
+   "heat_score": 100,
+   "news_count": 100,
+   "news_new_1h": 12,
+   "news_provider": "Google News",
+   "summary": "\"외국인 48조 벌어 脫코리아...개인, 코스피 7764까지 올라야 본전\" — 뉴스핌 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "코스피랩",
+    "코스피지수",
+    "코스피200",
+    "코스피 야간선물",
+    "코스피 코스닥 뜻",
+    "코스피 뜻",
+    "코스피 주가",
+    "코스피 코스닥"
+   ],
+   "related_topics": [
+    {
+     "label": "회복",
+     "from": "news"
+    },
+    {
+     "label": "상승",
+     "from": "news"
+    },
+    {
+     "label": "5200선",
+     "from": "news"
+    },
+    {
+     "label": "코스닥",
+     "from": "news"
+    },
+    {
+     "label": "코스피지수",
+     "from": "suggest"
+    },
+    {
+     "label": "코스피랩",
+     "from": "suggest"
+    },
+    {
+     "label": "코스피 주가",
+     "from": "suggest"
+    },
+    {
+     "label": "코스피 야간선물",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "외국인 48조 벌어 脫코리아...개인, 코스피 7764까지 올라야 본전",
+     "source": "뉴스핌",
+     "published_at": "2026-12-29T17:42:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VSDBERWh5UTRBd0ZNNmc4LWNOOXhYLXJnZkFBcXI3UjRqeldZRXp6ZzBpZkNDRWhMNHJzNWg1YzV5M0pZMEZrN1ljeWNpckc2SWdzdmxFYm1NMTFk?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "코스피, 개인 매수세에 1.9% 반등…5200선 회복",
+     "source": "코리아리포트",
+     "published_at": "2026-12-29T17:27:46+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UWFV6ZXplNTZtTnZJWmV1dnFyV2hYbWl2MFpEN3d4cU1uVE9lZFBqNDZhVDNLZkFWSUlHc2NZTUtMcFI5eVQwZ2JkZk5OS05YQk1QbTFNaEhkc0xqOU40eE1lMll5b1RDTjE1WU4wejc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "코스피, 개인 매수세에 1.93% 반등…5200선 회복",
+     "source": "인더스트리뉴스",
+     "published_at": "2026-12-29T17:26:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oaFl5N1dfU19teTg4VGZYbmxaUzN2anZ3MmwwcXBKNUYzbm5aU2RqMy1hTzJYNlE0Y0c3T3ZqMmVnc2hUU25xMVVVMVdQd2NQMjQ1UEdsQ0NGdF9BQW9QUmdIM1pCYU5BbHRzaFJOVW15Zw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "코스피, 대외 불확실성 뚫고 5200선 회복…코스닥 3%대 급등",
+     "source": "굿모닝경제",
+     "published_at": "2026-12-29T17:23:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iM2F1MlB4dk5FTHZ6bVFKWWpmUXNXb2V5MjZyVFlIdmlRNGlKUGlWV3VPcHVFb2N2clV3QzNocFFOUEdqdXI4dWRfWjVkYWZxekMzTUFwbWlKTzZQdzJKTk9TZ25NR1hLX1lQbw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "코스피, 개인 매수세에 1.93% 반등…하루 만에 5200선 회복",
+     "source": "뉴시안",
+     "published_at": "2026-12-29T17:18:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0VU9oSXUxTnllbjhtdENMMHc2enpzUWJ5MU9pQzB6ZFhuOHluMk53R05qbDdXMVZGSmNZYnBhRXJyaGJuUFJlTy1jdlhfOUgtY3lSZWkxQTdvbW5SU1MyTU81TTRKNW9ZVWF4Ug?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-29T16:50:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "국민건강보험공단",
    "prev_rank": null,
    "rank_change": "NEW",
    "traffic": "500+",
-   "heat_score": 91,
-   "news_count": 78,
-   "news_new_1h": 5,
+   "heat_score": 86,
+   "news_count": 91,
+   "news_new_1h": 4,
    "news_provider": "Google News",
-   "summary": "\"'나혼산' 김민, 방송 출연료 전액 1000만원 기부...독거노인 지원\" — entersia.net 등 78건이 함께 보도됐어요.",
+   "summary": "\"건보공단 '직급 부풀리기' 인건비 5,192억 초과 집행\" — 메디칼트리뷴 등 91건이 함께 보도됐어요.",
+   "related_naver": [
+    "국민건강보험공단 고객센터",
+    "국민건강보험공단전화번호",
+    "국민건강보험공단 채용",
+    "국민건강보험공단 위치",
+    "국민건강보험공단 홈페이지",
+    "국민건강보험공단 연봉",
+    "국민건강보험공단 영업시간",
+    "국민건강보험공단 일산병원"
+   ],
+   "related_topics": [
+    {
+     "label": "건보공단",
+     "from": "news"
+    },
+    {
+     "label": "공개",
+     "from": "news"
+    },
+    {
+     "label": "고액",
+     "from": "news"
+    },
+    {
+     "label": "인건비",
+     "from": "news"
+    },
+    {
+     "label": "국민건강보험공단 홈페이지",
+     "from": "suggest"
+    },
+    {
+     "label": "국민건강보험공단 채용",
+     "from": "suggest"
+    },
+    {
+     "label": "국민건강보험공단 고객센터",
+     "from": "suggest"
+    },
+    {
+     "label": "국민건강보험공단 노인장기요양보험",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "건보공단 '직급 부풀리기' 인건비 5,192억 초과 집행",
+     "source": "메디칼트리뷴",
+     "published_at": "2026-12-29T17:40:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iWDYwVHNDcTl1cU5uNDNsc3RVaHlaNGo0bU5aMFdqYmtxTWg4ZDJQa08tc1dZYkNqMWI3R3A4T3A2Z2VtVGR5SlRjZXRQQWJnTDdEeTBqeHVIajh3TGx0VUxleUFvaVk5ZF8yeUpWYW9pQVdCWEE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "의협 “보험료 도둑질한 건보공단에 경찰권 부여한다고?”",
+     "source": "의학신문",
+     "published_at": "2026-12-29T17:38:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jLVdtWkVwbTJhYndUa1NNbzZGa2Npck1uVjh1SGFRWWlIZjNGWGdvMkRtUWxZeEI5alZJMWw2SENLY1N3QjVIQmh6NVdvemRJQUU5MHZDMVl5UFgwTHhMcU5yeGRoeUV1bWc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "건보 요양급여비용 차등 지급·공공정책급여 도입…지역가산 본인부담 면제",
+     "source": "팍스메디컬뉴스",
+     "published_at": "2026-12-29T17:02:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MRWVhamYyMm83RzE3aDJFOTRmMGpESjN0eV9xRFplemhWUjF0LTM2VzhiNG15SDBsZjZHakpNaTFkdi04WTRYR3VIVzA2djB1dk5KUHhzYkt5SGctdnhtbWMwV0FDa01lYVpvZGd2VGM?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "건보공단, 4대 사회보험료 고액·상습체납자 1만 5710명 명단 공개",
+     "source": "팜뉴스",
+     "published_at": "2026-12-29T16:55:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtVlZhQnpaV3ljWkdaQXZMbzRERTZRQkpCRkJYdzRHUThKWHlVLUs3aHM1MHJRUzJWZ21rZFBQU21FemJlS0RMVWRqWWQxQlA2ZGJxMFlKYTlwWTdHT0xyc2RFSHZ1Q1RnNDZYdQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "강원대 강원LRS공유대학, 국민건강보험공단 로컬기업탐방 운영… 도내 8개 대학 45명 참여",
+     "source": "스포트라이트유",
+     "published_at": "2026-12-29T16:51:49+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPc0IzM1pxcUwycC0xYmhIYkQ3WmZHRURRQ2ZZaXo5MHJKME14amt4amh5ZTh3WVQ0S1JKNzRwWDcwdm1XWV91dXFva18yRFhMclZKbHFKNEdtVjlTSjZZbEFYQmNXZGhrLVJoX1RiR1puTnZVdmx0Y0RCVjlRU3NOTnZMNnpvNG0yUm5JNnFnWVQtQmdNQ3c1Q1JzTjY3OV9hTm03dDIxWnRCcm1PYlc3Y3RCeFlGYjVXNXZpa1Fmb2JLV0cwOC1YOHBTUTJoWjJmUHNNTnZDbWJIQXFaZFNYY2JzZjRoQ1dBNmRBNFY5ekk0MUhGTUVlc0d0R2dwUWJUcXg0cXBNbFhJQUtTbWppVjUwVmNxVk9MVDdWNExnZzBXTXpnTDc2alZNb01ZR2sxdU55WlJYUDFHencyZ0NZTXlDaWIxNVlxZUE?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-29T16:40:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "김민",
+   "prev_rank": 1,
+   "rank_change": "▼2",
+   "traffic": "1000+",
+   "heat_score": 85,
+   "news_count": 79,
+   "news_new_1h": 4,
+   "news_provider": "Google News",
+   "summary": "\"'나혼산' 김민, 방송 출연료 전액 1000만원 기부...독거노인 지원\" — entersia.net 등 79건이 함께 보도됐어요.",
    "related_naver": [
     "김민석",
     "김민 배우",
@@ -100,6 +288,13 @@
      "provider": "google_news"
     },
     {
+     "title": "김민 예능·다큐 출연 수익 전액 기부…사랑의열매에 1천만원",
+     "source": "재경일보",
+     "published_at": "2026-12-29T17:12:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4wbGkxQTJlMG5fSXJza0lMRFhvYmY0bHBCT2djNnU2dV9VdG5SQkhwN2RWWTlheDZvLTVjREhZd29BYnZtZEhaaXMzZw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "김민, 출연료 천만원 기부…\"'나혼산' 수입, 어르신 지원\"",
      "source": "디스패치",
      "published_at": "2026-12-29T17:07:00+09:00",
@@ -119,24 +314,17 @@
      "published_at": "2026-12-29T16:54:29+09:00",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50SVN3M0dzSUVMdTFVODNaTWVucVNJNkdxMC1KT2NDZ0hGVEVfQ3ZqZUdaaHJBTkFTTHYwX2ZZUUJaWllqV1l4SUpwWXU2Ynp1SVN5V1VaeDVTN09hSWQwYXJNc1ozd3NDQVp0N083dktQMXfSAXhBVV95cUxQN3dDQlZvc1NrWnRHX1VBbXBIOG0zdFNab1FUS1l3eS1mQlZrS3RlRGNmZHpOUl9fSjI5LTM4djZHRDBmQVA0cTE1bENmUmVRLU9FT19WR1VPUU5uUGRmZ3NIZGh4ZjA4YW16TUIxYWdYal9GU2RadjI?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "배우 김민, '나 혼자 산다' 출연료 전액 기부",
-     "source": "데일리안",
-     "published_at": "2026-12-29T16:46:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPeTNQNWhHMW1MMEttYnA2T0t6STBVTzBvZ19GU1Z3czhXcWc3WVZyRW81S1lpZ1RHRi1PTVhfaGJ5bVV0OERodDk2MFpRU1g5TkxaLVJKV0ZCMFV4Yk0zc19EYXRVNk0tenVKMEVXOWtUa01JR1Z6NXVIWmd1aVBMWnBCeGdvbVJOSUI1S09GaEVqMWxqb0J0MGRmQzRiNVFXX05kM1p0Q0NtbHpFcmQ4RGxtV0t2VkJ3MmIyc3prT0xjRTAwTXJaUGpBdVRTczJBMXpla3l2WGdETW81TzVSX3lLWkZJREdqenBNbllYdDdlLTZTMWhwOFlGcTFMaVBEek0yY2lTYUpWWmZNZWc?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-29T16:30:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 4,
    "keyword": "여군",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "200+",
-   "heat_score": 68,
+   "prev_rank": 2,
+   "rank_change": "▼2",
+   "traffic": "500+",
+   "heat_score": 63,
    "news_count": 6,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -157,15 +345,15 @@
      "from": "news"
     },
     {
-     "label": "이지영",
-     "from": "news"
-    },
-    {
      "label": "선원",
      "from": "news"
     },
     {
-     "label": "취임",
+     "label": "멈춰야",
+     "from": "news"
+    },
+    {
+     "label": "소통한",
      "from": "news"
     },
     {
@@ -195,6 +383,13 @@
     },
     {
      "title": "\"배 멈춰야 구합니다\" 한국어로 소통한 美여군…응급 韓선원 살렸다",
+     "source": "Howl.Link",
+     "published_at": "2026-12-28T10:54:12+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBKR3BjY2tyZTZwdnljUkZjRmhzNERib21fTVo2TTNtTDRmUWZwb09lTUFad1VIZTJMUXVR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"배 멈춰야 구합니다\" 한국어로 소통한 美여군…응급 韓선원 살렸다",
      "source": "뉴스1",
      "published_at": "2026-12-28T10:53:10+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jdjZ0QmE3ZmpUdjNCdjdBVWhLN1dadTdUR29ZY2V5d0hZS2laZXMzT29GdE95bjJjRFEtU3lWLXZrcWNrSG9tWW5Bd0VWZlZ3akp4Zlh6V0s?oc=5",
@@ -208,13 +403,6 @@
      "provider": "google_news"
     },
     {
-     "title": "공군 성폭력 추가 폭로…\"하사가 여군 다수 불법촬영\"",
-     "source": "JTBC",
-     "published_at": "2026-12-27T22:37:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtUTlQLWVsc3gzX1JxY1BzczNvZVdwYktMRDZ2LVhIZEZDZTd6ZUNNXzZaQkhkSzBDaV83a1FKZi16Q2xYN1Y4MFVXei14SFkyNVA3Wg?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "대한민국 육군 사상 첫 여군 특공연대장 탄생…5군단 이지영 대령 23일 취임",
      "source": "문화일보",
      "published_at": "2026-12-27T11:24:43+09:00",
@@ -225,16 +413,16 @@
    "pub_at": "2026-12-29T16:30:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 5,
    "keyword": "오상욱",
-   "prev_rank": 1,
+   "prev_rank": 3,
    "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 65,
-   "news_count": 7,
-   "news_new_1h": 1,
+   "heat_score": 57,
+   "news_count": 8,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"하루카 토요다·오상욱, 열애설 재점화…왜?\" — 톱스타뉴스 등 7건이 함께 보도됐어요.",
+   "summary": "\"하루카 토요다·오상욱 열애설 근황\" — bnt뉴스 등 8건이 함께 보도됐어요.",
    "related_naver": [
     "펜싱 오상욱",
     "오상욱 나무위키",
@@ -281,6 +469,13 @@
    ],
    "articles": [
     {
+     "title": "하루카 토요다·오상욱 열애설 근황",
+     "source": "bnt뉴스",
+     "published_at": "2026-12-29T17:45:47+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsNFh3UVl4dFdPZF8ya2ZoaFNHeDI0cGZsZHNZY0FPSkExS1NUUDdFV0Y0QVlqcXEtZDVXdlp3TVFzamhraHNER0xpUWRkdEFBb0VLeW5OMVN1S3VBeW9lTDdteG4?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "하루카 토요다·오상욱, 열애설 재점화…왜?",
      "source": "톱스타뉴스",
      "published_at": "2026-12-29T17:24:39+09:00",
@@ -307,24 +502,17 @@
      "published_at": "2026-12-29T11:48:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMDluOXdvNzFncDNmWGo1b1JkRy1iMHRXZlN2bWhiVDR0cHNlSlNleEhvVzRFZk9KMFZLTUpSOUxnMjRpWVVPRkI3U3hmMERQdmdaWlowaVNJR1A5RFFrcUFLSnlEYW43dENzSS1MOG90SDZPU245U2JFaC1iYy1vdGRnTHdYTTFyWXdLRHNiUQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "'오상욱 열애설' 하루카, 흰 패딩 男에 와락 안겨 입맞춤…공개연애 못 참았나 [핫피플]",
-     "source": "OSEN",
-     "published_at": "2026-12-29T11:48:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yNTE5cTh4OHRnYjNSQTJoRUFJaFlLcUhXTjg3LW16azdJeFdfbjBhaFM1SmdWUEFqcVNVSTB6bVdOcVljb1hJT2RFbUhSb1RzYlVxMQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-29T16:10:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 6,
    "keyword": "노화",
-   "prev_rank": 2,
+   "prev_rank": 4,
    "rank_change": "▼2",
    "traffic": "2000+",
-   "heat_score": 88,
+   "heat_score": 78,
    "news_count": 65,
    "news_new_1h": 2,
    "news_provider": "Google News",
@@ -369,7 +557,7 @@
      "from": "suggest"
     },
     {
-     "label": "노화도",
+     "label": "노화 영어로",
      "from": "suggest"
     }
    ],
@@ -413,16 +601,16 @@
    "pub_at": "2026-12-29T15:50:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 7,
    "keyword": "김병주",
-   "prev_rank": 3,
+   "prev_rank": 5,
    "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 75,
-   "news_count": 90,
-   "news_new_1h": 10,
+   "heat_score": 66,
+   "news_count": 91,
+   "news_new_1h": 12,
    "news_provider": "Google News",
-   "summary": "\"'홈플러스 사태' MBK 부회장 등 7명 기소…김병주 회장은 빠져\" — 뉴스락 등 90건이 함께 보도됐어요.",
+   "summary": "\"홈플러스 '1.5조 단기사채 사기'…김병주 MBK 회장 무혐의\" — 한국경제 등 91건이 함께 보도됐어요.",
    "related_naver": [
     "김병주의원",
     "김병준",
@@ -469,6 +657,27 @@
    ],
    "articles": [
     {
+     "title": "홈플러스 '1.5조 단기사채 사기'…김병주 MBK 회장 무혐의",
+     "source": "한국경제",
+     "published_at": "2026-12-29T17:44:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqenNoLWQtSm5TSU56cEtDVnBHU0xjQjNWRlJta05seVNJalctVnp5Y1oyQUxnX3RKZDNhMUt6ZTRMZU83TVRjQUdETWRFV0xnY3FzTlhFVWFUZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘홈플러스 단기사채 사기 의혹’ 김병주 MBK 회장 불기소",
+     "source": "법률신문",
+     "published_at": "2026-12-29T17:36:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WUkhuajEzWHFaTXpsWldYNF9lM1pic2lkMHJXNHZUazdUZk5zX0JQeUNwLXpzcnhpdmVPamdtT3luMWdsMW16NVl6am1ocnUzRkNNQTZGdG5nU3Z1OE0zWlhJTVI2am9XSG1JQlFn0gFyQVVfeXFMTUpubXFpQ3ZPSTJlOURua09iM2tOTWhyNEJPYTZTQk0zTEFaSWZ0RUR5bjNHNHBUOFNfa2xKNDJDTnlzYTNra0tLa1ZJNmstcVhhMDAxa3RpYU1RRlpVYzM4bmxhT3pIVUFmTk9YQ21MTVh3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "기소 권고에도 '홈플러스 재판' 피한 MBK 김병주…불기소 이유는",
+     "source": "연합뉴스",
+     "published_at": "2026-12-29T17:33:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XbVRUbldDbkVLSkhwa1VyRzZnRGtpVUF6RG5oRUxCSGVEbVppVjNsd2hmTHdOVjlVUTFtbW1XU1lxeUozQ1VZV1pGR0RtSlFxemZia3Zxc3NvVkXSAWBBVV95cUxOSkFrTmVHOXludnRseElUWDAySnRUOVg5MGFlNjZPcDJhWlhtVjVaYm54dG5JT0lwQXN5TUt0cTFNWmVsS0ZtcEpacEI5ZHVzUUZ4aThvcEpVd2t2MFp5bU4?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "'홈플러스 사태' MBK 부회장 등 7명 기소…김병주 회장은 빠져",
      "source": "뉴스락",
      "published_at": "2026-12-29T17:23:17+09:00",
@@ -476,137 +685,22 @@
      "provider": "google_news"
     },
     {
-     "title": "‘홈플러스 사태’ 김병주 MBK 회장 불기소…부회장은 재판행",
-     "source": "한겨레",
-     "published_at": "2026-12-29T17:18:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qVkgwSDJnWTZ4dndOalo1Yjd4enMyUlFCVDUtN2hxT3I1bUlVa25udFRiLVhHMjhtVEgyRzB5cVkyMkxVSTN4b2xuSnlXU3VmRXRwTk92ZDRlblVCSlQyendFNmlpOEQzMENUcWhWZUIwZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "홈플러스 재무상황 보고받은 김병주, '1조5000억 사기' 기소서 빠진 이유",
-     "source": "아주경제",
-     "published_at": "2026-12-29T17:14:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5leV85QkxWRk1VeTR3Q28zY2wwdVJzbGNqYUF4VEhmYTdhYUVhMVhYdE40c2FEMXB2RmFDSG41VXpCQjZzbjdPSC0yN0xNMTdZcmdCaUdpLXMxQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "마트노조 ‘홈플러스 사태’ 김병주 MBK 회장 불기소 규탄",
-     "source": "경남도민일보",
-     "published_at": "2026-12-29T17:11:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tLWhVU0R5ZDVBeWhzeVMxTHBCalRvQy1HWm9VZHJ2amhld1h4MzV3M2RGcm55V0Ricnp3aGt1dU5lbGdWTHVNUVplWWNsXzM4VHkyRzdON2YteTJsaGE2OWRFRjlQeEkxMEE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "김병주 '홈플러스 사태' 법정 안 선다…공소청, 심의위 권고에도 불기소 고수(종합)",
-     "source": "뉴시스",
-     "published_at": "2026-12-29T17:05:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xeEFBXzNQV0M5ZGYwSW9CQUw2Q2VNcGhQQjlZUGxzcFAwVjE0TFVuVDZxQ3h4WXdHa1dXZUVYamxNUUc0ajNtVDQ5NldxYWIzSmFfUGNHWmw0cGdGckNkMdIBeEFVX3lxTE9McEVobk5QLTMxOU9hbUU0N0lfZk5yaU5pbHVMeWcwTUk4WmU5TEFIQVFqdU85b1RxbDBtUmdsZW1CQnhPUWF0czkxel9Sd1Ixd09Pbm03V21UQ2lYLTFsMDZjc1BzbWJKaVpOYXBJcGRDNGpybEZoNQ?oc=5",
+     "title": "[마켓인]김병주 불기소에 한숨 돌린 MBK…남은 불씨는",
+     "source": "이데일리",
+     "published_at": "2026-12-29T17:18:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQM1lGSFF6VjZmWHZ4a3U2MHdaSklyd21EYXpDbnU3aVMtTDVsQkVhTjA3dUdJajkzbjZnc1lDOGNONXhOVllLMHF5N2JqV28yTUhib1FZVW8zTlZfcXZsTEpMbUdNWXF1cm1KeWJoUk4wc1dEWUtIZ211WjRxeHM3Zg?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-29T15:50:00+09:00"
   },
   {
-   "rank": 6,
-   "keyword": "기술",
-   "prev_rank": 5,
+   "rank": 8,
+   "keyword": "금은방",
+   "prev_rank": 7,
    "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 73,
-   "news_count": 100,
-   "news_new_1h": 8,
-   "news_provider": "Google News",
-   "summary": "\"기보·수원수사청·상생협력재단 맞손… 중소기업 기술보호 협력 강화\" — 부산경제 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "기술보증기금",
-    "기술 배우기",
-    "우리기술",
-    "하나기술",
-    "다우기술",
-    "서울과학기술대",
-    "우리기술투자",
-    "한국기술대학교"
-   ],
-   "related_topics": [
-    {
-     "label": "AI",
-     "from": "news"
-    },
-    {
-     "label": "기업",
-     "from": "news"
-    },
-    {
-     "label": "강화",
-     "from": "news"
-    },
-    {
-     "label": "개발",
-     "from": "news"
-    },
-    {
-     "label": "기술인협회",
-     "from": "suggest"
-    },
-    {
-     "label": "기술이전",
-     "from": "suggest"
-    },
-    {
-     "label": "기술보증기금",
-     "from": "suggest"
-    },
-    {
-     "label": "기술사",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "기보·수원수사청·상생협력재단 맞손… 중소기업 기술보호 협력 강화",
-     "source": "부산경제",
-     "published_at": "2026-12-29T17:21:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UREh0bHZTSmZLMzdHLWxYQzFuV3F6MVZFaENPSW5tNzg3MjFtU3NidEd5bWlTYzRyQ2Fmc1hGWXktX3VSUmI0RXVEZkFlN2o3TUowY25jQXZBemt4SFhfcmpxcklHQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "정몽규 HDC 회장, 연말 부산·경남 현장경영…\"AX·스마트 기술로 경쟁력 강화\"",
-     "source": "한국경제",
-     "published_at": "2026-12-29T17:20:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YV3N6TXBCTjlrZV96SDBnLVNmS2pMVmJqbzIwOElnRk1Bam84QmNKNlFDQWZnZUJOUFdpa2Q3bEdULXZPY0VpaUs4SU1sOE1IQm9TWkFyNEt1UQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "3D 데이터 조각 90% 지워도 화질 유지되는 경량화 기술",
-     "source": "DongA Science",
-     "published_at": "2026-12-29T17:01:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZdTRHWVhQZUhtR1ZzRmZ1RGlISU1JajdrYXp6RTF3MmVob3lQTVI1dVJKc2o1RjIzQXZwaWEza1B4U084MkJEelpWdTAwOWxKZTE0Yg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "SK이노베이션, 전력망 안정화 기술 개발…전력 솔루션 경쟁력 강화",
-     "source": "전자신문",
-     "published_at": "2026-12-29T17:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9TSm1kQncwUjJ1V1lvSmlEaTA3c0ZyRVhjODAwZy1ydDl3VE1HYVB1Q25kcm40ZVRzOFd2VmlKeG9NOG1Ed0kyM0I0M3N4Zw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "반도체 호황 뒤 숨은 경쟁력…㈜신성이엔지의 기술 혁신과 상생 경영",
-     "source": "경기일보",
-     "published_at": "2026-12-29T16:57:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YejdJYWVVQjNMeTZTSnI0SmY4TlpaaFdKZk9QZnhaTVcxemNHekVpYjd1cl9nb19heFV1enQ4eDhGam9aTEd6WDB1dUVJVjNmOURpaVgwbnVRT0U?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-29T15:50:00+09:00"
-  },
-  {
-   "rank": 7,
-   "keyword": "금은방",
-   "prev_rank": 4,
-   "rank_change": "▼3",
-   "traffic": "200+",
-   "heat_score": 63,
+   "heat_score": 57,
    "news_count": 34,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -685,26 +779,120 @@
      "provider": "google_news"
     },
     {
-     "title": "연말 거래를 위해 금은방으로 몰려드는 사람들",
-     "source": "Laodong.vn",
-     "published_at": "2026-12-29T13:28:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVfd3lfNXdVNkQ4Y1c0bXpaeGVueE02OVVCbU9IWllPMUJ4S3ZxaXUxSXpwWkdFZjJKZXdtc1ZreE1URnJYNlRucUVPRGtudlZIdldPcElxTGpyMGJBRGF4SjRSTUxOUTFOaHJqTlhhUWlYREZob0JQc0REdzFCcnpKYXpJNjR3akZYcVRidC10VU4tTFo4SUlKcVJPcFBybElzSjZn?oc=5",
+     "title": "종로 금은방서 1억 원어치 훔치고 시민 위협한 50대 男 구속 송치",
+     "source": "서울경제",
+     "published_at": "2026-12-29T14:02:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IRmFfbU9oQldXNTBpRXNkMnEzWFptem9ISi1yUVlfY1pxX05jbW03UzI3X2F5ckZNWldrVjFQRU1ybzc1c1VLUHVNTnlOcTJ1OVHSAVNBVV95cUxOZ0t6RFd0Z1VKak9EQlQxQkw3WEo2a2VnQzdHaXFQdXZWTkhYYnNDVkRZaWtqeUx2WFBGNHhjQllOSk1LXzYyQ095ZGZ6elZJMll0RQ?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-29T15:50:00+09:00"
   },
   {
-   "rank": 8,
-   "keyword": "주가조작",
+   "rank": 9,
+   "keyword": "기술",
    "prev_rank": 6,
+   "rank_change": "▼3",
+   "traffic": "200+",
+   "heat_score": 61,
+   "news_count": 100,
+   "news_new_1h": 9,
+   "news_provider": "Google News",
+   "summary": "\"이천시, 경기대·차세대융합기술연구원과 반도체 연구단지 조성 업무협약\" — 경기일보 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "기술보증기금",
+    "기술 배우기",
+    "우리기술",
+    "하나기술",
+    "다우기술",
+    "서울과학기술대",
+    "우리기술투자",
+    "한국기술대학교"
+   ],
+   "related_topics": [
+    {
+     "label": "AI",
+     "from": "news"
+    },
+    {
+     "label": "개발",
+     "from": "news"
+    },
+    {
+     "label": "기업",
+     "from": "news"
+    },
+    {
+     "label": "강화",
+     "from": "news"
+    },
+    {
+     "label": "기술이전",
+     "from": "suggest"
+    },
+    {
+     "label": "기술인협회",
+     "from": "suggest"
+    },
+    {
+     "label": "기술보증기금",
+     "from": "suggest"
+    },
+    {
+     "label": "기술사",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "이천시, 경기대·차세대융합기술연구원과 반도체 연구단지 조성 업무협약",
+     "source": "경기일보",
+     "published_at": "2026-12-29T17:43:27+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nNVBwbkZrdmZ1MXhrQTlweTFrR3ZUY19abGN5bFFPa3FWc2RrYlJLbzZOYnctdGROQUtmVW5jT0kxSWJtYVNoOTUycDZOUGtVWUZUM2J6Z0dJTVU?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[귀농·귀촌 도우미] 새 영농기술·달라지는 정책 지역 농기센터서 배울 기회",
+     "source": "농민신문",
+     "published_at": "2026-12-29T17:39:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PQ3Y2dEpLbVdkLWhuWFlOV19fNjh5TjR3QnVPYWFjU1pheWV0TTkxbUVSOHl0RFJFRFZhNFk3WUFHVWNNczRBb2hwS2JWTXR4U3RlWnlISS1ndw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[제철 농산물 산지를 가다] 생강, 저장기술 높여 일년 내내 공급",
+     "source": "농민신문",
+     "published_at": "2026-12-29T17:38:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3OTFWNWtjWDMwcmIwQk9mTEctMUZuLWgxTjRSS0RVeEVhUndxM0x6S2xndl9OTWZnVjRpUG4xUWV3YVZ0enF5T0pINmM5SUZTRnpYd2hJR3JHZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "기보·수원수사청·상생협력재단 맞손… 중소기업 기술보호 협력 강화",
+     "source": "부산경제",
+     "published_at": "2026-12-29T17:21:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UREh0bHZTSmZLMzdHLWxYQzFuV3F6MVZFaENPSW5tNzg3MjFtU3NidEd5bWlTYzRyQ2Fmc1hGWXktX3VSUmI0RXVEZkFlN2o3TUowY25jQXZBemt4SFhfcmpxcklHQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "정몽규 HDC 회장, 연말 부산·경남 현장경영…\"AX·스마트 기술로 경쟁력 강화\"",
+     "source": "한국경제",
+     "published_at": "2026-12-29T17:20:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YV3N6TXBCTjlrZV96SDBnLVNmS2pMVmJqbzIwOElnRk1Bam84QmNKNlFDQWZnZUJOUFdpa2Q3bEdULXZPY0VpaUs4SU1sOE1IQm9TWkFyNEt1UQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-29T15:50:00+09:00"
+  },
+  {
+   "rank": 10,
+   "keyword": "주가조작",
+   "prev_rank": 8,
    "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 57,
-   "news_count": 22,
+   "heat_score": 48,
+   "news_count": 21,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"KH그룹 주가조작·횡령 무죄 확정 \"장기간 수사, 경영 손실 막대\"\" — 이데일리 등 22건이 함께 보도됐어요.",
+   "summary": "\"KH그룹 주가조작·횡령 무죄 확정 \"장기간 수사, 경영 손실 막대\"\" — 이데일리 등 21건이 함께 보도됐어요.",
    "related_naver": [
     "주가조작범",
     "주가조작범 공소시효"
@@ -719,15 +907,19 @@
      "from": "news"
     },
     {
-     "label": "8년간",
-     "from": "news"
-    },
-    {
      "label": "강사",
      "from": "news"
     },
     {
+     "label": "8년간",
+     "from": "news"
+    },
+    {
      "label": "주가조작 원리",
+     "from": "suggest"
+    },
+    {
+     "label": "주가조작 사례",
      "from": "suggest"
     },
     {
@@ -736,10 +928,6 @@
     },
     {
      "label": "주가조작 레전드",
-     "from": "suggest"
-    },
-    {
-     "label": "주가조작 신고",
      "from": "suggest"
     }
    ],
@@ -781,194 +969,6 @@
     }
    ],
    "pub_at": "2026-12-29T15:40:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "휴머노이드",
-   "prev_rank": 7,
-   "rank_change": "▼2",
-   "traffic": "100+",
-   "heat_score": 47,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"KB자산운용 \"CES 2027, 휴머노이드 손·관절·센서에 주목\"\" — 뉴스투데이 등 12건이 함께 보도됐어요.",
-   "related_naver": [
-    "휴머노이드 뜻",
-    "휴머노이드 로봇",
-    "휴머노이드 로봇 주식",
-    "휴머노이드 etf",
-    "삼성 휴머노이드",
-    "휴머노이드 코딩로봇",
-    "중국 휴머노이드",
-    "삼성전자 휴머노이드"
-   ],
-   "related_topics": [
-    {
-     "label": "로봇",
-     "from": "news"
-    },
-    {
-     "label": "마련",
-     "from": "news"
-    },
-    {
-     "label": "안전가이드",
-     "from": "news"
-    },
-    {
-     "label": "CES",
-     "from": "news"
-    },
-    {
-     "label": "휴머노이드 로봇",
-     "from": "suggest"
-    },
-    {
-     "label": "휴머노이드 뜻",
-     "from": "suggest"
-    },
-    {
-     "label": "휴머노이드 로봇 관련주",
-     "from": "suggest"
-    },
-    {
-     "label": "휴머노이드 로봇 가격",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "KB자산운용 \"CES 2027, 휴머노이드 손·관절·센서에 주목\"",
-     "source": "뉴스투데이",
-     "published_at": "2026-12-29T09:39:00+09:00",
-     "url": "https://www.news2day.co.kr/article/20261229500245",
-     "provider": "bing_news"
-    },
-    {
-     "title": "日 도넛 로보틱스, 뇌파로 조종하는 휴머노이드 CES서 시연 예정",
-     "source": "AI Matters",
-     "published_at": "2026-12-29T09:39:00+09:00",
-     "url": "https://aimatters.co.kr/news-report/69562/",
-     "provider": "bing_news"
-    },
-    {
-     "title": "휴머노이드 로봇, 울타리 없이 사람과 일한다…안전가이드 마련",
-     "source": "머니투데이",
-     "published_at": "2026-12-29T09:13:00+09:00",
-     "url": "https://www.mt.co.kr/economy/2026/12/29/2026122907505365473",
-     "provider": "bing_news"
-    },
-    {
-     "title": "르네사스, 휴머노이드 기업 '아톰'과 전방위 협력… 피지컬 AI에 반도체 날개 단다",
-     "source": "더구루 on MSN",
-     "published_at": "2026-12-29T07:02:53+09:00",
-     "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EB%A1%9C%EB%B4%87%EA%B3%B5%ED%95%99/%EB%A5%B4%EB%84%A4%EC%82%AC%EC%8A%A4-%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C-%EA%B8%B0%EC%97%85-%EC%95%84%ED%86%B0-%EA%B3%BC-%EC%A0%84%EB%B0%A9%EC%9C%84-%ED%98%91%EB%A0%A5-%ED%94%BC%EC%A7%80%EC%BB%AC-ai%EC%97%90-%EB%B0%98%EB%8F%84%EC%B2%B4-%EB%82%A0%EA%B0%9C-%EB%8B%A8%EB%8B%A4/ar-AA2kvCxz",
-     "provider": "bing_news"
-    },
-    {
-     "title": "정부, 휴머노이드 안전기준 첫 마련…인간 근로자와 함께 일한다",
-     "source": "뉴스1",
-     "published_at": "2026-12-29T07:00:00+09:00",
-     "url": "https://www.news1.kr/economy/trend/6400855",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-29T15:30:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "술",
-   "prev_rank": 8,
-   "rank_change": "▼2",
-   "traffic": "200+",
-   "heat_score": 60,
-   "news_count": 90,
-   "news_new_1h": 3,
-   "news_provider": "Google News",
-   "summary": "\"[속보]오피스텔서 직장 동료들과 술마시던 20대男 추락사…경찰, 부검 예정\" — 문화일보 등 90건이 함께 보도됐어요.",
-   "related_naver": [
-    "술 빨리 깨는법",
-    "근처 술집",
-    "술 종류",
-    "술 깨는 시간",
-    "팜 술",
-    "수리남",
-    "군자술집",
-    "광안리 술집"
-   ],
-   "related_topics": [
-    {
-     "label": "아내",
-     "from": "news"
-    },
-    {
-     "label": "60대",
-     "from": "news"
-    },
-    {
-     "label": "살해한",
-     "from": "news"
-    },
-    {
-     "label": "술타기",
-     "from": "news"
-    },
-    {
-     "label": "수련수련",
-     "from": "suggest"
-    },
-    {
-     "label": "수련수련 레전드",
-     "from": "suggest"
-    },
-    {
-     "label": "술래게임",
-     "from": "suggest"
-    },
-    {
-     "label": "수리남",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "[속보]오피스텔서 직장 동료들과 술마시던 20대男 추락사…경찰, 부검 예정",
-     "source": "문화일보",
-     "published_at": "2026-12-29T17:23:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPR1piUVR4aC1ZWEZjQkFla3RBTFluTWdBelA3UWJuSVUxeUJnSnZnU2pPOTd1V0t0ZHhyN1NRQTViTzhzY2VHTUluc1gySkYt?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘우리 술’ 경쟁력 강화 나서는 식품진흥원",
-     "source": "농수축산신문",
-     "published_at": "2026-12-29T17:11:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ndmp0RDBpckFUY0h2UnpoZDFYaGlCaTdsQWtFaE5DdFhGckk5ZHBSSW5IV1BrVFphdFlvTlMyVHkybV9tRklvZ2JUVWZVNHMyYWJYOXp4dzZIbktfX1FvMmRDRE9jZW9DMDQ5UQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "식품진흥원, '우리 술' 품질인증기관 지정…막걸리·청주 등 8개 주종 심사",
-     "source": "제민일보",
-     "published_at": "2026-12-29T16:59:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tRXBoOWN3a2d2QV9kbVZXU3VuMWNVRGZpVGpTTmZrR29KUlBNOWhOLTNydTl3UW9IVngwRkhPYnBoYWZwY2MzYmtkWlhKT0JFLXFzdVhfb1d5NS1zZDA2b21PX2V6OUk?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "하리수, 모임 끊은 이유 \"술 마시면 남자 목소리라고\"",
-     "source": "iMBC 연예",
-     "published_at": "2026-12-29T16:20:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TZkdxc1hISW9MM2xrdUsxeWtjcDNaX0hYWF9EN1BlS3FMcUMzU21DSFpNa21BLWd1WDFRVFFueGQtNHhuNk82bDU0b3loSi1YamJlRVU5RmJXc0U4dXhGZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "식품진흥원, 술 품질인증기관 지정…우리술 경쟁력 강화",
-     "source": "연합뉴스",
-     "published_at": "2026-12-29T16:14:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5McFNFaENnbVJ1MU1GbjNCTmVYS3c5MHgxMTg5emNxaFZ4bUNWTmhMdE1KNUc4a25ZUEg0V0lWMlg5V19xOGVXaUZCOUdtWFpLc19MRnRMOF96dDDSAWBBVV95cUxObjRkWFY1T1pLU3ZHVDVOSjFQWVU3dXE5QUtwSHdxUllCQmNmZS1DcGZja2F1b0pDQTNYOTNNR3YxYXY0dWlrQXYxOGMzcEs0Vnl2QzNNSzJ0N0RVaUhuZzQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-29T15:20:00+09:00"
   }
  ],
  "daily": [
@@ -977,39 +977,22 @@
    "keyword": "삼성",
    "heat_score": 100,
    "peak_heat": 94,
-   "appearances": 9,
+   "appearances": 8,
    "best_rank": 3,
-   "total_heat": 795.0,
+   "total_heat": 701.0,
    "news_count": 100,
    "traffic": "5000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-29T05:24:23+09:00",
+   "first_seen": "2026-12-29T05:25:24+09:00",
    "last_seen": "2026-12-29T07:10:23+09:00",
    "in_realtime": false
   },
   {
    "rank": 2,
-   "keyword": "전라남도",
-   "heat_score": 93,
-   "peak_heat": 78,
-   "appearances": 11,
-   "best_rank": 1,
-   "total_heat": 742.0,
-   "news_count": 37,
-   "traffic": "200+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-29T05:24:23+09:00",
-   "last_seen": "2026-12-29T07:40:22+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 3,
    "keyword": "서울시교육청",
-   "heat_score": 87,
+   "heat_score": 99,
    "peak_heat": 88,
    "appearances": 9,
    "best_rank": 1,
@@ -1024,26 +1007,26 @@
    "in_realtime": false
   },
   {
-   "rank": 4,
-   "keyword": "옥주현",
-   "heat_score": 84,
-   "peak_heat": 82,
-   "appearances": 9,
-   "best_rank": 4,
-   "total_heat": 671.0,
-   "news_count": 26,
-   "traffic": "2000+",
+   "rank": 3,
+   "keyword": "전라남도",
+   "heat_score": 95,
+   "peak_heat": 78,
+   "appearances": 10,
+   "best_rank": 1,
+   "total_heat": 664.0,
+   "news_count": 37,
+   "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-29T05:24:23+09:00",
-   "last_seen": "2026-12-29T07:10:23+09:00",
+   "first_seen": "2026-12-29T05:25:24+09:00",
+   "last_seen": "2026-12-29T07:40:22+09:00",
    "in_realtime": false
   },
   {
-   "rank": 5,
+   "rank": 4,
    "keyword": "셀트리온",
-   "heat_score": 79,
+   "heat_score": 90,
    "peak_heat": 88,
    "appearances": 8,
    "best_rank": 2,
@@ -1058,9 +1041,9 @@
    "in_realtime": false
   },
   {
-   "rank": 6,
+   "rank": 5,
    "keyword": "추미애",
-   "heat_score": 76,
+   "heat_score": 87,
    "peak_heat": 79,
    "appearances": 8,
    "best_rank": 2,
@@ -1075,26 +1058,26 @@
    "in_realtime": false
   },
   {
-   "rank": 7,
-   "keyword": "롯데그룹",
-   "heat_score": 75,
-   "peak_heat": 72,
-   "appearances": 9,
-   "best_rank": 2,
-   "total_heat": 599.0,
-   "news_count": 27,
-   "traffic": "200+",
+   "rank": 6,
+   "keyword": "옥주현",
+   "heat_score": 84,
+   "peak_heat": 82,
+   "appearances": 8,
+   "best_rank": 4,
+   "total_heat": 589.0,
+   "news_count": 26,
+   "traffic": "2000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-29T05:24:23+09:00",
+   "first_seen": "2026-12-29T05:25:24+09:00",
    "last_seen": "2026-12-29T07:10:23+09:00",
    "in_realtime": false
   },
   {
-   "rank": 8,
+   "rank": 7,
    "keyword": "방학",
-   "heat_score": 73,
+   "heat_score": 83,
    "peak_heat": 79,
    "appearances": 8,
    "best_rank": 4,
@@ -1109,9 +1092,9 @@
    "in_realtime": false
   },
   {
-   "rank": 9,
+   "rank": 8,
    "keyword": "아파트",
-   "heat_score": 73,
+   "heat_score": 82,
    "peak_heat": 89,
    "appearances": 7,
    "best_rank": 1,
@@ -1126,9 +1109,9 @@
    "in_realtime": false
   },
   {
-   "rank": 10,
+   "rank": 9,
    "keyword": "투자 전략",
-   "heat_score": 72,
+   "heat_score": 81,
    "peak_heat": 95,
    "appearances": 7,
    "best_rank": 1,
@@ -1140,6 +1123,23 @@
    "related_topics": [],
    "first_seen": "2026-12-29T11:25:38+09:00",
    "last_seen": "2026-12-29T12:40:25+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 10,
+   "keyword": "재산세",
+   "heat_score": 79,
+   "peak_heat": 79,
+   "appearances": 8,
+   "best_rank": 3,
+   "total_heat": 555.0,
+   "news_count": 57,
+   "traffic": "200+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-29T10:55:37+09:00",
+   "last_seen": "2026-12-29T12:25:23+09:00",
    "in_realtime": false
   }
  ],
