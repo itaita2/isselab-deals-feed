@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-29",
- "updated_at": "2026-12-29T15:55:39+09:00",
- "updated_at_unix": 1798527339,
+ "updated_at": "2026-12-29T16:25:37+09:00",
+ "updated_at_unix": 1798529137,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,31 +22,501 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": 503
-  },
-  "bing_news_rss": {
    "ok": 10,
-   "total": 116,
+   "total": 570,
    "http": 200
   },
-  "news_provider_last": "bing_news",
-  "news_provider": "Bing News",
-  "fetched_at": "2026-12-29T15:55:39+09:00"
+  "bing_news_rss": {
+   "ok": 0,
+   "total": 0,
+   "http": null
+  },
+  "news_provider_last": "google_news",
+  "news_provider": "Google News",
+  "fetched_at": "2026-12-29T16:25:37+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "임창정",
+   "keyword": "술",
    "prev_rank": null,
    "rank_change": "NEW",
    "traffic": "200+",
-   "heat_score": 85,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"‘서하얀♥’ 임창정, 연말에 기쁜 소식… 축하 쏟아져\" — 논현일보 on MSN 등 12건이 함께 보도됐어요.",
+   "heat_score": 88,
+   "news_count": 94,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"식품진흥원, 술 품질인증기관 지정…우리술 경쟁력 강화\" — 연합뉴스 등 94건이 함께 보도됐어요.",
+   "related_naver": [
+    "술 빨리 깨는법",
+    "근처 술집",
+    "술 종류",
+    "술 깨는 시간",
+    "팜 술",
+    "수리남",
+    "군자술집",
+    "광안리 술집"
+   ],
+   "related_topics": [
+    {
+     "label": "아내",
+     "from": "news"
+    },
+    {
+     "label": "60대",
+     "from": "news"
+    },
+    {
+     "label": "살해한",
+     "from": "news"
+    },
+    {
+     "label": "술타기",
+     "from": "news"
+    },
+    {
+     "label": "수련수련",
+     "from": "suggest"
+    },
+    {
+     "label": "수련수련 레전드",
+     "from": "suggest"
+    },
+    {
+     "label": "술래게임",
+     "from": "suggest"
+    },
+    {
+     "label": "수리남",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "식품진흥원, 술 품질인증기관 지정…우리술 경쟁력 강화",
+     "source": "연합뉴스",
+     "published_at": "2026-12-29T16:14:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5McFNFaENnbVJ1MU1GbjNCTmVYS3c5MHgxMTg5emNxaFZ4bUNWTmhMdE1KNUc4a25ZUEg0V0lWMlg5V19xOGVXaUZCOUdtWFpLc19MRnRMOF96dDDSAWBBVV95cUxObjRkWFY1T1pLU3ZHVDVOSjFQWVU3dXE5QUtwSHdxUllCQmNmZS1DcGZja2F1b0pDQTNYOTNNR3YxYXY0dWlrQXYxOGMzcEs0Vnl2QzNNSzJ0N0RVaUhuZzQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "생일파티서 아내 살해한 60대…\"술 그만 마셔\" 말에 격분",
+     "source": "머니투데이",
+     "published_at": "2026-12-29T15:22:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ndUY0V0RzTlB3cWVkdzg2MFhEQTUySjhqdk9pdU5IenR6Y0VQU2ttUWxqUFFkQTBfYjUyRTRERTdaWlRITElCSFVyWUF1X0V4aXdYbkJEZWpuX1F1aW1IRlJBTW9wSkdQb1hR0gFwQVVfeXFMTlpLYkc5M0RBVHFudmxpTTNPbmdieC1hMVR1ZkliTkk3MHp4Y1ZERDY5eDhmbld1dmlOMi1mZ0IxWll1Mm5qclFYQkhSVl8yeWtzVjlYRV9ZTHhSRTZwWDVNYTdWRTlQbGZlU1BRNG9HNg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "우리 술 품질 높인다…식품진흥원 인증기관 지정",
+     "source": "연합뉴스TV",
+     "published_at": "2026-12-29T15:18:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Vd1c2OW5vYmgzck1uMkJoSXZoc2VCMndIN0g5RTlOVEpjZlF1TkJHcjB5dGY4WTZIWjZvaWYwb3I4Nko2bDJLdk0tbnViWWZSMi1mZ0dGdDZvTm1qZW96U3Zpd3FKQjA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "하리수, 밥값 다 내주던 지인 모임 싹 끊었다..“술 마시면 男 목소리 나온다 희화화”",
+     "source": "OSEN",
+     "published_at": "2026-12-29T15:13:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90QUZWRElNUC0tQ1pyalZwc2xncjc3S2VwX1VmVFRET3h5eUNHaEFJMUNrclEwQjBISHdBcmpEeUYtNkFEcnI1SnFHTm5zWndGa2QzUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "동료들과 술 마시던 20대 남성, 11층서 추락사…무슨 일이",
+     "source": "위키트리",
+     "published_at": "2026-12-29T15:10:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwdnFGOThsTlRLNFNmY0NyanNQQmZlOWxheUo0MTg3bTRPV25ucXN1Szh4X25RM3VKTF9DdlQ5M1FfS21peXVWdkRCOFFMSmRZRWdQUlZB?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-29T15:20:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "농구",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 81,
+   "news_count": 100,
+   "news_new_1h": 3,
+   "news_provider": "Google News",
+   "summary": "\"NBA 변동성 커지는 1월… 이현중 '대이동' 기회 잡아라\" — 중앙일보 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "프로농구 순위",
+    "농구 일정",
+    "농구갤러리",
+    "여자농구",
+    "프로농구",
+    "프로농구 일정",
+    "프로농구 예매",
+    "이주영 농구"
+   ],
+   "related_topics": [
+    {
+     "label": "프로농구",
+     "from": "news"
+    },
+    {
+     "label": "여자농구",
+     "from": "news"
+    },
+    {
+     "label": "하나은행",
+     "from": "news"
+    },
+    {
+     "label": "이정현",
+     "from": "news"
+    },
+    {
+     "label": "농구공",
+     "from": "suggest"
+    },
+    {
+     "label": "농구스코어",
+     "from": "suggest"
+    },
+    {
+     "label": "농구 순위",
+     "from": "suggest"
+    },
+    {
+     "label": "농구 포지션",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "NBA 변동성 커지는 1월… 이현중 '대이동' 기회 잡아라",
+     "source": "중앙일보",
+     "published_at": "2026-12-29T16:02:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xaGljRzY2VUJUaHk4RXJVdTdHSE4wenFSRTk0VVZlV3NaWmRnZE9oZjIzY1dybEZ2NnhHX0VnLUVkZGNaX1lqS1JlNlFNel9CWjQzY0Vn?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "나우즈 진혁, 농구 울산 현대모비스 vs LG전 시투",
+     "source": "비즈엔터",
+     "published_at": "2026-12-29T16:00:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SSzdQMENqWFkxRlpDalFZWl8zVlgydVVMNjg1WnFiTWVWU21sQkVMUzZQOVVwUVJad2FDc1dSSXRDQ0VqTm9zUnk3aS1BLW8tVGJUTEttczZMamVadHFXWGk3Yzl4M2otYWFDaDRjTHo?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "NBA 보스턴, 클리블랜드 꺾고 12연승…프리처드, 3점슛 7개 맹활약",
+     "source": "뉴시스",
+     "published_at": "2026-12-29T15:30:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXd1h2SXk1TC1aQ0tyd1ZpNl9GSW95aUIyMFNQUUZsTktCTENpM3FXZ3Zra283SjhYeFJaSV8zM0hkemVQYkM0TTlSY1ZBYldGTU9valF2NGZqUW52ZERPa9IBeEFVX3lxTE45NU5IMVVIMkRTQV92akF2MDdtZ2NUUEQ5bEJQaUJqeDYzOEhiZXp4cVFWYmVnTjgybDdidFc4dlRzZ0pQTUY4M2xYanpjaGNzVHpDTktEekJKUUo0Y28wcWJFTmp2ZURpNFJXZUhucjg5SjQ0LTZZNA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "고양 소노 이정현, 생애 첫 프로농구 올스타 투표 1위",
+     "source": "한스경제",
+     "published_at": "2026-12-29T15:12:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tUHJvalBpeU9IZjNwMnB2VG8wdHVaYmxud2lpOTlpODVSRnk4aGlCUkhpS1MwM0NHQWxYRUw2alc3V2xtX2FiTC1lNDBHT3BPWkJYMlA0akhzaUdoN0hzdTdDdXowVDNaQ2FrONIBb0FVX3lxTFA4czlOcXpveEJUd2lLSU80N1JCTDctZE9teS1yY0llWFllZHB6d1d2eEhsa2lCOHMxUVMxTkl4bDRfTVp5RnIyQzRfY0xoSU82c2NKWnFLMWZCcHplMGxKVlhFa1hfTnZ6dVoyWU1Qcw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "프로농구 오늘(29일) 경기 일정…정관장 VS LG",
+     "source": "톱스타뉴스",
+     "published_at": "2026-12-29T14:47:13+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YcXNqNVBpM19zWlJmWEcycnpJU3lMUXJRLXlUQTF1bWo4cHF3SnkzRGwweHdWOVRZY0xnME1SbjZYTDFidTc1dmJpamZ3Qm9TQnR3T2JoTnVybE11VnUtWEpTa05DRmNpdHdWR04tdklOUQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-29T15:20:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "두산 베어스",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "1000+",
+   "heat_score": 88,
+   "news_count": 74,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"\"'창기트윈스' 그 이름에 먹칠하지 않겠다\" 박찬호가 맺어준(?) 의외의 인연…\" — 스포츠조선 등 74건이 함께 보도됐어요.",
+   "related_naver": [
+    "두산 베어스 선수",
+    "두산 베어스 갤러리",
+    "두산 베어스 로고",
+    "두산 베어스 선수단",
+    "두산 베어스 포수",
+    "두산 베어스 유니폼",
+    "두산 베어스 외국인 선수",
+    "두산 베어스 외국인 타자"
+   ],
+   "related_topics": [
+    {
+     "label": "LG",
+     "from": "news"
+    },
+    {
+     "label": "박동원",
+     "from": "news"
+    },
+    {
+     "label": "박지훈",
+     "from": "news"
+    },
+    {
+     "label": "계약",
+     "from": "news"
+    },
+    {
+     "label": "두산 베어스 대 lg 트윈스 경기",
+     "from": "suggest"
+    },
+    {
+     "label": "두산 베어스 갤",
+     "from": "suggest"
+    },
+    {
+     "label": "두산 베어스 27 번",
+     "from": "suggest"
+    },
+    {
+     "label": "두산 베어스 대 lg 트윈스 방송 채널",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "\"'창기트윈스' 그 이름에 먹칠하지 않겠다\" 박찬호가 맺어준(?) 의외의 인연, 창기·동원 보상선수 '박박듀오' 잠실서 의기투합[인터뷰]",
+     "source": "스포츠조선",
+     "published_at": "2026-12-29T16:11:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02ank2NFRycERsWnl6UmhXckRoUjdxOFE2MWZvVzJfMHNvSHRNbk5xQ20weWhiRzEzQlIzOTd1OTVnWm1vb0loOTQyemRic3B6QkJjbWxoZnlHWTVNSjRqbEVLREJQVV9wZXQ0eWd6bDZTTlNlMDlLRlZiRk9Cdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘前 두산’ 콜 어빈, 샌디에이고와 마이너 계약…빅리그 재도전",
+     "source": "한국연예스포츠신문",
+     "published_at": "2026-12-29T14:28:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JNXVaM1RqRWVPNGNabUp2T20xOHVMcjIta0xkRXZfcW5pNUdZcXRtMWJfTmlPUmd0bTlFNWRRSGphQTBKLTBwOW05QkMwMUZCZVl0M2tQd3ZUZG9zb0lpaUVUQmtIcHNrX2c?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'두산→다저스→샌디에이고' 콜 어빈, 구종 바꿔 빅리그 생존 도전",
+     "source": "데일리스포츠한국",
+     "published_at": "2026-12-29T12:29:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lWVk1eHRqRl9rOW5NVkJqRGdaOTRjZHNHSnVFako2ZjBtNHpLRXc4elIyQ3RPSHBrNElyZVdBN2hBZThvclNFVkloZVpPVmlFdEpDZWwweDhVd0hMdUU3aHE2UE10QkFGcDVfa0VxUk1Ob1NucHVnSEtRY9IBf0FVX3lxTE91S29TUXpMZG1vMWtxajZxeU44ZjZCZU5BVzJyRDhvTXN1LTZwNTJwSU1sNkk3WlFvTl94eGdEa2R3LTRmN01ncFBoQ1ZFelRJMzRFYmhTLUVlM1pTSnNqYjV5eGtoaFlKSTRvNkoyYWhvVUVvUGlwTkNSLXhmV28?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "박동원·신민재·홍창기, 대전제일고 야구부에 훈련용품 기부",
+     "source": "충청뉴스",
+     "published_at": "2026-12-29T11:51:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12dHVrQjdQRmRNMklkWWVIT0UwX3FsczNONEc3dmNIRW13VzFsaGlibzVTeDlDTkRfdWl2cFpQV3R3UC1sd1NwZk5pLVlTT04yRHlld2o3ZnFKQnNSam9oUnJOLXNKTTZyMGhUNA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'어깨빵→공 패대기' 논란의 前두산맨, KIM 이어 SONG과 한솥밥 먹는다…ERA 9.00인데 어떻게 계약 맺었나",
+     "source": "마이데일리",
+     "published_at": "2026-12-29T11:41:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MNlQ2T3JoY1pUVkdfdzAwU2FpZEJYalNRWkREeDY4UXRtcjVzSGpyc2ZKT3lNekNlV042akcxcGpoWTZ3QkdwbG55eUNoN2xneThBeVFxZDQ4bWFydXhaLQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-29T15:10:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "가덕도신공항",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 78,
+   "news_count": 42,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"가덕도신공항 2035년 개항 재확인… 시민단체 “국가관문 위계·제2활주로 빠져…\" — 스포츠동아 등 42건이 함께 보도됐어요.",
+   "related_naver": [
+    "가덕도 신공항",
+    "가덕도신공항건설공단",
+    "가덕도 신공항 착공",
+    "가덕도 신공항 위치",
+    "가덕도 신공항 채용",
+    "가덕도신공항반대",
+    "가덕도 신공항 공사",
+    "가덕도 신공항 조감도"
+   ],
+   "related_topics": [
+    {
+     "label": "AI",
+     "from": "news"
+    },
+    {
+     "label": "2035년",
+     "from": "news"
+    },
+    {
+     "label": "개발에",
+     "from": "news"
+    },
+    {
+     "label": "개항",
+     "from": "news"
+    },
+    {
+     "label": "가덕도신공항건설공단",
+     "from": "suggest"
+    },
+    {
+     "label": "가덕도신공항건설공단 채용",
+     "from": "suggest"
+    },
+    {
+     "label": "가덕도신공항 착공",
+     "from": "suggest"
+    },
+    {
+     "label": "가덕도신공항 위치",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "가덕도신공항 2035년 개항 재확인… 시민단체 “국가관문 위계·제2활주로 빠져 유감”",
+     "source": "스포츠동아",
+     "published_at": "2026-12-29T15:59:49+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9icWhCUkNJTnJOWVVFTHV1UTFmS2ZhdkZGSHJ0bUM4c2xsT0NmVzZlUTkxQXN2Rm80Z3pGT0RMalJaNXk5SUhoanRmb1RTM281X2ZEQXVaUXVkSGNHeDJTaTc5TXczbDBOZFBKVVdfbmpMZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "공항 개발에 5년간 16.4조원 투입…인천공항 5활주로·3터미널 확장 검토",
+     "source": "핀포인트뉴스",
+     "published_at": "2026-12-29T15:18:54+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1EaGNjeW9yUWZmNHhXUUtYakVUZlg5eDAwczBUNE80eHRhWWlRdWtXdno4RzhwaHdsV3RTNVNwdFBERGxFMUxSbjNWazdJVW1IOTFBQjVCNU8zTTh0RnVhd2M2RE1WUmVfM1NCTzJvSDY1ckU?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "가덕도신공항, 도착부터 탑승까지 'AI 여객 서비스'…설계부터 인공지능 접목",
+     "source": "BBS불교방송",
+     "published_at": "2026-12-29T14:58:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03blZ0dFVJM2I2X2dhdVAyTEhVWHFHM1E1UWxiMVVFbFBiZVhQR3ZJQlRjSTZMM2F0aGFJR2w2MHlER0IxeldtODZyZWdad0txWEY2dnJTR0Vza1c2NUJjVVpaNnRicnVHR3hz?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[국토부] 국가 공항인프라 구축",
+     "source": "국토교통신문",
+     "published_at": "2026-12-29T14:57:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LMGpGTjN4YUxCMnUxUWRwdU5vRGhRaG5iR2pmbzR2US1JT2RJOXE2ZUtOZk1WMTd1TERXdEtZVjM5azBSQ2hOeVJDZC1WczFqR3pmdkhtQWN4ZXdJOFc5Yjd2OUE3dTg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "신공항 개발에 12.8조원…가덕도 2035년 개항 추진",
+     "source": "메트로신문",
+     "published_at": "2026-12-29T14:17:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxNEYtWG1IdDdpMWxhQTM2TkIyVUVRRHVUeGxjWmpFZ08tOHI2cjFHSE1XVlI5RlNqN0xMR2o2U1dUSllFYzVLYU5COVdLWWFHb3RYQ3BxcnNXc2dhSWpQdg?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-29T15:00:00+09:00"
+  },
+  {
+   "rank": 5,
+   "keyword": "엔화",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 74,
+   "news_count": 78,
+   "news_new_1h": 8,
+   "news_provider": "Google News",
+   "summary": "\"엔화 가치 5개월 만에 최저 수준…달러당 163엔 위협\" — 싱글리스트 등 78건이 함께 보도됐어요.",
+   "related_naver": [
+    "엔화 환율",
+    "엔화 계산기",
+    "엔 환율",
+    "엔화 환율 전망",
+    "엔화 환전",
+    "엔화 환전 방법",
+    "엔화 단위",
+    "일본엔화"
+   ],
+   "related_topics": [
+    {
+     "label": "달러",
+     "from": "news"
+    },
+    {
+     "label": "환율",
+     "from": "news"
+    },
+    {
+     "label": "쿠바",
+     "from": "news"
+    },
+    {
+     "label": "개입",
+     "from": "news"
+    },
+    {
+     "label": "엔화 환율",
+     "from": "suggest"
+    },
+    {
+     "label": "엔화 환율 원",
+     "from": "suggest"
+    },
+    {
+     "label": "엔화 원 환율",
+     "from": "suggest"
+    },
+    {
+     "label": "엔화 환율 전망",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "엔화 가치 5개월 만에 최저 수준…달러당 163엔 위협",
+     "source": "싱글리스트",
+     "published_at": "2026-12-29T16:16:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfQ1A4UTJNZmZiNkVhdk1ZT2lWV3hkWXc4RHItNUtsYXV5SHh3c3N1RWpWWkh6QjY5WVdWUmtHaE1OSmhVODFUazRvc3p0QTJlOUd2bVdDdE5OY3JtSjdFd0hPc0xMdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "달러 21개월 만의 최고 수준…엔화 162엔대 추락에 일본 외환시장 긴장",
+     "source": "제민일보",
+     "published_at": "2026-12-29T16:02:09+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DeE9ORFZkSDljaVpkZXdpb1h2dkcxVjdBY0FBVGNNNjJFYkR5U3oxdGo1ZDFXeFVBLS1tNm1sdkdrREl3OGF2RnhWSkpiMk5malhTeDFuRm1obW1NX25VWGhUaG9tUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "달러 21개월 만의 최고 수준…엔화 162엔대 추락에 일본 외환시장 긴장",
+     "source": "제민일보",
+     "published_at": "2026-12-29T16:02:09+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zYkgzUU1XTi1meDAxMmlMaUVQUXROcUlzUU5sV2IxdFhJamhSVU5kOGJkOVJfVWVTS2g1aDJHRXJTcEJFd1U2VXU4SEFveDhtNXZfOVd2UjZkbkZpdU9WRFFtdGdJZHM?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“2027년 엔화 반전 조건, 실질·실질금리 열쇠”...日전문가 전망",
+     "source": "글로벌이코노믹",
+     "published_at": "2026-12-29T16:00:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSDNNLXdYTk5mU29mV0RqN0VpRFAtNS1tY1R1WXN5aDQzcF9tMTFYb3Z3RlNlSHh0Sk81Ry1yX215a0I2dGNwYTBwOFVEQ25CUWotVUM4RmU5b19JM0ZwSHRLRFcxLWw1RXVXb1U4X245UGJpOEJxcDVQVTl3N285UU9n?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "역대급 환율 방어에도 엔저 지속…\"산업 경쟁력 회복해야\"",
+     "source": "뉴시스",
+     "published_at": "2026-12-29T16:00:46+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGdnNIRlpQd2tTc05SN2RsU2ZpOHlrUHV5bnpBV3R3OWt4QmkyT21keExXQzJPNnpxZVp5cEJXOGxmN0g3Tk9iYlFfa1ZwQlNnQWNCcjhqRmtPR2JXYTRwTNIBeEFVX3lxTE9WdVdGQlp5ZlE2U0pkN3pZUkw0dW5Ud1cxWFlKZHNmS0tEbWtZN2JteTFtODRkQzNxX2NRcVNIU3I4OEl4Q1BmYTBXOTU3ck9ZZ05DUFNsTlNjTzk1NXc2UUV6SGRVWnJZbzhyX0d5T2xvS3lMWWxwbw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-29T15:00:00+09:00"
+  },
+  {
+   "rank": 6,
+   "keyword": "임창정",
+   "prev_rank": 1,
+   "rank_change": "▼5",
+   "traffic": "200+",
+   "heat_score": 61,
+   "news_count": 15,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"임창정, 화천산천어축제 점등식서 대표 노래 열창\" — 재경일보 등 15건이 함께 보도됐어요.",
    "related_naver": [
     "임창정 나락",
     "임창정 노래",
@@ -59,11 +529,7 @@
    ],
    "related_topics": [
     {
-     "label": "화천산천어축제",
-     "from": "news"
-    },
-    {
-     "label": "산천어축제",
+     "label": "화천",
      "from": "news"
     },
     {
@@ -71,7 +537,11 @@
      "from": "news"
     },
     {
-     "label": "종횡무진",
+     "label": "화천산천어축제",
+     "from": "news"
+    },
+    {
+     "label": "점등식서",
      "from": "news"
     },
     {
@@ -93,54 +563,54 @@
    ],
    "articles": [
     {
-     "title": "‘서하얀♥’ 임창정, 연말에 기쁜 소식… 축하 쏟아져",
-     "source": "논현일보 on MSN",
-     "published_at": "2026-12-29T05:30:00+09:00",
-     "url": "https://www.msn.com/ko-kr/entertainment/music/%EC%84%9C%ED%95%98%EC%96%80-%EC%9E%84%EC%B0%BD%EC%A0%95-%EC%97%B0%EB%A7%90%EC%97%90-%EA%B8%B0%EC%81%9C-%EC%86%8C%EC%8B%9D-%EC%B6%95%ED%95%98-%EC%8F%9F%EC%95%84%EC%A0%B8/ar-AA2kwnXI",
-     "provider": "bing_news"
+     "title": "임창정, 화천산천어축제 점등식서 대표 노래 열창",
+     "source": "재경일보",
+     "published_at": "2026-12-29T16:22:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pOFl3MFNNMEFlY0RZUGdCZzRoMkJYOGlMWC0wRmJPSTl3dTBzcDFyby1jT29JYzlwREdjZXRYYTRuMmxlOWFSMW96MA?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "임창정, 100만 뷰 릴레이부터 전국 페스티벌까지 종횡무진",
      "source": "스포츠경향",
-     "published_at": "2026-12-28T22:56:00+09:00",
-     "url": "https://sports.khan.co.kr/article/202612291156003",
-     "provider": "bing_news"
+     "published_at": "2026-12-29T11:56:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95QVNha25ZMk9lU2xTa0hNNG5iY2VuQy1LN21jcDhVSjlNU3NOazBfVncySW9ONS1mbEVBbl81TTVrb3RiRTdKWFVBaS1iQ3AyQWp0RUR2NGNGRVEyYkHSAWNBVV95cUxQc2Z3RGc5R244MWJsRVVFUHZjN0MtbG5Pb2VvbXV4UXpnSGZkS09WYW9xdmI4NVJqLWdxQnVaU0lETzVjVGxLaFd2M3Q0N1hoSmh4SlRjSzFSeHhOQkRPa3lQNTg?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "임창정, 음악부터 예능·공연까지 2026년 빛낸 원조 멀티테이너",
      "source": "천지일보",
-     "published_at": "2026-12-28T22:40:00+09:00",
-     "url": "https://www.newscj.com/news/articleView.html?idxno=3461486",
-     "provider": "bing_news"
+     "published_at": "2026-12-29T10:00:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fMjViM0RKWVFxZjZISnd5VlcteXF3WkI4WE9Ia0twN1duam9YbHRtYlJyOXhxWEg5OXNTWmdwNUtPNVA2b2dqODdRckVhdTg0UWdWcmVDRkM2NUk2U09kVUpTdnJpNDZEMHc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "임창정, 100만 뷰 싹쓸이…‘탓탓탓’부터 전국 페스티벌까지",
+     "source": "톱스타뉴스",
+     "published_at": "2026-12-29T09:22:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fTk43ckFFUzZzTjJmaHZVcm91THpyY1M3d3NiTm85Sm9TNDNsbFR3UmR4VTJvTjNBbFUxRWhuVmdWZ01iQ3o1dzlVSTQ5RmZxc3NRNlE1X2M1dHNxYjhNZ092WlNMc0JQeHF6elU3aVpTQQ?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "임창정, 100만 뷰 릴레이부터 페스티벌까지 종횡무진",
-     "source": "bntnews",
-     "published_at": "2026-12-28T20:22:00+09:00",
-     "url": "https://www.bntnews.co.kr/article/view/bnt202612290098",
-     "provider": "bing_news"
-    },
-    {
-     "title": "BTS 브랜드평판 24.68% 상승…글로벌 아미가 만든 1위",
-     "source": "핀포인트뉴스",
-     "published_at": "2026-12-28T07:45:00+09:00",
-     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518135",
-     "provider": "bing_news"
+     "source": "bnt뉴스",
+     "published_at": "2026-12-29T09:22:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WSUtKZjRuNHAyNGNia05UNUFaMFRmYm1faVlacklKVzFMNnhaRVpHQy1pRDhabVlqM2twbUxjRkNjcDJtVWpKSjdoSG0yd0pMcU9vc2RtdmU2eWp0NkFJMU5TTjU?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-29T14:40:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 7,
    "keyword": "사랑이 온다",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "▼5",
    "traffic": "1000+",
-   "heat_score": 89,
-   "news_count": 11,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"하니, 아역 배우 윤하빈에 닌텐도스위치2 선물\" — 스페셜타임스 등 11건이 함께 보도됐어요.",
+   "heat_score": 73,
+   "news_count": 41,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"사랑이 온다 배정남, 박유나·미람과 삼각 로맨스 본격화\" — 재경일보 등 41건이 함께 보도됐어요.",
    "related_naver": [
     "사랑이 온다 몇부작",
     "사랑이 온다 재방송",
@@ -157,15 +627,15 @@
      "from": "news"
     },
     {
-     "label": "윤유선",
+     "label": "박유나",
      "from": "news"
     },
     {
-     "label": "남편과",
+     "label": "하석진",
      "from": "news"
     },
     {
-     "label": "장남",
+     "label": "배정남",
      "from": "news"
     },
     {
@@ -173,11 +643,11 @@
      "from": "suggest"
     },
     {
-     "label": "사랑이 온다 드라마",
+     "label": "사랑이 온다 출연진",
      "from": "suggest"
     },
     {
-     "label": "사랑이 온다 출연진",
+     "label": "사랑이 온다 드라마",
      "from": "suggest"
     },
     {
@@ -187,54 +657,54 @@
    ],
    "articles": [
     {
-     "title": "하니, 아역 배우 윤하빈에 닌텐도스위치2 선물",
-     "source": "스페셜타임스",
-     "published_at": "2026-12-29T00:30:00+09:00",
-     "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=503166",
-     "provider": "bing_news"
+     "title": "사랑이 온다 배정남, 박유나·미람과 삼각 로맨스 본격화",
+     "source": "재경일보",
+     "published_at": "2026-12-29T15:40:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBrQ0tqYW5PbXBSam96SmwzQXl3ZEprQjk3MWd0S193NzV6R1ZkQXdDdFc1cUUxTWp2blFadXpTRmZXZ2RpSDBsT1VpQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘사랑이 온다’ 배정남, 박유나·미람 삼각 로맨스 본격화",
+     "source": "뉴스인사이드",
+     "published_at": "2026-12-29T13:46:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uWFR0TjlaMENxN3lqNTlHYzhlX0NFVnpYSWFkcGN4NW5fZVhhbS1YQkZFTzMyT0R4VEFBZVJNVV9RdkdYTDdPRWREUlFQRnh3ZWRwRzNzbW9qOWtvbEVHeFJDYjZJc2ZKcUhIZnBn?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'사랑이 온다' 배정남, 박유나·미람 구애 한몸에",
+     "source": "지피코리아",
+     "published_at": "2026-12-29T11:30:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXazExeF9nZXVzdm85TWtRVmQzNk1kOFhEU1RqNTdXWDlaeThPNVRNOGhPNDFiMUg5LS1rV0czRTFNb2FtUHNJY2JBb2w2R2lKTE5qT2xHdVFKUkVRMUV6NXItY1JLbHdsQWfSAW5BVV95cUxOejdrZjAtbDhMaHZWdTdPWDVFR1ZPVTdvdzNaUWhTOFdXTGxLcFhGUjBuZUR2bm9Ub2ZfSXY1dXZkN280RENRVk5JMkczNVBaWWxXQjV4d1dKMF92eTVGVlMxZVo3Z2lvaXRtWUFOZw?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "'사랑이 온다' 배정남, 마성의 매력남",
-     "source": "bntnews",
-     "published_at": "2026-12-28T21:15:00+09:00",
-     "url": "https://www.bntnews.co.kr/article/view/bnt202612290127",
-     "provider": "bing_news"
+     "source": "bnt뉴스",
+     "published_at": "2026-12-29T10:15:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85YUs4eC1SSVhtdDBsc1k0WHp5ZkhiLVVYcUxEczNURUJSNmNROU5XSW84dGRSVFoxYzZUb3pUM1RxNEI5bjFnOVVpTGtXbG5GUHl1elZwOUNUQlZUdXdnZnFWMmc?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "‘사랑이 온다’ 윤유선 ‘사랑의 온기’",
-     "source": "스포츠경향",
-     "published_at": "2026-12-28T18:20:00+09:00",
-     "url": "https://sports.khan.co.kr/article/202612281720003",
-     "provider": "bing_news"
-    },
-    {
-     "title": "둠스데이·머무르·사랑이온다·미트4·천천히강렬하게, 1위 [한눈에 보는 엔터차트]",
-     "source": "파이낸셜뉴스",
-     "published_at": "2026-12-28T18:00:00+09:00",
-     "url": "https://www.fnnews.com/news/202612290700225999",
-     "provider": "bing_news"
-    },
-    {
-     "title": "'사랑이 온다' 윤유선, 사연 많은 식당의 넉넉한 어른",
-     "source": "전자신문",
-     "published_at": "2026-12-28T16:11:00+09:00",
-     "url": "https://www.etnews.com/20261228000343",
-     "provider": "bing_news"
+     "title": "배정남, '사랑이 온다' 삼각 로맨스 중심 섰다",
+     "source": "톱스타뉴스",
+     "published_at": "2026-12-29T10:10:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RVUhPbVZfN2NCc1lRc2JLMkFJeU9MZnRKM2dwRUhUZ1lxaXkzMWoxUjAwUlBWUDE2YVF4aUNLZlprblZxSTZBXzhHN0ltMUVjM0ZDQ202bjAwMVh0NHdkM2dZbnlMUGIwVS1BemQ1RzFOQQ?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-29T14:30:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 8,
    "keyword": "노동조합",
-   "prev_rank": 2,
-   "rank_change": "▼1",
-   "traffic": "1000+",
-   "heat_score": 86,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"울산 플랜트노조, 샤힌프로젝트 체임 반발…30∼31일 작업 중단\" — 연합뉴스 등 12건이 함께 보도됐어요.",
+   "prev_rank": 3,
+   "rank_change": "▼5",
+   "traffic": "2000+",
+   "heat_score": 79,
+   "news_count": 100,
+   "news_new_1h": 9,
+   "news_provider": "Google News",
+   "summary": "\"김민석 후원 권유한 산은 노조…박성훈 “산은 이전 제외 배경 진상규명해야”\" — 부산일보 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "초등교사노동조합",
     "현대중공업 노동조합",
@@ -251,15 +721,15 @@
      "from": "news"
     },
     {
-     "label": "DL이앤씨",
+     "label": "이전",
      "from": "news"
     },
     {
-     "label": "이해욱",
+     "label": "전달",
      "from": "news"
     },
     {
-     "label": "갑질",
+     "label": "부시장에",
      "from": "news"
     },
     {
@@ -281,54 +751,54 @@
    ],
    "articles": [
     {
-     "title": "울산 플랜트노조, 샤힌프로젝트 체임 반발…30∼31일 작업 중단",
-     "source": "연합뉴스",
-     "published_at": "2026-12-29T01:49:00+09:00",
-     "url": "https://www.yna.co.kr/view/AKR20261229114800057",
-     "provider": "bing_news"
+     "title": "김민석 후원 권유한 산은 노조…박성훈 “산은 이전 제외 배경 진상규명해야”",
+     "source": "부산일보",
+     "published_at": "2026-12-29T16:21:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtcWFTMlI5eG9ldWF0UTFPQmEzZEFPOS1zOFpVdVdlM3NrZVhlTE9BSTR1c2FNMnNSTXZWUmwySno5VmtFX2lwMlFteW10ajZWTmQwWDVzdkVfWHdCM3ozT1daMFNHMXhqUlYycXZSTDhQaGpl?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "광주교육청 노조 “종전근무지 보장 조례 제정 입장 환영”",
-     "source": "호남교육신문",
-     "published_at": "2026-12-29T01:10:00+09:00",
-     "url": "https://www.ihopenews.com/news/articleView.html?idxno=258830",
-     "provider": "bing_news"
+     "title": "‘무한 민원’ 갑질에…공무원노조 “AI 비서 전화 차단하라”",
+     "source": "경향신문",
+     "published_at": "2026-12-29T16:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yTFhySHZaaG9sc29FYXVEYUhQN1NFZlNuRTRlTXhkNHRoVGpmMTFnaFhLMDNMVW5KMGNBQ0x2LXBsWGYtQlNyc05jM05KaTJ3T0plYTMzcklRd9IBX0FVX3lxTFBFNktIcUxJX2ZUYmNGX1FTNmNaMUgwUjlkanFnRDhTZEw5X0MxWmU3M0xLd2pYcFJXZmllbVVOSFFUc2w5c0ZQUlBoUEJIVkJ5aTY4ZkJ1aG9CR21wTUdj?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "연합뉴스 노조 \"조합원 10명 중 6명 임금 불만족\"",
-     "source": "한국기자협회",
-     "published_at": "2026-12-29T00:59:00+09:00",
-     "url": "https://www.journalist.or.kr/news/article.html?no=62394",
-     "provider": "bing_news"
+     "title": "[단독] 파업 삼성바이오 노조 결국 사측안 6.2% 수용",
+     "source": "매일경제",
+     "published_at": "2026-12-29T16:07:42+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyLWNDaE5qYlVrWEFGLW1BZ3NscGRtaEJqVk1YYkI1NGQ0OXhyWVlQel92dTFzQTMzX1VsbWx2ZS14UFoyZnEzdllUdlRVdw?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "BNK경남은행 노조 “부산은행과 합병 중단” 촉구",
-     "source": "글로벌이코노믹",
-     "published_at": "2026-12-29T00:36:00+09:00",
-     "url": "https://www.g-enews.com/article/Economy/2026/12/202612291034586140cd0bfacc1c_1",
-     "provider": "bing_news"
+     "title": "포스코 아르헨티나 노조, 하반기 물가 상승에 추가 임금 인상 요구…파업 가능성 예고",
+     "source": "더구루",
+     "published_at": "2026-12-29T16:06:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02eDg5OURIbFJBWmcwZi1jQUdZVE1xTU5DOHhjRUdtNHRuSGhRYnhJT1F1dzUwSTBkT2pKMnFuak1vdmVDaGRaWnBJb3lfT1hYVHcyT2ZSOWtTb2NBODZ3dVRxbw?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "'25년 노동조합 조직률 13.1%, 조합원 수 282.5만명",
-     "source": "한국사회복지저널",
-     "published_at": "2026-12-28T23:30:00+09:00",
-     "url": "https://www.ksw-news.com/news/articleView.html?idxno=3081688",
-     "provider": "bing_news"
+     "title": "울릉군환경미화원노조, 지역 인재 육성에 장학금 100만원 기탁",
+     "source": "경북일보",
+     "published_at": "2026-12-29T15:58:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13NkhzZENsdHluSFNaVHVqeGJBMFI5T0k2R2szcnd4YTFzN3lSX1dzVGYtdEZuQTVKM2xON25xdzJWTU5iT05lV3d6ajQ1ZTVCSEtmeUJGUUFvNHZMSWkyMnB6akc5R2REbUZETWZCUQ?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-29T14:10:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 9,
    "keyword": "풍자",
-   "prev_rank": 3,
-   "rank_change": "▼1",
+   "prev_rank": 4,
+   "rank_change": "▼5",
    "traffic": "200+",
-   "heat_score": 75,
+   "heat_score": 50,
    "news_count": 11,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"‘37㎏ 감량’ 풍자 “내년 다이어트 마무리”…10㎞ 마라톤 도전\" — 이투데이 등 11건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"J.K. 롤링, 성소수자 풍자 계정에 댓글 논란\" — 재경일보 등 11건이 함께 보도됐어요.",
    "related_naver": [
     "풍자 다이어트",
     "풍자 성전환",
@@ -349,7 +819,7 @@
      "from": "news"
     },
     {
-     "label": "내년",
+     "label": "몰라보게",
      "from": "news"
     },
     {
@@ -369,60 +839,60 @@
      "from": "suggest"
     },
     {
-     "label": "풍자 성별",
+     "label": "풍자 몸무게",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "‘37㎏ 감량’ 풍자 “내년 다이어트 마무리”…10㎞ 마라톤 도전",
-     "source": "이투데이",
-     "published_at": "2026-12-29T02:25:00+09:00",
-     "url": "https://www.etoday.co.kr/news/view/2666463",
-     "provider": "bing_news"
+     "title": "J.K. 롤링, 성소수자 풍자 계정에 댓글 논란",
+     "source": "재경일보",
+     "published_at": "2026-12-29T15:21:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvc3hWZW52aGpDMWpOVzNRS1NtcmhFcWNSYmxHQnJ4bXdabmNuTVNnLWh1ZHc5bTBEbGpYUmsxUUJFTUptYkpucEJSQQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "[TD토픽] 가짜에게 ‘가짜 잡으라 명령한’ 진짜 가짜",
-     "source": "truthdaily",
-     "published_at": "2026-12-29T00:18:00+09:00",
-     "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7963",
-     "provider": "bing_news"
-    },
-    {
-     "title": "내년 3월 31일까지 특별전시실 2, 영국 빅토리아앨버트박물관과 공동 기획",
-     "source": "서울문화투데이",
-     "published_at": "2026-12-28T22:18:00+09:00",
-     "url": "https://www.sctoday.co.kr/news/articleView.html?idxno=49354",
-     "provider": "bing_news"
+     "title": "’37kg 감량’ 풍자, 몰라보게 예뻐지더니→’다이어트 중단’…”마무리하고 싶어” [MHN:픽]",
+     "source": "mhnse.com",
+     "published_at": "2026-12-29T11:48:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vY3pPV0xHOVBIcS15US1oOWVHYVQyajBZVnZGUVNpRmNoNGdhZkZkUVRkSWZIUDRFVU1TNEtlYkk2TlJQb29jdVVvRkpvWjI5d25BdHg1OVREMmNabktjSGQ5SQ?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "'37kg 감량' 풍자, 몰라보게 예뻐졌는데..다이어트 중단 선언 \"내년 관둘것\" [핫피플]",
-     "source": "조선비즈",
-     "published_at": "2026-12-28T22:11:00+09:00",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/29/GQ4TIYTBGBQTSZBTGUZWGODGGQ/",
-     "provider": "bing_news"
+     "source": "Chosunbiz",
+     "published_at": "2026-12-29T06:10:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSHdMRVdyUnZzWUplb2VDZ0J2WnJvSFhwVWZuaHNibUZPcmZqZnNsQlZQdXBQcC1IaWVVRFIyMDQ0LU9oUDZRWktDMUdMc2JVdldhUDJRb3pDY01zQVpKcGZBbVVLcV80YVJVd3F5ZnFQU0lNRHFSTXVSUWNfYzNySHAwZllrWDVWZ1FfdkNOUUFTMUHSAacBQVVfeXFMT0VtZ0xta2V1ZVl6ZzRUT200T3BHQW9weWV5RFdHYXo3Y0NRMFB0dWZrQWQ5dG1idmJUQWlnT3Q1VzlEbEZIMmVXVGMxLVFsb0VTZ1Y1d01HNEpkcC1ZSTNMa1JibVl2ajNpV2dfTHJ1WXQySGNxSWI3NnlNODhBcE1TUU5lRGtfb08xa3ZVbXF1UjhqZEQ4NXl3UDlTNW4yZmh4ZzRuR3c?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "살 계속 빠지네..'37kg 감량' 풍자, 더 홀쭉해진 근황 \"뼈말라 소문 자자\"",
-     "source": "스포츠조선",
-     "published_at": "2026-12-28T21:12:00+09:00",
-     "url": "https://www.sportschosun.com/entertainment/2026-12-29/202612290100165610012381",
-     "provider": "bing_news"
+     "title": "\"나 빼고 다 속고 있다\" 풍자, 한라산 등반 중 혼자 거짓말 알아채",
+     "source": "OSEN",
+     "published_at": "2026-12-28T21:55:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96YW9CT3dNNDV2YlZLak9wZFRQSlJTYjlqR1U2V09vcWdyZGVhSnkyV3o3N3p6RmxScU82eHJSYXA3LVhTMkVQT2MwTjJiMlFpTHJSOQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이재명은 왕이 아니다 '독재학교 입학식' 풍자에 야유 터졌다",
+     "source": "펜앤마이크",
+     "published_at": "2026-12-28T19:41:25+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mZWVPTTBLOFNVWk9OOC14Xy02b2VoUWVjS1RfWWtMM2k1WjJ2eGJsX1U4NlFYMFpmN1RSMlFwNDRyUUN6c3dZTWFRRTMwT1hRaWJBMjVWdGV4ZEIyOWVMVlE5RlM1djcyb2Nr0gFvQVVfeXFMUENQbWNwUFY3c2JQNWI2bWxESk5vTmJDVDJScEl3NVktdDF5Q0QtejFiQnpubmVhUTF5R29wNy1rQ181dllUX2dZbmZFcUgzN2lPeFBpdEdWdTR0Z3Q4UUVGVVNQM2RjZjR1WUdGajFV?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-29T13:50:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 10,
    "keyword": "아이파크몰 용산점",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "prev_rank": 5,
+   "rank_change": "▼5",
    "traffic": "100+",
-   "heat_score": 70,
-   "news_count": 12,
+   "heat_score": 45,
+   "news_count": 15,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"몬스터헌터부터 바이오하자드까지…용산 아이파크몰에 등장한 ‘캡콤 스토어’\" — 열린뉴스통신 등 12건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"아이파크몰, ‘캡콤 스토어 서울’ 공식 팝업 선봬\" — 어패럴뉴스 등 15건이 함께 보도됐어요.",
    "related_naver": [
     "치이카와샵 아이파크몰 용산점",
     "아이파크몰 용산점 주차",
@@ -443,11 +913,11 @@
      "from": "news"
     },
     {
-     "label": "게임",
+     "label": "오픈",
      "from": "news"
     },
     {
-     "label": "오픈",
+     "label": "스토어",
      "from": "news"
     },
     {
@@ -469,508 +939,42 @@
    ],
    "articles": [
     {
-     "title": "몬스터헌터부터 바이오하자드까지…용산 아이파크몰에 등장한 ‘캡콤 스토어’",
-     "source": "열린뉴스통신",
-     "published_at": "2026-12-28T20:36:00+09:00",
-     "url": "https://www.onews.tv/news/articleView.html?idxno=294793",
-     "provider": "bing_news"
-    },
-    {
-     "title": "[유통소식] 아이파크몰용산점, '캡콤 스토어' 팝업 운영",
-     "source": "포쓰저널",
-     "published_at": "2026-12-28T19:47:00+09:00",
-     "url": "https://www.4th.kr/news/articleView.html?idxno=2124992",
-     "provider": "bing_news"
-    },
-    {
-     "title": "아이파크몰, 캡콤 공식 팝업스토어 오픈...MZ 게임 팬 공략",
-     "source": "잡포스트",
-     "published_at": "2026-12-28T19:02:00+09:00",
-     "url": "https://www.job-post.co.kr/news/articleView.html?idxno=248220",
-     "provider": "bing_news"
+     "title": "아이파크몰, ‘캡콤 스토어 서울’ 공식 팝업 선봬",
+     "source": "어패럴뉴스",
+     "published_at": "2026-12-28T17:03:12+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rc3JjSTJpbEZCc1ZLMTZaZlFLVlFFRy1ibUx0OVJhYUJYRGNIczNBS2M5MVZ0QVV3MmdyTVNlWUlNcWVybENZX0ctY2pJWVE1QklGeFp6NlNfMjAxSzhqVWFKZlhhazJqSXI3NTItRVFKb2YwVGc?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "아이파크몰, 용산점서 캡콤 팝업...공식 굿즈 선봬",
      "source": "우먼타임스",
-     "published_at": "2026-12-28T18:12:00+09:00",
-     "url": "https://www.womentimes.co.kr/news/articleView.html?idxno=109189",
-     "provider": "bing_news"
+     "published_at": "2026-12-28T16:34:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14TFIyQTJKOV9RLVBCRE1SQXZUdnpxMm5fZFcxb1RBSFY0X2VQcnZxQmQ5a21IN1FWYXdaR3MzSW9FdTNVTW1PcU5CYnNNQ3dmUUhhY1o3bFEwdVMya095LVBKODI0OEpOQ3U0TDVZNWnSAXRBVV95cUxPYlpjNEZJeUtDeS1MSHppdnpsNDFsOF94VTBsbWd1d0l4NmdndExlRXFFaVhialNJYlZocDdodWQwczVlck1odk1UcjRoclR0OE1HX25JLTRFUk9NRTMyam5pN1pSTWxEc1h5RUZPLTNPdzJUOQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "“몬스터헌터 팬이라면 못 참지”…용산 아이파크몰서 日 게임 굿즈 팝업",
-     "source": "매일경제",
-     "published_at": "2026-12-28T17:01:00+09:00",
-     "url": "https://www.mk.co.kr/news/business/12244214",
-     "provider": "bing_news"
+     "title": "게임피아, 용산 아이파크몰에 ‘캡콤 스토어 서울’ 오픈…내년 1월 10일까지 운영",
+     "source": "메트로신문",
+     "published_at": "2026-12-28T15:23:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyay1jblh2TXdPMXJka1RpaXFpYXlsOHhYNEdaUTNzcVczcWlMR0hUZ0xqT2FIUXd2MzJVaXdvZ0lhTUdJNnJQTDE0OG5BOEU1djEzQ2w4ZnJSWXkzS0Rmeg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'몬헌'부터 '스트리트 파이터'까지...아이파크몰, 캡콤 덕후 취향저격 팝업 오픈",
+     "source": "오피니언뉴스",
+     "published_at": "2026-12-28T14:19:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwRGx5V2RZVU5FWlZQVEZDdTAxdnM5NmZjQjZjMm8tTWRzbURfaGRJVnQxRG5oQ0xGVVBaV0wzRWtmZzFZY1BzNDlrNDNjaWpWY3BsVEhNUGM2Ym56X2U0T1FTd2VaT2lXYTRZdzM0cGtldw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "아이파크몰, 캡콤 공식 팝업스토어 오픈…게임 팬 공략",
+     "source": "신아일보",
+     "published_at": "2026-12-28T10:57:30+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02SUxGYWN3ZVZQQ1ctTGlsVlBxZnloZVNiN3VfajlwMjlhVVd5dm82dGlXdHhPckFYNkZXN0thX1U5WUhNSkFFTXhMUWQ2Q18wTjZCVGhMOTFKbzZLMVcwQTdKTHJtbTRiazJGZG15NTk?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-29T13:50:00+09:00"
-  },
-  {
-   "rank": 6,
-   "keyword": "공공기관",
-   "prev_rank": 5,
-   "rank_change": "▼1",
-   "traffic": "1000+",
-   "heat_score": 77,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"공공기관 매년 정원 3% 이상 청년 뽑아야…의무고용제 2029년까지 연장\" — 헤럴드경제 on MSN 등 12건이 함께 보도됐어요.",
-   "related_naver": [
-    "공공기관 지방이전",
-    "2차 공공기관 이전",
-    "공공기관 채용",
-    "공공기관 이전",
-    "공공기관 알리오",
-    "공공기관 뜻",
-    "공공기관 알바",
-    "2차 공공기관"
-   ],
-   "related_topics": [
-    {
-     "label": "이전",
-     "from": "news"
-    },
-    {
-     "label": "2차",
-     "from": "news"
-    },
-    {
-     "label": "재검토",
-     "from": "news"
-    },
-    {
-     "label": "정원",
-     "from": "news"
-    },
-    {
-     "label": "공공기관 지방이전",
-     "from": "suggest"
-    },
-    {
-     "label": "공공기관 이전",
-     "from": "suggest"
-    },
-    {
-     "label": "공공기관 채용",
-     "from": "suggest"
-    },
-    {
-     "label": "공공기관 알리오",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "공공기관 매년 정원 3% 이상 청년 뽑아야…의무고용제 2029년까지 연장",
-     "source": "헤럴드경제 on MSN",
-     "published_at": "2026-12-29T07:21:54+09:00",
-     "url": "https://www.msn.com/ko-kr/news/other/%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80-%EB%A7%A4%EB%85%84-%EC%A0%95%EC%9B%90-3-%EC%9D%B4%EC%83%81-%EC%B2%AD%EB%85%84-%EB%BD%91%EC%95%84%EC%95%BC-%EC%9D%98%EB%AC%B4%EA%B3%A0%EC%9A%A9%EC%A0%9C-2029%EB%85%84%EA%B9%8C%EC%A7%80-%EC%97%B0%EC%9E%A5/ar-AA2kvUgw",
-     "provider": "bing_news"
-    },
-    {
-     "title": "공공기관 정원 3% 이상 청년 의무고용 3년 연장법 본회의 통과",
-     "source": "뉴스1 on MSN",
-     "published_at": "2026-12-29T07:17:51+09:00",
-     "url": "https://www.msn.com/ko-kr/news/other/%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80-%EC%A0%95%EC%9B%90-3-%EC%9D%B4%EC%83%81-%EC%B2%AD%EB%85%84-%EC%9D%98%EB%AC%B4%EA%B3%A0%EC%9A%A9-3%EB%85%84-%EC%97%B0%EC%9E%A5%EB%B2%95-%EB%B3%B8%ED%9A%8C%EC%9D%98-%ED%86%B5%EA%B3%BC/ar-AA2kwmfv",
-     "provider": "bing_news"
-    },
-    {
-     "title": "공공기관 2차 이전, 노란봉투법이 변수로…내년 상반기 노정교섭 분수령",
-     "source": "뉴스1",
-     "published_at": "2026-12-29T07:00:00+09:00",
-     "url": "https://www.news1.kr/economy/employment-labor/6400685",
-     "provider": "bing_news"
-    },
-    {
-     "title": "제주 경제계도 \"공공기관 지방이전 재검토 촉구\" 가세",
-     "source": "제주의소리",
-     "published_at": "2026-12-29T02:38:00+09:00",
-     "url": "https://www.jejusori.net/news/articleView.html?idxno=509746",
-     "provider": "bing_news"
-    },
-    {
-     "title": "'공공기관 이전·상급병원 탈락' 강릉시의회, 정부에 재검토 촉구",
-     "source": "뉴스1",
-     "published_at": "2026-12-29T02:09:00+09:00",
-     "url": "https://www.news1.kr/local/kangwon/6401586",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-29T13:40:00+09:00"
-  },
-  {
-   "rank": 7,
-   "keyword": "클로드",
-   "prev_rank": 6,
-   "rank_change": "▼1",
-   "traffic": "5000+",
-   "heat_score": 81,
-   "news_count": 11,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"앤트로픽, 클로드 데스크톱 PC 점검 모듈 삭제…구버전엔 남아\" — AI Matters 등 11건이 함께 보도됐어요.",
-   "related_naver": [
-    "클로드 ai",
-    "클로드 요금제",
-    "클로드 무료",
-    "클로드 듀엣",
-    "클로드 할인",
-    "클로드코드",
-    "클로드 가격",
-    "클로드 모네"
-   ],
-   "related_topics": [
-    {
-     "label": "앤트로픽",
-     "from": "news"
-    },
-    {
-     "label": "수집",
-     "from": "news"
-    },
-    {
-     "label": "무단",
-     "from": "news"
-    },
-    {
-     "label": "키보드",
-     "from": "news"
-    },
-    {
-     "label": "클로드 ai",
-     "from": "suggest"
-    },
-    {
-     "label": "클로드 코드",
-     "from": "suggest"
-    },
-    {
-     "label": "클로드 듀엣",
-     "from": "suggest"
-    },
-    {
-     "label": "클로드 다운로드",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "앤트로픽, 클로드 데스크톱 PC 점검 모듈 삭제…구버전엔 남아",
-     "source": "AI Matters",
-     "published_at": "2026-12-29T07:56:00+09:00",
-     "url": "https://aimatters.co.kr/news-report/69520/",
-     "provider": "bing_news"
-    },
-    {
-     "title": "앤트로픽, 클로드 데스크톱 PC 점검 시험 중단…계정 재판매 단속용",
-     "source": "AI Matters",
-     "published_at": "2026-12-29T07:56:00+09:00",
-     "url": "https://aimatters.co.kr/news-report/69414/",
-     "provider": "bing_news"
-    },
-    {
-     "title": "앤스로픽, 클로드 PC앱에서 사용자 키보드 조작 내역 무단 수집",
-     "source": "조선일보 on MSN",
-     "published_at": "2026-12-29T07:00:00+09:00",
-     "url": "https://www.msn.com/ko-kr/money/topstories/%EC%95%A4%EC%8A%A4%EB%A1%9C%ED%94%BD-%ED%81%B4%EB%A1%9C%EB%93%9C-pc%EC%95%B1%EC%97%90%EC%84%9C-%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%82%A4%EB%B3%B4%EB%93%9C-%EC%A1%B0%EC%9E%91-%EB%82%B4%EC%97%AD-%EB%AC%B4%EB%8B%A8-%EC%88%98%EC%A7%91/ar-AA2kvKr4",
-     "provider": "bing_news"
-    },
-    {
-     "title": "앤트로픽 '클로드', 이용자 정보 무단 수집 파문 / YTN 사이언스",
-     "source": "YTN on MSN",
-     "published_at": "2026-12-29T05:51:31+09:00",
-     "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4/%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD-%ED%81%B4%EB%A1%9C%EB%93%9C-%EC%9D%B4%EC%9A%A9%EC%9E%90-%EC%A0%95%EB%B3%B4-%EB%AC%B4%EB%8B%A8-%EC%88%98%EC%A7%91-%ED%8C%8C%EB%AC%B8-ytn-%EC%82%AC%EC%9D%B4%EC%96%B8%EC%8A%A4/vi-AA2kvC6k",
-     "provider": "bing_news"
-    },
-    {
-     "title": "클로드, 무단 개인정보 수집 논란…앤트로픽 “계정 재판매 단속 목적”",
-     "source": "강원도민일보",
-     "published_at": "2026-12-29T01:07:00+09:00",
-     "url": "https://www.kado.net/news/articleView.html?idxno=2094326",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-29T13:30:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "회사",
-   "prev_rank": 7,
-   "rank_change": "▼1",
-   "traffic": "1000+",
-   "heat_score": 71,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"회사 자료 알아서 찾아 보고서까지 써주는 AI... 젠스파크, 마이크로소프트와…\" — 인사이트 on MSN 등 12건이 함께 보도됐어요.",
-   "related_naver": [
-    "회사 직급 순서",
-    "바다회사랑",
-    "블라인드회사",
-    "몬스터 주식회사",
-    "회사 직급",
-    "피클 ai 회사",
-    "회사랑",
-    "피클 회사"
-   ],
-   "related_topics": [
-    {
-     "label": "대표",
-     "from": "news"
-    },
-    {
-     "label": "회사 직급",
-     "from": "suggest"
-    },
-    {
-     "label": "회사원",
-     "from": "suggest"
-    },
-    {
-     "label": "회사 영어로",
-     "from": "suggest"
-    },
-    {
-     "label": "회사원a",
-     "from": "suggest"
-    },
-    {
-     "label": "회사 직급 체계",
-     "from": "suggest"
-    },
-    {
-     "label": "회사원 엿보기 공략",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "회사 자료 알아서 찾아 보고서까지 써주는 AI... 젠스파크, 마이크로소프트와 손잡았다",
-     "source": "인사이트 on MSN",
-     "published_at": "2026-12-29T07:30:21+09:00",
-     "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%ED%9A%8C%EC%82%AC-%EC%9E%90%EB%A3%8C-%EC%95%8C%EC%95%84%EC%84%9C-%EC%B0%BE%EC%95%84-%EB%B3%B4%EA%B3%A0%EC%84%9C%EA%B9%8C%EC%A7%80-%EC%8D%A8%EC%A3%BC%EB%8A%94-ai-%EC%A0%A0%EC%8A%A4%ED%8C%8C%ED%81%AC-%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C%EC%86%8C%ED%94%84%ED%8A%B8%EC%99%80-%EC%86%90%EC%9E%A1%EC%95%98%EB%8B%A4/ar-AA2kw9EB",
-     "provider": "bing_news"
-    },
-    {
-     "title": "[단독] 스코틀랜드 연기금, 쿠팡 집단소송 대표 원고 선정 불발",
-     "source": "한겨레",
-     "published_at": "2026-12-29T05:44:00+09:00",
-     "url": "https://www.hani.co.kr/arti",
-     "provider": "bing_news"
-    },
-    {
-     "title": "지주회사 규제 사각지대 여전…국외계열사 통한 우회출자 33건",
-     "source": "연합뉴스 on MSN",
-     "published_at": "2026-12-29T04:00:09+09:00",
-     "url": "https://www.msn.com/ko-kr/money/%EA%B2%BD%EC%A0%9C/%EC%A7%80%EC%A3%BC%ED%9A%8C%EC%82%AC-%EA%B7%9C%EC%A0%9C-%EC%82%AC%EA%B0%81%EC%A7%80%EB%8C%80-%EC%97%AC%EC%A0%84-%EA%B5%AD%EC%99%B8%EA%B3%84%EC%97%B4%EC%82%AC-%ED%86%B5%ED%95%9C-%EC%9A%B0%ED%9A%8C%EC%B6%9C%EC%9E%90-33%EA%B1%B4/ar-AA2kvwXs",
-     "provider": "bing_news"
-    },
-    {
-     "title": "경제단체 공적 예산, 수장 회사 제품으로?…목포상의 ‘김 선물’ 논란이 남긴 과제",
-     "source": "국민일보",
-     "published_at": "2026-12-29T01:32:00+09:00",
-     "url": "https://www.kmib.co.kr/article/20261229500726",
-     "provider": "bing_news"
-    },
-    {
-     "title": "꼭꼭 숨긴 ‘회원 탈퇴 버튼’… 최대 영업정지 ‘철퇴’ 맞는다",
-     "source": "서울신문",
-     "published_at": "2026-12-28T23:54:00+09:00",
-     "url": "https://www.seoul.co.kr/newsList/economy/",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-29T13:20:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "수수료",
-   "prev_rank": 8,
-   "rank_change": "▼1",
-   "traffic": "100+",
-   "heat_score": 58,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"게임 산업 지원 논의 나선 野…업계는 세액공제 확대·수수료 완화 요구\" — 아시아타임즈 on MSN 등 12건이 함께 보도됐어요.",
-   "related_naver": [
-    "수수료 계산기",
-    "수수료 뜻",
-    "피파 수수료계산기",
-    "중개수수료 계산기",
-    "카드수수료",
-    "ktx 취소 수수료",
-    "중개수수료",
-    "부동산 중개수수료"
-   ],
-   "related_topics": [
-    {
-     "label": "코인거래소",
-     "from": "news"
-    },
-    {
-     "label": "양산서",
-     "from": "news"
-    },
-    {
-     "label": "부동산",
-     "from": "news"
-    },
-    {
-     "label": "60대",
-     "from": "news"
-    },
-    {
-     "label": "수수료 영어로",
-     "from": "suggest"
-    },
-    {
-     "label": "수수료 계산 피파",
-     "from": "suggest"
-    },
-    {
-     "label": "수수료 계산",
-     "from": "suggest"
-    },
-    {
-     "label": "수수료 뜻",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "게임 산업 지원 논의 나선 野…업계는 세액공제 확대·수수료 완화 요구",
-     "source": "아시아타임즈 on MSN",
-     "published_at": "2026-12-29T07:07:39+09:00",
-     "url": "https://www.msn.com/ko-kr/money/%EA%B2%BD%EC%A0%9C/%EA%B2%8C%EC%9E%84-%EC%82%B0%EC%97%85-%EC%A7%80%EC%9B%90-%EB%85%BC%EC%9D%98-%EB%82%98%EC%84%A0-%E9%87%8E-%EC%97%85%EA%B3%84%EB%8A%94-%EC%84%B8%EC%95%A1%EA%B3%B5%EC%A0%9C-%ED%99%95%EB%8C%80-%EC%88%98%EC%88%98%EB%A3%8C-%EC%99%84%ED%99%94-%EC%9A%94%EA%B5%AC/ar-AA2kw2sA",
-     "provider": "bing_news"
-    },
-    {
-     "title": "양산서 부동산 중개하고 수수료 받은 무자격 60대 송치",
-     "source": "노컷뉴스 on MSN",
-     "published_at": "2026-12-29T06:19:00+09:00",
-     "url": "https://www.msn.com/ko-kr/news/other/%EC%96%91%EC%82%B0%EC%84%9C-%EB%B6%80%EB%8F%99%EC%82%B0-%EC%A4%91%EA%B0%9C%ED%95%98%EA%B3%A0-%EC%88%98%EC%88%98%EB%A3%8C-%EB%B0%9B%EC%9D%80-%EB%AC%B4%EC%9E%90%EA%B2%A9-60%EB%8C%80-%EC%86%A1%EC%B9%98/ar-AA2kw94F",
-     "provider": "bing_news"
-    },
-    {
-     "title": "광주 동구, 무인민원발급기 주민등록 등·초본 수수료 ‘무료화’",
-     "source": "MTN 뉴스",
-     "published_at": "2026-12-29T01:42:00+09:00",
-     "url": "https://news.mtn.co.kr/article/2026122914413892553",
-     "provider": "bing_news"
-    },
-    {
-     "title": "[단독] '보장성보험'이어 '변액·저축성 수수료'도 손본다…‘풍선효과’ 차단 포석",
-     "source": "보험저널",
-     "published_at": "2026-12-29T00:41:00+09:00",
-     "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34734",
-     "provider": "bing_news"
-    },
-    {
-     "title": "모기지 수수료 면제 혜택, 업체들이 챙겼다",
-     "source": "애틀랜타 중앙일보",
-     "published_at": "2026-12-28T22:55:00+09:00",
-     "url": "https://www.atlantajoongang.com/149757",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-29T13:20:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "의정부시",
-   "prev_rank": 9,
-   "rank_change": "▼1",
-   "traffic": "500+",
-   "heat_score": 61,
-   "news_count": 11,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"의정부시, '의정부디자인도서관’ 개관 …책. 디자인. 예술 어우러진 복합문화공간\" — 메트로신문 등 11건이 함께 보도됐어요.",
-   "related_naver": [
-    "의정부시청",
-    "의정부 신세계 백화점",
-    "의정부 신세계",
-    "의정부시장",
-    "의정부 식당",
-    "의정부시 인구",
-    "의정부 신세계 맛집",
-    "의정부 시내"
-   ],
-   "related_topics": [
-    {
-     "label": "국제스케이트장",
-     "from": "news"
-    },
-    {
-     "label": "디자인",
-     "from": "news"
-    },
-    {
-     "label": "개관",
-     "from": "news"
-    },
-    {
-     "label": "유치",
-     "from": "news"
-    },
-    {
-     "label": "의정부시청",
-     "from": "suggest"
-    },
-    {
-     "label": "의정부시 날씨",
-     "from": "suggest"
-    },
-    {
-     "label": "의정부시 장암동 화재",
-     "from": "suggest"
-    },
-    {
-     "label": "의정부시장",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "의정부시, '의정부디자인도서관’ 개관 …책. 디자인. 예술 어우러진 복합문화공간",
-     "source": "메트로신문",
-     "published_at": "2026-12-29T07:57:00+09:00",
-     "url": "https://www.metroseoul.co.kr/article/20261229500281",
-     "provider": "bing_news"
-    },
-    {
-     "title": "의정부시, 홈플러스 입점 소상공인에 지역화폐 가맹 허용",
-     "source": "아시아경제 on MSN",
-     "published_at": "2026-12-29T07:24:12+09:00",
-     "url": "https://www.msn.com/ko-kr/money/%EC%A0%95%EB%B6%80-%EC%A7%80%EC%9B%90-%EB%B0%8F-%EB%B3%B5%EC%A7%80/%EC%9D%98%EC%A0%95%EB%B6%80%EC%8B%9C-%ED%99%88%ED%94%8C%EB%9F%AC%EC%8A%A4-%EC%9E%85%EC%A0%90-%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8%EC%97%90-%EC%A7%80%EC%97%AD%ED%99%94%ED%8F%90-%EA%B0%80%EB%A7%B9-%ED%97%88%EC%9A%A9/ar-AA2kw761",
-     "provider": "bing_news"
-    },
-    {
-     "title": "의정부시, 국제스케이트장 유치 총력전 펼친다... 범시민 서명운동 돌입",
-     "source": "데일리안 on MSN",
-     "published_at": "2026-12-29T06:06:45+09:00",
-     "url": "https://www.msn.com/ko-kr/news/other/%EC%9D%98%EC%A0%95%EB%B6%80%EC%8B%9C-%EA%B5%AD%EC%A0%9C%EC%8A%A4%EC%BC%80%EC%9D%B4%ED%8A%B8%EC%9E%A5-%EC%9C%A0%EC%B9%98-%EC%B4%9D%EB%A0%A5%EC%A0%84-%ED%8E%BC%EC%B9%9C%EB%8B%A4%EB%B2%94%EC%8B%9C%EB%AF%BC-%EC%84%9C%EB%AA%85%EC%9A%B4%EB%8F%99-%EB%8F%8C%EC%9E%85/ar-AA2kvVl4",
-     "provider": "bing_news"
-    },
-    {
-     "title": "의정부시, 8호선 연장 국가계획 최종 확정…경기북부 광역교통 중심지 도약 청신호",
-     "source": "메트로신문",
-     "published_at": "2026-12-29T00:53:00+09:00",
-     "url": "https://www.metroseoul.co.kr/article/20261229500406",
-     "provider": "bing_news"
-    },
-    {
-     "title": "\"빙상 전통에 교통·시설 경쟁력까지\" 의정부시, 국제스케이트장 도전장",
-     "source": "위키트리",
-     "published_at": "2026-12-29T00:30:00+09:00",
-     "url": "https://www.wikitree.co.kr/articles/1187290",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-29T13:10:00+09:00"
   }
  ],
  "daily": [
@@ -979,32 +983,32 @@
    "keyword": "삼성",
    "heat_score": 100,
    "peak_heat": 94,
-   "appearances": 14,
+   "appearances": 13,
    "best_rank": 3,
-   "total_heat": 1265.0,
+   "total_heat": 1171.0,
    "news_count": 100,
    "traffic": "5000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-29T04:10:22+09:00",
+   "first_seen": "2026-12-29T04:25:35+09:00",
    "last_seen": "2026-12-29T07:10:23+09:00",
    "in_realtime": false
   },
   {
    "rank": 2,
    "keyword": "전라남도",
-   "heat_score": 89,
+   "heat_score": 90,
    "peak_heat": 78,
-   "appearances": 16,
+   "appearances": 15,
    "best_rank": 1,
-   "total_heat": 1132.0,
+   "total_heat": 1054.0,
    "news_count": 37,
    "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-29T04:10:22+09:00",
+   "first_seen": "2026-12-29T04:25:35+09:00",
    "last_seen": "2026-12-29T07:40:22+09:00",
    "in_realtime": false
   },
@@ -1013,15 +1017,15 @@
    "keyword": "옥주현",
    "heat_score": 85,
    "peak_heat": 82,
-   "appearances": 14,
+   "appearances": 13,
    "best_rank": 4,
-   "total_heat": 1081.0,
+   "total_heat": 999.0,
    "news_count": 26,
    "traffic": "2000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-29T04:10:22+09:00",
+   "first_seen": "2026-12-29T04:25:35+09:00",
    "last_seen": "2026-12-29T07:10:23+09:00",
    "in_realtime": false
   },
@@ -1030,15 +1034,15 @@
    "keyword": "롯데그룹",
    "heat_score": 76,
    "peak_heat": 72,
-   "appearances": 14,
+   "appearances": 13,
    "best_rank": 2,
-   "total_heat": 959.0,
+   "total_heat": 887.0,
    "news_count": 27,
    "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-29T04:10:22+09:00",
+   "first_seen": "2026-12-29T04:25:35+09:00",
    "last_seen": "2026-12-29T07:10:23+09:00",
    "in_realtime": false
   },
@@ -1047,39 +1051,39 @@
    "keyword": "카카오",
    "heat_score": 67,
    "peak_heat": 73,
-   "appearances": 12,
+   "appearances": 11,
    "best_rank": 6,
-   "total_heat": 852.0,
+   "total_heat": 779.0,
    "news_count": 95,
    "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-29T04:10:22+09:00",
+   "first_seen": "2026-12-29T04:25:35+09:00",
    "last_seen": "2026-12-29T06:40:25+09:00",
    "in_realtime": false
   },
   {
    "rank": 6,
    "keyword": "달 착륙",
-   "heat_score": 65,
+   "heat_score": 64,
    "peak_heat": 67,
-   "appearances": 13,
+   "appearances": 12,
    "best_rank": 5,
-   "total_heat": 818.0,
+   "total_heat": 752.0,
    "news_count": 10,
    "traffic": "500+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-29T04:10:22+09:00",
+   "first_seen": "2026-12-29T04:25:35+09:00",
    "last_seen": "2026-12-29T07:10:23+09:00",
    "in_realtime": false
   },
   {
    "rank": 7,
    "keyword": "서울시교육청",
-   "heat_score": 55,
+   "heat_score": 59,
    "peak_heat": 88,
    "appearances": 9,
    "best_rank": 1,
@@ -1095,42 +1099,8 @@
   },
   {
    "rank": 8,
-   "keyword": "에이티즈",
-   "heat_score": 53,
-   "peak_heat": 63,
-   "appearances": 11,
-   "best_rank": 8,
-   "total_heat": 670.0,
-   "news_count": 98,
-   "traffic": "100+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-29T04:10:22+09:00",
-   "last_seen": "2026-12-29T06:25:22+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 9,
-   "keyword": "화사",
-   "heat_score": 52,
-   "peak_heat": 57,
-   "appearances": 12,
-   "best_rank": 7,
-   "total_heat": 662.0,
-   "news_count": 26,
-   "traffic": "100+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-29T04:10:22+09:00",
-   "last_seen": "2026-12-29T06:40:25+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 10,
    "keyword": "셀트리온",
-   "heat_score": 50,
+   "heat_score": 54,
    "peak_heat": 88,
    "appearances": 8,
    "best_rank": 2,
@@ -1142,6 +1112,40 @@
    "related_topics": [],
    "first_seen": "2026-12-29T11:40:23+09:00",
    "last_seen": "2026-12-29T13:10:22+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 9,
+   "keyword": "에이티즈",
+   "heat_score": 52,
+   "peak_heat": 63,
+   "appearances": 10,
+   "best_rank": 8,
+   "total_heat": 610.0,
+   "news_count": 98,
+   "traffic": "100+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-29T04:25:35+09:00",
+   "last_seen": "2026-12-29T06:25:22+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 10,
+   "keyword": "추미애",
+   "heat_score": 52,
+   "peak_heat": 79,
+   "appearances": 8,
+   "best_rank": 2,
+   "total_heat": 607.0,
+   "news_count": 68,
+   "traffic": "100+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-29T10:55:37+09:00",
+   "last_seen": "2026-12-29T12:25:23+09:00",
    "in_realtime": false
   }
  ],
