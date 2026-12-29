@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-29",
- "updated_at": "2026-12-29T20:10:43+09:00",
- "updated_at_unix": 1798542643,
+ "updated_at": "2026-12-29T20:20:23+09:00",
+ "updated_at_unix": 1798543223,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 573,
+   "total": 489,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,24 +33,122 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-29T20:10:43+09:00"
+  "fetched_at": "2026-12-29T20:20:23+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "안양 정관장 대 창원 lg",
-   "prev_rank": 1,
-   "rank_change": "-",
-   "traffic": "500+",
-   "heat_score": 73,
-   "news_count": 8,
+   "keyword": "수성못",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 70,
+   "news_count": 15,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"‘아반도 돌아온’ 정관장, ‘마레이 컴백’ LG…아직 100% 아닌 상황→기존…\" — 스포츠서울 등 8건이 함께 보도됐어요.",
+   "summary": "\"수성문화재단, 외국인 26명과 수성못 투어···홍보단 3기 해단\" — CNB뉴스 등 15건이 함께 보도됐어요.",
+   "related_naver": [
+    "수성못 맛집",
+    "수성못 드론쇼",
+    "수성못 카페",
+    "대구 수성못 맛집",
+    "수성못 빛축제",
+    "수성못 놀거리",
+    "수성못 술집",
+    "수성못 밥집"
+   ],
+   "related_topics": [
+    {
+     "label": "대구",
+     "from": "news"
+    },
+    {
+     "label": "폐헤드라이트",
+     "from": "news"
+    },
+    {
+     "label": "달항아리",
+     "from": "news"
+    },
+    {
+     "label": "수성빛예술제",
+     "from": "news"
+    },
+    {
+     "label": "수성못 맛집",
+     "from": "suggest"
+    },
+    {
+     "label": "수성못 카페",
+     "from": "suggest"
+    },
+    {
+     "label": "수성못 시체",
+     "from": "suggest"
+    },
+    {
+     "label": "수성못 오리배",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "수성문화재단, 외국인 26명과 수성못 투어···홍보단 3기 해단",
+     "source": "CNB뉴스",
+     "published_at": "2026-12-29T15:24:30+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ickZENWNuVG5WZnc4NlFsTUJrYld1U3hRRko3OThXSnBXWFlvbHhpQmZnMlN6dktyNFpuMkhHdEpRQ1dWY0phZXp4d0JwSHlhNkxyWFpGelFlNS1hNWxEM1NnWG45cmhlVVVr?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "경일대 학생들, 수성못서 지역 미술작품 미디어아트로 재해석",
+     "source": "한국일보",
+     "published_at": "2026-12-29T10:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oMmNiSFIySUhucEFwSzBRajRDa0R2eldKOXRTWGN2bVhuMTNSMlV3WExreHdWb3dGRVFCdm1rczRFaW5SMHZ5Q0FjX2l3UzlOeGRnZFZqbXF5RndmWGE4bl9WNEZTb3YxaXd4aXdn0gFzQVVfeXFMUG9adWRnN3Q1UEFhR0J5eEZ4RE40alRteGdOdlZLUDZvSTd1WkNpSE56QWxGWUZueHVQVDdfbFZNR0VXR2laR3JLREgtc25KVjFMa1F5WlJXT1N6R3NtVUpGbzdOa0M4dzhwemNUOWpxSzFuTQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"역에서 딱 5분 거리인데 입장료도 없어요\"... 대한민국 밤밤곡곡 100선 뽑힌 야경 명소",
+     "source": "아던트뉴스",
+     "published_at": "2026-12-29T04:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PNU5NYjd0Q2lKNzdLWXNiZTR2bG5aZFJ3U2JweU5NYk9qSnpWZEI0dGNwZmRuYlRhd051LThVQkpkSjVndVBwSnNtNXRKbFBNbmRUa081dHZTTDUyUldHZkM4eGhTVnNQTWxHcC1mONIBc0FVX3lxTE1pQXNuWkx5Ujl6SVhBcDFyUWFYMXZxV09rX1JJNDIwVDVqYzRTaWUyWXUxeTFVeU9sMGRfLVh5QUlGaXhyLURnTHd4VjJsOEVNY3JVbXpxSGo4elgyS0JYdTJJU2hUY2hTZzY4eUhiSWN3cHM?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[포토] 빛으로 채운 겨울밤",
+     "source": "경북일보",
+     "published_at": "2026-12-27T21:08:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sTVJRd1JfWDVFSHlrMHhXalZCNEVOSjB4RmF6RDkxY2EtaV9oREtVOG1KY3VxUkZpWTRKTF9tLURJcUlKRG83eG1iczdnNkw2Y3VyZXRGNzRQTzVod0RNNEJoRlc5dmpicmFia21TNA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "대구 수성못 밝히는 365개 자동차 불빛",
+     "source": "경북도민일보",
+     "published_at": "2026-12-27T21:07:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kZ2NWMnQtUHZTMEh4bWFCTGdYR1dyV0Z2aEdjRnpQSlZMcjJOQWQwbGt6TE9WVU1aZkx5UHlnbzRaSlI2QkNpS1lKcExDZmpCZlh0Y1lWNFkzdWZXTF9ORWR2a1l5QlRXT1E?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-29T19:00:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "안양 정관장 대 창원 lg",
+   "prev_rank": 1,
+   "rank_change": "▼1",
+   "traffic": "500+",
+   "heat_score": 71,
+   "news_count": 9,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"‘아반도 돌아온’ 정관장, ‘마레이 컴백’ LG…아직 100% 아닌 상황→기존…\" — 스포츠서울 등 9건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
      "label": "마레이",
+     "from": "news"
+    },
+    {
+     "label": "복귀",
      "from": "news"
     },
     {
@@ -59,10 +157,6 @@
     },
     {
      "label": "아반도",
-     "from": "news"
-    },
-    {
-     "label": "KBL",
      "from": "news"
     },
     {
@@ -122,16 +216,16 @@
    "pub_at": "2026-12-29T18:50:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "노현정",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 67,
-   "news_count": 16,
-   "news_new_1h": 0,
+   "heat_score": 65,
+   "news_count": 18,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"'현대家' 노현정, 아나운서 시절 얼굴 그대로..바자회 포착 이어 유튜버 행보…\" — OSEN 등 16건이 함께 보도됐어요.",
+   "summary": "\"‘현대家 며느리’ 노현정, 방송 떠난 지 20년 만에 유튜버로 복귀\" — 주간조선 등 18건이 함께 보도됐어요.",
    "related_naver": [
     "노현정 아나운서",
     "노현정 김민수",
@@ -177,6 +271,20 @@
    ],
    "articles": [
     {
+     "title": "‘현대家 며느리’ 노현정, 방송 떠난 지 20년 만에 유튜버로 복귀",
+     "source": "주간조선",
+     "published_at": "2026-12-29T19:28:17+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QZzFuZ0N2dHAyTGNwcTJ2ejkwOFQ3TW9HN2EwQXQ5YVRWZmppU29qMlFSWmlOZG5xNVhjdTBvVE9obHY0NVhFSVRPOXo5T0NjQmg0WXBYX21oYlhUcTdwdk9mTkVIQVJKRDg4?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "남의 SNS 속 근황은 끝…노현정, 20년 만에 직접 말 건다",
+     "source": "매일경제",
+     "published_at": "2026-12-29T19:09:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtYkJHaXMtZnFBU3M2UzMyOXpqRlpNM25Ld0REbkVHWGlGYW11amJSemk1UktVNmEyNVc3TkxxT2NPeVc1V0ZXLWVjUVRaUmlMdzgtemdCcw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "'현대家' 노현정, 아나운서 시절 얼굴 그대로..바자회 포착 이어 유튜버 행보 [핫피플]",
      "source": "OSEN",
      "published_at": "2026-12-29T18:18:00+09:00",
@@ -196,35 +304,21 @@
      "published_at": "2026-12-29T17:34:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FbDdDZUpUNHpaQ092bk1GdlBQVXhWakQtWEowQUFNNWNIM2xOTXhoWHNzNDlaamtTemhET29CZVdEVFdHcW9tRnNQNW5VRTFoQk9PMU9R?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "남편 정대선 150억 회사 매각 몇 년, 노현정은 유튜브 도전장…‘현대가 며느리’ 민낯 기대감",
-     "source": "뉴스엔",
-     "published_at": "2026-12-29T17:13:30+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vOVRFNzRSbzJ5aG5LbVA5Z2hZRHFKWFFrbHJLVFZ4YjEzU3NUakFGMFJnMlRRMWZ3dFV3TXpEa1ZqQXN5emtzTzVFdk9oVDV0S3lhZG44RjRhSTVyQ3lXY05WRklJcTQ2?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘현대家 며느리’ 삶 공개하나…노현정, 20년 만 유튜버로 복귀",
-     "source": "매일경제",
-     "published_at": "2026-12-29T16:47:37+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1hb1Q0eHg0WXJlblRpMUh4VXpQNzBQTHlUSjlrRndsTXNfSFQ3akVDTkdVTVBqVDlaR2p5bkxlNVFaZ3dMSmc?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-29T18:50:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "김민경",
-   "prev_rank": 2,
+   "prev_rank": 3,
    "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 72,
-   "news_count": 60,
+   "heat_score": 69,
+   "news_count": 59,
    "news_new_1h": 10,
    "news_provider": "Google News",
-   "summary": "\"[포토] 김민경, 편안한 미소\" — iMBC 연예 등 60건이 함께 보도됐어요.",
+   "summary": "\"[포토] 김민경, 편안한 미소\" — iMBC 연예 등 59건이 함께 보도됐어요.",
    "related_naver": [
     "김민경 편집자",
     "민음사 김민경",
@@ -249,7 +343,7 @@
      "from": "news"
     },
     {
-     "label": "주종혁",
+     "label": "뼈말라",
      "from": "news"
     },
     {
@@ -309,12 +403,12 @@
    "pub_at": "2026-12-29T18:30:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "북대서양 조약 기구",
-   "prev_rank": 3,
+   "prev_rank": 4,
    "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 72,
+   "heat_score": 69,
    "news_count": 51,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -401,12 +495,12 @@
    "pub_at": "2026-12-29T18:10:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "장봉도",
-   "prev_rank": 4,
+   "prev_rank": 5,
    "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 69,
+   "heat_score": 66,
    "news_count": 91,
    "news_new_1h": 2,
    "news_provider": "Google News",
@@ -443,7 +537,7 @@
      "from": "suggest"
     },
     {
-     "label": "장봉도 모도 연도교",
+     "label": "장봉도 배시간",
      "from": "suggest"
     },
     {
@@ -451,7 +545,7 @@
      "from": "suggest"
     },
     {
-     "label": "장봉도 배시간",
+     "label": "장봉도 여행",
      "from": "suggest"
     }
    ],
@@ -495,12 +589,12 @@
    "pub_at": "2026-12-29T17:50:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "마이클 버리",
-   "prev_rank": 5,
+   "prev_rank": 6,
    "rank_change": "▼1",
-   "traffic": "500+",
-   "heat_score": 69,
+   "traffic": "1000+",
+   "heat_score": 70,
    "news_count": 47,
    "news_new_1h": 2,
    "news_provider": "Google News",
@@ -586,16 +680,16 @@
    "pub_at": "2026-12-29T17:40:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "탄핵",
-   "prev_rank": 6,
+   "prev_rank": 7,
    "rank_change": "▼1",
    "traffic": "5000+",
-   "heat_score": 82,
+   "heat_score": 79,
    "news_count": 100,
    "news_new_1h": 10,
    "news_provider": "Google News",
-   "summary": "\"조희대 탄핵심판 첫 준비기일 열려…양측 대리인단 헌재서 대면\" — 전남일보|진일보 등 100건이 함께 보도됐어요.",
+   "summary": "\"첫날부터 ‘송곳 심리’ 예고한 헌재···국회 측엔 “탄핵사유 보완”, 조 원장…\" — 경향신문 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "조희대 탄핵 이유",
     "조희대 탄핵",
@@ -642,6 +736,20 @@
    ],
    "articles": [
     {
+     "title": "첫날부터 ‘송곳 심리’ 예고한 헌재···국회 측엔 “탄핵사유 보완”, 조 원장 측엔 “이재명 재판, 왜”",
+     "source": "경향신문",
+     "published_at": "2026-12-29T20:14:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EWlRfZHFRd0lqb0xIQUpjZEpUXzhBeTRaOEdqV2xuZXhoQllsOFNJY1dmTC1UWE8tWkZJQ25KMWRaNXJnZE1XWlBxNUZuUmNadmpMUjNVSDNxQdIBX0FVX3lxTE5wWXFGcUM3TzdvQzI4YWYxNFZrNWduTGdWZFRuNllEWXp6NllKaVIwUDkyOFZXVEpyTFlrRm1WZGRVUXZEUC1YOUFmN3ZQZnZuaVE4VXVCZHVJLWJqYXlF?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'트럼프 탄핵론' 재점화‥\"중국에 대만 침공 명분 주나\"",
+     "source": "MBC 뉴스",
+     "published_at": "2026-12-29T20:04:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBwMFlsbEd1QktJSUdyaDdaQW1UWHRabEc5bEpzdzBEN2xjQlI0cU9TYlE4a3NqaTJqZ1dtRG85V1RFN1ZOTzJXWlNfeUZiaWJJZ0tYWmFBR2xZa1g2TldJdk5hX21JcTlwcVlSSmFVdGR1Qks4clZJWURB0gF6QVVfeXFMTlRKd0hyeVpoWTliM3BCT2xkcUl4V2xBMGg2amkzUVF1WWtjbmtlRnhqYjc4a291UkxobXJWdk56R3JEamxQXzRxYjNVNE1OZ3B4NDQ2ejRzdENpWkI4NGE1c0k2cHFFd3VjT3ZUdlhnQlFwcHNBU1o5QUE?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "조희대 탄핵심판 첫 준비기일 열려…양측 대리인단 헌재서 대면",
      "source": "전남일보|진일보",
      "published_at": "2026-12-29T19:58:06+09:00",
@@ -661,35 +769,21 @@
      "published_at": "2026-12-29T19:49:18+09:00",
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FRkZkUmVHbnBJLXpBRDhVRWR5MHcwbmMyMXFGckZFSW83UGppSHNqbDFwaUVrUnJ4ZG15WWFwTFJDdUJ4a01yUG1PTk4waExUYlFaSklIaXA5VG82QXE0eGNILXQtSjktcjVYTXlzOFZTVXJBa013NVhR0gF6QVVfeXFMTS1Ib2xfT0NPaFQxUkhCeWRkVDBENVlpLV9NQ3NYeGlLQjg4djB6dDhWSVRJdVA2akJUdkhQRmZrejVvRWNFdmZQeHdWVndqamllM1V2RFBhQzhtQWk3LWZ6eUtSc2dYbUltZXZaSjNpeTY0NE5jQnZ2OWc?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "50분 넘게 曺탄핵 6가지 쟁점 짚은 헌재…신속한 본안심리 염두",
-     "source": "연합뉴스",
-     "published_at": "2026-12-29T19:40:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LQ2RUWXA0d3NubkJ2eV9sLTdybEFaT3ZGMjhISkdJUE5OYXRaTGxnWTZGdUp4NzF1UjV0UTk2U1pnNzByYVB3d2hVcDhsVWFJbFZ1eWdBbWpTY2PSAWBBVV95cUxNNmgzd09QbVZhQ3FTYTlHVXh3dW40ei1Cd25WdHFmd2tTMFI3TEcyLWp6WU52TWcxdEszYl82YTdzd1pYM0cya0JqTGxCX2oxT2RYekgwWEpycVdmYjdIUEE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[사설] 김민석 대표, 통합·탄핵 모두 총체적 책임감 느껴야",
-     "source": "한겨레",
-     "published_at": "2026-12-29T19:40:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QSzdORVl2SXJUMnR0ekxhM2dRb1ptYWJ6RVhfb0M4RExUQzFrM1BmOTRzd2ozUVVoR29tb0haZUNpanJPZlgzdzc1aFpIbWNCWkw5Yk9GeGpnemhRQ3NZemYxRFdCUjNkYlE?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-29T17:30:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "대한민국 청와대",
-   "prev_rank": 7,
+   "prev_rank": 8,
    "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 57,
-   "news_count": 10,
+   "heat_score": 53,
+   "news_count": 9,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"\"민석아, 다 너의 책임이야\" 조희대 탄핵 발뺌하는 청와대\" — 펜앤마이크 등 10건이 함께 보도됐어요.",
+   "summary": "\"\"민석아, 다 너의 책임이야\" 조희대 탄핵 발뺌하는 청와대\" — 펜앤마이크 등 9건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -737,13 +831,6 @@
      "provider": "google_news"
     },
     {
-     "title": "청와대 “공공기관 이전, 국민의힘도 주장…대통령, 입장 모순 지적한 것”",
-     "source": "KBS 뉴스",
-     "published_at": "2026-12-28T13:45:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05a2l2Z2l1Vjd6NWJRenh0REFhNGczTms5eWQtVUdfNGlJeVNHd3dDWEp4M1RDY1FnWTZPNzZ4SmhpaHV6eEZLQl9lRDVheDYxaXRnLVNDZWFCZE0?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "[단독] 李, 내주 청와대 전직원과 오찬간담회…‘익명 건의’ 첫 수리",
      "source": "중앙일보",
      "published_at": "2026-12-26T06:00:00+09:00",
@@ -756,17 +843,24 @@
      "published_at": "2026-12-25T18:25:26+09:00",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xVmJabHdWUmtqT1dJUVY5R3ltR0tNdHFxekUtSmh5WTlTdDJSRngtQjZBSzRmWDFIOURYcFk0dVpmSDdybGtyUGx1aHZubkNrRl90Si1KWGZjZENlcmxSUE5JQnl3dmtoSnFDSWVrT1RGc3F6djZB?oc=5",
      "provider": "google_news"
+    },
+    {
+     "title": "SNS",
+     "source": "대한민국 청와대",
+     "published_at": "2026-12-25T16:04:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LQVVKUHFwMzJnenV2ZzI5NzhTY2JzNlB3djZoUDkzVUc1WVVGaktsSVg1cnh2Y2ptTnhMTklLN0VvYWNOcU05N25aQkFQcjdKN2xQb0hoc3o0TUp5WEE?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-29T17:30:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "김민수",
-   "prev_rank": 8,
+   "prev_rank": 9,
    "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 68,
+   "heat_score": 65,
    "news_count": 90,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -811,7 +905,7 @@
      "from": "suggest"
     },
     {
-     "label": "김민수 축구선수",
+     "label": "김민수 개그맨",
      "from": "suggest"
     }
    ],
@@ -853,100 +947,6 @@
     }
    ],
    "pub_at": "2026-12-29T17:10:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "은행",
-   "prev_rank": 9,
-   "rank_change": "▼1",
-   "traffic": "2000+",
-   "heat_score": 69,
-   "news_count": 100,
-   "news_new_1h": 6,
-   "news_provider": "Google News",
-   "summary": "\"IBK기업은행, LG전자 가전 구독 특화 카드 출시\" — 코리아리포트 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "은행 효능",
-    "은행 점검시간",
-    "한국은행",
-    "신한은행",
-    "국민은행",
-    "우리은행",
-    "하나은행",
-    "기업은행"
-   ],
-   "related_topics": [
-    {
-     "label": "신한은행",
-     "from": "news"
-    },
-    {
-     "label": "우리은행",
-     "from": "news"
-    },
-    {
-     "label": "퇴직연금",
-     "from": "news"
-    },
-    {
-     "label": "저축은행",
-     "from": "news"
-    },
-    {
-     "label": "은행 영업시간",
-     "from": "suggest"
-    },
-    {
-     "label": "은행나무",
-     "from": "suggest"
-    },
-    {
-     "label": "은행 점심시간",
-     "from": "suggest"
-    },
-    {
-     "label": "은행연합회",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "IBK기업은행, LG전자 가전 구독 특화 카드 출시",
-     "source": "코리아리포트",
-     "published_at": "2026-12-29T20:04:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01YjBpZldiRXNadXlfOVVYVnI5cV9Mc1J4X1JxRjBlVDdZdWJlMnhPcVYxa2hqOHhMSFRJWU1UTm55em1qZUkxajk0OXhiTG5fOTBleVhHZEFVa2RKME9zRTlRcjB6bmlOV05Mdkc0VTU?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "경남은행 노조 “김태한 은행장 사퇴하라”",
-     "source": "경남신문",
-     "published_at": "2026-12-29T19:36:16+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PS2diOHR2VFZGXzU1eDItcm9BbGxodHFHRTVaa1lEbTFhTGE1TXR6WkFuSG1jSWllc1N5aU5fUHAtVnJjakVaMmFUUEQ1Q09NeWkxSm1RbGo1Zw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "신한은행, 퇴직연금·자산관리 전담 조직 신설⋯미래 성장사업 강화",
-     "source": "아이뉴스24",
-     "published_at": "2026-12-29T19:13:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DWEs0TUVOUFhvTk8yRWpyd2VfSzFWRjBjSDdtdGNCUWJGMG9nTGc1U1FpeVQyM3QzenJBWlFDek9LNC11dkNPS0duNA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "은행 해킹도 무섭지만…재테크 맡긴 AI 에이전트도 위험하다",
-     "source": "한국경제",
-     "published_at": "2026-12-29T19:12:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zUTJGd09CX0RQb3B2QU5JN204TWU3UGp5eG9PNVZFM1Z2TkxoVzZKbUpZcm5BMUNzV2FPNUZkWklRaUVnXzFwNElSc053eVJodXFGUWoxV1VkUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "신한은행, 2027년 조직개편…퇴직연금사업단·금융사기예방센터 신설",
-     "source": "뉴스핌",
-     "published_at": "2026-12-29T19:12:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQQ3BFMW1ydkJoTGE5dUtqVm1ONVRvak16TG9aVmF2U0U5UlAxQ2NrRmhZVTJMVFg2MXpPZGttdm4yRWR3ZUp6NnM2QVk3eGZCOUZNSnBCeGE0UDdv?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-29T17:00:00+09:00"
   }
  ],
  "daily": [
@@ -977,23 +977,40 @@
    "total_heat": 719.0,
    "news_count": 100,
    "traffic": "2000+",
-   "summary": "\"IBK기업은행, LG전자 가전 구독 특화 카드 출시\" — 코리아리포트 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "은행 효능",
-    "은행 점검시간",
-    "한국은행"
-   ],
-   "related_topics": [
-    "신한은행",
-    "우리은행",
-    "퇴직연금"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2026-12-29T18:10:43+09:00",
    "last_seen": "2026-12-29T20:10:43+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
    "rank": 3,
+   "keyword": "탄핵",
+   "heat_score": 90,
+   "peak_heat": 97,
+   "appearances": 8,
+   "best_rank": 1,
+   "total_heat": 701.0,
+   "news_count": 100,
+   "traffic": "5000+",
+   "summary": "\"첫날부터 ‘송곳 심리’ 예고한 헌재···국회 측엔 “탄핵사유 보완”, 조 원장…\" — 경향신문 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "조희대 탄핵 이유",
+    "조희대 탄핵",
+    "탄핵소추"
+   ],
+   "related_topics": [
+    "조희대",
+    "탄핵심판",
+    "대법원장"
+   ],
+   "first_seen": "2026-12-29T18:40:24+09:00",
+   "last_seen": "2026-12-29T20:20:23+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 4,
    "keyword": "서울시교육청",
    "heat_score": 89,
    "peak_heat": 88,
@@ -1010,7 +1027,32 @@
    "in_realtime": false
   },
   {
-   "rank": 4,
+   "rank": 5,
+   "keyword": "김민수",
+   "heat_score": 88,
+   "peak_heat": 88,
+   "appearances": 9,
+   "best_rank": 1,
+   "total_heat": 686.0,
+   "news_count": 90,
+   "traffic": "1000+",
+   "summary": "\"'15경기 무득점→5경기 4골' 김민수, 레인저스서 \"아직 배가 고프다\"\" — 제민일보 등 90건이 함께 보도됐어요.",
+   "related_naver": [
+    "김민수 축구선수",
+    "김민수 최고위원",
+    "김민수 야구선수"
+   ],
+   "related_topics": [
+    "레인저스",
+    "3경기",
+    "연속골"
+   ],
+   "first_seen": "2026-12-29T18:25:25+09:00",
+   "last_seen": "2026-12-29T20:20:23+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 6,
    "keyword": "노화",
    "heat_score": 85,
    "peak_heat": 97,
@@ -1027,7 +1069,7 @@
    "in_realtime": false
   },
   {
-   "rank": 5,
+   "rank": 7,
    "keyword": "셀트리온",
    "heat_score": 81,
    "peak_heat": 88,
@@ -1042,56 +1084,6 @@
    "first_seen": "2026-12-29T11:40:23+09:00",
    "last_seen": "2026-12-29T13:10:22+09:00",
    "in_realtime": false
-  },
-  {
-   "rank": 6,
-   "keyword": "탄핵",
-   "heat_score": 80,
-   "peak_heat": 97,
-   "appearances": 7,
-   "best_rank": 1,
-   "total_heat": 622.0,
-   "news_count": 100,
-   "traffic": "5000+",
-   "summary": "\"조희대 탄핵심판 첫 준비기일 열려…양측 대리인단 헌재서 대면\" — 전남일보|진일보 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "조희대 탄핵 이유",
-    "조희대 탄핵",
-    "탄핵소추"
-   ],
-   "related_topics": [
-    "조희대",
-    "탄핵심판",
-    "대법원장"
-   ],
-   "first_seen": "2026-12-29T18:40:24+09:00",
-   "last_seen": "2026-12-29T20:10:43+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 7,
-   "keyword": "김민수",
-   "heat_score": 80,
-   "peak_heat": 88,
-   "appearances": 8,
-   "best_rank": 1,
-   "total_heat": 621.0,
-   "news_count": 90,
-   "traffic": "1000+",
-   "summary": "\"'15경기 무득점→5경기 4골' 김민수, 레인저스서 \"아직 배가 고프다\"\" — 제민일보 등 90건이 함께 보도됐어요.",
-   "related_naver": [
-    "김민수 축구선수",
-    "김민수 최고위원",
-    "김민수 야구선수"
-   ],
-   "related_topics": [
-    "레인저스",
-    "3경기",
-    "연속골"
-   ],
-   "first_seen": "2026-12-29T18:25:25+09:00",
-   "last_seen": "2026-12-29T20:10:43+09:00",
-   "in_realtime": true
   },
   {
    "rank": 8,
