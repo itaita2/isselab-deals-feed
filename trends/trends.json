@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-31",
- "updated_at": "2026-12-31T07:40:25+09:00",
- "updated_at_unix": 1798670425,
+ "updated_at": "2026-12-31T08:10:32+09:00",
+ "updated_at_unix": 1798672232,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 6,
+   "ok": 7,
    "total": 10
   },
   "google_suggest": {
@@ -23,30 +23,850 @@
   },
   "google_news_rss": {
    "ok": 8,
-   "total": 460,
+   "total": 493,
    "http": 200
   },
   "bing_news_rss": {
    "ok": 2,
-   "total": 22,
+   "total": 24,
    "http": 200
   },
   "news_provider_last": "google_news",
   "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-31T07:40:25+09:00"
+  "fetched_at": "2026-12-31T08:10:32+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "알렉스 바에나",
+   "keyword": "날씨",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500000+",
+   "heat_score": 99,
+   "news_count": 92,
+   "news_new_1h": 4,
+   "news_provider": "Google News",
+   "summary": "\"[날씨]'올해 마지막 날' 비 또는 눈…밤부터 맹추위\" — 아시아경제 등 92건이 함께 보도됐어요.",
+   "related_naver": [
+    "오늘날씨",
+    "잔잔한 파도에, 부부의 화창한 날씨 시즌2",
+    "서울 날씨",
+    "부산 날씨",
+    "날씨예보",
+    "전국날씨",
+    "대구날씨",
+    "날씨 서울"
+   ],
+   "related_topics": [
+    {
+     "label": "전국",
+     "from": "news"
+    },
+    {
+     "label": "새해",
+     "from": "news"
+    },
+    {
+     "label": "한파",
+     "from": "news"
+    },
+    {
+     "label": "마지막",
+     "from": "news"
+    },
+    {
+     "label": "날씨예보",
+     "from": "suggest"
+    },
+    {
+     "label": "날씨누리",
+     "from": "suggest"
+    },
+    {
+     "label": "날씨 서울",
+     "from": "suggest"
+    },
+    {
+     "label": "날씨의 아이",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "[날씨]'올해 마지막 날' 비 또는 눈…밤부터 맹추위",
+     "source": "아시아경제",
+     "published_at": "2026-12-31T07:47:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96N1pjNjFMc2V5RXFwT0hITXdQMVNOWTZKS0xYdDJvLXhFeFVmVjVhdHB5NEkyT0NhcXB0NWowYUhqMjNDQ3hYY3V6RVhfWk9IanJXRENaT0tvejZtWmo0cQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[오늘 날씨] 서쪽 비구름대 영향…경기북동부·강원내륙에 눈 2cm~7cm",
+     "source": "더쎈뉴스",
+     "published_at": "2026-12-31T07:39:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80X2RIV29GMHgzelBua3liaUJNbHRjU0lCem5tYi1wcUhWcVZPTTlMZHVmcjdUOGpGSzhacE03ME9TV3dDd19vSjBGblFEOUQ1UFpwSDZENFdtRW1ZZ2JBT1ZBZERieHM?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[연휴날씨] 새해 첫날부터 폭설에 한파…해돋이 못보나",
+     "source": "뉴스;트리",
+     "published_at": "2026-12-31T07:30:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9KMUlacHZEcVprNkFCVmlsX1NfNzRwWmc0WUVIY21UQVE2STFrQTItNGhKMWVQUUotYlNhd09XVENfV3lIN3ZpckNKdGVyV25Pa2VRRWxERHJFMkIzVVk0UWV3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[기상청 대구·경북 오늘날씨] 흐리고 비 또는 눈…낮 최고기온 6~10도",
+     "source": "핀포인트뉴스",
+     "published_at": "2026-12-31T07:19:47+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uZVNZZnY3VVk2RUllMkJSVzduRnRZMzhzQnViLVRJeUFVSDNkTjJtYmZIWlQzMXlZLU5tOEtaUHAzT0toUC1YVm5MR3V5MF93TVlJNERFejE0ZmU5RjlmTUVQaXlBQTlkdk9fWXd3cUZKaWc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[해넘이 해돋이 시각 등 오늘의 날씨 및 연휴날씨]...오늘 전국 대부분 비/눈, 빙판길/도로 살얼음, 강풍/풍랑 유의",
+     "source": "이코노미톡뉴스",
+     "published_at": "2026-12-31T07:02:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ab2ktdmszbk5UeElmSU83dDhobmdiMjcxb3RJVG5sWVJnMy1aX2VQSmtWZUV3Yl9JVFVQVzZQZ2pHZUVmZHF3Rm50M0JRR1FZMW5vbUFJbGcyQzA5Q1NuRlUtcl9CdURJanpuV3B3?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-31T07:00:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "부산 도시철도",
    "prev_rank": null,
    "rank_change": "NEW",
    "traffic": "200+",
-   "heat_score": 67,
-   "news_count": 3,
+   "heat_score": 71,
+   "news_count": 70,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"[오피셜] 이강인 웃을 공식발표! \"강도 높은 훈련 소화\"...아틀레티코 핵심…\" — 인터풋볼 등 3건이 함께 보도됐어요.",
+   "summary": "\"부산지하철 1호선, 양산선 도시철도 개통식…'31일 정식 개통'\" — 투데이 부산 등 70건이 함께 보도됐어요.",
+   "related_naver": [
+    "부산 도시철도 2호선",
+    "부산 도시철도 1호선",
+    "부산 도시철도 노선",
+    "부산 도시철도 시간표",
+    "부산 도시철도 3호선",
+    "부산 도시철도 요금",
+    "부산 도시철도 5호선",
+    "부산 도시철도 4호선"
+   ],
+   "related_topics": [
+    {
+     "label": "양산도시철도",
+     "from": "news"
+    },
+    {
+     "label": "31일",
+     "from": "news"
+    },
+    {
+     "label": "개통",
+     "from": "news"
+    },
+    {
+     "label": "부산도시철도",
+     "from": "news"
+    },
+    {
+     "label": "부산 도시철도 5호선",
+     "from": "suggest"
+    },
+    {
+     "label": "부산 도시철도 노선도",
+     "from": "suggest"
+    },
+    {
+     "label": "부산 도시철도 1호선",
+     "from": "suggest"
+    },
+    {
+     "label": "부산 도시철도 2호선",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "부산지하철 1호선, 양산선 도시철도 개통식…'31일 정식 개통'",
+     "source": "투데이 부산",
+     "published_at": "2026-12-31T00:45:25+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUMGFqNi1XMEVUOXZ1d1o4SGRFWk9nQXNDRmVWTVRWLVc2c19VZm1fMi1WYnJmUlpEcmp5c1hLM1pZQ2ZDQVNtOHN1WGU1RmJGRElibjFzZ3lFa2J0NEYyaks1VHF3UF91M3k4?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "양산도시철도 오늘 개통…부산·양산 교통망 완성",
+     "source": "경상일보",
+     "published_at": "2026-12-31T00:00:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JeW1fOW0ydjFaVFdmSFpRWEVsYk4zaXFkNGt5MXFTWklIcHlMenJyczJycmZ1WDdVTjlkRXhITy1fRUo5eWMxeGJsOWlhZ2dkZk1VcElVN1RMajU1dkZCQkRlZTNlaW5sRTJqWQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "부산 1·2호선 잇는 양산도시철도 개통",
+     "source": "한국공공정책신문",
+     "published_at": "2026-12-30T23:15:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5waHJUOVNnRW9uWlEteHFjSlNYX3lURUs5UzhBcHFhUWNBTlR5QkJGZHVTemNQU3l5ZHNxajdhOEV6Ynpt?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "부산 노포~양산 북정 잇는 ‘양산도시철도’ 개통···북정서 노포역까지 25분 만에 주파",
+     "source": "더경남뉴스",
+     "published_at": "2026-12-30T22:35:43+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnSTg2a19YZFlyZjJRWW1xTUQtTldYaEtGWDd1YVdTLUltRWtsN1V2WnR6NjE2bzd1dHgxeGRVOVExMkh1Q0lkc2k4Q2JLT2JIQmFYVA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "양산도시철도 31일 전격 개통, 북정~노포 25분 생활권 > 뉴스",
+     "source": "더코리아",
+     "published_at": "2026-12-30T21:39:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5IMm91d29YRmp5OHFWcDJwcVRPQTNpb3NRSHlBdTQ4SGlyWHZSSzFoaTJPOTAzSmQxZlhLVWExQ2ZDMG9idzJRUHpVTQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-31T07:00:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "2027년",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 70,
+   "news_count": 100,
+   "news_new_1h": 19,
+   "news_provider": "Google News",
+   "summary": "\"[스트레이트뉴스 여론조사] 국민이 주문한 2027년 국정운영 3대 과제…민생·…\" — 스트레이트뉴스 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "2027년 띠",
+    "2027년 무슨해",
+    "2027년 달력",
+    "2027년 최저시급",
+    "2027년 삼재띠",
+    "2027년 운세",
+    "2027년 해",
+    "2027년 공휴일"
+   ],
+   "related_topics": [
+    {
+     "label": "새해",
+     "from": "news"
+    },
+    {
+     "label": "신년사",
+     "from": "news"
+    },
+    {
+     "label": "2027년은",
+     "from": "news"
+    },
+    {
+     "label": "붉은",
+     "from": "news"
+    },
+    {
+     "label": "2027년 띠",
+     "from": "suggest"
+    },
+    {
+     "label": "2027년 무슨해",
+     "from": "suggest"
+    },
+    {
+     "label": "2027년 달력",
+     "from": "suggest"
+    },
+    {
+     "label": "2027년 정미년",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "[스트레이트뉴스 여론조사] 국민이 주문한 2027년 국정운영 3대 과제…민생·외교·통합",
+     "source": "스트레이트뉴스",
+     "published_at": "2026-12-31T08:01:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KWUVNR05ubFN2Uk82ZDBybkR3TXdyT2JIamNrRC1qNUlVcGFGVEdjM1dxRTNELVY2cmlJeGxkbVM1V2ZpZVhVQjRwazBoTXZBZXR5VTJxdlI1TkE1SHk5cjJpT3FvUXYybDVuUWlIS25laEnSAXdBVV95cUxOSFRpVTZOREZKbldnbl8ycGxkbXJCS1RuQnlOUUdNZ3A1TlNoQjVGdURHUngzN0lNcVBWT29MaUJacUZoMWFqQWdUem5ad0V5QkdOdm5xWnpIRFgyTEw2UVkzb3ZIZzJZUnVLZnQ1TnhHM29fX0JmZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "2027년 정미년 새해 여는 ‘부산 시민의 종’… 31일 밤 용두산공원서 33회 타종",
+     "source": "지이코노미",
+     "published_at": "2026-12-31T08:00:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FTzJUVkJzUWRHTGpLcFNRYi05WWhYOVh2bHd2S2pQUE4xOEJ3bU85MjVIYlg4a3RJaHBUQi1PVjBZeEt5XzhrWFpyS2pOUG0tby14MzA2UDdycDNPUzJnckIwUlJyb3M?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[AI그래픽뉴스] 거침없이 달린 '붉은 말'의 2026년, 이제 온화한 '붉은 양'의 2027년으로",
+     "source": "뉴스핌",
+     "published_at": "2026-12-31T08:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sUTFTMW01UDIwZWU0QmpOM2xGcnZRMWRBeW91U1N5VzhwM2h4SDAwOV9ES3k5Z3pOMkEzVTIwbkhUemFvQ1ptdXRkZ184MGpydVlsMUpLNGkyZWZV?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "군포시 중앙도서관, 2027년 ‘찾아가는 순회문고’ 운영 확대",
+     "source": "경기헤럴드",
+     "published_at": "2026-12-31T07:57:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xWjd1UDg0cFFmd1ZaWWRibFRmQ3M4a1MtYm5sdkVVZ2dja0lfZHFveFdxRjBvRG1yaG5KMXpZM1BVOVVyMVNuUEZMZTM4SWFzN3BJ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "성남시, 2027년 예산안 재의요구…준예산 막기 위한 결단 촉구",
+     "source": "이로운넷",
+     "published_at": "2026-12-31T07:52:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91bUthTHhrc2ZNRzR0WVpLV01tZzlLV1VhRXE3VENWQzN1VFp5Nkxaclk4SU1oTWpFTWlRRmVsdlRzeDY0V09VRmZQZjFWM3JGOHFnZGdYWlQwR2JuTk9IZVZJT2EyR3c?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-31T07:00:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "나는 solo",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "1000+",
+   "heat_score": 69,
+   "news_count": 67,
+   "news_new_1h": 6,
+   "news_provider": "Google News",
+   "summary": "\"`5급 공무원♥` 11기 순자, 결혼 3개월 만 “허니문 베이비” 소식 알려\" — 마이데일리 등 67건이 함께 보도됐어요.",
+   "related_naver": [
+    "나는 SOLO 35기",
+    "나는 solo 재방송",
+    "나는 solo 34기",
+    "나는 solo 35기 직업",
+    "나는 solo 35기 여자",
+    "나는 SOLO 편성표",
+    "나는 SOLO 직업",
+    "나는 solo 옥순"
+   ],
+   "related_topics": [
+    {
+     "label": "35기",
+     "from": "news"
+    },
+    {
+     "label": "영수",
+     "from": "news"
+    },
+    {
+     "label": "솔로",
+     "from": "news"
+    },
+    {
+     "label": "나솔",
+     "from": "news"
+    },
+    {
+     "label": "나는 solo 그 후 사랑은 계속된다",
+     "from": "suggest"
+    },
+    {
+     "label": "나는 solo 현커",
+     "from": "suggest"
+    },
+    {
+     "label": "나는 solo 그 후 사랑은 계속된다 현커",
+     "from": "suggest"
+    },
+    {
+     "label": "나는 solo 34기",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "`5급 공무원♥` 11기 순자, 결혼 3개월 만 “허니문 베이비” 소식 알려",
+     "source": "마이데일리",
+     "published_at": "2026-12-31T07:56:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yYWc0Z2ZtUVEwZmFUZUxkV3NvYzVqeVZOQ0lmWER1UUNWWkIwVUk0Z3MtRk5ucFlGdU1zOHIwdF94ODhpRGpEbDU3LUdDYlFHMFgyOUdSbnN2MmxUUFRrcUFzVUVoUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'나는솔로' 35기 영숙, '아이돌 덕후' 고백⋯뜨개인 순자·취미 드럼 정숙",
+     "source": "조이뉴스24",
+     "published_at": "2026-12-31T07:51:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3RnBrbTJGWmZnbGxxejNnc1FpcXBheTNFUm5UNk9XNzNRR1JNQnVyUkJJTmpQaENIWGt6bU95Uk9QRW9QdG5keWhWbGh6cFk?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "나는솔로 35기 여자 직업",
+     "source": "bnt뉴스",
+     "published_at": "2026-12-31T07:39:17+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1cU15eTBVdnhRVjQwa0tmMUhhdmxFbWhLNWNuZmpoMWFCTnpBVS1GMW5wajlhMG55TDVNS1BNcVRlSWJyWVJLakxWZmJQYkVaMV8tZWE2amFXb1NGMHFnc1RGZWk?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'나는 SOLO' 35기, 반전 정체 공개 후 러브라인 급변… 영철 '2대1' 인기남 등극",
+     "source": "뉴스버즈",
+     "published_at": "2026-12-31T07:38:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RTzlySmVhVFdvRU5TRTRQZk1ZdTFSekZiZkk2YS1Dd1dscHFrNWxBVGUxYU5CREdPb1B1MXNTQ19La2FLVHBaTDRqcVJGSGlMYlNvZmNIWjczSTJxLXdMQ2FoYnhvMnBFUHlINQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"주님 도와주세요\" 35기 영식, 기도했지만 유일하게 0표[나는 솔로][종합]",
+     "source": "스타뉴스",
+     "published_at": "2026-12-31T07:33:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbVl6cWpXNzVPUVN0eFAwTk5peTgzWWR6aVM1bzRvZTMwS180c3F3emcxczV0ems5N3pGbDdIWjVyUDRhbDhteVpfVDZycUUzRnJNZU9BVU4tWm1Qb09zNzVSU2FGSURHdWlpaVE3U0lqOXRNaE9kN3VyYzd0aHdoUQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-31T06:50:00+09:00"
+  },
+  {
+   "rank": 5,
+   "keyword": "weather",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "5000+",
+   "heat_score": 73,
+   "news_count": 92,
+   "news_new_1h": 5,
+   "news_provider": "Google News",
+   "summary": "\"[날씨] 올해 마지막 날 눈·비…새해 첫날 체감 -20℃ 이하 한파\" — 연합뉴스TV 등 92건이 함께 보도됐어요.",
+   "related_naver": [
+    "weather 뜻",
+    "bbc weather",
+    "Rockfish Weatherwear",
+    "weathered",
+    "weathering",
+    "under the weather",
+    "nice weather",
+    "sweater weather"
+   ],
+   "related_topics": [
+    {
+     "label": "날씨",
+     "from": "news"
+    },
+    {
+     "label": "전국",
+     "from": "news"
+    },
+    {
+     "label": "새해",
+     "from": "news"
+    },
+    {
+     "label": "한파",
+     "from": "news"
+    },
+    {
+     "label": "weather ashburn",
+     "from": "suggest"
+    },
+    {
+     "label": "weather leesburg va",
+     "from": "suggest"
+    },
+    {
+     "label": "weather today",
+     "from": "suggest"
+    },
+    {
+     "label": "weather seoul",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "[날씨] 올해 마지막 날 눈·비…새해 첫날 체감 -20℃ 이하 한파",
+     "source": "연합뉴스TV",
+     "published_at": "2026-12-31T08:08:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LWGhBZkUtX0J5ZEFKUU1CZ1lTcGlPTWpWWDRPMjRiZUhmamNNaTRIUUNSVVFvTWxQeUVTWVFkeTNKaXhsMk1mdy1Wc0doZkw3UTYzQTNQN2ZtSy1YYUMzYjBrR1JzMGc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[날씨]'올해 마지막 날' 비 또는 눈…밤부터 맹추위",
+     "source": "아시아경제",
+     "published_at": "2026-12-31T07:47:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96N1pjNjFMc2V5RXFwT0hITXdQMVNOWTZKS0xYdDJvLXhFeFVmVjVhdHB5NEkyT0NhcXB0NWowYUhqMjNDQ3hYY3V6RVhfWk9IanJXRENaT0tvejZtWmo0cQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[날씨] 오늘 전국 곳곳 눈·비‥새해부터 강력 한파",
+     "source": "MBC 뉴스",
+     "published_at": "2026-12-31T07:44:47+09:00",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94MjkxMEVLUXRPWkpTbmc3QzQ3VUJkNUpsQV9ZcHZsbU1qY1RkMDMxVnNZbmxvN2JIdnl2SVBKQlhRY25Ea1QtT0d2VEJEZ19HRkRfTl9Rb1I3QUZ6WjZaaXVjTEM2ZEZUXzBobnJYcF9BbldiNDhkcE1GTdIBe0FVX3lxTE1XbTFsZFJaMTNyendoR05FWGtGeFVtcTN2ajdmTU54Zjd0UlhHVmt6UnM4SDVRR2tvSDZQZzV1aWxMZWhZMHBOVm1ndlFjTUthcXVhRlJESjBRa2NrTC11cUNSdjRfRThwMHpzZVBrYXl3aDF2S3l6Qms5NA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[연휴날씨] 새해 첫날부터 폭설에 한파…해돋이 못보나",
+     "source": "뉴스;트리",
+     "published_at": "2026-12-31T07:30:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9KMUlacHZEcVprNkFCVmlsX1NfNzRwWmc0WUVIY21UQVE2STFrQTItNGhKMWVQUUotYlNhd09XVENfV3lIN3ZpckNKdGVyV25Pa2VRRWxERHJFMkIzVVk0UWV3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[기상청 대구·경북 오늘날씨] 흐리고 비 또는 눈…낮 최고기온 6~10도",
+     "source": "핀포인트뉴스",
+     "published_at": "2026-12-31T07:19:47+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uZVNZZnY3VVk2RUllMkJSVzduRnRZMzhzQnViLVRJeUFVSDNkTjJtYmZIWlQzMXlZLU5tOEtaUHAzT0toUC1YVm5MR3V5MF93TVlJNERFejE0ZmU5RjlmTUVQaXlBQTlkdk9fWXd3cUZKaWc?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-31T06:50:00+09:00"
+  },
+  {
+   "rank": 6,
+   "keyword": "맥도날드",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 56,
+   "news_count": 45,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"'먼작귀' 다음엔 작고 귀여운 액막이?…맥도날드, 새해 키링 선봬\" — 뉴시스 등 45건이 함께 보도됐어요.",
+   "related_naver": [
+    "맥도날드 메뉴",
+    "맥도날드 치이카와",
+    "맥도날드 해피밀",
+    "맥도날드 맥모닝 시간",
+    "맥도날드 런치시간",
+    "맥도날드 행운버거",
+    "맥도날드 맥모닝",
+    "맥도날드 신메뉴"
+   ],
+   "related_topics": [
+    {
+     "label": "행운버거",
+     "from": "news"
+    },
+    {
+     "label": "출시",
+     "from": "news"
+    },
+    {
+     "label": "기부",
+     "from": "news"
+    },
+    {
+     "label": "카리나",
+     "from": "news"
+    },
+    {
+     "label": "맥도날드 카리나 포토 카드",
+     "from": "suggest"
+    },
+    {
+     "label": "맥도날드 메뉴",
+     "from": "suggest"
+    },
+    {
+     "label": "맥도날드 치이카와",
+     "from": "suggest"
+    },
+    {
+     "label": "맥도날드 카리나",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "'먼작귀' 다음엔 작고 귀여운 액막이?…맥도날드, 새해 키링 선봬",
+     "source": "뉴시스",
+     "published_at": "2026-12-31T05:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1VFdSR3hnTURiaElremxpa1JWRm9XRksxaHNZaXEwSDM4VzdCN29fbG5lS05ra01ncE1mam9IOWlWajVybmZzaUZtLWgzLUJyZVdKcXhiamNCQ3FMVjYwbtIBeEFVX3lxTE5USlhiRF93THpRenczQVlvLUdvZ1lpTFFzaWFGVU1TOWRQcEZsNzFOT1AwSEhYYTFNRFZoYU16M0hrWWxWdFNnZGg3a01wcW5oaFBBdFFVam1WZ3NYUUtoeERZa1VLdHpvUlozdVNzNFV6ajVlTWdPSQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[밴쿠버 조선일보]맥도날드 주문 틀렸다고 911 신고··· BC 황당 신고 톱10 | 밴쿠버 뉴스",
+     "source": "밴쿠버 조선일보",
+     "published_at": "2026-12-31T04:35:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mMGMwR3IxbXFQdWN5ZWRxQ2RpbnFjdExmbUFsSTQtMjk0elhLYUpaTFlqeElxWU56bEZKeWlrMlVYYTdldFJtLS1UdzFrRkxxOEN0dWdTNWRwNDZNZGVBTC1oa1J4ZmJBUlp5WDNDZ1hyeWpyNjhId1pUVVhqMVE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“왜 내 딸 옆에서 쓰레기 치워” 맥도날드 직원에 음료 던진 남성 결국…",
+     "source": "동아일보",
+     "published_at": "2026-12-30T23:33:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xQlBiQXdJLXZzSVVqWjBBWmlfMzBTOGhuUVBxODhFbmFTcDRMamlJZ2NMWXo1SWNzT2hsc0pFMVRUX09Za2xnVlB4TE9mTHlpU25SU1k2cS1ILUVHczdLbFlpaWZXLUZxNzRKNGc4SllONDTSAWZBVV95cUxQNEJ5ZFhSWjJPQ2U5OE1FNjcwbXpFMF9XTEx1WmdXRExKYnZZdTJSYzlVNmtVcG5ncG9wRHl4YlRSekZXT0FmTWwwU1BORTdOQmFNejJzNVZuTEJ5Vm5JMHV0Rlo3Mnc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "맥도날드 직원에 음료 끼얹은 남성…'딸 옆에서 쓰레기 치워서'",
+     "source": "한국경제",
+     "published_at": "2026-12-30T19:38:42+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1R0Q0OS1jb3VPVlN6SVJwZVlMV3JMS3p0eXR3WHNRbUZXbk14RjdZSWQ4dUVTaWQ4MkpVdmU4azRob1pwWmxUN25BTEpSLS1adXBjZHc1TWU1QQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "맥도날드, 2027년 새해 맞이 '액막이 키링' 출시 예고…출시일·키링 종류는?",
+     "source": "금강일보",
+     "published_at": "2026-12-30T18:11:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rZGcyekxXMXdyYkMzWFRud3Vxdm4wLU1TUElNVE9KOEtrcXFsZmZyQnc5WFlNSnNrUWt1Q0JFeTJPT3g4eUN6eGNmeUt4YmRGcEp1ZEFZTGlWTWJ3VGd0VWV1bFBMbmljc0E?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-31T06:50:00+09:00"
+  },
+  {
+   "rank": 7,
+   "keyword": "สภาพอากาศ",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "2000+",
+   "heat_score": 52,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"GISTDA เตือน! โลกสะสมความร้อนจนทะลุปรอท สภา…\" — อีจัน 등 12건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "สภาพอากาศ 선자령",
+     "from": "suggest"
+    },
+    {
+     "label": "สภาพอากาศ 민둥산",
+     "from": "suggest"
+    },
+    {
+     "label": "สภาพอากาศ ชลบุรี วันนี้",
+     "from": "suggest"
+    },
+    {
+     "label": "สภาพอากาศ คังนึง",
+     "from": "suggest"
+    },
+    {
+     "label": "สภาพอากาศ 지리산",
+     "from": "suggest"
+    },
+    {
+     "label": "สภาพอากาศ 意味",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "GISTDA เตือน! โลกสะสมความร้อนจนทะลุปรอท สภาพอากาศแปรปรวนหนักขึ้น ...",
+     "source": "อีจัน",
+     "published_at": "2026-12-30T11:30:00+09:00",
+     "url": "https://www.ejan.co/news/3uk6pnyugcsx",
+     "provider": "bing_news"
+    },
+    {
+     "title": "สภาพอากาศวันนี้ -5 ม.ค.70 เหนือ อีสาน อากาศหนาวเย็น ไทยตอนบนหมอก ...",
+     "source": "ฐานเศรษฐกิจ",
+     "published_at": "2026-12-30T10:30:00+09:00",
+     "url": "https://www.thansettakij.com/general-news/676890",
+     "provider": "bing_news"
+    },
+    {
+     "title": "สภาพอากาศวันนี้ยังหนาวเย็นแต่อุณหภูมิสูงขึ้น 1-2 องศา",
+     "source": "ไทยโพสต์",
+     "published_at": "2026-12-30T08:13:00+09:00",
+     "url": "https://www.thaipost.net/general-news/1137802/",
+     "provider": "bing_news"
+    },
+    {
+     "title": "สภาพอากาศวันนี้ กรมอุตุนิยมวิทยา เตือนตอนเช้ายังหนาว มีหมอก ...",
+     "source": "ข่าวสด on MSN",
+     "published_at": "2026-12-30T01:23:55+09:00",
+     "url": "https://www.msn.com/th-th/news/other/%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%99%E0%B8%B5%E0%B9%89-%E0%B8%81%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%B8%E0%B8%95%E0%B8%B8%E0%B8%99%E0%B8%B4%E0%B8%A2%E0%B8%A1%E0%B8%A7%E0%B8%B4%E0%B8%97%E0%B8%A2%E0%B8%B2-%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99%E0%B8%95%E0%B8%AD%E0%B8%99%E0%B9%80%E0%B8%8A%E0%B9%89%E0%B8%B2%E0%B8%A2%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%99%E0%B8%B2%E0%B8%A7-%E0%B8%A1%E0%B8%B5%E0%B8%AB%E0%B8%A1%E0%B8%AD%E0%B8%81%E0%B8%AB%E0%B8%99%E0%B8%B2-%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B9%83%E0%B8%95%E0%B9%89%E0%B9%80%E0%B8%88%E0%B8%AD-%E0%B8%9D%E0%B8%99%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B8%84%E0%B8%B0%E0%B8%99%E0%B8%AD%E0%B8%87/ar-AA2kzS9P",
+     "provider": "bing_news"
+    },
+    {
+     "title": "สภาพอากาศวันนี้ เหนือ-อีสานยังหนาว! ไทยตอนบนอุณหภูมิสูงขึ้น 1-2 ...",
+     "source": "พีพีทีวี เอชดี ช่อง 36",
+     "published_at": "2026-12-30T01:00:00+09:00",
+     "url": "https://www.pptvhd36.com/news/%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A1/289601",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-31T06:40:00+09:00"
+  },
+  {
+   "rank": 8,
+   "keyword": "평촌신도시",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 44,
+   "news_count": 23,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"평촌신도시 2만가구 재건축 가시화…이주민 어디로 가나\" — 뉴시스 등 23건이 함께 보도됐어요.",
+   "related_naver": [
+    "평촌신도시 재건축 2차",
+    "평촌 신도시 선도지구",
+    "평촌신도시 1기",
+    "평촌신도시 재건축 발표",
+    "평촌 신도시 아파트",
+    "평촌신도시 면적",
+    "평촌신도시 재건축 구역",
+    "평촌신도시 인구"
+   ],
+   "related_topics": [
+    {
+     "label": "지정",
+     "from": "news"
+    },
+    {
+     "label": "특별정비구역",
+     "from": "news"
+    },
+    {
+     "label": "안양시",
+     "from": "news"
+    },
+    {
+     "label": "재건축",
+     "from": "news"
+    },
+    {
+     "label": "평촌신도시 재건축",
+     "from": "suggest"
+    },
+    {
+     "label": "평촌신도시 선도지구",
+     "from": "suggest"
+    },
+    {
+     "label": "평촌신도시 지구단위계획",
+     "from": "suggest"
+    },
+    {
+     "label": "평촌신도시 특별정비예정구역",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "평촌신도시 2만가구 재건축 가시화…이주민 어디로 가나",
+     "source": "뉴시스",
+     "published_at": "2026-12-30T22:14:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQMU1VeDlRUmVJaGhKRDJVUEVLOEVZZ0U1R04tMzZHNV9Bd3h1dFFtN3YtVU5tWkl3czVyWjR5aW1hdGp6ZTEwS3hYMXd6MkRkU3cxRzJvMTNhUmxGU3FjNzZn?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "평촌신도시 2만가구 재건축 가시화…이주민 어디로 가나",
+     "source": "뉴시스",
+     "published_at": "2026-12-30T22:09:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54cFM1STNHQndlV0dUUC1pc1AtY2tnNDYwN1BhSDlhZ2FLQ2NZZ0h4REd1dHV4dnU3MkQtMHZzdlREX3pRUnBCVGhoWTR1M05JT3B4SEhUT2tfREFrcERraNIBeEFVX3lxTE5CSGxSdUZ3MTlNWFd6akpib245VEFvZDhjdVprQ05QOEZUWFhpOV8wSGtVV0RTa2JFUk5veVE4bFZ2TGpCNlVGR2pPakx5U2hNZDJManFxaktwaDBUaVpmRkJSLWdHN0QwZi1tUlB1UFM5NFh1TFZkag?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "안양시, 평촌신도시 특별정비구역 6곳 지정…1만4102호 규모",
+     "source": "글로벌에픽",
+     "published_at": "2026-12-30T21:12:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yVVhicndnMkFKeUdENUlLNHpyWm1jcnZJZU8xdEhRbWVOR3JRaXhha2toQlVMR0pCNF93YlBENkhQZE5xMUpPWlgzWEh2Nm85SEtDY2lwTVFmdGEzcVpWWTZpdUFKdEpJRjkxUmdSMjktNmFNZXk2WlQ5TQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "안양시, 평촌신도시 올해 신청 6개 구역 모두 특별정비구역 지정",
+     "source": "웹이코노미",
+     "published_at": "2026-12-30T20:25:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DWVVsN2NWWW1rSkNHa2ptSlM0RExEYnNYM2o4aHg2aUpGdjZ5bHVacnV6TklnaW04ZWo4bDk0dW1nUnFRakpfOHBCR1FOQkppSHE5d0FWZnpmS3dJNmNiM1ZCWEVzM29ob3B6b3BUbnpYUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "최대호 안양시장, 평촌신도시 재건축 ‘속도’…신청 6개 구역 모두 특별정비구역 지정",
+     "source": "비욘드포스트",
+     "published_at": "2026-12-30T20:02:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zeWJWZWFRY2VCaGRPV21HSGxUS1Q4RnRkOTRsQWlkdXNScjhIQy1COVI4dkNUT0NYczkxbmRKenVaSnItN2xxeWx2V1lUSmNMZDY0M3UzekxzQlgzUHBaakJVb0lYMjdJUjJUMVQxc01NdkJ6NjBoc3ZheE0?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-31T06:40:00+09:00"
+  },
+  {
+   "rank": 9,
+   "keyword": "ob-havo",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 39,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"O‘zbekistonda Yangi yil arafasida ob-havo q…\" — Zamin.uz 등 12건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "zbekistonda",
+     "from": "news"
+    },
+    {
+     "label": "zgidromet",
+     "from": "news"
+    },
+    {
+     "label": "qanday",
+     "from": "news"
+    },
+    {
+     "label": "Yangi",
+     "from": "news"
+    },
+    {
+     "label": "ob-havo ma'lumotlari",
+     "from": "suggest"
+    },
+    {
+     "label": "ob-havo andijon",
+     "from": "suggest"
+    },
+    {
+     "label": "ob-havo sirdaryo",
+     "from": "suggest"
+    },
+    {
+     "label": "ob-havo beruniy",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "O‘zbekistonda Yangi yil arafasida ob-havo qanday bo‘ladi? O‘zgidromet prognozi",
+     "source": "Zamin.uz",
+     "published_at": "2026-12-30T17:52:00+09:00",
+     "url": "https://zamin.uz/uz/ozbekiston/231251-ozbekistonda-yangi-yil-arafasida-ob-havo-qanday-boladi-ozgidromet-prognozi.html",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Burgata soatlik ob-havo bashorati",
+     "source": "The Weather Channel",
+     "published_at": "2026-12-30T11:58:00+09:00",
+     "url": "https://weather.com/uz-UZ/il/central-district/city/burgata/hourbyhour",
+     "provider": "bing_news"
+    },
+    {
+     "title": "31-dekabr kuni tumanli ob-havo kuzatiladi",
+     "source": "Xalq so'zi",
+     "published_at": "2026-12-30T09:59:00+09:00",
+     "url": "https://xs.uz/uz/news/31-dekabr-kuni-tumanli-ob-havo-kuzatiladi-ae512540",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Bambalapitiya soatlik ob-havo bashorati",
+     "source": "The Weather Channel",
+     "published_at": "2026-12-30T02:38:00+09:00",
+     "url": "https://weather.com/uz-UZ/lk/colombo/thimbirigasyaya/locality/bambalapitiya/hourbyhour",
+     "provider": "bing_news"
+    },
+    {
+     "title": "“O‘zgidromet” 31-dekabrda qanday ob-havo bo‘lishini ma’lum qildi",
+     "source": "Daryo",
+     "published_at": "2026-12-30T01:00:00+09:00",
+     "url": "https://daryo.uz/2026/12/30/ozgidromet-31-dekabrda-qanday-ob-havo-bolishini-malum-qildi-2/",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-31T06:40:00+09:00"
+  },
+  {
+   "rank": 10,
+   "keyword": "알렉스 바에나",
+   "prev_rank": 1,
+   "rank_change": "▼9",
+   "traffic": "500+",
+   "heat_score": 32,
+   "news_count": 4,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"바에나 부상 이탈…이강인 AT마드리드 1월 7경기 중용 전망\" — 재경일보 등 4건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -84,6 +904,13 @@
    ],
    "articles": [
     {
+     "title": "바에나 부상 이탈…이강인 AT마드리드 1월 7경기 중용 전망",
+     "source": "재경일보",
+     "published_at": "2026-12-31T07:59:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQS2VMTHd3by14WXBZVkxsRzJxV1BrNTJZRUhwVW85RHBiN2V5MHdrWm56WFNKbnd0a1RqUm53bWt0dWMteUNIaWFwNA?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "[오피셜] 이강인 웃을 공식발표! \"강도 높은 훈련 소화\"...아틀레티코 핵심 바에나 조기 컴백",
      "source": "인터풋볼",
      "published_at": "2026-12-31T04:45:00+09:00",
@@ -106,796 +933,6 @@
     }
    ],
    "pub_at": "2026-12-31T06:30:00+09:00"
-  },
-  {
-   "rank": 2,
-   "keyword": "박병 은",
-   "prev_rank": 1,
-   "rank_change": "▼1",
-   "traffic": "1000+",
-   "heat_score": 93,
-   "news_count": 91,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"막차 탔다…’49세’ 박병은→’58세’ 김형진, 늦깎이 새신랑 대열 합류 [종…\" — MHN스포츠 등 91건이 함께 보도됐어요.",
-   "related_naver": [
-    "박병은",
-    "배우 박병은",
-    "박병은 나무위키",
-    "박병은 리즈",
-    "가족계획 박병은",
-    "가족계획2 박병은",
-    "박병은 노재원",
-    "노재원 박병은"
-   ],
-   "related_topics": [
-    {
-     "label": "박병은",
-     "from": "news"
-    },
-    {
-     "label": "결혼",
-     "from": "news"
-    },
-    {
-     "label": "3월",
-     "from": "news"
-    },
-    {
-     "label": "내년",
-     "from": "news"
-    },
-    {
-     "label": "박병 은 여자 친구",
-     "from": "suggest"
-    },
-    {
-     "label": "박병 은 나이",
-     "from": "suggest"
-    },
-    {
-     "label": "박병 은 배우",
-     "from": "suggest"
-    },
-    {
-     "label": "박병 은 드라마",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "막차 탔다…’49세’ 박병은→’58세’ 김형진, 늦깎이 새신랑 대열 합류 [종합]",
-     "source": "MHN스포츠",
-     "published_at": "2026-12-31T07:07:30+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBrWHh6c2RWd0xXcFlKYlRJalZjTk81MkpjRjN2aUZsRm92MHdJMGY0TW5uZFR5N2NnMHRYTE4xckl4cDltU2RmZ0U5LTFWLUdKd2J0N1A2NkhHTmczRFZkM0phUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "연예계 연말 `노총각` 경사…박병은→허경환, 예비 품절남 된다 [MD이슈]",
-     "source": "마이데일리",
-     "published_at": "2026-12-31T06:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rVlBFTDRoYi00cEtwaUpCR2loM2ZDcU00YXFhclZmdm93dTRGcXRYTUNYMklCWDVOcWlCY2FqR2NPOHdpQzBnMEZ6cnhBMVdFeDlvY3NGa2NGczNCekNtUmJ0TkpkZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "박병은, 2027년 3월 결혼…비연예인 연하와 오랜 교제 끝 결실",
-     "source": "이뉴스코리아",
-     "published_at": "2026-12-30T23:40:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBsbE1rQWtqMmxDX3FiLVNnU1Z6YllLYzNzZ2FxV0F4eWw4aGY2allHLXNCc1hDV2hOeDlrTU01aWN2N21RZFpBM21kbm5BUjg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "배우 박병은이 2027년 3월에 결혼할 예정이라고 발표했다.",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-30T22:50:31+09:00",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM1RqZ29CVzlfMlV3cEFIWWYtYUlKNXVkaUtfVHo5a2V6WXRkV1RWRkh4NVhLdnNuWTRUWkZCdlFRQ2pTVTFpUW1oOWZIaW1iLWc2V1pFLWJwRkZ0LVI4SXFEbzdjM3BoRHNOd3JPZ0tTNjBuS19CZmJIeU9aakV4ajBwRWNuZkdaN1h4Tl82SjRBNVk?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "\"공유가 먼저 갈 것 같다\"더니…박병은, 3년 만에 장가간다",
-     "source": "MHN스포츠",
-     "published_at": "2026-12-30T18:42:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yME9oR0NBM3lmZk5rS0gwUE1lS0ZxRHZVb1ZPUllzRGx3T05TYTBpaml4Zk5hY1hFN0lmVEkyMkdWaXNyVlItQTF6ZHI3aG50UGpWQjBfZHl2cTVVNDBfNGZ4OA?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-31T06:20:00+09:00"
-  },
-  {
-   "rank": 3,
-   "keyword": "퇴직",
-   "prev_rank": 2,
-   "rank_change": "▼1",
-   "traffic": "500+",
-   "heat_score": 87,
-   "news_count": 100,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"2026 퇴직연금 ETF 결산…‘삼전닉스’ 열풍이 남긴 교훈\" — 뉴스퀘스트 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "퇴직금계산기",
-    "퇴직금 지급기준",
-    "퇴직연금",
-    "정년퇴직 선물",
-    "퇴직연금 DC형",
-    "퇴직 감사패",
-    "퇴직금",
-    "퇴직 현수막"
-   ],
-   "related_topics": [
-    {
-     "label": "퇴직연금",
-     "from": "news"
-    },
-    {
-     "label": "신한은행",
-     "from": "news"
-    },
-    {
-     "label": "평가",
-     "from": "news"
-    },
-    {
-     "label": "퇴직연금사업자",
-     "from": "news"
-    },
-    {
-     "label": "퇴직금",
-     "from": "suggest"
-    },
-    {
-     "label": "퇴직금 계산기",
-     "from": "suggest"
-    },
-    {
-     "label": "퇴직금 지급 기준",
-     "from": "suggest"
-    },
-    {
-     "label": "퇴직금 세금",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "2026 퇴직연금 ETF 결산…‘삼전닉스’ 열풍이 남긴 교훈",
-     "source": "뉴스퀘스트",
-     "published_at": "2026-12-31T07:05:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuU2NvNGtTbHNOYkdBejhHVGxWemtsc0RaUFl2SnBLTkt5aFZfZWdDTVd6RTV1QnZHWGR3R1BtdXZkUDhLQmhHc0VPSlJlNEpIQkxQRndvOVZ6c2JaUFBEbDg4d0NBS21lTFRuRm1TWQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "김정남號 신한은행 출항 준비 완료…신년 ‘WM·퇴직연금’ 힘준다",
-     "source": "CEO스코어데일리",
-     "published_at": "2026-12-31T07:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IcWdhWFFGXzhleWpkOEJIOUl1aUU5Y19XMmpVZEtKb2FwUVRZR3l1R2xTNllpdlROZWNodFB2RWdRbm9UNDdrNWVVdU83R3FRb1BPV3hzMUd4eEV2Ynk2Ylh6UzFwNjlq?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "근로복지공단이 추구하는 퇴직연금의 미래",
-     "source": "매일노동뉴스",
-     "published_at": "2026-12-31T06:30:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sYUs4aTlVNkxxNDMxa2xFUTJXZmVLQTljNEI0SmZ3blpPUzY2dXhmTUtyTTFzajNlMDZ0cWl6bDFnV21lN1MxVmY0eXU2Q0dHZjBXUlVJY1VlSjhIUm5xa0hSNm1IWXlBbFk3X1RVRVk?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "퇴직연금사업자 평가지표에서 ‘수익률’ 비중 늘린다",
-     "source": "매일노동뉴스",
-     "published_at": "2026-12-31T06:30:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FNWZBX25haTFDbXR5MDVXdExEa2o3S3ppbEdZYm9qSzVnRnBQbzU0MkJ1YlItQVJUblF4SXEzRU5rd2xRaGpORWRWYkJSaEQ4ekswYmZWREM0TWg1cUFJWnhqV3c5bnZBSVB5SWFFM3o?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[임규홍의 말하기와 듣기(70·끝)]퇴직한 후 호칭 말하기",
-     "source": "경상일보",
-     "published_at": "2026-12-31T00:00:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11eExMeWZETWVueEFpYTI5d2lzRGs3enJJYTdTRnFqSU5QLWpXc3FPWVVFT1dvVUNIMmphakJybTJKNnZmUE1JcFgxcWV4Vk51aHhiVEt2cGN0X2hTcXdac2V5b3c2UlJhaUhFeA?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-31T06:20:00+09:00"
-  },
-  {
-   "rank": 4,
-   "keyword": "구축함",
-   "prev_rank": 3,
-   "rank_change": "▼1",
-   "traffic": "500+",
-   "heat_score": 75,
-   "news_count": 26,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"“이미 너무 늦었다”…‘10년 묵힌’ 캐나다, 한국과 구축함 만들려는 진짜 이…\" — 나우뉴스 등 26건이 함께 보도됐어요.",
-   "related_naver": [
-    "구축함 뜻",
-    "캐나다 구축함",
-    "이지스 구축함",
-    "줌왈트급 구축함",
-    "정조대왕급 구축함",
-    "구축함 순양함",
-    "구축함 순양함 차이",
-    "구축함 크기"
-   ],
-   "related_topics": [
-    {
-     "label": "다산정약용함",
-     "from": "news"
-    },
-    {
-     "label": "이지스구축함",
-     "from": "news"
-    },
-    {
-     "label": "최신예",
-     "from": "news"
-    },
-    {
-     "label": "해군",
-     "from": "news"
-    },
-    {
-     "label": "구축함 순양함 차이",
-     "from": "suggest"
-    },
-    {
-     "label": "구축함 뜻",
-     "from": "suggest"
-    },
-    {
-     "label": "구축함 가격",
-     "from": "suggest"
-    },
-    {
-     "label": "구축함 영어로",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "“이미 너무 늦었다”…‘10년 묵힌’ 캐나다, 한국과 구축함 만들려는 진짜 이유 [밀리터리+]",
-     "source": "나우뉴스",
-     "published_at": "2026-12-30T19:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40NExUeDIyb3dGX1dmWDAzMXZXWTBVOGtnUW5qSGlWRzRpbjd6ckVrcFdyZnRfbUdqMDlDVDNvS08xeUtzTi00OGkyeHB0cFNmc1JaT3VMUXRTVWRXNlQ1bVR1SVlOODFZZVNiR1VXcUI?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "日, 자국 주변 러·중 군함 기동에 긴장…中 추정 드론에 전투기 발진",
-     "source": "뉴스1",
-     "published_at": "2026-12-29T21:32:09+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UZWd0UUNNaUctTEMtWjdPU1dpSU1OaHZVcVlSYW13YmNrTUFLcWVNU3FNVjRDbnU0d2lZSk0yWnYwM1hEVEt1Q0gyVTE4TWJXbEpz?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'75조 캐나다 구축함사업' 설계초안보다 선체 키운다",
-     "source": "매일경제",
-     "published_at": "2026-12-29T17:32:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sX0N0NlNzTFFzQVRENWNLRUk5NEsxcWdrZGVMTnAwWUdHV1dMeU42SnRySkhuaGxHVnNKSFJSMTNLcEhnV0NnNGVsd2RTSjdWQlBNcTR3?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "부산함·청주함 34년 만에 전역…해군 1세대 호위함 모두 퇴장",
-     "source": "조선일보",
-     "published_at": "2026-12-29T16:31:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUm96amdYQkd5TnRmRnJJX2M3OVM2MjVBd3JtMnkzYnQwcGEzTy1rVndZZ1pWdHBEOFc3bG4tS1loY1dLMU0yQlJ4dVNXNTJZbkE3Vk41MkhXUWhGZ1d1SnJsak85SURxOVNhczRjRG53bFdBYzFiaUQweV9pbDg3bnNSSV9VQXh3M1AtdTZEQWxrUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "국산 1세대 호위함 모두 퇴역...부산함·청주함, 34년간 임무 완수",
-     "source": "SPN 서울평양뉴스",
-     "published_at": "2026-12-29T13:43:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5EanpVdGg4aVN6R1R1d2lteVZueG9SWElJOXc0S3lEc014bW9HOHZVczRfZUdhXzFOdko4ZDVSaFZTLUtWcTFnZy1xVGxjMmp4eXh2NC03YnBJR0FNUE12VjZUMXZwUlZfdHhB?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-31T06:10:00+09:00"
-  },
-  {
-   "rank": 5,
-   "keyword": "한국지엠",
-   "prev_rank": 4,
-   "rank_change": "▼1",
-   "traffic": "200+",
-   "heat_score": 75,
-   "news_count": 82,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"자동차 전문 견적, 가격비교 NO.1 플랫폼\" — 다나와 자동차 등 82건이 함께 보도됐어요.",
-   "related_naver": [
-    "한국지엠 노동조합",
-    "한국지엠 부평공장",
-    "한국지엠피교육센터",
-    "한국지엠지부",
-    "한국지엠 채용",
-    "한국지엠 창원공장",
-    "한국지엠 공장",
-    "한국지엠 창원지회"
-   ],
-   "related_topics": [
-    {
-     "label": "판매",
-     "from": "news"
-    },
-    {
-     "label": "전년",
-     "from": "news"
-    },
-    {
-     "label": "증가",
-     "from": "news"
-    },
-    {
-     "label": "내수",
-     "from": "news"
-    },
-    {
-     "label": "한국지엠피교육센터",
-     "from": "suggest"
-    },
-    {
-     "label": "한국지엠 채용",
-     "from": "suggest"
-    },
-    {
-     "label": "한국지엠피교육센터 후기",
-     "from": "suggest"
-    },
-    {
-     "label": "한국지엠 연봉",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-     "source": "다나와 자동차",
-     "published_at": "2026-12-30T19:38:57+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTck9qZ1pWb2F0R2E2SU1QSThDbWVhTTR4OE9PMGZQbGlvYkpmbVdiNFYyQ0pGclRSMVVydk1tSGFZbXhNQ0VjcmJ6TERwSjNxb0dVQlpTeXpCWXJuSEE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "한국GM, 멀티 브랜드 전략 앞세워 국내 시장 공략에 나선다",
-     "source": "위키리크스한국",
-     "published_at": "2026-12-30T17:25:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DMndyMV94TGJULWZWdFdvdmV4bzM5ZW1uMGExX1htWTFQSXVLWDN0dnNqSUJDQlktckw4NGlHYndGRF8wUUd6MmtYa083WFBKTkZqWFVfTzdEUnh2SjVFN1dMZzhDejJ6R2FIaFp5VEQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[단독] ‘사전예약 6000대라더니’⋯ 한국지엠, 뷰익도 내수도 ‘목표 미달’",
-     "source": "브릿지경제",
-     "published_at": "2026-12-30T14:35:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCNnFnWDVnU3pBR05UMkhaaWtrOEdTNXNLQmltY0lBanlJbGxNRFRIcWRzemdNd3MwY3hjVEMyU3lMbllya0FRc3BYQm43OHFNZXpvdm9hOHBtUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "어서와 '지에무씨' 한국은 처음이지...한국지엠, GMC 시에라 국내 첫 공개",
-     "source": "다나와 자동차",
-     "published_at": "2026-12-30T06:59:16+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sUktKUTZIUl91U1hmY21SQXZNZnEzV21jaGNJRGp3MGV6WjJaWnllLXV0T3NMdVFVSkstWTFDZ2NfTHRxNFJtSkc0d21PcHg0WkpEWWZQNnpwc0Iwb0E?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "한국지엠, 협력업체와의 동반성장 강화",
-     "source": "다나와 자동차",
-     "published_at": "2026-12-30T06:27:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15VXB0ZWliSlRSOTJMSGViSEdpeTVMeUN2X3cwY09YYkV4WXFiSFFIZzh4eTdoSFAzTjZudlV5QW5YR3FVVHJFOThqWWtwc0o0eTg3b0ZFNmNKUHVReUE?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-31T06:10:00+09:00"
-  },
-  {
-   "rank": 6,
-   "keyword": "chizaram ezenwata",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "100+",
-   "heat_score": 55,
-   "news_count": 10,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"Who is Chizzy Ezenwata? Son of former Gombe…\" — Pulse Nigeria 등 10건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "Chelsea",
-     "from": "news"
-    },
-    {
-     "label": "Ipswich",
-     "from": "news"
-    },
-    {
-     "label": "Caicedo",
-     "from": "news"
-    },
-    {
-     "label": "Who",
-     "from": "news"
-    },
-    {
-     "label": "chizaram ezenwata signs chelsea",
-     "from": "suggest"
-    },
-    {
-     "label": "chizaram ezenwata parents",
-     "from": "suggest"
-    },
-    {
-     "label": "chizaram ezenwata stats",
-     "from": "suggest"
-    },
-    {
-     "label": "chizaram ezenwata salary",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "Who is Chizzy Ezenwata? Son of former Gombe United star chosen to lead Chelsea's attack vs Ipswich",
-     "source": "Pulse Nigeria",
-     "published_at": "2026-12-30T23:39:00+09:00",
-     "url": "https://www.pulse.ng/story/who-is-chizzy-ezenwata-chelsea-debut-profile-2026123021384235554",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Chelsea hand Ezenwata start against Ipswich amid injury crisis",
-     "source": "nl.headtopics.com",
-     "published_at": "2026-12-30T23:39:00+09:00",
-     "url": "https://nl.headtopics.com/news/chelsea-hand-ezenwata-start-against-ipswich-amid-injury-crisis-91155131",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Qui est Chizaram Ezenwata ? L’adolescent éligible pour le Nigeria qui a fait ses débuts avec Chelsea",
-     "source": "Foot Africa",
-     "published_at": "2026-12-30T23:32:00+09:00",
-     "url": "https://foot-africa.com/actualites/qui-est-chizaram-ezenwata-ladolescent-eligible-pour-le-nigeria-qui-a-fait-ses-debuts-avec-chelsea-1463744/",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Who is Chizaram Ezenwata? The Nigerian-eligible teenager who made his Chelsea debut",
-     "source": "Foot Africa",
-     "published_at": "2026-12-30T23:32:00+09:00",
-     "url": "https://foot-africa.com/en/news/who-is-chizaram-ezenwata-the-nigerian-eligible-teenager-who-made-his-chelsea-debut-1463744/",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Notas do Chelsea contra o Ipswich Town: dois gols de Moises Caicedo lideram goleada, e Morgan Rogers brilha em Portman Road",
-     "source": "GOAL",
-     "published_at": "2026-12-30T23:28:00+09:00",
-     "url": "https://www.goal.com/br/not%C3%ADcias/notas-do-chelsea-contra-o-ipswich-town-dois-gols-de-moises-caicedo-lideram-goleada-e-morgan-rogers-brilha-em-portman-road/blted0e69975c947e99",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-31T06:10:00+09:00"
-  },
-  {
-   "rank": 7,
-   "keyword": "유튜버",
-   "prev_rank": 5,
-   "rank_change": "▼2",
-   "traffic": "100+",
-   "heat_score": 66,
-   "news_count": 95,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"'알바라도 쓸걸'…1272만원 날린 유튜버 '땅을 쳤다' [판결문 속의 세상]\" — 한국경제 등 95건이 함께 보도됐어요.",
-   "related_naver": [
-    "유튜버 수익계산기",
-    "엄태웅 유튜버 갤",
-    "유튜버 가챠",
-    "유튜버 순위",
-    "유튜버 김프로",
-    "궤도 유튜버",
-    "유튜버 규진",
-    "유튜버 꾸준"
-   ],
-   "related_topics": [
-    {
-     "label": "노현정",
-     "from": "news"
-    },
-    {
-     "label": "며느리",
-     "from": "news"
-    },
-    {
-     "label": "현대",
-     "from": "news"
-    },
-    {
-     "label": "유튜버로",
-     "from": "news"
-    },
-    {
-     "label": "유튜버 골든벨",
-     "from": "suggest"
-    },
-    {
-     "label": "유튜버 수익",
-     "from": "suggest"
-    },
-    {
-     "label": "유튜버 뽑기",
-     "from": "suggest"
-    },
-    {
-     "label": "유튜버 가챠",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "'알바라도 쓸걸'…1272만원 날린 유튜버 '땅을 쳤다' [판결문 속의 세상]",
-     "source": "한국경제",
-     "published_at": "2026-12-31T06:00:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjRW1aQWFJaE11bmhoVlQzZUt5RDczRkFvU2IzSHhFUWV0QzJlUXhfU3hacjBDZWZUSVBFQmZ1bmJuazJMUWRLZ0JYYU5MeTI4dUowWTBhNTVSQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "100만 유튜버 '뚜식이', 국립중앙의료원에 1,000만 원 기부",
-     "source": "한국공공정책신문",
-     "published_at": "2026-12-30T22:33:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBUdUktM3ZWWjAzWUNveF95MHF0QXhiZnBLOXNuSWJpQjFkNTFhcXgya3hCd21GdFRQaW5KZndkUzdFdGhL?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "\"영상 올려주는 것 감사해야\" 발언에 파장…109만 유튜버 결국 사과",
-     "source": "머니투데이",
-     "published_at": "2026-12-30T21:55:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUMzVqYW5jLTZ2dEhXWXczODRVRW9yUXBFQzg5bUdOSmJqekxQTjhyNmlGLU5XWDZJQ2dNQS1zc0tVeGFNUk1rWlhSdkk1cTFFQ3RWeGtaNU4yVU9VVDVpZkgybERFVmdPbFJBQVRrWFRiUmfSAXhBVV95cUxQVjA2MWlpdmhZUlc0LU0xd1NjbTBONjhqU2lwcDdiazN5VDlXajRnbkNYUTU2MjVEQnJtN0N4am0xX3dvRU9pNE42Q1pjXzVJcFBlTHVjMDA5ME1BbXRsbkE0YXZtcUJGVF94aEF6bThhUG15bGx5bmc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'KTX 논란' 박위, 사과문 댓글 1000개 어디로?..구독자 이탈도 'ing'",
-     "source": "스타뉴스",
-     "published_at": "2026-12-30T20:40:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DNHdYaFA1RDhRZlhpT0VIWWVTc09iRnZCTk1oV0pPQnpnZHE0eV9RQ1prM05nYmRIQUFYd0VSNHRBbHlLQ0FnWFE2ckVWYWJZY204SWFieUxKOHktMTh4Y1NTYVBQakJFZXAyQTBLdThRYWs?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'51만 구독' 원민커플, 활동 멈춘다..\"잠시 쉬어가야 할때\"[스타이슈]",
-     "source": "스타뉴스",
-     "published_at": "2026-12-30T20:02:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MOXZCbkpPYmhielRUdFVMeXA0b01teGNUdTVsRHdIb2ZncTNGMjFnaXc3a2NtYW8yLV91aUpWeW5RdjAxU2lsZThUVXlHUll1R3FWNlA2UDFmcnFxWThIV2M0bkoyNE4zN2dLNGw1NlBDWG8?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-31T06:10:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "แอสตันวิลลา พบ ลิเวอร์พูล",
-   "prev_rank": 6,
-   "rank_change": "▼2",
-   "traffic": "500+",
-   "heat_score": 58,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"ดูบอลสด แอสตัน วิลล่า พบ ลิเวอร์พูล ฟุตบอลพ…\" — Sanook.com 등 12건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "แอสตันวิลลา พบ ลิเวอร์พูล รายชื่อผู้เล่น",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "ดูบอลสด แอสตัน วิลล่า พบ ลิเวอร์พูล ฟุตบอลพรีเมียร์ลีก อังกฤษ ...",
-     "source": "Sanook.com",
-     "published_at": "2026-12-30T14:15:00+09:00",
-     "url": "https://www.sanook.com/sport/1674904/",
-     "provider": "bing_news"
-    },
-    {
-     "title": "วิเคราะห์บอล คริสตัล พาเลซ พบ บอร์นมัธ 30 ธ.ค. 69 อีเกิลส์ลุ้นเฮส่ง ...",
-     "source": "SIAMSPORT",
-     "published_at": "2026-12-30T04:16:00+09:00",
-     "url": "https://www.siamsport.co.th/football-international/premierleague/113858/",
-     "provider": "bing_news"
-    },
-    {
-     "title": "วิเคราะห์บอล ฟูแล่ม พบ อาร์เซน่อล 30 ธ.ค. 69 ปืนหวังสลัดฝืดบุกถิ่น ...",
-     "source": "SIAMSPORT",
-     "published_at": "2026-12-30T04:09:00+09:00",
-     "url": "https://www.siamsport.co.th/football-international/premierleague/113857/",
-     "provider": "bing_news"
-    },
-    {
-     "title": "โปรแกรมบอลวันนี้ 30 ธ.ค. 69 ดูบอลสด ดูบอลไทย ดูพรีเมียร์ลีก วิลล่า ...",
-     "source": "SIAMSPORT on MSN",
-     "published_at": "2026-12-30T03:43:19+09:00",
-     "url": "https://www.msn.com/th-th/sports/football/%E0%B9%82%E0%B8%9B%E0%B8%A3%E0%B9%81%E0%B8%81%E0%B8%A3%E0%B8%A1%E0%B8%9A%E0%B8%AD%E0%B8%A5%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%99%E0%B8%B5%E0%B9%89-30-%E0%B8%98-%E0%B8%84-69-%E0%B8%94%E0%B8%B9%E0%B8%9A%E0%B8%AD%E0%B8%A5%E0%B8%AA%E0%B8%94-%E0%B8%94%E0%B8%B9%E0%B8%9A%E0%B8%AD%E0%B8%A5%E0%B9%84%E0%B8%97%E0%B8%A2-%E0%B8%94%E0%B8%B9%E0%B8%9E%E0%B8%A3%E0%B8%B5%E0%B9%80%E0%B8%A1%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B9%8C%E0%B8%A5%E0%B8%B5%E0%B8%81-%E0%B8%A7%E0%B8%B4%E0%B8%A5%E0%B8%A5%E0%B9%88%E0%B8%B2-%E0%B8%9E%E0%B8%9A-%E0%B8%A5%E0%B8%B4%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%9E%E0%B8%B9%E0%B8%A5-%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%A2%E0%B8%B9-%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%8B%E0%B8%99%E0%B9%88%E0%B8%AD%E0%B8%A5-%E0%B8%A1%E0%B8%B5%E0%B9%80%E0%B8%95%E0%B8%B0/ar-AA2kzzoa",
-     "provider": "bing_news"
-    },
-    {
-     "title": "คู่เดือด EPL ‘แอสตัน วิลล่า พบ ลิเวอร์พูล’ ดูบอลสด พรีเมียร์ลีก ...",
-     "source": "กรุงเทพธุรกิจ",
-     "published_at": "2026-12-30T01:56:00+09:00",
-     "url": "https://www.bangkokbiznews.com/news/sport/1266879",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-31T06:00:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "aston villa vs liverpool",
-   "prev_rank": 7,
-   "rank_change": "▼2",
-   "traffic": "1000+",
-   "heat_score": 68,
-   "news_count": 51,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"Benfica II 대 Sporting CP B (0-2) 경기 결과, 통계,…\" — 懂球帝 등 51건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "리버풀",
-     "from": "news"
-    },
-    {
-     "label": "프리미어리그",
-     "from": "news"
-    },
-    {
-     "label": "빌라",
-     "from": "news"
-    },
-    {
-     "label": "아스톤",
-     "from": "news"
-    },
-    {
-     "label": "aston villa vs liverpool 7-2",
-     "from": "suggest"
-    },
-    {
-     "label": "aston villa vs liverpool f.c. matches",
-     "from": "suggest"
-    },
-    {
-     "label": "aston villa vs liverpool f.c. lineups",
-     "from": "suggest"
-    },
-    {
-     "label": "aston villa vs liverpool f.c. tickets",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "Benfica II 대 Sporting CP B (0-2) 경기 결과, 통계, H2H & 다음 경기",
-     "source": "懂球帝",
-     "published_at": "2026-12-31T06:08:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd3huYXlCZXNlNjc4Y2YzMVhlQ1VXcDFOb2RRaFhfQjN3NmNtS05CTGdVLW13aW9XTnBQVmRGNzZnV3lEbkQ1bklXdlJhVHdUR3Q0QUQyaUM2VF9wV3NZNnlfNmxQdUowUTVRSjBVdVJqcXFhV1Y4WHZJSlhkWUJqN1VtOA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Aston Villa, Liverpool전 승리 확률 43.5%… 13경기 무패 이어간다",
-     "source": "懂球帝",
-     "published_at": "2026-12-31T05:48:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9rRGtDQ2x6WHQ5dkhQU2Z4LWFBak5mS2NZbVlPWmh1SmkyQThscERDZUh4OERlT1FXSlJNNV82bEVGNWM5cnVUZGZ1MXJPQ3c?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Aston Villa 13경기 무패 vs Liverpool, Isak은 7경기 연속 골 침묵",
-     "source": "懂球帝",
-     "published_at": "2026-12-31T05:48:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5GU0k4YnNmcFJMUnpwUExfRURFTkNBcUFtWlNncWc4akVSU3lGajVUNV9qaVgwdzNydE1nd1lNb1JoZkc2aWJVcXJCNmhzV0E?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Manzambi, 프리미어리그 8도움 1위…Jackson 10골 중 40%가 Manzambi 도움",
-     "source": "懂球帝",
-     "published_at": "2026-12-31T05:48:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HRHdPVVFHb3dGMDBlTWpNX3l0ZzVFRGR6LW5vVktiTEIyYS1NeW5OVmRhV2pZS3pqSS1yTEtkRldQZkNjcXpfeEk3cWo1U0E?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Leeds United, Hull City 5-0 대승으로 4위…24년 만의 유럽 무대 재진출 희망",
-     "source": "懂球帝",
-     "published_at": "2026-12-31T05:32:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVaVAzYUgxbkN2dW5rdTkzSTRiM0wxeVVpLXFmUUlrVHFaamJqc0NaQ085cktLdUV1WnpGZlB6M1RiMFBDUVVrcHg2akNpbUk?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-31T05:50:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "권희동",
-   "prev_rank": 8,
-   "rank_change": "▼2",
-   "traffic": "2000+",
-   "heat_score": 60,
-   "news_count": 12,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"권희동 NC 재계약 협상 연내 마무리 어려울 듯\" — 재경일보 등 12건이 함께 보도됐어요.",
-   "related_naver": [
-    "권희동 fa",
-    "권희동 나무위키",
-    "권희동 삼성",
-    "권희동 두산",
-    "권희동 롯데",
-    "권희동 키움",
-    "NC 권희동"
-   ],
-   "related_topics": [
-    {
-     "label": "FA",
-     "from": "news"
-    },
-    {
-     "label": "NC",
-     "from": "news"
-    },
-    {
-     "label": "310억",
-     "from": "news"
-    },
-    {
-     "label": "외야수",
-     "from": "news"
-    },
-    {
-     "label": "권희동 타격폼",
-     "from": "suggest"
-    },
-    {
-     "label": "권희동 응원가",
-     "from": "suggest"
-    },
-    {
-     "label": "권희동 fa 계약",
-     "from": "suggest"
-    },
-    {
-     "label": "권희동 바이올린",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "권희동 NC 재계약 협상 연내 마무리 어려울 듯",
-     "source": "재경일보",
-     "published_at": "2026-12-31T06:49:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQdUFuZVh4NmpaSlNsYVlOY2otWmFTbjZUbHNfV2JKbkp4dVJmZ2F5Q29HVlU4NVN3elJGWUFqcE9BeDdCN1VhQU8tNA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“31일 계약자 나올 수도…” FA 시장 1000억원 돌파까지 단 2억원, 남은 7명 중 누가 먼저 도장 찍을까",
-     "source": "더게이트",
-     "published_at": "2026-12-30T19:50:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRU2E1d0xwYms2U1pKeHB6MXZOX1AyQ1BvMEl6R1dGTkt4ZHFJVWZhMTFXLVNnSXJWYk5WRkUzRTM3X2FxQUFxM19yV3h1b2o0R0R5Sy1vRFVpUFFWUzFVX1VqQlY5LTZRZGfSAWxBVV95cUxOXy1YZkljdGVNbGc5a3I3ek03YUxmS1VBQTBnT0VSV0dDa2tZWFk2QVBoZm5GZFRSTVlWbk1uakFhOGY4U01NZDNuV0hwTGhSSDZheEtETThBcmFtVUttR1JLcXZYOXBRd0MwaF8?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "NC, 외부 FA ‘빈손’… 집토끼 단속 집중",
-     "source": "경남신문",
-     "published_at": "2026-12-30T18:27:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xUWZDdmNIUHhJTjU3ZzNVdUJmNUI3QzUyQ09DOWJONThPWU9XQ3Vzb3N0Z19tNEwxa3ZYdFZiQVN1LXVyUXlhQlBrM01vM3o5T1FsZklKMnBXM0FCUWh5VjJsUFlrQzFQNjVV?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "비FA에 무려 370억 쓴 NC, 정작 13시즌 뛴 ‘원클럽맨FA’ 권희동 계약은 뒷전",
-     "source": "MHN스포츠",
-     "published_at": "2026-12-30T15:11:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHMUNqMWE4MVFES2VVMkl0OTNldGdJZFBacVM1TEduaGNVUjdXbFpfenRmUmNYR0VQOXBRbTFjdzdaMmVNUmc3SnhKQTREbTB5M0x1NkJkbVAweDAtLW9pcnpOdw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "남은 FA 미계약자들... 결국 해 넘길 수밖에 없다",
-     "source": "STN SPORTS",
-     "published_at": "2026-12-29T17:38:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HNG02X1pHTVpVTVpkazg2VFYybjdhMEVwY2IwekpkZG9sUU80cHF3UUVVY2JqR2JPMlRKcl9mNDl2UnI3bEltdVlabWI1N2toajBTM3hicnRCREo4cjFGc2Y3M2RtejRSQ3Fta1FBSQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-31T05:40:00+09:00"
   }
  ],
  "daily": [
@@ -1076,5 +1113,5 @@
   "news_count": 90,
   "at": "2026-12-30T23:55:24+09:00"
  },
- "daily_runs": 33
+ "daily_runs": 34
 }
