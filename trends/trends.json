@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-30",
- "updated_at": "2026-12-30T16:09:17+09:00",
- "updated_at_unix": 1798614557,
+ "updated_at": "2026-12-30T16:10:24+09:00",
+ "updated_at_unix": 1798614624,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 682,
+   "total": 683,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,14 +33,14 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-30T16:09:17+09:00"
+  "fetched_at": "2026-12-30T16:10:24+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "나주시",
-   "prev_rank": 2,
-   "rank_change": "▲1",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 82,
    "news_count": 100,
@@ -79,15 +79,15 @@
      "from": "suggest"
     },
     {
-     "label": "나주시 날씨",
-     "from": "suggest"
-    },
-    {
      "label": "나주시 인사",
      "from": "suggest"
     },
     {
-     "label": "나주시청 홈페이지",
+     "label": "나주시 인사 발령",
+     "from": "suggest"
+    },
+    {
+     "label": "나주시 인구",
      "from": "suggest"
     }
    ],
@@ -133,8 +133,8 @@
   {
    "rank": 2,
    "keyword": "lakers vs rockets",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 63,
    "news_count": 8,
@@ -317,9 +317,9 @@
    "traffic": "5000+",
    "heat_score": 91,
    "news_count": 100,
-   "news_new_1h": 0,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"손태진, '2026 MBC 방송연예대상' 라디오 우수상 수상\" — 라온신문 등 100건이 함께 보도됐어요.",
+   "summary": "\"2026 MBC 방송연예대상 김연경 대상…여성 선수 출신 최초\" — 재경일보 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "2026 MBC 방송연예대상 대상 후보",
     "2026 mbc 방송연예대상 후보",
@@ -354,6 +354,13 @@
    ],
    "articles": [
     {
+     "title": "2026 MBC 방송연예대상 김연경 대상…여성 선수 출신 최초",
+     "source": "재경일보",
+     "published_at": "2026-12-30T15:41:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA0aWM3NF9lN1ZuejFEUGwzQlJMeFJKTVBVQW5iSWRITkQyMW1iRWJKY2JDR3lDVHpxUXJJYTRYVmZ5b0JIbUNIU2w0Zw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "손태진, '2026 MBC 방송연예대상' 라디오 우수상 수상",
      "source": "라온신문",
      "published_at": "2026-12-30T12:57:18+09:00",
@@ -379,13 +386,6 @@
      "source": "YTN",
      "published_at": "2026-12-30T12:27:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ERFJoakFjQWExV3hLbzVVSVJLWmRBUGI2ZWUwWHQyT3NFSVdBbmNjM254RHRNQUFIbDRRNzh6bUdRVDdRZEpiaF9URUdZd0dhVHV5N0szVXpKcmFlTXk2TUpOanVkblI4eWxMSWp1ZVBFYW5HNWc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "손태진, 청취자의 일상에 스며든 다정한 목소리…‘2026 MBC 방송연예대상’ 라디오 우수상",
-     "source": "톱스타뉴스",
-     "published_at": "2026-12-30T12:23:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE05Tkg5WXZsd0ViOG1yVkZiVGd3Y0xLUWFaX3JsdHVSTExUQnFsSjZpNWNPVmhuemRSam9XMUhPSFQ5ZWVHSFlQbWIxY0NvZTdKYjRsZG9UVUVrOGUxQWNCV19Pc3dzZEdwTktvemg2c2lEdw?oc=5",
      "provider": "google_news"
     }
    ],
@@ -442,7 +442,7 @@
      "from": "suggest"
     },
     {
-     "label": "동해선 시간표",
+     "label": "동해선 북 울산역",
      "from": "suggest"
     }
    ],
@@ -492,10 +492,10 @@
    "rank_change": "-",
    "traffic": "100+",
    "heat_score": 58,
-   "news_count": 25,
-   "news_new_1h": 3,
+   "news_count": 26,
+   "news_new_1h": 4,
    "news_provider": "Google News",
-   "summary": "\"‘빅뱅 탑과 마약’ 한서희, 과거 후회…”산송장 같아”→母 생각에 눈물 (‘약…\" — MHN스포츠 등 25건이 함께 보도됐어요.",
+   "summary": "\"한서희 다큐멘터리 출연…“필로폰 투약 제일 후회”\" — 재경일보 등 26건이 함께 보도됐어요.",
    "related_naver": [
     "넷플릭스 한서희",
     "한서희 나무위키",
@@ -542,6 +542,13 @@
    ],
    "articles": [
     {
+     "title": "한서희 다큐멘터리 출연…“필로폰 투약 제일 후회”",
+     "source": "재경일보",
+     "published_at": "2026-12-30T16:01:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fUV9hM1dUclZWcHZBcEpvbHhCcWtsM2x1OHQzTzBxS0w1a1NGclBPT1Z3RldFcXByQUkwZEk5eGxPdnd3TUhBanJQbw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "‘빅뱅 탑과 마약’ 한서희, 과거 후회…”산송장 같아”→母 생각에 눈물 (‘약한 사람들’)",
      "source": "MHN스포츠",
      "published_at": "2026-12-30T15:31:48+09:00",
@@ -567,13 +574,6 @@
      "source": "일간스포츠",
      "published_at": "2026-12-30T15:07:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMZG9USlBoQWtELW5pcVNwU3BIWGxPT25CZDc4RnB3Ni0zNm4yMVpqdU01RlJrZERjVkUyYzlPYUt0amotUHMzenlEWXRzNDlSTGVyZjc2bGRwWFk?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'약한 사람들', 넥스트 박왕열 꿈꾸는 사람 많은 게 지옥",
-     "source": "미디어파인",
-     "published_at": "2026-12-30T13:50:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1R293N3Zlalo2VW9mb1JVOWs4cGFTV2o2Um5vUFhhbWVaaUlXeTk4b0NmMEx5VnJYeG83NDVtMVlmVjE3d2dFVnBDRWJVanZBZjdUMU51bVZ2UTBaaUFFaWlxUGJIanotZFM1eUdn?oc=5",
      "provider": "google_news"
     }
    ],
@@ -614,7 +614,7 @@
      "from": "news"
     },
     {
-     "label": "공정위",
+     "label": "6곳",
      "from": "news"
     },
     {
@@ -626,11 +626,11 @@
      "from": "suggest"
     },
     {
-     "label": "과징금 과태료",
+     "label": "과징금 크악 디시",
      "from": "suggest"
     },
     {
-     "label": "과징금 크악 디시",
+     "label": "과징금 과태료",
      "from": "suggest"
     }
    ],
@@ -681,7 +681,7 @@
    "traffic": "1000+",
    "heat_score": 67,
    "news_count": 49,
-   "news_new_1h": 9,
+   "news_new_1h": 6,
    "news_provider": "Google News",
    "summary": "\"원태인 놓친 돈으로 '박건우 포함' 370억 썼다고? NC의 전혀 다른 셈법……\" — MHN스포츠 등 49건이 함께 보도됐어요.",
    "related_naver": [
@@ -712,11 +712,11 @@
      "from": "news"
     },
     {
-     "label": "박건욱",
+     "label": "박건우 fa",
      "from": "suggest"
     },
     {
-     "label": "박건우 fa",
+     "label": "박건욱",
      "from": "suggest"
     },
     {
@@ -818,7 +818,7 @@
      "from": "suggest"
     },
     {
-     "label": "판결서 인터넷 열람",
+     "label": "판결문 조회 사이트",
      "from": "suggest"
     }
    ],
@@ -959,25 +959,8 @@
  "daily": [
   {
    "rank": 1,
-   "keyword": "설현",
-   "heat_score": 100,
-   "peak_heat": 82,
-   "appearances": 8,
-   "best_rank": 1,
-   "total_heat": 607.0,
-   "news_count": 85,
-   "traffic": "200+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-30T04:25:22+09:00",
-   "last_seen": "2026-12-30T06:10:23+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 2,
    "keyword": "성과급",
-   "heat_score": 98,
+   "heat_score": 100,
    "peak_heat": 99,
    "appearances": 7,
    "best_rank": 1,
@@ -992,9 +975,9 @@
    "in_realtime": false
   },
   {
-   "rank": 3,
+   "rank": 2,
    "keyword": "동구",
-   "heat_score": 97,
+   "heat_score": 99,
    "peak_heat": 100,
    "appearances": 7,
    "best_rank": 1,
@@ -1009,26 +992,9 @@
    "in_realtime": false
   },
   {
-   "rank": 4,
-   "keyword": "ai",
-   "heat_score": 95,
-   "peak_heat": 80,
-   "appearances": 8,
-   "best_rank": 2,
-   "total_heat": 577.0,
-   "news_count": 100,
-   "traffic": "200+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-30T04:25:22+09:00",
-   "last_seen": "2026-12-30T06:10:23+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 5,
+   "rank": 3,
    "keyword": "토트넘 대 브라이턴",
-   "heat_score": 95,
+   "heat_score": 97,
    "peak_heat": 90,
    "appearances": 7,
    "best_rank": 1,
@@ -1043,47 +1009,13 @@
    "in_realtime": false
   },
   {
-   "rank": 6,
-   "keyword": "홈플러스",
-   "heat_score": 86,
-   "peak_heat": 97,
-   "appearances": 6,
-   "best_rank": 1,
-   "total_heat": 524.0,
-   "news_count": 97,
-   "traffic": "2000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-30T12:10:23+09:00",
-   "last_seen": "2026-12-30T13:25:25+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 7,
-   "keyword": "엑소",
-   "heat_score": 84,
-   "peak_heat": 83,
-   "appearances": 7,
-   "best_rank": 2,
-   "total_heat": 509.0,
-   "news_count": 81,
-   "traffic": "500+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-30T11:55:33+09:00",
-   "last_seen": "2026-12-30T13:25:25+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 8,
+   "rank": 4,
    "keyword": "판결",
-   "heat_score": 84,
+   "heat_score": 96,
    "peak_heat": 80,
-   "appearances": 7,
+   "appearances": 8,
    "best_rank": 2,
-   "total_heat": 507.0,
+   "total_heat": 572.0,
    "news_count": 90,
    "traffic": "500+",
    "summary": "\"CDSG, 인산가와 8년 소송 끝에 기술탈취 부당이익 반환 판결 받아\" — 이데일리 등 90건이 함께 보도됐어요.",
@@ -1098,13 +1030,89 @@
     "대법원"
    ],
    "first_seen": "2026-12-30T14:40:23+09:00",
-   "last_seen": "2026-12-30T16:09:17+09:00",
+   "last_seen": "2026-12-30T16:10:24+09:00",
    "in_realtime": true
+  },
+  {
+   "rank": 5,
+   "keyword": "박건우",
+   "heat_score": 96,
+   "peak_heat": 76,
+   "appearances": 8,
+   "best_rank": 1,
+   "total_heat": 568.0,
+   "news_count": 49,
+   "traffic": "1000+",
+   "summary": "\"원태인 놓친 돈으로 '박건우 포함' 370억 썼다고? NC의 전혀 다른 셈법……\" — MHN스포츠 등 49건이 함께 보도됐어요.",
+   "related_naver": [
+    "박건우 fa",
+    "박건우 나무위키",
+    "박건욱"
+   ],
+   "related_topics": [
+    "4년",
+    "NC",
+    "비FA"
+   ],
+   "first_seen": "2026-12-30T14:40:23+09:00",
+   "last_seen": "2026-12-30T16:10:24+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 6,
+   "keyword": "설현",
+   "heat_score": 88,
+   "peak_heat": 82,
+   "appearances": 7,
+   "best_rank": 1,
+   "total_heat": 525.0,
+   "news_count": 85,
+   "traffic": "200+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-30T04:40:38+09:00",
+   "last_seen": "2026-12-30T06:10:23+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 7,
+   "keyword": "홈플러스",
+   "heat_score": 88,
+   "peak_heat": 97,
+   "appearances": 6,
+   "best_rank": 1,
+   "total_heat": 524.0,
+   "news_count": 97,
+   "traffic": "2000+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-30T12:10:23+09:00",
+   "last_seen": "2026-12-30T13:25:25+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 8,
+   "keyword": "엑소",
+   "heat_score": 86,
+   "peak_heat": 83,
+   "appearances": 7,
+   "best_rank": 2,
+   "total_heat": 509.0,
+   "news_count": 81,
+   "traffic": "500+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-30T11:55:33+09:00",
+   "last_seen": "2026-12-30T13:25:25+09:00",
+   "in_realtime": false
   },
   {
    "rank": 9,
    "keyword": "mbc 방송연예대상",
-   "heat_score": 83,
+   "heat_score": 85,
    "peak_heat": 93,
    "appearances": 6,
    "best_rank": 1,
@@ -1120,20 +1128,28 @@
   },
   {
    "rank": 10,
-   "keyword": "헐 시티 대 리즈 유나이티드",
-   "heat_score": 83,
-   "peak_heat": 82,
-   "appearances": 7,
-   "best_rank": 1,
-   "total_heat": 504.0,
-   "news_count": 47,
-   "traffic": "1000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-30T05:40:44+09:00",
-   "last_seen": "2026-12-30T07:10:22+09:00",
-   "in_realtime": false
+   "keyword": "exo",
+   "heat_score": 85,
+   "peak_heat": 72,
+   "appearances": 8,
+   "best_rank": 3,
+   "total_heat": 506.0,
+   "news_count": 74,
+   "traffic": "200+",
+   "summary": "\"첸·백현·시우민, 결국 엑소 떠난다…2027년 1월 8일부터 6인 체제\" — 전남일보|진일보 등 74건이 함께 보도됐어요.",
+   "related_naver": [
+    "exotic",
+    "EXO 수호",
+    "exo 첫눈"
+   ],
+   "related_topics": [
+    "엑소",
+    "첸백시",
+    "SM"
+   ],
+   "first_seen": "2026-12-30T14:40:23+09:00",
+   "last_seen": "2026-12-30T16:10:24+09:00",
+   "in_realtime": true
   }
  ],
  "yesterday": {
