@@ -3,9 +3,9 @@
  "app": "isselab-trends-top10",
  "geo": "KR",
  "lang": "ko",
- "date": "2026-12-30",
- "updated_at": "2026-12-30T23:55:24+09:00",
- "updated_at_unix": 1798642524,
+ "date": "2026-12-31",
+ "updated_at": "2026-12-31T00:10:24+09:00",
+ "updated_at_unix": 1798643424,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 619,
+   "total": 537,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,14 +33,14 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-30T23:55:24+09:00"
+  "fetched_at": "2026-12-31T00:10:24+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "고독사",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 84,
    "news_count": 90,
@@ -67,11 +67,11 @@
      "from": "news"
     },
     {
-     "label": "4000명",
+     "label": "지난해",
      "from": "news"
     },
     {
-     "label": "지난해",
+     "label": "4000명",
      "from": "news"
     },
     {
@@ -100,13 +100,6 @@
      "provider": "google_news"
     },
     {
-     "title": "지난해 인천지역 ‘고독사 사망자’ 전국 5번째로 많아",
-     "source": "기호일보",
-     "published_at": "2026-12-30T22:17:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkdmdLRzB2RnFFeWs3VURINjBwZHg3aVhPVFNsbEpRcUphSV8wOUY2UTJVcjA5S2lNTC1Kc0lRa3V0NXRqQjZSTG1oYVpRZ3hrci1uS2drS3plV3JscF9UT1dBVUdoZU1hYmRhalhoaw?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "작년 하루 11명씩 고독사... 지인·이웃 발견 비중 전년비 반토막, 주변과 끊어진 채 사망",
      "source": "위키트리",
      "published_at": "2026-12-30T19:49:00+09:00",
@@ -126,6 +119,13 @@
      "published_at": "2026-12-30T18:50:03+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pQjRsaEZfamQyOGNWdkItazJ3Q2txTUotY0lSZ2ppUk9XcEJQd3l3dldZNlExN3RQMkpQcEYwMXZ1V2xnM21SN3AzNEZoSFhleW1jR2pRZHo?oc=5",
      "provider": "google_news"
+    },
+    {
+     "title": "‘사회적 고립’ 심화…작년 고독사 4천명 넘어",
+     "source": "금강일보",
+     "published_at": "2026-12-30T18:48:46+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jY0c0RS1KVkl1bE5GWE5CYy00WnZzSGZpWHo3dHFRMnFUOWc1Q0dUUk5weF91d2c2T0NyMFhZQ19fTkhGTWdYTlhySFRrV3JQa2lSbXRDVms0RTFUT0M3Y1k2QkNhbFlGWVE?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T22:50:00+09:00"
@@ -133,8 +133,8 @@
   {
    "rank": 2,
    "keyword": "지석진",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 81,
    "news_count": 57,
@@ -226,11 +226,105 @@
   },
   {
    "rank": 3,
+   "keyword": "비상식량",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 63,
+   "news_count": 9,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"유럽 시민들 ‘비상식량’ 챙기기 확산…러 ‘하이브리드 위협’ 대비\" — 한겨레 등 9건이 함께 보도됐어요.",
+   "related_naver": [
+    "재난 비상식량",
+    "ai 비상식량",
+    "비상식량 키트",
+    "비상식량 추천",
+    "압축비상식량",
+    "3일치 비상식량",
+    "비상식량 준비",
+    "코스트코 비상식량"
+   ],
+   "related_topics": [
+    {
+     "label": "대비",
+     "from": "news"
+    },
+    {
+     "label": "디지털",
+     "from": "news"
+    },
+    {
+     "label": "AI",
+     "from": "news"
+    },
+    {
+     "label": "재난",
+     "from": "news"
+    },
+    {
+     "label": "비상식량 추천",
+     "from": "suggest"
+    },
+    {
+     "label": "비상식량 리스트",
+     "from": "suggest"
+    },
+    {
+     "label": "비상식량 추천 디시",
+     "from": "suggest"
+    },
+    {
+     "label": "비상식량 영어로",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "유럽 시민들 ‘비상식량’ 챙기기 확산…러 ‘하이브리드 위협’ 대비",
+     "source": "한겨레",
+     "published_at": "2026-12-30T15:18:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wMTUyeEluTjBRaDk4ckQzUk1wVTFyTUVDdHE0NS1qQ0FzT2RIQ1EtWnVjZEliSm5CUkZZVEJlXzFXcVhWRUN2S254TlEyaG1lR2w3ZmR6NW9oSFdNQWFpLUlYSG1zZUxrZ2VPMW5B?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "AI 종말론 재부상, 빅테크 경영자 대피시설과 각국 비상식량 권고에 관심",
+     "source": "군포시민신문",
+     "published_at": "2026-12-30T09:04:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RZkhlaUwxb3Vsbmk1YW94c3NZS3RQN0l5cVd0dnN3MVZsVUpkWHJneFZxRWxEZVhwY0lCTDN6OUtmQUd0aDA0d0ZR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "청와대 “디지털 재난 대비 비상식량 비축 권고할 상황 아냐”",
+     "source": "KBS 뉴스",
+     "published_at": "2026-12-29T18:16:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ubWh6dDFCXzhLNl9CbVlXS3FFMXhxT0pETHJsUUt2RDRraHFyWnBUbzNnQjhxeVhXQ0twUmVXeUp4X05ScmU1R19TNTlnc1kwNzVCaWoxVWNJVUk?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "해외선 디지털 재난 우려 “비상식량 준비” 권고…청 “그럴 상황 아냐” 왜?",
+     "source": "한겨레",
+     "published_at": "2026-12-29T17:45:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtaDNqNHZQb2JadUdTc1FpQUY3amZDRHlpckVtRldVTGd0TURlbG5WcHNVSVBqOWpVaF80MlFHVVZ0T3U2aXNMVnZJQlR5bi1uRkIyd1hlOVhCMHdfNkc5MmVRVHdaOVRFeGhmSnAzZE4wTVgx?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "총 사고 비상식량 쌓아둬…‘AI 공포’에 美 프레퍼족 속출",
+     "source": "헤럴드경제",
+     "published_at": "2026-12-28T18:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42aDN4RHNwc1JwRDlPdGpOR2NXaTFKMlI3WEdqOEtySDltUmtLQ3R0c05jeU9Cem5sRmhyXzlOcnEyVXBHajhFNk9PLURVdF82U2N2OFh3?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T22:20:00+09:00"
+  },
+  {
+   "rank": 4,
    "keyword": "혈당",
-   "prev_rank": 2,
+   "prev_rank": 3,
    "rank_change": "▼1",
    "traffic": "2000+",
-   "heat_score": 93,
+   "heat_score": 90,
    "news_count": 90,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -319,16 +413,16 @@
    "pub_at": "2026-12-30T22:10:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "김신영",
-   "prev_rank": 3,
+   "prev_rank": 4,
    "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 78,
-   "news_count": 88,
+   "heat_score": 75,
+   "news_count": 85,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"전현무·김민·박지현·유리·김신영 등 '나혼산' 주역들 총출동 '유력 수상 후보…\" — 비하인드 등 88건이 함께 보도됐어요.",
+   "summary": "\"전현무·김민·박지현·유리·김신영 등 '나혼산' 주역들 총출동 '유력 수상 후보…\" — 비하인드 등 85건이 함께 보도됐어요.",
    "related_naver": [
     "김신영 나무위키",
     "김신영 양념게장",
@@ -353,7 +447,7 @@
      "from": "news"
     },
     {
-     "label": "덩어리즈",
+     "label": "정오의",
      "from": "news"
     },
     {
@@ -413,12 +507,12 @@
    "pub_at": "2026-12-30T22:10:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "노바크 조코비치",
-   "prev_rank": 4,
+   "prev_rank": 5,
    "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 59,
+   "heat_score": 56,
    "news_count": 13,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -498,12 +592,106 @@
    "pub_at": "2026-12-30T22:10:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
+   "keyword": "mbc 연기대상",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 66,
+   "news_count": 100,
+   "news_new_1h": 30,
+   "news_provider": "Google News",
+   "summary": "\"'2026 MBC 연기대상' 지성, 대상 영예⋯'킬미, 힐미' 이후 두번째 수상\" — 이투데이 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "2026 mbc 연기대상 후보",
+    "2026 mbc 연기대상",
+    "mbc 연기대상 후보",
+    "mbc 연기대상 방청",
+    "2025 mbc 연기대상",
+    "2024 mbc 연기대상",
+    "2023 mbc 연기대상",
+    "2026년 mbc 연기대상"
+   ],
+   "related_topics": [
+    {
+     "label": "수상",
+     "from": "news"
+    },
+    {
+     "label": "MBC연기대상",
+     "from": "news"
+    },
+    {
+     "label": "지성",
+     "from": "news"
+    },
+    {
+     "label": "공효진",
+     "from": "news"
+    },
+    {
+     "label": "mbc 연기대상 2026",
+     "from": "suggest"
+    },
+    {
+     "label": "mbc 연기대상 후보",
+     "from": "suggest"
+    },
+    {
+     "label": "mbc 연기대상 방청",
+     "from": "suggest"
+    },
+    {
+     "label": "mbc 연기대상 수상자",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "'2026 MBC 연기대상' 지성, 대상 영예⋯'킬미, 힐미' 이후 두번째 수상",
+     "source": "이투데이",
+     "published_at": "2026-12-31T00:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LSFJRN19HR0NBcXdoaTVnNlNiWlR0dUJzeC1LMHRsUktBbHZVYnAxaGU1c1lkWlA3aU5LeHNQSGlCcVlsNmdQSURUdjYwdlhVREVPcHkybjlFSG9ZckQzU28zSGVIWVJfZTBxZy1n?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "지성, 11년 만에 두 번째 MBC 연기대상 \"이보영, 부족한 남편 멋지게 만들어줘\"[MBC연기대상]",
+     "source": "SPOTV NEWS",
+     "published_at": "2026-12-31T00:03:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tbEdRdzVvOWw0Z2pXQnZmMVlqQVlFT09icnY5cFNCRUJETDZ6cFMzUUJPemdYT3VCeXJESjNfQVBRQnduSE5xbVJ6bVc3dUVVM0ppQndCX2RDRVdneUlaMmlSOEkwazl1bDBmT2xyN0w?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[MBC연기대상] '판사 이한영' 지성, '킬미힐미' 이후 11년 만 대상 \"영광스럽다\"",
+     "source": "조이뉴스24",
+     "published_at": "2026-12-31T00:02:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HZ05ESTd4Wl93UURHUVZkR2tDQmVmSVFZYTZvdnQxNlhuaTYxMURpUlEzM0NJNHd5OHBlZ1owSUt4dFkxYl9XZ19FQy1oRUE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘유부녀 킬러’ 공효진 “무대 체질 NO, 호명 패스” 최우수연기상 영예 [2026 MBC 연예대상]",
+     "source": "일간스포츠",
+     "published_at": "2026-12-31T00:01:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pY2FHTnNxeU5ZSVMyNzRubmlaWkVRdklWMkUybUZaeEhTYk1FZHI2dlNFUHJOeFRqaUJZY2FjTzM3SVJKZzhkazd2ODUyUVM2SlpoYVBtOC16MlU?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "MBC 연기대상 대상 지성",
+     "source": "bnt뉴스",
+     "published_at": "2026-12-31T00:00:43+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhX3JKR0lPaE5QNkRRcGFoZmhqZVJxaGhHRjZDNXJyRVdJWUZuV29MN2FCamltemRRTzRWYjB1MkY5STdxdEZucXJxOTdQVktIY1hHRVJGTjBBOHlFdmFQRm9FUHA?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T21:30:00+09:00"
+  },
+  {
+   "rank": 8,
    "keyword": "김다예",
-   "prev_rank": 5,
-   "rank_change": "▼1",
+   "prev_rank": 6,
+   "rank_change": "▼2",
    "traffic": "1000+",
-   "heat_score": 70,
+   "heat_score": 64,
    "news_count": 16,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -586,12 +774,12 @@
    "pub_at": "2026-12-30T21:10:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 9,
    "keyword": "미나미 동생",
-   "prev_rank": 6,
-   "rank_change": "▼1",
+   "prev_rank": 7,
+   "rank_change": "▼2",
    "traffic": "100+",
-   "heat_score": 49,
+   "heat_score": 43,
    "news_count": 6,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -671,12 +859,12 @@
    "pub_at": "2026-12-30T21:10:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 10,
    "keyword": "김재원",
-   "prev_rank": 7,
-   "rank_change": "▼1",
+   "prev_rank": 8,
+   "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 65,
+   "heat_score": 59,
    "news_count": 71,
    "news_new_1h": 1,
    "news_provider": "Google News",
@@ -713,15 +901,15 @@
      "from": "suggest"
     },
     {
+     "label": "김재원 키",
+     "from": "suggest"
+    },
+    {
      "label": "김재원의 즐거운 세상",
      "from": "suggest"
     },
     {
      "label": "김재원 의원",
-     "from": "suggest"
-    },
-    {
-     "label": "김재원 아나운서",
      "from": "suggest"
     }
    ],
@@ -763,373 +951,256 @@
     }
    ],
    "pub_at": "2026-12-30T21:10:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "주우재",
-   "prev_rank": 8,
-   "rank_change": "▼1",
-   "traffic": "100+",
-   "heat_score": 59,
-   "news_count": 88,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"차태현-주우재-전현무 '벌써부터 호흡이 척척'(sbs연예대상) [포토]\" — bnt뉴스 등 88건이 함께 보도됐어요.",
-   "related_naver": [
-    "주우재 나무위키",
-    "주우재 패딩",
-    "주우재 최예나",
-    "주우재 학력",
-    "주우재 옷걸이",
-    "주우재 노래",
-    "주우재 어그",
-    "주우재 mbti"
-   ],
-   "related_topics": [
-    {
-     "label": "연예대상",
-     "from": "news"
-    },
-    {
-     "label": "SBS",
-     "from": "news"
-    },
-    {
-     "label": "전현무",
-     "from": "news"
-    },
-    {
-     "label": "차태현",
-     "from": "news"
-    },
-    {
-     "label": "주우재 키",
-     "from": "suggest"
-    },
-    {
-     "label": "주우재 나이",
-     "from": "suggest"
-    },
-    {
-     "label": "주우재 패딩",
-     "from": "suggest"
-    },
-    {
-     "label": "주우재 옷걸이",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "차태현-주우재-전현무 '벌써부터 호흡이 척척'(sbs연예대상) [포토]",
-     "source": "bnt뉴스",
-     "published_at": "2026-12-30T23:18:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBocXZxai1nOUlHenNFZWVVc0xtdXBjX2Iybkg1UHprZVRCWHYtMEYtOGJPQWZEUFVVSzRBMmJaZjctcm1sdnMwYThxQ21WTXBxTDlVZDBVeVM1cWFOYjQ2NFJRSHM?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[포토] 주우재, '남자 신인상' 수상(2026 SBS 연예대상)",
-     "source": "아주경제",
-     "published_at": "2026-12-30T23:15:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00S05JMHBkZV90ZHlRdUNZWGVUcVl3TlQ4UWttYTlOWlBPeFhUNjVnTG51QkZKb0U4eDRNTkh2cksybGhySjI2QVZiWk9xN0N1eU9PT2cwYXhDUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "데뷔 27년 만에 신인상 받은 문근영, 이서진은 “대상 후보 난처해”…SBS 연예대상 1부 폭발",
-     "source": "제민일보",
-     "published_at": "2026-12-30T22:28:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WeGhKY1BKREp4UXFHM0dJelM5eDR6R0dCeEJuS0lFM2hSYl9JcGRLNUxNbllqdnYtR3Zva016ZEJ0MUZjUTJmNzMyZ19nSVJXRzdsM21sZ3BIXzh5ZGZFRnZIY1RaLXM?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'SBS 연예대상' 우발라2서 남녀 신인상 나왔다…주우재·문근영 수상",
-     "source": "한국경제",
-     "published_at": "2026-12-30T22:20:31+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NN1U5YU43VEc1NDZVVEtXYXBRTjJTalBtY0VoU1JBcWtMcFN0eDdnWXlKWGtDNDFST3JtUXktSzNwVktPbFRqb0o2d2k5dXByTDlOQ2NXUEo2Zw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[ET포토] 주우재, '무표정 쌍 브이'",
-     "source": "전자신문",
-     "published_at": "2026-12-30T22:06:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE94ekJvZHQ2cW40d3ZHQ1R1aVlKSUpXNUJXZEt0SFJBUFJjYVhpeVh2M1dxVVBYdmtIVjQ5VXk0ekd4T0paRDktLVQwbTdEZw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T21:10:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "kbs",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "100+",
-   "heat_score": 57,
-   "news_count": 100,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"‘가능한 사랑’ 전도연, 카프리영화제 최우수 여배우상 수상\" — KBS 뉴스 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "kbs 연예대상",
-    "kbs 가요대축제",
-    "kbs 편성표",
-    "kbs온에어",
-    "kbs 연기대상",
-    "kbs2편성표",
-    "kbs 뉴스",
-    "kbs 방청신청"
-   ],
-   "related_topics": [
-    {
-     "label": "탄핵",
-     "from": "news"
-    },
-    {
-     "label": "뉴스9",
-     "from": "news"
-    },
-    {
-     "label": "쿠바",
-     "from": "news"
-    },
-    {
-     "label": "네이버",
-     "from": "news"
-    },
-    {
-     "label": "kbs 연예대상",
-     "from": "suggest"
-    },
-    {
-     "label": "kbs 온에어",
-     "from": "suggest"
-    },
-    {
-     "label": "kbs 연기대상",
-     "from": "suggest"
-    },
-    {
-     "label": "kbs 연예대상 (2026)",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "‘가능한 사랑’ 전도연, 카프리영화제 최우수 여배우상 수상",
-     "source": "KBS 뉴스",
-     "published_at": "2026-12-30T23:37:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mMlJRVkJMeXVPX052N082ZS13a2QwUUJJWTlleHViMUlRdDdiUmQ2ckJHNllIaURvSUJyMy0wZlk5ZmhfYXNva3N6RWEwMU1EVDdwTnkwN0lLQ0ZWeFVfSFlhd2FOeGlLeTA4U0RB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "솔라, KBS 대기실서 포즈…“2026년 끝에 배운 북부대공”",
-     "source": "톱스타뉴스",
-     "published_at": "2026-12-30T22:48:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jbDR6ckMtM2JmOFMwMFdlekViZ2QxN0M2a3RUdmF0S1Y5RXZSbFNsaUdFTlpkX3FyQko0cU1scjU2QlB5MnFXbHNhcGFMZFF6VVdSZzlzaFpoWXZiVEN1aklRZjZPYklER2tBc0ExTXAxQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[뉴스9 제주 클로징]",
-     "source": "KBS 뉴스",
-     "published_at": "2026-12-30T22:20:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByM2dROU9DYzk3eWFIVVh3N1pPM29uaDllcFozb2pMRFhNTmF6NXEtdWZDLW5vLTdqVFM2azBhclRuSENGN3R4OVdXenZfUXB6N3FZN0QtZzBKZHM?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "기상악화에 새해 해맞이 한라산 야간산행 전면 통제",
-     "source": "KBS 뉴스",
-     "published_at": "2026-12-30T22:19:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Mcjh1cWhKa2wtcFloVmNqdkpzTTNHSGxINVNxVlNMM0ZKUUJ2dnlvNTJVZnJVSlVSUWRBZkdSSll1clhHNzlBOEhRcXBRSGh1MjhSb3dPaGNRYkk?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[뉴스9 강원 클로징]",
-     "source": "KBS 뉴스",
-     "published_at": "2026-12-30T22:19:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwNXI0UG1GUWhKRDdjVTZkV0pmY1BtbVVJcGt4dG5Xc1ZSeFZoOGRSZlhhbkg1eTM1YUdjYjRma01UdENqbEJyU2JnWW95QmVFa1IwQU9vcnRGbVE?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T21:10:00+09:00"
   }
  ],
  "daily": [
   {
    "rank": 1,
-   "keyword": "ces",
+   "keyword": "혈당",
    "heat_score": 100,
-   "peak_heat": 100,
-   "appearances": 10,
-   "best_rank": 1,
-   "total_heat": 800.0,
-   "news_count": 100,
+   "peak_heat": 90,
+   "appearances": 1,
+   "best_rank": 4,
+   "total_heat": 90.0,
+   "news_count": 90,
    "traffic": "2000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-30T17:40:24+09:00",
-   "last_seen": "2026-12-30T19:55:23+09:00",
-   "in_realtime": false
+   "summary": "\"매일유업, 구내식당 식이섬유 연구 공개…혈당·콜레스테롤 변화 관찰\" — 중앙이코노미뉴스 등 90건이 함께 보도됐어요.",
+   "related_naver": [
+    "혈당정상수치",
+    "혈당측정기",
+    "혈당스파이크"
+   ],
+   "related_topics": [
+    "대웅제약",
+    "서울시",
+    "공복혈당"
+   ],
+   "first_seen": "2026-12-31T00:10:24+09:00",
+   "last_seen": "2026-12-31T00:10:24+09:00",
+   "in_realtime": true
   },
   {
    "rank": 2,
-   "keyword": "부모",
-   "heat_score": 86,
-   "peak_heat": 94,
-   "appearances": 8,
+   "keyword": "고독사",
+   "heat_score": 93,
+   "peak_heat": 84,
+   "appearances": 1,
    "best_rank": 1,
-   "total_heat": 692.0,
-   "news_count": 100,
-   "traffic": "5000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-30T15:40:27+09:00",
-   "last_seen": "2026-12-30T17:10:26+09:00",
-   "in_realtime": false
+   "total_heat": 84.0,
+   "news_count": 90,
+   "traffic": "100+",
+   "summary": "\"[사설] 고독사 한 해 4000명대, 더 촘촘해야 할 돌봄 정책\" — 서울신문 등 90건이 함께 보도됐어요.",
+   "related_naver": [
+    "고독사 뜻",
+    "고독사청소",
+    "외로움과 고독사이"
+   ],
+   "related_topics": [
+    "이상",
+    "70대",
+    "지난해"
+   ],
+   "first_seen": "2026-12-31T00:10:24+09:00",
+   "last_seen": "2026-12-31T00:10:24+09:00",
+   "in_realtime": true
   },
   {
    "rank": 3,
-   "keyword": "2026 mbc 방송연예대상",
-   "heat_score": 84,
-   "peak_heat": 94,
-   "appearances": 8,
-   "best_rank": 1,
-   "total_heat": 673.0,
-   "news_count": 100,
-   "traffic": "500+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-30T15:25:24+09:00",
-   "last_seen": "2026-12-30T16:55:21+09:00",
-   "in_realtime": false
+   "keyword": "지석진",
+   "heat_score": 90,
+   "peak_heat": 81,
+   "appearances": 1,
+   "best_rank": 2,
+   "total_heat": 81.0,
+   "news_count": 57,
+   "traffic": "200+",
+   "summary": "\"지석진, 이서진 불참설에 대상 가능성 농담\" — 재경일보 등 57건이 함께 보도됐어요.",
+   "related_naver": [
+    "지석진 나무위키",
+    "지석진 와이프",
+    "지석진 프로필"
+   ],
+   "related_topics": [
+    "연예대상",
+    "SBS",
+    "유재석"
+   ],
+   "first_seen": "2026-12-31T00:10:24+09:00",
+   "last_seen": "2026-12-31T00:10:24+09:00",
+   "in_realtime": true
   },
   {
    "rank": 4,
-   "keyword": "김의겸",
+   "keyword": "김신영",
    "heat_score": 83,
-   "peak_heat": 99,
-   "appearances": 8,
-   "best_rank": 1,
-   "total_heat": 666.0,
-   "news_count": 92,
-   "traffic": "1000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-30T17:10:26+09:00",
-   "last_seen": "2026-12-30T18:55:24+09:00",
-   "in_realtime": false
+   "peak_heat": 75,
+   "appearances": 1,
+   "best_rank": 5,
+   "total_heat": 75.0,
+   "news_count": 85,
+   "traffic": "200+",
+   "summary": "\"전현무·김민·박지현·유리·김신영 등 '나혼산' 주역들 총출동 '유력 수상 후보…\" — 비하인드 등 85건이 함께 보도됐어요.",
+   "related_naver": [
+    "김신영 나무위키",
+    "김신영 양념게장",
+    "김신영 냄비"
+   ],
+   "related_topics": [
+    "구성환",
+    "이선민",
+    "나혼산"
+   ],
+   "first_seen": "2026-12-31T00:10:24+09:00",
+   "last_seen": "2026-12-31T00:10:24+09:00",
+   "in_realtime": true
   },
   {
    "rank": 5,
-   "keyword": "나주시",
-   "heat_score": 81,
-   "peak_heat": 82,
-   "appearances": 9,
-   "best_rank": 1,
-   "total_heat": 651.0,
+   "keyword": "mbc 연기대상",
+   "heat_score": 73,
+   "peak_heat": 66,
+   "appearances": 1,
+   "best_rank": 7,
+   "total_heat": 66.0,
    "news_count": 100,
-   "traffic": "200+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-30T15:55:31+09:00",
-   "last_seen": "2026-12-30T17:40:24+09:00",
-   "in_realtime": false
+   "traffic": "100+",
+   "summary": "\"'2026 MBC 연기대상' 지성, 대상 영예⋯'킬미, 힐미' 이후 두번째 수상\" — 이투데이 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "2026 mbc 연기대상 후보",
+    "2026 mbc 연기대상",
+    "mbc 연기대상 후보"
+   ],
+   "related_topics": [
+    "수상",
+    "MBC연기대상",
+    "지성"
+   ],
+   "first_seen": "2026-12-31T00:10:24+09:00",
+   "last_seen": "2026-12-31T00:10:24+09:00",
+   "in_realtime": true
   },
   {
    "rank": 6,
-   "keyword": "이정현 검사",
-   "heat_score": 80,
-   "peak_heat": 100,
-   "appearances": 7,
-   "best_rank": 1,
-   "total_heat": 638.0,
-   "news_count": 100,
-   "traffic": "2000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-30T18:10:25+09:00",
-   "last_seen": "2026-12-30T19:40:22+09:00",
-   "in_realtime": false
+   "keyword": "김다예",
+   "heat_score": 71,
+   "peak_heat": 64,
+   "appearances": 1,
+   "best_rank": 8,
+   "total_heat": 64.0,
+   "news_count": 16,
+   "traffic": "1000+",
+   "summary": "\"김다예 가족 회고 공개…재이 “엄마 사랑해요”\" — 재경일보 등 16건이 함께 보도됐어요.",
+   "related_naver": [
+    "박수홍 김다예",
+    "김다예유산균"
+   ],
+   "related_topics": [
+    "박수홍",
+    "공개",
+    "재이"
+   ],
+   "first_seen": "2026-12-31T00:10:24+09:00",
+   "last_seen": "2026-12-31T00:10:24+09:00",
+   "in_realtime": true
   },
   {
    "rank": 7,
-   "keyword": "미스터트롯",
-   "heat_score": 79,
-   "peak_heat": 90,
-   "appearances": 8,
-   "best_rank": 2,
-   "total_heat": 634.0,
-   "news_count": 56,
-   "traffic": "1000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-30T18:10:25+09:00",
-   "last_seen": "2026-12-30T19:55:23+09:00",
-   "in_realtime": false
+   "keyword": "비상식량",
+   "heat_score": 70,
+   "peak_heat": 63,
+   "appearances": 1,
+   "best_rank": 3,
+   "total_heat": 63.0,
+   "news_count": 9,
+   "traffic": "100+",
+   "summary": "\"유럽 시민들 ‘비상식량’ 챙기기 확산…러 ‘하이브리드 위협’ 대비\" — 한겨레 등 9건이 함께 보도됐어요.",
+   "related_naver": [
+    "재난 비상식량",
+    "ai 비상식량",
+    "비상식량 키트"
+   ],
+   "related_topics": [
+    "대비",
+    "디지털",
+    "AI"
+   ],
+   "first_seen": "2026-12-31T00:10:24+09:00",
+   "last_seen": "2026-12-31T00:10:24+09:00",
+   "in_realtime": true
   },
   {
    "rank": 8,
-   "keyword": "박건우",
-   "heat_score": 79,
-   "peak_heat": 76,
-   "appearances": 9,
-   "best_rank": 1,
-   "total_heat": 629.0,
-   "news_count": 52,
-   "traffic": "1000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-30T14:40:23+09:00",
-   "last_seen": "2026-12-30T16:25:24+09:00",
-   "in_realtime": false
+   "keyword": "김재원",
+   "heat_score": 66,
+   "peak_heat": 59,
+   "appearances": 1,
+   "best_rank": 10,
+   "total_heat": 59.0,
+   "news_count": 71,
+   "traffic": "200+",
+   "summary": "\"배우 김재원, 삼성서울병원에 5천만원 기부\" — 메드월드뉴스 등 71건이 함께 보도됐어요.",
+   "related_naver": [
+    "김재원 배우",
+    "김재원 의원",
+    "김재원 나무위키"
+   ],
+   "related_topics": [
+    "기부",
+    "삼성서울병원에",
+    "5000만원"
+   ],
+   "first_seen": "2026-12-31T00:10:24+09:00",
+   "last_seen": "2026-12-31T00:10:24+09:00",
+   "in_realtime": true
   },
   {
    "rank": 9,
-   "keyword": "서경석",
-   "heat_score": 74,
-   "peak_heat": 76,
-   "appearances": 9,
-   "best_rank": 1,
-   "total_heat": 595.0,
-   "news_count": 31,
-   "traffic": "500+",
-   "summary": "",
+   "keyword": "노바크 조코비치",
+   "heat_score": 62,
+   "peak_heat": 56,
+   "appearances": 1,
+   "best_rank": 6,
+   "total_heat": 56.0,
+   "news_count": 13,
+   "traffic": "100+",
+   "summary": "\"조코비치, 식스킹스슬램 첫 우승 도전…무세티와 결승 격돌\" — 이투데이 등 13건이 함께 보도됐어요.",
    "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-30T16:40:23+09:00",
-   "last_seen": "2026-12-30T18:40:34+09:00",
-   "in_realtime": false
+   "related_topics": [
+    "무세티와",
+    "츠베레프",
+    "테니스"
+   ],
+   "first_seen": "2026-12-31T00:10:24+09:00",
+   "last_seen": "2026-12-31T00:10:24+09:00",
+   "in_realtime": true
   },
   {
    "rank": 10,
-   "keyword": "배우",
-   "heat_score": 73,
-   "peak_heat": 82,
-   "appearances": 8,
-   "best_rank": 2,
-   "total_heat": 581.0,
-   "news_count": 100,
-   "traffic": "200+",
-   "summary": "",
+   "keyword": "미나미 동생",
+   "heat_score": 48,
+   "peak_heat": 43,
+   "appearances": 1,
+   "best_rank": 9,
+   "total_heat": 43.0,
+   "news_count": 6,
+   "traffic": "100+",
+   "summary": "\"\"너무 고급스럽다\"…리센느 미나미 여동생, 미모의 DNA `눈길` [MD이슈]\" — 마이데일리 등 6건이 함께 보도됐어요.",
    "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-30T16:55:21+09:00",
-   "last_seen": "2026-12-30T18:40:34+09:00",
-   "in_realtime": false
+   "related_topics": [
+    "리센느",
+    "여동생도",
+    "여동생"
+   ],
+   "first_seen": "2026-12-31T00:10:24+09:00",
+   "last_seen": "2026-12-31T00:10:24+09:00",
+   "in_realtime": true
   }
  ],
  "yesterday": {
-  "date": "2026-12-29",
-  "keyword": "감염",
-  "news_count": 89,
-  "at": "2026-12-29T23:55:23+09:00"
+  "date": "2026-12-30",
+  "keyword": "고독사",
+  "news_count": 90,
+  "at": "2026-12-30T23:55:24+09:00"
  },
- "daily_runs": 48
+ "daily_runs": 1
 }
