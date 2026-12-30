@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-30",
- "updated_at": "2026-12-30T20:10:43+09:00",
- "updated_at_unix": 1798629043,
+ "updated_at": "2026-12-30T20:25:24+09:00",
+ "updated_at_unix": 1798629924,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 9,
+   "ok": 8,
    "total": 10
   },
   "google_suggest": {
@@ -22,31 +22,210 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 10,
-   "total": 480,
+   "ok": 9,
+   "total": 553,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": null
+   "ok": 1,
+   "total": 12,
+   "http": 200
   },
   "news_provider_last": "google_news",
-  "news_provider": "Google News",
-  "fetched_at": "2026-12-30T20:10:43+09:00"
+  "news_provider": "Bing News · Google News",
+  "fetched_at": "2026-12-30T20:25:24+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "미스터트롯4",
+   "keyword": "주호영",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 88,
+   "news_count": 89,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"주호영, 장동혁 사퇴 요구…“비대위 길 열어달라”\" — 재경일보 등 89건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "비대위",
+     "from": "news"
+    },
+    {
+     "label": "장동혁",
+     "from": "news"
+    },
+    {
+     "label": "사퇴",
+     "from": "news"
+    },
+    {
+     "label": "요구",
+     "from": "news"
+    },
+    {
+     "label": "주호영 장동혁",
+     "from": "suggest"
+    },
+    {
+     "label": "주호영 지역구",
+     "from": "suggest"
+    },
+    {
+     "label": "주호영 김무성",
+     "from": "suggest"
+    },
+    {
+     "label": "주호영 나이",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "주호영, 장동혁 사퇴 요구…“비대위 길 열어달라”",
+     "source": "재경일보",
+     "published_at": "2026-12-30T17:22:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KcEtHQzhJcmhRbGpGZGRLR2tEdmc0TE1nVW1GQmt5ZDVqd1E4RUFQLUYzX0lCMHlYeEtZSEEtbi1nQVd5WU1zdDM3RQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘장동혁 사퇴’ 주장한 주호영, 의원들 접촉…50명 동참시 집단행동도 가능",
+     "source": "동아일보",
+     "published_at": "2026-12-30T14:58:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZYmV5OWpYMjdLcUt6ekZfV0NUZHpSeU5VWmtaUzIwUkYwZlBDaUllR0pPVU84b093M19rQ2FnYlYyeDFSUU16SkhiMGJGbHFkc1pINndZOXNZLTBHencwc2VoNURyMFdGeExYV3MzUnJRVjVORzhB0gFmQVVfeXFMT252cWljRm40dmllT3V0eGVQLWxMQU92alIxNy1rZFZJQ2NxeS1pMzFvYWVlU1BneDNsc2NsTUpTMDNacEUwMTRlMThQQ2tvYktvREZqcV9HQlVtNl9CVUdXTTNpZjV3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "주호영 \"李대통령 사건 파기환송 판결은 당연\"…與 탄핵안 정면 반박",
+     "source": "프레시안",
+     "published_at": "2026-12-30T07:43:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4R1M1SUM2ZHhHN2g3THBFMWliOENtd2lGY2sxOUtub3JTR2k0WWFTOTk4QVdRQWJmRWZPMUU3NmZ6VEc5Z19ZRFUxSlBIdV9jRDdNYmRyV0dJWFhNR1gtellTRlNCRFI3bENR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "194km 행진 마친 장동혁에...주호영 \"사퇴하고 비대위 열어달라\"",
+     "source": "JTBC",
+     "published_at": "2026-12-30T06:21:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhRkhPd3hkWmFMLUtLVVVtRnBZR1hzS3J0cjBuN19STnFNVWQ1aWVKWGVDNHlkN0JaRG1pQUpZbjY1MUpWRDg1ZUhTekZ2X253Zmc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "장동혁 “2년 임기 채울것” 비대위 요구 일축",
+     "source": "동아일보",
+     "published_at": "2026-12-30T04:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBJcVZQWk9TSjNaSE5vMk13Sk9HODdVOXVPb0M3ZEp6VEc4N0d3TGE0VE44WFl4b2JBZDN6NVVTc19HVDdSbS13RGY3SHNVUm8yUHJEVy1yejl2eHQwaGtkVzR0U042X2daNU1FM2pyYlg2UUpnYTMw0gFmQVVfeXFMTXlGeHpXV0NFaHV3bG1hOUhsRUQ5ZDFYbC1IZjl6OENMak1hc3ptVVNkT3h5ektEV3diZmxaeXBwd284cUpqN1J2dXFsODRJRGl1ZURKa1dzamoxRlRtc0JHcktwSzNR?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T19:20:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "해돋이",
    "prev_rank": null,
    "rank_change": "NEW",
    "traffic": "2000+",
-   "heat_score": 98,
-   "news_count": 74,
-   "news_new_1h": 0,
+   "heat_score": 92,
+   "news_count": 91,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"‘미스터트롯4’ 31일 방송…마스터 예심 진선미 공개\" — 재경일보 등 74건이 함께 보도됐어요.",
+   "summary": "\"\"12월 31일 어디로 가야 후회가 없을까?\"… 일몰·운영 시간까지 짚어 보는…\" — 아던트뉴스 등 91건이 함께 보도됐어요.",
+   "related_naver": [
+    "해돋이 명소",
+    "해돋이 시간",
+    "동해 해돋이 명소",
+    "해돋이 숙소",
+    "서울 해돋이 명소",
+    "해돋이힐링센터",
+    "인천 해돋이 명소",
+    "포항 해돋이"
+   ],
+   "related_topics": [
+    {
+     "label": "새해",
+     "from": "news"
+    },
+    {
+     "label": "해넘이",
+     "from": "news"
+    },
+    {
+     "label": "첫날",
+     "from": "news"
+    },
+    {
+     "label": "2027년",
+     "from": "news"
+    },
+    {
+     "label": "해돋이 명소",
+     "from": "suggest"
+    },
+    {
+     "label": "해돋이 시간",
+     "from": "suggest"
+    },
+    {
+     "label": "해돋이 날씨",
+     "from": "suggest"
+    },
+    {
+     "label": "해돋이 취소",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "\"12월 31일 어디로 가야 후회가 없을까?\"… 일몰·운영 시간까지 짚어 보는 해넘이·해돋이 명소 4곳",
+     "source": "아던트뉴스",
+     "published_at": "2026-12-30T20:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tdkVZWklpNTBwNEh5ZG9lY1BFRWpPRzBaZzVFVkVaYy1CN2tZek5rS3hZT3VHNnlMTFRTNFU5YTNLUVBtT2ZLUzlPaUNUdjd6RWlBTlduNElWLUt3Vmx6QXRnRkRXS3BNUDlBRG5rY9IBc0FVX3lxTE1BckI4RzV6bTZDR3dyNHVHRXJJOGRxZEFweVQ5akdfSXduUEhzTHBaa0NuaTRIS3dJNnBmSFpYWFRlWEI3azIza0VhVi15RVE0OFFWbW5jTW1IaDcyVHdYSm9qcmE4RkJOTUVJZUFYaGdZT3c?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[포토뉴스] 이틀 일찍 감상한 해넘이, 해돋이",
+     "source": "고양신문",
+     "published_at": "2026-12-30T19:49:09+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzTndxY3hqS2hEMDBudVk2aFlCbnBmM1ZmLXdxUmVHVDZYR25sbFZNUFQwY1RlZmJPM0pSUjlBN2FmaVAzWU5DSGtJS19xYWJZTk1KVU4tTWxzWDNoWkNKMEdOZHpQQjRkaHc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "31일 해넘이 보기 어렵다…1일 일출 땐 ‘강추위’",
+     "source": "국제신문",
+     "published_at": "2026-12-30T19:22:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRGswdEpGQlc0X0JOSk1JT3F2M0pBcVE0dGhSa2N2QmhLSnIxN0g4Y0dTOHQ1U0lieXlXNXVLdEp4NGN0NUh4ZnNtOWhHcldiMlkwY0NqWExaNzV4VzFTSC11bG5OVmlCTWdtTWotYUVPOGRsd0ZEM2ItUlk1NFlScUVnT0ZGcVRpVnUybjhB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[포토뉴스]경포에서 ‘행복 충전 하양’",
+     "source": "강원일보",
+     "published_at": "2026-12-30T19:11:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rMlo0MGlwOEZiQ2gyOTdoNnpremtuYkRXQTFKc1VJVTY1MnBUVU1oX2c0WjdSVmdUV3N3LUFsS3Q0VGMwWEx0bUdnWU9iU0NSczJlTDl4R2w1SkE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "서해안 해돋이 조망 어려울 듯",
+     "source": "금강일보",
+     "published_at": "2026-12-30T19:00:40+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EdXFONVVZekZidE1lclRveUFmbGdhRTRqaG5La3F6a0hfMU0yY0RtTGZvZXR6c2c4LTJCVHhmVE5uRUlvWk5lc1NhcldyWUxIOXFqZHV6LUQxVlphaGRQWnNDWFZNZXhBR3c?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T19:10:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "미스터트롯4",
+   "prev_rank": 1,
+   "rank_change": "▼2",
+   "traffic": "5000+",
+   "heat_score": 92,
+   "news_count": 77,
+   "news_new_1h": 2,
+   "news_provider": "Google News",
+   "summary": "\"미스터트롯4 송필근, 건강 회복 후 트로트 가수 도전\" — 재경일보 등 77건이 함께 보도됐어요.",
    "related_naver": [
     "미스터트롯4 재방송",
     "미스터트롯4 ott",
@@ -63,15 +242,15 @@
      "from": "news"
     },
     {
-     "label": "진선미",
-     "from": "news"
-    },
-    {
      "label": "도전",
      "from": "news"
     },
     {
      "label": "김용빈",
+     "from": "news"
+    },
+    {
+     "label": "진선미",
      "from": "news"
     },
     {
@@ -93,6 +272,20 @@
    ],
    "articles": [
     {
+     "title": "미스터트롯4 송필근, 건강 회복 후 트로트 가수 도전",
+     "source": "재경일보",
+     "published_at": "2026-12-30T20:18:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBiN1d5UkFGQkt0ci1XQUM3bU0tUldSc3pIWTFwNWlCMGpjRWdGNTZ1YWtBQ3JXOFpfVVE0X0VfenQ0VHA0M25kdUNIbw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘미스터트롯4’ 마스터 김용빈 울고 박지현 울컥…예심 진선미 31일 가려진다",
+     "source": "위키트리",
+     "published_at": "2026-12-30T20:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sYm9ObmE3YmJBUHVYRGdadHNYQkxaWlVLMS1YVG1XMk9QTDNwRk5kV0JuS2ZvblVxeHA2QXp1bDUzeXRFREloQjlVUElIV3VaSmNLejZB?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "‘미스터트롯4’ 31일 방송…마스터 예심 진선미 공개",
      "source": "재경일보",
      "published_at": "2026-12-30T18:42:00+09:00",
@@ -112,31 +305,17 @@
      "published_at": "2026-12-30T16:25:27+09:00",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uNWhGMWtFU3BFV19sX1hpT19EcDFXWVhjeTV5VGpBQkg5TW5semdIZGJmbW5Ia3pTQlVFUnpzTTBGSGhhV2NZN2FvTkNOMDlXRFR0bXJTanRWTTVKVTEtYzltdw?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "TV CHOSUN [미스터트롯4] 마스터 예심 대장정 마무리…예심 진선미 주인공은 누구?!",
-     "source": "누리일보",
-     "published_at": "2026-12-30T16:10:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0aElqUUZDaVJwU3RPbjZIX1BMLW9jZkw1LTNmdXFjZFo1eFdhOVFFSVp3OHVwdWdlWmRBMFFrcm82T3hvSmlXWXQtbHVDcWI1RGl1LUU4LTBnaXA4ZXBB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'미스터트롯4' 마스터 예심 대장정 마침표…예심 진선미 주인공은 누구?[노컷트롯]",
-     "source": "노컷뉴스",
-     "published_at": "2026-12-30T15:12:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CUHFfbkFtQnRWQUFKUC1YS0JJS285T1Q0NkUtcUJsc2hCTjhjQThCa3A5YTUta2pQOUo2QjYzSkdrdkZnUTB3NzhQYjdjYmtSQ0E?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T19:00:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 4,
    "keyword": "노무현",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "200+",
-   "heat_score": 79,
+   "prev_rank": 2,
+   "rank_change": "▼2",
+   "traffic": "500+",
+   "heat_score": 74,
    "news_count": 39,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -225,16 +404,16 @@
    "pub_at": "2026-12-30T19:00:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 5,
    "keyword": "울산 현대모비스 대 대구 한국가스공사",
-   "prev_rank": 1,
+   "prev_rank": 3,
    "rank_change": "▼2",
    "traffic": "1000+",
-   "heat_score": 76,
-   "news_count": 10,
+   "heat_score": 67,
+   "news_count": 12,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"[BK 프리뷰] 현대모비스의 시즌 첫 연승? 한국가스공사의 3번째 3연승?\" — 바스켓코리아 등 10건이 함께 보도됐어요.",
+   "summary": "\"[BK 프리뷰] 현대모비스의 시즌 첫 연승? 한국가스공사의 3번째 3연승?\" — 바스켓코리아 등 12건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -246,11 +425,11 @@
      "from": "news"
     },
     {
-     "label": "이주영",
+     "label": "현장인터뷰",
      "from": "news"
     },
     {
-     "label": "복귀",
+     "label": "프리뷰",
      "from": "news"
     },
     {
@@ -310,16 +489,104 @@
    "pub_at": "2026-12-30T18:50:00+09:00"
   },
   {
-   "rank": 4,
-   "keyword": "스포츠",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "rank": 6,
+   "keyword": "노태문",
+   "prev_rank": 5,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 75,
+   "heat_score": 53,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"반도체 호황 속 삼성·하닉 자사주도 두둑…노태문 144억·곽노정 91억\" — 아시아경제 등 12건이 함께 보도됐어요.",
+   "related_naver": [
+    "삼성전자 노태문",
+    "노태문 연봉"
+   ],
+   "related_topics": [
+    {
+     "label": "자사주",
+     "from": "news"
+    },
+    {
+     "label": "전문경영인",
+     "from": "news"
+    },
+    {
+     "label": "144억",
+     "from": "news"
+    },
+    {
+     "label": "곽노정",
+     "from": "news"
+    },
+    {
+     "label": "노태문 사장",
+     "from": "suggest"
+    },
+    {
+     "label": "노태문 연봉",
+     "from": "suggest"
+    },
+    {
+     "label": "노태문 삼성전자",
+     "from": "suggest"
+    },
+    {
+     "label": "노태문 나이",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "반도체 호황 속 삼성·하닉 자사주도 두둑…노태문 144억·곽노정 91억",
+     "source": "아시아경제",
+     "published_at": "2026-12-30T12:21:00+09:00",
+     "url": "https://view.asiae.co.kr/article/2026123008324905893",
+     "provider": "bing_news"
+    },
+    {
+     "title": "노태문 144억·정기선 5978억…자사주 취득액 각각 1위",
+     "source": "시사저널",
+     "published_at": "2026-12-30T12:14:00+09:00",
+     "url": "https://www.sisajournal.com/news/articleView.html?idxno=399153",
+     "provider": "bing_news"
+    },
+    {
+     "title": "전문경영인 자사주 취득 1위는 노태문 삼성전자 사장...삼성·하이닉스 대표이사 3명이 절반 차지",
+     "source": "livebiz",
+     "published_at": "2026-12-30T12:10:00+09:00",
+     "url": "https://www.livebiz.today/news/articleView.html?idxno=208197",
+     "provider": "bing_news"
+    },
+    {
+     "title": "노태문 144억, 곽노정 91억…전문경영인 자사주 나란히 1·2위",
+     "source": "뉴스토마토",
+     "published_at": "2026-12-30T11:55:00+09:00",
+     "url": "https://www.newstomato.com/ReadNews.aspx?no=1325758",
+     "provider": "bing_news"
+    },
+    {
+     "title": "노태문 삼성전자 대표, 올해 자사주 144억원 취득…전문경영인 보유액 1위는 김창한",
+     "source": "인더스트리뉴스",
+     "published_at": "2026-12-30T11:41:00+09:00",
+     "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=92515",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-30T18:50:00+09:00"
+  },
+  {
+   "rank": 7,
+   "keyword": "스포츠",
+   "prev_rank": 4,
+   "rank_change": "▼3",
+   "traffic": "100+",
+   "heat_score": 64,
    "news_count": 100,
-   "news_new_1h": 4,
+   "news_new_1h": 6,
    "news_provider": "Google News",
-   "summary": "\"신한은행, 잠실 스포츠·마이스 복합공간 조성 4조 9806억 금융주선 마쳐\" — CNB뉴스 등 100건이 함께 보도됐어요.",
+   "summary": "\"한국스포츠레저, ‘2026년 청렴 선포식’ 개최 … 임직원과 판매점주 청렴 실…\" — 일간스포츠 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "스포츠바우처",
     "네이버스포츠",
@@ -366,6 +633,20 @@
    ],
    "articles": [
     {
+     "title": "한국스포츠레저, ‘2026년 청렴 선포식’ 개최 … 임직원과 판매점주 청렴 실천 결의",
+     "source": "일간스포츠",
+     "published_at": "2026-12-30T20:07:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01aWZsYzRBbHJkSFI2Z2FFMUlya0MtVGdQbXdTaDJITFQ3NW1QSnhDdXhNeUZpaGJHd1Npc0trZ0JSNEUxLWdMYkdkZHp6NW9qcW9GTHE2N2hscmc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "안산시, 한양대 에리카 이 스포츠 대회서 청년정책 홍보",
+     "source": "반월신문",
+     "published_at": "2026-12-30T20:06:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByT2syZWhLb2xwQlpzcWNPMlZlN1U0N1B0bmdYUnVQUVBtTWhOSkliTzV6Umxib0JrNkhPcVZiRWRncnlnZ1U0VGVnOVRoaFgybUFXRjF1V2ZDaFNRWkQ2Q3dSZ09yRkE?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "신한은행, 잠실 스포츠·마이스 복합공간 조성 4조 9806억 금융주선 마쳐",
      "source": "CNB뉴스",
      "published_at": "2026-12-30T19:54:31+09:00",
@@ -385,123 +666,21 @@
      "published_at": "2026-12-30T19:31:29+09:00",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kWGExdEZSTUFVTEs3eFhHWExOdm9nbjdsSlVrVzFXd1ZGaFhjSXZGZ1pkU2g1YmEyaFZIdTBpdlJwMGFwQ0xwS1NIVWdYU1ZGeUE?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "대한국학기공협회, 유소년 스포츠 기반구축사업 마무리",
-     "source": "글로벌뉴스통신GNA",
-     "published_at": "2026-12-30T19:25:31+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zVGVKdmhHMWFNMERib3hLenpfZS1JUlowRlVBdDlBNi1PNGJGTVJhdERzR1NFOE5uTXBjaGM1VjZjNFEwMDByM0lXUTl3TGxSYzVxa1p3bUZneFhFUWZzdjM3Z2ZxcXRxNWtTUDh0YXhlR1cx?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“스포츠로 하나 된 통영 체육인, 한 해의 땀과 열정 빛나다”",
-     "source": "한산신문",
-     "published_at": "2026-12-30T18:45:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxUU42SV9FNmZPWTgtbll5TUZQRkx5Wi1Pa2VjZ21IdFhUeFVudW8wZl8xQmtsNGxvS1N1Uks3QjFUWHRka1VNWnNjZmd2QUt3MnV3VHc1UTB4NjZYaDlYYXRVZnJUeDQ3dGJvOGx3?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T18:50:00+09:00"
   },
   {
-   "rank": 5,
-   "keyword": "노태문",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "100+",
-   "heat_score": 68,
-   "news_count": 54,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"삼성전자 노태문 올해 자사주 144억 취득해 전문경영인 1위, SK하이닉스 곽…\" — 비즈니스포스트 등 54건이 함께 보도됐어요.",
-   "related_naver": [
-    "삼성전자 노태문",
-    "노태문 연봉"
-   ],
-   "related_topics": [
-    {
-     "label": "자사주",
-     "from": "news"
-    },
-    {
-     "label": "전문경영인",
-     "from": "news"
-    },
-    {
-     "label": "취득",
-     "from": "news"
-    },
-    {
-     "label": "곽노정",
-     "from": "news"
-    },
-    {
-     "label": "노태문 사장",
-     "from": "suggest"
-    },
-    {
-     "label": "노태문 연봉",
-     "from": "suggest"
-    },
-    {
-     "label": "노태문 나이",
-     "from": "suggest"
-    },
-    {
-     "label": "노태문 디시",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "삼성전자 노태문 올해 자사주 144억 취득해 전문경영인 1위, SK하이닉스 곽노정 2위",
-     "source": "비즈니스포스트",
-     "published_at": "2026-12-30T15:47:57+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zSVJmN1hod1RUXzJqdlVaNjBobm0yLTBWSURrOGxQWGpZa1pGNzh1M3JjME9YZWNzcUV4Y2M2cHRsV3VEbEh1bTZvVkRNaURnMnpfOHNMYVhpM25lYzVkcGxsNm5PS2xpc1VhZ2V3bHZ5VjQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "삼성전자 노태문 사장, 올해 자사주 144억 취득…대기업 전문경영인 중 1위",
-     "source": "전남일보|진일보",
-     "published_at": "2026-12-30T14:58:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEMjFvUjVjWTM4VlF6MDZ4OWxySWkwbUVMbnRDQ3AxRkIwbkFfbnZJTXVrZWVQM3NGaks1dFZPdWpSOEdNVTE3LVpZRVJEeEJhVXVHMmMwaFBIMzJrOWxKczVTZ0cxMzNfakxQRVgzdw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "노태문 삼성전자 사장, 올해 전문경영인 주식 취득액 1위",
-     "source": "매일일보",
-     "published_at": "2026-12-30T14:47:24+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvaXFQUExSUENlVWRtVzlwV042RmphOE9ZTFBaX2QtVGJ6UmxxMlpwQU9uckthNTE3eDNHVWo3aS1EaGEyNnZyV0VJRURXVXFQRWgyYmltRmVzMi13NWh1Q0JpcE8?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "올해 대기업 전문경영인 자사주 취득 1위는 노태문…오너가는 정기선",
-     "source": "비즈중앙",
-     "published_at": "2026-12-30T14:03:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PV1lTckk3M091TWRjaEtOOTRzd2RVTXFqNnVJNlcxY3UtMjM5cmt0VW1zVHVEVlVDVFQzZWV4ai1XRG5YR1AyTjVEMTgyZ2lqUUEtYkpyZXI3aWZySVBGdFByRm56WGllZDYxSFdudi0?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "대기업 전문경영인 자사주 취득 1위는 삼성 노태문, 2위는 SK 곽노정",
-     "source": "한국일보",
-     "published_at": "2026-12-30T13:55:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rZjdVY0RNM0Y4NjBPQzdNNldoY016djdHRGRUc1IxTFpBb0tVd1JLdTJndGQ0MVBZekMzYXFQSm1TWVlScExlUThmVGJwRXhGNHRGMldjY0JUbGdNWEJUYnk0WW10NVdGUWpqTTZLT2hLVG_SAXNBVV95cUxPa2Y3VWNETTNGODYwT0M3TTZXaGNNenY3R0RkVHNSMUxaQW9LVXdSS3UyZ3RkNDFQWXpDM2FxUEptU1lZUnBMZVE4ZlRicEV4RjR0RjJXY2NCVGxnTVhCVGJ5NFltdDVXRlFqak02S09oS1Rv?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T18:50:00+09:00"
-  },
-  {
-   "rank": 6,
+   "rank": 8,
    "keyword": "이정현 검찰 총장",
-   "prev_rank": 2,
-   "rank_change": "▼4",
-   "traffic": "2000+",
-   "heat_score": 84,
+   "prev_rank": 6,
+   "rank_change": "▼2",
+   "traffic": "5000+",
+   "heat_score": 78,
    "news_count": 92,
    "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"李, 검찰총장 후보 이정현 차장 지명(종합)\" — 국제신문 등 92건이 함께 보도됐어요.",
+   "summary": "\"[속보] 李대통령, 검찰총장 후보자에 이정현 공소청 차장 지명\" — 시사저널 등 92건이 함께 보도됐어요.",
    "related_naver": [
     "이정현 검찰총장"
    ],
@@ -541,6 +720,13 @@
    ],
    "articles": [
     {
+     "title": "[속보] 李대통령, 검찰총장 후보자에 이정현 공소청 차장 지명",
+     "source": "시사저널",
+     "published_at": "2026-12-30T20:08:57+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81V1FRNV9TcjRPN2NKMDRGM2dEVDRBaTY4R3Q1R0pVWncwWFNLelA5c3FpTFZTNU82WUtsT1VndDM4UHcta00wQ2lUMmRvWEk0R2V0SjRBaGtJdWFacjAyQkp1eTMtYVYtRmRiaUNha9IBc0FVX3lxTE9GS1FmU3p1YWlwY1Jidm5vY2pPQk9JUEJ1dUZmVmZ2UTRIZEJSRDMtTFhQb1FnTUYyak9RNUE4VlMtTGZpMG9NMGt0MXJqWDkwaUwxTGY5bE5QWkJYR3U2VG9WN3E1dnExOXJuaERJNW4wRFk?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "李, 검찰총장 후보 이정현 차장 지명(종합)",
      "source": "국제신문",
      "published_at": "2026-12-30T19:27:00+09:00",
@@ -562,33 +748,26 @@
      "provider": "google_news"
     },
     {
-     "title": "이 대통령, 검찰총장 후보에 이정현 지명...공석 1년반 만",
-     "source": "YTN",
-     "published_at": "2026-12-30T19:06:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Qd0RmUTl1NmppU29iZUN3Z1d1NF9GdVRzNWx1VjduNUZKSVd0dHZZS28wR3l4RUtrLXhBTVMwSHJlb21vcGZvVjZwNGlHNEpCVjdDTnFsbDlMbWd1RWc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이정현 검찰총장 후보, ‘공소취소 포석’ 논란에 “법과 원칙 따라 판단”",
-     "source": "채널A",
-     "published_at": "2026-12-30T18:58:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wSWYtNlBCZFA0Y3JLdy0yVExWVHNVcW9vZnQ3bW8wSkt4OVFOM0cySWZMSV9SVUhYV2tZTUV5UUF6YmFIVldDbGVVOHZwTVEwZjlYdXpTNDFlM09Ma3fSAWNBVV95cUxPY21WaVVPalBTSUtpUy1obk1hdVFzVU1EQnFhVENqdDJreV9NQVZiRzFGcE85ZnV5ZGxOeWxxTHVvajFJQnlsdFo4aHkzV0dZak9wRXBieEVJRlU1bGpIclpjck0?oc=5",
+     "title": "[현장연결] 검찰총장 후보 이정현 직무대행 퇴근길 질의응답…\"막중한 책임감\"",
+     "source": "연합뉴스TV",
+     "published_at": "2026-12-30T18:36:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45dEdkVmVNWFd0c3dOLWhFcVBlVFl6aWdlZk85NDhkTlp3U01ucjZZZk5aV3kzZWVWbVBMcFo2bGlaY3VZcG1INi1PNzhIcGluMjJyU3dhZHhBZW5NbGZZRW9xU2l4S3c?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T18:20:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 9,
    "keyword": "김태희",
-   "prev_rank": 3,
-   "rank_change": "▼4",
+   "prev_rank": 7,
+   "rank_change": "▼2",
    "traffic": "2000+",
-   "heat_score": 70,
-   "news_count": 15,
-   "news_new_1h": 1,
+   "heat_score": 60,
+   "news_count": 16,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"비·김태희 살던 청담동 빌라 경매 3회 유찰…최저가 33억원\" — 재경일보 등 15건이 함께 보도됐어요.",
+   "summary": "\"비·김태희 살던 청담동 빌라 경매 3회 유찰…최저가 33억원\" — 재경일보 등 16건이 함께 보도됐어요.",
    "related_naver": [
     "김태희 리즈",
     "김태희 나무위키",
@@ -673,12 +852,12 @@
    "pub_at": "2026-12-30T18:00:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 10,
    "keyword": "보스턴 다이내믹스",
-   "prev_rank": 4,
-   "rank_change": "▼4",
-   "traffic": "500+",
-   "heat_score": 65,
+   "prev_rank": 8,
+   "rank_change": "▼2",
+   "traffic": "1000+",
+   "heat_score": 59,
    "news_count": 37,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -765,194 +944,6 @@
     }
    ],
    "pub_at": "2026-12-30T18:00:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "김경화",
-   "prev_rank": 6,
-   "rank_change": "▼3",
-   "traffic": "100+",
-   "heat_score": 53,
-   "news_count": 33,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"김경화 둘째 딸 대학 입시…수시 6곳 동시 합격\" — 재경일보 등 33건이 함께 보도됐어요.",
-   "related_naver": [
-    "김경화아나운서",
-    "김경환",
-    "김경환이비인후과",
-    "김경환내과",
-    "김경환정형외과",
-    "김경환 교수",
-    "롯데 김경환",
-    "김경환 텔레그램"
-   ],
-   "related_topics": [
-    {
-     "label": "6관왕",
-     "from": "news"
-    },
-    {
-     "label": "수시",
-     "from": "news"
-    },
-    {
-     "label": "서울대",
-     "from": "news"
-    },
-    {
-     "label": "합격",
-     "from": "news"
-    },
-    {
-     "label": "김경화 아나운서",
-     "from": "suggest"
-    },
-    {
-     "label": "김경화 첫째딸",
-     "from": "suggest"
-    },
-    {
-     "label": "김경환",
-     "from": "suggest"
-    },
-    {
-     "label": "김경화 큰딸",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "김경화 둘째 딸 대학 입시…수시 6곳 동시 합격",
-     "source": "재경일보",
-     "published_at": "2026-12-30T19:12:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5SzR4ZmVPLWdvUDltZWZLWVM4UFNLNFp4X0NuQnh1MjVzWnRQQk85a0RQcnBpdEpKcHI4U0FpMUtleTFUX3IxbWh3aw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "김경화 둘째 딸 수시 6관왕 비결은, 합격까지 어떤 준비 했나",
-     "source": "재경일보",
-     "published_at": "2026-12-30T17:06:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oQ0xKMTNITEVpTDRNamVvN09uUExPTWZlRlhsRmg1MUdxTkVQLS1JZnBFMzJXeHprOFFrQUNNSWRSQ001cE9HQnFxWQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "김경화 둘째 딸 수시 6관왕…\"집안 금기어 서울대\" 뚫고 올킬",
-     "source": "내외일보",
-     "published_at": "2026-12-30T16:54:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QYUNPemVqSTVCWmxuWi1lX1lxdGJGYXBNa3NaN3JvYTNaU2Y5Vk10WnpzTlIydWxERXRXV0dpVXdxOWZpRkkyZ0x1VWVqZ045THlVWHUxbUJvbzJDTmxObnZsZTZYeU13eVNJR2g1Zw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "김경화 둘째 딸 수시 6관왕…서울대 합격",
-     "source": "톱스타뉴스",
-     "published_at": "2026-12-30T16:15:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmUkNfYWdnWDhqMTVhSk5uejBJczhySHNqSEJBenZQVmdkeUp4bk04Rlo5elpYV1hPWV95X2psemxGY3E0QS04WmpyYlVwSVFvZ185aHJsaUNJeUxZdFQzM1JfTzlJR3ctZm9GNm9YeGhrZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "김경화, 둘째 딸 수시 6관왕…서울대부터 연·고대까지 줄줄이 합격",
-     "source": "entersia.net",
-     "published_at": "2026-12-30T15:53:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01ZERMLTEzUVM3Wk9aN3FXejNCZGlvWjhfQ0NJalRnZlVpSGtzSGNiSVlES0Zmb2NYM2tJYk95N2tQTU9HbnM0LXRIRkVyUXluckFn?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T18:00:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "이태석",
-   "prev_rank": 7,
-   "rank_change": "▼3",
-   "traffic": "200+",
-   "heat_score": 52,
-   "news_count": 26,
-   "news_new_1h": 3,
-   "news_provider": "Google News",
-   "summary": "\"수원 삼성, 왼쪽 풀백 이태석 영입…1년여 만의 K리그 복귀\" — 글로벌이코노믹 등 26건이 함께 보도됐어요.",
-   "related_naver": [
-    "이태석 신부",
-    "이태석 신부님",
-    "이태석신부기념관",
-    "이태석 수원",
-    "이태석 나무위키",
-    "이태석 축구",
-    "이태석 수원삼성",
-    "이태석재단"
-   ],
-   "related_topics": [
-    {
-     "label": "수원",
-     "from": "news"
-    },
-    {
-     "label": "복귀",
-     "from": "news"
-    },
-    {
-     "label": "1년",
-     "from": "news"
-    },
-    {
-     "label": "나눔",
-     "from": "news"
-    },
-    {
-     "label": "이태석 신부",
-     "from": "suggest"
-    },
-    {
-     "label": "이태석 (축구 선수)",
-     "from": "suggest"
-    },
-    {
-     "label": "이태석 신부 업적",
-     "from": "suggest"
-    },
-    {
-     "label": "이태석 축구",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "수원 삼성, 왼쪽 풀백 이태석 영입…1년여 만의 K리그 복귀",
-     "source": "글로벌이코노믹",
-     "published_at": "2026-12-30T20:06:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOVdad1d3Q0prYmg2cnZ0Skh0SlRpRm9uOVBkVTM2Q3h3cVE5X3gxNVc5VXU3Sktoc21UZVVuSjN6c2JpaUQwazUwMFNrUDBlbUZvZlVqMVpKQ3F2ZElBNG1iWXJ2Vm5SRXNCMG53dFlaMmdnZ09tRnhHZlRrWXF2Z0VsQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "유럽파 이태석, 1년 만에 국내 복귀 수원 삼성서 뛴다",
-     "source": "한겨레",
-     "published_at": "2026-12-30T19:44:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDelB4YWpNVTNEd3JTb0pWOUgtVnhhakFyT05KdFRuM0k2WGxzUFF2RWFHT3FGeXdTQmF0a1B4ZU1iOU90ZVRIZDZmdHhTWEp1UlFZWE5nYVJnSDVJb2ZrWXJNdDY?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이태석재단에 연말 나눔 행렬…뚜쥬르개발 1억원 기탁",
-     "source": "글로벌뉴스통신GNA",
-     "published_at": "2026-12-30T19:25:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaM3dMVnVKS3hDLWJXVG5aME1nSF9xbF9uTzk5WmxfVFJ6SWU3TmtrWVBwS1FSeWhIRlh5YlVSbW9xRUItZVZROWRoeXpfVUw5dW1xZ0hXSElDNTQzZnpmVnV1VW5Ea19Ndkw1d2p4azIzUXQx?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "수원 삼성 이태석 영입…유럽 진출 1년 만에 복귀",
-     "source": "재경일보",
-     "published_at": "2026-12-30T19:00:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80bExCeWtYbDFWbGdZa0xGVE5GYlUzeTN6NklqR3FBd180QXdScGxiOXlMekYxTEhWM0IxalRKeUNTSFVOekZMRzlVdw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "\"파란 유니폼 입을줄은 꿈에도...\" '이을용 아들X서울 유스' 이태석, 이정효 품으로…'승격' 수원 삼성 19년만의 우승 정조준",
-     "source": "스포츠조선",
-     "published_at": "2026-12-30T18:56:15+09:00",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxVmFuQ1JRcDAtcnJFYVdablFfaXFHMGplT3hjYWxfckVrY3M1RU1jTGdIMzVuS1NUVGdSV0RMU3lrRThhVDU3a1lkNkVKTThwQVpRZVFRYlZBYVljNDU3QWY5T0dsa3EtUDVHbFhhY1d0X29aQ1NyZG5DMnVHdw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T17:50:00+09:00"
   }
  ],
  "daily": [
