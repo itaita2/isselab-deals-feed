@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-31",
- "updated_at": "2026-12-31T01:25:24+09:00",
- "updated_at_unix": 1798647924,
+ "updated_at": "2026-12-31T01:40:23+09:00",
+ "updated_at_unix": 1798648823,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 659,
+   "total": 655,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,16 +33,16 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-31T01:25:24+09:00"
+  "fetched_at": "2026-12-31T01:40:23+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "new year's eve",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "500+",
-   "heat_score": 78,
+   "prev_rank": 1,
+   "rank_change": "-",
+   "traffic": "1000+",
+   "heat_score": 81,
    "news_count": 25,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -126,14 +126,14 @@
   {
    "rank": 2,
    "keyword": "새해 전야",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "10000+",
-   "heat_score": 96,
-   "news_count": 80,
+   "heat_score": 95,
+   "news_count": 78,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"새해 전야 파리 보안검색·뉴질랜드 일부 폭죽 금지\" — 재경일보 등 80건이 함께 보도됐어요.",
+   "summary": "\"새해 전야 파리 보안검색·뉴질랜드 일부 폭죽 금지\" — 재경일보 등 78건이 함께 보도됐어요.",
    "related_naver": [
     "새해 전야 영화",
     "새해 전야 뜻",
@@ -314,14 +314,14 @@
   {
    "rank": 4,
    "keyword": "올리브영",
-   "prev_rank": 2,
-   "rank_change": "▼2",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 81,
    "news_count": 94,
-   "news_new_1h": 0,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"어뮤즈, 올리브영 ‘해리포터’ 협업 참여···한정판 퍼퓸 에디션 5종 출시\" — 주간현대 등 94건이 함께 보도됐어요.",
+   "summary": "\"올리브영 미국 세 번째 매장 개점…글로벌 사업 확대\" — 재경일보 등 94건이 함께 보도됐어요.",
    "related_naver": [
     "올리브영 기프트카드",
     "올리브영 세일",
@@ -354,7 +354,7 @@
      "from": "suggest"
     },
     {
-     "label": "올리브영 채용",
+     "label": "올리브영 영업시간",
      "from": "suggest"
     },
     {
@@ -362,11 +362,18 @@
      "from": "suggest"
     },
     {
-     "label": "올리브영 영업시간",
+     "label": "올리브영 해리포터 콜라보",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "올리브영 미국 세 번째 매장 개점…글로벌 사업 확대",
+     "source": "재경일보",
+     "published_at": "2026-12-31T01:18:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zNzA0czhaZ1o1MjlfS1MwY01zRU9EdkV4NWFMa0lRRE1CZFJfYUZzWW1LY1FYRU1LR0s3UGZDY1FrUDBPc1hIalBhQQ?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "어뮤즈, 올리브영 ‘해리포터’ 협업 참여···한정판 퍼퓸 에디션 5종 출시",
      "source": "주간현대",
@@ -393,13 +400,6 @@
      "source": "디스커버리뉴스(DISCOVERYNEWS)",
      "published_at": "2026-12-30T11:17:05+09:00",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vMm5ZXy16TmJXRDYxR08xYy1wRThpSzA5YjF1YzliZ05tS014T21YNWJTVTM1U0w0MS14WWZkN1BKcVFEZDhaZWVyRklaSjFrNEtuNy1xS3JudFh3WllQMHd2alZmODdWWWZPNEVIc0c3UQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "일리윤 '해리포터 에디션' 올리브영 출시",
-     "source": "보건신문",
-     "published_at": "2026-12-30T11:16:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Ybk1yQXZoQTJrSU1wNlZQOTJNZExsMktjSEFqejdtQkVzRGJTbTZab1VhZGJIMUYzellOQldJRmdPVVVVWDVXMS16clZxekd0UHBaVnRaUlh4bWpuRFU5YUN0aXo?oc=5",
      "provider": "google_news"
     }
    ],
@@ -432,11 +432,11 @@
      "from": "news"
     },
     {
-     "label": "김혜수",
+     "label": "조진웅",
      "from": "news"
     },
     {
-     "label": "조진웅",
+     "label": "김혜수",
      "from": "news"
     },
     {
@@ -502,8 +502,8 @@
   {
    "rank": 6,
    "keyword": "공소청",
-   "prev_rank": 4,
-   "rank_change": "▼2",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 68,
    "news_count": 100,
@@ -550,7 +550,7 @@
      "from": "suggest"
     },
     {
-     "label": "공소청법",
+     "label": "공소청 검사",
      "from": "suggest"
     }
    ],
@@ -596,8 +596,8 @@
   {
    "rank": 7,
    "keyword": "한양증권",
-   "prev_rank": 6,
-   "rank_change": "▼1",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 55,
    "news_count": 35,
@@ -644,7 +644,7 @@
      "from": "suggest"
     },
     {
-     "label": "한양증권 리서치",
+     "label": "한양증권 민은기",
      "from": "suggest"
     }
    ],
@@ -690,14 +690,14 @@
   {
    "rank": 8,
    "keyword": "고독사",
-   "prev_rank": 7,
-   "rank_change": "▼1",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 58,
    "news_count": 90,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"[사설] 고독사 한 해 4000명대, 더 촘촘해야 할 돌봄 정책\" — 서울신문 등 90건이 함께 보도됐어요.",
+   "summary": "\"[사설]연 4000명 넘어선 고독사, 국가와 공동체가 돌아봐야 할 세밑\" — 한국일보 등 90건이 함께 보도됐어요.",
    "related_naver": [
     "고독사 뜻",
     "고독사청소",
@@ -714,11 +714,11 @@
      "from": "news"
     },
     {
-     "label": "70대",
+     "label": "이상",
      "from": "news"
     },
     {
-     "label": "이상",
+     "label": "70대",
      "from": "news"
     },
     {
@@ -730,31 +730,38 @@
      "from": "suggest"
     },
     {
-     "label": "고독사 시체",
-     "from": "suggest"
-    },
-    {
-     "label": "고독살인",
+     "label": "고독사 이유",
      "from": "suggest"
     },
     {
      "label": "고독사 사망 원인",
      "from": "suggest"
+    },
+    {
+     "label": "고독살인",
+     "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "[사설]연 4000명 넘어선 고독사, 국가와 공동체가 돌아봐야 할 세밑",
+     "source": "한국일보",
+     "published_at": "2026-12-31T00:10:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10Y0dHY0dyRDlfUVptNDBqS1F1Y2JFazRISXJQcE5ucXpaVmZ6NlMwc3dQWEt5d1lUQUFQNnl3Yk5QNU01aFVMMkxuWGhka2ZqR0Jkbkk3b1p2eXpodExMenBiOTNzRDhYc2JvaVVB0gFzQVVfeXFMTkkySWQ1THAzZm02aERKa25EVFAxLW9RQy1pNVVmZ2pXMy1vM0p4Q2ZYX0g2SVJWX09JT2pJVk80c0VzVnYzVzI0MGp6ejZFR05zaWlGR05DSFRNb3Y3eUZha2Z4SUt6OWdYOHJSLXFTYUo2dw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "굳게 닫힌 고립의 삶… 하루 11명 홀로 죽다",
+     "source": "서울신문",
+     "published_at": "2026-12-30T23:53:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vd1lVZ3J5b0I1ejJrcjdURXUtN1QzSGZMc0o0UXNlX0Z4X0haZ2kzX0J2NUdyY054TjNYNDZfYXRvRU1zU3FyVTFMR2ZKYW1jUXVWTlRBa1BDMDRXNjRVX3IzeXA2X0N5VlRpSkJtMA?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "[사설] 고독사 한 해 4000명대, 더 촘촘해야 할 돌봄 정책",
      "source": "서울신문",
      "published_at": "2026-12-30T23:28:34+09:00",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcXJ0cGx3Y29LLTVKRU9TVHJwYnNhdHBDLVd3a20wN0diQUE5QlhDQkpLeG00Y21ib2RHRjFlUi1hclpTUXpRU2NJSVUxOEpNaGQyWUJhM0FtM1ZOdmZxQVZmR05WeG52Z2w2ZTJ5WDlDa0FVbnRaXzFKMER2cllwQkZn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[사설]지난해 고독사 4000명 넘어… 외로운 삶이 외로운 죽음으로",
-     "source": "동아일보",
-     "published_at": "2026-12-30T23:24:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Na2FpUkFBNzVNTmp5NjRhTEVqYVUxMUlGNXA0S3pzeGsybE5hblFjZFlZaFNnRVJiZlNPTFlETXc0aldZcTJzcWRUTVpUMWNraVNIb3hRcWhmd0ZFZ0tLajBfeW02VzRqZDdaRElrU0FHckRtY0HSAWZBVV95cUxNV0lXOVdOM2tGVllZZ0xDbVJ5TGtVRnpsMUtxZzBPNjZTYkRmams3OUYwOU93bjBoTVJWTzZmdVNLYXExWFFQekx6clFiblFOQ19LWjlhZkFIWkF1RnplZ3N4cWJ4cXc?oc=5",
      "provider": "google_news"
     },
     {
@@ -770,13 +777,6 @@
      "published_at": "2026-12-30T18:55:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8ycjE3bUpsUExrUmFUSlZrSUE4emg0Y2R1MlZlYVhXeXBndEMyRlNLd0hiN2xienkwRHBPUEFNQmVYaFptQUlDbDF3VEc4WjctSVNPSWRQckFsRFE?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "하루 11명꼴 고독사⋯ 절반 이상이 5060 男",
-     "source": "국민일보",
-     "published_at": "2026-12-30T18:50:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pQjRsaEZfamQyOGNWdkItazJ3Q2txTUotY0lSZ2ppUk9XcEJQd3l3dldZNlExN3RQMkpQcEYwMXZ1V2xnM21SN3AzNEZoSFhleW1jR2pRZHo?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T22:50:00+09:00"
@@ -784,14 +784,14 @@
   {
    "rank": 9,
    "keyword": "lck",
-   "prev_rank": 8,
-   "rank_change": "▼1",
+   "prev_rank": 9,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 49,
-   "news_count": 34,
+   "news_count": 32,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"디플러스 기아 관련 LCK 후속 안내\" — LoL Esports 등 34건이 함께 보도됐어요.",
+   "summary": "\"LCK 참가권 매각 대금 밀린 급여 우선 지급…합의 체결\" — 재경일보 등 32건이 함께 보도됐어요.",
    "related_naver": [
     "2027 lck",
     "2027 lck 일정",
@@ -804,11 +804,11 @@
    ],
    "related_topics": [
     {
-     "label": "디플러스",
+     "label": "매각",
      "from": "news"
     },
     {
-     "label": "매각",
+     "label": "디플러스",
      "from": "news"
     },
     {
@@ -838,20 +838,6 @@
    ],
    "articles": [
     {
-     "title": "디플러스 기아 관련 LCK 후속 안내",
-     "source": "LoL Esports",
-     "published_at": "2026-12-30T22:56:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UT0dfMG1jLTBJWjBTR3ZrOEFJdzlZbkNEREdxV000aTl0aE51U3ludWpiQUtNNWx6Wi04QzNaSG05aEtxc0Z5TmJUakFmekQ5eEZSNGJjTjh6b0J6bENibEdFaU9nY095?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "디플러스 기아 LCK 슬롯 매각 안내",
-     "source": "LoL Esports",
-     "published_at": "2026-12-30T22:52:30+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB6dEw0cGtDdFFoTEJfLTJkelh6R01xSnI3S2ZnRzloTFU5SUpDanptMURacDBkYlJzdFp3b29keUJVLVhQOTFXY1Z6dUVSZVltV3pCVm9OVU5BNTdwMV9IVHYtU3ZnTE56N1ZQd2U0cEoyWkZRWVRqVXF3?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "LCK 참가권 매각 대금 밀린 급여 우선 지급…합의 체결",
      "source": "재경일보",
      "published_at": "2026-12-30T22:10:52+09:00",
@@ -871,6 +857,20 @@
      "published_at": "2026-12-30T22:01:08+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBUdHg4YlE1TzBjdkZDSmNuNXhzTV92NGYxMmpaNlc3NDQ3X29feG5CVkRVaDk3ekJiclYwT2ljRVpBcjJxZHVGdVFBbw?oc=5",
      "provider": "google_news"
+    },
+    {
+     "title": "LCK, 디플러스 기아 슬롯 마각... 2월 말 계약 목표",
+     "source": "인벤",
+     "published_at": "2026-12-30T21:31:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44aUpSWm1MemxfMXR0b05YUUtIQ2FHQ0dkaGZrVDZSanAwT1VyQlE2Z25JRlJ4TGY3ZHltSllkdldXcC0yQUNCVFRiUXdjN1lMRHZSOTNUb1ZRYmx1OUlTTk9wOFp4NV84YkE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "LCK, 디플러스 기아 슬롯 매각... 2월 말 계약 목표",
+     "source": "인벤",
+     "published_at": "2026-12-30T21:31:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vamdmcEdHNE5sLVZvajZCRWd2OWpaWVI3d0tNTzB1bjFBUmthTnRmWjVRckE2VlhOMkZKSm9qY0pQSnVlR1lJZ0UxZk1YVUVxVmhWdVdTRF8xTVh0Z1E?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T22:40:00+09:00"
@@ -878,8 +878,8 @@
   {
    "rank": 10,
    "keyword": "비상식량",
-   "prev_rank": 9,
-   "rank_change": "▼1",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 38,
    "news_count": 9,
@@ -926,7 +926,7 @@
      "from": "suggest"
     },
     {
-     "label": "비상식량 종류",
+     "label": "비상식량 영어로",
      "from": "suggest"
     }
    ],
@@ -976,12 +976,12 @@
    "keyword": "고독사",
    "heat_score": 100,
    "peak_heat": 84,
-   "appearances": 7,
+   "appearances": 8,
    "best_rank": 1,
-   "total_heat": 515.0,
+   "total_heat": 573.0,
    "news_count": 90,
    "traffic": "100+",
-   "summary": "\"[사설] 고독사 한 해 4000명대, 더 촘촘해야 할 돌봄 정책\" — 서울신문 등 90건이 함께 보도됐어요.",
+   "summary": "\"[사설]연 4000명 넘어선 고독사, 국가와 공동체가 돌아봐야 할 세밑\" — 한국일보 등 90건이 함께 보도됐어요.",
    "related_naver": [
     "고독사 뜻",
     "고독사청소",
@@ -989,17 +989,17 @@
    ],
    "related_topics": [
     "4000명",
-    "70대",
-    "이상"
+    "이상",
+    "70대"
    ],
    "first_seen": "2026-12-31T00:10:24+09:00",
-   "last_seen": "2026-12-31T01:25:24+09:00",
+   "last_seen": "2026-12-31T01:40:23+09:00",
    "in_realtime": true
   },
   {
    "rank": 2,
    "keyword": "혈당",
-   "heat_score": 93,
+   "heat_score": 84,
    "peak_heat": 90,
    "appearances": 6,
    "best_rank": 4,
@@ -1016,11 +1016,11 @@
   {
    "rank": 3,
    "keyword": "한양증권",
-   "heat_score": 80,
+   "heat_score": 82,
    "peak_heat": 78,
-   "appearances": 6,
+   "appearances": 7,
    "best_rank": 1,
-   "total_heat": 413.0,
+   "total_heat": 468.0,
    "news_count": 35,
    "traffic": "100+",
    "summary": "\"한양증권, 'OK증권' 사명 변경 \"검토한 바 없어\"\" — 아이뉴스24 등 35건이 함께 보도됐어요.",
@@ -1035,59 +1035,42 @@
     "신용융자"
    ],
    "first_seen": "2026-12-31T00:19:10+09:00",
-   "last_seen": "2026-12-31T01:25:24+09:00",
+   "last_seen": "2026-12-31T01:40:23+09:00",
    "in_realtime": true
   },
   {
    "rank": 4,
    "keyword": "lck",
-   "heat_score": 72,
+   "heat_score": 74,
    "peak_heat": 71,
-   "appearances": 6,
+   "appearances": 7,
    "best_rank": 3,
-   "total_heat": 373.0,
-   "news_count": 34,
+   "total_heat": 422.0,
+   "news_count": 32,
    "traffic": "100+",
-   "summary": "\"디플러스 기아 관련 LCK 후속 안내\" — LoL Esports 등 34건이 함께 보도됐어요.",
+   "summary": "\"LCK 참가권 매각 대금 밀린 급여 우선 지급…합의 체결\" — 재경일보 등 32건이 함께 보도됐어요.",
    "related_naver": [
     "2027 lck",
     "2027 lck 일정",
     "lck 일정"
    ],
    "related_topics": [
-    "디플러스",
     "매각",
+    "디플러스",
     "기아"
    ],
    "first_seen": "2026-12-31T00:19:10+09:00",
-   "last_seen": "2026-12-31T01:25:24+09:00",
+   "last_seen": "2026-12-31T01:40:23+09:00",
    "in_realtime": true
   },
   {
    "rank": 5,
-   "keyword": "지석진",
-   "heat_score": 72,
-   "peak_heat": 81,
-   "appearances": 5,
-   "best_rank": 2,
-   "total_heat": 369.0,
-   "news_count": 54,
-   "traffic": "200+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-31T00:10:24+09:00",
-   "last_seen": "2026-12-31T00:55:45+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 6,
    "keyword": "비상식량",
-   "heat_score": 70,
+   "heat_score": 69,
    "peak_heat": 63,
-   "appearances": 7,
+   "appearances": 8,
    "best_rank": 3,
-   "total_heat": 358.0,
+   "total_heat": 396.0,
    "news_count": 9,
    "traffic": "100+",
    "summary": "\"유럽 시민들 ‘비상식량’ 챙기기 확산…러 ‘하이브리드 위협’ 대비\" — 한겨레 등 9건이 함께 보도됐어요.",
@@ -1102,37 +1085,37 @@
     "AI"
    ],
    "first_seen": "2026-12-31T00:10:24+09:00",
-   "last_seen": "2026-12-31T01:25:24+09:00",
+   "last_seen": "2026-12-31T01:40:23+09:00",
    "in_realtime": true
   },
   {
-   "rank": 7,
-   "keyword": "김신영",
-   "heat_score": 55,
-   "peak_heat": 75,
-   "appearances": 4,
-   "best_rank": 5,
-   "total_heat": 284.0,
-   "news_count": 67,
-   "traffic": "500+",
+   "rank": 6,
+   "keyword": "지석진",
+   "heat_score": 64,
+   "peak_heat": 81,
+   "appearances": 5,
+   "best_rank": 2,
+   "total_heat": 369.0,
+   "news_count": 54,
+   "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
    "first_seen": "2026-12-31T00:10:24+09:00",
-   "last_seen": "2026-12-31T00:40:23+09:00",
+   "last_seen": "2026-12-31T00:55:45+09:00",
    "in_realtime": false
   },
   {
-   "rank": 8,
+   "rank": 7,
    "keyword": "올리브영",
-   "heat_score": 50,
+   "heat_score": 60,
    "peak_heat": 92,
-   "appearances": 3,
+   "appearances": 4,
    "best_rank": 1,
-   "total_heat": 260.0,
+   "total_heat": 341.0,
    "news_count": 94,
    "traffic": "1000+",
-   "summary": "\"어뮤즈, 올리브영 ‘해리포터’ 협업 참여···한정판 퍼퓸 에디션 5종 출시\" — 주간현대 등 94건이 함께 보도됐어요.",
+   "summary": "\"올리브영 미국 세 번째 매장 개점…글로벌 사업 확대\" — 재경일보 등 94건이 함께 보도됐어요.",
    "related_naver": [
     "올리브영 기프트카드",
     "올리브영 세일",
@@ -1144,17 +1127,17 @@
     "올영라이브"
    ],
    "first_seen": "2026-12-31T00:55:45+09:00",
-   "last_seen": "2026-12-31T01:25:24+09:00",
+   "last_seen": "2026-12-31T01:40:23+09:00",
    "in_realtime": true
   },
   {
-   "rank": 9,
+   "rank": 8,
    "keyword": "사찰",
-   "heat_score": 48,
+   "heat_score": 57,
    "peak_heat": 85,
-   "appearances": 3,
+   "appearances": 4,
    "best_rank": 2,
-   "total_heat": 247.0,
+   "total_heat": 328.0,
    "news_count": 100,
    "traffic": "500+",
    "summary": "\"폐사지에서 만나는 신라의 숨결 - 명랑법사·양지스님의 발자취를 찾아서(2)\" — 울산저널i 등 100건이 함께 보도됐어요.",
@@ -1169,25 +1152,58 @@
     "강원교육청"
    ],
    "first_seen": "2026-12-31T00:55:45+09:00",
-   "last_seen": "2026-12-31T01:25:24+09:00",
+   "last_seen": "2026-12-31T01:40:23+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 9,
+   "keyword": "공소청",
+   "heat_score": 51,
+   "peak_heat": 82,
+   "appearances": 4,
+   "best_rank": 3,
+   "total_heat": 292.0,
+   "news_count": 100,
+   "traffic": "200+",
+   "summary": "\"‘李 공소취소’ 여지 남겼던 이정현, 검찰총장 후보에\" — 조선일보 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "공소청 뜻",
+    "공소청 보이스피싱",
+    "공소청 중수청"
+   ],
+   "related_topics": [
+    "이정현",
+    "검찰총장",
+    "지명"
+   ],
+   "first_seen": "2026-12-31T00:55:45+09:00",
+   "last_seen": "2026-12-31T01:40:23+09:00",
    "in_realtime": true
   },
   {
    "rank": 10,
-   "keyword": "mbc 연기대상",
-   "heat_score": 47,
-   "peak_heat": 66,
-   "appearances": 4,
-   "best_rank": 7,
-   "total_heat": 240.0,
-   "news_count": 100,
-   "traffic": "100+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-31T00:10:24+09:00",
-   "last_seen": "2026-12-31T00:40:23+09:00",
-   "in_realtime": false
+   "keyword": "새해 전야",
+   "heat_score": 50,
+   "peak_heat": 98,
+   "appearances": 3,
+   "best_rank": 1,
+   "total_heat": 289.0,
+   "news_count": 78,
+   "traffic": "10000+",
+   "summary": "\"새해 전야 파리 보안검색·뉴질랜드 일부 폭죽 금지\" — 재경일보 등 78건이 함께 보도됐어요.",
+   "related_naver": [
+    "새해 전야 영화",
+    "새해 전야 뜻",
+    "새해 전야제 뜻"
+   ],
+   "related_topics": [
+    "2027년",
+    "CNN",
+    "스트레이"
+   ],
+   "first_seen": "2026-12-31T01:10:24+09:00",
+   "last_seen": "2026-12-31T01:40:23+09:00",
+   "in_realtime": true
   }
  ],
  "yesterday": {
@@ -1196,5 +1212,5 @@
   "news_count": 90,
   "at": "2026-12-30T23:55:24+09:00"
  },
- "daily_runs": 7
+ "daily_runs": 8
 }
