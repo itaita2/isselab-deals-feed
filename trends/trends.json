@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-30",
- "updated_at": "2026-12-30T17:40:24+09:00",
- "updated_at_unix": 1798620024,
+ "updated_at": "2026-12-30T17:55:24+09:00",
+ "updated_at_unix": 1798620924,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 8,
+   "ok": 7,
    "total": 10
   },
   "google_suggest": {
@@ -22,125 +22,219 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 9,
-   "total": 717,
-   "http": 200
+   "ok": 8,
+   "total": 573,
+   "http": 429
   },
   "bing_news_rss": {
-   "ok": 1,
-   "total": 12,
+   "ok": 2,
+   "total": 24,
    "http": 200
   },
-  "news_provider_last": "google_news",
+  "news_provider_last": "bing_news",
   "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-30T17:40:24+09:00"
+  "fetched_at": "2026-12-30T17:55:24+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "ces",
+   "keyword": "후보",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "1000+",
-   "heat_score": 100,
+   "traffic": "200+",
+   "heat_score": 91,
    "news_count": 100,
-   "news_new_1h": 4,
+   "news_new_1h": 14,
    "news_provider": "Google News",
-   "summary": "\"CES 2027에 나오는 국산 로봇 손, 손바닥 압력까지 감지\" — AI 매터스 등 100건이 함께 보도됐어요.",
+   "summary": "\"민경석 인천관광공사 사장 후보, 경영 정상화 시험대\" — 천지일보 등 100건이 함께 보도됐어요.",
    "related_naver": [
-    "ces 2027 일정",
-    "ces 2027",
-    "ces 뜻",
-    "ces 2026",
-    "2027 ces 일정",
-    "삼성 ces",
-    "현대차 ces",
-    "2027 ces"
+    "21대 대통령 후보",
+    "kbs 연예대상 후보",
+    "mbc 연예대상 후보",
+    "대통령후보",
+    "sbs 연예대상 후보",
+    "검찰총장 후보",
+    "대선후보",
+    "sbs 연기대상 후보"
    ],
    "related_topics": [
     {
-     "label": "공개",
+     "label": "검찰총장",
      "from": "news"
     },
     {
-     "label": "2027서",
+     "label": "이정현",
      "from": "news"
     },
     {
-     "label": "삼성전자",
+     "label": "후보에",
      "from": "news"
     },
     {
-     "label": "AI",
+     "label": "지명",
      "from": "news"
     },
     {
-     "label": "ces 2027",
+     "label": "후보 영어로",
      "from": "suggest"
     },
     {
-     "label": "ces 2027 일정",
+     "label": "후보에서 발롱까지",
      "from": "suggest"
     },
     {
-     "label": "ces 일정",
+     "label": "후보키",
      "from": "suggest"
     },
     {
-     "label": "ces 2026",
+     "label": "후보자 영어로",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "CES 2027에 나오는 국산 로봇 손, 손바닥 압력까지 감지",
-     "source": "AI 매터스",
-     "published_at": "2026-12-30T17:31:30+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9NVXNzQzMta1dUTFFDWEFJblpGRTR6ZnctV2cxNXVzanNkbkF3YlNOYzdxVjExb1V5ZTJocXBLdWN0N2o2TnlXS2FZbHhKUFFfRmRhZw?oc=5",
+     "title": "민경석 인천관광공사 사장 후보, 경영 정상화 시험대",
+     "source": "천지일보",
+     "published_at": "2026-12-30T17:42:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VZW1KR1lEUUdZYkEzMW5BdFo5Q21fTzRHNmxuNXM0c3lHbHFyODJCRnIxZmNXZGZxblRwWmk1V294QVltWENwMWdHemk5OTlPYndDR3JKM1Q4M3NoR3R3ckZNb1ZoN3NRVlE?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "CES 앞두고 '엔비디아 천하'에 균열… 대안으로 구글 TPU 급부상",
-     "source": "한국일보",
-     "published_at": "2026-12-30T17:20:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83R3ZTRG9MenRRendEM25IMDNteTZ4dmp1OF91SW1LYUdrQmxvWTl4SmVORVpRdEVScXc3VEEyXzd6eWVNekQ5clhYUWxxNUxfdGdnVFdlREsxNlhOcU84N1V0LVo1cWxrZGFfSWpR0gFzQVVfeXFMTlBOcGpWa0tSb29PTmdEY291VHc1eVJwOUZDVnE0TS1hRFRhbk02a2l0bUZCanQ1MmpVa3hmNkx1M24wRDAyeHdKaVhwOWhTdW5zZUVtOVBhQmNiVi1yUlg2elRWazFaWEltclFveUNhWkpvdw?oc=5",
+     "title": "이 대통령, 검찰총장 후보에 이정현 지명…공석 1년반 만",
+     "source": "한겨레",
+     "published_at": "2026-12-30T17:39:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGRng3VDdzZEk5aGxVMkFRX1FSNzlSQl9Fa2RlMjJtRzdCdkF0NFpLZ0w5Zk9GUEJNMjRENDdjS1pCbXU4S2xaNjY5RXN2N0NvMG1ieW9lYXRHajN0TTQ3Vl9hYTNXY2ctVVVsblEwN21oaUpx?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "삼성전자, CES서 AI 혁신 총력전…로봇부터 HVAC·초개인화 TV까지",
-     "source": "아시아투데이",
-     "published_at": "2026-12-30T17:01:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xelZMT3Z0WVE0akdZQXpwaGNJZ19xeHRWR3ZuUThpX1dWRjhTQ2t4NW5vbjlGT01qUW1Sb0VxM0FCNzBrZjk1b2V1UEhKNDdUQmpCSk9ZLTNVMGctUFRIWHhWM2hfNzh0ZkN3TzRn?oc=5",
+     "title": "국힘, 이정현 검찰총장 후보 지명에 \"공소취소 삼각축 완성\"",
+     "source": "MBC 뉴스",
+     "published_at": "2026-12-30T17:35:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9XanBkWjBzc1F6ZGR4M3ZsX1Rmcm9Pczc3MXRwWXFHWmxYVWxoRFZWNC1NV19tNm5RS1pCcF9vbkd6N1M1MnAxNnMzSVdLRU5PdVNMQ2xad05RQkJydEx3S2hkUWhhdnd3YlZrQ25zc2JFSUgtVHZrbl9R0gF6QVVfeXFMT0x0Q0ZodnJXREFfT3ZvVFZrYk8xLVgwVS03ZE5EbGQwQkp2Nm55Z0hNdmFfalAtRUdfX3lxTW5QLUNZOXQzZXZpTi1GVll0aTg4TVZIa3hxV2RLcElYUXhpWWhRVWc3eW9YNnlMR1RzTlVYdmJHbGxnb2c?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "펄사 게이밍 기어, CES 2027 참가 발표",
-     "source": "아이러브PC방",
-     "published_at": "2026-12-30T16:53:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53SUVPeGRuWTBOTWdFN3FJRUQ1ZnNvRGg4TDNhckRJZVJROU5RbGU1STZ4MmRuV3ppckM0dkk4NmxKVWh1YURxd2FwSlAwM2NHRG1mR0hTYUx6eXM5aXhCRTRWa3Nrd2V0U1Nnc3dXUQ?oc=5",
+     "title": "포스코홀딩스, 차기 회장 후보 33명 확정…심사 본격 착수",
+     "source": "전기신문",
+     "published_at": "2026-12-30T17:28:49+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QX1RnNzl3dlIzSnpBaHNlQWctcU91bm9zcGl1MkRrLV9zbHpUVDVKSGs1TXk4QUVhZzVaZTJBYkNOaUx6Z3VQUzZYNzFrSm05S1RUUkZrckFaQWJKS1Q5bnZqN0dyQ2JEaGlEc9IBcEFVX3lxTE1aWjd2ckJhVWUwSVJwTkhJRkxfdUFadzhzUEhEYkMydXRzbV94X3IzT0hxQ2VJWm5JVG1jVTJLWEhZd1BVOWY0VkZWMXMtd1BBSVYwcDZtbC1GLWRyMllvXzhkdHMtZ0RHbGJaNmp0S0k?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "삼성전자, CES서 ‘오디세이 게이밍 모니터’ 신제품 6종 공개",
-     "source": "아시아투데이",
-     "published_at": "2026-12-30T16:39:40+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VeTV2dE9uVVBZaDRySldSN0U4MEZ3Q0ptTFRsbVdvY1JCTHNGdF81NHpKbHRDanJRWGk1WEhtbmluOGNhbW4tMzZjZncyRGYtRTBVMHJWT0t2aFl2LTRTd2dDVXF1MzNaS21PR3VB?oc=5",
+     "title": "포스코그룹 ,차기 회장 후보 접수 완료···33인 레이스",
+     "source": "CNB뉴스",
+     "published_at": "2026-12-30T17:27:40+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIZW44c3ltcDU5dHhyMGJLbjJmWUdmcVpmZVJxRDlqSkg5Y1NXdmNPRUZNeWd5eFJLNi14V2g0OXl6YVlGVjg0LTdZVDBwb2I0eG9kRTZRZF9RV0dheXdpUHRDLVVCS0FSSmJ3?oc=5",
      "provider": "google_news"
     }
    ],
-   "pub_at": "2026-12-30T16:30:00+09:00"
+   "pub_at": "2026-12-30T16:40:00+09:00"
   },
   {
    "rank": 2,
-   "keyword": "검찰",
+   "keyword": "보스턴다이내믹스",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "500+",
-   "heat_score": 92,
-   "news_count": 92,
-   "news_new_1h": 6,
+   "traffic": "200+",
+   "heat_score": 80,
+   "news_count": 32,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"李대통령, 첫 검찰총장 후보자로 이정현 지명\" — 천지일보 등 92건이 함께 보도됐어요.",
+   "summary": "\"[단독] 보스턴다이내믹스, 내년 초 유상증자 추진… 1조원대 전망\" — 한국경제 등 32건이 함께 보도됐어요.",
+   "related_naver": [
+    "보스턴다이내믹스 ipo",
+    "보스턴 다이내믹스 상장일",
+    "보스턴 다이내믹스 관련주",
+    "보스턴다이내믹스 주식",
+    "보스턴다이내믹스 로봇",
+    "보스턴다이내믹스 뜻",
+    "보스턴 다이내믹스 스팟",
+    "보스턴다이내믹스 매출"
+   ],
+   "related_topics": [
+    {
+     "label": "로봇",
+     "from": "news"
+    },
+    {
+     "label": "클로봇",
+     "from": "news"
+    },
+    {
+     "label": "파트너",
+     "from": "news"
+    },
+    {
+     "label": "아틀라스",
+     "from": "news"
+    },
+    {
+     "label": "보스턴다이내믹스 상장",
+     "from": "suggest"
+    },
+    {
+     "label": "보스턴다이내믹스 주가",
+     "from": "suggest"
+    },
+    {
+     "label": "보스턴다이내믹스 지분구조",
+     "from": "suggest"
+    },
+    {
+     "label": "보스턴다이내믹스 아틀라스",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "[단독] 보스턴다이내믹스, 내년 초 유상증자 추진… 1조원대 전망",
+     "source": "한국경제",
+     "published_at": "2026-12-30T15:53:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vS1M4MU01aTcxV0gwYkhnSERaVzFNb1dRZUxWY2dzOTMxVzdvalAyTE96MHB2b0ZQSHRtbmFYZlpkdTFCWUFFeXR0aXBFaEZMdHI4amJSaWVjQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "보스턴다이내믹스는 美서 ‘실전 투입’하는데…PV5 7만대 판 기아 로봇 배송은 또 ‘청사진’만",
+     "source": "뉴스퀘스트",
+     "published_at": "2026-12-30T15:18:12+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBISmxzXy1mR2hKYXFMTG9OWVVtM3NKU3o2S29DRnFFcGpoQl9xbmo2bkxwQ0t0d0l2M0hNZ005RDJrVk5ZbHNjMnh6Vm9NcFdjS3VzaUtnNm9USzFkcnpMT2xNMzFFWFU0aFV1REd6NA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "현대차 ‘몸’에 삼성의 ‘손’…중국 맞설 K로봇 나오나",
+     "source": "중앙일보",
+     "published_at": "2026-12-30T05:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xdmhyTjh1UHo5TnRtMDR3ZFZtcmhkQWd1emdaOWRyX2dwVmJqaFIwRDdnNk5mY28tMVdkVUJ1TW1iakltamVneW5SVkpzc2NlTlpwbEpn?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "현대차그룹, 피지컬 AI 수요 직접 만든다…제조 이어 물류 공략",
+     "source": "매일일보",
+     "published_at": "2026-12-29T14:13:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uUVN5YTUweEh5SVVNdlJ1bEh0bzNHZ1AzbnhFUEdZTGN6YjdWRFJ4TC1hWG5DbnZVQXB4UkM5UUxjNHVWczRFM1M5T0xEZ3ZZLUYxVmxwZDdkSHFCXzVMZ3Ftb0Q?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "현우산업, 현대차 로봇 계열사 보스턴다이내믹스에 PCB 납품한다",
+     "source": "데이터투자",
+     "published_at": "2026-12-29T14:12:46+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tVDMzSUNxSm1zWGRWSkdKRFVDckhmYW05VDc2LXpmSHo1ckw0c2hXWFl6bzFHSk5lV3BCOFVQc3Byakc2Zi1VQ25SRWpLc21KSDdyZnhuREVTem5IZ0M5cXIzaXJVZjBITUNVbGFXTVNKZ00?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T16:40:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "검찰",
+   "prev_rank": 2,
+   "rank_change": "▼1",
+   "traffic": "1000+",
+   "heat_score": 93,
+   "news_count": 92,
+   "news_new_1h": 7,
+   "news_provider": "Google News",
+   "summary": "\"李정부 첫 검찰총장에 이정현 지명…공소취소 마무리 역할 하나\" — 중앙일보 등 92건이 함께 보도됐어요.",
    "related_naver": [
     "검찰청 폐지",
     "검찰총장",
@@ -187,54 +281,233 @@
    ],
    "articles": [
     {
+     "title": "李정부 첫 검찰총장에 이정현 지명…공소취소 마무리 역할 하나",
+     "source": "중앙일보",
+     "published_at": "2026-12-30T17:40:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MMTFsamxGTHA3dDJCeFNJUVFkV05jdExRTjY3eVNZZHNQc3lRcGJRck1Sc2VQQXBrdzNlemdGTWJJdldMbTgzbG9DX3VGblpzaXE0S3dR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "李정부 첫 검찰총장에 이정현 지명…공소취소 마무리 역할 하나",
+     "source": "미주중앙일보",
+     "published_at": "2026-12-30T17:40:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NMkZ4YmFRYmVlTU5wWVA1WHJfSmcyWklOM085Z1Npal84VEtXUmdNREYzSldFU292M1lGVTRfazJpWVh3cC12d2dSQldJLUhOLXV6d0ZscEY2XzVVaUFzZVJn?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이 대통령, 검찰총장 후보에 이정현 지명…공석 1년반 만",
+     "source": "한겨레",
+     "published_at": "2026-12-30T17:39:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGRng3VDdzZEk5aGxVMkFRX1FSNzlSQl9Fa2RlMjJtRzdCdkF0NFpLZ0w5Zk9GUEJNMjRENDdjS1pCbXU4S2xaNjY5RXN2N0NvMG1ieW9lYXRHajN0TTQ3Vl9hYTNXY2ctVVVsblEwN21oaUpx?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "국힘, 이정현 검찰총장 후보 지명에 \"공소취소 삼각축 완성\"",
+     "source": "MBC 뉴스",
+     "published_at": "2026-12-30T17:35:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9XanBkWjBzc1F6ZGR4M3ZsX1Rmcm9Pczc3MXRwWXFHWmxYVWxoRFZWNC1NV19tNm5RS1pCcF9vbkd6N1M1MnAxNnMzSVdLRU5PdVNMQ2xad05RQkJydEx3S2hkUWhhdnd3YlZrQ25zc2JFSUgtVHZrbl9R0gF6QVVfeXFMT0x0Q0ZodnJXREFfT3ZvVFZrYk8xLVgwVS03ZE5EbGQwQkp2Nm55Z0hNdmFfalAtRUdfX3lxTW5QLUNZOXQzZXZpTi1GVll0aTg4TVZIa3hxV2RLcElYUXhpWWhRVWc3eW9YNnlMR1RzTlVYdmJHbGxnb2c?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "李대통령, 첫 검찰총장 후보자로 이정현 지명",
      "source": "천지일보",
      "published_at": "2026-12-30T17:28:40+09:00",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TU0RIQmRVei1FUWtibWZfSVZDRER2VmRFbTROdzNJbV9zSGNmSDQtMG5hMHlRejI2cVVkbUhBNFRIX2FCdWR2QUJuYk56ck1sbmRFeE5UNy15a3EyS2w2OFpOUXZHTzZLMXc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "정점식, ‘검찰총장 지명’ 이정현에 “공소취소청장이라 불러야”",
-     "source": "조선일보",
-     "published_at": "2026-12-30T17:18:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWlY4dlk4VXp5WUZkZy1VOHluRlRIYW5FcDlKU0tCbjE0dk1GSHlzdktKVmJpYUo5SWNianJyY2lyV3lWbjFfclU1eWFfS1NtVFFXT3ZHR2U5UGY4a3Z6U3VsaVdwYk5TVFlOOUxzM2cxS0V4TW9OVkhMNUVxb19xdkRJc0FLQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이 대통령, 검찰총장 후보에 이정현 대행 지명",
-     "source": "MBC 뉴스",
-     "published_at": "2026-12-30T16:57:24+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqbU1uSi1nNEhTeTFIR3dXNVhmblBRSmpmYS10RzU0QTdxOVZNS0NTLU5aVEE0azZneHFRSUFjQVFfdVg4MVQycWhqcHRYQzVTY1p4cDNGenhSNWpwUnhFTE9mYmppS0FjMGtzMks2bWFGM3RPMWJuX1hB0gF6QVVfeXFMUE1pNDMyZUxFczdYRmZTZU5PSlJlSlBMcldfZDRPNXpqczFRbDg2Ni1HMkNXV2VfX09UT0JXSnhvVGxhaDhkTDZWb0tieVdsTWJtTDNmQnBURnBzcXpBN1dPT2lYcEw5dTh5SFdPZDN5c2lleHluaTdqd2c?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "윤석열과 대립 후 좌천됐던 이정현, 초대 검찰총장 후보로···“이 대통령 사건 공소취소 추진 본격화” 관측도",
-     "source": "경향신문",
-     "published_at": "2026-12-30T16:56:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBydmJnX25KTnJudmR2d2V0MmhjbW4xZnJ0WFduYVJmTWxOWGNhbUZwNVBKczV6STgzZkhXLUoyZkFXX1dKc0NDdUtZQmVxdEp4bC1yQ2dJYVREUdIBX0FVX3lxTE1LRTJJU2E3M01CajV6d1RtZTlGc2hodU9yNUJYY1hybjBxaVI5dE9DVE9sTUJGUUlaaElRN19lZUpjWF9ObTNjZXJfS3R0SHB1dnZ4aTBtb0dqN2IxMTAw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "李대통령, 이정현 공소청 차장 검찰총장 지명",
-     "source": "매일신문",
-     "published_at": "2026-12-30T16:48:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80QUtXblY0UlFPcDZnWWJMWFNCTU4yRkJiNzlubE04U2tteG92YkVMM0swaXVnOTlvN1ZlYk84c2NJNXNpNm8wdEg2RTZwdHB3RHdOcDg2a3BDMkR6b2Z3TF9R?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T16:30:00+09:00"
   },
   {
-   "rank": 3,
-   "keyword": "손태승",
+   "rank": 4,
+   "keyword": "ces",
    "prev_rank": 1,
-   "rank_change": "▼2",
+   "rank_change": "▼3",
    "traffic": "1000+",
-   "heat_score": 74,
-   "news_count": 4,
+   "heat_score": 91,
+   "news_count": 100,
+   "news_new_1h": 4,
+   "news_provider": "Google News",
+   "summary": "\"삼성전자, CES 2027 앞두고 2027년형 오디세이 게이밍 모니터 6종 공개\" — 서울신문 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "ces 2027 일정",
+    "ces 2027",
+    "ces 뜻",
+    "ces 2026",
+    "2027 ces 일정",
+    "삼성 ces",
+    "현대차 ces",
+    "2027 ces"
+   ],
+   "related_topics": [
+    {
+     "label": "공개",
+     "from": "news"
+    },
+    {
+     "label": "2027서",
+     "from": "news"
+    },
+    {
+     "label": "삼성전자",
+     "from": "news"
+    },
+    {
+     "label": "AI",
+     "from": "news"
+    },
+    {
+     "label": "ces 2027",
+     "from": "suggest"
+    },
+    {
+     "label": "ces 2027 일정",
+     "from": "suggest"
+    },
+    {
+     "label": "ces 뜻",
+     "from": "suggest"
+    },
+    {
+     "label": "ces 일정",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "삼성전자, CES 2027 앞두고 2027년형 오디세이 게이밍 모니터 6종 공개",
+     "source": "서울신문",
+     "published_at": "2026-12-30T17:43:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZcFIxSXN5bXE5TGRGS3pwSWNXdktDQTZwXzFsdWprZDBmbHl3UlNyQXV2YzVwSF9aMkE2V2hsTmNOSVRIMXdiVWtfQ3FYQXNNTjBrbXBkU3lxYVhsS2JLakozSjBXMmwxdTJJbFkwMnMxOWxpSm1WeDVqQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "CES 2027에 나오는 국산 로봇 손, 손바닥 압력까지 감지",
+     "source": "AI 매터스",
+     "published_at": "2026-12-30T17:31:30+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9NVXNzQzMta1dUTFFDWEFJblpGRTR6ZnctV2cxNXVzanNkbkF3YlNOYzdxVjExb1V5ZTJocXBLdWN0N2o2TnlXS2FZbHhKUFFfRmRhZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "CES 앞두고 '엔비디아 천하'에 균열… 대안으로 구글 TPU 급부상",
+     "source": "한국일보",
+     "published_at": "2026-12-30T17:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83R3ZTRG9MenRRendEM25IMDNteTZ4dmp1OF91SW1LYUdrQmxvWTl4SmVORVpRdEVScXc3VEEyXzd6eWVNekQ5clhYUWxxNUxfdGdnVFdlREsxNlhOcU84N1V0LVo1cWxrZGFfSWpR0gFzQVVfeXFMTlBOcGpWa0tSb29PTmdEY291VHc1eVJwOUZDVnE0TS1hRFRhbk02a2l0bUZCanQ1MmpVa3hmNkx1M24wRDAyeHdKaVhwOWhTdW5zZUVtOVBhQmNiVi1yUlg2elRWazFaWEltclFveUNhWkpvdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "삼성전자, CES서 AI 혁신 총력전…로봇부터 HVAC·초개인화 TV까지",
+     "source": "아시아투데이",
+     "published_at": "2026-12-30T17:01:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xelZMT3Z0WVE0akdZQXpwaGNJZ19xeHRWR3ZuUThpX1dWRjhTQ2t4NW5vbjlGT01qUW1Sb0VxM0FCNzBrZjk1b2V1UEhKNDdUQmpCSk9ZLTNVMGctUFRIWHhWM2hfNzh0ZkN3TzRn?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "펄사 게이밍 기어, CES 2027 참가 발표",
+     "source": "아이러브PC방",
+     "published_at": "2026-12-30T16:53:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53SUVPeGRuWTBOTWdFN3FJRUQ1ZnNvRGg4TDNhckRJZVJROU5RbGU1STZ4MmRuV3ppckM0dkk4NmxKVWh1YURxd2FwSlAwM2NHRG1mR0hTYUx6eXM5aXhCRTRWa3Nrd2V0U1Nnc3dXUQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T16:30:00+09:00"
+  },
+  {
+   "rank": 5,
+   "keyword": "정은경",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 71,
+   "news_count": 53,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"정은경 장관, 아동양육시설 방문…\"필요한 지원 지속할 것\"\" — 간호사신문 등 53건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "장관",
+     "from": "news"
+    },
+    {
+     "label": "복지부",
+     "from": "news"
+    },
+    {
+     "label": "지역",
+     "from": "news"
+    },
+    {
+     "label": "돌봄",
+     "from": "news"
+    },
+    {
+     "label": "정은경 장관",
+     "from": "suggest"
+    },
+    {
+     "label": "정은경 백신 접종 여부",
+     "from": "suggest"
+    },
+    {
+     "label": "정은경 남편",
+     "from": "suggest"
+    },
+    {
+     "label": "정은경 국민연금",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "정은경 장관, 아동양육시설 방문…\"필요한 지원 지속할 것\"",
+     "source": "간호사신문",
+     "published_at": "2026-12-30T16:19:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RaHRsaXRpY1lHc2FQYkRJajJpcFJOeU1fQkdPbDFhak5BWkhWMy1ZeFN6akpCN0lfdk1TNFktSktsaXpZMmpfTWZlTjZGVkx2TGVjX1FsV2M0QW03THFwekpJWDFxTFJiWG5GbmRB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“저마다 꿈을 키워가도록” 정은경 장관, 연말 맞아 아이들과 따뜻한 한 끼",
+     "source": "메가충청뉴스",
+     "published_at": "2026-12-30T16:05:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfclhXbVk1TkI2ZXgxUlI2WUY5WjU5R2x5azRIWkFmd0lFVExCUW5VcWtDVkR6dUNFY1lacFI1U2tLX0xMbV9MT3AtdXUxeDZJUlkxNzJhMlphUE5VUWhqWllBWFRvMFUzMXY0NQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "정은경 장관, 연말 은평천사원 찾아 아이들과 점심… \"저마다 꿈 키워가도록\"",
+     "source": "베이비뉴스",
+     "published_at": "2026-12-30T16:01:49+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MZkJJOWNIOFJsUVktVVR2YXFaUGNzT2N2WGppMWgyanBuR3MxRUVqRkIwQUZMLUVXNFJoV1ZlOUg2aDhzNFhHdDhjcXBpdjVOdW83cEhDUWRPNWhIc0VlYmkxT1FaWDRGTEhFaQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "정은경 복지장관, 연말 맞아 아동양육시설 방문",
+     "source": "뉴스1",
+     "published_at": "2026-12-30T15:46:47+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kbVpwd190bGxob29HYXZadnpfaF9uVWI1Wm5iNVVReHRPNEpLLXJUbUtvTW0wWlo4NzBhREt2TXFGOEpTQ2VIcV9jU3MtRnBrcFd6Tw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "정은경 장관 “저마다 꿈 키워가길”⋯아이들과 점심",
+     "source": "이투데이",
+     "published_at": "2026-12-30T15:12:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1cDhEVWZFTDZETXpRWWVmS2tFWDZ3eUVYSXBSSEpyTTkxN2N3aHM5Y05ua3ZUWUZiMmNaUE1OT2VkZmVDcWE0WXplNmF5Znp6MzEtag?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T16:30:00+09:00"
+  },
+  {
+   "rank": 6,
+   "keyword": "손태승",
+   "prev_rank": 3,
+   "rank_change": "▼3",
+   "traffic": "1000+",
+   "heat_score": 67,
+   "news_count": 5,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"'친인척 부당대출' 손태승 전 우리금융 회장 징역 10년 구형\" — 더팩트 등 4건이 함께 보도됐어요.",
+   "summary": "\"손태승 징역 10년 구형…1심 선고는 내년 3월\" — 재경일보 등 5건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -242,15 +515,15 @@
      "from": "news"
     },
     {
-     "label": "우리금융",
-     "from": "news"
-    },
-    {
      "label": "10년",
      "from": "news"
     },
     {
-     "label": "회장",
+     "label": "징역",
+     "from": "news"
+    },
+    {
+     "label": "구형",
      "from": "news"
     },
     {
@@ -271,6 +544,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "손태승 징역 10년 구형…1심 선고는 내년 3월",
+     "source": "재경일보",
+     "published_at": "2026-12-30T17:34:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SUTN4ZUcycl9zNzdfWUl0WS1weVVacHRDMEsyTFZXeWcxb2IxX3MxRTFzbGhoc1o0aFZ5ZFp6LVNGNVQ4dzhYblE4Yw?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "'친인척 부당대출' 손태승 전 우리금융 회장 징역 10년 구형",
      "source": "더팩트",
@@ -303,16 +583,16 @@
    "pub_at": "2026-12-30T16:20:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 7,
    "keyword": "김의겸",
-   "prev_rank": 2,
-   "rank_change": "▼2",
+   "prev_rank": 4,
+   "rank_change": "▼3",
    "traffic": "1000+",
-   "heat_score": 90,
+   "heat_score": 81,
    "news_count": 91,
    "news_new_1h": 9,
    "news_provider": "Google News",
-   "summary": "\"“曺 탄핵인용 자신없다” 김의겸, 결국 탄핵소추단 자진 사임\" — 경북매일 등 91건이 함께 보도됐어요.",
+   "summary": "\"탄핵 인용 \"자신 없다\" 김의겸, 소추단 사임... 민주당 내부 단속\" — 법률방송뉴스 등 91건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -350,10 +630,24 @@
    ],
    "articles": [
     {
+     "title": "탄핵 인용 \"자신 없다\" 김의겸, 소추단 사임... 민주당 내부 단속",
+     "source": "법률방송뉴스",
+     "published_at": "2026-12-30T17:47:46+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41SWxIdmdVUjNQOXNUSFZtZDRodXF2S3Bqc1dqUjhLM1Z1TFNCU2EyR1R4Z1Zwb090U3A3UzEwSWhXYnJ4UXhEVkZNSFZiaXNZQThVTnRaU0pEYjk1N0RVM25PZlI?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "“曺 탄핵인용 자신없다” 김의겸, 결국 탄핵소추단 자진 사임",
      "source": "경북매일",
      "published_at": "2026-12-30T17:33:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85dHRCeVNSc1pKQXEyazdlUDZaLWJILTJNbXM1VEhPbWZFWFVHUUktSUxHbWRGX0lhdV9ONmtsTkhDUTRfVDZBby1sRk1oZF83TUt6Sm9OOW5ZQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김의겸, '曺탄핵 자신 없다' 발언 논란에 소추위원직 사퇴",
+     "source": "전자신문",
+     "published_at": "2026-12-30T17:27:37+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5zNmR4aW9LdGE1NFFvQm5TZm5PVUZQaW93aFVqWVU0Q3BXMlAzXzBpUVdyY2tqT05FSnFkcFVOby1KTEVadElzYngtZXlfUQ?oc=5",
      "provider": "google_news"
     },
     {
@@ -369,35 +663,21 @@
      "published_at": "2026-12-30T17:18:05+09:00",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORU1NRlRqbHhic1NIN3Z3a0IxaExGeEpaSmtBdG9QaXRiWlZUblBva0FnMHgxREtpcFE5MDVJMXhSWW1oSGpmODVyM0gwVmNfUEhPTjFfcl83Qm8zXzdSSWVseFlSeTdiUzBBampGcHNHb3pnR3p6ak5MY29UaGJ3Tg?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "김의겸, 대법원장 탄핵소추단 사임",
-     "source": "시사포커스",
-     "published_at": "2026-12-30T17:14:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTRk5LV1FsWmxJM2NKbFhQN0NzQmZsTmR4bHhheERVTndsbHFBdkc0NEotQTRDNGNINElmMTlVZXk0d3NCZE93M1FyVTR4Rmdnd3JUWU9PaVQ4ejk5cEszaTVBYnZQdkFRem9CQzNFYw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "김의겸, 탄핵소추단 사임…“자신 없다” 발언에 사과",
-     "source": "서울신문",
-     "published_at": "2026-12-30T17:13:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ReG82QUh2Z0JoMTNTWjAybENkNkZiVUJLZ3ZZWXdjeUc2N3h6cGlsN3d1WWZVb1RwQ3BleGVQUW5aX1g5NlFCT3B5UUZUX0ZVeDEtTXRscTNrN3hKR2N5ZjJCaXE1NzNKem1mWWpGNXU?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T16:00:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 8,
    "keyword": "배우",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "prev_rank": 5,
+   "rank_change": "▼3",
    "traffic": "200+",
-   "heat_score": 79,
+   "heat_score": 70,
    "news_count": 100,
    "news_new_1h": 11,
    "news_provider": "Google News",
-   "summary": "\"배우 이서진, '스피킹맥스' 모델 재계약…\"역사를 함께해 온 모델\"\" — 머니투데이 등 100건이 함께 보도됐어요.",
+   "summary": "\"하정우 결혼식서 이승기 뛰게 만든 배우, 윤미라였다 “아저씨 돼”(윤미라)\" — 뉴스엔 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "배우 김혜숙 별세",
     "배우김성환별세",
@@ -434,15 +714,22 @@
      "from": "suggest"
     },
     {
-     "label": "배우 김재원",
+     "label": "배우 이세희",
      "from": "suggest"
     },
     {
-     "label": "배우 이세희",
+     "label": "배우 박진영",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "하정우 결혼식서 이승기 뛰게 만든 배우, 윤미라였다 “아저씨 돼”(윤미라)",
+     "source": "뉴스엔",
+     "published_at": "2026-12-30T17:44:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MSXR6LWJfOURNNWx1dmo0bERTakZBUjBEenFLRDFmRkZ5RjVGcUtEeWVVVlpGYlQ2RnMzcWR1dFprNUktZy1LTUZMYlJQSkJtQW8yRUxsQzQxUmZ5WHlMSm9VUFFHSDZZ?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "배우 이서진, '스피킹맥스' 모델 재계약…\"역사를 함께해 온 모델\"",
      "source": "머니투데이",
@@ -458,36 +745,29 @@
      "provider": "google_news"
     },
     {
+     "title": "정웅인 첫째 딸 세윤, 배우상에서 아이돌상으로..\"입시 끝 머리 밝게\" [핫피플]",
+     "source": "Chosunbiz",
+     "published_at": "2026-12-30T17:29:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTm40YUpVZ2Fqd1YtMU1HWGs2OUljZmRTQVFrNjI0OGpKMDNGQWZjNE1NTnhnWi1rMEx3ejMzaU9RT05fZEFJYWdlamNxbE5CNU5KVlhPUkt2M2FxVENmaHVMblF0dk5mTXZYeE5tRTBUTVRSV2NXYThrYjhPNFcxakloU0U0ZHNZRzBOd2F6aFl0MjDSAacBQVVfeXFMTjc5cjc5WHFKeEYzTS01a0tCZDl2MWFIMXZvbzd0RWlTVzJlUlF6ajdNNTdWNlpQTVBRM2hCdmtrUTRqLXZvZkZEZXVxUXQ1MjhzSF8yYVBpTFRyclFESXJ0MDM5UmJEMUYweTYtRmZCVm9OMzBYN0piR2J2VEdfbG45NTAxbXFBbk4wOFhUVTBrNEJpZHBnMjdyU0NzR2Rhel9xZ25tcTA?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "류진 '배우로서 왔어요'",
      "source": "데일리안",
      "published_at": "2026-12-30T17:19:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV2NVNHdGUWxEeGluUnVOMVljYzBtY1c2MTVjUllON29pWHd6SVp5SjA2dHM1Y1dwWDhzV0hUOGRWdGRNYTBXQkNLdmZWMVJBelFncnpoaVlVWDdoR1dZY2VoTnJCWGZROFV1Q0JTOGhnMzBZck1zU29MWDdlNzdlQlJCR2IzaHFFRGtoRy1nZU9vRnJES09YYmtsLWE2VG5ETVFYY3F0U2VyQkZmYk1Md1JMdFpIWVZxdXNlbWhWOHZTY3VhMHY1eFRJVWY?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'고딩형사' 이서환 \"유수빈과의 케미 각별해, 다시 한번 연기하고 싶은 배우\"",
-     "source": "파이낸셜포스트",
-     "published_at": "2026-12-30T17:14:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4MGlpVGY1aldGdXI1YmY3LXJYQ3k4eGQ4aHAtSGdPb01ybUIxUzNGdzI1c3pJSDBLUGZkTVF3QkEtMnp6ZHVPTnhXY0NOMUtLUXVjX3l0TEhUNVpHRWdCX3dILThSYXlqd2tMU0w0M2ZfRTVO?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "배우 공형진, 건강보험료 1015만원 체납 …소속사 \"분할 납부 중\"",
-     "source": "아시아경제",
-     "published_at": "2026-12-30T17:07:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53NC1vTnZ2d1ZBV1BwT0NtQ0FxSnhuV04yckN0SDVFM3UtaTJEOWh0TUluRklPcGtDUk9qOTJNMmNRa0ExMVY0THVuSk4wWDR5eml0T0FIbG5yazFRcldQTA?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T15:40:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 9,
    "keyword": "서경석",
-   "prev_rank": 5,
-   "rank_change": "▼1",
+   "prev_rank": 6,
+   "rank_change": "▼3",
    "traffic": "500+",
-   "heat_score": 68,
+   "heat_score": 59,
    "news_count": 12,
    "news_new_1h": 0,
    "news_provider": "Bing News",
@@ -520,19 +800,19 @@
      "from": "news"
     },
     {
-     "label": "서경석 한국사",
-     "from": "suggest"
-    },
-    {
      "label": "서경석 육사",
      "from": "suggest"
     },
     {
-     "label": "서경석 나이",
+     "label": "서경석 한국사",
      "from": "suggest"
     },
     {
      "label": "서경석 전기자전거",
+     "from": "suggest"
+    },
+    {
+     "label": "서경석 나이",
      "from": "suggest"
     }
    ],
@@ -576,16 +856,16 @@
    "pub_at": "2026-12-30T15:30:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 10,
    "keyword": "미래",
-   "prev_rank": 6,
-   "rank_change": "▼1",
+   "prev_rank": 7,
+   "rank_change": "▼3",
    "traffic": "100+",
-   "heat_score": 69,
-   "news_count": 100,
-   "news_new_1h": 9,
-   "news_provider": "Google News",
-   "summary": "\"국립경국대 곤충학 국내 1위…미래 농생명·바이오 연구 선도\" — 전자신문 등 100건이 함께 보도됐어요.",
+   "heat_score": 46,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"'학력 부풀리기 논란' 한준호, 연세대 미래캠퍼스 총학에 사과문 전달\" — 아시아경제 on MSN 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "미래에셋증권",
     "미래에셋생명",
@@ -606,11 +886,11 @@
      "from": "news"
     },
     {
-     "label": "AI",
+     "label": "학력",
      "from": "news"
     },
     {
-     "label": "학력",
+     "label": "사과문",
      "from": "news"
     },
     {
@@ -618,11 +898,11 @@
      "from": "suggest"
     },
     {
-     "label": "미래에셋",
+     "label": "미래엔",
      "from": "suggest"
     },
     {
-     "label": "미래엔",
+     "label": "미래에셋",
      "from": "suggest"
     },
     {
@@ -632,317 +912,42 @@
    ],
    "articles": [
     {
-     "title": "국립경국대 곤충학 국내 1위…미래 농생명·바이오 연구 선도",
-     "source": "전자신문",
-     "published_at": "2026-12-30T17:28:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5zSFQyWFFHMEtwb0I5RGw3OE5oaEd6ZWlCUF9fRTgxNkUtQWJWVWxJUFNhdnExVjBOU29fTzlpNW1qTGdRWFBLZDlkOFRNdw?oc=5",
-     "provider": "google_news"
+     "title": "'학력 부풀리기 논란' 한준호, 연세대 미래캠퍼스 총학에 사과문 전달",
+     "source": "아시아경제 on MSN",
+     "published_at": "2026-12-30T09:35:24+09:00",
+     "url": "https://www.msn.com/ko-kr/news/other/%ED%95%99%EB%A0%A5-%EB%B6%80%ED%92%80%EB%A6%AC%EA%B8%B0-%EB%85%BC%EB%9E%80-%ED%95%9C%EC%A4%80%ED%98%B8-%EC%97%B0%EC%84%B8%EB%8C%80-%EB%AF%B8%EB%9E%98%EC%BA%A0%ED%8D%BC%EC%8A%A4-%EC%B4%9D%ED%95%99%EC%97%90-%EC%82%AC%EA%B3%BC%EB%AC%B8-%EC%A0%84%EB%8B%AC/ar-AA2kACiH",
+     "provider": "bing_news"
     },
     {
-     "title": "강원대 원주·연세대 미래캠 학생총회 무산",
-     "source": "G1방송",
-     "published_at": "2026-12-30T17:27:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96T0huUmd4cUN6VXh0eS1EYzhDSXpHT0gxcWVjdGZ6UXRCcE42WXI4R2p5YWk3TE1sejVaSVNXVjFjeGYwZkxUV21MSGY1Z1ZTSEQyODBiLWhCMVZydmdvRkhkcFo?oc=5",
-     "provider": "google_news"
+     "title": "'학력 부풀리기 논란' 한준호, 연세대 미래캠퍼스 총학에 사과문",
+     "source": "대전일보 on MSN",
+     "published_at": "2026-12-30T08:11:00+09:00",
+     "url": "https://www.msn.com/ko-kr/news/other/%ED%95%99%EB%A0%A5-%EB%B6%80%ED%92%80%EB%A6%AC%EA%B8%B0-%EB%85%BC%EB%9E%80-%ED%95%9C%EC%A4%80%ED%98%B8-%EC%97%B0%EC%84%B8%EB%8C%80-%EB%AF%B8%EB%9E%98%EC%BA%A0%ED%8D%BC%EC%8A%A4-%EC%B4%9D%ED%95%99%EC%97%90-%EC%82%AC%EA%B3%BC%EB%AC%B8/ar-AA2kBb1V",
+     "provider": "bing_news"
     },
     {
-     "title": "인권위 “AI 데이터센터 확대 과정서 주민·미래세대 인권 보호해야”",
-     "source": "천지일보",
-     "published_at": "2026-12-30T17:24:57+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HS2RXSmhIanptaG1EXzhqelN5MTlkclRXS1JxZ0lKb3ZCUGM1ODRfRXdDZGdTX2hxZW5Ub3d3ZFVnSG00NXZyQnRaUHJBejdSeTdoMnRBQnlBTWprM1dRUnZpZUx3Y0o1akE?oc=5",
-     "provider": "google_news"
+     "title": "[신년인터뷰] 장기수 천안시장 \"미래 성장동력 확보·AI 대전환 주력\"",
+     "source": "연합뉴스",
+     "published_at": "2026-12-30T08:10:00+09:00",
+     "url": "https://www.yna.co.kr/view/AKR20261228040600063",
+     "provider": "bing_news"
     },
     {
-     "title": "사순문 장흥군수, 기본소득·미래산업으로 장흥 대도약 이끈다",
-     "source": "매일일보",
-     "published_at": "2026-12-30T17:07:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93S3BCSy0tVktaTzRmVW9ISUpabGlvQlFyalJJbktFbmtJQ2hDRkVqYmZ6dWZ1dnZDR3NCUU1rTFV5OE1TLURFeTJWb1ZNQXNYT2pienRaUkViazY2ZTh5Yk1aWXk?oc=5",
-     "provider": "google_news"
+     "title": "‘연세대 서울’ 학력 부풀린 한준호, 결국 모교 연세대 미래캠에 사과",
+     "source": "중앙일보",
+     "published_at": "2026-12-30T07:11:00+09:00",
+     "url": "https://www.joongang.co.kr/article/25492086",
+     "provider": "bing_news"
     },
     {
-     "title": "미래를 여는 학교, 도약하는 여수교육",
-     "source": "전남교육통",
-     "published_at": "2026-12-30T17:05:43+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XaVZUZ2xZSndlQXRYSXVmUlEyVkZjYkdPX0Vnb0pXaTVySi13ckJmWUxCU25sWDBwWUl0bV83OTFTa012Zzl2dVZnN1k1Y0xrSVhkaHNZRUp5YWYtSlUxSnhMNU9GdFE4?oc=5",
-     "provider": "google_news"
+     "title": "진옥동 신한금융지주 회장, 주주환원·글로벌·생산적 금융으로 미래 경쟁력 강화[2026 올해의 CEO]",
+     "source": "매거진한경",
+     "published_at": "2026-12-30T07:00:00+09:00",
+     "url": "https://magazine.hankyung.com/business/article/202612249251b",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-30T15:30:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "전재수",
-   "prev_rank": 7,
-   "rank_change": "▼1",
-   "traffic": "200+",
-   "heat_score": 64,
-   "news_count": 42,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"기념사하는 전재수 부산시장\" — 뉴스1 등 42건이 함께 보도됐어요.",
-   "related_naver": [
-    "전재순"
-   ],
-   "related_topics": [
-    {
-     "label": "북항",
-     "from": "news"
-    },
-    {
-     "label": "발표",
-     "from": "news"
-    },
-    {
-     "label": "부산시장",
-     "from": "news"
-    },
-    {
-     "label": "돔구장",
-     "from": "news"
-    },
-    {
-     "label": "전재수 부산시장",
-     "from": "suggest"
-    },
-    {
-     "label": "전재순",
-     "from": "suggest"
-    },
-    {
-     "label": "전재수 시장",
-     "from": "suggest"
-    },
-    {
-     "label": "전재수 통일교",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "기념사하는 전재수 부산시장",
-     "source": "뉴스1",
-     "published_at": "2026-12-30T15:42:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96RXdXY3hWVGttTy00S1h6dE5veE5SOXY3U2xXczB6MjdocHNBRGMzenhTS1hhQ3RjZms1Zm51bE9XOG5yLVFCcWFqVQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "부산시, 어린이 교통안전시설 개선에 90억 투입… 안전한 등하굣길 조성",
-     "source": "부산일보",
-     "published_at": "2026-12-30T15:19:20+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMTRIUTcybFdqM1lheWp3TFpBV1dTTTRzQnowcGZXZUtfaFpOR3dEdV9oeWNrc1BPd1pPQXdjVzZIUU9NMlFDOXNiakVSTWtQc1dMSDBJT3BGY1pWNVUyM3ZncThsaUF4ZkRVOTg2NEdoTk01bE5CY0lUbHJQR1ZybUNR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'해양수도 부산' 시민공감 시정베스트12 선정… \"부산 비전과 시민의 오늘 지켜\"",
-     "source": "가야일보",
-     "published_at": "2026-12-30T15:17:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wN3hGdE51VXBNb0lDMXJzTFVpTFFkWHpXZVl2bERhVkZhVDNiZE5pSjZSZ1UzWkV6RnB0Q0x1T3RiZGpYNDlYWTI0UFQweXdnNS1sTzhvNlJqMzNfMjNwNnNxa1ZXS1k1?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "부산시, 북항 돔구장 유치 총력…남부권 균형발전·시민 수익공유 제시",
-     "source": "www.thepowernews.co.kr",
-     "published_at": "2026-12-30T13:24:31+09:00",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9rcTJHbTFVRlg1Q1NCdFhPZE9QTDZxSE9jUVptQzEwbWltWWVmQWtMcVVxYXJCRVdib2xGNXdqbjBKT2V0X2d5NF9Bd1dZSnZieS1mM3RjMHVzVFV5UGNRaFVrUTFHZEhlTndVVXVUM0lvYWdZbmNrbEY0eUpmdw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "전재수, 부산 북항 돔구장 유치 마지막 승부수는 '국제경쟁력'",
-     "source": "프레시안",
-     "published_at": "2026-12-30T12:51:57+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qWk5pSjFEZXN6ZVdHa1lnWVd3RTlucm0tSV9mRnBfejB3aEQtWWVRV2VOS0ZFeFg2anItT1g3U2w2QkRreEJxdzJUVnpWYUNoX1p0aGpFMHZlZHBYZkVRcE5OcWQxZWtHbEtv?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T15:20:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "박나래",
-   "prev_rank": 8,
-   "rank_change": "▼1",
-   "traffic": "1000+",
-   "heat_score": 75,
-   "news_count": 88,
-   "news_new_1h": 4,
-   "news_provider": "Google News",
-   "summary": "\"\"술잔 안 던졌다\" 박나래 '갑질 의혹' 무혐의…'1인 기획사 논란'엔 기소유예\" — 이코노미스트 등 88건이 함께 보도됐어요.",
-   "related_naver": [
-    "박나래근황",
-    "박나래 복귀",
-    "박나래 주사이모",
-    "박나래 나무위키",
-    "박나래 성훈",
-    "박나래 사주",
-    "성훈 박나래",
-    "목포 박나래 맛집"
-   ],
-   "related_topics": [
-    {
-     "label": "갑질",
-     "from": "news"
-    },
-    {
-     "label": "매니저",
-     "from": "news"
-    },
-    {
-     "label": "무혐의",
-     "from": "news"
-    },
-    {
-     "label": "의혹",
-     "from": "news"
-    },
-    {
-     "label": "박나래 근황",
-     "from": "suggest"
-    },
-    {
-     "label": "박나래 무혐의",
-     "from": "suggest"
-    },
-    {
-     "label": "박나래 논란",
-     "from": "suggest"
-    },
-    {
-     "label": "박나래 주사 이모",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "\"술잔 안 던졌다\" 박나래 '갑질 의혹' 무혐의…'1인 기획사 논란'엔 기소유예",
-     "source": "이코노미스트",
-     "published_at": "2026-12-30T17:17:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Bc2VJMnBycURDOVYyR2JnS2ZpQUJ4d0d3ZGxoM1E1eDFvZmREY19PR2RBMGpqM2ZQV25WMEpHVm1acnd4Y0FMamZIM3FtV3BmMS0zZUxfZmRFVGQ1MWI1Y29R?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "박나래 특수폭행 혐의없음…미등록 기획사 운영은 기소유예",
-     "source": "재경일보",
-     "published_at": "2026-12-30T17:07:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1salh4ODhoWl9GaGZqR19XS180NzV5ZkRnVXpibDVaN1g2Vl94N0NXM0FvU3NqNWlOYzBQaDdBcW1VdmV1NHdxUzN4MA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "박나래 무혐의, 그런데 돌아갈 자리는 있나…‘나혼산’ 11명, 레드카펫에 섰다",
-     "source": "스포츠서울",
-     "published_at": "2026-12-30T17:03:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15cG9sWUh5UFVHbXhCcElkSEdIdl9RWTdmMHFIQWo5VnFPbkhFQ1BnRUVRZ3Q4anFQWW51Ui0zVmRFVmNXQlZOLTVSWm9ZYWJxZHVfZmN3a0g?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "박나래 매니저 갑질 의혹 무혐의 기획사 미등록 기소유예",
-     "source": "재경일보",
-     "published_at": "2026-12-30T16:51:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DU3JaWmk0WS1WbF9tajRac2tZVXVmbllVTDA1QnQ0aEtSaGdpWlBQNVdxQ3BCU2FaaU45R2dSb05HR2tIRmFBd1V2Yw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "박나래, 전 매니저 '갑질 폭로' 1년 만에 '혐의없음'…남은 법적 공방은?",
-     "source": "Chosunbiz",
-     "published_at": "2026-12-30T16:31:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUXc3UUtSV1NrbF9yV0hYYklaUVRESGJpMmxoZ0Uxb2U1ZHdtY1FTSHhDUHpSVzR6QndvODlILUN1emk2UDJGWHF2YVlwNnZ5UFZaclZ2RHcyYktudDQzbEViaVQtX052aE5qN0xXU1NLMmdvb2UxUEVLOXZPc1pabEM5T23SAZgBQVVfeXFMUEFwQWRlZDF0N0xBd3dhZnY3VFJHX1EzZG5XOEtiNHZfSndPY1JTTFRtd3VhZlNvTDVreGp1cTB6U2lTLVdWTGMwRUxYX3lIZU9TNURJMS1jWFZOVUFWanowQVA2eUxqclFtQ3h1MEJ1UWwxVUNobVY5VXd1WUNobzk2NzgtMGtWQWZMZXhGNFlyVXpxOFRiMUs?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T15:10:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "나주시",
-   "prev_rank": 9,
-   "rank_change": "▼1",
-   "traffic": "200+",
-   "heat_score": 64,
-   "news_count": 100,
-   "news_new_1h": 4,
-   "news_provider": "Google News",
-   "summary": "\"나주시, ‘2026년 제2회 나주시 청년통계’ 공표\" — 한국사회적경제신문 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "나주시청",
-    "나주시 인구수",
-    "나주식당",
-    "나주시날씨",
-    "나주시티",
-    "대인시장 나주식당",
-    "광주 나주식당",
-    "나주시장"
-   ],
-   "related_topics": [
-    {
-     "label": "영산포읍",
-     "from": "news"
-    },
-    {
-     "label": "45년",
-     "from": "news"
-    },
-    {
-     "label": "2026년",
-     "from": "news"
-    },
-    {
-     "label": "출범",
-     "from": "news"
-    },
-    {
-     "label": "나주시청",
-     "from": "suggest"
-    },
-    {
-     "label": "나주시 날씨",
-     "from": "suggest"
-    },
-    {
-     "label": "나주시 인사",
-     "from": "suggest"
-    },
-    {
-     "label": "나주시 인사 발령",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "나주시, ‘2026년 제2회 나주시 청년통계’ 공표",
-     "source": "한국사회적경제신문",
-     "published_at": "2026-12-30T17:30:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wcERiUWs2blNpeE1EVHNqbzdsZ2hrNEJ6azFhb1FUM1lqN0dNa045TC1MSEVZRl9NMktTb2pCM0tya2JXVV9sVDBfcWlWSTY4aGVFZERkYzkxWHMtVHlZ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "나주 영천사 목조지장보살좌상, 국가지정문화유산 보물 지정",
-     "source": "서울파이낸스",
-     "published_at": "2026-12-30T17:22:12+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Lb2t1MGkxRTBZQlQ5MEcycWJlMGpvcEYyVWVMQU1MVmtZQm0xeFRqLVpJMEFId0R6eDh6SFd3OHAzMWJGeUwwUnNTV0theS1yQUZsbTkwcHYwWWYtWXVlb0FFaTZPUTF4eVE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "나주시, 45년 만에 영산포읍 역사 되찾는다…새해 공식 출범",
-     "source": "매일일보",
-     "published_at": "2026-12-30T17:17:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NWm5WTkQxZThodTRxY1NCMGd0ZllucjAwT0VIUTFpXzhGNUtVZ0NMOEZBTFR5NE9mV2paMk5UTXpEM0VlMFg2czR3eUZkLTNxZ043MlVqdkMtZWVNZEQ0NFpndkY?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "나주시, “금성산서, 2027년 새해맞이 행사” 개최",
-     "source": "무등뉴스",
-     "published_at": "2026-12-30T16:50:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTT0h0MkROMTdwRWxLSndKalc2a1NUS3F4OHI4Ny1vWjVSMkZpNFg4MW1qNkF3d05YbGJjU2FQakJFSC1Md3lXRkRNcDIzQVRlNEdlS1ZwamVjMzhwb0FrM1pRdlVDQlU?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "나주 영산포읍 45년 만에 부활…내년 1월 1일 출범",
-     "source": "뉴스1",
-     "published_at": "2026-12-30T16:33:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xTTQtQ09DVUlPazR2UjJObGwwSHI1bU9OV1FyQWp6WWpPb3RNM0cxR1FCOE9iMHo3NnBOdm96dFNjN1cwWG4xbVVscnlHNUtGU2RnbDNTbmFVWkJFdlY4?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T14:50:00+09:00"
   }
  ],
  "daily": [
@@ -990,20 +995,12 @@
    "total_heat": 651.0,
    "news_count": 100,
    "traffic": "200+",
-   "summary": "\"나주시, ‘2026년 제2회 나주시 청년통계’ 공표\" — 한국사회적경제신문 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "나주시청",
-    "나주시 인구수",
-    "나주식당"
-   ],
-   "related_topics": [
-    "영산포읍",
-    "45년",
-    "2026년"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2026-12-30T15:55:31+09:00",
    "last_seen": "2026-12-30T17:40:24+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
    "rank": 4,
