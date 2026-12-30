@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-30",
- "updated_at": "2026-12-30T13:55:22+09:00",
- "updated_at_unix": 1798606522,
+ "updated_at": "2026-12-30T14:10:24+09:00",
+ "updated_at_unix": 1798607424,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,31 +22,118 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 10,
-   "total": 489,
+   "ok": 9,
+   "total": 464,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": null
+   "ok": 1,
+   "total": 11,
+   "http": 200
   },
   "news_provider_last": "google_news",
-  "news_provider": "Google News",
-  "fetched_at": "2026-12-30T13:55:22+09:00"
+  "news_provider": "Bing News · Google News",
+  "fetched_at": "2026-12-30T14:10:24+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "쿠퍼 플래그",
+   "keyword": "세종특별자치시장",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "100+",
-   "heat_score": 78,
-   "news_count": 35,
+   "traffic": "200+",
+   "heat_score": 80,
+   "news_count": 31,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"댈러스, 마이애미에 115-99 승리…플래그 39점 11리바운드 10어시스트\" — 재경일보 등 35건이 함께 보도됐어요.",
+   "summary": "\"조상호 세종시장 “KTX 세종 연결선, CTX와 동시 개통이 가장 바람직”\" — 경충일보 등 31건이 함께 보도됐어요.",
+   "related_naver": [
+    "세종특별자치시장배"
+   ],
+   "related_topics": [
+    {
+     "label": "세종시장",
+     "from": "news"
+    },
+    {
+     "label": "조상호",
+     "from": "news"
+    },
+    {
+     "label": "자족경제",
+     "from": "news"
+    },
+    {
+     "label": "행정수도",
+     "from": "news"
+    },
+    {
+     "label": "세종특별자치시장애인생산품판매시설",
+     "from": "suggest"
+    },
+    {
+     "label": "세종특별자치시장애인체육회",
+     "from": "suggest"
+    },
+    {
+     "label": "세종특별자치시장 선거",
+     "from": "suggest"
+    },
+    {
+     "label": "세종특별자치시장 후보",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "조상호 세종시장 “KTX 세종 연결선, CTX와 동시 개통이 가장 바람직”",
+     "source": "경충일보",
+     "published_at": "2026-12-30T13:23:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDNmJVZ3hPWjU1bGlSRXFHaVhVSnJUQWkyTUJycnotUWZvNGFOZXNUb2RpT1Q5Zm02c1FYQklzeHY3NUVvUDFiWFM3SllnRjNMRlZDNDdaWHM?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "불가능할 듯… 세종 이전 기관 ‘아파트 특공’ 부활·확대",
+     "source": "세종의소리",
+     "published_at": "2026-12-30T12:34:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56MTZlMnlDRFIxQUtmck9aNlI0YV9aN2N0RDhBS2pVdHlDQWs0cktYZEwwUC1ScVB3NVlrUW9OTEdoMUc5V0dIeXhjMTBfcHNYU3VyQ0FlNE1KaFFqZTdJVXFwVUxodlE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이재민 세종지역학센터장, 지역 정체성 확립 공로로 세종시장 표창",
+     "source": "비욘드포스트",
+     "published_at": "2026-12-30T12:31:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1EcmpPY21HdWZXb0JWRHdfYjZDWDNXSk4zNExGN1JUYjQzaVlvM2FvcVRVZG1HQXJ4anFPbUI2aklwVjRqUFhFVUIydlpQZVdmQndXT1FEZmZjREpzY3Y1LWJkLUtXTEJWcWQ5VDVlSHpIQTRyVU92N1dLd2I?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[질의응답] 조상호 세종시장, 17조 투자·71개 기관 이전…‘행정수도 대전환’",
+     "source": "공뉴스",
+     "published_at": "2026-12-30T12:10:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kczlVMU5rV19nZ3paY3hKUDhZcXk2UkNZVXNXU29vX2Vjd2xfMFczTkJuY0VXTzI5SnpoNDBKOW9fSVN1UndjQXVla1cwRnZMNlkwMGExcGx3R2pkbjdtY1pEZ2NEb2UyektmWg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "세종특별자치시, 금남·부강면 시작으로 연기면까지 3개 면 상수도 관세척 완료",
+     "source": "뉴스미터",
+     "published_at": "2026-12-30T11:25:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5NmhDSWNReEVKeUNHamRGRG5zS1gtSXQ3UWhNVi1lQmxabnhkNU43Zzd3dUZFd2lwMGJKX0FrY2RiYi01akJoaHlzOEJLdjla?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T13:00:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "쿠퍼 플래그",
+   "prev_rank": 1,
+   "rank_change": "▼1",
+   "traffic": "200+",
+   "heat_score": 71,
+   "news_count": 11,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"댈러스, 마이애미 115-99 완파…쿠퍼 플래그 트리플더블\" — 재경일보 등 11건이 함께 보도됐어요.",
    "related_naver": [
     "쿠퍼 플래그 농구화",
     "쿠퍼 플래그 연봉",
@@ -59,7 +146,11 @@
    ],
    "related_topics": [
     {
-     "label": "댈러스",
+     "label": "15어시스트",
+     "from": "news"
+    },
+    {
+     "label": "최연소",
      "from": "news"
     },
     {
@@ -67,16 +158,8 @@
      "from": "news"
     },
     {
-     "label": "15어시스트",
+     "label": "댈러스",
      "from": "news"
-    },
-    {
-     "label": "4연승",
-     "from": "news"
-    },
-    {
-     "label": "쿠퍼 플래그 통계",
-     "from": "suggest"
     },
     {
      "label": "쿠퍼 플래그 키",
@@ -87,60 +170,64 @@
      "from": "suggest"
     },
     {
+     "label": "쿠퍼 플래그 통계",
+     "from": "suggest"
+    },
+    {
      "label": "쿠퍼 플래그 농구화",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "댈러스, 마이애미에 115-99 승리…플래그 39점 11리바운드 10어시스트",
-     "source": "재경일보",
-     "published_at": "2026-12-30T13:10:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1USC0wemhfLXQ1ZTBSOVVOYU5CYng0S3VnTl8tSENNcDBwTldfVElHRDRyd29TREdwSUEyR3pDOWowdG1Od01HMUp5WQ?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "댈러스, 마이애미 115-99 완파…쿠퍼 플래그 트리플더블",
      "source": "재경일보",
-     "published_at": "2026-12-30T12:49:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KTUlvVXlYM0xPQ0pRWmxwTU1ORjFPUzM1TnRqUDNjTUdnQ1d2dXo4WnBEUXhMX0R4UzNPVXNJNEJFWEJjekJjR1BwZw?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-29T23:49:00+09:00",
+     "url": "https://news.jkn.co.kr/post/1211284",
+     "provider": "bing_news"
     },
     {
      "title": "브랜든 밀러와 쿠퍼 플래그, 이주의 선수 선정",
      "source": "바스켓코리아",
-     "published_at": "2026-12-30T09:35:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBXNzFKaHhLUWJtanFNWGZjSUU4NG5vUUZtbmZhVm15aXc4ZVkxRzNoX0xhZnRJX0pJNk1RcTEyOXdRN29tTmZ5bnBqUkY4SnFBekRhanBnU1ZaTlN2N2pfZFgtckpsMkhnTlBiMjk4YWk4NzJCenpn?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-29T20:35:00+09:00",
+     "url": "https://basketkorea.com/news/newsview.php?ncode=1065573357220103",
+     "provider": "bing_news"
     },
     {
      "title": "이제 막 약관, 플래그의 놀라운 12월…NBA 기록 제조기로",
      "source": "아시아투데이",
-     "published_at": "2026-12-29T17:24:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96cTdETkZuNXBSajU4OThYNkc3QmdPYmJ5enNEREV4SENhYUlSemtnWkhSNnNMSWZrc2RKXzVrV1pQVUYwczIxLWxlX0FQRUQtUTJLanVpWWUteGlzTDNKeWJNcWotZzZ0Q25tUVN3?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-29T18:24:00+09:00",
+     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011568",
+     "provider": "bing_news"
     },
     {
-     "title": "[분석] 마이클 조던과 쿠퍼 플래그, NBA에서 두 신인만 해낸 일 | 스탠딩아웃 STANDING OUT",
-     "source": "Daum",
-     "published_at": "2026-12-28T20:14:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9PUjN5N3h2Z1VSSlBYQ0FTUlZDQzFrQ0ljX05FbjE1cjJtMWdSU3BpWHhtRHlsaUNaQ3NRUWR2UVY0cnQ4ZGc?oc=5",
-     "provider": "google_news"
+     "title": "‘20세 5일’ 쿠퍼 플래그, 최연소 40득점-15어시스트 대기록 작성",
+     "source": "ROOKIE",
+     "published_at": "2026-12-28T22:46:00+09:00",
+     "url": "http://www.rookie.co.kr/news/articleView.html?idxno=133378",
+     "provider": "bing_news"
+    },
+    {
+     "title": "쿠퍼 플래그, 41점·15어시스트 폭발…NBA 역대 최연소 ‘40-15’",
+     "source": "이투데이",
+     "published_at": "2026-12-28T11:03:00+09:00",
+     "url": "https://www.etoday.co.kr/news/view/2665709",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-30T12:50:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "신영증권",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 78,
-   "news_count": 16,
+   "heat_score": 76,
+   "news_count": 18,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"코스피 9천선 급등락 속 증권사 애널리스트들, 전망 오류를 돌아보다\" — 스페셜타임스 등 16건이 함께 보도됐어요.",
+   "summary": "\"코스피 9천선 급등락 속 증권사 애널리스트들, 전망 오류를 돌아보다\" — 스페셜타임스 등 18건이 함께 보도됐어요.",
    "related_naver": [
     "신영증권 연봉",
     "신영증권 주가",
@@ -181,7 +268,7 @@
      "from": "suggest"
     },
     {
-     "label": "신영증권 홈페이지",
+     "label": "신영증권 초봉",
      "from": "suggest"
     }
    ],
@@ -225,12 +312,12 @@
    "pub_at": "2026-12-30T12:40:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "양자 컴퓨터",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 80,
+   "heat_score": 77,
    "news_count": 78,
    "news_new_1h": 1,
    "news_provider": "Google News",
@@ -319,12 +406,12 @@
    "pub_at": "2026-12-30T12:40:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "해병대",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 4,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 79,
+   "heat_score": 76,
    "news_count": 99,
    "news_new_1h": 3,
    "news_provider": "Google News",
@@ -413,16 +500,16 @@
    "pub_at": "2026-12-30T12:40:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "박병은",
-   "prev_rank": 2,
-   "rank_change": "▼3",
+   "prev_rank": 5,
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 79,
-   "news_count": 71,
-   "news_new_1h": 3,
+   "heat_score": 76,
+   "news_count": 72,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"배우 박병은 내년 3월 결혼…비연예인 연인과 화촉\" — 재경일보 등 71건이 함께 보도됐어요.",
+   "summary": "\"배우 박병은 내년 3월 결혼…비연예인 연인과 화촉\" — 재경일보 등 72건이 함께 보도됐어요.",
    "related_naver": [
     "배우 박병은",
     "박병은 나무위키",
@@ -505,16 +592,16 @@
    "pub_at": "2026-12-30T12:30:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "이수정",
-   "prev_rank": 3,
-   "rank_change": "▼3",
+   "prev_rank": 6,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 66,
+   "heat_score": 63,
    "news_count": 34,
    "news_new_1h": 4,
    "news_provider": "Google News",
-   "summary": "\"‘이재명 아들 군면제’ 허위글 올린 이수정, 하루아침에 ‘이렇게’ 됐다...다…\" — 위키트리 등 34건이 함께 보도됐어요.",
+   "summary": "\"이수정 교수 해임…'李 아들 군면제 허위글' 대법 확정 전 징계\" — 아주경제 등 34건이 함께 보도됐어요.",
    "related_naver": [
     "이수정 교수",
     "이수정 쇼호스트",
@@ -561,6 +648,13 @@
    ],
    "articles": [
     {
+     "title": "이수정 교수 해임…'李 아들 군면제 허위글' 대법 확정 전 징계",
+     "source": "아주경제",
+     "published_at": "2026-12-30T14:02:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95bkduLXdiZ05zNFNKNDJpUkR0Yi1FNUlLOS1pOUp0d2FUcXE1QWVGLUlMRkdpYVBBdU10N0pjcVZkTWc4WW1ibDdJcmRiTXZ0OVlzYjRiZFJDUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "‘이재명 아들 군면제’ 허위글 올린 이수정, 하루아침에 ‘이렇게’ 됐다...다소 충격",
      "source": "위키트리",
      "published_at": "2026-12-30T13:45:00+09:00",
@@ -587,24 +681,17 @@
      "published_at": "2026-12-30T13:00:59+09:00",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DZmRPaDYzVFZqY3E5NUQ2Nk1uRGR4alEzNXFtQ2t5bFZVQy0wWmlXMTFxY2thUklBM0xVWld4a1hGSEVCSU1oMVRPUEtBS0YyajNyWklxT1VpSHFoanVtRjNDTWQxcWY5U05GeUpn?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "이수정, 경기대서 해임…李대통령 아들 관련 허위글 올렸다가",
-     "source": "한국경제",
-     "published_at": "2026-12-30T12:47:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vU1ZqNlpheEVjanVlQzNmTTgxTmJpdGktTkkyLW9naUFPT3BocE5INHBET2xSZUdGYlpWVDMwSHVYTDNpYUdEQ0tRRy1wTFFOVjVBZk4tSVpLdw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T12:30:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "한국장학재단",
-   "prev_rank": 4,
-   "rank_change": "▼3",
+   "prev_rank": 7,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 62,
+   "heat_score": 59,
    "news_count": 29,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -637,11 +724,11 @@
      "from": "news"
     },
     {
-     "label": "한국장학재단 홈페이지",
+     "label": "한국장학재단 채무자신고",
      "from": "suggest"
     },
     {
-     "label": "한국장학재단 채무자신고",
+     "label": "한국장학재단 홈페이지",
      "from": "suggest"
     },
     {
@@ -693,16 +780,16 @@
    "pub_at": "2026-12-30T12:30:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "퇴직",
-   "prev_rank": 5,
-   "rank_change": "▼3",
+   "prev_rank": 8,
+   "rank_change": "▼1",
    "traffic": "2000+",
-   "heat_score": 79,
-   "news_count": 99,
-   "news_new_1h": 7,
+   "heat_score": 76,
+   "news_count": 100,
+   "news_new_1h": 4,
    "news_provider": "Google News",
-   "summary": "\"충북도교육청, 2026년 하반기 퇴직공무원 및 모범‧우수공무원 등 포상\" — 청주일보 등 99건이 함께 보도됐어요.",
+   "summary": "\"충북교육청 퇴직 공무원 등 70명 훈포장 전수\" — 뉴시스 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "퇴직금계산기",
     "퇴직금 지급기준",
@@ -739,15 +826,22 @@
      "from": "suggest"
     },
     {
-     "label": "퇴직금 지급 기준",
+     "label": "퇴직연금 dc형",
      "from": "suggest"
     },
     {
-     "label": "퇴직연금 dc형",
+     "label": "퇴직금 지급 기준",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "충북교육청 퇴직 공무원 등 70명 훈포장 전수",
+     "source": "뉴시스",
+     "published_at": "2026-12-30T13:50:27+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vS2xqUnRKT2RRMlFpQ2VmVEQ4Qml0N0JtSXN5aHV0UHZCd2tYZmxwSE9lLW1FWks2bkZZZGgtaTBxZEFmQlFIei1meEg0MTZYNGpQZy1aLVZOYjJZZEE1U9IBeEFVX3lxTFBlMjdGLVdENzF4TmNhVF9Va2NJOFBtektKX1JJSkQtMjhCNVpMbS1LaGFXYWM1Y2xXdmhWMTY1SUc5dXAwMGlOR1NmQndCSUxXZlRkY0dkSThaekZFczZRbWtXd2dtNzBRQ1JpNnJFSzVfX0d0X3czNA?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "충북도교육청, 2026년 하반기 퇴직공무원 및 모범‧우수공무원 등 포상",
      "source": "청주일보",
@@ -760,13 +854,6 @@
      "source": "글로벌에픽",
      "published_at": "2026-12-30T13:45:14+09:00",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQLV9oYUp1QmhhbldmNVlRYzBfNE1vQjdvYzZab3BWeV9RelU3eXltNVNnOVpVUy01T0I1R2Q1aHpEOXY2WHhmSHJzLVBMNWtmYTJIVDhKQ2xNcWxlX2FuMmVHUHJGWnJqNGlYMUJ0VDVzX0V1aTFmLU9HTQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "제주시, 2026년 하반기 공직자 퇴임식 개최",
-     "source": "지금제주",
-     "published_at": "2026-12-30T13:28:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1Y0gxbWxFbXMzZGpER3hobElrMV9yUS1EaUVBWE9wS3YydWdvN0xtN2w2aVV5ckVLanBBQzd5ZGh0bERfb05SMlFWeWc1NlZiOTBLRU41aWt3cDhldDc1UEdpS2FqLXVySjlGSnN3?oc=5",
      "provider": "google_news"
     },
     {
@@ -787,12 +874,12 @@
    "pub_at": "2026-12-30T12:20:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "새크라멘토 대 필라데피아",
-   "prev_rank": 6,
-   "rank_change": "▼3",
+   "prev_rank": 9,
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 48,
+   "heat_score": 45,
    "news_count": 3,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -836,100 +923,6 @@
     }
    ],
    "pub_at": "2026-12-30T12:10:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "인천발 ktx",
-   "prev_rank": 7,
-   "rank_change": "▼3",
-   "traffic": "2000+",
-   "heat_score": 64,
-   "news_count": 25,
-   "news_new_1h": 6,
-   "news_provider": "Google News",
-   "summary": "\"인천시 GTX-D·E부터 공항 KTX까지… 전국 잇는 철도·도로망 확정\" — 브릿지경제 등 25건이 함께 보도됐어요.",
-   "related_naver": [
-    "인천발 ktx 노선",
-    "인천발 ktx 개통",
-    "인천발 KTX",
-    "인천발 ktx 시운전",
-    "인천발 ktx 개통일",
-    "인천발 ktx 여수",
-    "인천발 ktx 역",
-    "인천발 ktx 노선 정차역"
-   ],
-   "related_topics": [
-    {
-     "label": "GTX",
-     "from": "news"
-    },
-    {
-     "label": "연장",
-     "from": "news"
-    },
-    {
-     "label": "반영",
-     "from": "news"
-    },
-    {
-     "label": "확정",
-     "from": "news"
-    },
-    {
-     "label": "인천발 ktx 노선도",
-     "from": "suggest"
-    },
-    {
-     "label": "인천발 ktx 개통 시기",
-     "from": "suggest"
-    },
-    {
-     "label": "인천발 ktx 정차역",
-     "from": "suggest"
-    },
-    {
-     "label": "인천발 ktx 개통",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "인천시 GTX-D·E부터 공항 KTX까지… 전국 잇는 철도·도로망 확정",
-     "source": "브릿지경제",
-     "published_at": "2026-12-30T13:34:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PbVhXLS0xMU9wcF9Qc3A3eWhodzZFUXdfZGJWNU1fTFdzQURqMlFPUlJnRHVaMURNVE5aQWlMYVlHdGlhbmZBREgtZ2JBWjZERXZWMXNJajd5UQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "GTX-D·E·인천발 KTX 공항 연장 국가철도망 반영… 총 172.7조 SOC 계획 확정",
-     "source": "복지투데이",
-     "published_at": "2026-12-30T13:32:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WNjFuVEd5WmRfRWVGVHRsMDVQM1FQQ3BQQndBdTRYZHMwNGI3RG1hZU5vTEh2OXRNdEJqU2s5d09HRDNwd3NNb09IMHZsM1BoakZWWDBXSXF1NjgyX2NfcU1kSldnQU1FQTBGWg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "인천발 KTX 인천공항 연장 “사업 필요성 적극 피력”",
-     "source": "재경일보",
-     "published_at": "2026-12-30T13:20:14+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBNdXJVQ3MwSHA3eldsNk5LSGdCT0ZKVGlMWl9odkV0c1lhXzJTOHd3NFdsdnBMWXVxelZKcnFJSTV4UEJ3V19UVlowSQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "인천 철도·도로 국가계획 대거 반영",
-     "source": "인천자치신문",
-     "published_at": "2026-12-30T13:16:37+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MZFppVjJfWElVOW1udXhQZ2c3bmV0NTRLWkItQnBHS3BGdlVlR3ZVU20yb1JYa25BWjA3SlFqV1NQR0JWYVF1RG95U3U3ODJmMDlHbFlpT1RZeGY1cFM0ODNVSjJFQVU?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "인천 관련 6개 철도사업 국가계획 확정…총사업비 26조2천833억원",
-     "source": "경기일보",
-     "published_at": "2026-12-30T13:11:09+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mOElUV2JLWWRoVU05enV0WTVZYjBPZDJGQkNuZDZwMGdhVUxwcmd1Qzh6eWlfNnNraWZmNXc3TkF1ZmFwOTFUNTZWRVhZT2NCYVp5MERmUUgyUTA?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T12:10:00+09:00"
   }
  ],
  "daily": [
@@ -938,15 +931,15 @@
    "keyword": "설현",
    "heat_score": 100,
    "peak_heat": 85,
-   "appearances": 17,
+   "appearances": 16,
    "best_rank": 1,
-   "total_heat": 1352.0,
+   "total_heat": 1270.0,
    "news_count": 85,
    "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-30T02:25:45+09:00",
+   "first_seen": "2026-12-30T02:40:23+09:00",
    "last_seen": "2026-12-30T06:10:23+09:00",
    "in_realtime": false
   },
@@ -955,15 +948,15 @@
    "keyword": "ai",
    "heat_score": 96,
    "peak_heat": 82,
-   "appearances": 17,
+   "appearances": 16,
    "best_rank": 2,
-   "total_heat": 1303.0,
+   "total_heat": 1223.0,
    "news_count": 100,
    "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-30T02:25:45+09:00",
+   "first_seen": "2026-12-30T02:40:23+09:00",
    "last_seen": "2026-12-30T06:10:23+09:00",
    "in_realtime": false
   },
@@ -972,15 +965,15 @@
    "keyword": "김진수",
    "heat_score": 84,
    "peak_heat": 76,
-   "appearances": 17,
+   "appearances": 16,
    "best_rank": 4,
-   "total_heat": 1141.0,
+   "total_heat": 1071.0,
    "news_count": 57,
    "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-30T02:25:45+09:00",
+   "first_seen": "2026-12-30T02:40:23+09:00",
    "last_seen": "2026-12-30T06:10:23+09:00",
    "in_realtime": false
   },
@@ -989,15 +982,15 @@
    "keyword": "감염",
    "heat_score": 81,
    "peak_heat": 77,
-   "appearances": 15,
+   "appearances": 14,
    "best_rank": 5,
-   "total_heat": 1101.0,
+   "total_heat": 1027.0,
    "news_count": 88,
    "traffic": "500+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-30T02:25:45+09:00",
+   "first_seen": "2026-12-30T02:40:23+09:00",
    "last_seen": "2026-12-30T05:40:44+09:00",
    "in_realtime": false
   },
@@ -1006,32 +999,32 @@
    "keyword": "종합 부동산 세",
    "heat_score": 80,
    "peak_heat": 79,
-   "appearances": 17,
+   "appearances": 16,
    "best_rank": 3,
-   "total_heat": 1078.0,
+   "total_heat": 1013.0,
    "news_count": 16,
    "traffic": "500+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-30T02:25:45+09:00",
+   "first_seen": "2026-12-30T02:40:23+09:00",
    "last_seen": "2026-12-30T06:10:23+09:00",
    "in_realtime": false
   },
   {
    "rank": 6,
    "keyword": "우물",
-   "heat_score": 60,
+   "heat_score": 59,
    "peak_heat": 67,
-   "appearances": 14,
+   "appearances": 13,
    "best_rank": 6,
-   "total_heat": 805.0,
+   "total_heat": 745.0,
    "news_count": 46,
    "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-30T02:25:45+09:00",
+   "first_seen": "2026-12-30T02:40:23+09:00",
    "last_seen": "2026-12-30T05:25:23+09:00",
    "in_realtime": false
   },
@@ -1040,32 +1033,32 @@
    "keyword": "피싱",
    "heat_score": 59,
    "peak_heat": 58,
-   "appearances": 14,
+   "appearances": 13,
    "best_rank": 9,
-   "total_heat": 802.0,
+   "total_heat": 744.0,
    "news_count": 79,
    "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-30T02:25:45+09:00",
+   "first_seen": "2026-12-30T02:40:23+09:00",
    "last_seen": "2026-12-30T05:25:23+09:00",
    "in_realtime": false
   },
   {
    "rank": 8,
    "keyword": "영덕군청",
-   "heat_score": 58,
+   "heat_score": 57,
    "peak_heat": 64,
-   "appearances": 14,
+   "appearances": 13,
    "best_rank": 6,
-   "total_heat": 782.0,
+   "total_heat": 729.0,
    "news_count": 28,
    "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-30T02:25:45+09:00",
+   "first_seen": "2026-12-30T02:40:23+09:00",
    "last_seen": "2026-12-30T05:25:23+09:00",
    "in_realtime": false
   },
@@ -1074,22 +1067,22 @@
    "keyword": "장동민",
    "heat_score": 51,
    "peak_heat": 61,
-   "appearances": 14,
+   "appearances": 13,
    "best_rank": 6,
-   "total_heat": 690.0,
+   "total_heat": 645.0,
    "news_count": 15,
    "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-30T02:25:45+09:00",
+   "first_seen": "2026-12-30T02:40:23+09:00",
    "last_seen": "2026-12-30T05:25:23+09:00",
    "in_realtime": false
   },
   {
    "rank": 10,
    "keyword": "성과급",
-   "heat_score": 44,
+   "heat_score": 47,
    "peak_heat": 99,
    "appearances": 7,
    "best_rank": 1,
