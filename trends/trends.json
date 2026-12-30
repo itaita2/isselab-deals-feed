@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-31",
- "updated_at": "2026-12-31T05:40:41+09:00",
- "updated_at_unix": 1798663241,
+ "updated_at": "2026-12-31T05:55:41+09:00",
+ "updated_at_unix": 1798664141,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 4,
+   "ok": 2,
    "total": 10
   },
   "google_suggest": {
@@ -22,31 +22,92 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 10,
-   "total": 484,
+   "ok": 9,
+   "total": 351,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": null
+   "ok": 1,
+   "total": 12,
+   "http": 200
   },
   "news_provider_last": "google_news",
-  "news_provider": "Google News",
-  "fetched_at": "2026-12-31T05:40:41+09:00"
+  "news_provider": "Bing News · Google News",
+  "fetched_at": "2026-12-31T05:55:41+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "애스턴 빌라 대 리버풀",
+   "keyword": "แมนยู พบ ซันเดอร์แลนด์",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "1000+",
-   "heat_score": 88,
-   "news_count": 49,
+   "traffic": "200+",
+   "heat_score": 76,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"LIVE : ดูบอลสด แมนยู พบ ซันเดอร์แลนด์ ดูพรี…\" — SIAMSPORT 등 12건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "LIVE",
+     "from": "news"
+    },
+    {
+     "label": "แมนยู พบ ซันเดอร์แลนด์ รายชื่อผู้เล่น",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "LIVE : ดูบอลสด แมนยู พบ ซันเดอร์แลนด์ ดูพรีเมียร์ลีก 30 ธ.ค. 69 ช่องทาง ...",
+     "source": "SIAMSPORT",
+     "published_at": "2026-12-30T21:00:00+09:00",
+     "url": "https://www.siamsport.co.th/football-international/premierleague/113879/",
+     "provider": "bing_news"
+    },
+    {
+     "title": "ดูบอลสด แมนยู พบ ซันเดอร์แลนด์ ฟุตบอลพรีเมียร์ลีก อังกฤษ คืน ...",
+     "source": "Sanook.com",
+     "published_at": "2026-12-30T17:01:00+09:00",
+     "url": "https://www.sanook.com/sport/1674902/",
+     "provider": "bing_news"
+    },
+    {
+     "title": "ป็อกบา วอนตำนาน แมนยู หยุดด้อยค่านักเตะปัจจุบัน ชี้มีแต่บั่น ...",
+     "source": "พีพีทีวี เอชดี ช่อง 36 on MSN",
+     "published_at": "2026-12-30T14:09:00+09:00",
+     "url": "https://www.msn.com/th-th/sports/other/%E0%B8%9B%E0%B9%87%E0%B8%AD%E0%B8%81%E0%B8%9A%E0%B8%B2-%E0%B8%A7%E0%B8%AD%E0%B8%99%E0%B8%95%E0%B8%B3%E0%B8%99%E0%B8%B2%E0%B8%99-%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%A2%E0%B8%B9-%E0%B8%AB%E0%B8%A2%E0%B8%B8%E0%B8%94%E0%B8%94%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%84%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%95%E0%B8%B0%E0%B8%9B%E0%B8%B1%E0%B8%88%E0%B8%88%E0%B8%B8%E0%B8%9A%E0%B8%B1%E0%B8%99-%E0%B8%8A%E0%B8%B5%E0%B9%89%E0%B8%A1%E0%B8%B5%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%9A%E0%B8%B1%E0%B9%88%E0%B8%99%E0%B8%97%E0%B8%AD%E0%B8%99/ar-AA2kCtx8",
+     "provider": "bing_news"
+    },
+    {
+     "title": "แมนยู ฟังไว้ กุนซือซันเดอร์แลนด์ สาดวาทะเด็ดถึง ผีแดง ก่อนดวล ...",
+     "source": "ไทยรัฐ",
+     "published_at": "2026-12-30T12:36:00+09:00",
+     "url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2981118",
+     "provider": "bing_news"
+    },
+    {
+     "title": "วิเคราะห์บอล แมนยู พบ ซันเดอร์แลนด์ 30 ธ.ค. 69 ผีแดงล่าชัยต่อเนื่อง ...",
+     "source": "SIAMSPORT",
+     "published_at": "2026-12-30T04:07:00+09:00",
+     "url": "https://www.siamsport.co.th/football-international/premierleague/113856/",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-31T04:50:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "코번트리 대 브렌트퍼드",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 79,
+   "news_count": 27,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"2026/27 프리미어 리그, 12월 31일 오전 3시 15분 아스톤 빌라 대…\" — Vietnam.vn 등 49건이 함께 보도됐어요.",
+   "summary": "\"브렌트퍼드 Keith Andrews, Fabio Carvalho 잔류 원해……\" — 懂球帝 등 27건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -54,11 +115,165 @@
      "from": "news"
     },
     {
-     "label": "경기",
+     "label": "시티",
+     "from": "news"
+    },
+    {
+     "label": "Football",
+     "from": "news"
+    },
+    {
+     "label": "실시간",
+     "from": "news"
+    }
+   ],
+   "articles": [
+    {
+     "title": "브렌트퍼드 Keith Andrews, Fabio Carvalho 잔류 원해… \"그도 우리가 지키려는 선수\"",
+     "source": "懂球帝",
+     "published_at": "2026-12-30T23:35:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1aZE9Rdm9WLXNwSmJHSEw2c0Y4VVhzUFRkaTl0NnRsYkpEYUc4cHFfNDIwQzZudXAwNTBFUXBHTGVwaEJyS0g3ZlMyZEotU0U?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "Hunter Stratton 성적·경기 로그·프로필 (샌디에이고 파드리스 2026) | MLB",
+     "source": "懂球帝",
+     "published_at": "2026-12-30T22:30:41+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBUTh5bTFTeE1ybXpiWHhiUnZxYWNIaWFxUE5jcmhvS2gzcnppaEd2bWc4WWU1VUdBU09iTzJQQjloc0g1S2JxSWNVYlB6aUp6VVNZdTZTMlozdkprY0FrRHRhYUZvc3dJY2wtZQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "프리미어리그: 램퍼드, 아워니이 결장에 \"코벤트리 시티에 엄청난 타격\"",
+     "source": "懂球帝",
+     "published_at": "2026-12-30T21:46:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5RUHFkN0lYdThPS1JmVjRJMnpqSENDTml0UzJQY3BFMndrbkhuNWtQQnZZblVwVDFHQ3lVX09BR2tvWkZMTnhVdG5QcXNqREs0WlUtQTM3Yw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "프리미어리그 순위 2026/27 최신 순위표 및 승점: #1 아스널 (38, +3)",
+     "source": "懂球帝",
+     "published_at": "2026-12-30T21:06:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CMnJWM19DajZTM3otLWloRWFWZV91LWJqdVc3Tmwxb0hOTkk3ckF3Vy1TbHJkaHN6TVRGQzVfWjZFQUpsUy1HNzIweHI2Q0k?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "프리미어 리그 코벤트리 시티 대 브렌트포드 경기 예측",
+     "source": "Laodong.vn",
+     "published_at": "2026-12-30T18:48:13+09:00",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeWhBSGxmZ2pBLXg4Rk9KcnRaaGtab29vWjI1YVdWNWk0bllwakpCZWR5Ykt5WlJocE9DNXFJQzlPWm84WHh1S2VfQm5PdG1UQ2dvZFlyQnZGeE1JenJhRVlEdTVwUlJEbGhialBLUW4zR2hrcE0tNFVBWUo0Z21pek9ETlBDdlBYV3NpMUtEbG1zeTh0TDQxVDY3elVFd1FzRUNVR1ozZ19FcU9qVGtR?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-31T04:40:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "ngoại hạng anh",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 73,
+   "news_count": 30,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"프리미어 리그 풀럼 대 아스날 축구 예측\" — Laodong.vn 등 30건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "프리미어",
+     "from": "news"
+    },
+    {
+     "label": "리그",
+     "from": "news"
+    },
+    {
+     "label": "맨체스터",
+     "from": "news"
+    },
+    {
+     "label": "맨시티",
+     "from": "news"
+    },
+    {
+     "label": "ngoại hạng anh bao nhiêu đội",
+     "from": "suggest"
+    },
+    {
+     "label": "ngoại hạng anh arsenal",
+     "from": "suggest"
+    },
+    {
+     "label": "ngoại hạng anh bảng xếp hạng",
+     "from": "suggest"
+    },
+    {
+     "label": "ngoại hạng anh bxh",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "프리미어 리그 풀럼 대 아스날 축구 예측",
+     "source": "Laodong.vn",
+     "published_at": "2026-12-30T17:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZXZvYlVLZlFIV21sSndjVXcxcDIwUnM1R3k3QTlFYjF4ZFhIbEpzTUhGbGtLeDNULUlmSm9aSndPdGZyWDJjTGg2WmJxX1FBdXlWVXJ2LVJtLS1BMnZDdUFKUXItZHBLcUh5bnBLVHY3aktJdXVqN19zcGRkd2I2d0xYVkItY3NJbXNtUjZXeUlQbjM5MldKdDRGTnhMQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "12월 29일 프리미어 리그: 맨체스터 시티가 에버튼을 방문합니다.",
+     "source": "Vietnam.vn",
+     "published_at": "2026-12-30T16:31:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaVJNUkszazh1d1NxZ0dxSWxxamRTY2JCTUF1YzVHWk5JcDlLV2J1Y2cwNktZX0lGVGFRbXlUUzFYSzdXWENfZVQyQ3E4U0xlUmtHczBtN2dDNW9vREZWMFkweTViWVY4eEk0M19nXy1DMWF2MzBfTFQ4QmFaQ1M3OFQ0V1NnZnI0UVZJQw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "맨유는 무실점을 기록했고 이것을 유지해야 합니다",
+     "source": "Laodong.vn",
+     "published_at": "2026-12-30T15:22:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSkxLbHV3YkRqZTd0TXBGU2FaR0hUdExjamJ4MTRlc0hJZmdGRDlaMHdGckh0MlRueXNKYU1iVlkzdVdYNlNUOWJYRFo0VEFiM1Z3Q0F1VUNLQURWSDRPVnlQV3hrV3JXMmt6TXlYZnhUdi1DRUxsSnhKZG9rV2FIbDdpbWRRcGU0R3dQVlpuM3VBb3JHMEVyMTN1UVIyc0dvd20w?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "맨유 대 선덜랜드 예상 점수: \"붉은 악마\" 최소 득점차 승리",
+     "source": "Laodong.vn",
+     "published_at": "2026-12-30T15:19:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMGd1dV9DZE5UZ21KSjFzRnBTcGRQN2xCS3FTTVBZOVZKNUJtbUNOWTFNTHgxUkZtUWlYRUdzeWdvOHV2R1cxQWd1Zi1jcjQyR0VhT25LMmlxRE83YVh4YVFjaFZhVHlpNEYxaTFrdGZFNi1BTWtoRVRQODZkNGhidHZhVml3c2t6cTBRa1JaSnJoZkRwekJDUHFsY0pVY2c2Vm1PWUtQbXlmOF9sZ2tGMQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "프리미어 리그 경기 일정: 아스널, 맨체스터 유나이티드, 첼시의 경기가 펼쳐집니다.",
+     "source": "Vietnam.vn",
+     "published_at": "2026-12-30T13:52:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ2E1MmJTa2Q3MlZILVNTN0JRQTl1QzRvLVFfQlNsY0xoNnhabjFkaU1VZkxzLVVDakxGTzA3aHZWcW5PeFdiRURpU2xaY2RhRlZPSWNRemNrMms3a1hGeDBMYURwTUR5VkVjZ1dEY0VQX2dZbnJ2MU9jZWV2VFJYMHVPWVFlOFVCNEJYR2ZB?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-31T04:40:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "애스턴 빌라 대 리버풀",
+   "prev_rank": 1,
+   "rank_change": "▼3",
+   "traffic": "2000+",
+   "heat_score": 89,
+   "news_count": 48,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"2026/27 프리미어 리그, 12월 31일 오전 3시 15분 아스톤 빌라 대…\" — Vietnam.vn 등 48건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "프리미어리그",
      "from": "news"
     },
     {
      "label": "아스톤",
+     "from": "news"
+    },
+    {
+     "label": "경기",
      "from": "news"
     },
     {
@@ -122,12 +337,12 @@
    "pub_at": "2026-12-31T04:30:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 5,
    "keyword": "입스위치 대 첼시",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "▼3",
    "traffic": "500+",
-   "heat_score": 79,
+   "heat_score": 76,
    "news_count": 33,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -149,6 +364,10 @@
     {
      "label": "12월",
      "from": "news"
+    },
+    {
+     "label": "첼시 대 입스위치",
+     "from": "suggest"
     }
    ],
    "articles": [
@@ -191,12 +410,12 @@
    "pub_at": "2026-12-31T04:30:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 6,
    "keyword": "man utd vs sunderland",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "200+",
-   "heat_score": 67,
+   "prev_rank": 3,
+   "rank_change": "▼3",
+   "traffic": "500+",
+   "heat_score": 68,
    "news_count": 16,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -276,16 +495,16 @@
    "pub_at": "2026-12-31T04:30:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 7,
    "keyword": "쿠팡플레이",
-   "prev_rank": 1,
+   "prev_rank": 4,
    "rank_change": "▼3",
    "traffic": "500+",
-   "heat_score": 77,
-   "news_count": 63,
+   "heat_score": 75,
+   "news_count": 64,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"음저협·함저협·음실련 \"쿠팡플레이, 6년째 음악 사용료 미정산\"\" — 파이낸셜뉴스 등 63건이 함께 보도됐어요.",
+   "summary": "\"음저협·함저협·음실련 \"쿠팡플레이, 6년째 음악 사용료 미정산\"\" — 파이낸셜뉴스 등 64건이 함께 보도됐어요.",
    "related_naver": [
     "쿠팡플레이 해리포터",
     "쿠팡플레이 영화 추천",
@@ -310,7 +529,7 @@
      "from": "news"
     },
     {
-     "label": "1위",
+     "label": "포터",
      "from": "news"
     },
     {
@@ -370,14 +589,14 @@
    "pub_at": "2026-12-31T04:20:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 8,
    "keyword": "뉴캐슬 대 노팅엄 포레스트",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 5,
+   "rank_change": "▼3",
    "traffic": "1000+",
-   "heat_score": 75,
+   "heat_score": 72,
    "news_count": 42,
-   "news_new_1h": 2,
+   "news_new_1h": 1,
    "news_provider": "Google News",
    "summary": "\"뉴캐슬 vs 노팅엄 포레스트 생중계: 선발 라인업\" — Vietnam.vn 등 42건이 함께 보도됐어요.",
    "related_naver": [],
@@ -455,12 +674,12 @@
    "pub_at": "2026-12-31T04:10:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 9,
    "keyword": "주진우",
-   "prev_rank": 2,
-   "rank_change": "▼4",
+   "prev_rank": 6,
+   "rank_change": "▼3",
    "traffic": "2000+",
-   "heat_score": 77,
+   "heat_score": 75,
    "news_count": 56,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -548,12 +767,12 @@
    "pub_at": "2026-12-31T04:10:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 10,
    "keyword": "풀럼 대 아스널",
-   "prev_rank": 3,
-   "rank_change": "▼4",
+   "prev_rank": 7,
+   "rank_change": "▼3",
    "traffic": "2000+",
-   "heat_score": 71,
+   "heat_score": 69,
    "news_count": 35,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -631,272 +850,6 @@
     }
    ],
    "pub_at": "2026-12-31T03:50:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "맨유 대 선덜랜드",
-   "prev_rank": 4,
-   "rank_change": "▼4",
-   "traffic": "5000+",
-   "heat_score": 76,
-   "news_count": 65,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"프리미어리그: 포체티노, \"메이슨 마운트 경미한 부상, 몇 주 결장\"\" — 懂球帝 등 65건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "맨체스터",
-     "from": "news"
-    },
-    {
-     "label": "프리미어리그",
-     "from": "news"
-    },
-    {
-     "label": "유나이티드",
-     "from": "news"
-    },
-    {
-     "label": "경기",
-     "from": "news"
-    },
-    {
-     "label": "맨유 대 선덜랜드 순위",
-     "from": "suggest"
-    },
-    {
-     "label": "맨유 대 선덜랜드 통계",
-     "from": "suggest"
-    },
-    {
-     "label": "맨유 대 선덜랜드 라인업",
-     "from": "suggest"
-    },
-    {
-     "label": "맨유 대 선덜랜드 경기",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "프리미어리그: 포체티노, \"메이슨 마운트 경미한 부상, 몇 주 결장\"",
-     "source": "懂球帝",
-     "published_at": "2026-12-31T04:20:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE45NmNONmluSmF1eE1zbi1Da21aZ1h3d1J6bTZqd0ZkUzJ6QmxpTU1pNk5MUmNGS1lrVE8xMlpHV1lZUEdNMGZPM0lUSWpzV1VCOTBJVkZfOA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "네빌: 포체티노는 맨유에 맞는 감독, 래시포드는 남아야 할 수도",
-     "source": "懂球帝",
-     "published_at": "2026-12-31T03:59:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmdEw1V09mZEx3Zk5QbUNfUm5wSTFHUjdMTWdrclFfU0M4T0JQaHpwWGUzQ3NtU3pXaTFPTlFJcXJqRlNuMUJzeGlmYWlIaWVaUEFHZUZPOA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "로마노: 맨유, 뤼디거·밀리탕 영입 시도 좌절…엔드릭은 밀란만 원해",
-     "source": "懂球帝",
-     "published_at": "2026-12-31T03:31:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9zalNiMTd0THFyaEQ2a0p0SFJRb0lCYXhLZkRSd0JPcFBPOG9TZXpCNWRXN2NXNExFRVh6aWJWM2lMLXVEVThZSTlQdXYxNmdZVkdTcDgwbw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "2026/27 프리미어 리그, 12월 31일 오전 2시 30분 맨체스터 유나이티드 대 선덜랜드 경기 생중계 링크",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-31T01:20:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdGw3enAxM21PQUppNDRaMGZjTmp4aGRfaVdCNnpKOERDS1hHd3B6SlROeVl5VWRoZlEwdEdXeW9OaTc4OFhURms5VnBjM3N3ZTk4R3hLR2ZxLTFUUkwza0hkMGYwRlplNjBZb1BvaXVFai1xejZfV2dvNExkTDJoSndYOE1ySVFyQzNycU43OENzQVJ6dHVqd05hT01kS3ZDaHZzSXZPaGNVeUg2?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Opta의 맨유 대 선덜랜드 배당률: 맨유에게 기회가 있다.",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-31T01:10:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNTVaeEhxWExlT1hZMjlwcXQwNExHTklRQ1NBYUttREpxLVNmS09lVndMclRMbWtvM0RFS2Q3WWdwSUZMV1pJZzlNa2xrX2w2NzRGOE5XYUtleFd4NmJScjRjQXVZSFYxS2JHcnhXSnpSWm9wejcxb2h5MkkxV25PY3Zmb1pmZmhXc2c?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-31T03:40:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "의료",
-   "prev_rank": 5,
-   "rank_change": "▼4",
-   "traffic": "200+",
-   "heat_score": 61,
-   "news_count": 100,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"[2027 전망] 지역필수의료 특별회계 내일 출범…재원 안정성과 배분이 과제\" — 메디포뉴스 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "의료보험공단",
-    "의료보험",
-    "의료급여",
-    "의료기기",
-    "한일의료기",
-    "대구의료원",
-    "원주의료원",
-    "국립중앙의료원"
-   ],
-   "related_topics": [
-    {
-     "label": "AI",
-     "from": "news"
-    },
-    {
-     "label": "보건의료",
-     "from": "news"
-    },
-    {
-     "label": "과제",
-     "from": "news"
-    },
-    {
-     "label": "지역",
-     "from": "news"
-    },
-    {
-     "label": "의료보험공단",
-     "from": "suggest"
-    },
-    {
-     "label": "의료법",
-     "from": "suggest"
-    },
-    {
-     "label": "의료보험",
-     "from": "suggest"
-    },
-    {
-     "label": "의료 ai",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "[2027 전망] 지역필수의료 특별회계 내일 출범…재원 안정성과 배분이 과제",
-     "source": "메디포뉴스",
-     "published_at": "2026-12-31T03:31:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DRHdpUTFXV081UXRCLUpRQlM2ZFpzbm1RN21XRmdhVWprTGdsWVo2dm4xN2t1STV1T3JPc281MG1xMTBPdnpWNEs3NVBzV2JWTnpJOXI5UFQtU3ktN1cwTjRhT0U?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "위례신도시 '700병상 종합병원' 예고…3651억 토지계약",
-     "source": "데일리팜",
-     "published_at": "2026-12-31T01:57:07+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwSV9BYUg4U0tVa3liRE9DSUpuVHlwRllQRHI5Sm9oOFFhM00wRndiOXVhVGdMZnhLdkxzNkxkZnlWNVhLMHdzZzZkSGNjZHhF?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "복지부, 66세 이상 의료급여 수급권자 건강검진 5개 항목 확대",
-     "source": "메디포뉴스",
-     "published_at": "2026-12-31T01:03:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RN1ZGNHcwTXJvaUlsWlV5cUpmazJhdWdNSFI1QzNDZWRSVGlzdUZ4bldsdzFNQnl2UUo1aXV5UWhSRnhucElld3VjLWpoMDFlWTdINmVQYUhNTjdBMGc2MHlZZTA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "경산시, 4분기 보건의료협의체 간담회 개최",
-     "source": "시사뉴스",
-     "published_at": "2026-12-31T00:53:43+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HMGhWbHRfWS1RYzBVUVQwT2NoWnR1dlpxeEthQnBHVi10Unp3bERTcXc2LXBWb3k4MXQ2ZWxET2daTU1pTmlqYlA0RllmWDhhYWpJaXdEOHZrVUtkZi04RHQtbw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[이슈] 지역의료 살리겠다더니…중환자실 정책수가 수도권에 유리한 구조",
-     "source": "헬스코리아뉴스",
-     "published_at": "2026-12-31T00:10:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaZ240M2FkM2JqMHJWRzFVVDlMUFJtS01ub0RCWlZHRm9pYlZ6WmY3NE1mMl9ZZXVBYmJNNlN2RjV5cm8xTlN5RGxHZkt6bWRKbEt5cVd6elczbUdXbmVYUm1QdGVuY0k?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-31T01:20:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "new year's eve",
-   "prev_rank": 6,
-   "rank_change": "▼4",
-   "traffic": "2000+",
-   "heat_score": 60,
-   "news_count": 25,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"Jongno traffic restrictions start at 6 p.m.…\" — 경향신문 등 25건이 함께 보도됐어요.",
-   "related_naver": [
-    "new year's eve 뜻"
-   ],
-   "related_topics": [
-    {
-     "label": "Year",
-     "from": "news"
-    },
-    {
-     "label": "새해",
-     "from": "news"
-    },
-    {
-     "label": "Seoul",
-     "from": "news"
-    },
-    {
-     "label": "스트레이",
-     "from": "news"
-    },
-    {
-     "label": "new year's eve at the plaza nyc",
-     "from": "suggest"
-    },
-    {
-     "label": "new year's eve fireworks",
-     "from": "suggest"
-    },
-    {
-     "label": "new year's eve events sydney 2026",
-     "from": "suggest"
-    },
-    {
-     "label": "new year's eve movie",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "Jongno traffic restrictions start at 6 p.m. Dec. 31…Bosingak to host ‘New Year's Eve Bell’ ceremony",
-     "source": "경향신문",
-     "published_at": "2026-12-30T16:53:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6U28yMmFuM0t5M1h3UnN0Vy1HN0xUM0FvWWVEd0ZIaGg3TWNSTlpucHpiT19jYlhNaVVmRXRDejI1V3ZxYk5nM1ViUGpPXzN4WFpoYjdfaGhSME5ZdFE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "군민 성금으로 울린 20년, 금산인삼대종 31일 제야의 타종행사",
-     "source": "브레이크뉴스",
-     "published_at": "2026-12-30T13:48:09+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1xM1pHcHc5cnVUekxCNEVMVzAtaEtzRlEyODdsbW5CODNZa2YtczdHRTBXQUlqZTlqcVhRazdFTWRTZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Jeongdongjin’s New Year Sunrise Tradition Spans Nearly Three Decades",
-     "source": "뉴스컬처",
-     "published_at": "2026-12-30T08:47:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5bHlSR2NrZzdnNFNiVGdBSmxzbEduX0h5VVZabnZjeU9RSkR0QXV3cGZWajVCVVpSRWMtVjJwWjBmSmFrdV9XNWNwemJ6S3VSMkFubUMzWVVCenhxOF9Rb2xscGx1QQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Yeongjong-gu to Hold New Year's Eve Sunset Festival at Eurwangni Beach",
-     "source": "경인방송 뉴스",
-     "published_at": "2026-12-29T11:02:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHeDFfeDJ2eUxrMUF5NWZ5Yjc3NTBJMWtWZGlkZVVDU05xRFZral9wbkFJbVhLNU1hY3pYM3ljRVdtcG1RZjlaVWQ1Q25BMkktNDhVeGxfWWQ1M2lZMl9EdFhCTGLSAWhBVV95cUxPTXNROFJMTk54bTNXeHI5MERsTFF6VVZUSENSQmoxRDlPVWhWbklqR2R5N2FadzdSSWhNbmI3ampFczR1eFZGZ2tWZWdpOGp5UEloZXU5NWRLWHJiUjVDcmZfRGUza0dYeg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Incheon to Hold Year-End and New Year's Eve Cultural Festival on December 31",
-     "source": "경인방송 뉴스",
-     "published_at": "2026-12-29T11:01:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBob1lsU0g5elFEZVdmVW1rNnFvSHNwbTE5c0I3WEZtcGhvbmJQdzBQLXFVd05LSE5ZNzc2U0p2QTBNSGZNamNTVjJpQWtJLWZIV1FhUlUwLTZOenA0YjVZbE1JZGnSAWhBVV95cUxNekRkSmZ0amxFUVZzNGJRRW9YUGZ5bzJDYk0xajNzd094S1NYWll5RGw3QXJxNnVoVjl4VkI0d0FKSWYyQ1pTSU5xOE0yczZuTm41cXBTd1E1aXprWkhtRHozenhZU25zbA?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-31T00:20:00+09:00"
   }
  ],
  "daily": [
@@ -961,18 +914,12 @@
    "total_heat": 1362.0,
    "news_count": 25,
    "traffic": "2000+",
-   "summary": "\"Jongno traffic restrictions start at 6 p.m.…\" — 경향신문 등 25건이 함께 보도됐어요.",
-   "related_naver": [
-    "new year's eve 뜻"
-   ],
-   "related_topics": [
-    "Year",
-    "새해",
-    "Seoul"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2026-12-31T01:25:24+09:00",
    "last_seen": "2026-12-31T05:40:41+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
    "rank": 5,
@@ -1035,20 +982,12 @@
    "total_heat": 985.0,
    "news_count": 100,
    "traffic": "200+",
-   "summary": "\"[2027 전망] 지역필수의료 특별회계 내일 출범…재원 안정성과 배분이 과제\" — 메디포뉴스 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "의료보험공단",
-    "의료보험",
-    "의료급여"
-   ],
-   "related_topics": [
-    "AI",
-    "보건의료",
-    "과제"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2026-12-31T02:40:25+09:00",
    "last_seen": "2026-12-31T05:40:41+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
    "rank": 9,
@@ -1091,5 +1030,5 @@
   "news_count": 90,
   "at": "2026-12-30T23:55:24+09:00"
  },
- "daily_runs": 24
+ "daily_runs": 25
 }
