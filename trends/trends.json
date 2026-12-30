@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-30",
- "updated_at": "2026-12-30T13:25:25+09:00",
- "updated_at_unix": 1798604725,
+ "updated_at": "2026-12-30T13:40:25+09:00",
+ "updated_at_unix": 1798605625,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 592,
+   "total": 511,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,20 +33,394 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-30T13:25:25+09:00"
+  "fetched_at": "2026-12-30T13:40:25+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "퇴직",
+   "keyword": "성심당",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "1000+",
-   "heat_score": 96,
-   "news_count": 99,
+   "traffic": "500+",
+   "heat_score": 87,
+   "news_count": 44,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"케이크 사려 4시간 줄 서는 성심당…직원 손가락 절단 사고\" — www.twig24.com 등 44건이 함께 보도됐어요.",
+   "related_naver": [
+    "성심당 본점",
+    "성심당 케이크",
+    "성심당 dcc",
+    "성심당 빵 추천",
+    "성심당 딸기시루",
+    "성심당 롤케이크",
+    "성심당 시루",
+    "성심당 택배"
+   ],
+   "related_topics": [
+    {
+     "label": "손가락",
+     "from": "news"
+    },
+    {
+     "label": "절단",
+     "from": "news"
+    },
+    {
+     "label": "사고",
+     "from": "news"
+    },
+    {
+     "label": "대전",
+     "from": "news"
+    },
+    {
+     "label": "성심당 딸기시루",
+     "from": "suggest"
+    },
+    {
+     "label": "성심당 손가락",
+     "from": "suggest"
+    },
+    {
+     "label": "성심당 사고",
+     "from": "suggest"
+    },
+    {
+     "label": "성심당 시루",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "케이크 사려 4시간 줄 서는 성심당…직원 손가락 절단 사고",
+     "source": "www.twig24.com",
+     "published_at": "2026-12-30T13:08:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96azYzWVd4cmJYZ0NTQ2ZiUEFIYjZyM2dEYUE3SVJ2OEJCTUNWTVF3eTA4QVg2aThQY2VzT1hfSzdQaTEtLS1ZcE0wbWlrQ2ZTWW9vZTNGSlhoZlhHYXBSbF9fcFktTVZpbl9N?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "성심당 직원 '손가락 절단 사고'…민주노총 \"특별노동감독\" 촉구",
+     "source": "SBS 뉴스",
+     "published_at": "2026-12-30T12:22:12+09:00",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQck5oQ2N3bEFrX2Nlbm9RUjBWVzBQTENwbGoweGV3SmZSZlRFaVJXQ0tkaWZDOGg0SElzQldjWE1FOFJNOWZlUWJWcmxVbkVFOHA1cEx2bXltdk1PUnU5RE5KTzkzNF9kRXJ3dE9GX1ZyazFnZWxrdV9mTTdEUWVwZHAtb2pYVmwyMTJZaDBoRdIBZkFVX3lxTE9xZzViNlYyNDVXOW8wVGlXR2RBUHg4NVV5MTMtSW5OOFlwZ21pRlhVcS1DcGhtbVpwZWE1dlVlRXdkYmxPaWJwNlg1NTl2RUlvNEZyWGI0QnNGaUtsUmZTazdnZzQ2Zw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"성심당 노동자 손가락 절단사고 원인 밝혀야\"",
+     "source": "노컷뉴스",
+     "published_at": "2026-12-30T11:13:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0TTZqMHg2ZnZOSzJidlFNY0U5bTExN1dYSllRa29ZS1BxUGdpdnhsalV4cHNlWVFWeGx4SlYtblI3azBCd0tDWjdsZlAtc2xEc1E?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "민주노총, 성심당 손가락 절단 사고 특별노동감독 촉구",
+     "source": "동행일보",
+     "published_at": "2026-12-30T11:13:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1bjk4eXdwTGhTWEl3Y0RKYzlsWFcxWWRYcGpFSWs1R0h4Sk5Tc3otMmlXRlVmanpoUmt6Ql8wZlEzcmV1bjJCdEkwMUFKUV9rcE9NaW9fN1FqaHdLMU00aDhwR09BV1lr?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "성심당 작업 중 손가락 절단 사고…산재·근로시간 논란도 불거져",
+     "source": "스페셜타임스",
+     "published_at": "2026-12-30T11:12:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzOGd1ajNodGdWTm5FZnJMcXRkamQ3WW83RC1rZzB4d2U1OGRNWVdkVlh2OTlhYXVKMGFJeVhZSGZzaU1lcmJyTXptZ0hTOWNFeTJ6dHUwVUtvVzNpQ0pSSTBXekZIS25jLTQ3RzhYUEVOams?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T12:30:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "박병은",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 83,
+   "news_count": 70,
    "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"삼성, 퇴직 이후에도 경력은 계속된다…재취업 돕는 경력컨설팅센터\" — 경기뉴스원 등 99건이 함께 보도됐어요.",
+   "summary": "\"배우 박병은, 내년 3월 비연예인 연인과 결혼\" — 이투데이 등 70건이 함께 보도됐어요.",
+   "related_naver": [
+    "배우 박병은",
+    "박병은 나무위키",
+    "가족계획 박병은",
+    "가족계획2 박병은",
+    "박병은 리즈",
+    "박병은 노재원"
+   ],
+   "related_topics": [
+    {
+     "label": "결혼",
+     "from": "news"
+    },
+    {
+     "label": "3월",
+     "from": "news"
+    },
+    {
+     "label": "내년",
+     "from": "news"
+    },
+    {
+     "label": "비연예인",
+     "from": "news"
+    },
+    {
+     "label": "박병은 결혼",
+     "from": "suggest"
+    },
+    {
+     "label": "박병은 배우",
+     "from": "suggest"
+    },
+    {
+     "label": "박병은 노재원",
+     "from": "suggest"
+    },
+    {
+     "label": "박병은 리즈",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "배우 박병은, 내년 3월 비연예인 연인과 결혼",
+     "source": "이투데이",
+     "published_at": "2026-12-30T13:37:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxbHpwbnBjNUtFMVo4a2RqX2kwZ3M3MzNlN3RjNVJSVXF1X2ZrVFJOV1Vtb2RBSHE1R3BNc0ZpbnZYNFJtQ3BmV2xPNkxnOVpsaE5uUTV2OUxRcVpWTXZxRDR2WkJYS3hvY0UzVk5YUFc3SFVo?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "박병은, 내년 봄 품절남 된다…연하의 일반인 여성과 인생 2막",
+     "source": "제민일보",
+     "published_at": "2026-12-30T13:09:40+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2NFhBSHJVeTJ5cW1FTHVIdUE1VFhnTEt2STkzdzdwN1pGQzF1Z0E1ZGxJeXlOekljOUlOVWJaSWZUSklNX0kzVVlFSERJSHdCZ3laQ19oandVSHRWRWFtWE4xMHdBUzg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "배우 박병은 결혼 발표 공식 입장과 예식 일정 총정리",
+     "source": "재경일보",
+     "published_at": "2026-12-30T12:53:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4Z2g5MWdpYWZ0TExra2ZETEY2X1R0Ulg3dVFPTXdRUEhoMHBHc1FIYVV4dGRCTTA0SGwtMUQta0ViVGs4T2l3Mm1ycw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "배우 박병은, 2027년 3월 비연예인 연인과 결혼",
+     "source": "재경일보",
+     "published_at": "2026-12-30T12:34:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xRGgtSkhSNjZFdmtvbVBITjBfck43eW5MMncwUGtudGMxaDU2OS1lb0U1QXBVT0tiT3RWSExPWlhYbE9YdzRiMDJoYw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "박병은, 내년 3월 결혼…'가족계획2' 삼촌 장가간다",
+     "source": "노컷뉴스",
+     "published_at": "2026-12-30T11:41:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PZ3MtV0xyaXM5a3V5eDZzMkxZRXlnNExYVTd5S2FJVUNQbVNqbDZzYUJxR3hrdFhZeDZYRTY5M09lcU1lU25kdG4xdWlDY3pRV1E?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T12:30:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "이수정",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 71,
+   "news_count": 30,
+   "news_new_1h": 4,
+   "news_provider": "Google News",
+   "summary": "\"'이재명 아들 군 면제' 허위 글 올린 野 이수정, 경기대 교수직도 해임\" — 전자신문 등 30건이 함께 보도됐어요.",
+   "related_naver": [
+    "이수정 교수",
+    "이수정 쇼호스트",
+    "이수정 배우",
+    "쇼호스트 이수정",
+    "이수정국어학원",
+    "이수정헤어",
+    "이수정국어",
+    "이수 정형외과"
+   ],
+   "related_topics": [
+    {
+     "label": "해임",
+     "from": "news"
+    },
+    {
+     "label": "교수",
+     "from": "news"
+    },
+    {
+     "label": "경기대",
+     "from": "news"
+    },
+    {
+     "label": "아들",
+     "from": "news"
+    },
+    {
+     "label": "이수정 교수",
+     "from": "suggest"
+    },
+    {
+     "label": "이수정 해임",
+     "from": "suggest"
+    },
+    {
+     "label": "이수정 교수 해임",
+     "from": "suggest"
+    },
+    {
+     "label": "이수정 경기대 교수",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "'이재명 아들 군 면제' 허위 글 올린 野 이수정, 경기대 교수직도 해임",
+     "source": "전자신문",
+     "published_at": "2026-12-30T13:22:23+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1FNkdMYlB6NE9sVFFKWlE3bzEwVG5aeWk3aHlsN29hdjIwRnNvaDk4a284SlE5S3VaeWxnYnl0Wm5fX2xIOXJGU25LcGU1Zw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "''李대통령 아들 병역 면제' 이수정 교수 해임…대법원 판단 앞두고 중징계",
+     "source": "스트레이트뉴스",
+     "published_at": "2026-12-30T13:16:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vYzBjLXVjdC05dmM0MTZrNFYyektINUVRWDhUaGt2TVRib05PMW82SU04Z2FMQWRyNElwbHdlOWxZT0dKREZEa1NLRUUyQWtlTmxxQmF1Wm5FWmtaN3JsN3U4NzB2RlJER1RUZmRrSThFRTTSAXdBVV95cUxOOEtzMGFpaVJHVE02Sk1KdEJQc0l3dU9JUFZvTmVHdWhia3RnbGRkekpYNDFqVjEtbjlQX0gyX0VUUkZ5WFJzLU9SeDd5anFHcjM2QzNldFlfcXV1NFVuOWNkeThwa2pOcEYwLURSbVVNallDYXhCWQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "경기대, 이수정 교수 해임 의결…“법적 절차로 다툴 것” 반발",
+     "source": "알파경제",
+     "published_at": "2026-12-30T13:00:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DZmRPaDYzVFZqY3E5NUQ2Nk1uRGR4alEzNXFtQ2t5bFZVQy0wWmlXMTFxY2thUklBM0xVWld4a1hGSEVCSU1oMVRPUEtBS0YyajNyWklxT1VpSHFoanVtRjNDTWQxcWY5U05GeUpn?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이수정, 경기대서 해임…李대통령 아들 관련 허위글 올렸다가",
+     "source": "한국경제",
+     "published_at": "2026-12-30T12:47:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vU1ZqNlpheEVjanVlQzNmTTgxTmJpdGktTkkyLW9naUFPT3BocE5INHBET2xSZUdGYlpWVDMwSHVYTDNpYUdEQ0tRRy1wTFFOVjVBZk4tSVpLdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이수정 경기대 교수 해임 통보…2027년 수업계획서 입력",
+     "source": "재경일보",
+     "published_at": "2026-12-30T12:24:13+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wMkV2SUVoS1FTMHJ4clJadmtoWFRGM2ZPUVV6UDBfZjBPYmhwZHd3Y0pZWk9kanYtZ2pRZFRkOS1CS2xvOTFRbkhiYw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T12:30:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "한국장학재단",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 71,
+   "news_count": 31,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"구글, ‘제미나이 캠퍼스’ 팝업스토어 수익금 1억원 기부\" — 테크월드 등 31건이 함께 보도됐어요.",
+   "related_naver": [
+    "한국장학재단 고객센터",
+    "한국장학재단 전화번호",
+    "한국장학재단 장학금",
+    "한국장학재단 채무자신고",
+    "한국장학재단 학자금대출",
+    "한국장학재단 생활비대출",
+    "한국장학재단 누리집",
+    "한국장학재단 신청기간"
+   ],
+   "related_topics": [
+    {
+     "label": "구글",
+     "from": "news"
+    },
+    {
+     "label": "인증",
+     "from": "news"
+    },
+    {
+     "label": "공정채용",
+     "from": "news"
+    },
+    {
+     "label": "우수기관",
+     "from": "news"
+    },
+    {
+     "label": "한국장학재단 채무자신고",
+     "from": "suggest"
+    },
+    {
+     "label": "한국장학재단 홈페이지",
+     "from": "suggest"
+    },
+    {
+     "label": "한국장학재단 전화번호",
+     "from": "suggest"
+    },
+    {
+     "label": "한국장학재단 생활비대출",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "구글, ‘제미나이 캠퍼스’ 팝업스토어 수익금 1억원 기부",
+     "source": "테크월드",
+     "published_at": "2026-12-30T10:37:13+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CRlBfOVlSZXoxLU43cndQdzdlY1pVT1ZDNmJLZkJzTnlCUWlSVzJWYXA3LXFQMTlnYUdRM1duT0VROEtUV0dNUF83UWt2MWtsUFNlQWdjUnhzUmJYT3c4enZhbkZ5YXZW?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "(재)서봉장학재단, ‘2026학년도 장학금 수여식’ 개최",
+     "source": "인디포커스",
+     "published_at": "2026-12-29T21:56:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5faXExOGFuQ2VCdHJlU2Ntd1RPNkpfeU1pSUMzWUlNZjd0bDlMT05NLUZ1MWhIZDRnV01LWmFTTW01Mnc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "동아대 서봉장학재단, 2026학년도 장학금 수여",
+     "source": "국제신문",
+     "published_at": "2026-12-29T19:26:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR29tWkFsT0VsWTEweXdLT1o2MHR2OUY1X0g1MjBGREY3RzlxX214RjkwZVp5Ri1mY0pYRGgxcUF6ckg4NFpmMlZCdms5NXJPVkdqUnVHcmo1ZjJ1dUlDUHhGNm1xZTVNWnh5ellYSm96aHhsVlBTSUthdjAycHBMVm1QNTAxRWRRVDQ4?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "2027년 국가장학금 1차 신청, 입학할 대학이 정해지지 않아도 될까",
+     "source": "강릉뉴스",
+     "published_at": "2026-12-29T17:50:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MenU3YVBDcmMtdDluclBYbW84a3lfSGlrelhJRmxoN3N4TlNaZDRIbjlBZGRxZVR3bncxeEtjZHFoRGtTazc1alNVU1I5VlRnNjRwT2VEQXk1dDNSM3FMbHFHYzBqRVNDT21WbE04bw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "구글·오오티비, 제미나이 팝업 수익금 1억원 기부…대학생 50명에 생활비 장학금",
+     "source": "뉴스탭",
+     "published_at": "2026-12-29T17:06:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NMi1uaGU3d3M1RFd5QXg0a29NU2t0Ni04WnMtT2I5dGItdjRGVnZiMVJRMzVUM2t3NDhWcThMSHgxQlpSQ1YtWXV5d2ctLVp3eTg3eU9RRU5JdTRGT3hKdnotQnZLUHVmYVZNSw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T12:30:00+09:00"
+  },
+  {
+   "rank": 5,
+   "keyword": "퇴직",
+   "prev_rank": 1,
+   "rank_change": "▼4",
+   "traffic": "2000+",
+   "heat_score": 88,
+   "news_count": 99,
+   "news_new_1h": 5,
+   "news_provider": "Google News",
+   "summary": "\"제주시, 2026년 하반기 공직자 퇴임식 개최\" — 지금제주 등 99건이 함께 보도됐어요.",
    "related_naver": [
     "퇴직금계산기",
     "퇴직금 지급기준",
@@ -93,10 +467,31 @@
    ],
    "articles": [
     {
+     "title": "제주시, 2026년 하반기 공직자 퇴임식 개최",
+     "source": "지금제주",
+     "published_at": "2026-12-30T13:28:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1Y0gxbWxFbXMzZGpER3hobElrMV9yUS1EaUVBWE9wS3YydWdvN0xtN2w2aVV5ckVLanBBQzd5ZGh0bERfb05SMlFWeWc1NlZiOTBLRU41aWt3cDhldDc1UEdpS2FqLXVySjlGSnN3?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "삼성, 퇴직 이후에도 경력은 계속된다…재취업 돕는 경력컨설팅센터",
      "source": "경기뉴스원",
      "published_at": "2026-12-30T13:12:58+09:00",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1FQnhfOE1tcDhLTVpKM05pQjMzM1c2a0IzdUpSMm81RGx1VU1pNXl5dWFTc1RGWTROMnE3VnM1ZHgyTUpZbEswRXhIem1CS3lGVkdDbndhWmUzZVVuSE45XzROVQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "38년 환자 곁 지킨 간호사…퇴직 앞두고 병원에 1000만원 기부",
+     "source": "뉴스1",
+     "published_at": "2026-12-30T13:05:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FRWFjSWI4bk43Q2E5NDRsV2RrbUVJUk1PdGFrLV9qZGEtZWtfUkQyNl9CNXFpRHNSNHloQmcxa2xkVE92RFdUb0V6bUVZaWUtQ2c?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "내 퇴직연금 맡긴 은행, 몇 등일까…2028년부터 전체 순위 공개",
+     "source": "헤럴드경제",
+     "published_at": "2026-12-30T13:02:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mdS1wb2F6bFU3ekdpY3B4YVQ0NXBVZ0ZITmJXdGZEc2JTcWg0QzZ1ZUdVWGxLTnN2a2VRZ3dDMzVzR3E1V0VYMXlWcnREamVHRGFvUHdB?oc=5",
      "provider": "google_news"
     },
     {
@@ -105,38 +500,17 @@
      "published_at": "2026-12-30T12:59:33+09:00",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6VWMtM2Vub2hlcWtEamxKLVNBT0NmcmZ5djJtRVo5dFVCV25pWEctLU0zb3dJOWlZM0YxTGFZUXJyVDlqdjhEenVxbnFnY0JDVFFveUtlYS1BQTBEMzl1S0ZITXFlUnA3?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "신한은행, 고객 중심 조직개편…퇴직연금·자산관리 전담 조직 신설",
-     "source": "위키트리",
-     "published_at": "2026-12-30T12:29:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53LTVCV0twaE5VcVZzcVctRkZkTjBabEhKRlhnTzUyUmwtZWE5eU16YU1NTWQ3OXdQUVR6eFJVZ1hSSUc1bkVxZzZBSF9wZ0FkYm5YZmdB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "신한은행, 퇴직연금·자산관리 전담 조직 신설…비이자수익 경쟁력 강화",
-     "source": "폴리뉴스 Polinews",
-     "published_at": "2026-12-30T12:21:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9EM245bm94Tjd5cjluWXh5cGdyb3pVQ0VNM2w2VFY4c0ZJTkVMMktZb2p5TjVOVDlsN2YybTVTUExteGRwZlBSMVZuR24ydWhwX1pJTkRXRkdjOHdlRTBSSTQ1RUtlR2I2VzNSREpR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[단독] 기밀 누설 땐 ‘반국가적 행위’ 자인하라…국세청 체납관리단의 시대착오적 퇴직 서약서",
-     "source": "필드뉴스",
-     "published_at": "2026-12-30T12:17:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VN0N5MkxjWDR3Q0VLc29HN1RBRG5yNUU4NldTcWVubGFzbWtGSEYyNTRhNVFSZzYzOFhVQlNHSW9pVldHeEVGdjE2aWUtaTNZbVRzV29QeFRfeVdEODMyZmtkV0FiUkhY0gFsQVVfeXFMTWQyaXEtOHJXNDFFQVVjeTdwcVhucWtua29nckV4SHY1VFJQUHRXd1NNSGM2Uk9pWXd1QzU2cUlENFVPa0NBZ3pQQVFlT1d3N1JxWWw0NWJUdUpMcGJnX205cmRoOG9jV3d2ZTV3?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T12:20:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 6,
    "keyword": "새크라멘토 대 필라데피아",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "▼4",
    "traffic": "500+",
-   "heat_score": 69,
+   "heat_score": 57,
    "news_count": 3,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -182,16 +556,16 @@
    "pub_at": "2026-12-30T12:10:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 7,
    "keyword": "인천발 ktx",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "▼4",
    "traffic": "2000+",
-   "heat_score": 84,
-   "news_count": 22,
-   "news_new_1h": 4,
+   "heat_score": 73,
+   "news_count": 23,
+   "news_new_1h": 5,
    "news_provider": "Google News",
-   "summary": "\"인천 철도·도로 국가계획 대거 반영\" — 인천자치신문 등 22건이 함께 보도됐어요.",
+   "summary": "\"인천발 KTX 인천공항 연장 “사업 필요성 적극 피력”\" — 재경일보 등 23건이 함께 보도됐어요.",
    "related_naver": [
     "인천발 ktx 노선",
     "인천발 ktx 개통",
@@ -208,11 +582,11 @@
      "from": "news"
     },
     {
-     "label": "반영",
+     "label": "연장",
      "from": "news"
     },
     {
-     "label": "연장",
+     "label": "반영",
      "from": "news"
     },
     {
@@ -237,6 +611,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "인천발 KTX 인천공항 연장 “사업 필요성 적극 피력”",
+     "source": "재경일보",
+     "published_at": "2026-12-30T13:20:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBNdXJVQ3MwSHA3eldsNk5LSGdCT0ZKVGlMWl9odkV0c1lhXzJTOHd3NFdsdnBMWXVxelZKcnFJSTV4UEJ3V19UVlowSQ?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "인천 철도·도로 국가계획 대거 반영",
      "source": "인천자치신문",
@@ -264,24 +645,17 @@
      "published_at": "2026-12-30T12:41:29+09:00",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nSC1wTGplRTIyNkpIdnRNNUNqZUZ1Z3FPUGRac0UxbnBvcGF2NnFpMGJ6MHRjTE1LUE0telpDMjVEZ2NDSEtYZW5XclpZREU0d0VpTHB5cVhndWxOMXQyOGtRQVVvM21r?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "인천시, 172조 규모 국가 SOC 계획 수립… GTX-D·E 및 KTX 연장 확정",
-     "source": "인천타임스",
-     "published_at": "2026-12-30T12:04:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50QWxDSXhBbGdSc01UQUZ4ZXJlanNxNmY1MFBjcUdrbHg2YXNIdk5Xd3cwdExaNndSNmhrT2U0d2dpbkpLQVRLX0lTSU5iX0ktX2xGQmxR?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T12:10:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 8,
    "keyword": "장인화",
-   "prev_rank": 1,
-   "rank_change": "▼3",
+   "prev_rank": 4,
+   "rank_change": "▼4",
    "traffic": "200+",
-   "heat_score": 69,
+   "heat_score": 57,
    "news_count": 21,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -322,11 +696,11 @@
      "from": "suggest"
     },
     {
-     "label": "장인화 회장 프로필",
+     "label": "장인화 회장",
      "from": "suggest"
     },
     {
-     "label": "장인화 회장",
+     "label": "장인화 회장 프로필",
      "from": "suggest"
     }
    ],
@@ -370,16 +744,16 @@
    "pub_at": "2026-12-30T11:50:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 9,
    "keyword": "테슬라",
-   "prev_rank": 2,
-   "rank_change": "▼3",
+   "prev_rank": 5,
+   "rank_change": "▼4",
    "traffic": "2000+",
-   "heat_score": 87,
+   "heat_score": 75,
    "news_count": 90,
-   "news_new_1h": 2,
+   "news_new_1h": 4,
    "news_provider": "Google News",
-   "summary": "\"테슬라 전동식 도어핸들 조사 확대…370만대 대상\" — 재경일보 등 90건이 함께 보도됐어요.",
+   "summary": "\"테슬라 '주당 420달러'에 주가 상승… 8년 만에 보상 종료\" — 재경일보 등 90건이 함께 보도됐어요.",
    "related_naver": [
     "테슬라 모델y",
     "테슬라 모델3",
@@ -392,11 +766,11 @@
    ],
    "related_topics": [
     {
-     "label": "사이버캡",
+     "label": "조사",
      "from": "news"
     },
     {
-     "label": "조사",
+     "label": "사이버캡",
      "from": "news"
     },
     {
@@ -420,11 +794,25 @@
      "from": "suggest"
     },
     {
-     "label": "테슬라 사이버캡",
+     "label": "테슬라 가격",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "테슬라 '주당 420달러'에 주가 상승… 8년 만에 보상 종료",
+     "source": "재경일보",
+     "published_at": "2026-12-30T13:27:41+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5rMms3dUt6WlE3dF9nUUhQOUVjMndyaGVCLWNaN0pHODhGZE1oTE13eTBIV3RDUWNHSXJfSVpPeWpDaDZ1ZmRtNmlGVQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "미국 당국, 테슬라 370만대 문손잡이 정밀 조사 착수",
+     "source": "재경일보",
+     "published_at": "2026-12-30T13:24:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80RVRxVVdZWWRuSFZuemtMemVxTlhJY2RXSlVDRXJPN0R5aEpMaS1ESE9qMDg0TFBNY2tNbUVDRWVVaEYwemJpS1NxSQ?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "테슬라 전동식 도어핸들 조사 확대…370만대 대상",
      "source": "재경일보",
@@ -445,35 +833,21 @@
      "published_at": "2026-12-30T12:20:25+09:00",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xTVJJUDJwbFYwVWl1M3A1LUFDVWh1VkVGcDBDMGVWSXdhRnFLRWsyNnVmLU1jNnVFSHJwekxOcm1lRnRyV2RUeG5uUXNBMU55alUzX3VraDNCZEg4WEZWM3dpSzBNd2xtWlI2RVRCU3kycmhzbVE?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "[2026년 M7 결산] 주가가 너무 올라 합병도 놓쳤다…테슬라의 얄궂은 1년｜Global Money Club",
-     "source": "중앙일보",
-     "published_at": "2026-12-30T12:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxQmttaWxEeDJDVHQ1akl4UnBTM1BYNFBxY2pTUGxfNDBmWHNSXzc2MV9vSjhDR3RaWnA4UmN1OGNLak1sWHA3azd2ZmhnNERoaFFCSXhjTHJRbWc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "연말 중고차 시세 하락세…테슬라·중국 전기차 희비",
-     "source": "메트로신문",
-     "published_at": "2026-12-30T11:55:16+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LcVVvVjlFazlhb0VHV0hHMlhFeUhnVVlYZlFfT1IyZnA1T1ZCcF9DZmQwUUFOYmhhcmtiZENZWGFITnlrVTE0b09OTXRtbzRINGhzRnByeVVoOFZNZVd3Rg?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T11:40:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 10,
    "keyword": "인공지능",
-   "prev_rank": 4,
-   "rank_change": "▼2",
+   "prev_rank": 6,
+   "rank_change": "▼4",
    "traffic": "2000+",
-   "heat_score": 85,
+   "heat_score": 73,
    "news_count": 100,
-   "news_new_1h": 16,
+   "news_new_1h": 17,
    "news_provider": "Google News",
-   "summary": "\"원자력硏 “질문에 답하던 AI서 ‘함께 일하는 AI’로”\" — 인사이트N파워 등 100건이 함께 보도됐어요.",
+   "summary": "\"인공지능데이터사이언스학과 이수진 교수 연구 팀, ‘2026 ACM SIGGRA…\" — 세종대학교 뉴스룸 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "인공지능 뜻",
     "인공지능 수학",
@@ -506,11 +880,11 @@
      "from": "suggest"
     },
     {
-     "label": "인공지능기본법",
+     "label": "인공지능 뜻",
      "from": "suggest"
     },
     {
-     "label": "인공지능 뜻",
+     "label": "인공지능학과",
      "from": "suggest"
     },
     {
@@ -520,418 +894,42 @@
    ],
    "articles": [
     {
-     "title": "원자력硏 “질문에 답하던 AI서 ‘함께 일하는 AI’로”",
-     "source": "인사이트N파워",
-     "published_at": "2026-12-30T13:17:09+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zYm90cElEdUtMZUI0WVdkTU05UmN0U19jWVFmOHAyaEttWUM2U0J0amk2WkE3R3NQelpXWWpocDdDc3NDX3doOXVxWHpuVnhxTE11cE5SY0Rfa01FNHlpTmFmeE1oUQ?oc=5",
+     "title": "인공지능데이터사이언스학과 이수진 교수 연구 팀, ‘2026 ACM SIGGRAPH Asia’ 포스터 발표 채택",
+     "source": "세종대학교 뉴스룸",
+     "published_at": "2026-12-30T13:31:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1veDlRT0ZkSUlOZFFvVTBwTGc4MlROOW91aGVpLXJsNV9wRjZXdU5qUE55Umt1ODI5dEtWejl0NFFKWkRDLXN3VDB6Vzl1aWhDS2hBamg1aW1FdlZXOW5zZGtFVTRlaXN3WXBWR0dzcUREdWp2MGE0VDlHejkyQQ?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "주안도서관, ‘주안 AI 모아’ 서비스…AI로 맞춤형 책 추천",
-     "source": "미디어생활",
-     "published_at": "2026-12-30T13:08:09+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxS0d6VmZxSDV1TFFHUmQyOUZqXzIwWFhDWVlnMklfc3hkZVg4YURYQ3ZlbFJuQnRPaXJMeVladDJrMWZ2WjBRTTFucndVUXBQRURyQ0hrZFdJTG5UQTBnVmJMLWZOQ29MekpnNzhTNA?oc=5",
+     "title": "엘리스그룹, 부산 산업단지에 첫 엣지 AI 데이터센터 구축",
+     "source": "Chosunbiz",
+     "published_at": "2026-12-30T13:29:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUlZEbmtzMjdtMVREWXBMZkI5R3dNY3ZsWTdVX3NRLTRFYWxmY2NEWm1HT0ZjbE9ua2xieVlQNWEwUl9qSmRnMkUtemdvMTd6cjBuZTRwT1lFVHpnNmRka212cE9QU1psdlJoUnVqbGFRSEhsN3VPbWxtbHNId0xwYkVn0gGWAUFVX3lxTE9uSDNSczFpQ2Q1cFNuMkJ2QXJSQ0dwYWNJOFFZSGRnVDBMNFpCODN0Y3ozVGJjLVU2Uk9XTEY2UzFGVllwQ2hGQWR0RUV2V3VLakN5WDBhU0prNS11TjBvd1YtTFhSYTJ1OXkzVGxvU3BoQTFHeXVUNXJjSmRWdHpzTkZ3VkxZM0lqdUFzNmpwdUJqMmJIdw?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "지케스-바이트브릿지, AIDC 사업협력 위한 업무협약 체결",
+     "title": "숭실대 컴퓨터학부 최봉준 교수, '제36회 과학기술우수논문상' 수상",
      "source": "전자신문",
-     "published_at": "2026-12-30T13:04:15+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE12b3VOWlpNaTBwOWpyc0xsRG52YXU1cmQ5NThYdVBNdzNhWnZ3LXNOczBDRTBRRzg5eXI1eG9HeUdDZEJrTy10SFNoUHZJZw?oc=5",
+     "published_at": "2026-12-30T13:23:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ST3AtdlhqT05iZkxtWUU4X29pa1RoVTBVbnlobDEtaEdlSVNBWWEySjVINy1OdjloVzE5TU5kdjdOXzhmSjZGZVR3SnZ1UQ?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "한국남부발전, 공기업 최초 인공지능 특화 데이터 관리 체계 마련",
-     "source": "에너지코리아뉴스",
-     "published_at": "2026-12-30T13:03:16+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPeVRkQzhXRmVpc3NxUU81a3BWMERjcUFiZEI1aHhjc2ZmemI0NHBxVC1PLThkLU8tT29EOTlLa1hGeThZSEZCOHJQdTRyR0NsM2JDRjMwNGIycG5ZN3B5Z3hGZG5sejBVeFVnTDRFdUc?oc=5",
+     "title": "AI 부정행위 논란... 배움이 중요할까, 자격이 중요할까?",
+     "source": "OhmyNews",
+     "published_at": "2026-12-30T13:23:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc0VGSXVuSzQ4M0MzNVd2Q3JEN2lJaThMQ2lpOWFYRWl5MHp6amNuOHU0V2R3LUVuc0lQVlRlR09QYXdrRko1VXZxcDBiOHMyQUYyM01JMHFjVHE2VVRnbHc5QWFFenVfb0pzdW1pNGQ5UXVUYWZVemRHUGxEUDZqeXBhNUpFOFV4MklDWGlYNDRUcUI2VF81dEVFSURNUDhFZWstR3BLVko?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "\"GPU 수만장 있어도 소용없다\"…中 AI 업계에 닥친 새 난관",
-     "source": "한국경제",
-     "published_at": "2026-12-30T13:00:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BY1ZneVhybE00WW4zbEprYm9DVnBXSjNoTzRrY0M4OWVBYkNscHZHQV9lMWIySnhyREs1VGdtLXZXeFBIZXppOXUtaEd6eWh3VFREeWM1bnVtZw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T11:20:00+09:00"
-  },
-  {
-   "rank": 7,
-   "keyword": "이승엽",
-   "prev_rank": 5,
-   "rank_change": "▼2",
-   "traffic": "100+",
-   "heat_score": 59,
-   "news_count": 30,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"\"남의 아들 같지 않아\"…군인 3명 냉면값에 수육시켜주고 간 이승엽 \"민망해\"…\" — 파이낸셜뉴스 등 30건이 함께 보도됐어요.",
-   "related_naver": [
-    "이승엽 나무위키",
-    "이승엽 와이프",
-    "이승엽 삼성",
-    "이승엽 홈런",
-    "이승엽 건물",
-    "이승엽 변호사",
-    "이승엽 감독",
-    "이승엽 등번호"
-   ],
-   "related_topics": [
-    {
-     "label": "군인",
-     "from": "news"
-    },
-    {
-     "label": "아들",
-     "from": "news"
-    },
-    {
-     "label": "3명",
-     "from": "news"
-    },
-    {
-     "label": "밥값",
-     "from": "news"
-    },
-    {
-     "label": "이승엽 아들",
-     "from": "suggest"
-    },
-    {
-     "label": "이승엽 사인",
-     "from": "suggest"
-    },
-    {
-     "label": "이승엽 아들 군대",
-     "from": "suggest"
-    },
-    {
-     "label": "이승엽 나이",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "\"남의 아들 같지 않아\"…군인 3명 냉면값에 수육시켜주고 간 이승엽 \"민망해\" [따뜻했슈]",
-     "source": "파이낸셜뉴스",
-     "published_at": "2026-12-30T12:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wOU1LWDZlOXpEV0xvcjBPR2NnMC1OaUozc05EX0Z6c1YtZkVsSUNoNVFuY1lCM2tHVERnYkstekUxdzlSU2l1NTU3NjFJc01DYm5lQlk4cjhnQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "금액이 다 아니다, 마음이 따뜻해지는 선행…이승엽, 군인 위해 ‘밥 한끼 대접’ 화제",
-     "source": "MHN스포츠",
-     "published_at": "2026-12-30T11:46:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBlRmhiUHctTjNxbHBtLUNCTG5QblBkMi1PeS1kVUxibnRMVTNGYkNaOUg4NlpCVGluaVhTVmhDQVpRVjM2b3FfZjBPYTUtODVFRE80OVB3bzh1dHhJaU1OZkVHTQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "군인 밥값 몰래 계산한 이승엽 화제…\"입대한 아들 생각에\"",
-     "source": "연합뉴스TV",
-     "published_at": "2026-12-30T11:09:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzZnlkcEctZDkyT0xobXRhUWlrYlZVUlFZNzZoM2czZHlJRlh1THNSNmlrcTk1WTcwMWZVaFp0S054eW8zRDd5S0l0LWFaeXNTbmJCUzR0d05JaWNLSFU3NDhQRUNlTDA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[감동] 선행 배푼 이승엽 전 감독",
-     "source": "인벤",
-     "published_at": "2026-12-30T10:35:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6b205UlFhdERlV3hobEN6OTJrWm5lY0hQTXEzSEZkRHFpUnpzU195V1VYTXlxS2pGN0NRSVljaXJuTWdfU0VWQ0l3THJsZWFFbk1WQ2hBUWQtdm5wMGhn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'국민타자' 이승엽, 군인 3명 밥값 몰래 낸 사연... \"남의 아들 같지 않아서\"",
-     "source": "한국일보",
-     "published_at": "2026-12-30T10:29:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xd3ZBWFRIeHJLUFZTbVRuaHRPN2l3aXczR3FITE9MNVlGcHh6Z1RZVEY4T2p0ejRTZzQxNE1hRF9QZVRlWDB2Mm8yTzNxUmUzTERnVmNvMDBfV3NjZVkzRnBDTEdya2ZDOUpTS3hn0gFzQVVfeXFMTU9EMzdDcExSRjREMW81T2Zmd202WGQtcHpucEh6NHFlVFB2eUxwNFg5SnpLandQb2JnZGJtYkVpeE9JaUkyMHFqdDEtVG11SC0zblh3M0VrM2tQNnRKSUM2b2dWQldjSU5yVGpDVVlRVUxxaw?oc=5",
+     "title": "iM증권, 디지털플랫폼부문 신설…AI·디지털자산 전담 조직 만든다",
+     "source": "매일일보",
+     "published_at": "2026-12-30T13:19:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lYi0wWk9DeC11TkhGTHlPVkFiNTl5Z1hDSnljcG95dkdLVDNzTkNvbFNob2RPQ2xFOEdQNk9QWVFxN3lGXzBJR2hqN0tGXzNXM2xqVWdUVDRhR29FeXFUa0F0bGM?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T11:20:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "전북경찰청",
-   "prev_rank": 6,
-   "rank_change": "▼2",
-   "traffic": "500+",
-   "heat_score": 67,
-   "news_count": 49,
-   "news_new_1h": 3,
-   "news_provider": "Google News",
-   "summary": "\"출장 함께 간 경찰관 폭행 전북경찰청 공무원 감찰조사\" — 뉴시스 등 49건이 함께 보도됐어요.",
-   "related_naver": [
-    "전북경찰청장",
-    "전북경찰청 인사",
-    "전북경찰청 어린이집",
-    "전북경찰청 맛집",
-    "전북경찰청 카페",
-    "전북경찰청 민원실",
-    "전북경찰청 승진",
-    "전북경찰청승진인사"
-   ],
-   "related_topics": [
-    {
-     "label": "경찰관",
-     "from": "news"
-    },
-    {
-     "label": "신생아",
-     "from": "news"
-    },
-    {
-     "label": "자율방범대",
-     "from": "news"
-    },
-    {
-     "label": "학대",
-     "from": "news"
-    },
-    {
-     "label": "전북경찰청장",
-     "from": "suggest"
-    },
-    {
-     "label": "전북경찰청 인사",
-     "from": "suggest"
-    },
-    {
-     "label": "전북경찰청 조직도",
-     "from": "suggest"
-    },
-    {
-     "label": "전북경찰청 홈페이지",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "출장 함께 간 경찰관 폭행 전북경찰청 공무원 감찰조사",
-     "source": "뉴시스",
-     "published_at": "2026-12-30T13:15:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4N0lueGZzS0hkUjdRWktxa2IyMXAyVnozOUFlcjYwbUZPWWk3WWRWRmliTDE0eFdhZWFYMnM2LWdXQ2lXOF9rQnpFRDl2Q0FQSmhiSzBGckZUWmVzR2gxT9IBeEFVX3lxTE96eEZsdFY2TGVxamtoVk9XSlBfN2c1S3ZtNENPUzRlcEpZRFFWbG1KeHRTb1ZCR3hRb0M5aUtiNmdXd25WYXFFWWFZbTNTdlNKbnE0WmFzODZuRWNOZ19YMFQyc2EtOTZCM1FGRDRWX05oeXJYQ0dvVw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "전북경찰청, 같은 부서 경찰관 폭행한 일반직 공무원 감찰",
-     "source": "연합뉴스",
-     "published_at": "2026-12-30T13:02:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53XzY1Z0laenMxR1kxa0hsVVlaWm4xUUpjOXozOWJTT3I0ano4UmpON3I4WXJZNWN5cTR0VTIzMm9KT3pfNURVLXlmMF9zMkR1aDNUOS0zb2VEajTSAWBBVV95cUxNRE9uSWI2Vy1ZZkx5SE5QT3JJMUFGTHdoNTkyemc1blF1X1dtS3RFdjM1aWZycXUtT1gzYmw3dG5TUmZKWVhvT0ZjdDJCZV94bEFNUjR2V3FVZFNEWXMxMjk?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "전북서 4주간 음주운전 213명 적발…지난해보다 11.5% 증가",
-     "source": "프레시안",
-     "published_at": "2026-12-30T12:36:59+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZVmFJVDFBVU1rVkdxTkJFeUthNTNBcE9Cb1VQNUN6OTFIRVNSNG5nQTFCM0ZFdUF5Z1ZTNkpBZWxDVUs5NVJDME9lN0RoVkNDaHhzdkJ4YWNVQ0N1UlZSM1pfYm5wZ2FVVnow?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "전북경찰, 해넘이ㆍ해맞이 행사 대비 특별 교통관리 추진",
-     "source": "전북엔비전",
-     "published_at": "2026-12-30T11:26:09+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10TDE3WW9SZTRrOWVVbVNZemhtSTdpMUYxaVpuSjIxRHRJNWQzUlQxQm9TeWRyNHJ1dHE1d2pkNlpZV29pblBzMlhDTXlaQUdacmtrRWhXMU5QcXBVMU9TaThjZkVZQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "고창종합병원(고창병원), 범죄 피해자 일상 회복 위해 500만원 기탁",
-     "source": "한국IT산업뉴스",
-     "published_at": "2026-12-30T11:24:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1COWg0NTVWMGJYZlMwcGZyLVVDWWl6aDNQNzd0S2pVcEZZVmJrMkwxZ25BOW43QUZRbW9rMndCU1V4MFZXOUVPZ0Y5cFFYZw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T11:10:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "홈플러스",
-   "prev_rank": 7,
-   "rank_change": "▼2",
-   "traffic": "2000+",
-   "heat_score": 76,
-   "news_count": 97,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"MBK 김병주 불기소에 홈플러스 전단채 피해자들 항고\" — 중앙일보 등 97건이 함께 보도됐어요.",
-   "related_naver": [
-    "홈플러스 익스프레스",
-    "홈플러스 인수",
-    "홈플러스 폐점",
-    "홈플러스 휴무일",
-    "홈플러스 문화센터",
-    "홈플러스 회생",
-    "홈플러스 영업",
-    "홈플러스몰"
-   ],
-   "related_topics": [
-    {
-     "label": "김병주",
-     "from": "news"
-    },
-    {
-     "label": "MBK",
-     "from": "news"
-    },
-    {
-     "label": "사태",
-     "from": "news"
-    },
-    {
-     "label": "기소",
-     "from": "news"
-    },
-    {
-     "label": "홈플러스 인수",
-     "from": "suggest"
-    },
-    {
-     "label": "홈플러스 익스프레스",
-     "from": "suggest"
-    },
-    {
-     "label": "홈플러스 폐점",
-     "from": "suggest"
-    },
-    {
-     "label": "홈플러스 휴무일",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "MBK 김병주 불기소에 홈플러스 전단채 피해자들 항고",
-     "source": "중앙일보",
-     "published_at": "2026-12-30T12:48:40+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04V3BwRURFSV9OWXNvT1NoX29BYTZMVXQ4Yk5HU0dLbkU4cFcway16VHFvck95QjBZdHRQRXV1c2piSUk3NjdlT0hxZENiMVFWUlpFclNB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "홈플러스 매각 '시간과의 싸움'…더와이즈 자금조달 난항에 청산 우려",
-     "source": "이투데이",
-     "published_at": "2026-12-30T12:34:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hS1c0V0w2cmlKTzI4TVdTYVhVTlpjUXdWUUNUYTdMdHRaZFBrZDAyT1BVS1BYMWMzQU9VbmJYbUZqSldPN1N3QktaalpYT0hSR09iSg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "공소청 MBK 김병주 불기소에...홈플러스 피해자들 항고 \"수용 못해\"",
-     "source": "조세일보",
-     "published_at": "2026-12-30T12:20:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rSk54R2FpZmp6emVhNnFNSFBDY2pwNm03RUVsR3NtejNZT01rd3NqYTdOcUMxcGZ6ME5VWE00ajFrRDhFb2xJZGg0M00yQ0hqeHFyTjZpaFNmejN1WVlCRUtCamhCemtpUDJIWGs0VU1XSjE0?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'홈플러스 사태' 피해자들 \"MBK 김병주 법정 세워달라\"‥불기소에 항고",
-     "source": "MBC 뉴스",
-     "published_at": "2026-12-30T12:02:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKSkJyR2JQU2U3Y053QndLSFF1SVdSUG55ZmNwdEcxbnlBZEdQdE1PRjBQMzMycmRzczlaZzQtWEo3ZFdpRzhxV2hxejhmSnlTaVExU2k0c0lfRHlkUGY5UE5makRIUUxobXlHTGx5VERrZnM4V3ljRdIBeEFVX3lxTFBYVE9tQmNPWXZIWVhxSDNQbW8xckpVNjNSamxJcVlCTWpfSS1lNFFpRUMtY1VMeXpveE9oOC1tSjVQV2d2ZUQ2RkFzVkd6b2IwVXJmVjdWUERlSTZYT1MzYXk2Tm9EZGdUc0MyM29KeGs3UzlfNXVyXw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "홈플러스 입점 약국 60% 폐업…올해만 27곳 문 닫았다",
-     "source": "데일리팜",
-     "published_at": "2026-12-30T12:00:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yWV9OWUZBd2Z2dkV0UnJBNXZDM0szUm5paVdFMzZOWkRzdzhXZkpFbU9fcVhqdktJcngxWERJRE1xV3JfcnBIUmZLMWRrR1J5SGRIbjR3?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T11:00:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "엑소",
-   "prev_rank": 9,
-   "rank_change": "▼1",
-   "traffic": "500+",
-   "heat_score": 64,
-   "news_count": 81,
-   "news_new_1h": 6,
-   "news_provider": "Google News",
-   "summary": "\"[공식] 첸백시, 엑소 퇴출…SM \"내년 1월 8일부로 엑소 멤버 아냐\"\" — 스포츠조선 등 81건이 함께 보도됐어요.",
-   "related_naver": [
-    "엑소 나무위키",
-    "엑소 수호",
-    "엑소 카이",
-    "엑소 세훈",
-    "엑소 디오",
-    "엑소 백현",
-    "엑소 찬열",
-    "엑소 첸"
-   ],
-   "related_topics": [
-    {
-     "label": "SM",
-     "from": "news"
-    },
-    {
-     "label": "첸백시",
-     "from": "news"
-    },
-    {
-     "label": "종료",
-     "from": "news"
-    },
-    {
-     "label": "멤버",
-     "from": "news"
-    },
-    {
-     "label": "엑소더스",
-     "from": "suggest"
-    },
-    {
-     "label": "엑소시스트",
-     "from": "suggest"
-    },
-    {
-     "label": "엑소 수호",
-     "from": "suggest"
-    },
-    {
-     "label": "엑소 카이",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "[공식] 첸백시, 엑소 퇴출…SM \"내년 1월 8일부로 엑소 멤버 아냐\"",
-     "source": "스포츠조선",
-     "published_at": "2026-12-30T13:21:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPLW5nM3NRQWh1b256OHZXdDNQbVByRFBBay11VXJjbHF2bVJlUXd2R0QwZlVseGcwYkdzNUo4X1lPaVN4N09xWGR3VXFoYTRuVy1sY1BvNEFPQ2ZYMmFhZl8xalVEX2ZleGlmRTgtSHFPREpWd0Rpb0RNbzd3ZnFqaGROWDg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "결국 돌아선 엑소·첸백시…내년 1월 완전한 남남으로",
-     "source": "스포츠동아",
-     "published_at": "2026-12-30T13:09:10+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9haG0wb2M0c09SMFR3U29lY29QcVAxSG00WDlOWmpYNUVvSHZtMTFsNy1pRVZaWk0wZGQ3TWttMEVWRFBISUtKZGVuNzdGTDJ3MHVzZWJYTGpxTXplcXE4STBaSmJRRHNfMkJSSXR3?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "엑소 첸백시, 2027년 1월 8일부터 멤버 제외",
-     "source": "재경일보",
-     "published_at": "2026-12-30T13:03:40+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ESUlmR2ZCNTFqZkFSc1FSajJGcWRjZGZSRTZpc2ZQM1FsNXpOQmZSSlpfdFdCWWUyYm1BR0ZiaDdCdTdmUHZWMXZYMA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "첸백시, 결국 엑소 완전 탈퇴…SM “내년 1월 8일부터 멤버 아냐”",
-     "source": "스포츠서울",
-     "published_at": "2026-12-30T13:03:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85cEVuN2ZESWxtNHRKcFBON0VfX1AyalJ4b2dfdHdqS3Vla0NVTm1YOVB5ZUN2ak9XVzFIVjVhbGI3Q2ZmS0VHRlZjREF3RVYwQXdlS3JEaGQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "첸·백현·시우민, 결국 엑소 탈퇴…SM과 3년 반 갈등 끝 결별",
-     "source": "한국연예스포츠신문",
-     "published_at": "2026-12-30T12:52:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oeFBtMzBKYnZWa2tERmlEYVZMekdBZV84T0VjdU54d0owRXpBODM0M2o2VkRsMTR5d3BqdW0zN0xrZXpYN2NKMFRNdnhsSGFFTFhsclpDLVBzdWVsZ1VodUFRbEx0amloTUE?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T10:40:00+09:00"
   }
  ],
  "daily": [
@@ -939,67 +937,67 @@
    "rank": 1,
    "keyword": "설현",
    "heat_score": 100,
-   "peak_heat": 93,
-   "appearances": 19,
+   "peak_heat": 85,
+   "appearances": 18,
    "best_rank": 1,
-   "total_heat": 1527.0,
+   "total_heat": 1434.0,
    "news_count": 85,
    "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-30T01:55:25+09:00",
+   "first_seen": "2026-12-30T02:10:33+09:00",
    "last_seen": "2026-12-30T06:10:23+09:00",
    "in_realtime": false
   },
   {
    "rank": 2,
    "keyword": "ai",
-   "heat_score": 97,
-   "peak_heat": 91,
-   "appearances": 19,
+   "heat_score": 96,
+   "peak_heat": 82,
+   "appearances": 18,
    "best_rank": 2,
-   "total_heat": 1474.0,
+   "total_heat": 1383.0,
    "news_count": 100,
    "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-30T01:55:25+09:00",
+   "first_seen": "2026-12-30T02:10:33+09:00",
    "last_seen": "2026-12-30T06:10:23+09:00",
    "in_realtime": false
   },
   {
    "rank": 3,
    "keyword": "김진수",
-   "heat_score": 85,
-   "peak_heat": 81,
-   "appearances": 19,
+   "heat_score": 84,
+   "peak_heat": 76,
+   "appearances": 18,
    "best_rank": 4,
-   "total_heat": 1292.0,
+   "total_heat": 1211.0,
    "news_count": 57,
    "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-30T01:55:25+09:00",
+   "first_seen": "2026-12-30T02:10:33+09:00",
    "last_seen": "2026-12-30T06:10:23+09:00",
    "in_realtime": false
   },
   {
    "rank": 4,
    "keyword": "감염",
-   "heat_score": 83,
-   "peak_heat": 87,
-   "appearances": 17,
+   "heat_score": 82,
+   "peak_heat": 77,
+   "appearances": 16,
    "best_rank": 5,
-   "total_heat": 1262.0,
+   "total_heat": 1175.0,
    "news_count": 88,
    "traffic": "500+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-30T01:55:25+09:00",
+   "first_seen": "2026-12-30T02:10:33+09:00",
    "last_seen": "2026-12-30T05:40:44+09:00",
    "in_realtime": false
   },
@@ -1008,90 +1006,90 @@
    "keyword": "종합 부동산 세",
    "heat_score": 80,
    "peak_heat": 79,
-   "appearances": 19,
+   "appearances": 18,
    "best_rank": 3,
-   "total_heat": 1220.0,
+   "total_heat": 1143.0,
    "news_count": 16,
    "traffic": "500+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-30T01:55:25+09:00",
+   "first_seen": "2026-12-30T02:10:33+09:00",
    "last_seen": "2026-12-30T06:10:23+09:00",
    "in_realtime": false
   },
   {
    "rank": 6,
    "keyword": "우물",
-   "heat_score": 61,
+   "heat_score": 60,
    "peak_heat": 67,
-   "appearances": 16,
+   "appearances": 15,
    "best_rank": 6,
-   "total_heat": 932.0,
+   "total_heat": 865.0,
    "news_count": 46,
    "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-30T01:55:25+09:00",
+   "first_seen": "2026-12-30T02:10:33+09:00",
    "last_seen": "2026-12-30T05:25:23+09:00",
    "in_realtime": false
   },
   {
    "rank": 7,
    "keyword": "피싱",
-   "heat_score": 61,
-   "peak_heat": 66,
-   "appearances": 16,
+   "heat_score": 60,
+   "peak_heat": 58,
+   "appearances": 15,
    "best_rank": 9,
-   "total_heat": 926.0,
+   "total_heat": 860.0,
    "news_count": 79,
    "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-30T01:55:25+09:00",
+   "first_seen": "2026-12-30T02:10:33+09:00",
    "last_seen": "2026-12-30T05:25:23+09:00",
    "in_realtime": false
   },
   {
    "rank": 8,
    "keyword": "영덕군청",
-   "heat_score": 59,
+   "heat_score": 58,
    "peak_heat": 64,
-   "appearances": 16,
+   "appearances": 15,
    "best_rank": 6,
-   "total_heat": 895.0,
+   "total_heat": 835.0,
    "news_count": 28,
    "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-30T01:55:25+09:00",
+   "first_seen": "2026-12-30T02:10:33+09:00",
    "last_seen": "2026-12-30T05:25:23+09:00",
    "in_realtime": false
   },
   {
    "rank": 9,
    "keyword": "장동민",
-   "heat_score": 52,
+   "heat_score": 51,
    "peak_heat": 61,
-   "appearances": 16,
+   "appearances": 15,
    "best_rank": 6,
-   "total_heat": 787.0,
+   "total_heat": 735.0,
    "news_count": 15,
    "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-30T01:55:25+09:00",
+   "first_seen": "2026-12-30T02:10:33+09:00",
    "last_seen": "2026-12-30T05:25:23+09:00",
    "in_realtime": false
   },
   {
    "rank": 10,
    "keyword": "삼성전기",
-   "heat_score": 39,
+   "heat_score": 42,
    "peak_heat": 67,
    "appearances": 9,
    "best_rank": 10,
