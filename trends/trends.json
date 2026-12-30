@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-30",
- "updated_at": "2026-12-30T19:25:24+09:00",
- "updated_at_unix": 1798626324,
+ "updated_at": "2026-12-30T19:40:22+09:00",
+ "updated_at_unix": 1798627222,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,18 +22,18 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 10,
-   "total": 657,
+   "ok": 9,
+   "total": 626,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": null
+   "ok": 1,
+   "total": 12,
+   "http": 200
   },
   "news_provider_last": "google_news",
-  "news_provider": "Google News",
-  "fetched_at": "2026-12-30T19:25:24+09:00"
+  "news_provider": "Bing News · Google News",
+  "fetched_at": "2026-12-30T19:40:22+09:00"
  },
  "realtime": [
   {
@@ -43,10 +43,10 @@
    "rank_change": "-",
    "traffic": "2000+",
    "heat_score": 88,
-   "news_count": 14,
-   "news_new_1h": 0,
+   "news_count": 15,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"엑소 수호도 '손절'..'김태희♥' 비, \"범죄 은폐 행사\" 미얀마 공연 강행…\" — 조선일보 등 14건이 함께 보도됐어요.",
+   "summary": "\"비·김태희 살던 청담동 빌라 경매 3회 유찰…최저가 33억원\" — 재경일보 등 15건이 함께 보도됐어요.",
    "related_naver": [
     "김태희 리즈",
     "김태희 나무위키",
@@ -59,6 +59,10 @@
    ],
    "related_topics": [
     {
+     "label": "청담동",
+     "from": "news"
+    },
+    {
      "label": "허경환",
      "from": "news"
     },
@@ -67,11 +71,7 @@
      "from": "news"
     },
     {
-     "label": "미얀마",
-     "from": "news"
-    },
-    {
-     "label": "50억",
+     "label": "살던",
      "from": "news"
     },
     {
@@ -92,6 +92,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "비·김태희 살던 청담동 빌라 경매 3회 유찰…최저가 33억원",
+     "source": "재경일보",
+     "published_at": "2026-12-30T19:21:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9KeGItdVpSMlp5MjgzODYtbF8tMEdIN3F3VmVEMzlRdmQ1cWswNG5sbzA1QVg5d2lUUWc1WkdjQTlzOEU5c2p4UXh6cw?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "엑소 수호도 '손절'..'김태희♥' 비, \"범죄 은폐 행사\" 미얀마 공연 강행하나[Oh!쎈 이슈]",
      "source": "조선일보",
@@ -118,13 +125,6 @@
      "source": "스타뉴스",
      "published_at": "2026-12-29T20:31:30+09:00",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQUpreDIzWkRjMk52QmUyMzJUMGVod2NsNUNlTHVENnRJVzZIYjFtRk9hcUp0Sk9aazNTdG9leWFkak1vMDNKXzZmaUdlTUJGcXc4REdqdHRwVVJnb21zWk5Oc1E0TmJoOGwyUk02Wm5HQWNHRk9vTldqcmhfLUdKRA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "허경환 \"나도 변우석 느낌\"…예비 신부는 `김태희+송혜교`급?",
-     "source": "마이데일리",
-     "published_at": "2026-12-29T09:42:29+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPbUFtS1FVQkRsZko3Szh4Yjl1Ti1KYnJtOWNXdng5SXN0VXM1cFBuQjFfV3Q0SzdNdTBYYVVId3hWbmQzVFhvSlpuTjNJb2ktVmhuTHJ1M2ZlSjdFMlNxaw?oc=5",
      "provider": "google_news"
     }
    ],
@@ -169,11 +169,11 @@
      "from": "news"
     },
     {
-     "label": "보스턴 다이내믹스 주가",
+     "label": "보스턴 다이내믹스 유상 증자",
      "from": "suggest"
     },
     {
-     "label": "보스턴 다이내믹스 유상 증자",
+     "label": "보스턴 다이내믹스 주가",
      "from": "suggest"
     },
     {
@@ -230,11 +230,11 @@
    "prev_rank": 3,
    "rank_change": "-",
    "traffic": "100+",
-   "heat_score": 71,
-   "news_count": 32,
+   "heat_score": 65,
+   "news_count": 12,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"김경화 둘째 딸 수시 6관왕 비결은, 합격까지 어떤 준비 했나\" — 재경일보 등 32건이 함께 보도됐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"김경화, 자식농사 성공에 벅찬 마음…서·연·고 합격증서 공개하며 \"6관왕 성공\"\" — 조선비즈 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "김경화아나운서",
     "김경환",
@@ -247,15 +247,15 @@
    ],
    "related_topics": [
     {
+     "label": "서울대",
+     "from": "news"
+    },
+    {
      "label": "6관왕",
      "from": "news"
     },
     {
      "label": "수시",
-     "from": "news"
-    },
-    {
-     "label": "서울대",
      "from": "news"
     },
     {
@@ -281,39 +281,39 @@
    ],
    "articles": [
     {
-     "title": "김경화 둘째 딸 수시 6관왕 비결은, 합격까지 어떤 준비 했나",
-     "source": "재경일보",
-     "published_at": "2026-12-30T17:06:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oQ0xKMTNITEVpTDRNamVvN09uUExPTWZlRlhsRmg1MUdxTkVQLS1JZnBFMzJXeHprOFFrQUNNSWRSQ001cE9HQnFxWQ?oc=5",
-     "provider": "google_news"
+     "title": "김경화, 자식농사 성공에 벅찬 마음…서·연·고 합격증서 공개하며 \"6관왕 성공\"",
+     "source": "조선비즈",
+     "published_at": "2026-12-30T11:31:00+09:00",
+     "url": "https://biz.chosun.com/entertainment/tv/2026/12/30/HBQWIYZWMZRGMMDDGA3GMNDDGI/",
+     "provider": "bing_news"
     },
     {
-     "title": "김경화 둘째 딸 수시 6관왕…\"집안 금기어 서울대\" 뚫고 올킬",
-     "source": "내외일보",
-     "published_at": "2026-12-30T16:54:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QYUNPemVqSTVCWmxuWi1lX1lxdGJGYXBNa3NaN3JvYTNaU2Y5Vk10WnpzTlIydWxERXRXV0dpVXdxOWZpRkkyZ0x1VWVqZ045THlVWHUxbUJvbzJDTmxObnZsZTZYeU13eVNJR2g1Zw?oc=5",
-     "provider": "google_news"
+     "title": "김경화, 둘째 딸 수시 6관왕…서울대·연세대·고려대 동시 합격",
+     "source": "뉴스핌",
+     "published_at": "2026-12-30T11:07:00+09:00",
+     "url": "https://www.newspim.com/news/view/20261230000432",
+     "provider": "bing_news"
     },
     {
-     "title": "김경화 둘째 딸 수시 6관왕…서울대 합격",
-     "source": "톱스타뉴스",
-     "published_at": "2026-12-30T16:15:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmUkNfYWdnWDhqMTVhSk5uejBJczhySHNqSEJBenZQVmdkeUp4bk04Rlo5elpYV1hPWV95X2psemxGY3E0QS04WmpyYlVwSVFvZ185aHJsaUNJeUxZdFQzM1JfTzlJR3ctZm9GNm9YeGhrZw?oc=5",
-     "provider": "google_news"
+     "title": "자식 농사 초대박이네…딸, 서울대·연대·고대 줄줄이 합격했다는 '유명 방송인'",
+     "source": "위키트리",
+     "published_at": "2026-12-30T11:07:00+09:00",
+     "url": "https://www.wikitree.co.kr/articles/1187565",
+     "provider": "bing_news"
     },
     {
-     "title": "김경화, 둘째 딸 수시 6관왕…서울대부터 연·고대까지 줄줄이 합격",
-     "source": "entersia.net",
-     "published_at": "2026-12-30T15:53:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01ZERMLTEzUVM3Wk9aN3FXejNCZGlvWjhfQ0NJalRnZlVpSGtzSGNiSVlES0Zmb2NYM2tJYk95N2tQTU9HbnM0LXRIRkVyUXluckFn?oc=5",
-     "provider": "google_news"
+     "title": "이 순간 기다려… 김경화 둘째 딸, 서울대·고려대·연대·성균관대 등 수시 6관 [IS하이컷]",
+     "source": "일간스포츠 on MSN",
+     "published_at": "2026-12-30T11:04:20+09:00",
+     "url": "https://www.msn.com/ko-kr/news/other/%EC%9D%B4-%EC%88%9C%EA%B0%84-%EA%B8%B0%EB%8B%A4%EB%A0%A4-%EA%B9%80%EA%B2%BD%ED%99%94-%EB%91%98%EC%A7%B8-%EB%94%B8-%EC%84%9C%EC%9A%B8%EB%8C%80-%EA%B3%A0%EB%A0%A4%EB%8C%80-%EC%97%B0%EB%8C%80-%EC%84%B1%EA%B7%A0%EA%B4%80%EB%8C%80-%EB%93%B1-%EC%88%98%EC%8B%9C-6%EA%B4%80-is%ED%95%98%EC%9D%B4%EC%BB%B7/ar-AA2kBoBz",
+     "provider": "bing_news"
     },
     {
-     "title": "김경화, 자식농사 대박 터뜨렸다…둘째도 SKY 동시 합격 '수시 6관왕'",
-     "source": "SPOTV NEWS",
-     "published_at": "2026-12-30T15:40:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Mc3pSbGNLejlUcHhXRXl6TzNaZlBNeDFuM2lpRWo4MUxYY2s3RFdPdDFuVWtZU3BPNXRjbGtCZ2JuUkc0aUlmZEtVX2ZZN2RlNHVRR2dKV3dvZDRmaDRNcXZnVEZMUUF1cGhEV3RFVHc?oc=5",
-     "provider": "google_news"
+     "title": "김경화, 둘째 딸 '수시 6관왕' 경사 \"SKY 전부 최초합\" [소셜in]",
+     "source": "iMBC 연예",
+     "published_at": "2026-12-30T10:48:00+09:00",
+     "url": "https://enews.imbc.com/m/Detail/529902",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-30T18:00:00+09:00"
@@ -326,9 +326,9 @@
    "traffic": "500+",
    "heat_score": 84,
    "news_count": 100,
-   "news_new_1h": 0,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"아이유, 신곡 KBS 방송 부적격 판정에 \"가사 수정 완료\"[공식]\" — SPOTV NEWS 등 100건이 함께 보도됐어요.",
+   "summary": "\"아이유 신곡 ‘굿 걸 레시피’ KBS 방송 부적격\" — 재경일보 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "아이유 나무위키",
     "아이유베개",
@@ -375,6 +375,13 @@
    ],
    "articles": [
     {
+     "title": "아이유 신곡 ‘굿 걸 레시피’ KBS 방송 부적격",
+     "source": "재경일보",
+     "published_at": "2026-12-30T19:05:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEUDVmN00yemxsZExlUHZNaDBsSnJsdEg4WWJXcDZPOVYtTnhfMHV1TUs0OGw0RW8ta1BCQ2o2NDVWVTM0TG1LbEVPTQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "아이유, 신곡 KBS 방송 부적격 판정에 \"가사 수정 완료\"[공식]",
      "source": "SPOTV NEWS",
      "published_at": "2026-12-30T18:11:15+09:00",
@@ -401,13 +408,6 @@
      "published_at": "2026-12-30T17:49:59+09:00",
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WMlRhZkpNOEdMbGVUS3FHWDJTMHFZcXd0eVBjQ0NKMUdSXzJYdWNwWXVjYktTNERsUm85cGtJay1QYzkzWUxwbXZXUGVoaUZuYnlHNEdyd255V05K0gFXQVVfeXFMT3kxcUVOLWxOYjk5VUVGeUdJRlVRbVBwSmpsaUxKZWNySVBzajV3dUdVY1hBSFIwa2dqeUplUjgzQTdzYy12RC1NUk1rcVRDZl9FeVBTR3pF?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "아이유, 신곡 '굿 걸 레시피' KBS 방송 부적격 판정…가사 수정",
-     "source": "Queen 이코노미퀸",
-     "published_at": "2026-12-30T17:03:31+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NOG5GMTRQVjN2S29LckMwLUxTRkRqRXAwSmFDLWxaUjNxQU5YamtsZFVqc095d0ljN3ZFNkY2VVRTU21jTjhfSTVvRlg2Ukw5YTgyWk1IVUpMdEJmOHp3STVHTUJGUjBr?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T18:00:00+09:00"
@@ -419,10 +419,10 @@
    "rank_change": "-",
    "traffic": "200+",
    "heat_score": 66,
-   "news_count": 20,
+   "news_count": 21,
    "news_new_1h": 4,
    "news_provider": "Google News",
-   "summary": "\"수원 삼성 이태석 영입…유럽 진출 1년 만에 복귀\" — 재경일보 등 20건이 함께 보도됐어요.",
+   "summary": "\"이태석재단에 연말 나눔 행렬…뚜쥬르개발 1억원 기탁\" — 글로벌뉴스통신GNA 등 21건이 함께 보도됐어요.",
    "related_naver": [
     "이태석 신부",
     "이태석 신부님",
@@ -443,11 +443,11 @@
      "from": "news"
     },
     {
-     "label": "영입",
+     "label": "행렬",
      "from": "news"
     },
     {
-     "label": "행렬",
+     "label": "영입",
      "from": "news"
     },
     {
@@ -468,6 +468,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "이태석재단에 연말 나눔 행렬…뚜쥬르개발 1억원 기탁",
+     "source": "글로벌뉴스통신GNA",
+     "published_at": "2026-12-30T19:25:42+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaM3dMVnVKS3hDLWJXVG5aME1nSF9xbF9uTzk5WmxfVFJ6SWU3TmtrWVBwS1FSeWhIRlh5YlVSbW9xRUItZVZROWRoeXpfVUw5dW1xZ0hXSElDNTQzZnpmVnV1VW5Ea19Ndkw1d2p4azIzUXQx?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "수원 삼성 이태석 영입…유럽 진출 1년 만에 복귀",
      "source": "재경일보",
@@ -495,13 +502,6 @@
      "published_at": "2026-12-30T18:31:03+09:00",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0ydkNLTF83d1RQZHZOeHVyNjNFNEJHMmtJd0ROcjlhcTl0dWl1N0hFb0E3Q3FRMlU1RDRuNXo2MDh5TXNnMWtuT0w2YV9wOU8xNmFFMmFsTEY4QzVZakVpbUdYUHZHeGlQYWdhYUtR?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "[공식발표] \"파란 유니폼 입을 줄 꿈에도 몰랐다\" 이정효의 수원, '서울 출신' 이태석 품었다...'국가대표 풀백'까지 전격 영입",
-     "source": "조선일보",
-     "published_at": "2026-12-30T18:24:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV2hEY0ZQV3QxZS1xNDNfNGxlb1VNSGI0ZVdFT3NUS3VrMVdyYjJtOVA4aGc4WG1fUXM0Q2EzQjctQTJBblJCNmtkTTFvRWgzS1RQSTVGWW5vMTZHc2JiNjEzZVFlbU1ROE5YamRGUEFFbGpUeG9xUXJWZmpXRUFZSE0yYw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T17:50:00+09:00"
@@ -514,7 +514,7 @@
    "traffic": "500+",
    "heat_score": 78,
    "news_count": 99,
-   "news_new_1h": 3,
+   "news_new_1h": 1,
    "news_provider": "Google News",
    "summary": "\"‘삼전닉스’, 사상 첫 분기 영업익 동반 100조 넘는다\" — 이데일리 등 99건이 함께 보도됐어요.",
    "related_naver": [
@@ -545,7 +545,7 @@
      "from": "news"
     },
     {
-     "label": "삼전닉스주가",
+     "label": "삼전닉스 야간선물",
      "from": "suggest"
     },
     {
@@ -557,7 +557,7 @@
      "from": "suggest"
     },
     {
-     "label": "삼전닉스 야간선물",
+     "label": "삼전닉스 뜻",
      "from": "suggest"
     }
    ],
@@ -608,9 +608,9 @@
    "traffic": "2000+",
    "heat_score": 82,
    "news_count": 100,
-   "news_new_1h": 8,
+   "news_new_1h": 4,
    "news_provider": "Google News",
-   "summary": "\"이재명 대통령, 초대 공소청 수장에 이정현 차장검사 지명\" — 국제뉴스 등 100건이 함께 보도됐어요.",
+   "summary": "\"李, 검찰총장 후보 이정현 차장 지명(종합)\" — 국제신문 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "이정현 검사 프로필"
    ],
@@ -632,23 +632,30 @@
      "from": "news"
     },
     {
-     "label": "이정현 검사 프로필",
-     "from": "suggest"
-    },
-    {
-     "label": "이정현 검사 고향",
-     "from": "suggest"
-    },
-    {
      "label": "이정현 검사장",
      "from": "suggest"
     },
     {
-     "label": "이정현 검사 부인",
+     "label": "이정현 검사 학력",
+     "from": "suggest"
+    },
+    {
+     "label": "이정현 대검찰청 차장 검사",
+     "from": "suggest"
+    },
+    {
+     "label": "이정현 대검 차장 검사",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "李, 검찰총장 후보 이정현 차장 지명(종합)",
+     "source": "국제신문",
+     "published_at": "2026-12-30T19:27:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbEVXWGZyaWxiRHRmVzBmaFFCU29mR2FfQVh6NjVpR1I2M0s5bm85bS11dGxQWGhvSDdWQ0ppY0xQMmx2T2k0ZW1kRVJ4WnY2MGVGMDNEZmF4R2NHSkpselpEVEUySVNJbDZlY19PSVNvSkJQX1QzWEQ4LTJVaUpjcFVKNFJITEpya09v?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "이재명 대통령, 초대 공소청 수장에 이정현 차장검사 지명",
      "source": "국제뉴스",
@@ -676,13 +683,6 @@
      "published_at": "2026-12-30T18:34:44+09:00",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBfUkp1TTd4eF84NGk2OVQxWURBc2Q4dl8tMVVrYklfZWdwbnh3Z2pYZ1U3Tl9QdURmU2JEQTZrbWpkcFFiYnpDWTdPUmk4dS1PWHh3Qk43dlhueVVOMy1fbG1jM0JzbWRtWWRkUnB2bmhLQ3lIVFJqeQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "이정현 검찰총장 후보자 \"막중한 책임 느껴\"",
-     "source": "뉴시스",
-     "published_at": "2026-12-30T18:33:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TZmJRWThaQ0FiVHdDOVZIRVNlSE5sXzV5TUpMNllELUlDZlRHYmhxQTJNMlhsY2JpeG1xWnhBLW9GWTZKR2cwZjNQQlVmVWtIbE90cnM1YU9UdGl6RHhWMQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T17:00:00+09:00"
@@ -694,10 +694,10 @@
    "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 72,
-   "news_count": 57,
+   "news_count": 56,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"‘미스터트롯4’ 31일 방송…마스터 예심 진선미 공개\" — 재경일보 등 57건이 함께 보도됐어요.",
+   "summary": "\"‘미스터트롯4’ 31일 방송…마스터 예심 진선미 공개\" — 재경일보 등 56건이 함께 보도됐어요.",
    "related_naver": [
     "미스터트롯4",
     "미스터트롯4 재방송",
@@ -791,7 +791,7 @@
    "news_count": 100,
    "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"이정현 검찰총장 후보 '李 공소취소'에 \"국민 눈높이에 맞게 판단할 것\"\" — 파이낸셜뉴스 등 100건이 함께 보도됐어요.",
+   "summary": "\"李, 검찰총장 후보 이정현 차장 지명(종합)\" — 국제신문 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "21대 대통령 후보",
     "kbs 연예대상 후보",
@@ -812,11 +812,11 @@
      "from": "news"
     },
     {
-     "label": "후보에",
+     "label": "지명",
      "from": "news"
     },
     {
-     "label": "지명",
+     "label": "후보에",
      "from": "news"
     },
     {
@@ -838,6 +838,20 @@
    ],
    "articles": [
     {
+     "title": "李, 검찰총장 후보 이정현 차장 지명(종합)",
+     "source": "국제신문",
+     "published_at": "2026-12-30T19:27:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbEVXWGZyaWxiRHRmVzBmaFFCU29mR2FfQVh6NjVpR1I2M0s5bm85bS11dGxQWGhvSDdWQ0ppY0xQMmx2T2k0ZW1kRVJ4WnY2MGVGMDNEZmF4R2NHSkpselpEVEUySVNJbDZlY19PSVNvSkJQX1QzWEQ4LTJVaUpjcFVKNFJITEpya09v?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이정현 검찰총장 후보 “대통령 공소취소, 법과 원칙 따라 판단”",
+     "source": "경기일보",
+     "published_at": "2026-12-30T19:24:46+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wSTJ1b2tsWm5JLVRzc1pHdDFtV3RULXRZb3ZuUGcxVkdLLWVKTmlINmhjV2U5Z2ZxM1hleTdCZWtBX0NPR1l4bXlzM09aVWRJVTRGbUNRbDJFMTA?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "이정현 검찰총장 후보 '李 공소취소'에 \"국민 눈높이에 맞게 판단할 것\"",
      "source": "파이낸셜뉴스",
      "published_at": "2026-12-30T18:35:48+09:00",
@@ -856,20 +870,6 @@
      "source": "KBS 뉴스",
      "published_at": "2026-12-30T18:20:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1adUdXY3lxaV9scV84NzZ3ME02Q2VnX1ktaXpBZHhsX0tfdzQ4TnF1YkVpSEg3b1htc18zUHFHUldUSE9VTi1FNnd1OUVxV2FVaV9zQmY3bzJDbU0?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[속보] 이정현 검찰총장 후보, 李 공소 취소 질문에 “법과 원칙에 따라 판단”",
-     "source": "Chosunbiz",
-     "published_at": "2026-12-30T18:20:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNTRHRVN6NndxOEN0TTZMY015SVMyRk1MRmluUlI3V2JYUF9jenZKcFgybDVNc09TTnVoMFFqSF9VRFBHYzdfTHNoOWxMbVM0RHRJVjNtYmtpdHpVNFZyMzM1UU5iVjBabzFjLUp0b2VYeXFOOHFXVThSeHMxN0xnOUNhSdIBlwFBVV95cUxPUUNOXy0zc3BQMEVPNTlGNTVRUzR3bkR1SERYbnhibkN5ZElkNDBwQ1h5YTZxbVh2Nnc1YjFFV2ZNcGJWZnhYdVBCSURJcnluNGNFc0dYZkJ5NnhKS0R6VndVRDlrYVhqRmUtWENQV0poTXM2NlVuWUUyVl9UWnhiWTlReDdEdTdGVEdOMWRiWTJ4a1ZIcG1J?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "고려아연, MBK·영풍 감사위원 후보 공모 비판…책임경영 촉구",
-     "source": "1코노미뉴스",
-     "published_at": "2026-12-30T18:05:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QWTVpTHI1dTAwaS1kRk9aRkNPTjBlNGcwelNQYlU0bE01akpuWEVfQ1lxa0s3ZzhpUDgzMWp4SVZneEpXNUVLcUN5VkFfR080ZkFCZ1JmM1ZxS0NnV0xKcTVQNVZZU3ItTHMwazQ3Wmg?oc=5",
      "provider": "google_news"
     }
    ],
@@ -953,10 +953,10 @@
      "provider": "google_news"
     },
     {
-     "title": "日 소니·파나소닉 빠지고 中 급부상… 韓 '초격차'로 반격 [미리보는 CES 2027]",
+     "title": "韓 '제조 내공' 입힌 로봇, 美中 패권 흔든다 [미리보는 CES 2027]",
      "source": "파이낸셜뉴스",
-     "published_at": "2026-12-30T18:10:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MZTVrdnhfZzY1UmNHS2ZCNUp4NkRHb3hmbGxTQXVsM3l2REdFMndXWVpXN1ItTU1LQVhteWhIZlk2ZVpHeWRISVIyRFlSbVJRSGJMckNUaVJrZw?oc=5",
+     "published_at": "2026-12-30T18:10:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wdnFJdVUxMV9wRHgwZHZNeTRfUkNtYmV6UG9vanp1ZVpSRWdJWlVxZmh3VkVIbFQyZEhBSTBUV3RkN2lhWVU4dTJGXzJ0T01LcUtkQkZ0Q09ydw?oc=5",
      "provider": "google_news"
     },
     {
@@ -973,63 +973,12 @@
  "daily": [
   {
    "rank": 1,
-   "keyword": "부모",
-   "heat_score": 100,
-   "peak_heat": 94,
-   "appearances": 8,
-   "best_rank": 1,
-   "total_heat": 692.0,
-   "news_count": 100,
-   "traffic": "5000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-30T15:40:27+09:00",
-   "last_seen": "2026-12-30T17:10:26+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 2,
-   "keyword": "2026 mbc 방송연예대상",
-   "heat_score": 97,
-   "peak_heat": 94,
-   "appearances": 8,
-   "best_rank": 1,
-   "total_heat": 673.0,
-   "news_count": 100,
-   "traffic": "500+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-30T15:25:24+09:00",
-   "last_seen": "2026-12-30T16:55:21+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 3,
-   "keyword": "김의겸",
-   "heat_score": 96,
-   "peak_heat": 99,
-   "appearances": 8,
-   "best_rank": 1,
-   "total_heat": 666.0,
-   "news_count": 92,
-   "traffic": "1000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-30T17:10:26+09:00",
-   "last_seen": "2026-12-30T18:55:24+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 4,
    "keyword": "ces",
-   "heat_score": 96,
+   "heat_score": 100,
    "peak_heat": 100,
-   "appearances": 8,
+   "appearances": 9,
    "best_rank": 1,
-   "total_heat": 662.0,
+   "total_heat": 731.0,
    "news_count": 100,
    "traffic": "1000+",
    "summary": "\"가전·완성차 강자들 떠난 자리…60주년 CES 주역 바뀐다\" — 마켓인 등 100건이 함께 보도됐어요.",
@@ -1044,13 +993,64 @@
     "삼성전자"
    ],
    "first_seen": "2026-12-30T17:40:24+09:00",
-   "last_seen": "2026-12-30T19:25:24+09:00",
+   "last_seen": "2026-12-30T19:40:22+09:00",
    "in_realtime": true
+  },
+  {
+   "rank": 2,
+   "keyword": "부모",
+   "heat_score": 95,
+   "peak_heat": 94,
+   "appearances": 8,
+   "best_rank": 1,
+   "total_heat": 692.0,
+   "news_count": 100,
+   "traffic": "5000+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-30T15:40:27+09:00",
+   "last_seen": "2026-12-30T17:10:26+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 3,
+   "keyword": "2026 mbc 방송연예대상",
+   "heat_score": 92,
+   "peak_heat": 94,
+   "appearances": 8,
+   "best_rank": 1,
+   "total_heat": 673.0,
+   "news_count": 100,
+   "traffic": "500+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-30T15:25:24+09:00",
+   "last_seen": "2026-12-30T16:55:21+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 4,
+   "keyword": "김의겸",
+   "heat_score": 91,
+   "peak_heat": 99,
+   "appearances": 8,
+   "best_rank": 1,
+   "total_heat": 666.0,
+   "news_count": 92,
+   "traffic": "1000+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-30T17:10:26+09:00",
+   "last_seen": "2026-12-30T18:55:24+09:00",
+   "in_realtime": false
   },
   {
    "rank": 5,
    "keyword": "나주시",
-   "heat_score": 94,
+   "heat_score": 89,
    "peak_heat": 82,
    "appearances": 9,
    "best_rank": 1,
@@ -1066,8 +1066,31 @@
   },
   {
    "rank": 6,
+   "keyword": "이정현 검사",
+   "heat_score": 87,
+   "peak_heat": 100,
+   "appearances": 7,
+   "best_rank": 1,
+   "total_heat": 638.0,
+   "news_count": 100,
+   "traffic": "2000+",
+   "summary": "\"李, 검찰총장 후보 이정현 차장 지명(종합)\" — 국제신문 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "이정현 검사 프로필"
+   ],
+   "related_topics": [
+    "검찰총장",
+    "지명",
+    "대통령"
+   ],
+   "first_seen": "2026-12-30T18:10:25+09:00",
+   "last_seen": "2026-12-30T19:40:22+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 7,
    "keyword": "박건우",
-   "heat_score": 91,
+   "heat_score": 86,
    "peak_heat": 76,
    "appearances": 9,
    "best_rank": 1,
@@ -1082,9 +1105,9 @@
    "in_realtime": false
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "서경석",
-   "heat_score": 86,
+   "heat_score": 81,
    "peak_heat": 76,
    "appearances": 9,
    "best_rank": 1,
@@ -1099,9 +1122,9 @@
    "in_realtime": false
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "성과급",
-   "heat_score": 86,
+   "heat_score": 81,
    "peak_heat": 99,
    "appearances": 7,
    "best_rank": 1,
@@ -1116,9 +1139,9 @@
    "in_realtime": false
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "동구",
-   "heat_score": 85,
+   "heat_score": 80,
    "peak_heat": 100,
    "appearances": 7,
    "best_rank": 1,
@@ -1130,23 +1153,6 @@
    "related_topics": [],
    "first_seen": "2026-12-30T09:55:24+09:00",
    "last_seen": "2026-12-30T11:25:24+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 10,
-   "keyword": "배우",
-   "heat_score": 84,
-   "peak_heat": 82,
-   "appearances": 8,
-   "best_rank": 2,
-   "total_heat": 581.0,
-   "news_count": 100,
-   "traffic": "200+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-30T16:55:21+09:00",
-   "last_seen": "2026-12-30T18:40:34+09:00",
    "in_realtime": false
   }
  ],
