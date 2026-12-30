@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-30",
- "updated_at": "2026-12-30T21:40:24+09:00",
- "updated_at_unix": 1798634424,
+ "updated_at": "2026-12-30T21:55:23+09:00",
+ "updated_at_unix": 1798635323,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 6,
+   "ok": 5,
    "total": 10
   },
   "google_suggest": {
@@ -22,27 +22,471 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 9,
-   "total": 451,
+   "ok": 8,
+   "total": 415,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 1,
-   "total": 10,
+   "ok": 2,
+   "total": 21,
    "http": 200
   },
   "news_provider_last": "google_news",
   "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-30T21:40:24+09:00"
+  "fetched_at": "2026-12-30T21:55:23+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "weather tomorrow",
+   "keyword": "내일 날씨",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "2000+",
-   "heat_score": 74,
+   "traffic": "100000+",
+   "heat_score": 100,
+   "news_count": 100,
+   "news_new_1h": 3,
+   "news_provider": "Google News",
+   "summary": "\"[날씨] 내일 전국 눈…새해 첫날 서울 -14도, 한파\" — 연합뉴스TV 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "서울 내일 날씨",
+    "부산 내일 날씨",
+    "대구 내일 날씨",
+    "대전 내일 날씨",
+    "인천 내일 날씨",
+    "제주 내일 날씨",
+    "제주도 내일 날씨",
+    "천안 내일 날씨"
+   ],
+   "related_topics": [
+    {
+     "label": "전국",
+     "from": "news"
+    },
+    {
+     "label": "내일날씨",
+     "from": "news"
+    },
+    {
+     "label": "아침",
+     "from": "news"
+    },
+    {
+     "label": "추위",
+     "from": "news"
+    },
+    {
+     "label": "내일 날씨 서울",
+     "from": "suggest"
+    },
+    {
+     "label": "내일 날씨 알려 줘",
+     "from": "suggest"
+    },
+    {
+     "label": "내일 날씨 어때",
+     "from": "suggest"
+    },
+    {
+     "label": "내일 날씨 서울특별시",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "[날씨] 내일 전국 눈…새해 첫날 서울 -14도, 한파",
+     "source": "연합뉴스TV",
+     "published_at": "2026-12-30T21:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rVWFDTVJzd2RlMW5sTEdjSWZzTGlJUmxiVHpHV004SVgwTVk0emdaU1ZVUG1Ebk1QdERsd1BaVW0zNC1sblV6OTlJQi1WSnctN1AtenFjMDgyckIwcE9NU1QtUjRnQlU?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[날씨/XR] 내일 전국 눈·비…새해부터 한파",
+     "source": "SBS 뉴스",
+     "published_at": "2026-12-30T21:21:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTTN5UllYVkdfWmp0R0t1TEdCckhwQ1NreXFRMlpLY2lYc1lFczhfeTQ5bmlzRUNJNDdrZXkteGlYZXllRXVqbFZIOEN6Sm5MR3RybVBKNkUyQzNkeHo3VUNxdWxhVGhVQWZWa2diU3dCa0RabTJyWVZIVUQxRmtWSzJ1ZUxSNXJ2VjVvS2VXQdIBZkFVX3lxTE9NR3dxV3NjNEhRVFE4Yi0tQ0d0d0tRNy15UWlOUGc2LTE5MVR3WXVlSVlHSVlBb1FEei1iaEQweTI3N3FaWHNDdTRCSXZtSWNfRnhPakx0c1dOaXVuUXR6bVIwSndGZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[내일날씨] 올해 마지막 해넘이 보기 어려울 듯… 비·눈 내려",
+     "source": "아이뉴스24",
+     "published_at": "2026-12-30T20:59:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wNEdETV9uN0VZYWhZVXRkdkZYSDF6M1JZSWN0NnJzVWJROUtobTE2UHozM19XekZib1ByZGdrZDR2OF8tM194emxqTQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[8날씨] 오후부터 밤까지 가끔 눈 또는 비... 기온 평년보다 높아",
+     "source": "Tbc.co.kr",
+     "published_at": "2026-12-30T20:52:54+09:00",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUG1lVkM1R1JHNzFlaS16bGswbW43M3gzU2FxeXZ2TGZGSHhNMFZQdXJzLTFTdFhVWVlobVJtWTdnTjNSWS1ETEE1NEpPMXZsT0NaYnBLS2g2S2RJU1M1bTBpTnM4cWE1QTk2ZDFnNV9hc2J1UzJoWDV3VGYydnRhM2xMbFlOZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[날씨] 대전·세종·충남 내일부터 눈…새해 첫날 강력 한파",
+     "source": "KBS 뉴스",
+     "published_at": "2026-12-30T20:26:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RSkdXQ05TN2U3SHNKczNhRWxNUm9GbmVyUFU1YzYzY2hGUTBEelRjNk5QV2pRb05VcFpuUVFmSUlVYW42b3l6Ulo5R2RnTElZV3lubVZ4aURIbzA?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T20:50:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "베냐민 네타냐후",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 67,
+   "news_count": 37,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"또 관저 안 비우는 네타냐후…새 총리는 호텔살이\" — 아시아경제 등 37건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "관저",
+     "from": "news"
+    },
+    {
+     "label": "호텔",
+     "from": "news"
+    },
+    {
+     "label": "총리",
+     "from": "news"
+    },
+    {
+     "label": "이스라엘",
+     "from": "news"
+    },
+    {
+     "label": "베냐민 네타냐후 나무위키",
+     "from": "suggest"
+    },
+    {
+     "label": "베냐민 네타냐후 나무",
+     "from": "suggest"
+    },
+    {
+     "label": "베냐민 네타냐후 이스라엘 총리",
+     "from": "suggest"
+    },
+    {
+     "label": "베냐민 네타냐후 학력",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "또 관저 안 비우는 네타냐후…새 총리는 호텔살이",
+     "source": "아시아경제",
+     "published_at": "2026-12-30T20:35:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fXzBrZjQ0Vk9vRDYxSmJlamp5cWZpQXBNNGVaYjQ5Z2ZvUUxGeHMwQzl2cnBxY29kOWtrb0kyWXZ3dkNRVWwySmhTVTVnRzY4VWxyWGZUVkE4eW5ORUpwQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "네타냐후, 또 관저서 버틴다…현직 이스라엘 총리는 호텔 신세",
+     "source": "한겨레",
+     "published_at": "2026-12-30T20:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONE5mVGV1bzRhTFZmS2tnbVpORDZkMS1PSV9LMFIwaVFCOGN1SnZUVkhlN1lGeGcycmU0WEphV2RLVUpVc2xkR3JZemZJTGZHV29KYUNMQ0wzZmNpLU41Wi1rai1FanhDYVA0b09yVHhjYUtueFdiSnk5WnY4ZG9QZjRR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "선거 지고도 방 안 빼는 네타냐후, 관저서 버티기… 현직 총리는 호텔 신세",
+     "source": "한국일보",
+     "published_at": "2026-12-30T18:54:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ua2VDY0NJbTJpbVdFa1o1alpoWXJvTGIwelRCODBZVTFNWlppVC05dDhtM0xmUVNXUEswRVg1cmFYVjhjaDcyMkUtSDNZTURuSWl2VlBaNE92bWY4UzFiZnhmbmVDc0J5b0VKemdB0gFzQVVfeXFMT09kMmhVTVY2akpoZHFudTVlY21VaTNXdGpWWno4SHlkSVJRR1lsT0V6UVhlTzAyRjdXU2RYdThFWm1wMW1YN3B0X1BHOTJ0RWtTWExYaFRzeVBjYWItTldjUU1nYVoxM2hqZTh2Qlg2dEZ1RQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'뒤끝작렬' 네타냐후, 총리 관저 퇴거 거부",
+     "source": "SBS Biz",
+     "published_at": "2026-12-30T18:12:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE52emNUeEpSaFlpOHpJRndDMnh2RldtSi1jaEFIc0hibXJsaWNLc2NwaHdfQ2F1ZHk3RmxKdXpNSktYUXJTZGw1M2k5X1hqTGY0alFn0gFYQVVfeXFMTkItQ0MwQXJjYTRqQ1BXQ0NqRVBYSmpjSGVFUWVNMTRKRWNHaXdPWldwVDVXNkg5alhOYVkzVl9rOXFWN3RRdmxnNFR4QVhCNVNTY1JkWFFPZA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘실각 뒤끝’ 네타냐후 “방 못 빼”…새 총리는 호텔 생활",
+     "source": "동아일보",
+     "published_at": "2026-12-30T18:06:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VbnE0V2VMcUdaSDZiaWp2OXlPYk9Db2VyNTl2Zk1hTGs2cmg3VWZRUUxjV3ZuTHZCdWw1MXV5RmlsWVJzclhibU1Gb29iY3RaUUh4RHFmNjhsV215YU1US2dLZ2MzWnZ2NExnbWFEWXZGV2PSAWZBVV95cUxNSzZlT240MEJ3ZUhWbWp5Q1ZKVFZMa0p3eEIzY3o4S0lFRTdXUXBCbVpNaTFTMEluVTN2YTBYM2VDQjJoX0ZsaEhGNFZQcWxqRDNJMVRTUlVxQ2RtaktZWHZWTEstN1E?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T20:50:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "이데일리",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 70,
+   "news_count": 100,
+   "news_new_1h": 12,
+   "news_provider": "Google News",
+   "summary": "\"영하 5도 새벽 버스 오르다 '털썩'…승객 살린 20년 차 버스기사\" — 이데일리 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "이데일리 문화대상",
+    "이데일리tv",
+    "이데일리온",
+    "팜이데일리",
+    "이데일리 함진희",
+    "이데일리엠",
+    "이데일리 뉴스",
+    "이데일리 구독"
+   ],
+   "related_topics": [
+    {
+     "label": "AI",
+     "from": "news"
+    },
+    {
+     "label": "특징주",
+     "from": "news"
+    },
+    {
+     "label": "인사",
+     "from": "news"
+    },
+    {
+     "label": "오픈AI",
+     "from": "news"
+    },
+    {
+     "label": "이데일리tv",
+     "from": "suggest"
+    },
+    {
+     "label": "이데일리온",
+     "from": "suggest"
+    },
+    {
+     "label": "이데일리 성향",
+     "from": "suggest"
+    },
+    {
+     "label": "이데일리 문화대상",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "영하 5도 새벽 버스 오르다 '털썩'…승객 살린 20년 차 버스기사",
+     "source": "이데일리",
+     "published_at": "2026-12-30T21:39:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRW8ydWhrb3g3b0M3ZnNYNERTUTlzYmU5TWlTakl1OXVENVVRNzc0aTZiMzV6dDhpaTdzdlVEekxUNVZEUGNKM1RjWm5ubXE4U1BqWF93cHJPejJGdWZBaVBvY3JyLWVfYnQ4RmIzUlA2cTVGVWVJVHE4NkxnSmY5ZQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "크레센트 에너지 최선호주...데번 에너지 제외 - 레이먼드 제임스",
+     "source": "이데일리",
+     "published_at": "2026-12-30T21:35:47+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUkVfWkt5RGQzU0p5WmhWSzJxWWxjZHUxRUNGSUFRWHFqazlvWnFCUV9rbmZ4Qmh4Z3ZDMUdOZjhhQUFidU5VTlVLUjVoNFFmZ2w2R2pNdVNpclFOVm9sWEVjaHRQb0dZMjFzalhyOUVlQ0lfUlpQd1pDSThkUlM4eg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김정은 '전면 지원' 약속에, 러시아 \"北과 관계 발전 중요\"",
+     "source": "이데일리",
+     "published_at": "2026-12-30T21:25:47+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQnVvZHc2N0hIcTVFejFUdkUyOVhXZzRtcG40YWhZN1RBVFo0NWsyMHF2NmJ0TEhUQ3hYanR3bW9wS3BJd2xmMGVmMFBocjJUcUUxVUJhTTRlQ3BiQTBnbmNLdEc1NWVPMlVmWm9lQ0NIVTV4c1dNR29SamM3TW03ag?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[美특징주]잇단 해킹 소식에 보안주 들썩…옥타·지스케일러, 개장 전 강세",
+     "source": "이데일리",
+     "published_at": "2026-12-30T21:20:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSXlqOVVud05KbXotc3FETFF3ZUw3cUQteVZoOHROYjZXSWxPTEtXN2RPczhFNFpMOVU4dnFaQ0tQcUhVMjlSaFRfbEtrMzVDYTNiN3FhczVYcHdKVWNjeWRWdzljUjdmMElHWTdxa2VFLXpWem1JeDdVQzhZZk1vVQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "日 닛케이지수 올해 21% 뛰었다…6만1000선 마감",
+     "source": "이데일리",
+     "published_at": "2026-12-30T21:17:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeFk1NUJfejhqSF9VeU9pNGdHak55Vi0tU28xa3NsR0ZUaVVXQUJEQVJXMXlPVUp6OVhOLUFlMlpNUXhpZ0ViRjRoRlB1MzZIVEMxTXA5UkcwaGlGUGxvNFdyR3ljTE5rSlZPV1lVeVhZOFJUUUFCZEYzQjFuYUFSeA?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T20:50:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "погода завтра",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "1000+",
+   "heat_score": 61,
+   "news_count": 11,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"Зимы ещё нет, а реки уже могут выйти из бер…\" — Press.lv 등 11건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "погода завтра ансан",
+     "from": "suggest"
+    },
+    {
+     "label": "погода завтра в кишинёве",
+     "from": "suggest"
+    },
+    {
+     "label": "погода завтра украина",
+     "from": "suggest"
+    },
+    {
+     "label": "погода завтра сеул",
+     "from": "suggest"
+    },
+    {
+     "label": "погода завтра минск",
+     "from": "suggest"
+    },
+    {
+     "label": "погода завтра москва",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "Зимы ещё нет, а реки уже могут выйти из берегов: погода на Новый год",
+     "source": "Press.lv",
+     "published_at": "2026-12-30T13:46:00+09:00",
+     "url": "https://press.lv/post/zimy-eshhyo-net-a-reki-uzhe-mogut-vyjti-iz-beregov-pogoda-na-novyj-god",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Порывистый ветер и мокрый снег обещают в Беларуси 31 декабря: какая погода будет в Минске?",
+     "source": "Blizko.by",
+     "published_at": "2026-12-30T13:28:00+09:00",
+     "url": "https://blizko.by/notes/poryvistyy-veter-i-mokryy-sneg-obeschayut-v-belarusi-31-dekabrya-kakaya-pogoda-budet-v-minske-_nm2",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Петербуржцам рассказали, какая погода будет 31 декабря и в начале январе",
+     "source": "Петербургский дневник",
+     "published_at": "2026-12-30T12:52:00+09:00",
+     "url": "https://spbdnevnik.ru/news/2026-12-30/peterburzcam-rasskazali-kakaia-pogoda-budet-31-dekabria-i-v-nacale-ianvare",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Погода на Кипре на среду, 30 декабря",
+     "source": "kiprinform",
+     "published_at": "2026-12-30T09:01:00+09:00",
+     "url": "https://www.kiprinform.com/news/pogoda-na-kipre-2026-12-30/",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Погода в Таганроге 30 декабря: снова пасмурно, почти безветренно, возможен дождь, фиксируется ...",
+     "source": "taganrogprav",
+     "published_at": "2026-12-30T08:46:00+09:00",
+     "url": "https://taganrogprav.ru/pogoda-v-taganroge-30-dekabrya-snova-pasmurno-pochti-bezvetrenno-vozmozhen-dozhd-fiksiruetsya-magnitnaya-burya/",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-30T20:40:00+09:00"
+  },
+  {
+   "rank": 5,
+   "keyword": "불",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 66,
+   "news_count": 100,
+   "news_new_1h": 2,
+   "news_provider": "Google News",
+   "summary": "\"대전 초등학교 급식실서 불…260명 대피\" — 연합뉴스TV 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "불후의명곡",
+    "불꽃야구",
+    "불 환율",
+    "불가리",
+    "불닭볶음면",
+    "불국사",
+    "불가리 목걸이",
+    "불스원샷"
+   ],
+   "related_topics": [
+    {
+     "label": "아파트",
+     "from": "news"
+    },
+    {
+     "label": "청주",
+     "from": "news"
+    },
+    {
+     "label": "1명",
+     "from": "news"
+    },
+    {
+     "label": "대전",
+     "from": "news"
+    },
+    {
+     "label": "붉은사막",
+     "from": "suggest"
+    },
+    {
+     "label": "붉은 양",
+     "from": "suggest"
+    },
+    {
+     "label": "붉은장미",
+     "from": "suggest"
+    },
+    {
+     "label": "불가리",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "대전 초등학교 급식실서 불…260명 대피",
+     "source": "연합뉴스TV",
+     "published_at": "2026-12-30T21:22:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iMjNSTkpFZzNYeWlnTnU5eVRjZHAxRTc5b0pXQzdBamZCaTEyTXdvUWp4MHNzRE1mc0hXQWtUYVQ0RHRXMnFycGlPSnJZakJmR3UtNlRNSTF1LXpZc2dGN05Eb0Q1Nk0?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "용인 처인구 근린생활시설 불…기숙사 4명 대피해 인명피해 없어",
+     "source": "국제뉴스",
+     "published_at": "2026-12-30T21:08:42+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85Y1hYRXpmbnRtcHVJR1IyWFUtT2k3NjkteWcydlhJUy1HcWp5R0RoTDB1VkNaYTVhZXVJemNaLTRNQmJyb0trNHJYS2FiOW54UExtbmNtamFwV21CVWhZakFiRlZLYU9BR09xSHln?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘또 불날라’ 잠 설친 판자촌 “앞날 더 막막”",
+     "source": "경향신문",
+     "published_at": "2026-12-30T20:50:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12Qk5vZDExRFA1Vjg5cWxfWmpiWVowUHh1ai1rdnhpVFpXbzh1MkhTR0ZKTl85TTVxQzBGNkZwQi0xbDkwQkhJc1c0cnJaZ3dhMXFiTlA2VG90QdIBX0FVX3lxTE5nRWg0Q3MtZmR6bk9HNUpGeGhiWDZTbWtPbGlLbk9CSkszTDA5a2RYRmhFS1NoMFY4UnBmVndIZGZGWkFEWUJNTmtXNFRlSFNzTHN4YjAtUkZuQ1VPZ2xR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"불이야\" 돌연 아수라장…침대 통째 밀며 180명 피했다",
+     "source": "SBS 뉴스",
+     "published_at": "2026-12-30T20:50:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCME5NMnZaUlNJTnBnUzJydVFCLS1NbXpNSHFwZl9PdGNBQ3FEUHRPUWZ5SWcwdE1wN0lMaHFkbnQ4azJIX2ZaOFROdl8zWktwelk5VzdYdk9UYTdaTTRMWXZ1cmt4dnRkZFHSAWZBVV95cUxOUThCNmptSGpzTWRUaUtZWEk1SWIxdWYxczJtVFJNOGhnajlSUVcxZE1kOGZfY0RYaWV1ME93clBuVzFJczU3VFBwaGt1Ql9CY05JVHZUM1Zick9SbjE2ck9pZUQyOFE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"불이야\" 돌연 아수라장…침대 통째 밀며 180명 피했다",
+     "source": "news.sbs.co.kr",
+     "published_at": "2026-12-30T20:50:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcWV4WGxDV0k2NzBqZmFXWlR4ekJtTzFCQ1AyX3VhZWIwbFV0R1NTbFlwbVZCZkpjbHBmRnpRZGlnc3JmRHZURkpUcXVIZ0tuTDFzMWN4X0t2OTNzYzJJZmpGRzdZWnE2cXREVU9kR2duaDNCQlItM0RzUXc1ZWhFNXhiaU43amZ1RjNVdURDWQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T20:40:00+09:00"
+  },
+  {
+   "rank": 6,
+   "keyword": "weather tomorrow",
+   "prev_rank": 1,
+   "rank_change": "▼5",
+   "traffic": "5000+",
+   "heat_score": 57,
    "news_count": 6,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -122,12 +566,12 @@
    "pub_at": "2026-12-30T20:30:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 7,
    "keyword": "thời tiết ngày mai",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "1000+",
-   "heat_score": 69,
+   "prev_rank": 2,
+   "rank_change": "▼5",
+   "traffic": "2000+",
+   "heat_score": 53,
    "news_count": 8,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -207,16 +651,16 @@
    "pub_at": "2026-12-30T20:30:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 8,
    "keyword": "cuaca besok",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "▼5",
    "traffic": "500+",
-   "heat_score": 65,
+   "heat_score": 46,
    "news_count": 10,
    "news_new_1h": 0,
    "news_provider": "Bing News",
-   "summary": "\"Cuaca Bali besok, Kamis 31 Desember 2026: J…\" — TribunNews.com on MSN 등 10건이 함께 보도됐어요.",
+   "summary": "\"Prakiraan cuaca Yogyakarta, besok Kamis 31…\" — TribunNews.com on MSN 등 10건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -254,10 +698,17 @@
    ],
    "articles": [
     {
-     "title": "Cuaca Bali besok, Kamis 31 Desember 2026: Jembrana berstatus siaga hujan sangat lebat disertai petir",
+     "title": "Prakiraan cuaca Yogyakarta, besok Kamis 31 Desember 2026, BMKG: Didominasi hujan ringan",
      "source": "TribunNews.com on MSN",
-     "published_at": "2026-12-30T09:58:18+09:00",
-     "url": "https://www.msn.com/id-id/cuaca/meteorologi/cuaca-bali-besok-kamis-31-desember-2026-jembrana-berstatus-siaga-hujan-sangat-lebat-disertai-petir/ar-AA2kBdSl",
+     "published_at": "2026-12-30T11:30:46+09:00",
+     "url": "https://www.msn.com/id-id/cuaca/meteorologi/prakiraan-cuaca-yogyakarta-besok-kamis-31-desember-2026-bmkg-didominasi-hujan-ringan/ar-AA2kBrg6",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Prakiraan Cuaca Jawa Tengah Kamis 31 Desember 2026 Besok, Waspada Hujan Disertai Petir",
+     "source": "Tribunjateng.com",
+     "published_at": "2026-12-30T11:02:00+09:00",
+     "url": "https://jateng.tribunnews.com/jawa-tengah/1277169/prakiraan-cuaca-jawa-tengah-kamis-31-desember-2026-besok-waspada-hujan-disertai-petir",
      "provider": "bing_news"
     },
     {
@@ -280,24 +731,17 @@
      "published_at": "2026-12-30T05:24:00+09:00",
      "url": "https://infobanua.co.id/2026/12/30/cuaca-papua-besok-hujan-merata-di-seluruh-wilayah/",
      "provider": "bing_news"
-    },
-    {
-     "title": "Prakiraan Cuaca Kota Manado Besok Kamis 31 Desember 2026, Info BMKG Hampir Semua Kecamatan Cerah",
-     "source": "Tribun Manado",
-     "published_at": "2026-12-30T04:55:00+09:00",
-     "url": "https://manado.tribunnews.com/manado/1905463/prakiraan-cuaca-kota-manado-besok-kamis-31-desember-2026-info-bmkg-hampir-semua-kecamatan-cerah",
-     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-30T20:30:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 9,
    "keyword": "커피믹스",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 4,
+   "rank_change": "▼5",
    "traffic": "2000+",
-   "heat_score": 75,
+   "heat_score": 56,
    "news_count": 34,
    "news_new_1h": 7,
    "news_provider": "Google News",
@@ -386,16 +830,16 @@
    "pub_at": "2026-12-30T20:30:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 10,
    "keyword": "이재시",
-   "prev_rank": 1,
-   "rank_change": "▼4",
+   "prev_rank": 5,
+   "rank_change": "▼5",
    "traffic": "500+",
-   "heat_score": 66,
-   "news_count": 29,
+   "heat_score": 47,
+   "news_count": 30,
    "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"이재시 “대화하면 할수록 되게 좋았다”…이승훈과 가까워져\" — 재경일보 등 29건이 함께 보도됐어요.",
+   "summary": "\"이재시 둘러싼 이승훈·최상문 경쟁, 새 국면 맞는다\" — 재경일보 등 30건이 함께 보도됐어요.",
    "related_naver": [
     "이재시 이재아",
     "이재시 나무위키",
@@ -424,10 +868,6 @@
      "from": "news"
     },
     {
-     "label": "이재식",
-     "from": "suggest"
-    },
-    {
      "label": "이재시 나이",
      "from": "suggest"
     },
@@ -436,11 +876,22 @@
      "from": "suggest"
     },
     {
+     "label": "이재식",
+     "from": "suggest"
+    },
+    {
      "label": "이재시 미드",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "이재시 둘러싼 이승훈·최상문 경쟁, 새 국면 맞는다",
+     "source": "재경일보",
+     "published_at": "2026-12-30T21:26:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1nV3h6ai1FYm9DRE50Ty0zV3d5WDU1bW5ld2xVQi1qaWxFTk12c0k1M1ZNOFBNbm5Ram1WTXNiMXJLcFEzNGowcUx5TQ?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "이재시 “대화하면 할수록 되게 좋았다”…이승훈과 가까워져",
      "source": "재경일보",
@@ -468,477 +919,9 @@
      "published_at": "2026-12-30T19:55:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12ZUdkcllVbXc0Q1F4ek1KTXNGeGVVbTJyUkwzRXlGX0JNdVpINkk0cHphdE5NTUxaNE5Sd0pHMFoyZG1mU1JRdGJkblNLWnBvSEdLWFdB?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "‘이동국 딸’ 이재시, 연프 출연하더니 인기 대박… “내가 데려가도 될까요?” (내연애3)",
-     "source": "일간스포츠",
-     "published_at": "2026-12-30T15:51:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMTXZhVjh5OGNMY2NXSlV6di00TjR1c2VjbGFrOTB5QUt1Y2U0UHFYcDZuYlhqNGc2cGhtcUpWX2ZqTzJQa1pvdmpaUEU1d2sxY2VqRXZyQjZoLWs?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T19:50:00+09:00"
-  },
-  {
-   "rank": 6,
-   "keyword": "미스터 트롯 4",
-   "prev_rank": 2,
-   "rank_change": "▼4",
-   "traffic": "10000+",
-   "heat_score": 81,
-   "news_count": 80,
-   "news_new_1h": 3,
-   "news_provider": "Google News",
-   "summary": "\"'미스터트롯4' 31일 3회, 마스터 예심 최종 진·선·미 공개…송필근 도전·…\" — 제민일보 등 80건이 함께 보도됐어요.",
-   "related_naver": [
-    "미스터트롯4",
-    "미스터트롯4 재방송",
-    "미스터트롯4 ott",
-    "미스터트롯4 참가자명단",
-    "미스터트롯4 심사위원",
-    "미스터트롯4방송날짜",
-    "미스터트롯4 참가자",
-    "미스터트롯4 최종순위"
-   ],
-   "related_topics": [
-    {
-     "label": "미스터트롯4",
-     "from": "news"
-    },
-    {
-     "label": "도전",
-     "from": "news"
-    },
-    {
-     "label": "예심",
-     "from": "news"
-    },
-    {
-     "label": "진선미",
-     "from": "news"
-    },
-    {
-     "label": "미스터 트롯 4 다시 보기",
-     "from": "suggest"
-    },
-    {
-     "label": "미스터 트롯 4 우승자",
-     "from": "suggest"
-    },
-    {
-     "label": "미스터 트롯 4회 다시 보기",
-     "from": "suggest"
-    },
-    {
-     "label": "미스터 트롯 4 언제 하나요",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "'미스터트롯4' 31일 3회, 마스터 예심 최종 진·선·미 공개…송필근 도전·본선 '삼인전' 예고",
-     "source": "제민일보",
-     "published_at": "2026-12-30T20:49:31+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vOF80U3NuelI0Qy1YV01QUFdDQnNyWkZsVjBsakxJcjFTRTBwcExBeDlSWkhkUEFvcFcxS3FtVDF5WVR0UE5NbG9FOUpoWFpCOUx6QjlRRERGOHUtRHdJZ2hseUJXZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "미스터트롯4 3회, 마스터 예심 마지막 무대 공개",
-     "source": "재경일보",
-     "published_at": "2026-12-30T20:48:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5kczVDcTYtZFB5X1lNbDZOWnFQVzdlZ0VuQmV4ZGNpanBaeUEwLWYwXzlWNU9pX2hiWUVCV2NUY2x4c24yWHozVl9Xaw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘미스터트롯4’ 송필근의 새 도전…31일 예심 결승 공개",
-     "source": "재경일보",
-     "published_at": "2026-12-30T20:44:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5keXc5TFh4X2ZQNmVWRTNKVjVlcnZoT2lxZHFJYTVPUlV4WWs5S1JlVzZIU09ISEtyMnVqcEpuemFGU3o1dVRxeENMbw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "미스터트롯4 송필근, 건강 회복 후 트로트 가수 도전",
-     "source": "재경일보",
-     "published_at": "2026-12-30T20:18:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBiN1d5UkFGQkt0ci1XQUM3bU0tUldSc3pIWTFwNWlCMGpjRWdGNTZ1YWtBQ3JXOFpfVVE0X0VfenQ0VHA0M25kdUNIbw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘미스터트롯4’ 마스터 김용빈 울고 박지현 울컥…예심 진선미 31일 가려진다",
-     "source": "위키트리",
-     "published_at": "2026-12-30T20:05:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sYm9ObmE3YmJBUHVYRGdadHNYQkxaWlVLMS1YVG1XMk9QTDNwRk5kV0JuS2ZvblVxeHA2QXp1bDUzeXRFREloQjlVUElIV3VaSmNLejZB?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T19:40:00+09:00"
-  },
-  {
-   "rank": 7,
-   "keyword": "반도체산업",
-   "prev_rank": 3,
-   "rank_change": "▼4",
-   "traffic": "200+",
-   "heat_score": 63,
-   "news_count": 93,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"전남광주통합특별시, ‘반도체 노동특례’ 입장 번복 논란 반박...혁신당에 사과…\" — CWN 등 93건이 함께 보도됐어요.",
-   "related_naver": [
-    "반도체산업갤러리",
-    "한국반도체산업협회",
-    "반도체 산업",
-    "반도체산업협회",
-    "반도체 산업기사",
-    "반도체 산업 책",
-    "반도체 산업단지",
-    "반도체 산업안전기사"
-   ],
-   "related_topics": [
-    {
-     "label": "수주",
-     "from": "news"
-    },
-    {
-     "label": "동부건설",
-     "from": "news"
-    },
-    {
-     "label": "SK하이닉스",
-     "from": "news"
-    },
-    {
-     "label": "돌파",
-     "from": "news"
-    },
-    {
-     "label": "반도체산업갤러리",
-     "from": "suggest"
-    },
-    {
-     "label": "반도체산업협회",
-     "from": "suggest"
-    },
-    {
-     "label": "반도체산업 경쟁력 강화 및 지원에 관한 특별법",
-     "from": "suggest"
-    },
-    {
-     "label": "반도체산업 마이너 갤러리",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "전남광주통합특별시, ‘반도체 노동특례’ 입장 번복 논란 반박...혁신당에 사과 요구",
-     "source": "CWN",
-     "published_at": "2026-12-30T18:34:59+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Ba1JHSXRyd0ZoaDdwN09qNVkxSGRYVnVmRHFCSVZ0ZzY2NmFpUFF3dmlrTTQ3MXRybkpiNTdmMmdHVlZYeTBIQnJ6SFZhNG13cVNmc2Rsb1hQMUlZY19lRFJn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[송·신년사] 김이강 서구청장, 반도체·도심융합특구 연계... 주민 삶이 빛나는 첨단도시로",
-     "source": "뉴스워커",
-     "published_at": "2026-12-30T18:34:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aV0NtVnJWeG80Wkt4RDJnMHJRLXR2Z2Vid2htTVI5REswRzdRT2ViUkpHbXd4d2U5bEZTd0ZXblRhcTNnRE9Hc2V3eHdfSmRnTzJCTkJSbzZjNWYyc1ExRVdzMDFTZzhTNGxmZmE4dm3SAXRBVV95cUxOTEkycWF0ZHloZ2MxVlpJaHUwZ3kwMWRabzN5X0F4UHo5V0hNc1lhaEVXcFhETWJFR1czbUoyaUtkNmRSSkc5YWdYcmNCWXRsUnQ4aXIzczVkR0NTckk4VXI0V1R1SjdTX1RjdW43T2NoR2xsTQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "반도체 노동특례 시장 발언 놓고 전남광주시·혁신당 설전",
-     "source": "연합뉴스",
-     "published_at": "2026-12-30T18:07:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaNkxkWVQ4WDB5QWhVUUh4UWI0MzNiYjFxSS0ySGtSejFhbHNlOXdpRmJsSXc3MjBGQktQLUdzSDUyT2R4VE10R0VSbFl5WHprT1ZYWVdna2htX03SAWBBVV95cUxNRG81SFZmSmRFRjQ2QlhSR3JtUWk1TDBpZHhsZ2JfTkxfOVgxZ0IxNGM3TlNRUWt5R0pHQzFvYmFETVQza3dfMG92a1hXSFFoQzlzVU14blZqQ1Z0SG1nZUo?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "일본, AI와 반도체, 로봇에 내년 예산 16조 원 편성",
-     "source": "AI 매터스",
-     "published_at": "2026-12-30T17:32:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfRWdlaV9IaWJzV1kwdmVNdEN6eTcydlFOdkk3Y0xaX001XzAyT0dIUmJ1SVBOUVZvNjJkdXRoV3dBQ0pEQy03Q3lyMEs4R2tLYUFmSw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "동부건설, 첨단시설 경쟁력 이어간다…SK하이닉스 용인서 3213억원 수주",
-     "source": "위키리크스한국",
-     "published_at": "2026-12-30T17:26:20+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GN1dyVGNMVkVDNm5IUjVpVV9HbmszemJucm9zMzBKVjQxcGZhWnQzd0ZVOHVlV25YZ2gzWC0zeGozT1E2LUl1d3NLWXoyQTRCaWlQcGVMVkZYcnNBWFpIN3VTeGR5WDQ1OWlJMG9TZHk?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T19:40:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "뉴스",
-   "prev_rank": 4,
-   "rank_change": "▼4",
-   "traffic": "20000+",
-   "heat_score": 77,
-   "news_count": 70,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"가수 비 미얀마 새해맞이 공연에 '출연 취소해달라' 요청 쇄도한 이유는?\" — BBC 등 70건이 함께 보도됐어요.",
-   "related_naver": [
-    "네이버뉴스",
-    "뉴스속보",
-    "연합뉴스",
-    "뉴스케일파워",
-    "KBS 뉴스 9",
-    "뉴스 네이버",
-    "뉴스1",
-    "굿뉴스"
-   ],
-   "related_topics": [
-    {
-     "label": "수사",
-     "from": "news"
-    },
-    {
-     "label": "정부",
-     "from": "news"
-    },
-    {
-     "label": "공소청",
-     "from": "news"
-    },
-    {
-     "label": "마지막",
-     "from": "news"
-    },
-    {
-     "label": "뉴스속보",
-     "from": "suggest"
-    },
-    {
-     "label": "뉴스1",
-     "from": "suggest"
-    },
-    {
-     "label": "뉴스공장",
-     "from": "suggest"
-    },
-    {
-     "label": "뉴스반장",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "가수 비 미얀마 새해맞이 공연에 '출연 취소해달라' 요청 쇄도한 이유는?",
-     "source": "BBC",
-     "published_at": "2026-12-30T20:44:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10ZXp5TU8tcjRLMldqZmlLcW4ybTE4aU5wcEdMLWoxUmtHNHVOc2FLcHZSMmU0aHp6dXZzVjJIMzdwWUNvT2t2al9Ia0hfQWF0VTJZNlV0dnFLa3lMRnfSAWNBVV95cUxNaXBGV0E0S1hSTnd1SnBxU09Bem9yd3JpVzZMbEdRTGp1c01ra0VhSkw1eW15WW53ZkdTZEx6TjZsZnAzOEhTQU5XdHEwTS1Fd1hJbmNiUi1Tb2pzeWZsbHZpa1U?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "불러도 대답없는 검사들... 조작기소 특검 ‘구인난’",
-     "source": "조선일보",
-     "published_at": "2026-12-30T20:39:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM3RXVElLcDZOa3lnVEQyVVhmTDIzVG12eklBMHI3Y0RRUzB5a1htWlRmQWZSVUJXUzlFSjRhbVZBUDJ0UHBNb0Q4X2RxVmRUdElnd2Ywa19uenI2MHFieW54RXNWUjUzbTJRb185Y1R2Ny1zbENTbGhWOXZKUVRUMXB0b2hvLUE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "유엔 안보리 쿠바 공습 “규탄”할 때, 트럼프 편든 중남미국은 “지지”",
-     "source": "한겨레",
-     "published_at": "2026-12-30T20:25:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbUxYRU5kU3VYd096WENsMmt5UEYzWVdDXzRCcFNGNW1jRkJ1ODQ2Z21ORkVrS1loUzZvZGE2aXNGZHNxSTRlcVc1NHFPaXZpUFlValdLbzZKUnNRX0hpTGlQNEo1ZEtEbTRlWjVMaE1mdll1d3NkUXRKUTZkSV9PSlJB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "대학가 학생총회는 과연 새로운 공론장인가 [왜냐면]",
-     "source": "한겨레",
-     "published_at": "2026-12-30T19:28:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFNkQ2ZjBfR2dZcV9TeVk2ZmZwYXFrdTFwbE5ERklUdzdaVk1GSTAyNktpek5TckxldmVKZ3dXaEVjTGwzaDhGTFNKdEVyTkRlOHFTZkNnQ0F5Wmt0WUd1YVUxNV9LZlU?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“회피와 은폐 전략”·“국회가 입증하라”…재판 뒤 ‘난타전’",
-     "source": "KBS 뉴스",
-     "published_at": "2026-12-30T19:15:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UZUlBOWFhX3BhVVFMZ3BKVE5kY1otazZVR1RzR3BPdDlqc2RGQ2ktSDFpRGs2b1dhcnlYX3RxM3J5NjRHdGVfVmNPLUhnUG1jQld2QVNiYjVTbnc?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T19:30:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "주호영",
-   "prev_rank": 5,
-   "rank_change": "▼4",
-   "traffic": "1000+",
-   "heat_score": 64,
-   "news_count": 92,
-   "news_new_1h": 3,
-   "news_provider": "Google News",
-   "summary": "\"주호영 '비대위 열어야' vs 장동혁 '임기 완수'\" — 재경일보 등 92건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "비대위",
-     "from": "news"
-    },
-    {
-     "label": "장동혁",
-     "from": "news"
-    },
-    {
-     "label": "사퇴",
-     "from": "news"
-    },
-    {
-     "label": "요구",
-     "from": "news"
-    },
-    {
-     "label": "주호영 장동혁",
-     "from": "suggest"
-    },
-    {
-     "label": "주호영 지역구",
-     "from": "suggest"
-    },
-    {
-     "label": "주호영 김무성",
-     "from": "suggest"
-    },
-    {
-     "label": "주호영 나이",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "주호영 '비대위 열어야' vs 장동혁 '임기 완수'",
-     "source": "재경일보",
-     "published_at": "2026-12-30T21:02:31+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fNWY1VDR3ckJnWDVxdlhIaHoxYlBQX3lKX0ZZVVJNX3dRUG1TY2ZZTmtXM1ZZbzZ2N2FMenJYRlRmSmx2endzLVU3RQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "주호영 '비대위 열어야'…장동혁 '임기 채울 것'",
-     "source": "재경일보",
-     "published_at": "2026-12-30T20:56:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QUDd0cU92eUlUQnowdUV6QVcxQjNKMTJmdUx4X3V2T05yX01qdGFJRjdHQThZQ3RVUjA3MThYczZyVlVMWm1kd3paRQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "주호영 '비대위로 전환' 요구… 장동혁 '임기 채울 것'",
-     "source": "재경일보",
-     "published_at": "2026-12-30T20:50:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XSzJCRzF6RzhtZk85dmROVVNkOGZ0Q0VyanRKZFV6YUlZZ01PNUYwQXhmSHBHZEw0U2ctX01zYXFaeC1PQjBOMFl3RQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "주호영 “비대위 열어야”…장동혁은 사퇴 거부",
-     "source": "재경일보",
-     "published_at": "2026-12-30T20:31:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QU29wVUJNMEREMXN5Z1BycEY2bkhGSk5KQTNiSkNHTW9SVUJTN1U3d0ZlOFNYOURVRmQ2eU9VLXg2XzRUeEtpMnlMYw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "주호영, 장동혁 사퇴 요구…“비대위 길 열어달라”",
-     "source": "재경일보",
-     "published_at": "2026-12-30T17:22:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KcEtHQzhJcmhRbGpGZGRLR2tEdmc0TE1nVW1GQmt5ZDVqd1E4RUFQLUYzX0lCMHlYeEtZSEEtbi1nQVd5WU1zdDM3RQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T19:20:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "노무현",
-   "prev_rank": 6,
-   "rank_change": "▼4",
-   "traffic": "500+",
-   "heat_score": 52,
-   "news_count": 39,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"학생총회에서 노무현 전 대통령 언급한 이유는?\" — 경남신문 등 39건이 함께 보도됐어요.",
-   "related_naver": [
-    "노무현 사위",
-    "노무현 짤",
-    "노무현재단",
-    "노무현 당",
-    "노무현대통령",
-    "노무현 나무위키",
-    "노무현 유서",
-    "노무현 탄핵"
-   ],
-   "related_topics": [
-    {
-     "label": "대통령",
-     "from": "news"
-    },
-    {
-     "label": "김상욱",
-     "from": "news"
-    },
-    {
-     "label": "울산시장",
-     "from": "news"
-    },
-    {
-     "label": "봉하마을",
-     "from": "news"
-    },
-    {
-     "label": "노무현 손자",
-     "from": "suggest"
-    },
-    {
-     "label": "노무현 손자 충북대",
-     "from": "suggest"
-    },
-    {
-     "label": "노무현 탄핵",
-     "from": "suggest"
-    },
-    {
-     "label": "노무현 유서",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "학생총회에서 노무현 전 대통령 언급한 이유는?",
-     "source": "경남신문",
-     "published_at": "2026-12-30T20:40:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82bloteWh1SkEzczVDMFRNQUZVdUpkQ0ZhT2Q4VHNQZFd6bzhfTkloTnlKcWMxemVwN3E0OEExekw5RFpIV3l2Z2dSOGIycjI3b0h3RE5jaV9Odw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'노무현 친척'이 충북대 학생총회에 등판해서 한 말",
-     "source": "위키트리",
-     "published_at": "2026-12-30T10:19:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81MEZ2S2w0MVdRRTBiR3o4b2JKeU5uM1U3aUIxc0VCbzdFZWFHWnY1UWRyWXdObkVkYXU5b0tFRTlVZTZVN0s5Q3RrOHRZQXNjSnlYTzBn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'부끄러움을 알고 살겠습니다' 봉하마을서 김상욱이 정치권에 건넨 당부",
-     "source": "프레시안",
-     "published_at": "2026-12-29T18:30:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90YUFENldEcGV3SFNaajJBZUpYZlIwcVE0b1RaeDVVTFludHUtSExSdVAyOGl2T040UHBvcXREZXJXVzhQeF9xbi00X2MzV1VOYmJVLUtUajdzYXIxZVNXSnNyLXFZSjB6RGdr?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "김상욱 \"노무현 대통령 만든 것은 국민, 이게 진짜 민주주의\"",
-     "source": "OhmyNews",
-     "published_at": "2026-12-29T17:35:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YRXQ0UkU4YmRlb2tEZ2I5MWg3VTRPZXVGOTRxZFl5bTN4XzV2dWE0MEZuTXBHdUFlUHQzQTVNNjgxLUJ6MU5MQzZfeU45OG1jaXgxQWI4ZFUwUDNmWnNYb2tVSTVfMnpUeThfWjhwbUdYdnVTWEVJ0gF0QVVfeXFMUGFGVEpEOUF1ZUJWN2E3VkQ2bkxqQ3VPb0t1YVFNR3RRX2NnTFh6d0lxUG1meGhPaVJ4bEpqejUwYUNGczV3a2hmNmZxMk44aWlpM252VlA2MWxmOWU2VEFza2hNeGtHY1JaNllFbThjTFpEMUc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "김상욱 울산시장, 봉하마을 참배",
-     "source": "울산종합일보",
-     "published_at": "2026-12-29T14:55:24+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMWGFaZ2sxV1ItQldRTWNOd2xnZmoweGpPM0JWZjgzVHhPQkpMUWhEN3p0RXdzcUNtMDdyZDgzUGwzdm44WnFfNGlQTk9RZnI0TGVGMHNPeEZUQ0NTcWxQY3ZxbURXVkRxNEc3TmhB?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T19:00:00+09:00"
   }
  ],
  "daily": [
