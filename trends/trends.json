@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-30",
- "updated_at": "2026-12-30T22:40:24+09:00",
- "updated_at_unix": 1798638024,
+ "updated_at": "2026-12-30T22:55:22+09:00",
+ "updated_at_unix": 1798638922,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,18 +22,18 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 9,
-   "total": 564,
+   "ok": 8,
+   "total": 545,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 1,
-   "total": 11,
+   "ok": 2,
+   "total": 20,
    "http": 200
   },
-  "news_provider_last": "bing_news",
+  "news_provider_last": "google_news",
   "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-30T22:40:24+09:00"
+  "fetched_at": "2026-12-30T22:55:22+09:00"
  },
  "realtime": [
   {
@@ -42,11 +42,11 @@
    "prev_rank": 1,
    "rank_change": "-",
    "traffic": "1000+",
-   "heat_score": 72,
-   "news_count": 18,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"김다예 가족 회고 공개…재이 “엄마 사랑해요”\" — 재경일보 등 18건이 함께 보도됐어요.",
+   "heat_score": 68,
+   "news_count": 9,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"정윤지 기자 star@bntnews.co.kr\" — bntnews 등 9건이 함께 보도됐어요.",
    "related_naver": [
     "박수홍 김다예",
     "김다예유산균"
@@ -57,15 +57,15 @@
      "from": "news"
     },
     {
-     "label": "공개",
+     "label": "친화력",
+     "from": "news"
+    },
+    {
+     "label": "인사",
      "from": "news"
     },
     {
      "label": "기내",
-     "from": "news"
-    },
-    {
-     "label": "친화력",
      "from": "news"
     },
     {
@@ -87,39 +87,39 @@
    ],
    "articles": [
     {
-     "title": "김다예 가족 회고 공개…재이 “엄마 사랑해요”",
+     "title": "정윤지 기자 star@bntnews.co.kr",
+     "source": "bntnews",
+     "published_at": "2026-12-30T11:07:00+09:00",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612300149",
+     "provider": "bing_news"
+    },
+    {
+     "title": "삼성SDI “북미 배터리 시장 변화에 유연하게 대응”",
      "source": "재경일보",
-     "published_at": "2026-12-30T22:18:31+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZYTN0NERBLVdERkp6NkNxYjJWM0RvRXU4cUM1Q2RpOUs2R1JtLWtzamtHLTIwdU9acTZTM09zUG9PcmxnMndEc2l1TQ?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-30T07:26:00+09:00",
+     "url": "https://news.jkn.co.kr/post/1212747",
+     "provider": "bing_news"
     },
     {
      "title": "박수홍♥김다예 딸, 승무원도 놀란 친화력 자랑",
      "source": "뉴시스",
-     "published_at": "2026-12-30T17:49:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qelAtdEEtMDA0RWFzWXNMNXV4RldXTHBwNkllQ3BjUDh2LWdlUTFwTklmVDN6OFpuUER3MVFqZVk0ZXNxLUpFNGdqSWJ2WFc2M0Rkc01YVEJrTEs3T3RjTtIBeEFVX3lxTE9OcFpOaEp3V1MxS0RfYXlKUEFhM2FuTkNoV2lKQ3kwY3pTUmxzQVBtbkFXU09uNkhXSkFFWVItSDdkM2Y3ekRydkMxOG84OGkwUWJLS1k0QXVMd0pEM2RIT3N0Zjhvb2dPRTBJcEpjbXA3Mi0ybnlicg?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-30T04:49:00+09:00",
+     "url": "https://www.newsis.com/view/NISX20261230_0003930029",
+     "provider": "bing_news"
     },
     {
-     "title": "박수홍 딸 영상 공개, '1시간 지연 논란' 딛고 다시 꺼낸 기내 장면",
-     "source": "내외일보",
-     "published_at": "2026-12-30T17:01:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6UlBzUlRVUnJkZXppb3NDdUZrOVpaZF8wd3pzZlVlXzJVOWYzODlYemprelJlV1JOZlhNQW9XV2FGLXp0NmtEZnlBT1RmNjVHNmhId0YwWkhNX3pBUkdCazFxOUNYTDhaelZOZ2E3cw?oc=5",
-     "provider": "google_news"
+     "title": "[인사] 해남군 2027년 1월1일자 인사",
+     "source": "시민일보",
+     "published_at": "2026-12-30T00:38:00+09:00",
+     "url": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160318287623622",
+     "provider": "bing_news"
     },
     {
-     "title": "박수홍 딸과 근황",
-     "source": "bnt뉴스",
-     "published_at": "2026-12-30T10:07:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Sc2FxWlMwM0lzcFloV29rc0NaMmRSY3dqanc1OUxVSWRmNHhlYzRrU3JONHJKcFR4U1FzdWF2WGVkMHBMTFRkSE1zVVVqd0RHNjA5TzhxUnpUS3o2N0VNeHpPdDA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "박수홍 근황, 딸 기내 영상 공개",
-     "source": "톱스타뉴스",
-     "published_at": "2026-12-30T09:36:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUQjMwdG4zNHM4ZjFVLXN0eTkyRVB5U2FfSFprcHMxWVM0RUpPR1ZKVTI4YUZBdmM4RUtLVU80SE9VMU9WTnZBVUlMRGRqa2Vfa09nbVdGTnNIdl9mLWRVbHVUdFNNSVVsRmx6STNoTl9ZUQ?oc=5",
-     "provider": "google_news"
+     "title": "'기내 민폐 논란' 박수홍 딸, 비행기서 반전 친화력…승무원에 '방긋' 인사",
+     "source": "엑스포츠뉴스",
+     "published_at": "2026-12-29T11:34:00+09:00",
+     "url": "https://www.xportsnews.com/article/2233176",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-30T21:10:00+09:00"
@@ -127,8 +127,8 @@
   {
    "rank": 2,
    "keyword": "미나미 동생",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 55,
    "news_count": 6,
@@ -212,8 +212,8 @@
   {
    "rank": 3,
    "keyword": "김재원",
-   "prev_rank": 2,
-   "rank_change": "▼1",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 69,
    "news_count": 72,
@@ -306,14 +306,14 @@
   {
    "rank": 4,
    "keyword": "디플러스 기아",
-   "prev_rank": 3,
-   "rank_change": "▼1",
-   "traffic": "1000+",
-   "heat_score": 66,
-   "news_count": 31,
-   "news_new_1h": 1,
+   "prev_rank": 4,
+   "rank_change": "-",
+   "traffic": "500+",
+   "heat_score": 64,
+   "news_count": 30,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"LCK DK 참가권 매각 권한 확보…임금 체불 해결 나서\" — 재경일보 등 31건이 함께 보도됐어요.",
+   "summary": "\"LCK, 디플러스 기아 슬롯 마각... 2월 말 계약 목표\" — 인벤 등 30건이 함께 보도됐어요.",
    "related_naver": [
     "디플러스 기아 나무위키",
     "디플러스 기아 모기업",
@@ -330,15 +330,15 @@
      "from": "news"
     },
     {
+     "label": "파트너십",
+     "from": "news"
+    },
+    {
      "label": "매각",
      "from": "news"
     },
     {
      "label": "체불",
-     "from": "news"
-    },
-    {
-     "label": "파트너십",
      "from": "news"
     },
     {
@@ -359,13 +359,6 @@
     }
    ],
    "articles": [
-    {
-     "title": "LCK DK 참가권 매각 권한 확보…임금 체불 해결 나서",
-     "source": "재경일보",
-     "published_at": "2026-12-30T22:01:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBUdHg4YlE1TzBjdkZDSmNuNXhzTV92NGYxMmpaNlc3NDQ3X29feG5CVkRVaDk3ekJiclYwT2ljRVpBcjJxZHVGdVFBbw?oc=5",
-     "provider": "google_news"
-    },
     {
      "title": "LCK, 디플러스 기아 슬롯 마각... 2월 말 계약 목표",
      "source": "인벤",
@@ -393,6 +386,13 @@
      "published_at": "2026-12-30T21:00:38+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Nb2lfb0J2SXNpOGNKNk5BX0FpT3ZJeklmQmpKbDJ2Q2taV21BaTZhMlpiSkdRV2NWdG9jeXA0Sk1jWkE4b0RUYUhCOA?oc=5",
      "provider": "google_news"
+    },
+    {
+     "title": "LCK, '임금 체불' 디플러스 기아 참가권 매각 권한 확보",
+     "source": "연합뉴스",
+     "published_at": "2026-12-30T20:36:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBidWxTZDZFSzVlM214SERZQVd0ckVhMGdhWTZUREE5VXBRcUhZSDhtaHQ0Y1hTSDRFZXdMNTlOR2huTDlPRVlDSTV5a1RRS3lZUkxiME1feHFFMnfSAWBBVV95cUxPc20tNmJ0U1NkbFBVWlp1YUxwX2xfSjUyLXNfR3FCaVd2SVM3WVVHRFhCZ3ZudFBQODAzbzZoMlFVTnFTNlp6VEVoVWgtR3BzMjFaeGtTdlVUR05SV3J4UTE?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T21:00:00+09:00"
@@ -400,14 +400,14 @@
   {
    "rank": 5,
    "keyword": "sbs",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 65,
    "news_count": 100,
-   "news_new_1h": 8,
+   "news_new_1h": 7,
    "news_provider": "Google News",
-   "summary": "\"'SBS 연예대상' 우발라2서 남녀 신인상 나왔다…주우재·문근영 수상\" — 한국경제 등 100건이 함께 보도됐어요.",
+   "summary": "\"기성용, 계약 끝난 K리그1 포항과 결별\" — news.sbs.co.kr 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "sbs 연기대상",
     "sbs 연예대상",
@@ -422,11 +422,11 @@
      "from": "news"
     },
     {
-     "label": "신인상",
+     "label": "주우재",
      "from": "news"
     },
     {
-     "label": "주우재",
+     "label": "신인상",
      "from": "news"
     },
     {
@@ -442,48 +442,48 @@
      "from": "suggest"
     },
     {
-     "label": "sbs 연예대상 2026",
+     "label": "sbs 온에어",
      "from": "suggest"
     },
     {
-     "label": "sbs 온에어",
+     "label": "sbs 연예대상 2026",
      "from": "suggest"
     }
    ],
    "articles": [
     {
+     "title": "기성용, 계약 끝난 K리그1 포항과 결별",
+     "source": "news.sbs.co.kr",
+     "published_at": "2026-12-30T22:41:43+09:00",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVFEtNElxS05KeVg1Zm5aaUdVODBJUzdJMDVFRDUyTzFZWGhMckpTY2VVNGJtcERqdTZYTmIyZUhKQ1NoMGIyZjI1YU5RRW1WaUVocTFZXzQ1MXlSLUJEREtESDFIRUdWR3hMb1N0aklEYXRCN01tRnM3VV9xaWlVaTBDREVUQ2UwNjhsaFVxWQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "경기 여주 단독주택서 불…거주자 4명 대피·인명피해 없어",
+     "source": "SBS 뉴스",
+     "published_at": "2026-12-30T22:39:54+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qNkRwX0pwc1VpeE40cUVQeUxadlgtcWMwRmxnMVVlNFV0dmxZRTVYSlZLZ1BiVHJWN19mOWRXTVhnUXowOHVxLW1WaVVCOXN1X2NZZ05ObWlaVXlfOXJiRUp2S0ltVnFSU1E?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[포토+] '우리들의 발라드2' 사랑해 주셔서 감사합니다 (SBS 연예대상)",
+     "source": "한국경제",
+     "published_at": "2026-12-30T22:38:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hSHBPRzdHZHpGY2ZRSHdfYXVYSXFBZGhWQnI0c1NUSXBRelVLc3RWVmlQMmVxQmFPY3dqOXlibDNha18tdi1pSlVwMnpNU2hTVnF1QzRtT2xqdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"아주 거슬려\" 지석진, '대상 후보' 이서진 공개 견제 [2026 SBS 연예대상]",
+     "source": "조선일보",
+     "published_at": "2026-12-30T22:37:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOUZzSjBrTVRUb0I5R2pzLUh2U2hQSjBfMjluSzljaV91RlFiSkk2anFKc1pIRVEybk9tWjFBNVZudUlRa1pyT3Z5aHRkTWhaTHJrcDhFWk1hTXQ5Y0wyU2NKTkw0N2w2YnFYdmxGbW84ZE1jN0Fuc2x4ME90bXpBWC1PNUltbVIwZjZJc1p6WQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "'SBS 연예대상' 우발라2서 남녀 신인상 나왔다…주우재·문근영 수상",
      "source": "한국경제",
      "published_at": "2026-12-30T22:20:31+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NN1U5YU43VEc1NDZVVEtXYXBRTjJTalBtY0VoU1JBcWtMcFN0eDdnWXlKWGtDNDFST3JtUXktSzNwVktPbFRqb0o2d2k5dXByTDlOQ2NXUEo2Zw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘아빠 된’ 배성재 “♥김다영, 나 때문에 SBS 퇴사, 커리어 이어갔으면” [SBS 연예대상]",
-     "source": "일간스포츠",
-     "published_at": "2026-12-30T22:15:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBONU82YTkxc0JwVUFWMVFra3ZNY1lIYkRPNDE1V0sxaHdhX05GMF9XZzVtSmx4SFZlaUh0RldCclIwSllmbGZhdGFrdjJ2NFhyNGExUDhXV3hZTDA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "주우재, ‘2026 SBS 연예대상’ 남자 신인상 수상 소감 화제... 뭐길래?",
-     "source": "금강일보",
-     "published_at": "2026-12-30T21:57:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02MHdJbFpoZlplbndxVmtOcmZjVUtvS1RPVWJzeE02T0JzNERaU0VmRUt3c0hqUER5MWc4blhBbGlHTnBoc0FZemFOSURwUVVjbHBVTHRzLVZzdXhzVFNjcmlVQlNRVkdEdlE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "강원 양양 주택서 불…1시간 40분 만에 큰불 잡아",
-     "source": "SBS 뉴스",
-     "published_at": "2026-12-30T21:51:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2NWQ5cGs2WXlqanctYjRBcVJIRzlJbVNmbVRCSHRNSlg4Z3FES3JaY2R5eW80Ul9PNEg0cWl1MkZDZ2pNbjdaazdXekt1MTBobjNmYWlBN1FaaXV2cDlESjBjSWU1WUlhN2c?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'SBS연예대상' 올해의 예능인상 신동엽, \"미우새 태동했을 때 큰 역할 해준 김건모, 박수홍 등에 감사\"",
-     "source": "SBS연예뉴스",
-     "published_at": "2026-12-30T21:50:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ2Z3czNObVoxU0FocTVZaGYta3VSV0FMMF9iR2VfVmZXTkZTdVFUU0NMZkUxUFpIcVZDTnZaaXktX0xKWUFwbnFydHJIWDVISzExQVl3Z3RMUTNUUVpNbUZHMTEwYnR0LXk5dkptTklfT3F3UkZySmZWNk9HdGhXStIBbEFVX3lxTE9rYXg3WDFhYVlOQ0RPaW9ZcGVuRTM2TmlHcjhQUW95TmxseXhUMDF6bDJmZTFudzJzdEk2SUFpbFVMTFZrLWlCRTA1cUluUk5iN2R6QkhTR1BOdUpwOWdVZDZFVjBuUW8yam1ZZQ?oc=5",
      "provider": "google_news"
     }
    ],
@@ -492,8 +492,8 @@
   {
    "rank": 6,
    "keyword": "내일 날씨",
-   "prev_rank": 5,
-   "rank_change": "▼1",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "200000+",
    "heat_score": 85,
    "news_count": 100,
@@ -524,7 +524,7 @@
      "from": "news"
     },
     {
-     "label": "새해",
+     "label": "추위",
      "from": "news"
     },
     {
@@ -586,8 +586,8 @@
   {
    "rank": 7,
    "keyword": "사천시",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 59,
    "news_count": 99,
@@ -614,11 +614,11 @@
      "from": "news"
     },
     {
-     "label": "반영",
+     "label": "부시장",
      "from": "news"
     },
     {
-     "label": "국가철도망",
+     "label": "반영",
      "from": "news"
     },
     {
@@ -680,8 +680,8 @@
   {
    "rank": 8,
    "keyword": "베냐민 네타냐후",
-   "prev_rank": 6,
-   "rank_change": "▼2",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 48,
    "news_count": 38,
@@ -764,105 +764,11 @@
   },
   {
    "rank": 9,
-   "keyword": "이데일리",
-   "prev_rank": 7,
-   "rank_change": "▼2",
-   "traffic": "100+",
-   "heat_score": 51,
-   "news_count": 100,
-   "news_new_1h": 6,
-   "news_provider": "Google News",
-   "summary": "\"[포토] 동대문구, 민방위 업무발전 유공 행안부장관 표창\" — 이데일리 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "이데일리 문화대상",
-    "이데일리tv",
-    "이데일리온",
-    "팜이데일리",
-    "이데일리 함진희",
-    "이데일리엠",
-    "이데일리 뉴스",
-    "이데일리 구독"
-   ],
-   "related_topics": [
-    {
-     "label": "AI",
-     "from": "news"
-    },
-    {
-     "label": "특징주",
-     "from": "news"
-    },
-    {
-     "label": "인사",
-     "from": "news"
-    },
-    {
-     "label": "지원",
-     "from": "news"
-    },
-    {
-     "label": "이데일리tv",
-     "from": "suggest"
-    },
-    {
-     "label": "이데일리온",
-     "from": "suggest"
-    },
-    {
-     "label": "이데일리 성향",
-     "from": "suggest"
-    },
-    {
-     "label": "이데일리 문화대상",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "[포토] 동대문구, 민방위 업무발전 유공 행안부장관 표창",
-     "source": "이데일리",
-     "published_at": "2026-12-30T22:30:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWHFJLWh0aDg2RDd1UlJYSWdtcEl0UFItQWU0VnVFQTR1SFFTN25hT3ZRbkZaV0dKSGVwaUtIVGo5QUQ2Ymp6U3pCaG9ueGdWelhVaUFUcDlHelAxbW1fSVhfeDFTRGVpMFJqdFJiUHgyYnBRN1BBOU5wQ053V29ERA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[포토] 종로구, 우수기관 장관상 수상",
-     "source": "이데일리",
-     "published_at": "2026-12-30T22:23:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeVQ2ZkZvWE95RUhMWl9PME02NUx1ZDJfRG9ZR2hVYWZBVk9qc2d0QkJPQkFtWkJpSF9lVzhoelRDS0hiT29ISmZtLXZiZlZpNmZHeGFRSjFBZm5wMjBIWHhaSm1qOVV1OGVZQ2xlNUkwMmdld3d4ZWc1VzRsQl9rSw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "외국인 감시하려 퇴직 경찰까지 동원?…현지서도 난리 난 이곳",
-     "source": "이데일리",
-     "published_at": "2026-12-30T22:19:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOUp6NmhveEZrbXp4MjJzOW1uX21WWlFSZW9aYW5WYWN3STZUdDlsMVp3OGFYakF5YTNGa19zR2RyMmtocGpJNE1NRWxLd3BCckV2WTRuY3dHbTgxV2tUU2RjWUliZGt1NF9vbE5IcXoxellmd1puZDRuUjhsd0VZUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[포토] 강서구, 연말 나눔의 손길 이어져...",
-     "source": "이데일리",
-     "published_at": "2026-12-30T22:18:29+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT2ZibmRvNG5OTGk3Z1gwSG42R0VMUXVvYlZ4dnJqbTB1SnhHQktIaHcxM2JQX3YzdjlwcTFNQlNIOEhwVHJZY3NSNFF1cTNQMUpSR0hHODlJWlRaa21QOXdKemV5RHlEaE91c1Vtdk1FX3VtWUNHVFBBVmdWR193eA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "달리는 버스 매달려 '한 정거장'...목숨 건 무임승차 [영상]",
-     "source": "이데일리",
-     "published_at": "2026-12-30T22:13:29+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRXR1cmx1WUxLVHlZdXQ2V2NEcTdvQkFSMDVzSF9kZFhtNXMxaVZOR1J1SF9BU3pxMFh2bXUwbV9aa3FsRmlQV3h3ZDZ6NmRETUNGUEtMdEU4R0lsNlNzLXdnMHV4UXlfdnJaRWVSMm5PTUdfaVhITjFTMGdCOGNIZg?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T20:50:00+09:00"
-  },
-  {
-   "rank": 10,
    "keyword": "погода завтра",
-   "prev_rank": 8,
-   "rank_change": "▼2",
-   "traffic": "1000+",
-   "heat_score": 42,
+   "prev_rank": 10,
+   "rank_change": "▲1",
+   "traffic": "2000+",
+   "heat_score": 47,
    "news_count": 11,
    "news_new_1h": 0,
    "news_provider": "Bing News",
@@ -929,6 +835,100 @@
      "published_at": "2026-12-30T08:46:00+09:00",
      "url": "https://taganrogprav.ru/pogoda-v-taganroge-30-dekabrya-snova-pasmurno-pochti-bezvetrenno-vozmozhen-dozhd-fiksiruetsya-magnitnaya-burya/",
      "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-30T20:40:00+09:00"
+  },
+  {
+   "rank": 10,
+   "keyword": "불",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 50,
+   "news_count": 100,
+   "news_new_1h": 3,
+   "news_provider": "Google News",
+   "summary": "\"경기 여주 단독주택서 불…거주자 4명 대피·인명피해 없어\" — SBS 뉴스 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "불후의명곡",
+    "불꽃야구",
+    "불 환율",
+    "불가리",
+    "불닭볶음면",
+    "불국사",
+    "불가리 목걸이",
+    "불스원샷"
+   ],
+   "related_topics": [
+    {
+     "label": "아파트",
+     "from": "news"
+    },
+    {
+     "label": "청주",
+     "from": "news"
+    },
+    {
+     "label": "대전",
+     "from": "news"
+    },
+    {
+     "label": "1명",
+     "from": "news"
+    },
+    {
+     "label": "붉은사막",
+     "from": "suggest"
+    },
+    {
+     "label": "붉은 양",
+     "from": "suggest"
+    },
+    {
+     "label": "붉은장미",
+     "from": "suggest"
+    },
+    {
+     "label": "불가리",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "경기 여주 단독주택서 불…거주자 4명 대피·인명피해 없어",
+     "source": "SBS 뉴스",
+     "published_at": "2026-12-30T22:39:54+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qNkRwX0pwc1VpeE40cUVQeUxadlgtcWMwRmxnMVVlNFV0dmxZRTVYSlZLZ1BiVHJWN19mOWRXTVhnUXowOHVxLW1WaVVCOXN1X2NZZ05ObWlaVXlfOXJiRUp2S0ltVnFSU1E?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[경기119] 근린생활시설서 화재…트럭·SUV·승합차 잇단 불",
+     "source": "OBS경인TV",
+     "published_at": "2026-12-30T22:33:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwMjlRZl9CX0k1WmVvalBQaFZiZEh0QVVrSkFIQU45NmVKdTRTdWVoQ0dpVERpTTU5NjJJa2hNYU13RXpXc0lRSi1sSGl5a001UEM1ZEtyX2VISlBMeDFrRDJraTBrdXBKNHdObTlR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "전태일 몸에 동료가 불붙였다?…50년 전 조영래 육필 원고 확인해보니",
+     "source": "주간경향",
+     "published_at": "2026-12-30T22:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SMWFRZ0MtRHNQVU4zSG1HNmJMTDV3SzI3M2tCTEVKU2U2MlBSenpWcTFDSEFXSHAzVVBXVXlMMWpiWDIxLWZSdzJxVlk3c0RSQllHUGxCeUxfVkhLWEE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "강원 양양 주택서 불…1시간 40분 만에 큰불 잡아",
+     "source": "SBS 뉴스",
+     "published_at": "2026-12-30T21:51:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2NWQ5cGs2WXlqanctYjRBcVJIRzlJbVNmbVRCSHRNSlg4Z3FES3JaY2R5eW80Ul9PNEg0cWl1MkZDZ2pNbjdaazdXekt1MTBobjNmYWlBN1FaaXV2cDlESjBjSWU1WUlhN2c?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "대전 초등학교 급식실서 불…260명 대피",
+     "source": "연합뉴스TV",
+     "published_at": "2026-12-30T21:22:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iMjNSTkpFZzNYeWlnTnU5eVRjZHAxRTc5b0pXQzdBamZCaTEyTXdvUWp4MHNzRE1mc0hXQWtUYVQ0RHRXMnFycGlPSnJZakJmR3UtNlRNSTF1LXpZc2dGN05Eb0Q1Nk0?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T20:40:00+09:00"
