@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-30",
- "updated_at": "2026-12-30T09:40:42+09:00",
- "updated_at_unix": 1798591242,
+ "updated_at": "2026-12-30T09:55:24+09:00",
+ "updated_at_unix": 1798592124,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 7,
+   "ok": 8,
    "total": 10
   },
   "google_suggest": {
@@ -22,31 +22,313 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 9,
-   "total": 390,
-   "http": 429
-  },
-  "bing_news_rss": {
-   "ok": 1,
-   "total": 11,
+   "ok": 10,
+   "total": 510,
    "http": 200
   },
-  "news_provider_last": "bing_news",
-  "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-30T09:40:42+09:00"
+  "bing_news_rss": {
+   "ok": 0,
+   "total": 0,
+   "http": null
+  },
+  "news_provider_last": "google_news",
+  "news_provider": "Google News",
+  "fetched_at": "2026-12-30T09:55:24+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "나영석",
+   "keyword": "동구",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "100+",
-   "heat_score": 73,
+   "traffic": "2000+",
+   "heat_score": 100,
+   "news_count": 99,
+   "news_new_1h": 3,
+   "news_provider": "Google News",
+   "summary": "\"대구 동구, 2027 정미년 새해맞이 ‘동구 해맞이 행사’ 개최\" — BBS불교방송 등 99건이 함께 보도됐어요.",
+   "related_naver": [
+    "동구 아역",
+    "동구밭",
+    "동국대학교",
+    "동국대",
+    "동구 누나",
+    "동궁",
+    "동국대 wise",
+    "울산 동구 맛집"
+   ],
+   "related_topics": [
+    {
+     "label": "대전",
+     "from": "news"
+    },
+    {
+     "label": "울산",
+     "from": "news"
+    },
+    {
+     "label": "대구",
+     "from": "news"
+    },
+    {
+     "label": "행사",
+     "from": "news"
+    },
+    {
+     "label": "동국대",
+     "from": "suggest"
+    },
+    {
+     "label": "동국대 입학처",
+     "from": "suggest"
+    },
+    {
+     "label": "동국대 wise",
+     "from": "suggest"
+    },
+    {
+     "label": "동국대학교",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "대구 동구, 2027 정미년 새해맞이 ‘동구 해맞이 행사’ 개최",
+     "source": "BBS불교방송",
+     "published_at": "2026-12-30T09:43:35+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UREExakFVajZSS1Z5RWY4RWVqN3JCOF9vTWhlRlNTNGpqc1lqY1JkelZQTVQ2Z3preFM0Rk1WckVUQ3VxLVZDdERLVGY0Tm0wbVBaUThwUFFDT0R5Z29Ud01PSmlvS3p6dUFj?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "대구 동구, 2027년 새해 첫 일출과 함께 희망의 문 연다",
+     "source": "골든타임뉴스",
+     "published_at": "2026-12-30T09:32:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiekNPdktaam9RNHNIdjR1cHlLaTRJMm5xdnpZWDRGcDZ2Q1ptU1A5cXRuUW1GbzRWUVJVemlSQ1k2bVhMdDQ2NDJBZlNsaWtSazIwY1NGeVA4d1FfMDREMHVfaktvMjI0c0E?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "부산남부교육지원청, 동구 교육혁신 위한 3차례 협의회 마쳐",
+     "source": "누리일보",
+     "published_at": "2026-12-30T09:10:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ab3RlSnVBclBjMGlZZm5Ib3Nkb2NSaEZla0I4bGU5R0dmTEh3Z20tTk9aSmhCQ19wNHJEdUlfaDZ2UWljemI0SWNVZmlWUjVLN1dtdXlhQlo3NjBo?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "전남광주 동구, 2027년 신년사 발표… ‘AI 경제도시 대전환’ 및 6대 핵심 구정 방향 제시",
+     "source": "무등뉴스",
+     "published_at": "2026-12-30T08:44:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2Y09FZU45ZFZ5cEs1LV9ISzN1YVA3NEpJWlYyZ1ZKMnVzUUdKa1NoQmxlT1pKTHo0Zktsc3dIOWNLT01mOG0tNTdSNlBaVWlJSjgyVUx4QVpOa0J5Z0s0Q1RVSDhmX1U?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "부산 동구, ‘우리동네 새단장’ 부산 최초 2년 연속 우수 지방정부 선정…특별교부세 1억 원 확보",
+     "source": "복지TV부울경방송",
+     "published_at": "2026-12-30T05:27:43+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54eXl3QVBJNS0zb3dvaGJadjBoT0FhVmUzeVRaOFFrWTk1MEo3SE5mNjhGSWlxZTRCcFh4M1JoT0VuaXBTenk3bEJEVTlpQjc2NTIyRGVkOGdiWEM3SXB4QzNhVGVHZ0JE?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T08:50:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "김대호",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 80,
+   "news_count": 49,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"[김대호 진단] 죽음의 십자자...데드크로스 두 얼굴\" — 글로벌이코노믹 등 49건이 함께 보도됐어요.",
+   "related_naver": [
+    "김대호 아나운서",
+    "김대호 S클래스",
+    "김대호기자",
+    "김대환",
+    "김대호 나무위키",
+    "김대환 카페",
+    "김대호박사",
+    "김대환 형사법"
+   ],
+   "related_topics": [
+    {
+     "label": "진단",
+     "from": "news"
+    },
+    {
+     "label": "인물",
+     "from": "news"
+    },
+    {
+     "label": "구해줘",
+     "from": "news"
+    },
+    {
+     "label": "홈즈",
+     "from": "news"
+    },
+    {
+     "label": "김대환",
+     "from": "suggest"
+    },
+    {
+     "label": "김대호 기자",
+     "from": "suggest"
+    },
+    {
+     "label": "김대호 아나운서",
+     "from": "suggest"
+    },
+    {
+     "label": "김대호 박사",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "[김대호 진단] 죽음의 십자자...데드크로스 두 얼굴",
+     "source": "글로벌이코노믹",
+     "published_at": "2026-12-30T08:50:40+09:00",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcHFXZldpNDhobk1JOXN0T25PMmFBZllqWG1BOTRPVlJ0QXdHZHBrVk55MHFuUlFRY3RSazRFRGdDUjVwbXhZUHNBbGVNZEpnTzBUZ3pWYUxES25DNjNaQ2ZmWUhjQ3NYVFJNbjRhMHFTcm9EcV85UkN2SWp0M2ljblIxOVA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김대호, 프리랜서 2년 차의 고백 \"책임감과 번아웃 사이 괴리 느껴\"",
+     "source": "팸타임스 FAM Times",
+     "published_at": "2026-12-30T07:11:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJb2NZcVFnckd1UUZYMTJaVUdVSmRhSUVsQVNNbzRqeEZPUkVxMTFFTjhXWE80NFZfT0VFRlRSRVdLY3Z3SVBic2xmZE01YXFNb0JFbzY0VnJTNkE3cGJEanV0TENUZDBhMEdCZmx3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[김대호 진단] 구글 제미나이가 뚫렸다...AI 해킹 일파만파",
+     "source": "글로벌이코노믹",
+     "published_at": "2026-12-30T05:57:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRTN4eHhwRWJPMlQteHA4N3licndtVHBwYWJTc19UbWRKdGMtWUYyV2diTzNoNnpHMUN3U2hJbDRDUFNvYzdZWlNtVFBzLXFLSEFXcXVxT1RHNWRkRjVfU0sxckdtUGRfSGpaeWtFMF9Xb0Z4c3Q4MGhzaVNxWXJmZHdMQUU?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[김대호 인물] 노벨평화상의 배신... 마차도",
+     "source": "글로벌이코노믹",
+     "published_at": "2026-12-30T04:10:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLVlGYzFhUk5PeGhhV0NaZ09Nc1JDLVNIZHEzcXJlaE9hOVd3cG15Z1Nhel9SRlZvXzh4M2xrQTFFbzFoLVNUdGdKVGh1aXFLSWJTNVFsVXhnbWlqanE2b1BpS29vbVZlWjc5bEU0S2lrWVllSVR1TGJyOG02eVNoc1Jn?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김숙·양세형·김대호, '구해줘 홈즈' 시그니처 포즈",
+     "source": "스포츠한국",
+     "published_at": "2026-12-30T03:32:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94THFOb0ptNjZaV2tKVndCV0ltWmdCQkhWZ0ZyRGNzUFM3T3VkTFZpR25hTGdXam1qdFp5QVdpTXNKVktRSndWRWkwcURMRFNXQWF1SWZCNTFYSXZlLWQ0VXhmTFhZek0tR3ZLaUxSSTPSAXRBVV95cUxQak1NOE1LR01yU0swbEt4MXI0Vm1hdnJPTVBzUE56WWJzb3ROWUE2bHdobXEzdjhCaExWTjc5cmJKSFNCbm9qU1liNjJOYmRJcF9Lako3M0hvaUlKMzlmZ2lyQUl6bHprMnRZaUdfRlNJeXBNLQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T08:40:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "김정은",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 87,
+   "news_count": 100,
+   "news_new_1h": 17,
+   "news_provider": "Google News",
+   "summary": "\"김정은 “트럼프에 아직도 좋은 감정” 한국엔 “추악한 실체, 철저히 무시”\" — 주간조선 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "김정은 배우",
+    "김정은 자녀",
+    "김정은 나무위키",
+    "김정은 짤",
+    "김정은 동생",
+    "배우 김정은",
+    "트럼프 김정은",
+    "김정은 가수"
+   ],
+   "related_topics": [
+    {
+     "label": "좋은",
+     "from": "news"
+    },
+    {
+     "label": "감정",
+     "from": "news"
+    },
+    {
+     "label": "트럼프에",
+     "from": "news"
+    },
+    {
+     "label": "무조건",
+     "from": "news"
+    },
+    {
+     "label": "김정은 나이",
+     "from": "suggest"
+    },
+    {
+     "label": "김정은 짤",
+     "from": "suggest"
+    },
+    {
+     "label": "김정은 아들",
+     "from": "suggest"
+    },
+    {
+     "label": "김정은 키",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "김정은 “트럼프에 아직도 좋은 감정” 한국엔 “추악한 실체, 철저히 무시”",
+     "source": "주간조선",
+     "published_at": "2026-12-30T09:50:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4bXhNX0RtQWJfUUtiWUkzRkY2UEhrRGcwYlhYWDU3cThsdDg1SHBMUnNQZVZfdE52RHZyYzRhY19jcEp3Q0VlcW5TTGo0TEVESWEybGNkQkoyWFg5aEk2a0xHSXNSU2RrOGFB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김정은 \"트럼프에 여전히 좋은 감정…한국은 철저히 무시\"",
+     "source": "www.hidomin.com",
+     "published_at": "2026-12-30T09:40:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrc3ZsSWxldUhBZTlvcU9MUDN3OF9tLXhLVTk5cjcyT2dqLVVHbjh0aWp5MFFoQVZhX3dMWDVOUGhtcC1pbFdCNUFmNG10NTlVcnlSUEktU0lDM3ZxdkVxYTg1UENGS3Zxdnc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김정은 “트럼프에 여전히 좋은 감정…한국은 철저히 무시하고 배척”",
+     "source": "Chosunbiz",
+     "published_at": "2026-12-30T09:38:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMGNlMlJUSWJyeld1WTFrY0JtNW1nRXEzcG9YLXJYdmd4ZXc3TzV1NGJjV2VJcUMyeERNY0xXaDFZS1JsbXRCQ3hNZHV1Nm9vWnJkaU5MSmcwZUMwaDZrb0M3RS0zV3R0V09hUDVuNXBSMG1pODBvaDhCU1pCWGRsNV96SEFRZ9IBmgFBVV95cUxNc1kxd2JhUXRlbEVxNl9QTWxLVDRLTU1sUVhUYzB3aE5jUW9NeERTaDhmSU93Z0txRl8wZ29hcWp4ci1lTjNtaldJZG52NktjQlJyMEs5ZVhMY2RzVXNqNUhTYkpUUUdWdjU2NHRmcmt0c2xKdFZmMGdvSUE1MDNRbFN6dlB6RUFSQW9mT2Uzemd3QVczOGdHb1BR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김정은 \"ICBM 전개, 내년 추가 운용...완벽한 핵태세 갱신\"",
+     "source": "YTN",
+     "published_at": "2026-12-30T09:38:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WRWxxZ0ktek9Yd1g0T2xERTI5bE40U0JvTWo0cnNmQmZ2d08yMzlfOVFXVUFhS1Y2NE53V0ZMZ2xrdFlxWUJUWHhnWTVEZ2lLZnk4c3pHbzdzUnFjY0E?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김정은 “미국, 적대 정책 철회시 못 지낼 것 없어…한국, 무조건 배척”",
+     "source": "KBS 뉴스",
+     "published_at": "2026-12-30T09:35:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Ma2pwZU1OUS1wNVVwTDhLOUkwOFI2T3VKNmlIaUpVSE04Q3J1UmF2TXpkT3phdGV2RHgzZ1l2X2hNV25DOHRrMl9QSGlhTnBCOTJfdVk1MEFEYTA?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T08:40:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "나영석",
+   "prev_rank": 1,
+   "rank_change": "▼3",
+   "traffic": "200+",
+   "heat_score": 67,
    "news_count": 16,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"'스타 PD'도 예외 없었다…나영석, 우울증·번아웃 고백 \"심각하게 병원 갈…\" — SPOTV NEWS 등 16건이 함께 보도됐어요.",
+   "summary": "\"나영석 PD 우울증·번아웃 고백…“심각하게 병원 고민 중”\" — 재경일보 등 16건이 함께 보도됐어요.",
    "related_naver": [
     "나영석pd",
     "나영석 나무위키",
@@ -67,11 +349,11 @@
      "from": "news"
     },
     {
-     "label": "고백",
+     "label": "병원",
      "from": "news"
     },
     {
-     "label": "병원",
+     "label": "고백",
      "from": "news"
     },
     {
@@ -92,6 +374,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "나영석 PD 우울증·번아웃 고백…“심각하게 병원 고민 중”",
+     "source": "재경일보",
+     "published_at": "2026-12-30T09:48:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBKak5HRU9URzA0N2Q1dTFHRVVmQkRVQ1RfSzlXTXpnX2w0Ync5aTJCQ2Zyb2EzY3pnVV82RS1CazZyR01jVjR1VnlXNA?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "'스타 PD'도 예외 없었다…나영석, 우울증·번아웃 고백 \"심각하게 병원 갈 생각\"",
      "source": "SPOTV NEWS",
@@ -119,24 +408,17 @@
      "published_at": "2026-12-29T18:53:51+09:00",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3cnJ4WHBxdm8xMWM0Vmd4a0JiOUdobzZKLVk3b2RRa0xVSS1fVHUzdHRFZm0zb2thelVCSWdaZnR2ckhGYVBEQkZJQm03dEMxQmQ5ODdFdWdpZUFXTWZVZUcyOA?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "나영석PD, 과로로 병들었다..'우울증·번아웃' 고백 \"심각하게 병원 생각\"",
-     "source": "OSEN",
-     "published_at": "2026-12-29T18:44:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94N2lVT1M2TnFWaW5BallTYmVIdHRSX1VDSURmRHNvVW9hYXViYlJBM0FmRXB4WmdtNEpyMDJuTU5RMkhtVXMxQW5MMTBuemEzWTBWbQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T08:30:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 5,
    "keyword": "박승수",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "100+",
-   "heat_score": 70,
+   "prev_rank": 2,
+   "rank_change": "▼3",
+   "traffic": "200+",
+   "heat_score": 65,
    "news_count": 17,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -223,16 +505,16 @@
    "pub_at": "2026-12-30T08:30:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 6,
    "keyword": "나이스",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "▼3",
    "traffic": "200+",
-   "heat_score": 76,
-   "news_count": 39,
-   "news_new_1h": 0,
+   "heat_score": 67,
+   "news_count": 41,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"나이스신용평가, 보험사 준비금 38.8조원 줄어도 ‘신용도 개선’ 제한적\" — 핀포인트뉴스 등 39건이 함께 보도됐어요.",
+   "summary": "\"나이스정보통신 목표주가 1만원…IBK證 실적 성장 전망\" — 재경일보 등 41건이 함께 보도됐어요.",
    "related_naver": [
     "나이스학부모",
     "나이스 플러스",
@@ -279,6 +561,13 @@
    ],
    "articles": [
     {
+     "title": "나이스정보통신 목표주가 1만원…IBK證 실적 성장 전망",
+     "source": "재경일보",
+     "published_at": "2026-12-30T09:40:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzTlFXZjl4THJQV3lrY3VWZmpmTzFFQVhUUWx1RDRRaW5hOEpUQXhlbWdCdHRLUE5GMklWZVBsZWVIelVGTjAwdzJQMA?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "나이스신용평가, 보험사 준비금 38.8조원 줄어도 ‘신용도 개선’ 제한적",
      "source": "핀포인트뉴스",
      "published_at": "2026-12-29T17:07:36+09:00",
@@ -305,28 +594,21 @@
      "published_at": "2026-12-29T16:53:05+09:00",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQR0o0SEhyVmVxQXFjbXV2TURhMWZQeWlTTHNtdnJsR3JFMWdoQ2c1SDJad2QtRkllckxoSjZHOGI1aktpWW5selJIOUdYWW9vWDlMVWVuZzhBRUlMdHVDZjM5dnhxWXZ2RjdVb1I2NV9SclVnYzVGakNqNA?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "‘엉뜨의 계절’ 비데부터 정수기까지 … 청호나이스, 겨울철 특수 겨냥 마케팅 강화",
-     "source": "뉴데일리 경제",
-     "published_at": "2026-12-29T16:39:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zYzhsNXFaRWh1bUxVOHNaWUJKYWpHbWxPdktUeWl6ZDVCdjVFb0NubFp0b2tQdHlZeWZ0ZmxCdml2cHRIQzZmeERld0xwaHlrNDFFbGtWRmR2U19MSHJBbHUxSll1b0RFbFBQYUVObmZPWm4ycmZ2OHlqSdIBgAFBVV95cUxPMHdDS2hiVmRZUzh6U0hFS2tfMjRZQmpNYkgyUzNCWTZnMHFXSkRLM2Q5WmdWUUVaN0hNQndWQzFRai1KNkhqcmI2aFVGQzZkd2RyckpqWG1ocld5d195RXVtYnVZUDBOc0hnYXVlbFgxNGJXOXN1aHU2NHBDM3hOcw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T08:30:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 7,
    "keyword": "한반도",
-   "prev_rank": 1,
+   "prev_rank": 4,
    "rank_change": "▼3",
    "traffic": "500+",
-   "heat_score": 83,
-   "news_count": 85,
-   "news_new_1h": 1,
+   "heat_score": 74,
+   "news_count": 86,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"한미 안보 갈등·북중 밀착…요동친 한반도 정세\" — 재경일보 등 85건이 함께 보도됐어요.",
+   "summary": "\"한반도 평화체제, 비핵화 넘어 ‘지속 가능한 관리’로\" — 재경일보 등 86건이 함께 보도됐어요.",
    "related_naver": [
     "한반도 지도",
     "한반도 뜻",
@@ -355,11 +637,11 @@
      "from": "news"
     },
     {
-     "label": "한반도 군사 분계선",
+     "label": "한반도 지도",
      "from": "suggest"
     },
     {
-     "label": "한반도 지도",
+     "label": "한반도 군사 분계선",
      "from": "suggest"
     },
     {
@@ -372,6 +654,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "한반도 평화체제, 비핵화 넘어 ‘지속 가능한 관리’로",
+     "source": "재경일보",
+     "published_at": "2026-12-30T09:39:23+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBNVkl6c0ZHYk8yQVhLRzlfb3k0RUpOc05CcEp3NERobmI3WmNVOWppWVc1Zm9kSG9pTDFmZ0E3a0J1cmJJY0JzOXBGZw?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "한미 안보 갈등·북중 밀착…요동친 한반도 정세",
      "source": "재경일보",
@@ -399,28 +688,21 @@
      "published_at": "2026-12-29T23:42:18+09:00",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxSmZKdXNFb0IybmVfQXNfaUxQN2YzU2VtcE4yUzRQaGotTm8xYi1sRXp3eFRTRlZ3MXpFelRDTVQ5WER4bk9mWWJpSU1BNTBXZFI2UGFabG1nWnNHSmRxUmYyM3pvMXAz?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "한반도 시작 땅끝 해남서 2026년 마지막 노을과 2027년 새해 첫 일출 맞는다",
-     "source": "서울뉴스통신",
-     "published_at": "2026-12-29T20:12:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05d3hqRDhacll4Qm55cXp1WnBkWFpQNlNzSF9OYmpOOEVlSUc1TkZFVXk1cXRsTGpHb09kZE9LN2dYN1JxZE42bEkzT2FyR0JUYVBwc1ZOS193OGFWS21GRlRzVDBROFk4NHhJ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T08:20:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 8,
    "keyword": "투수",
-   "prev_rank": 2,
+   "prev_rank": 5,
    "rank_change": "▼3",
    "traffic": "1000+",
-   "heat_score": 84,
-   "news_count": 88,
-   "news_new_1h": 1,
+   "heat_score": 75,
+   "news_count": 89,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"'초대박' 이 팀은 어떻게 153km 특급까지 품었나…김광현 옛 동료, WS…\" — 마이데일리 등 88건이 함께 보도됐어요.",
+   "summary": "\"'초대박' 이 팀은 어떻게 153km 특급까지 품었나…김광현 옛 동료, WS…\" — 마이데일리 등 89건이 함께 보도됐어요.",
    "related_naver": [
     "투수 순위",
     "투수글러브",
@@ -481,13 +763,6 @@
      "provider": "google_news"
     },
     {
-     "title": "‘야구 선수 출신’ 에릭, 이력 살린 첫 솔로 콘셉트 포토…비장함 폭발",
-     "source": "Chosunbiz",
-     "published_at": "2026-12-30T08:36:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa2tXZlN6MUIzYWIyMHExZmZROTNXUHk4V2d4ZXdJOExSUnNldko2Q0ZiTXhGd0Y0MnlqazMtT2lyN0Q1b2RjNGpJUEdHTlp5YzhaUnNqSTI5dUpOazNCclpoVDdrbjJ4c3RLRi1qQUlOeDZTUVhzX0lEOXlDZ3ZiTlJEQzRHMERSYzJTUkdseUtNaDTSAacBQVVfeXFMTThjVUZWbUhpNUJ0RnpjRVJBcW8xX183MUw3MXdaN0NTaDlTcUU1X19tUWFoakVtdlRCWGVucUlvUVdxcEZ0ZXlDVzlRTGtFaUM0b25VMHl5dDF0V29zS2ROcGgwaHNrMTBpT2lGaEp1OXZNcFBwV1V1eU10NVJ0Q3huem5jOUVUUzJSSzVIcG50SURSSFBMMEpKYi0tVGdveC1YUjhQY3M?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "야구 없는 겨울, 여성 팬심 잡는 `기프트` …\"일단 비주얼이 훈훈하구요\"",
      "source": "마이데일리",
      "published_at": "2026-12-30T06:09:00+09:00",
@@ -500,21 +775,28 @@
      "published_at": "2026-12-30T06:00:01+09:00",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DZlBhb2kzZnhFYS10SFVZVURRWWxVSm9IdkFtNUJINEdUQ0JVY28xZVdoSWFmeEpHa1lSZG9TbU1IRS01eWdESXRpYkl5dGRtZjRaaDBSdUc2T0hva3QtcVZ3QmZVcFJj?oc=5",
      "provider": "google_news"
+    },
+    {
+     "title": "마운드 반등 절실한 한화…열쇠 쥔 문동주·김서현·정우주",
+     "source": "뉴시스",
+     "published_at": "2026-12-30T06:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0ybVM5eW1CU1dWQy1aS1RVSFQ1bFhhaEN0U3E0WjdDcVEzbkdvaGtURlIwcUZkd1dZWkRGZndreDlTMU9zaFNUVjlBU2x4YmR1cnRaUXFjb0xuYl9lQ3VEQdIBeEFVX3lxTE9fWkh5WFJEWWtwWG5TakFRZWNaX2RFcGR4OVJyLXJ3Wm5HWXgtYUhVQnNETHNxMVg4REJLTjJPOWhLdDhpX2NuaExYNGdWMThqYjItdndNRFI0bnNBZmRRek5qWnZPY1RZQ2MtN3hQd0ZTUEo2cEl5bQ?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T08:20:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 9,
    "keyword": "thứ hạng của everton gặp man city",
-   "prev_rank": 3,
+   "prev_rank": 6,
    "rank_change": "▼3",
    "traffic": "200+",
-   "heat_score": 52,
-   "news_count": 3,
+   "heat_score": 44,
+   "news_count": 4,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"에버튼 대 맨체스터 시티 생중계: 맨시티가 점유율을 압도하고 있지만, 에버튼은…\" — Vietnam.vn 등 3건이 함께 보도됐어요.",
+   "summary": "\"에버튼 대 맨체스터 시티 생중계: 맨시티가 점유율을 압도하고 있지만, 에버튼은…\" — Vietnam.vn 등 4건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -530,7 +812,7 @@
      "from": "news"
     },
     {
-     "label": "있지만",
+     "label": "선덜랜드",
      "from": "news"
     }
    ],
@@ -555,21 +837,28 @@
      "published_at": "2026-12-27T01:00:43+09:00",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN243ZWtHbUl2eUdkcEIzSkJranhKY0Y1V3pPb1YyYkN1UDVSTmJ1aWZNak1IYUFjY0F4Zi1BdUhKUGVua1NMZ3FodWRUZEpIOHJrdUJFRGJ3eVB3RmxrRHRjTkxNVDlxYWNUcEg4VlFzUUc1eHB6RWMzb0pqYUtoYmFKam81aDk5YnA5akQ4OFBrSm1oSFdlNXpxck5UV09qc3ZyNWUyOXRHdnN1Z1dz?oc=5",
      "provider": "google_news"
+    },
+    {
+     "title": "에버튼 vs 선덜랜드 생중계: 선발 라인업",
+     "source": "Vietnam.vn",
+     "published_at": "2026-12-27T00:28:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWC1aUFJEYTNXSUs1Y0g1M1hxTnU2dUt5T0RfQWJ6QU9iNnhNX1MwblNFSUo1OXBTd2ZCSHhRZ3dDcWpucHZJdDJTQXVibEducDF3Tk5BZFVrVDZtbWpINmRmRlFUdVlqZmhGY00xdTdxTW5QWDhqN1FVc3RTOV9Fb3pQV3NWZDdkc1NpT1p3?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T08:20:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 10,
    "keyword": "앤서니 데이비스",
-   "prev_rank": 4,
+   "prev_rank": 7,
    "rank_change": "▼3",
    "traffic": "100+",
-   "heat_score": 51,
-   "news_count": 8,
+   "heat_score": 42,
+   "news_count": 9,
    "news_new_1h": 6,
    "news_provider": "Google News",
-   "summary": "\"골든스테이트 앤서니 데이비스 영입…그린 워싱턴행\" — 재경일보 등 8건이 함께 보도됐어요.",
+   "summary": "\"앤서니 데이비스, 골든스테이트행 임박…그린 포함 대형 트레이드\" — 이투데이 등 9건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -585,7 +874,7 @@
      "from": "news"
     },
     {
-     "label": "주역",
+     "label": "골스",
      "from": "news"
     },
     {
@@ -606,6 +895,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "앤서니 데이비스, 골든스테이트행 임박…그린 포함 대형 트레이드",
+     "source": "이투데이",
+     "published_at": "2026-12-30T09:39:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PbW5lWVEycWR1TG9qeGR0RXNuUUVSV3h4ZmNvelRSSWdVSjRpMG9LaV9LU1FXaWxpYWdOS2RWcDRFVHJ6OEdUQU1Db1RDWnNWaGNENw?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "골든스테이트 앤서니 데이비스 영입…그린 워싱턴행",
      "source": "재경일보",
@@ -633,289 +929,9 @@
      "published_at": "2026-12-30T09:07:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zdVhHNzA5NElVVU0zNURVMV9wX2dxYTFBdXdVbWNMWFpNSFUzbnpxVXhpR0lqeVExTUFkWjZieE0wbERqWXRpZFZOX2ppRGNubk9Yakt6dUxUR00?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "초대형 블록버스터 딜 터졌다!… 골스, '4회 우승 주역' 그린 내주고 앤서니 데이비스 영입 합의→'커리+갈매기' 도합 올스타 22회 듀오 탄생",
-     "source": "인터풋볼",
-     "published_at": "2026-12-30T09:06:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6dnpQNjVCNzZ6aXVEbExBN0ttckZwdHpzcDYtcHZRVEtnZ2Q4M3NZZElzRHNJUDZEUXI0aV9XYjZzN004S2Q4Z3RSeG8xNW1SQ2VGeVppVGQzSmlyelhuN1ZUUXF0RHM2SGZpSUNSbUVYM093?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T08:10:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "화재",
-   "prev_rank": 5,
-   "rank_change": "▼3",
-   "traffic": "200+",
-   "heat_score": 67,
-   "news_count": 100,
-   "news_new_1h": 9,
-   "news_provider": "Google News",
-   "summary": "\"밤사이 서울 중랑·용산구서 화재…60대 남성 2명 사망\" — 동아일보 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "화재 실시간",
-    "장흥 화재",
-    "삼성화재",
-    "메리츠화재",
-    "화재보험",
-    "화재 3남매",
-    "흥국화재",
-    "동부화재"
-   ],
-   "related_topics": [
-    {
-     "label": "사망",
-     "from": "news"
-    },
-    {
-     "label": "1명",
-     "from": "news"
-    },
-    {
-     "label": "60대",
-     "from": "news"
-    },
-    {
-     "label": "2명",
-     "from": "news"
-    },
-    {
-     "label": "화재보험",
-     "from": "suggest"
-    },
-    {
-     "label": "화재경보기",
-     "from": "suggest"
-    },
-    {
-     "label": "화재 사고",
-     "from": "suggest"
-    },
-    {
-     "label": "화재감지기",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "밤사이 서울 중랑·용산구서 화재…60대 남성 2명 사망",
-     "source": "동아일보",
-     "published_at": "2026-12-30T09:30:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBva1lRU28tVmxTMUFmemdzMWpmU0loeEItdWwzbnZ4RVl1ejNsQVFLcHZQQk5CZV9EdVBJR0FlenFHVWRqdUpZMDYwMGN1NURIbE9qYjNaQ3BsRTVWaFZYTVpYUlRrcmltcW1pa2szdUpCQ096TkHSAWZBVV95cUxPQ19QT0lPXzEyRTgyY3FMWEtzSDgxN3FZS05MRmt6Y1l5WXNSZFRNYXo4N0VYdXBvdzBWczZFRUtPMFhOTHB5N3RzcjVibkdUa2ViOHJScDZveDVNaFYzTTdSdGhBMGc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "제천 덕산면 비닐하우스 화재... 3시간 만에 진화",
-     "source": "충남일보",
-     "published_at": "2026-12-30T09:21:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1aMWtmM3M0OHl1aklZcmM0NGtBZnJzc18wcVFEWE55OFJUTlN3S01kdUdZMWMzc2pVQldia0xaSEpVbzQ3Rkdqc1hZRnE0MVZKb1VYTFZqTi0xUDdwZ2s0ZDI0VVkySGpEMk5iUElrTngxZ2c?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "현대차·기아, ‘엔진 화재’ 관련 美 50개주·워싱턴DC와 합의…1000억 원 지급",
-     "source": "인더스트리뉴스",
-     "published_at": "2026-12-30T09:18:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mcGxSS2sxOE80Mmt2ZUhiTlNFWTc4VC14ZndtVHhHUmRaTGZrRlBkSjNydnJ3eG5mOU5nQzJsOE5EMFhBQTNxQWFVM05ZWnE3aFlPRVo4TVdjbEdCbE1iaTRqbkswODd0RzFOd2ptRkJyQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "전기차 휴대용 충전기 멀티탭 연결하면 화재 위험…30분 만에 연기",
-     "source": "뉴스1",
-     "published_at": "2026-12-30T09:17:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGUFpKWDFDa1hMMkZfUm8tN0Y0aE56V1JOYjM3emxSM0lnQUJKMFltZ21RYVRkcFQ5UVB3cng4YXZvX3h2NFk2V0VkQzUtV1hlYy10bw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "용산 아파트서 화재…60대 남성 심정지, 소방대원 부상",
-     "source": "머니투데이",
-     "published_at": "2026-12-30T09:15:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16T29lV1diYkRTajRoS3laMUFPVTNMeXEyX3hfcy1ucjFNNkFrRWM5a3B5cXN0VWdER1VobWtQWUloaTV3NnpnZ1UwNEZPZ3NWcjBMTWtqQzJCYUNwYjB5NUM2MmpZNXJDNUtj0gFwQVVfeXFMT2NsTi1WNW1tcEtJZWU4bDRNU3VTWnNRandxb2V5cmlZaFBXUko1SjlxWW5Mc0dWcG1MczlLYzRBSE1lLWxpcWZIOUxqZFg4eTJocEhtLXB2cW1VN1JSalhoSGUyc255SWlsVkppUGtxMQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T08:10:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "이민정",
-   "prev_rank": 6,
-   "rank_change": "▼3",
-   "traffic": "1000+",
-   "heat_score": 65,
-   "news_count": 34,
-   "news_new_1h": 6,
-   "news_provider": "Google News",
-   "summary": "\"이민정♥이병헌, 톱스타 부부도 이코노미 타네…\"비즈니스 탈 줄 알았는데\" [마…\" — 마이데일리 등 34건이 함께 보도됐어요.",
-   "related_naver": [
-    "이민정 이병헌",
-    "이민정 나무위키",
-    "이민정 룸스프레이",
-    "이민정 리즈",
-    "이병헌 이민정",
-    "이민정 와인",
-    "이민정 드라마",
-    "이민정 향수"
-   ],
-   "related_topics": [
-    {
-     "label": "이병헌",
-     "from": "news"
-    },
-    {
-     "label": "사과",
-     "from": "news"
-    },
-    {
-     "label": "울고불고",
-     "from": "news"
-    },
-    {
-     "label": "죄송",
-     "from": "news"
-    },
-    {
-     "label": "이민정 아들",
-     "from": "suggest"
-    },
-    {
-     "label": "이민정 나이",
-     "from": "suggest"
-    },
-    {
-     "label": "이민정책연구원",
-     "from": "suggest"
-    },
-    {
-     "label": "이민정 리즈",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "이민정♥이병헌, 톱스타 부부도 이코노미 타네…\"비즈니스 탈 줄 알았는데\" [마데핫리뷰]",
-     "source": "마이데일리",
-     "published_at": "2026-12-30T09:33:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92eHdEdGFuUUh0V2VyQVAwbmkyeVdhd0FaUkpOSGNqcjQzUnBYUTRDaW5kWUczSWJ3X3I2WWRaLVV1SEd2el82ejRULWloX0t5c1M2Y2xUYWNPeVRvWkk0NFlkTi1FUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이민정, ♥이병헌과 첫 네 가족 해외여행…딸 기내 울음에 \"죄송합니다\"",
-     "source": "Chosunbiz",
-     "published_at": "2026-12-30T09:28:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc01tTFpIblRWSS1hY2U0Mzl6MDNZTy1UVjhRUXZCVkdWU0o1S0dQUk9jMEdNcHF0QkNxUVNzeG91Sld6clJJSnFlX3EzRVB2RE5kX3hjNkxHaG5RejJlWnZIVVBhTVA5b1ZEd1lETXUyOHBZRTRLWnpmQ0VwTFlmcEhYcmLSAZgBQVVfeXFMUFg4WlpmNjdVQ0w2SUI3elV1VWtUNEN0Mm1YV1RCSUZzcnBnOFZqYW55MW1uem9Vb1NRemhwd3lia3EwdHNHYVRranA3ckV3X25HVUFraVNjRm9LQXlWS085N200RnJMRU02eGx6V1B1VTlyN0FQOV9nNHNUcERSWGstNkRCTXVma18talZOSFE0TWlaWm53akM?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“놀라운 건 이코노미를 탔다는 것” 이병헌♥이민정 가족 해외 여행 반응 핫해(MJ채널)",
-     "source": "뉴스엔",
-     "published_at": "2026-12-30T09:20:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CNUZodVdNcWVwTm9xV2tzTHRQUlVXNGRKT3RfRnRrZXVETmFBcTlqdjRWbzJMX2RoV1BIOXdYc0R0VDRGTkY4azJZY0U0OW9kbjl0aWphRjFsa083LWtGQ0cxWFV3WHd5?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이민정, 도쿄행 비행기서 딸 서이 울자 사과…이병헌도 진땀",
-     "source": "노컷뉴스",
-     "published_at": "2026-12-30T09:18:09+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16aUg2QWxPaXRQaGJnZWlKSENqbDY1T3RuNWlRZlF4SDktaG5ETG1Dc1IzY0VPc2lfazc2THBONTRXbHhzbzRGblRZM3BLODJ1amc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "中 테무 티셔츠에 푹 빠진 톱스타 “이병헌 닮았어요” 이민정, 남편 일본 현지 반응 폭소",
-     "source": "뉴스엔",
-     "published_at": "2026-12-30T09:17:12+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNWU9TVmpubHBQd0pRNHlNUzVONllucFZxWklCWldxWmE0ZzhTdjFZVUVYckJyZDdjb1VxZVFOdm9MSDRNYzl4RmgzZUMxbkpFUkhnUUZiNTJKWmFMVFhZUERCRUtBaVN3?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T07:40:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "everton vs man city standings",
-   "prev_rank": 7,
-   "rank_change": "▼3",
-   "traffic": "2000+",
-   "heat_score": 59,
-   "news_count": 11,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"Everton hold Manchester City to a goalless…\" — Fakti.bg 등 11건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "Manchester",
-     "from": "news"
-    },
-    {
-     "label": "draw",
-     "from": "news"
-    },
-    {
-     "label": "goalless",
-     "from": "news"
-    },
-    {
-     "label": "against",
-     "from": "news"
-    },
-    {
-     "label": "everton fc vs man city standings today",
-     "from": "suggest"
-    },
-    {
-     "label": "everton fc vs man city standings prediction",
-     "from": "suggest"
-    },
-    {
-     "label": "everton fc vs man city standings 2017",
-     "from": "suggest"
-    },
-    {
-     "label": "everton fc vs man city standings 2017 18",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "Everton hold Manchester City to a goalless draw",
-     "source": "Fakti.bg",
-     "published_at": "2026-12-30T01:10:00+09:00",
-     "url": "https://fakti.bg/en/sport/1115883-everton-hold-manchester-city-to-a-goalless-draw",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Guehi insists point against Everton could prove valuable for Man City",
-     "source": "Soccer News",
-     "published_at": "2026-12-30T00:33:00+09:00",
-     "url": "https://www.soccernews.com/guehi-insists-point-against-everton-could-prove-valuable-for-man-city/410884/",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Everton Suffer Jack Grealish Blow Ahead of Manchester City Clash",
-     "source": "Kisure Sports",
-     "published_at": "2026-12-30T00:15:00+09:00",
-     "url": "https://kisure.co.ke/news/everton-suffer-jack-grealish-blow-ahead-of-manchester-city-clash/2636",
-     "provider": "bing_news"
-    },
-    {
-     "title": "LIVE BLOG: Everton vs Manchester City | Premier League",
-     "source": "beIN SPORTS",
-     "published_at": "2026-12-29T21:15:00+09:00",
-     "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/live-blog-everton-vs-manchester-city-premier-league-2026-12-29",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Manchester City Held to a Goalless Draw by Everton, Dropping Two Points in the Premier League Title Race",
-     "source": "beIN SPORTS",
-     "published_at": "2026-12-29T21:15:00+09:00",
-     "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/manchester-city-held-to-a-goalless-draw-by-everton-dropping-two-points-in-the-premier-league-title-race-2026-12-29",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-30T07:40:00+09:00"
   }
  ],
  "daily": [
@@ -1096,5 +1112,5 @@
   "news_count": 89,
   "at": "2026-12-29T23:55:23+09:00"
  },
- "daily_runs": 40
+ "daily_runs": 41
 }
