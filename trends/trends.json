@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-30",
- "updated_at": "2026-12-30T19:55:23+09:00",
- "updated_at_unix": 1798628123,
+ "updated_at": "2026-12-30T20:10:43+09:00",
+ "updated_at_unix": 1798629043,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,31 +22,219 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 9,
-   "total": 475,
+   "ok": 10,
+   "total": 480,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 1,
-   "total": 12,
-   "http": 200
+   "ok": 0,
+   "total": 0,
+   "http": null
   },
   "news_provider_last": "google_news",
-  "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-30T19:55:23+09:00"
+  "news_provider": "Google News",
+  "fetched_at": "2026-12-30T20:10:43+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "울산 현대모비스 대 대구 한국가스공사",
+   "keyword": "미스터트롯4",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "500+",
-   "heat_score": 76,
-   "news_count": 12,
+   "traffic": "2000+",
+   "heat_score": 98,
+   "news_count": 74,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"[BK 프리뷰] 현대모비스의 시즌 첫 연승? 한국가스공사의 3번째 3연승?\" — 바스켓코리아 등 12건이 함께 보도됐어요.",
+   "summary": "\"‘미스터트롯4’ 31일 방송…마스터 예심 진선미 공개\" — 재경일보 등 74건이 함께 보도됐어요.",
+   "related_naver": [
+    "미스터트롯4 재방송",
+    "미스터트롯4 ott",
+    "미스터트롯4 참가자명단",
+    "미스터트롯4 심사위원",
+    "미스터트롯4방송날짜",
+    "미스터트롯4 참가자",
+    "미스터트롯4 최종순위",
+    "미스터트롯4 나무위키"
+   ],
+   "related_topics": [
+    {
+     "label": "예심",
+     "from": "news"
+    },
+    {
+     "label": "진선미",
+     "from": "news"
+    },
+    {
+     "label": "도전",
+     "from": "news"
+    },
+    {
+     "label": "김용빈",
+     "from": "news"
+    },
+    {
+     "label": "미스터트롯4 방송시간",
+     "from": "suggest"
+    },
+    {
+     "label": "미스터트롯4 참가자",
+     "from": "suggest"
+    },
+    {
+     "label": "미스터트롯4 우승자",
+     "from": "suggest"
+    },
+    {
+     "label": "미스터트롯4 심사위원",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "‘미스터트롯4’ 31일 방송…마스터 예심 진선미 공개",
+     "source": "재경일보",
+     "published_at": "2026-12-30T18:42:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fcEdMTHFQYWtacklJdFA4SnV6TTNUcE5BSGZvU0p6bGItZFdNZUV0RjY4WUFFcTlyZHIxeXhCVUkyZGhCQ2dpd1pNMA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "미스터트롯4 3회, 예심 진·선·미 공개…송필근 도전",
+     "source": "재경일보",
+     "published_at": "2026-12-30T18:08:25+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1YkZ5RUNCTkVZWUJFVHJQOWx3ZUN3eFJXb2tWQzlzYlU3QUZ2V09Za1NNYzUyWk5zS3RabUk1dmVYbVVQdElUeWdnbw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "TV조선 ‘미스터트롯4’ 김용빈 눈물 쏟았다…예심 진선미 31일 공개",
+     "source": "뉴스인스타",
+     "published_at": "2026-12-30T16:25:27+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uNWhGMWtFU3BFV19sX1hpT19EcDFXWVhjeTV5VGpBQkg5TW5semdIZGJmbW5Ia3pTQlVFUnpzTTBGSGhhV2NZN2FvTkNOMDlXRFR0bXJTanRWTTVKVTEtYzltdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "TV CHOSUN [미스터트롯4] 마스터 예심 대장정 마무리…예심 진선미 주인공은 누구?!",
+     "source": "누리일보",
+     "published_at": "2026-12-30T16:10:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0aElqUUZDaVJwU3RPbjZIX1BMLW9jZkw1LTNmdXFjZFo1eFdhOVFFSVp3OHVwdWdlWmRBMFFrcm82T3hvSmlXWXQtbHVDcWI1RGl1LUU4LTBnaXA4ZXBB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'미스터트롯4' 마스터 예심 대장정 마침표…예심 진선미 주인공은 누구?[노컷트롯]",
+     "source": "노컷뉴스",
+     "published_at": "2026-12-30T15:12:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CUHFfbkFtQnRWQUFKUC1YS0JJS285T1Q0NkUtcUJsc2hCTjhjQThCa3A5YTUta2pQOUo2QjYzSkdrdkZnUTB3NzhQYjdjYmtSQ0E?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T19:00:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "노무현",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 79,
+   "news_count": 39,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"'노무현 친척'이 충북대 학생총회에 등판해서 한 말\" — 위키트리 등 39건이 함께 보도됐어요.",
+   "related_naver": [
+    "노무현 사위",
+    "노무현 짤",
+    "노무현재단",
+    "노무현 당",
+    "노무현대통령",
+    "노무현 나무위키",
+    "노무현 유서",
+    "노무현 탄핵"
+   ],
+   "related_topics": [
+    {
+     "label": "대통령",
+     "from": "news"
+    },
+    {
+     "label": "김상욱",
+     "from": "news"
+    },
+    {
+     "label": "울산시장",
+     "from": "news"
+    },
+    {
+     "label": "봉하마을",
+     "from": "news"
+    },
+    {
+     "label": "노무현 손자",
+     "from": "suggest"
+    },
+    {
+     "label": "노무현 손자 충북대",
+     "from": "suggest"
+    },
+    {
+     "label": "노무현 탄핵",
+     "from": "suggest"
+    },
+    {
+     "label": "노무현 유서",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "'노무현 친척'이 충북대 학생총회에 등판해서 한 말",
+     "source": "위키트리",
+     "published_at": "2026-12-30T10:19:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81MEZ2S2w0MVdRRTBiR3o4b2JKeU5uM1U3aUIxc0VCbzdFZWFHWnY1UWRyWXdObkVkYXU5b0tFRTlVZTZVN0s5Q3RrOHRZQXNjSnlYTzBn?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김상욱 울산시장, 노무현 전 대통령 묘역 찾아 시민주권 실현 다짐",
+     "source": "파이낸스투데이",
+     "published_at": "2026-12-29T23:33:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QelZzY1JDSVN3LW0xUGhZd0NwSVBoUDhoSlFuOUFVa2c3emRMbnNKTnpEeF92bjl3c0wzM1FLU2VsXzVoWS1Xd0Jxc3dCQUF6bzBnSkl0V2JNcUpvU19FQlFNUGQ0TmhqeWZvZA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'부끄러움을 알고 살겠습니다' 봉하마을서 김상욱이 정치권에 건넨 당부",
+     "source": "프레시안",
+     "published_at": "2026-12-29T18:30:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90YUFENldEcGV3SFNaajJBZUpYZlIwcVE0b1RaeDVVTFludHUtSExSdVAyOGl2T040UHBvcXREZXJXVzhQeF9xbi00X2MzV1VOYmJVLUtUajdzYXIxZVNXSnNyLXFZSjB6RGdr?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김상욱 \"노무현 대통령 만든 것은 국민, 이게 진짜 민주주의\"",
+     "source": "OhmyNews",
+     "published_at": "2026-12-29T17:35:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YRXQ0UkU4YmRlb2tEZ2I5MWg3VTRPZXVGOTRxZFl5bTN4XzV2dWE0MEZuTXBHdUFlUHQzQTVNNjgxLUJ6MU5MQzZfeU45OG1jaXgxQWI4ZFUwUDNmWnNYb2tVSTVfMnpUeThfWjhwbUdYdnVTWEVJ0gF0QVVfeXFMUGFGVEpEOUF1ZUJWN2E3VkQ2bkxqQ3VPb0t1YVFNR3RRX2NnTFh6d0lxUG1meGhPaVJ4bEpqejUwYUNGczV3a2hmNmZxMk44aWlpM252VlA2MWxmOWU2VEFza2hNeGtHY1JaNllFbThjTFpEMUc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김상욱 울산시장, 봉하마을 참배",
+     "source": "울산종합일보",
+     "published_at": "2026-12-29T14:55:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMWGFaZ2sxV1ItQldRTWNOd2xnZmoweGpPM0JWZjgzVHhPQkpMUWhEN3p0RXdzcUNtMDdyZDgzUGwzdm44WnFfNGlQTk9RZnI0TGVGMHNPeEZUQ0NTcWxQY3ZxbURXVkRxNEc3TmhB?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T19:00:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "울산 현대모비스 대 대구 한국가스공사",
+   "prev_rank": 1,
+   "rank_change": "▼2",
+   "traffic": "1000+",
+   "heat_score": 76,
+   "news_count": 10,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"[BK 프리뷰] 현대모비스의 시즌 첫 연승? 한국가스공사의 3번째 3연승?\" — 바스켓코리아 등 10건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -58,11 +246,11 @@
      "from": "news"
     },
     {
-     "label": "현장인터뷰",
+     "label": "이주영",
      "from": "news"
     },
     {
-     "label": "프리뷰",
+     "label": "복귀",
      "from": "news"
     },
     {
@@ -122,16 +310,198 @@
    "pub_at": "2026-12-30T18:50:00+09:00"
   },
   {
-   "rank": 2,
-   "keyword": "이정현 검찰 총장",
+   "rank": 4,
+   "keyword": "스포츠",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "5000+",
-   "heat_score": 84,
-   "news_count": 12,
+   "traffic": "100+",
+   "heat_score": 75,
+   "news_count": 100,
+   "news_new_1h": 4,
+   "news_provider": "Google News",
+   "summary": "\"신한은행, 잠실 스포츠·마이스 복합공간 조성 4조 9806억 금융주선 마쳐\" — CNB뉴스 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "스포츠바우처",
+    "네이버스포츠",
+    "스포츠토토",
+    "코오롱스포츠",
+    "스포츠브라",
+    "스포츠몬스터",
+    "스포츠지원포털",
+    "스포츠 양말"
+   ],
+   "related_topics": [
+    {
+     "label": "신한은행",
+     "from": "news"
+    },
+    {
+     "label": "잠실",
+     "from": "news"
+    },
+    {
+     "label": "금융주선",
+     "from": "news"
+    },
+    {
+     "label": "MICE",
+     "from": "news"
+    },
+    {
+     "label": "스포츠토토",
+     "from": "suggest"
+    },
+    {
+     "label": "스포츠머리",
+     "from": "suggest"
+    },
+    {
+     "label": "스포츠조선",
+     "from": "suggest"
+    },
+    {
+     "label": "스포츠뉴스",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "신한은행, 잠실 스포츠·마이스 복합공간 조성 4조 9806억 금융주선 마쳐",
+     "source": "CNB뉴스",
+     "published_at": "2026-12-30T19:54:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBODNHWXVINDFXX21JN1F3UlNacjhiWmFqS2pQNDYtRzVMNlRmanEzdTJuUWUtMnhSNGVudzVFTnotYlczNy1WcVRjT3hRSnBKSDJCdi0wdHQ4SE1XLTVnUVdaZFY0U3JaX2VJ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘스피드퀸’ 신새봄 “여기서 포기하면 말짱 도루묵”",
+     "source": "스포츠경향",
+     "published_at": "2026-12-30T19:51:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jaFFpek4tR0NiSnJTTFlqeUczdl9ZZ3ZqZ3lsWWJEUVdpaVZ1Z0EyRzlxU01JbkV4SFZZTG9nV2NFSk9NdGZCdzdKYWlZREFYV3BqTGFSVkpJaDVKWEHSAWNBVV95cUxPbHN2TWhJLVBMSWVudkRqSzcxZjdYYmN1b3lMZTM3ODBCWlNVSmxQYzR0VnBtM2JPMFJfc2NLZXp1TnVmRVR5QzNIb0E2QUxLQ0U0TTdWZmRnY1RuUmFwa1lrZXc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[다시 꿈꾸는 경기 프로구단] 대한민국 스포츠 중심 입지 다진다",
+     "source": "경인일보",
+     "published_at": "2026-12-30T19:31:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kWGExdEZSTUFVTEs3eFhHWExOdm9nbjdsSlVrVzFXd1ZGaFhjSXZGZ1pkU2g1YmEyaFZIdTBpdlJwMGFwQ0xwS1NIVWdYU1ZGeUE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "대한국학기공협회, 유소년 스포츠 기반구축사업 마무리",
+     "source": "글로벌뉴스통신GNA",
+     "published_at": "2026-12-30T19:25:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zVGVKdmhHMWFNMERib3hLenpfZS1JUlowRlVBdDlBNi1PNGJGTVJhdERzR1NFOE5uTXBjaGM1VjZjNFEwMDByM0lXUTl3TGxSYzVxa1p3bUZneFhFUWZzdjM3Z2ZxcXRxNWtTUDh0YXhlR1cx?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“스포츠로 하나 된 통영 체육인, 한 해의 땀과 열정 빛나다”",
+     "source": "한산신문",
+     "published_at": "2026-12-30T18:45:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxUU42SV9FNmZPWTgtbll5TUZQRkx5Wi1Pa2VjZ21IdFhUeFVudW8wZl8xQmtsNGxvS1N1Uks3QjFUWHRka1VNWnNjZmd2QUt3MnV3VHc1UTB4NjZYaDlYYXRVZnJUeDQ3dGJvOGx3?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T18:50:00+09:00"
+  },
+  {
+   "rank": 5,
+   "keyword": "노태문",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 68,
+   "news_count": 54,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"이정현 검찰총장 후보자, 李 공소취소 논란에 법과 원칙 따라 판단\" — 쿠키뉴스 on MSN 등 12건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"삼성전자 노태문 올해 자사주 144억 취득해 전문경영인 1위, SK하이닉스 곽…\" — 비즈니스포스트 등 54건이 함께 보도됐어요.",
+   "related_naver": [
+    "삼성전자 노태문",
+    "노태문 연봉"
+   ],
+   "related_topics": [
+    {
+     "label": "자사주",
+     "from": "news"
+    },
+    {
+     "label": "전문경영인",
+     "from": "news"
+    },
+    {
+     "label": "취득",
+     "from": "news"
+    },
+    {
+     "label": "곽노정",
+     "from": "news"
+    },
+    {
+     "label": "노태문 사장",
+     "from": "suggest"
+    },
+    {
+     "label": "노태문 연봉",
+     "from": "suggest"
+    },
+    {
+     "label": "노태문 나이",
+     "from": "suggest"
+    },
+    {
+     "label": "노태문 디시",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "삼성전자 노태문 올해 자사주 144억 취득해 전문경영인 1위, SK하이닉스 곽노정 2위",
+     "source": "비즈니스포스트",
+     "published_at": "2026-12-30T15:47:57+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zSVJmN1hod1RUXzJqdlVaNjBobm0yLTBWSURrOGxQWGpZa1pGNzh1M3JjME9YZWNzcUV4Y2M2cHRsV3VEbEh1bTZvVkRNaURnMnpfOHNMYVhpM25lYzVkcGxsNm5PS2xpc1VhZ2V3bHZ5VjQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "삼성전자 노태문 사장, 올해 자사주 144억 취득…대기업 전문경영인 중 1위",
+     "source": "전남일보|진일보",
+     "published_at": "2026-12-30T14:58:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEMjFvUjVjWTM4VlF6MDZ4OWxySWkwbUVMbnRDQ3AxRkIwbkFfbnZJTXVrZWVQM3NGaks1dFZPdWpSOEdNVTE3LVpZRVJEeEJhVXVHMmMwaFBIMzJrOWxKczVTZ0cxMzNfakxQRVgzdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "노태문 삼성전자 사장, 올해 전문경영인 주식 취득액 1위",
+     "source": "매일일보",
+     "published_at": "2026-12-30T14:47:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvaXFQUExSUENlVWRtVzlwV042RmphOE9ZTFBaX2QtVGJ6UmxxMlpwQU9uckthNTE3eDNHVWo3aS1EaGEyNnZyV0VJRURXVXFQRWgyYmltRmVzMi13NWh1Q0JpcE8?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "올해 대기업 전문경영인 자사주 취득 1위는 노태문…오너가는 정기선",
+     "source": "비즈중앙",
+     "published_at": "2026-12-30T14:03:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PV1lTckk3M091TWRjaEtOOTRzd2RVTXFqNnVJNlcxY3UtMjM5cmt0VW1zVHVEVlVDVFQzZWV4ai1XRG5YR1AyTjVEMTgyZ2lqUUEtYkpyZXI3aWZySVBGdFByRm56WGllZDYxSFdudi0?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "대기업 전문경영인 자사주 취득 1위는 삼성 노태문, 2위는 SK 곽노정",
+     "source": "한국일보",
+     "published_at": "2026-12-30T13:55:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rZjdVY0RNM0Y4NjBPQzdNNldoY016djdHRGRUc1IxTFpBb0tVd1JLdTJndGQ0MVBZekMzYXFQSm1TWVlScExlUThmVGJwRXhGNHRGMldjY0JUbGdNWEJUYnk0WW10NVdGUWpqTTZLT2hLVG_SAXNBVV95cUxPa2Y3VWNETTNGODYwT0M3TTZXaGNNenY3R0RkVHNSMUxaQW9LVXdSS3UyZ3RkNDFQWXpDM2FxUEptU1lZUnBMZVE4ZlRicEV4RjR0RjJXY2NCVGxnTVhCVGJ5NFltdDVXRlFqak02S09oS1Rv?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T18:50:00+09:00"
+  },
+  {
+   "rank": 6,
+   "keyword": "이정현 검찰 총장",
+   "prev_rank": 2,
+   "rank_change": "▼4",
+   "traffic": "2000+",
+   "heat_score": 84,
+   "news_count": 92,
+   "news_new_1h": 2,
+   "news_provider": "Google News",
+   "summary": "\"李, 검찰총장 후보 이정현 차장 지명(종합)\" — 국제신문 등 92건이 함께 보도됐어요.",
    "related_naver": [
     "이정현 검찰총장"
    ],
@@ -145,7 +515,7 @@
      "from": "news"
     },
     {
-     "label": "공소취소",
+     "label": "대통령",
      "from": "news"
     },
     {
@@ -171,50 +541,50 @@
    ],
    "articles": [
     {
-     "title": "이정현 검찰총장 후보자, 李 공소취소 논란에 법과 원칙 따라 판단",
-     "source": "쿠키뉴스 on MSN",
-     "published_at": "2026-12-30T11:16:06+09:00",
-     "url": "https://www.msn.com/ko-kr/news/other/%EC%9D%B4%EC%A0%95%ED%98%84-%EA%B2%80%EC%B0%B0%EC%B4%9D%EC%9E%A5-%ED%9B%84%EB%B3%B4%EC%9E%90-%E6%9D%8E-%EA%B3%B5%EC%86%8C%EC%B7%A8%EC%86%8C-%EB%85%BC%EB%9E%80%EC%97%90-%EB%B2%95%EA%B3%BC-%EC%9B%90%EC%B9%99-%EB%94%B0%EB%9D%BC-%ED%8C%90%EB%8B%A8/ar-AA2kBcuF",
-     "provider": "bing_news"
-    },
-    {
      "title": "李, 검찰총장 후보 이정현 차장 지명(종합)",
      "source": "국제신문",
-     "published_at": "2026-12-30T11:00:00+09:00",
-     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?key=20261231.22005010211",
-     "provider": "bing_news"
+     "published_at": "2026-12-30T19:27:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbEVXWGZyaWxiRHRmVzBmaFFCU29mR2FfQVh6NjVpR1I2M0s5bm85bS11dGxQWGhvSDdWQ0ppY0xQMmx2T2k0ZW1kRVJ4WnY2MGVGMDNEZmF4R2NHSkpselpEVEUySVNJbDZlY19PSVNvSkJQX1QzWEQ4LTJVaUpjcFVKNFJITEpya09v?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "국민의힘, 이정현 검찰총장 지명에 공소취소 하겠단 선전포고",
-     "source": "SBS 뉴스 on MSN",
-     "published_at": "2026-12-30T10:59:25+09:00",
-     "url": "https://www.msn.com/ko-kr/news/other/%EA%B5%AD%EB%AF%BC%EC%9D%98%ED%9E%98-%EC%9D%B4%EC%A0%95%ED%98%84-%EA%B2%80%EC%B0%B0%EC%B4%9D%EC%9E%A5-%EC%A7%80%EB%AA%85%EC%97%90-%EA%B3%B5%EC%86%8C%EC%B7%A8%EC%86%8C-%ED%95%98%EA%B2%A0%EB%8B%A8-%EC%84%A0%EC%A0%84%ED%8F%AC%EA%B3%A0/ar-AA2kB2bE",
-     "provider": "bing_news"
+     "title": "이정현 검찰총장 후보 “대통령 공소취소, 법과 원칙 따라 판단”",
+     "source": "경기일보",
+     "published_at": "2026-12-30T19:24:46+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wSTJ1b2tsWm5JLVRzc1pHdDFtV3RULXRZb3ZuUGcxVkdLLWVKTmlINmhjV2U5Z2ZxM1hleTdCZWtBX0NPR1l4bXlzM09aVWRJVTRGbUNRbDJFMTA?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "속보 이 대통령, 신임 검찰총장 후보에 이정현 현 직무대행 지명",
+     "title": "이 대통령, 검찰총장 후보에 이정현 직무대행 지명",
+     "source": "한겨레",
+     "published_at": "2026-12-30T19:07:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWenlJdGNwNmRwa2RnV3NBZ2U4Zm1ybVE2T1NMbThzbXBndkVpV1huYUFkYjI3ekVvOTNsU0NDakR3M3cxcGVHRXpqMl9SLWFYWEt1VkdNdVo2dHNRbVVEaUhWZjI2eHFKRjdPQUpGQUl2SzJT?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이 대통령, 검찰총장 후보에 이정현 지명...공석 1년반 만",
      "source": "YTN",
-     "published_at": "2026-12-30T07:05:00+09:00",
-     "url": "https://www.ytn.co.kr/_ln/0101_202612301505337546",
-     "provider": "bing_news"
+     "published_at": "2026-12-30T19:06:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Qd0RmUTl1NmppU29iZUN3Z1d1NF9GdVRzNWx1VjduNUZKSVd0dHZZS28wR3l4RUtrLXhBTVMwSHJlb21vcGZvVjZwNGlHNEpCVjdDTnFsbDlMbWd1RWc?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "3대 사법 핵심 '법무·행안 장관-검찰총장' 모두 '李 보위 인사' … 공소 취소 '트라이앵글' 완성",
-     "source": "뉴데일리",
-     "published_at": "2026-12-30T06:33:00+09:00",
-     "url": "https://www.newdaily.co.kr/site/data/html/2026/12/30/2026123050360.html",
-     "provider": "bing_news"
+     "title": "이정현 검찰총장 후보, ‘공소취소 포석’ 논란에 “법과 원칙 따라 판단”",
+     "source": "채널A",
+     "published_at": "2026-12-30T18:58:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wSWYtNlBCZFA0Y3JLdy0yVExWVHNVcW9vZnQ3bW8wSkt4OVFOM0cySWZMSV9SVUhYV2tZTUV5UUF6YmFIVldDbGVVOHZwTVEwZjlYdXpTNDFlM09Ma3fSAWNBVV95cUxPY21WaVVPalBTSUtpUy1obk1hdVFzVU1EQnFhVENqdDJreV9NQVZiRzFGcE85ZnV5ZGxOeWxxTHVvajFJQnlsdFo4aHkzV0dZak9wRXBieEVJRlU1bGpIclpjck0?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T18:20:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 7,
    "keyword": "김태희",
-   "prev_rank": 1,
-   "rank_change": "▼2",
+   "prev_rank": 3,
+   "rank_change": "▼4",
    "traffic": "2000+",
-   "heat_score": 78,
+   "heat_score": 70,
    "news_count": 15,
    "news_new_1h": 1,
    "news_provider": "Google News",
@@ -303,14 +673,14 @@
    "pub_at": "2026-12-30T18:00:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 8,
    "keyword": "보스턴 다이내믹스",
-   "prev_rank": 2,
-   "rank_change": "▼2",
+   "prev_rank": 4,
+   "rank_change": "▼4",
    "traffic": "500+",
-   "heat_score": 74,
+   "heat_score": 65,
    "news_count": 37,
-   "news_new_1h": 1,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"보스턴다이내믹스 아틀라스 양산 준비…연 3만대 추진\" — 재경일보 등 37건이 함께 보도됐어요.",
    "related_naver": [
@@ -397,106 +767,12 @@
    "pub_at": "2026-12-30T18:00:00+09:00"
   },
   {
-   "rank": 5,
-   "keyword": "아이유",
-   "prev_rank": 4,
-   "rank_change": "▼1",
-   "traffic": "1000+",
-   "heat_score": 80,
-   "news_count": 100,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"아이유 신곡 ‘굿 걸 레시피’ KBS 방송 부적격\" — 재경일보 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "아이유 나무위키",
-    "아이유베개",
-    "아이유 이종석",
-    "아이유 콘서트",
-    "아이유 드라마",
-    "아이유 변우석",
-    "아이유 노래",
-    "한강 아이유"
-   ],
-   "related_topics": [
-    {
-     "label": "부적격",
-     "from": "news"
-    },
-    {
-     "label": "KBS",
-     "from": "news"
-    },
-    {
-     "label": "방송",
-     "from": "news"
-    },
-    {
-     "label": "신곡",
-     "from": "news"
-    },
-    {
-     "label": "아이유 논란",
-     "from": "suggest"
-    },
-    {
-     "label": "아이유가 뭐하는 아이유",
-     "from": "suggest"
-    },
-    {
-     "label": "아이유 드라마",
-     "from": "suggest"
-    },
-    {
-     "label": "아이유 너랑 나",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "아이유 신곡 ‘굿 걸 레시피’ KBS 방송 부적격",
-     "source": "재경일보",
-     "published_at": "2026-12-30T19:05:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEUDVmN00yemxsZExlUHZNaDBsSnJsdEg4WWJXcDZPOVYtTnhfMHV1TUs0OGw0RW8ta1BCQ2o2NDVWVTM0TG1LbEVPTQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "아이유, 신곡 KBS 방송 부적격 판정에 \"가사 수정 완료\"[공식]",
-     "source": "SPOTV NEWS",
-     "published_at": "2026-12-30T18:11:15+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmcFdZRjFXNVEyN1lwR0ZNTWtCTEd3d245aWVUcEtJdlc0R2FmLW9xSnEzZ1VNOHNzbWZhRDVKQmlXaXI5aWJEbHEzYXpSeW0zbDAtVWQwYUM3Ui1ncE1taVpXb1RJamhjd291d0R4Mk0?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'올해 최고 시청률' 아이유·변우석→'열연 호평' 지성, '2026 MBC 연기대상' 승자는? [스타이슈]",
-     "source": "스타뉴스",
-     "published_at": "2026-12-30T18:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS29mT29QNTYzWWFnamlVMzJBdU5KbmRLT1Npek84eXVGdng3SnBXSGZUMFJlY3hSaW5rcGs4UkRLU2hhNS0yaXcyRWdCM0JveFFNdElLSWpXZ3JGMTJRS2JNWHhwdTVMUGI0UEFoWTRJS3NoWXBUUWt0R3dYSktISGp3?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "아이유 신곡, KBS 방송 부적격 판정…소속사 \"가사 일부 수정\"",
-     "source": "이데일리",
-     "published_at": "2026-12-30T17:51:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWUg3UTBtSng5N0kxaVVQQ3BOVVdFWFJlWWpMN3M4X0FzNUlJNXFSTXNBUWxkZmgwR3l2cWhRTDBjU2hsRl9uVGdqbUV6SXBwMjBELURDYjgxQUlXYkNwQTZiNDl4STBPUlZlc1A2UHlJU28yUUFtZThIa2JDdlI5eg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "아이유, KBS 방송 부적격 판정에 \"가사 수정 완료\"",
-     "source": "더팩트",
-     "published_at": "2026-12-30T17:49:59+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WMlRhZkpNOEdMbGVUS3FHWDJTMHFZcXd0eVBjQ0NKMUdSXzJYdWNwWXVjYktTNERsUm85cGtJay1QYzkzWUxwbXZXUGVoaUZuYnlHNEdyd255V05K0gFXQVVfeXFMT3kxcUVOLWxOYjk5VUVGeUdJRlVRbVBwSmpsaUxKZWNySVBzajV3dUdVY1hBSFIwa2dqeUplUjgzQTdzYy12RC1NUk1rcVRDZl9FeVBTR3pF?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T18:00:00+09:00"
-  },
-  {
-   "rank": 6,
+   "rank": 9,
    "keyword": "김경화",
-   "prev_rank": 3,
+   "prev_rank": 6,
    "rank_change": "▼3",
    "traffic": "100+",
-   "heat_score": 60,
+   "heat_score": 53,
    "news_count": 33,
    "news_new_1h": 1,
    "news_provider": "Google News",
@@ -541,7 +817,7 @@
      "from": "suggest"
     },
     {
-     "label": "김경환 교수",
+     "label": "김경화 큰딸",
      "from": "suggest"
     }
    ],
@@ -585,16 +861,16 @@
    "pub_at": "2026-12-30T18:00:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 10,
    "keyword": "이태석",
-   "prev_rank": 5,
-   "rank_change": "▼2",
+   "prev_rank": 7,
+   "rank_change": "▼3",
    "traffic": "200+",
-   "heat_score": 58,
-   "news_count": 23,
-   "news_new_1h": 5,
+   "heat_score": 52,
+   "news_count": 26,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"유럽파 이태석, 1년 만에 국내 복귀 수원 삼성서 뛴다\" — 한겨레 등 23건이 함께 보도됐어요.",
+   "summary": "\"수원 삼성, 왼쪽 풀백 이태석 영입…1년여 만의 K리그 복귀\" — 글로벌이코노믹 등 26건이 함께 보도됐어요.",
    "related_naver": [
     "이태석 신부",
     "이태석 신부님",
@@ -611,7 +887,7 @@
      "from": "news"
     },
     {
-     "label": "나눔",
+     "label": "복귀",
      "from": "news"
     },
     {
@@ -619,27 +895,34 @@
      "from": "news"
     },
     {
-     "label": "복귀",
+     "label": "나눔",
      "from": "news"
-    },
-    {
-     "label": "이태석 (축구 선수)",
-     "from": "suggest"
-    },
-    {
-     "label": "이태석 수원",
-     "from": "suggest"
     },
     {
      "label": "이태석 신부",
      "from": "suggest"
     },
     {
-     "label": "이태석 수원 삼성",
+     "label": "이태석 (축구 선수)",
+     "from": "suggest"
+    },
+    {
+     "label": "이태석 신부 업적",
+     "from": "suggest"
+    },
+    {
+     "label": "이태석 축구",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "수원 삼성, 왼쪽 풀백 이태석 영입…1년여 만의 K리그 복귀",
+     "source": "글로벌이코노믹",
+     "published_at": "2026-12-30T20:06:27+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOVdad1d3Q0prYmg2cnZ0Skh0SlRpRm9uOVBkVTM2Q3h3cVE5X3gxNVc5VXU3Sktoc21UZVVuSjN6c2JpaUQwazUwMFNrUDBlbUZvZlVqMVpKQ3F2ZElBNG1iWXJ2Vm5SRXNCMG53dFlaMmdnZ09tRnhHZlRrWXF2Z0VsQQ?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "유럽파 이태석, 1년 만에 국내 복귀 수원 삼성서 뛴다",
      "source": "한겨레",
@@ -667,298 +950,9 @@
      "published_at": "2026-12-30T18:56:15+09:00",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxVmFuQ1JRcDAtcnJFYVdablFfaXFHMGplT3hjYWxfckVrY3M1RU1jTGdIMzVuS1NUVGdSV0RMU3lrRThhVDU3a1lkNkVKTThwQVpRZVFRYlZBYVljNDU3QWY5T0dsa3EtUDVHbFhhY1d0X29aQ1NyZG5DMnVHdw?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "유치원생부터 기업인까지… 이태석재단에 이어지는 연말 나눔 행렬",
-     "source": "나눔경제뉴스",
-     "published_at": "2026-12-30T18:55:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtRGo5Q0tsZG1URlRfaWxFNjRISjlOc0tSZjRkc1pqQ3pLS2NMdjFIZ05YcENGU3hZT0FDRTdrejFhQTh4a3lhOVNmQ0JCbXlndldHcVJtX0RrbFFmNmlxYUlEQklJak1qT1BOeA?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T17:50:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "삼전닉스",
-   "prev_rank": 6,
-   "rank_change": "▼2",
-   "traffic": "500+",
-   "heat_score": 68,
-   "news_count": 99,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"‘삼전닉스’, 사상 첫 분기 영업익 동반 100조 넘는다\" — 이데일리 등 99건이 함께 보도됐어요.",
-   "related_naver": [
-    "삼전닉스 실시간",
-    "삼전닉스 주가",
-    "삼전닉스 전망",
-    "삼전닉스 주가 전망",
-    "삼전닉스 etf",
-    "삼전닉스 레버리지",
-    "삼전닉스 배당",
-    "삼전닉스 뜻"
-   ],
-   "related_topics": [
-    {
-     "label": "코스피",
-     "from": "news"
-    },
-    {
-     "label": "하락",
-     "from": "news"
-    },
-    {
-     "label": "동반",
-     "from": "news"
-    },
-    {
-     "label": "약세",
-     "from": "news"
-    },
-    {
-     "label": "삼전닉스주가",
-     "from": "suggest"
-    },
-    {
-     "label": "삼전닉스 주가 전망",
-     "from": "suggest"
-    },
-    {
-     "label": "삼전닉스 레버리지",
-     "from": "suggest"
-    },
-    {
-     "label": "삼전닉스 야간선물",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "‘삼전닉스’, 사상 첫 분기 영업익 동반 100조 넘는다",
-     "source": "이데일리",
-     "published_at": "2026-12-30T18:52:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYTEzUWtMV21kblc4VW4tQjFTRE5hR2tZOWs1QlQxUzNQZVoyakdkekNkRWw5NGxrek9DdHJRc0VOaEljWExjUzFRQnE5eXNqbWd6YjhrbmxNZXJFREc2Tkh1dzdBSzJCN3RmY1Qwa05oZkxHanVpT3ZnQ3pOc2MyaQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[2026 증시결산] ‘삼전닉스’만 올랐다···‘조방원’은 뒷걸음",
-     "source": "이뉴스투데이",
-     "published_at": "2026-12-30T18:29:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MdlFiY1FqZ2tONWpTMlNEckVtUk4yMVgwOUxmTDY3Y3JYcHQwRUlic0o1NWdNVW9adWFudk1nMzFwYTFZakJob0MtRjNsNUFFeDVESEdnbUtlQ05NdkhSUGhEaFBGQ19QVWRacGhWQkvSAXRBVV95cUxQaGF6ZzBBckR0QkhpSmltWWVWbGVfWFIxb1RWUE1iRUVmNUI1dnJzc3VOaFRQYzc0cUpScXc0TkV4OU84b1VoSlhRZEVaS1JHdm5hNU1TQV9xQnhVSmJUXzNhTm4zRWdidG05WWlvYWpsb0ZLSg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "삼전닉스, 폐장일 시총 53조 증발…2028년 실적 전망치도 줄하향",
-     "source": "블루밍비트",
-     "published_at": "2026-12-30T18:25:40+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9lRlhSNXdhUVlZZ2FPYl9ncnFuM2dVT1BvZUxUSVFZT3liQ01yY2x5ZE1GN0Fodk1HdzlnM085RUZQcHZra1ZzNV90elFjZE9h?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'구천피의 그림자' 삼전닉스·현대차 반토막…안랩 537% 상승률 2위",
-     "source": "뉴스1",
-     "published_at": "2026-12-30T18:07:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zYzhHUDI3NUppVmNJRUdVUVBwV3BSNlByZmhEMFFFUDhXQ3B5ZnBqZlQ3RHdydEZCQzVRZU5vQ2lubHdpZHNmUC1NdW1FUUFPQUFONU45cGRuVlhmbXVj?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "삼전닉스, 폐장일 시총 53조 증발…2028년 실적 전망치도 줄하향",
-     "source": "한국경제",
-     "published_at": "2026-12-30T17:39:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jWVVkZGZiOVQzeS1mUVYzYmQxOXcyM2Vtb0VuSHF3RGZhVFAxWUtvYUFMNS1Qd3YyX3lOazFaQnVhVDRrazAzaUpFbF9EdGJfczJSbExhc3pjdw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T17:40:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "미스터트롯",
-   "prev_rank": 8,
-   "rank_change": "▼1",
-   "traffic": "1000+",
-   "heat_score": 65,
-   "news_count": 56,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"‘미스터트롯4’ 31일 방송…마스터 예심 진선미 공개\" — 재경일보 등 56건이 함께 보도됐어요.",
-   "related_naver": [
-    "미스터트롯4",
-    "미스터트롯4 재방송",
-    "미스터트롯3",
-    "미스터트롯1",
-    "미스터트롯2",
-    "미스터트롯4 참가자",
-    "미스터트롯 갤러리",
-    "미스터트롯 우승자"
-   ],
-   "related_topics": [
-    {
-     "label": "미스터트롯4",
-     "from": "news"
-    },
-    {
-     "label": "예심",
-     "from": "news"
-    },
-    {
-     "label": "진선미",
-     "from": "news"
-    },
-    {
-     "label": "김용빈",
-     "from": "news"
-    },
-    {
-     "label": "미스터트롯4 방송시간",
-     "from": "suggest"
-    },
-    {
-     "label": "미스터트롯3",
-     "from": "suggest"
-    },
-    {
-     "label": "미스터트롯3 우승자",
-     "from": "suggest"
-    },
-    {
-     "label": "미스터트롯2 우승자",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "‘미스터트롯4’ 31일 방송…마스터 예심 진선미 공개",
-     "source": "재경일보",
-     "published_at": "2026-12-30T18:42:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fcEdMTHFQYWtacklJdFA4SnV6TTNUcE5BSGZvU0p6bGItZFdNZUV0RjY4WUFFcTlyZHIxeXhCVUkyZGhCQ2dpd1pNMA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "미스터트롯4 3회, 예심 진·선·미 공개…송필근 도전",
-     "source": "재경일보",
-     "published_at": "2026-12-30T18:08:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1YkZ5RUNCTkVZWUJFVHJQOWx3ZUN3eFJXb2tWQzlzYlU3QUZ2V09Za1NNYzUyWk5zS3RabUk1dmVYbVVQdElUeWdnbw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "TV조선 ‘미스터트롯4’ 김용빈 눈물 쏟았다…예심 진선미 31일 공개",
-     "source": "뉴스인스타",
-     "published_at": "2026-12-30T16:25:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uNWhGMWtFU3BFV19sX1hpT19EcDFXWVhjeTV5VGpBQkg5TW5semdIZGJmbW5Ia3pTQlVFUnpzTTBGSGhhV2NZN2FvTkNOMDlXRFR0bXJTanRWTTVKVTEtYzltdw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "TV CHOSUN [미스터트롯4] 마스터 예심 대장정 마무리…예심 진선미 주인공은 누구?!",
-     "source": "시민행정신문",
-     "published_at": "2026-12-30T16:11:29+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vZFg0c0pWa2d0a0tFTzRyYnFCYmRpZjdWOWlHZm4wSzZ1X3VWaGpncVY3RFB6ZXA1Vjc3OVFLR3VObjNlbXNlZ2ZDTUFSaW91NjEyWF9uak9jZW95T3FmRHlQaV9jeTlQMmFXUUZn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'미스터트롯4' 마스터 예심 대장정 마침표…예심 진선미 주인공은 누구?[노컷트롯]",
-     "source": "노컷뉴스",
-     "published_at": "2026-12-30T15:12:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CUHFfbkFtQnRWQUFKUC1YS0JJS285T1Q0NkUtcUJsc2hCTjhjQThCa3A5YTUta2pQOUo2QjYzSkdrdkZnUTB3NzhQYjdjYmtSQ0E?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T17:00:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "ces",
-   "prev_rank": 10,
-   "rank_change": "-",
-   "traffic": "2000+",
-   "heat_score": 69,
-   "news_count": 100,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"가전·완성차 강자들 떠난 자리…60주년 CES 주역 바뀐다\" — 이데일리 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "ces 2027 일정",
-    "ces 2027",
-    "ces 뜻",
-    "ces 2026",
-    "2027 ces 일정",
-    "삼성 ces",
-    "현대차 ces",
-    "2027 ces"
-   ],
-   "related_topics": [
-    {
-     "label": "공개",
-     "from": "news"
-    },
-    {
-     "label": "2027서",
-     "from": "news"
-    },
-    {
-     "label": "AI",
-     "from": "news"
-    },
-    {
-     "label": "삼성전자",
-     "from": "news"
-    },
-    {
-     "label": "ces 2027",
-     "from": "suggest"
-    },
-    {
-     "label": "ces 2027 일정",
-     "from": "suggest"
-    },
-    {
-     "label": "ces 뜻",
-     "from": "suggest"
-    },
-    {
-     "label": "ces 일정",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "가전·완성차 강자들 떠난 자리…60주년 CES 주역 바뀐다",
-     "source": "이데일리",
-     "published_at": "2026-12-30T18:53:10+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbG1OaUl5cGdmZDNoUDFNQ2FhUmNrUXZTMURMQVBxTmc1OEdKZXNzMXhEUm01VnpEdnNGdDBPMEdHbC1RTS1qLUhsU3BhMEhoQnlFek51WHp1bzIzeF9ZUElsNWZrS216VU56ZEoyRE5NRjRjMmU4M0FnSm5kMS1kbA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "삼성전자 DX노조, 美 CES서도 투쟁 예고… 성과급 갈등에 강경 대응",
-     "source": "천지일보",
-     "published_at": "2026-12-30T18:15:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KS1dTNHFkdVdtdjlkaktCVjhONk9mZlZQSTRrQW5NSVJVWGxFWTlQcjAyNFdNRjJaWWFyS0tCakEwbnRjemdNQWVDQi1kQ2p5clE5SXlWb3NzOUgzV2dxLW1KeHlPRVI0dmc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "韓 '제조 내공' 입힌 로봇, 美中 패권 흔든다 [미리보는 CES 2027]",
-     "source": "파이낸셜뉴스",
-     "published_at": "2026-12-30T18:10:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wdnFJdVUxMV9wRHgwZHZNeTRfUkNtYmV6UG9vanp1ZVpSRWdJWlVxZmh3VkVIbFQyZEhBSTBUV3RkN2lhWVU4dTJGXzJ0T01LcUtkQkZ0Q09ydw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[미리보는 CES 2027] 운전대 사라진 자동차, 누가 돈을 벌 것인가 ④",
-     "source": "엠에스투데이",
-     "published_at": "2026-12-30T18:01:40+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TaG5YU2VwLWRiMU5RRmJkZm9udjEtQWNmWlY2U2ZJR3o5ckNhUjlmaTJFQi1EUDk0MEJ4X2xvNEpudkxrNmJHbWFFVU5ER05YN1B2X05Bby15ektLQ3NYczdnSFI5Y1owMWlYatIBcEFVX3lxTE9XLWJRYUF0VUV3cEhYemtDa2ZuaGNzSmJFdzVRSjZxX3FKMFkyYVFtNlhDMlhYOUo4bVpVN2NUWEpYMnFYdnMzSUdCRHlFVmlZTnZNUmgtUDNHWlp1dGtPWEZVQXVyREVVNGlvbXFLdWM?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[미리보는 CES 2027] 미래차 기술 상용화 경쟁…자율주행 넘어 맞춤형 모빌리티로",
-     "source": "아주경제",
-     "published_at": "2026-12-30T18:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VR2RRNzlsNTFkN1BGUjNFR004M2xoSHptUjlreDlQUE9zaTNKUjQ5dE9rdXhiRTU2TnJnOWRvZ0V5UGZzT2VmMXpEOWFWdDFfU0hTRXNEZzd5UQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T16:30:00+09:00"
   }
  ],
  "daily": [
@@ -972,20 +966,12 @@
    "total_heat": 800.0,
    "news_count": 100,
    "traffic": "2000+",
-   "summary": "\"가전·완성차 강자들 떠난 자리…60주년 CES 주역 바뀐다\" — 이데일리 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "ces 2027 일정",
-    "ces 2027",
-    "ces 뜻"
-   ],
-   "related_topics": [
-    "공개",
-    "2027서",
-    "AI"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2026-12-30T17:40:24+09:00",
    "last_seen": "2026-12-30T19:55:23+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
    "rank": 2,
@@ -1082,20 +1068,12 @@
    "total_heat": 634.0,
    "news_count": 56,
    "traffic": "1000+",
-   "summary": "\"‘미스터트롯4’ 31일 방송…마스터 예심 진선미 공개\" — 재경일보 등 56건이 함께 보도됐어요.",
-   "related_naver": [
-    "미스터트롯4",
-    "미스터트롯4 재방송",
-    "미스터트롯3"
-   ],
-   "related_topics": [
-    "미스터트롯4",
-    "예심",
-    "진선미"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2026-12-30T18:10:25+09:00",
    "last_seen": "2026-12-30T19:55:23+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
    "rank": 8,
