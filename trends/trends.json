@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-31",
- "updated_at": "2026-12-31T06:55:41+09:00",
- "updated_at_unix": 1798667741,
+ "updated_at": "2026-12-31T07:10:24+09:00",
+ "updated_at_unix": 1798668624,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 8,
+   "ok": 7,
    "total": 10
   },
   "google_suggest": {
@@ -22,29 +22,50 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 10,
-   "total": 584,
+   "ok": 9,
+   "total": 498,
    "http": 200
   },
   "bing_news_rss": {
    "ok": 0,
    "total": 0,
-   "http": null
+   "http": 200
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-31T06:55:41+09:00"
+  "fetched_at": "2026-12-31T07:10:24+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "aston villa vs liverpool",
+   "keyword": "แอสตันวิลลา พบ ลิเวอร์พูล",
    "prev_rank": null,
    "rank_change": "NEW",
    "traffic": "200+",
-   "heat_score": 84,
+   "heat_score": 58,
+   "news_count": 0,
+   "news_new_1h": 0,
+   "news_provider": "",
+   "summary": "아직 잡힌 기사가 없어요. 검색량 200+으로 TOP 10에 올랐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "แอสตันวิลลา พบ ลิเวอร์พูล รายชื่อผู้เล่น",
+     "from": "suggest"
+    }
+   ],
+   "articles": [],
+   "pub_at": "2026-12-31T06:00:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "aston villa vs liverpool",
+   "prev_rank": 1,
+   "rank_change": "▼1",
+   "traffic": "200+",
+   "heat_score": 81,
    "news_count": 54,
-   "news_new_1h": 1,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"Benfica II 대 Sporting CP B (0-2) 경기 결과, 통계,…\" — 懂球帝 등 54건이 함께 보도됐어요.",
    "related_naver": [],
@@ -122,16 +143,16 @@
    "pub_at": "2026-12-31T05:50:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "권희동",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "▼1",
    "traffic": "2000+",
-   "heat_score": 83,
-   "news_count": 11,
-   "news_new_1h": 0,
+   "heat_score": 81,
+   "news_count": 12,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"“31일 계약자 나올 수도…” FA 시장 1000억원 돌파까지 단 2억원, 남…\" — 더게이트 등 11건이 함께 보도됐어요.",
+   "summary": "\"권희동 NC 재계약 협상 연내 마무리 어려울 듯\" — 재경일보 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "권희동 fa",
     "권희동 나무위키",
@@ -177,6 +198,13 @@
    ],
    "articles": [
     {
+     "title": "권희동 NC 재계약 협상 연내 마무리 어려울 듯",
+     "source": "재경일보",
+     "published_at": "2026-12-31T06:49:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQdUFuZVh4NmpaSlNsYVlOY2otWmFTbjZUbHNfV2JKbkp4dVJmZ2F5Q29HVlU4NVN3elJGWUFqcE9BeDdCN1VhQU8tNA?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "“31일 계약자 나올 수도…” FA 시장 1000억원 돌파까지 단 2억원, 남은 7명 중 누가 먼저 도장 찍을까",
      "source": "더게이트",
      "published_at": "2026-12-30T19:50:49+09:00",
@@ -203,28 +231,21 @@
      "published_at": "2026-12-29T17:38:19+09:00",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HNG02X1pHTVpVTVpkazg2VFYybjdhMEVwY2IwekpkZG9sUU80cHF3UUVVY2JqR2JPMlRKcl9mNDl2UnI3bEltdVlabWI1N2toajBTM3hicnRCREo4cjFGc2Y3M2RtejRSQ3Fta1FBSQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "998억원 쓴 야구 FA 시장…남은 명단은?",
-     "source": "이투데이",
-     "published_at": "2026-12-28T09:40:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKM3pTbDZIWnlaRGNpNGEtT3BTWlM0ZUxraTBPeWlJNjh5cl9PWjFyREMzNU1ONjQ3aFZBX2dtX2VvU0lkYXZEamRuXzRPQXJpMnNnLQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-31T05:40:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "삼전 닉스",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 90,
+   "heat_score": 87,
    "news_count": 95,
-   "news_new_1h": 3,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"“삼전닉스 줍줍했는데 어떡해요”…낸드가격 내년 1분기 하락전망\" — 매일경제 등 95건이 함께 보도됐어요.",
+   "summary": "\"2026 퇴직연금 ETF 결산…‘삼전닉스’ 열풍이 남긴 교훈\" — 뉴스퀘스트 등 95건이 함께 보도됐어요.",
    "related_naver": [
     "삼전 닉스특별배당금",
     "삼전 닉스 예상가",
@@ -271,6 +292,13 @@
    ],
    "articles": [
     {
+     "title": "2026 퇴직연금 ETF 결산…‘삼전닉스’ 열풍이 남긴 교훈",
+     "source": "뉴스퀘스트",
+     "published_at": "2026-12-31T07:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuU2NvNGtTbHNOYkdBejhHVGxWemtsc0RaUFl2SnBLTkt5aFZfZWdDTVd6RTV1QnZHWGR3R1BtdXZkUDhLQmhHc0VPSlJlNEpIQkxQRndvOVZ6c2JaUFBEbDg4d0NBS21lTFRuRm1TWQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "“삼전닉스 줍줍했는데 어떡해요”…낸드가격 내년 1분기 하락전망",
      "source": "매일경제",
      "published_at": "2026-12-31T06:07:04+09:00",
@@ -297,26 +325,19 @@
      "published_at": "2026-12-31T04:26:34+09:00",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VaTU4Nzdld3FHTjRIQmFYVlVHRDVGVUw5RXRoS1lpcGhSN29UU0Q1a0t2ZW5EYU5kSlFpMER3QVhvUW9lYzU0TmIxVDJZRzFaenpxa1NzeEVHSE9vN3c?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "삼전닉스 '장기 계약' 전략… 내년 D램값 천장 닫는다",
-     "source": "머니투데이",
-     "published_at": "2026-12-31T04:10:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JOGZSaHJpdW9qVXNHX2hwazh1V25PNmNyMzFhN0I4RWhUZmNHV2ItTEQ4d2k5aDVsdUcyQjZGWk9LeTZQc0VXd19yVEdYMmxYOVViRGpNZUVJUFNLYUU1TXJId3hULUlpTFdtctIBckFVX3lxTFBOOVdQWTJRdHM5elY3NTlXdzJNLWt4d2lwbUF0SHN4UjhsVzhhZy1LeWw5aHpiSVNRNHNmU2lzNUV5bGJ6cU9DVFFqM2h3Z0phN3hMSEY0RmJxaWNLSVdBcnNBblo4SlI3WV9SZHB2MUNoZw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-31T05:40:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "문화일보",
-   "prev_rank": 1,
-   "rank_change": "▼3",
+   "prev_rank": 4,
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 87,
+   "heat_score": 84,
    "news_count": 98,
-   "news_new_1h": 5,
+   "news_new_1h": 4,
    "news_provider": "Google News",
    "summary": "\"한동훈 “‘청담동 첼로’ 밀어붙이던 김의겸도 탄핵인용 자신없다 해”\" — 문화일보 등 98건이 함께 보도됐어요.",
    "related_naver": [
@@ -403,16 +424,16 @@
    "pub_at": "2026-12-31T05:30:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "에코프로",
-   "prev_rank": 2,
-   "rank_change": "▼3",
+   "prev_rank": 5,
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 78,
-   "news_count": 60,
+   "heat_score": 75,
+   "news_count": 65,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"[주간 코스닥 기관] 에코프로 형제부터 대주전자재료까지…2차전지 소재주에 '쏠…\" — 핀포인트뉴스 등 60건이 함께 보도됐어요.",
+   "summary": "\"[주간 코스닥 기관] 에코프로 형제부터 대주전자재료까지…2차전지 소재주에 '쏠…\" — 핀포인트뉴스 등 65건이 함께 보도됐어요.",
    "related_naver": [
     "에코프로비엠",
     "에코프로 주가",
@@ -429,11 +450,11 @@
      "from": "news"
     },
     {
-     "label": "에코프로머티",
+     "label": "상승",
      "from": "news"
     },
     {
-     "label": "상승",
+     "label": "에코프로머티",
      "from": "news"
     },
     {
@@ -453,7 +474,7 @@
      "from": "suggest"
     },
     {
-     "label": "에코프로 머티리얼 즈",
+     "label": "에코프로 멀티 주가 전망",
      "from": "suggest"
     }
    ],
@@ -497,12 +518,12 @@
    "pub_at": "2026-12-31T05:30:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "프리미어리그 순위",
-   "prev_rank": 3,
-   "rank_change": "▼3",
+   "prev_rank": 6,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 72,
+   "heat_score": 69,
    "news_count": 82,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -519,15 +540,15 @@
    ],
    "related_topics": [
     {
-     "label": "맨체스터",
-     "from": "news"
-    },
-    {
      "label": "아스널",
      "from": "news"
     },
     {
      "label": "경기",
+     "from": "news"
+    },
+    {
+     "label": "맨체스터",
      "from": "news"
     },
     {
@@ -591,16 +612,16 @@
    "pub_at": "2026-12-31T05:20:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "premier league",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 7,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 66,
-   "news_count": 50,
+   "heat_score": 62,
+   "news_count": 48,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"Aston Villa 13경기 무패 vs Liverpool, Isak은 7경기…\" — 懂球帝 등 50건이 함께 보도됐어요.",
+   "summary": "\"Aston Villa 13경기 무패 vs Liverpool, Isak은 7경기…\" — 懂球帝 등 48건이 함께 보도됐어요.",
    "related_naver": [
     "premier league 일정",
     "premier league 순위",
@@ -656,6 +677,13 @@
      "provider": "google_news"
     },
     {
+     "title": "Aston Villa, Liverpool전 승리 확률 43.5%… 13경기 무패 이어간다",
+     "source": "懂球帝",
+     "published_at": "2026-12-31T05:48:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9rRGtDQ2x6WHQ5dkhQU2Z4LWFBak5mS2NZbVlPWmh1SmkyQThscERDZUh4OERlT1FXSlJNNV82bEVGNWM5cnVUZGZ1MXJPQ3c?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "맨체스터 유나이티드 강등, 마우리시오 포체티노, 침착함을 요구하다",
      "source": "VOI.ID",
      "published_at": "2026-12-31T05:26:15+09:00",
@@ -668,24 +696,17 @@
      "published_at": "2026-12-31T05:26:14+09:00",
      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1vbjFvUGdwOG0zMmEwRnc1MUtEX3JlRDRVbTF2WGRKRjdpZU85dy1WcVlINDNLZkxVaXNyTTJsdld6QURBUUE?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "헐 시티를 5-0으로 격파한 리즈 유나이티드, EPL 순위 4강 진출",
-     "source": "VOI.ID",
-     "published_at": "2026-12-31T05:21:14+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5qRlRUcWJPVjlDXzlOdWJJdjNtcUlJZDdKbzFXeHYzamhLazdzVExQZndSZ29HVEg2RzZlWWFYcTU2amVSNWc?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-31T05:20:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "man utd đấu với sunderland",
-   "prev_rank": 4,
-   "rank_change": "▼4",
-   "traffic": "200+",
-   "heat_score": 47,
+   "prev_rank": 8,
+   "rank_change": "▼1",
+   "traffic": "500+",
+   "heat_score": 49,
    "news_count": 4,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -758,12 +779,12 @@
    "pub_at": "2026-12-31T05:10:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "송일국",
-   "prev_rank": 5,
-   "rank_change": "▼4",
+   "prev_rank": 9,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 58,
+   "heat_score": 55,
    "news_count": 40,
    "news_new_1h": 2,
    "news_provider": "Google News",
@@ -831,7 +852,7 @@
      "title": "그리운 `국민 아버지` 故 최불암 특별감사패…영정 들었던 송일국, 대리 수상 [MBC 연기대상]",
      "source": "마이데일리",
      "published_at": "2026-12-31T05:42:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLb2ZGT2RIVVdFeXFHZ3E0THVZdnlqWEVwQUFXcmRPYWIySFQ5TUotSFFBUTZXWnMyU0pha1U1eE5IenlXVm1kVzl3dGxPcnRDc0M4STB1SkpsMjJUdzdsNFdpMFBOZw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45N1ZlYU5OWFBKRmhWS3g0Mm96RXZsWHdia0JqVnlTTTBHM2hGNEZsNUtTTzJZM08tbTE1bEF0WkVodGhjcXBtSFh6TVdTUVNvXzVmVlRpS1JJSVQ4cGU2Yg?oc=5",
      "provider": "google_news"
     },
     {
@@ -846,100 +867,6 @@
      "source": "iMBC 연예",
      "published_at": "2026-12-30T23:44:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNd3JvOEdzOU9GSnpod1NCMU0yWnRIaEhTcDdJdC1YNHpaZ1oybXdaUDItMDBYcV90RlBKamNmZ3dpTHl6Ym1USGpjYzNhS09RZ29ONlBFQnpXNFFabG9CQQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-31T05:10:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "김민수",
-   "prev_rank": 6,
-   "rank_change": "▼4",
-   "traffic": "200+",
-   "heat_score": 60,
-   "news_count": 90,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"[속보] 대한민국 축구에 또 한 명의 에이스가 등장했다! 김민수, 행운의 프리…\" — 인터풋볼 등 90건이 함께 보도됐어요.",
-   "related_naver": [
-    "김민수 축구선수",
-    "김민수 최고위원",
-    "김민수 야구선수",
-    "김민수 개그맨",
-    "김민수 나무위키",
-    "김민수 보디빌더",
-    "김민 수상소감",
-    "먼데이키즈 김민수"
-   ],
-   "related_topics": [
-    {
-     "label": "레인저스",
-     "from": "news"
-    },
-    {
-     "label": "3경기",
-     "from": "news"
-    },
-    {
-     "label": "연속골",
-     "from": "news"
-    },
-    {
-     "label": "폭발",
-     "from": "news"
-    },
-    {
-     "label": "김민수 축구",
-     "from": "suggest"
-    },
-    {
-     "label": "김민수 최고위원",
-     "from": "suggest"
-    },
-    {
-     "label": "김민수 레인저스",
-     "from": "suggest"
-    },
-    {
-     "label": "김민수 축구선수",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "[속보] 대한민국 축구에 또 한 명의 에이스가 등장했다! 김민수, 행운의 프리킥 골 포함 13분 만에 멀티골 폭발→레인저스, 던디에 전반 2-0 리드",
-     "source": "인터풋볼",
-     "published_at": "2026-12-31T05:31:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96YmJrbk56M1NnWWpZN2FlOUNReXA0MTBXQkZwWjlsYmRickV0dUFnWWRRdEFMbEI1TGhJRGtSeThpbUpuaXNDRG5PcGlxdENRaWwwU1JmMlFrTlN3WHMtOGVjVk9POXp3Zi1NaVhsZnFBVExZ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[지금이장면] 믿음에 화답한 김민수, 활약 비결은?...\"매 경기 감독님이 자신감 줘\", 기다림이 만든 반전",
-     "source": "JTBC",
-     "published_at": "2026-12-30T17:13:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zTEhqYWpveElwaDI4djRnN1I4RTl3amhic1VYenkyTHlNeExRU3RLbllhT19HSDdFV3pVbTA5V2RkcjhIcUtGRzIxNU9YQkF3eWY3RQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "김민수·박동원·엄지성, 12월 넷째 주 체육계 주요 관심 인물",
-     "source": "한스경제",
-     "published_at": "2026-12-30T16:53:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mcDhSbjNoNTV4bldoU29FU2lYRHFjbndSdnRFRmpmMVR3a2JWUVRrckV2VkpGX1I5bVUtdkZyVjBqWFRDNlpRSkNVZDFsMUtHblRlRDBsbnJHQTRBa1JDZXhydjFBSkZIN3dJ0gFvQVVfeXFMT1JHZURzUTRmTEdEMmZfZnR4M0ktZVQtd1BadzhwYW9oRUlycjJXeGRYbm53dlV3bkRtRU1RRnc0NEZjZDY4SjEtT3pYS29SUEZKcjJjRXdXYmMtUGtGM0NKaldRXzNIYWdsM2dybUdV?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "대한민국 축구에 또 대박 터지나…‘5G 4골 1도움’ 김민수, 레인저스 입단 반년 만에 대형 이적 가능성 “관심 보일 구단들 부족하지 않을 것”",
-     "source": "인터풋볼",
-     "published_at": "2026-12-30T16:50:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5waUFrWVJVTnJmR0loZXMzaXY4RnZxcFNvalJZLXRJbXh6ZVg2UmpmTWQtQUhaLUhPbHdSVkFtOF9Sc05NMlFpc3FyVUlKWlRBanJrY0MyZjZhRXhseERXVllpalZSMHFyRnluVkJiY1hMb3NP?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'1000억 바르사행' 말까지 나왔다…김민수 \"난 아직 배고프다\" 5경기 4골 대폭발",
-     "source": "OSEN",
-     "published_at": "2026-12-30T15:41:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mTGhRWkNZTi03aEV5UVZ1eTlUcVJEeTFhRmtjNW1pVnVNQjVUT0dXd2hZMUdZdWRPQ19FYjNHQkk1QVBlUEs3blZLdDFxV1NQcW5tbA?oc=5",
      "provider": "google_news"
     }
    ],
@@ -1124,5 +1051,5 @@
   "news_count": 90,
   "at": "2026-12-30T23:55:24+09:00"
  },
- "daily_runs": 30
+ "daily_runs": 31
 }
