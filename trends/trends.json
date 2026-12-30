@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-30",
- "updated_at": "2026-12-30T09:25:24+09:00",
- "updated_at_unix": 1798590324,
+ "updated_at": "2026-12-30T09:25:54+09:00",
+ "updated_at_unix": 1798590354,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,18 +22,18 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 10,
-   "total": 490,
+   "ok": 9,
+   "total": 475,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": null
+   "ok": 1,
+   "total": 12,
+   "http": 200
   },
   "news_provider_last": "google_news",
-  "news_provider": "Google News",
-  "fetched_at": "2026-12-30T09:25:24+09:00"
+  "news_provider": "Bing News · Google News",
+  "fetched_at": "2026-12-30T09:25:54+09:00"
  },
  "realtime": [
   {
@@ -43,10 +43,10 @@
    "rank_change": "NEW",
    "traffic": "500+",
    "heat_score": 92,
-   "news_count": 84,
+   "news_count": 83,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"한국인 36% “북한은 적대적 대상”…52% “통일 서두를 필요 없어”\" — VOA 한국어 홈페이지 등 84건이 함께 보도됐어요.",
+   "summary": "\"한국인 36% “북한은 적대적 대상”…52% “통일 서두를 필요 없어”\" — VOA 한국어 홈페이지 등 83건이 함께 보도됐어요.",
    "related_naver": [
     "한반도 지도",
     "한반도 뜻",
@@ -75,11 +75,11 @@
      "from": "news"
     },
     {
-     "label": "한반도 지도",
+     "label": "한반도 군사 분계선",
      "from": "suggest"
     },
     {
-     "label": "한반도 군사 분계선",
+     "label": "한반도 지도",
      "from": "suggest"
     },
     {
@@ -169,11 +169,11 @@
      "from": "news"
     },
     {
-     "label": "투수 글러브",
+     "label": "투수블럭",
      "from": "suggest"
     },
     {
-     "label": "투수블럭",
+     "label": "투수 글러브",
      "from": "suggest"
     },
     {
@@ -321,7 +321,7 @@
      "from": "suggest"
     },
     {
-     "label": "앤서니 데이비스 어깨",
+     "label": "앤서니 데이비스 미요시",
      "from": "suggest"
     }
    ],
@@ -372,7 +372,7 @@
    "traffic": "200+",
    "heat_score": 76,
    "news_count": 100,
-   "news_new_1h": 8,
+   "news_new_1h": 7,
    "news_provider": "Google News",
    "summary": "\"제천 덕산면 비닐하우스 화재... 3시간 만에 진화\" — 충남일보 등 100건이 함께 보도됐어요.",
    "related_naver": [
@@ -505,11 +505,11 @@
      "from": "suggest"
     },
     {
-     "label": "이민정 리즈",
+     "label": "이민정책연구원",
      "from": "suggest"
     },
     {
-     "label": "이민정 이병헌",
+     "label": "이민정 리즈",
      "from": "suggest"
     }
    ],
@@ -663,11 +663,11 @@
      "from": "suggest"
     },
     {
-     "label": "나스닥 지수 차트",
+     "label": "나스닥 지수 선물",
      "from": "suggest"
     },
     {
-     "label": "나스닥 지수 선물",
+     "label": "나스닥 지수 차트",
      "from": "suggest"
     }
    ],
@@ -716,11 +716,11 @@
    "prev_rank": 4,
    "rank_change": "▼5",
    "traffic": "1000+",
-   "heat_score": 60,
-   "news_count": 14,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"원베일리 매물 1100건 돌파…반포124 기대 차익 급감\" — 재경일보 등 14건이 함께 보도됐어요.",
+   "heat_score": 59,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"원베일리 매물 1100건 돌파…반포124 기대 차익 급감\" — 재경일보 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "래미안 원베일리",
     "반포 래미안 원베일리",
@@ -733,11 +733,11 @@
    ],
    "related_topics": [
     {
-     "label": "아파트",
+     "label": "반포",
      "from": "news"
     },
     {
-     "label": "반포",
+     "label": "아파트",
      "from": "news"
     },
     {
@@ -745,7 +745,7 @@
      "from": "news"
     },
     {
-     "label": "매물",
+     "label": "디에이치",
      "from": "news"
     },
     {
@@ -761,7 +761,7 @@
      "from": "suggest"
     },
     {
-     "label": "래미안원베일리 사진",
+     "label": "래미안원베일리 우편번호",
      "from": "suggest"
     }
    ],
@@ -769,37 +769,37 @@
     {
      "title": "원베일리 매물 1100건 돌파…반포124 기대 차익 급감",
      "source": "재경일보",
-     "published_at": "2026-12-30T09:19:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xRVlPR2FjVXZwdTlTWnctSGtTUWxOODNZSUllc3VyRGc4Z3ZVZ0w4THFtU3BoUnlXdG1CeDhkc2k4WmVNbVZZSUZqQQ?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-29T20:19:00+09:00",
+     "url": "https://news.jkn.co.kr/post/1210167",
+     "provider": "bing_news"
     },
     {
      "title": "래미안원베일리 매물 1100건 돌파…반포 청약 기대 차익 축소",
      "source": "재경일보",
-     "published_at": "2026-12-30T09:11:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JNG9Fa0tYM1hSUWJaNnFGYVFYM3g5Vno3aWtsNVc0aGttdVdpNklFcUlVckxfSU1Nd2czanRxa2NhbDVVMFhHdUllQQ?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-29T20:11:00+09:00",
+     "url": "https://news.jkn.co.kr/post/1210129",
+     "provider": "bing_news"
     },
     {
-     "title": "[강남비자] '30억 로또' 반포124가 승자의 저주인 이유 \"차익 사실상 10억說\"…원베일리 매물 1101건·저층 쏠림에 '안전마진' 흔들",
-     "source": "뉴스스페이스",
-     "published_at": "2026-12-30T02:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxZ2E3QW9XX3ptNjZyX3FkQjJ4eUlIMEVoeTJHRV8wOGlsYWM5S1d1ODBBZWg4bTRqVXltamVfbmRVeUtETnczUGp1ay14bzJsUmgzZG83blRTMlpJbWVDWQ?oc=5",
-     "provider": "google_news"
+     "title": "'외부인 통행 금지' 갈등에…아파트 공공보행통로 상시 개방 명문화",
+     "source": "아주경제",
+     "published_at": "2026-12-29T16:13:00+09:00",
+     "url": "https://www.ajunews.com/view/20261229142441847",
+     "provider": "bing_news"
     },
     {
-     "title": "'반포124'의 초대형 악재…서초 매물은 55% 폭증, 가격은 폭락세",
-     "source": "땅집고",
-     "published_at": "2026-12-29T13:38:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPRmw5amgxUE1jaFdCWTJoMUxMWFVsTTlPWmR5cFBRdVRCN2RoVl9ibDJ6Z04xMjV3U2FHRlZzTFR1VV9kQTFlb3ctN3ZhWVdoNjFmMmpNVmJobzRzVnMydThoQ2tuQW1PT0xFZ3VmeTdKdDJSSHJNT0F5UExaTTTSAXNBVV95cUxQSkF3WEh2TDhRbEZZd21ZMkM2ZzN6SFBnMXdGWmlWbU82Tl80Wk1INkpOSjQ5Tzg4XzNnaXhQQUNrSHRwSnU0TUg5bTlBcjM1Z3NLNWFDX0VmZEVKRFg1NG91dmdfclpaQkhiTnNkeFdhYUZB?oc=5",
-     "provider": "google_news"
+     "title": "반포 '30억 로또'에 청약할까… 강남 급매 잡을까",
+     "source": "조선일보",
+     "published_at": "2026-12-29T03:05:00+09:00",
+     "url": "https://www.chosun.com/economy/real_estate/2026/12/30/BROIVK3NWFFZDL2DGSTJXJOF4U/",
+     "provider": "bing_news"
     },
     {
-     "title": "원베일리 연결 에스컬레이터 2년째 중단…관리 책임 공방",
-     "source": "핫콘뉴스",
-     "published_at": "2026-12-29T13:05:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhT2dWTnRDLTNJZnZlSWZJYi1MVUVwejZLSzRvTjlha3dqOVhzWHZvOTJEU0dCWmtjMEsyQ0dfc0hFNTdCQ2ktS0xQWDB1NVlFd01YdXhVMHJLczJxVFF5MjRqYVV2VFF4bWQw0gFvQVVfeXFMT2hvZHVTcEJEVnM0dlI2QVpnR1hQdGFIaG04cU9ONkxDbkRxYW1TTWtQRUtFX2FpRlFGMWhhcmpHa0Qwakp6bF9mYnRBODVWZlk1TjA4TVZibEtPY3o1RmNvUWZIcm05WmYtOG54M2Jr?oc=5",
-     "provider": "google_news"
+     "title": "내년 서울 3만가구 분양 … 최대어 '디에이치 반포 124' 1801가구 첫 출격",
+     "source": "Queen",
+     "published_at": "2026-12-28T16:05:00+09:00",
+     "url": "https://www.queen.co.kr/news/articleView.html?idxno=468608",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-30T07:30:00+09:00"
