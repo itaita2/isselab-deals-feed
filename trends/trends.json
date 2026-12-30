@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-31",
- "updated_at": "2026-12-31T02:25:24+09:00",
- "updated_at_unix": 1798651524,
+ "updated_at": "2026-12-31T02:40:25+09:00",
+ "updated_at_unix": 1798652425,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 658,
+   "total": 749,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,16 +33,110 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-31T02:25:24+09:00"
+  "fetched_at": "2026-12-31T02:40:25+09:00"
  },
  "realtime": [
   {
    "rank": 1,
+   "keyword": "의료",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 79,
+   "news_count": 100,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"위례신도시 '700병상 종합병원' 예고…3651억 토지계약\" — 데일리팜 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "의료보험공단",
+    "의료보험",
+    "의료급여",
+    "의료기기",
+    "한일의료기",
+    "대구의료원",
+    "원주의료원",
+    "국립중앙의료원"
+   ],
+   "related_topics": [
+    {
+     "label": "AI",
+     "from": "news"
+    },
+    {
+     "label": "보건의료",
+     "from": "news"
+    },
+    {
+     "label": "의료급여",
+     "from": "news"
+    },
+    {
+     "label": "강화",
+     "from": "news"
+    },
+    {
+     "label": "의료보험공단",
+     "from": "suggest"
+    },
+    {
+     "label": "의료법",
+     "from": "suggest"
+    },
+    {
+     "label": "의료보험",
+     "from": "suggest"
+    },
+    {
+     "label": "의료급여 수급권자",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "위례신도시 '700병상 종합병원' 예고…3651억 토지계약",
+     "source": "데일리팜",
+     "published_at": "2026-12-31T01:57:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwSV9BYUg4U0tVa3liRE9DSUpuVHlwRllQRHI5Sm9oOFFhM00wRndiOXVhVGdMZnhLdkxzNkxkZnlWNVhLMHdzZzZkSGNjZHhF?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "복지부, 66세 이상 의료급여 수급권자 건강검진 5개 항목 확대",
+     "source": "메디포뉴스",
+     "published_at": "2026-12-31T01:03:41+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RN1ZGNHcwTXJvaUlsWlV5cUpmazJhdWdNSFI1QzNDZWRSVGlzdUZ4bldsdzFNQnl2UUo1aXV5UWhSRnhucElld3VjLWpoMDFlWTdINmVQYUhNTjdBMGc2MHlZZTA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "경산시, 4분기 보건의료협의체 간담회 개최",
+     "source": "시사뉴스",
+     "published_at": "2026-12-31T00:53:43+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HMGhWbHRfWS1RYzBVUVQwT2NoWnR1dlpxeEthQnBHVi10Unp3bERTcXc2LXBWb3k4MXQ2ZWxET2daTU1pTmlqYlA0RllmWDhhYWpJaXdEOHZrVUtkZi04RHQtbw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[이슈] 지역의료 살리겠다더니…중환자실 정책수가 수도권에 유리한 구조",
+     "source": "헬스코리아뉴스",
+     "published_at": "2026-12-31T00:10:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaZ240M2FkM2JqMHJWRzFVVDlMUFJtS01ub0RCWlZHRm9pYlZ6WmY3NE1mMl9ZZXVBYmJNNlN2RjV5cm8xTlN5RGxHZkt6bWRKbEt5cVd6elczbUdXbmVYUm1QdGVuY0k?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "서남병원, 의료사각지대 좁히고 지역사회 건강안전망 강화",
+     "source": "헬스경향",
+     "published_at": "2026-12-30T22:39:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxdDVLTjVHLWFkdTU5dHJ4Nm1vYm5UNjJyWlJGS2VSWjhpeHpyQmJ6bDZXVVlKUE5TUVVBeGpCT2JKV1Y4aldFcXNGeW1EOG1aMlFXanFrN3RZWjFsUy0wcjNrMXF2V2l6bWdZ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-31T01:20:00+09:00"
+  },
+  {
+   "rank": 2,
    "keyword": "new year's eve",
    "prev_rank": 1,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 79,
+   "heat_score": 76,
    "news_count": 25,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -124,16 +218,16 @@
    "pub_at": "2026-12-31T00:20:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "새해 전야",
    "prev_rank": 2,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "20000+",
-   "heat_score": 95,
+   "heat_score": 92,
    "news_count": 79,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"시드니 새해 전야 불꽃놀이…자정부터 12분간 펼쳐진다\" — 재경일보 등 79건이 함께 보도됐어요.",
+   "summary": "\"[연예계 픽] 유엔 인권 전문가까지 나섰다…가수 비의 새해 전야 공연에 국제사…\" — 데일리25 등 79건이 함께 보도됐어요.",
    "related_naver": [
     "새해 전야 영화",
     "새해 전야 뜻",
@@ -180,6 +274,13 @@
    ],
    "articles": [
     {
+     "title": "[연예계 픽] 유엔 인권 전문가까지 나섰다…가수 비의 새해 전야 공연에 국제사회가 반발한 이유",
+     "source": "데일리25",
+     "published_at": "2026-12-31T02:14:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84ZjRKMUE0dzZXMVN6cUtNcGlpVE5nV1p2X1BINWh2UVBLZGZCQ1dqSnhmb2NodTlGWUFBeVFKMDVfcTNhWXRBM1RwaVRiWlR4UUs0ME81Q2dXdFNNNmwxekpEOHIzYlNFRWMxaTR3?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "시드니 새해 전야 불꽃놀이…자정부터 12분간 펼쳐진다",
      "source": "재경일보",
      "published_at": "2026-12-31T01:33:00+09:00",
@@ -206,24 +307,17 @@
      "published_at": "2026-12-30T23:33:31+09:00",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMmFpSjJhekhlMXU5cFJZd0h2RGlEdU5MRUlSbThTVmVMRVdUcDdsYmhONnpZU2RDekJtR1FEcU9GQ1NrOGZqY1lsTGJuUWhFRm1XMWR4bVU5Ykl5XzVCd0F2UHlBc3c5TUVWRmJBLU9fTmgtQnBENkEzWGRRZHdDTkVhMl9RT2NtSFRFa1lmU0UzZnBiQ3N0N0VtZzJWNkVNZnhpNA?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "새해 전야 축하 행사가 하루에 5~6번씩 열리는 곳에서는 그렇습니다.",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-30T23:17:59+09:00",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBtVzVubWpON2xXVFFnX0lXQlVkVGZhU2tfbmZhbXB0TS10YnJ5NWMzbHFJRXZ0OWRWbkxJUHR1aDNpSGVidE1UY3pNd3MyazVOTW43d1lzTXVSQjAyMW03VDhyUVp5RklTU0lOcEVvTWlmN3JjYTI4?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-31T00:00:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "사찰",
    "prev_rank": 3,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 79,
+   "heat_score": 76,
    "news_count": 100,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -264,11 +358,11 @@
      "from": "suggest"
     },
     {
-     "label": "사찰 클리앙",
+     "label": "사찰하다",
      "from": "suggest"
     },
     {
-     "label": "사찰하다",
+     "label": "사찰령",
      "from": "suggest"
     }
    ],
@@ -312,12 +406,12 @@
    "pub_at": "2026-12-30T23:50:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "올리브영",
    "prev_rank": 4,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 79,
+   "heat_score": 76,
    "news_count": 94,
    "news_new_1h": 1,
    "news_provider": "Google News",
@@ -400,100 +494,6 @@
      "source": "톱데일리",
      "published_at": "2026-12-30T14:40:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1fV1prZWxQQ3lXbTk4ZndRQmxYd01qSFozNzJnS2VBRUtrNFlJc3luUHhHT21ISTA4VmYzRHh5YUFRM3JuWk54a1Y2aW11R2p0?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T23:50:00+09:00"
-  },
-  {
-   "rank": 5,
-   "keyword": "시그널",
-   "prev_rank": 5,
-   "rank_change": "-",
-   "traffic": "100+",
-   "heat_score": 66,
-   "news_count": 92,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"‘두번째 시그널’ 7.4%로 종영…김혜수 감사 인사\" — 재경일보 등 92건이 함께 보도됐어요.",
-   "related_naver": [
-    "시그널2",
-    "두번째 시그널",
-    "시그널1",
-    "시그널 시즌2",
-    "시그널 시즌1",
-    "두번째 시그널 ott",
-    "시그널 뜻",
-    "시그널2 몇부작"
-   ],
-   "related_topics": [
-    {
-     "label": "두번째",
-     "from": "news"
-    },
-    {
-     "label": "김혜수",
-     "from": "news"
-    },
-    {
-     "label": "조진웅",
-     "from": "news"
-    },
-    {
-     "label": "종영",
-     "from": "news"
-    },
-    {
-     "label": "시그널2",
-     "from": "suggest"
-    },
-    {
-     "label": "시그널 시즌2",
-     "from": "suggest"
-    },
-    {
-     "label": "시그널1",
-     "from": "suggest"
-    },
-    {
-     "label": "시그널2 디시",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "‘두번째 시그널’ 7.4%로 종영…김혜수 감사 인사",
-     "source": "재경일보",
-     "published_at": "2026-12-31T02:01:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE04VEJiakxESEIyNTJkWjJFYllHOGdINXhKc2w2N0g3V054QUk4X19vRUxsZ0EzU2VISDU3eER5Z1R2Wl9pRWl6ZjU3bw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "조진웅 ‘두번째 시그널’ 종영…최종회 7.4%",
-     "source": "재경일보",
-     "published_at": "2026-12-31T00:20:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE54a2dIY29rdDVGWnBjdlJ6RTU5Z0psUmwyVUJ4b0NuUFFCMFFKSGVERVlOWmt4VDZxV3kzVzFVdUVIUDBzTjdnNFpLSQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘제21회 2026 대한민국사회공헌대상’ 시상식 성료",
-     "source": "더시그널뉴스",
-     "published_at": "2026-12-30T21:35:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBodHp6ZHIyQWFlbWRYMnJBRTNkMmRPMXV4dEotQlpnRXJieXZLcmVWRk5YZ2k3aTRkbVJPQ0NtMzc4ckkzOXJHM1VyMA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "한-이집트 외교장관 통화",
-     "source": "더시그널뉴스",
-     "published_at": "2026-12-30T21:27:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9VcjJvaUJ3YkVhbFk1TzItc0RhTExwSzJRSFdpVU42a2NraVltUGlhNjlFR1g4TGFPdFJVdm9aZkRNd3hCVnJxcFRpQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이재명 대통령 부부, 발달장애인복지관 현장 방문",
-     "source": "더시그널뉴스",
-     "published_at": "2026-12-30T21:20:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE42M2FmSGVUWWlwT2dvZDhETHZOUDRqQUgxVEd5LUZvM0RaeFhtVmM4UzZ6U3RaMkVvVUp4bExzZmdvNExtaDBKZ01fMA?oc=5",
      "provider": "google_news"
     }
    ],
@@ -595,11 +595,105 @@
   },
   {
    "rank": 7,
+   "keyword": "시그널",
+   "prev_rank": 5,
+   "rank_change": "▼2",
+   "traffic": "100+",
+   "heat_score": 60,
+   "news_count": 92,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"‘두번째 시그널’ 7.4%로 종영…김혜수 감사 인사\" — 재경일보 등 92건이 함께 보도됐어요.",
+   "related_naver": [
+    "시그널2",
+    "두번째 시그널",
+    "시그널1",
+    "시그널 시즌2",
+    "시그널 시즌1",
+    "두번째 시그널 ott",
+    "시그널 뜻",
+    "시그널2 몇부작"
+   ],
+   "related_topics": [
+    {
+     "label": "두번째",
+     "from": "news"
+    },
+    {
+     "label": "김혜수",
+     "from": "news"
+    },
+    {
+     "label": "종영",
+     "from": "news"
+    },
+    {
+     "label": "조진웅",
+     "from": "news"
+    },
+    {
+     "label": "시그널2",
+     "from": "suggest"
+    },
+    {
+     "label": "시그널 시즌2",
+     "from": "suggest"
+    },
+    {
+     "label": "시그널1",
+     "from": "suggest"
+    },
+    {
+     "label": "시그널2 디시",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "‘두번째 시그널’ 7.4%로 종영…김혜수 감사 인사",
+     "source": "재경일보",
+     "published_at": "2026-12-31T02:01:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE04VEJiakxESEIyNTJkWjJFYllHOGdINXhKc2w2N0g3V054QUk4X19vRUxsZ0EzU2VISDU3eER5Z1R2Wl9pRWl6ZjU3bw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "조진웅 ‘두번째 시그널’ 종영…최종회 7.4%",
+     "source": "재경일보",
+     "published_at": "2026-12-31T00:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE54a2dIY29rdDVGWnBjdlJ6RTU5Z0psUmwyVUJ4b0NuUFFCMFFKSGVERVlOWmt4VDZxV3kzVzFVdUVIUDBzTjdnNFpLSQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘제21회 2026 대한민국사회공헌대상’ 시상식 성료",
+     "source": "더시그널뉴스",
+     "published_at": "2026-12-30T21:35:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBodHp6ZHIyQWFlbWRYMnJBRTNkMmRPMXV4dEotQlpnRXJieXZLcmVWRk5YZ2k3aTRkbVJPQ0NtMzc4ckkzOXJHM1VyMA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "한-이집트 외교장관 통화",
+     "source": "더시그널뉴스",
+     "published_at": "2026-12-30T21:27:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9VcjJvaUJ3YkVhbFk1TzItc0RhTExwSzJRSFdpVU42a2NraVltUGlhNjlFR1g4TGFPdFJVdm9aZkRNd3hCVnJxcFRpQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이재명 대통령 부부, 발달장애인복지관 현장 방문",
+     "source": "더시그널뉴스",
+     "published_at": "2026-12-30T21:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE42M2FmSGVUWWlwT2dvZDhETHZOUDRqQUgxVEd5LUZvM0RaeFhtVmM4UzZ6U3RaMkVvVUp4bExzZmdvNExtaDBKZ01fMA?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-30T23:50:00+09:00"
+  },
+  {
+   "rank": 8,
    "keyword": "한양증권",
    "prev_rank": 7,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 54,
+   "heat_score": 51,
    "news_count": 35,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -688,12 +782,12 @@
    "pub_at": "2026-12-30T23:10:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "고독사",
    "prev_rank": 8,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 57,
+   "heat_score": 54,
    "news_count": 90,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -782,12 +876,12 @@
    "pub_at": "2026-12-30T22:50:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "lck",
    "prev_rank": 9,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 48,
+   "heat_score": 45,
    "news_count": 34,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -804,11 +898,11 @@
    ],
    "related_topics": [
     {
-     "label": "디플러스",
+     "label": "매각",
      "from": "news"
     },
     {
-     "label": "매각",
+     "label": "디플러스",
      "from": "news"
     },
     {
@@ -845,13 +939,6 @@
      "provider": "google_news"
     },
     {
-     "title": "디플러스 기아 LCK 슬롯 매각 안내",
-     "source": "LoL Esports",
-     "published_at": "2026-12-30T22:52:30+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB6dEw0cGtDdFFoTEJfLTJkelh6R01xSnI3S2ZnRzloTFU5SUpDanptMURacDBkYlJzdFp3b29keUJVLVhQOTFXY1Z6dUVSZVltV3pCVm9OVU5BNTdwMV9IVHYtU3ZnTE56N1ZQd2U0cEoyWkZRWVRqVXF3?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "LCK 참가권 매각 대금 밀린 급여 우선 지급…합의 체결",
      "source": "재경일보",
      "published_at": "2026-12-30T22:10:52+09:00",
@@ -871,103 +958,16 @@
      "published_at": "2026-12-30T22:01:08+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBUdHg4YlE1TzBjdkZDSmNuNXhzTV92NGYxMmpaNlc3NDQ3X29feG5CVkRVaDk3ekJiclYwT2ljRVpBcjJxZHVGdVFBbw?oc=5",
      "provider": "google_news"
+    },
+    {
+     "title": "디플러스 기아 LCK 슬롯 매각 안내",
+     "source": "LoL Esports",
+     "published_at": "2026-12-30T22:00:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM1R1emltUmJTR3NCbnIyQmdaUTRBVG4tSWhEcGhIUUVUaHo2dWpGa0p3bTBqYUVXdDJwaWp2N0tDbWRKdVE1RGFzT2dfOC0tckV0RnBaRGtUVklxZkNFWHZlOWZ2Z1k4VGZta3NQUGxtZW5fOVNDZWNoLUhLZkVWNTMxcTZBamJP?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-30T22:40:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "비상식량",
-   "prev_rank": 10,
-   "rank_change": "-",
-   "traffic": "100+",
-   "heat_score": 37,
-   "news_count": 9,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"유럽 시민들 ‘비상식량’ 챙기기 확산…러 ‘하이브리드 위협’ 대비\" — 한겨레 등 9건이 함께 보도됐어요.",
-   "related_naver": [
-    "재난 비상식량",
-    "ai 비상식량",
-    "비상식량 키트",
-    "비상식량 추천",
-    "압축비상식량",
-    "3일치 비상식량",
-    "비상식량 준비",
-    "코스트코 비상식량"
-   ],
-   "related_topics": [
-    {
-     "label": "대비",
-     "from": "news"
-    },
-    {
-     "label": "디지털",
-     "from": "news"
-    },
-    {
-     "label": "AI",
-     "from": "news"
-    },
-    {
-     "label": "재난",
-     "from": "news"
-    },
-    {
-     "label": "비상식량 추천",
-     "from": "suggest"
-    },
-    {
-     "label": "비상식량 리스트",
-     "from": "suggest"
-    },
-    {
-     "label": "비상식량 추천 디시",
-     "from": "suggest"
-    },
-    {
-     "label": "비상식량 영어로",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "유럽 시민들 ‘비상식량’ 챙기기 확산…러 ‘하이브리드 위협’ 대비",
-     "source": "한겨레",
-     "published_at": "2026-12-30T15:18:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wMTUyeEluTjBRaDk4ckQzUk1wVTFyTUVDdHE0NS1qQ0FzT2RIQ1EtWnVjZEliSm5CUkZZVEJlXzFXcVhWRUN2S254TlEyaG1lR2w3ZmR6NW9oSFdNQWFpLUlYSG1zZUxrZ2VPMW5B?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "AI 종말론 재부상, 빅테크 경영자 대피시설과 각국 비상식량 권고에 관심",
-     "source": "군포시민신문",
-     "published_at": "2026-12-30T09:04:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RZkhlaUwxb3Vsbmk1YW94c3NZS3RQN0l5cVd0dnN3MVZsVUpkWHJneFZxRWxEZVhwY0lCTDN6OUtmQUd0aDA0d0ZR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "청와대 “디지털 재난 대비 비상식량 비축 권고할 상황 아냐”",
-     "source": "KBS 뉴스",
-     "published_at": "2026-12-29T18:16:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ubWh6dDFCXzhLNl9CbVlXS3FFMXhxT0pETHJsUUt2RDRraHFyWnBUbzNnQjhxeVhXQ0twUmVXeUp4X05ScmU1R19TNTlnc1kwNzVCaWoxVWNJVUk?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "해외선 디지털 재난 우려 “비상식량 준비” 권고…청 “그럴 상황 아냐” 왜?",
-     "source": "한겨레",
-     "published_at": "2026-12-29T17:45:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtaDNqNHZQb2JadUdTc1FpQUY3amZDRHlpckVtRldVTGd0TURlbG5WcHNVSVBqOWpVaF80MlFHVVZ0T3U2aXNMVnZJQlR5bi1uRkIyd1hlOVhCMHdfNkc5MmVRVHdaOVRFeGhmSnAzZE4wTVgx?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "총 사고 비상식량 쌓아둬…‘AI 공포’에 美 프레퍼족 속출",
-     "source": "헤럴드경제",
-     "published_at": "2026-12-28T18:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42aDN4RHNwc1JwRDlPdGpOR2NXaTFKMlI3WEdqOEtySDltUmtLQ3R0c05jeU9Cem5sRmhyXzlOcnEyVXBHajhFNk9PLURVdF82U2N2OFh3?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-30T22:20:00+09:00"
   }
  ],
  "daily": [
@@ -976,9 +976,9 @@
    "keyword": "고독사",
    "heat_score": 100,
    "peak_heat": 84,
-   "appearances": 11,
+   "appearances": 12,
    "best_rank": 1,
-   "total_heat": 744.0,
+   "total_heat": 798.0,
    "news_count": 90,
    "traffic": "100+",
    "summary": "\"[사설]연 4000명 넘어선 고독사, 국가와 공동체가 돌아봐야 할 세밑\" — 한국일보 등 90건이 함께 보도됐어요.",
@@ -993,7 +993,7 @@
     "4000명"
    ],
    "first_seen": "2026-12-31T00:10:24+09:00",
-   "last_seen": "2026-12-31T02:25:24+09:00",
+   "last_seen": "2026-12-31T02:40:25+09:00",
    "in_realtime": true
   },
   {
@@ -1001,9 +1001,9 @@
    "keyword": "한양증권",
    "heat_score": 85,
    "peak_heat": 78,
-   "appearances": 10,
+   "appearances": 11,
    "best_rank": 1,
-   "total_heat": 630.0,
+   "total_heat": 681.0,
    "news_count": 35,
    "traffic": "100+",
    "summary": "\"한양증권, 'OK증권' 사명 변경 \"검토한 바 없어\"\" — 아이뉴스24 등 35건이 함께 보도됐어요.",
@@ -1018,17 +1018,42 @@
     "신용융자"
    ],
    "first_seen": "2026-12-31T00:19:10+09:00",
-   "last_seen": "2026-12-31T02:25:24+09:00",
+   "last_seen": "2026-12-31T02:40:25+09:00",
    "in_realtime": true
   },
   {
    "rank": 3,
-   "keyword": "올리브영",
-   "heat_score": 78,
-   "peak_heat": 92,
+   "keyword": "새해 전야",
+   "heat_score": 84,
+   "peak_heat": 98,
    "appearances": 7,
    "best_rank": 1,
-   "total_heat": 578.0,
+   "total_heat": 668.0,
+   "news_count": 79,
+   "traffic": "20000+",
+   "summary": "\"[연예계 픽] 유엔 인권 전문가까지 나섰다…가수 비의 새해 전야 공연에 국제사…\" — 데일리25 등 79건이 함께 보도됐어요.",
+   "related_naver": [
+    "새해 전야 영화",
+    "새해 전야 뜻",
+    "새해 전야제 뜻"
+   ],
+   "related_topics": [
+    "2027년",
+    "CNN",
+    "스트레이"
+   ],
+   "first_seen": "2026-12-31T01:10:24+09:00",
+   "last_seen": "2026-12-31T02:40:25+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 4,
+   "keyword": "올리브영",
+   "heat_score": 82,
+   "peak_heat": 92,
+   "appearances": 8,
+   "best_rank": 1,
+   "total_heat": 654.0,
    "news_count": 94,
    "traffic": "1000+",
    "summary": "\"CJ올리브영 '해리포터' 협업 전개…50개 브랜드 참여\" — 재경일보 등 94건이 함께 보도됐어요.",
@@ -1043,42 +1068,17 @@
     "올영라이브"
    ],
    "first_seen": "2026-12-31T00:55:45+09:00",
-   "last_seen": "2026-12-31T02:25:24+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 4,
-   "keyword": "새해 전야",
-   "heat_score": 77,
-   "peak_heat": 98,
-   "appearances": 6,
-   "best_rank": 1,
-   "total_heat": 576.0,
-   "news_count": 79,
-   "traffic": "20000+",
-   "summary": "\"시드니 새해 전야 불꽃놀이…자정부터 12분간 펼쳐진다\" — 재경일보 등 79건이 함께 보도됐어요.",
-   "related_naver": [
-    "새해 전야 영화",
-    "새해 전야 뜻",
-    "새해 전야제 뜻"
-   ],
-   "related_topics": [
-    "2027년",
-    "CNN",
-    "스트레이"
-   ],
-   "first_seen": "2026-12-31T01:10:24+09:00",
-   "last_seen": "2026-12-31T02:25:24+09:00",
+   "last_seen": "2026-12-31T02:40:25+09:00",
    "in_realtime": true
   },
   {
    "rank": 5,
    "keyword": "사찰",
-   "heat_score": 76,
+   "heat_score": 80,
    "peak_heat": 85,
-   "appearances": 7,
+   "appearances": 8,
    "best_rank": 2,
-   "total_heat": 565.0,
+   "total_heat": 641.0,
    "news_count": 100,
    "traffic": "500+",
    "summary": "\"폐사지에서 만나는 신라의 숨결 - 명랑법사·양지스님의 발자취를 찾아서(2)\" — 울산저널i 등 100건이 함께 보도됐어요.",
@@ -1093,7 +1093,7 @@
     "강원교육청"
    ],
    "first_seen": "2026-12-31T00:55:45+09:00",
-   "last_seen": "2026-12-31T02:25:24+09:00",
+   "last_seen": "2026-12-31T02:40:25+09:00",
    "in_realtime": true
   },
   {
@@ -1101,9 +1101,9 @@
    "keyword": "lck",
    "heat_score": 76,
    "peak_heat": 71,
-   "appearances": 10,
+   "appearances": 11,
    "best_rank": 3,
-   "total_heat": 565.0,
+   "total_heat": 610.0,
    "news_count": 34,
    "traffic": "100+",
    "summary": "\"디플러스 기아 관련 LCK 후속 안내\" — LoL Esports 등 34건이 함께 보도됐어요.",
@@ -1113,47 +1113,22 @@
     "lck 일정"
    ],
    "related_topics": [
-    "디플러스",
     "매각",
+    "디플러스",
     "기아"
    ],
    "first_seen": "2026-12-31T00:19:10+09:00",
-   "last_seen": "2026-12-31T02:25:24+09:00",
+   "last_seen": "2026-12-31T02:40:25+09:00",
    "in_realtime": true
   },
   {
    "rank": 7,
-   "keyword": "비상식량",
-   "heat_score": 68,
-   "peak_heat": 63,
-   "appearances": 11,
-   "best_rank": 3,
-   "total_heat": 507.0,
-   "news_count": 9,
-   "traffic": "100+",
-   "summary": "\"유럽 시민들 ‘비상식량’ 챙기기 확산…러 ‘하이브리드 위협’ 대비\" — 한겨레 등 9건이 함께 보도됐어요.",
-   "related_naver": [
-    "재난 비상식량",
-    "ai 비상식량",
-    "비상식량 키트"
-   ],
-   "related_topics": [
-    "대비",
-    "디지털",
-    "AI"
-   ],
-   "first_seen": "2026-12-31T00:10:24+09:00",
-   "last_seen": "2026-12-31T02:25:24+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 8,
    "keyword": "공소청",
-   "heat_score": 66,
+   "heat_score": 70,
    "peak_heat": 82,
-   "appearances": 7,
+   "appearances": 8,
    "best_rank": 3,
-   "total_heat": 490.0,
+   "total_heat": 556.0,
    "news_count": 100,
    "traffic": "200+",
    "summary": "\"‘李 공소취소’ 여지 남겼던 이정현, 검찰총장 후보에\" — 조선일보 등 100건이 함께 보도됐어요.",
@@ -1168,13 +1143,55 @@
     "지명"
    ],
    "first_seen": "2026-12-31T00:55:45+09:00",
-   "last_seen": "2026-12-31T02:25:24+09:00",
+   "last_seen": "2026-12-31T02:40:25+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 8,
+   "keyword": "시그널",
+   "heat_score": 67,
+   "peak_heat": 75,
+   "appearances": 8,
+   "best_rank": 4,
+   "total_heat": 537.0,
+   "news_count": 92,
+   "traffic": "100+",
+   "summary": "\"‘두번째 시그널’ 7.4%로 종영…김혜수 감사 인사\" — 재경일보 등 92건이 함께 보도됐어요.",
+   "related_naver": [
+    "시그널2",
+    "두번째 시그널",
+    "시그널1"
+   ],
+   "related_topics": [
+    "두번째",
+    "김혜수",
+    "종영"
+   ],
+   "first_seen": "2026-12-31T00:55:45+09:00",
+   "last_seen": "2026-12-31T02:40:25+09:00",
    "in_realtime": true
   },
   {
    "rank": 9,
-   "keyword": "혈당",
+   "keyword": "비상식량",
    "heat_score": 64,
+   "peak_heat": 63,
+   "appearances": 11,
+   "best_rank": 3,
+   "total_heat": 507.0,
+   "news_count": 9,
+   "traffic": "100+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-31T00:10:24+09:00",
+   "last_seen": "2026-12-31T02:25:24+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 10,
+   "keyword": "혈당",
+   "heat_score": 60,
    "peak_heat": 90,
    "appearances": 6,
    "best_rank": 4,
@@ -1187,31 +1204,6 @@
    "first_seen": "2026-12-31T00:10:24+09:00",
    "last_seen": "2026-12-31T01:10:24+09:00",
    "in_realtime": false
-  },
-  {
-   "rank": 10,
-   "keyword": "시그널",
-   "heat_score": 64,
-   "peak_heat": 75,
-   "appearances": 7,
-   "best_rank": 4,
-   "total_heat": 477.0,
-   "news_count": 92,
-   "traffic": "100+",
-   "summary": "\"‘두번째 시그널’ 7.4%로 종영…김혜수 감사 인사\" — 재경일보 등 92건이 함께 보도됐어요.",
-   "related_naver": [
-    "시그널2",
-    "두번째 시그널",
-    "시그널1"
-   ],
-   "related_topics": [
-    "두번째",
-    "김혜수",
-    "조진웅"
-   ],
-   "first_seen": "2026-12-31T00:55:45+09:00",
-   "last_seen": "2026-12-31T02:25:24+09:00",
-   "in_realtime": true
   }
  ],
  "yesterday": {
@@ -1220,5 +1212,5 @@
   "news_count": 90,
   "at": "2026-12-30T23:55:24+09:00"
  },
- "daily_runs": 11
+ "daily_runs": 12
 }
