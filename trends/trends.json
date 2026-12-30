@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-31",
- "updated_at": "2026-12-31T08:40:22+09:00",
- "updated_at_unix": 1798674022,
+ "updated_at": "2026-12-31T08:55:22+09:00",
+ "updated_at_unix": 1798674922,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 8,
+   "ok": 7,
    "total": 10
   },
   "google_suggest": {
@@ -22,27 +22,369 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 10,
-   "total": 334,
+   "ok": 8,
+   "total": 325,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": null
+   "ok": 2,
+   "total": 11,
+   "http": 200
   },
   "news_provider_last": "google_news",
-  "news_provider": "Google News",
-  "fetched_at": "2026-12-31T08:40:22+09:00"
+  "news_provider": "Bing News · Google News",
+  "fetched_at": "2026-12-31T08:55:22+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "기초노령연금",
+   "keyword": "수수료",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "200+",
-   "heat_score": 58,
+   "traffic": "100+",
+   "heat_score": 87,
+   "news_count": 97,
+   "news_new_1h": 2,
+   "news_provider": "Google News",
+   "summary": "\"빗썸, 테더(USDT) 마켓 신설…초기 수수료 면제\" — 데이터뉴스 등 97건이 함께 보도됐어요.",
+   "related_naver": [
+    "수수료 계산기",
+    "피파 수수료계산기",
+    "수수료 뜻",
+    "ktx 취소 수수료",
+    "중개수수료 계산기",
+    "카드수수료",
+    "중개수수료",
+    "중도상환수수료"
+   ],
+   "related_topics": [
+    {
+     "label": "판매수수료",
+     "from": "news"
+    },
+    {
+     "label": "보험",
+     "from": "news"
+    },
+    {
+     "label": "분급제",
+     "from": "news"
+    },
+    {
+     "label": "시행",
+     "from": "news"
+    },
+    {
+     "label": "수수료계산기 피파",
+     "from": "suggest"
+    },
+    {
+     "label": "수수료 영어로",
+     "from": "suggest"
+    },
+    {
+     "label": "수수료 계산기 피온",
+     "from": "suggest"
+    },
+    {
+     "label": "수수료 뜻",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "빗썸, 테더(USDT) 마켓 신설…초기 수수료 면제",
+     "source": "데이터뉴스",
+     "published_at": "2026-12-31T08:21:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNMWVLbVBkSDd6Rl9jWTRzbFk1SEJYNnFZbmIxdmpZenlYMzJYbGpaNzB6RUpsSC00Z19XS09Ld2JEODdFY2lyOG1DdmhmZWlNRGprVWhwZGVaUjVXb2dJ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "빗썸, 1년여 만의 테더마켓 재도전..수수료 무료로 1월 6일 오픈",
+     "source": "한국정경신문",
+     "published_at": "2026-12-31T08:09:46+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13bVVFYThTYk9Qb3ltRDdHaTl2c3lNRS1SNmRpeUR1MlpkLUhjckF1aXJWdTR5UVZqaEdzRTdZNXNpTUEzQWpNNDMtVWl4NkNGYUE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[아이텍 유상증자] 대주주 35억, BNK 864억…실권수수료 17%의 비밀",
+     "source": "딜사이트",
+     "published_at": "2026-12-31T06:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIeDg0UDFuTG1ONHpNZkhRakgyNGIxS1NGUDNjclFkRHhNSzdmd1BhcG12anVOeFRlTDZ0b0ctYThmak9yMDZkQ2hka0c3MFU?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "공공배달앱, 민간앱 중개수수료보다 세금 더 쓰고도 서비스 중단",
+     "source": "대한경제",
+     "published_at": "2026-12-31T05:40:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9aTGZfcXJ0czZGdVdOQlkwdXpDLXJuSUFpbFRfQUlzRG44c056Rk8wWmNKYklFOHVLWWRpdEFWTHNLbG5lN2Z6a3dvVXlEVEMzZC0xWHByWjctODJjZy1wSW5hSVFJTDV1anhpbVBfU1hrM2Q3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "밥값도 팁도 부담인데… 식당가, 카드 결제 3% 수수료 폭탄",
+     "source": "미주조선일보",
+     "published_at": "2026-12-31T04:33:41+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KWUJ1akZPTDlyS1BTbU1XRURITkM5TzcyR0dRX2NoLVpiWmJ5ZDkzRzZrc2d4dDRodmFCWmRNYlVyNTU1Y1JTS2tnUTZWNkdNMUo3RkVWdXpKRzY1bWQ3RXg1a05Hc1gzbnlUMkFtQ3BaSnZjQXc?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-31T07:50:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "대장-홍대선",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 92,
+   "news_count": 79,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"대장홍대선 계양역 연장 본격 추진… 반도건설, ‘계양신도시 카이브 유보라’ 서…\" — 뉴스웰 등 79건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "대장홍대선",
+     "from": "news"
+    },
+    {
+     "label": "연장",
+     "from": "news"
+    },
+    {
+     "label": "추진",
+     "from": "news"
+    },
+    {
+     "label": "인천계양",
+     "from": "news"
+    },
+    {
+     "label": "대장-홍대선 노선도",
+     "from": "suggest"
+    },
+    {
+     "label": "대장 홍대선 착공",
+     "from": "suggest"
+    },
+    {
+     "label": "대장 홍대선 청라 연장",
+     "from": "suggest"
+    },
+    {
+     "label": "대장 홍대선 역 위치",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "대장홍대선 계양역 연장 본격 추진… 반도건설, ‘계양신도시 카이브 유보라’ 서울 접근성 개선 기대",
+     "source": "뉴스웰",
+     "published_at": "2026-12-30T16:37:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81TTVVT0NaUi1uZzZxN1A4MWVYX014MDV2TnViQVkwVnZ1NXVMZG93c3NUQlVRVGJTcTAwdklVQjJ5bzBsOU5JaU5aSTgzQlVSWnVhcWN2VUVmTFRXSjRjUnQ4dE0yU2ptR1hLNg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "대장홍대선 인천계양 연장 추진…홍대입구까지 29분 예상",
+     "source": "재경일보",
+     "published_at": "2026-12-30T12:53:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE42bTdVTFJZMnIyMWxaRU82Z2FqVGRzcXJXM25mVFBoZ3Qzc3phQnNiQ3dOb2ZIUlRRMWU2OXlFOVU0dmxURjdFb2hGYw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "인천발 GTX·KTX 국가계획 확정··· 대장홍대선·신항선 추가검토",
+     "source": "인천투데이",
+     "published_at": "2026-12-30T10:33:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqeUxPeXVfOXlzVklYMFZ4NTZZeGJNQ3RUU09ZdllMUUtpZXJ0SU5lX1d5THVWNktFTmRQcV9NNnZVMVFLRzNGZ1FVWUxaR3hpLWdUV2pqS0VYOUl5SmY5Vlp1NTM5NnN6MHpxa09GXzg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "대장홍대선, 인천 계양신도시까지 이어진다",
+     "source": "모바일한경",
+     "published_at": "2026-12-30T00:17:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZVZoclVnR0ZXc2FlQzZnR3p5M0RVeXhoQnJqUFFSOVk5Q0JTanZNemp2YWwyYnNCVFNKYVhGaTlFT1BVRXZWOHhLSHdxdjlQYkRjSklFSWpRT201OU45cnB2WDlZNF9KVm5vQUxCSjN6akdqYXl2N21IRUJXN3JWZlVTUlI0ME0wVWdNZ3M2WkZFaEpGaG4wVXgtaENYa0RRNERZVU9PUzBPNjN4SWc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "인천 계양지구 광역교통 해법은? 대장홍대선 연장으로 선회",
+     "source": "기호일보",
+     "published_at": "2026-12-29T13:44:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQa0ZvWnA1TXkzbDVzSGRNV3IzQlVmb1QxY2Z0TldFeEEzQUk0Y05nUkR6eENEWDVNeTlSN1VTdlJrUlVoLU5FU1lzRkZ2VGptX3NTdzZHaE9Ka3hqWUlnLXhhbzhWaUxIa3FnZ3loRQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-31T07:50:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "2027년 띠",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 73,
+   "news_count": 27,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"2027년 대박띠 | 2027년 개띠 운세, 94년생 개띠\" — 네이버 프리미엄콘텐츠 등 27건이 함께 보도됐어요.",
+   "related_naver": [
+    "2027년 띠는 무슨 띠",
+    "2027년 띠별 운세",
+    "2027년 띠 색깔",
+    "2027년 띠 해",
+    "2027년 띠 삼재",
+    "올해 띠 2027년 띠",
+    "2027년 띠 무슨 띠",
+    "2027년 띠 운세"
+   ],
+   "related_topics": [
+    {
+     "label": "운세",
+     "from": "news"
+    },
+    {
+     "label": "대박띠",
+     "from": "news"
+    },
+    {
+     "label": "토정비결",
+     "from": "news"
+    },
+    {
+     "label": "띠별",
+     "from": "news"
+    },
+    {
+     "label": "2027년 띠 운세",
+     "from": "suggest"
+    },
+    {
+     "label": "2027년 띠는",
+     "from": "suggest"
+    },
+    {
+     "label": "2027년 띠 색",
+     "from": "suggest"
+    },
+    {
+     "label": "2027년 띠 동물",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "2027년 대박띠 | 2027년 개띠 운세, 94년생 개띠",
+     "source": "네이버 프리미엄콘텐츠",
+     "published_at": "2026-12-31T07:10:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSm5YSjNMT2ZIbWNvZWk0Y0w1d3NZTlQ2VWVvcW80S2tMbENERkhDUmd4YlJZR1FJNjA3a3hEVmY2dkFPMGhMb3U3MlV0NXpsQ0ZmTGVjdkRJeVlfUjMwR2tFY2FSRFE3bDN3Z19GeC1LbUhSSUgzemFfdGwtN3pkelJKcTl3VU9ocjNF?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "병오년 가고 정미년 온다…2027년은 왜 '붉은 양의 해'일까",
+     "source": "이투데이",
+     "published_at": "2026-12-31T06:32:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HV1psTl9weUpuQmZORDhubWdkYjhhbE5Dd0szczc5eXhjLUJzWHFXOFN1YkUyMHFaYl9aT3JvQ2hDZnh3WVM4eWpwekw0SThxR0hFbU52RVJTUTR5bU91WnpZVzRqTEJnNm5ta010cG1OTlFB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "2027년 무슨해·무슨띠인가요… 삼재띠는?",
+     "source": "위키트리",
+     "published_at": "2026-12-31T01:23:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MZVB3RjU1QVIxNW5odThLWnRHV1ZsUmlJLWQ4eXZpTG5OckVoeWprR0xkbjNkU2dDVjVySndtWVFnRW05Nl9qVFk2U0RGa0g5d00tcTRn?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "2027년 삼살 방향 | 정미년, 2027년 입춘",
+     "source": "네이버 프리미엄콘텐츠",
+     "published_at": "2026-12-30T21:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRW1DQS1aODloVlJ1Sk5zdFVmbEdUcEtkanY4VFpabFp1YTdLVTZRQXFtUTdjVWszOXlsZ1pMVFRfYTdrelA1R01DaFl3NW1Wa1AtOUdTcHpRU2MyajluNVBiTEEtN1EwV240ejJHOUdBeldrbGtwM0RDdlUtandrSUZLMnd1WnYwT3dB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "2027년 1월에 태어난 아기는 말띠일까 양띠일까…사주의 새해는 ‘입춘’부터",
+     "source": "한국공공정책신문",
+     "published_at": "2026-12-30T20:01:59+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB6dnFtRXowalJjMzFrYnZsemhwYUhGSE1xSGVLenFTM2ZldURNblRJalcyeGgtLTJGeXlGZzRBaGxuNkpP?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-31T07:40:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "klasemen manchester united f.c. vs sunderland",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 63,
+   "news_count": 9,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"Skor Man United vs Sunderland 2-0, Setan Me…\" — Kompas Bola 등 9건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "Inggris",
+     "from": "news"
+    },
+    {
+     "label": "League",
+     "from": "news"
+    },
+    {
+     "label": "Pochettino",
+     "from": "news"
+    },
+    {
+     "label": "degradasi",
+     "from": "news"
+    }
+   ],
+   "articles": [
+    {
+     "title": "Skor Man United vs Sunderland 2-0, Setan Merah Tanjak Klasemen Premier League",
+     "source": "Kompas Bola",
+     "published_at": "2026-12-30T21:35:00+09:00",
+     "url": "https://bola.kompas.com/read/2026/12/31/04550268/skor-man-united-vs-sunderland-2-0-setan-merah-tanjak-klasemen-premier-league",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Hasil Lengkap dan Klasemen Pekan ke-18 Liga Inggris 2026-2027",
+     "source": "Kompas Bola",
+     "published_at": "2026-12-30T21:35:00+09:00",
+     "url": "https://bola.kompas.com/read/2026/12/31/05594808/hasil-lengkap-dan-klasemen-pekan-ke-18-liga-inggris-2026-2027",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Berpeluang Bergabung dengan Bintang Manchester United: Pemain Terbuang Al Hilal Masuk Radar Klub Inggris Baru",
+     "source": "GOAL",
+     "published_at": "2026-12-30T20:29:00+09:00",
+     "url": "https://www.goal.com/id/berita/berpeluang-bergabung-dengan-bintang-manchester-united-pemain-terbuang-al-hilal-masuk-radar-klub-inggris-baru/bltdb1ead5368c7003b",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Klasemen Super League 2026/2027: Dewa United Juara Paruh Musim, Persija Terpaut Satu Poin",
+     "source": "nwonline.or",
+     "published_at": "2026-12-30T16:36:00+09:00",
+     "url": "https://nwonline.or.id/klasemen-super-league-2026-2027-dewa-united/",
+     "provider": "bing_news"
+    },
+    {
+     "title": "Mauricio Pochettino peringatkan pemain Manchester United, berjanji bersikap tegas demi keluar dari ancaman degradasi",
+     "source": "GOAL",
+     "published_at": "2026-12-30T15:30:00+09:00",
+     "url": "https://www.goal.com/id/berita/mauricio-pochettino-peringatkan-pemain-manchester-united-berjanji-bersikap-tegas-demi-keluar-dari-ancaman-degradasi/blt0ef4cb805368436a",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-31T07:40:00+09:00"
+  },
+  {
+   "rank": 5,
+   "keyword": "기초노령연금",
+   "prev_rank": 1,
+   "rank_change": "▼4",
+   "traffic": "500+",
+   "heat_score": 66,
    "news_count": 5,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -131,14 +473,50 @@
    "pub_at": "2026-12-31T07:30:00+09:00"
   },
   {
-   "rank": 2,
-   "keyword": "롯데마트",
+   "rank": 6,
+   "keyword": "ลำดับของ แมนยู พบ ซันเดอร์แลนด์",
    "prev_rank": null,
    "rank_change": "NEW",
+   "traffic": "1000+",
+   "heat_score": 62,
+   "news_count": 2,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"“แมนยู” ล็อกเป้า “มาเตต้า” เสริมคมอันดับแรก…\" — พีพีทีวี เอชดี ช่อง 36 등 2건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "ลําดับของ แมนยู พบ ซันเดอร์แลนด์",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "“แมนยู” ล็อกเป้า “มาเตต้า” เสริมคมอันดับแรก แต่ยังไม่รีบเติม ...",
+     "source": "พีพีทีวี เอชดี ช่อง 36",
+     "published_at": "2026-12-29T08:30:00+09:00",
+     "url": "https://www.pptvhd36.com/sport/news/289566",
+     "provider": "bing_news"
+    },
+    {
+     "title": "หมดยุคพนันเถื่อน! พรีเมียร์ลีกเตรียมแบนสปอนเซอร์ไร้ใบอนุญาต",
+     "source": "พีพีทีวี เอชดี ช่อง 36",
+     "published_at": "2026-12-26T10:00:00+09:00",
+     "url": "https://www.pptvhd36.com/sport/news/289421",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-31T07:30:00+09:00"
+  },
+  {
+   "rank": 7,
+   "keyword": "롯데마트",
+   "prev_rank": 2,
+   "rank_change": "▼5",
    "traffic": "100+",
-   "heat_score": 69,
+   "heat_score": 66,
    "news_count": 66,
-   "news_new_1h": 1,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"이마트·홈플러스·롯데마트·코스트코 휴무일, 1월 1일(금) ‘신정’ 대형마트…\" — 한국강사신문 등 66건이 함께 보도됐어요.",
    "related_naver": [
@@ -169,11 +547,11 @@
      "from": "news"
     },
     {
-     "label": "롯데마트 제타",
+     "label": "롯데마트 전단지",
      "from": "suggest"
     },
     {
-     "label": "롯데마트 전단지",
+     "label": "롯데마트 제타",
      "from": "suggest"
     },
     {
@@ -225,12 +603,12 @@
    "pub_at": "2026-12-31T07:30:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 8,
    "keyword": "vix",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "▼5",
    "traffic": "200+",
-   "heat_score": 54,
+   "heat_score": 53,
    "news_count": 7,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -319,10 +697,10 @@
    "pub_at": "2026-12-31T07:30:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 9,
    "keyword": "제시 린가드",
-   "prev_rank": 1,
-   "rank_change": "▼3",
+   "prev_rank": 4,
+   "rank_change": "▼5",
    "traffic": "200+",
    "heat_score": 44,
    "news_count": 2,
@@ -386,101 +764,16 @@
    "pub_at": "2026-12-31T07:20:00+09:00"
   },
   {
-   "rank": 5,
-   "keyword": "ipswich town vs chelsea",
-   "prev_rank": 2,
-   "rank_change": "▼3",
-   "traffic": "100+",
-   "heat_score": 58,
-   "news_count": 48,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"첼시, 입스위치 4-0 대파\" — bnt뉴스 등 48건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "프리미어리그",
-     "from": "news"
-    },
-    {
-     "label": "입스위치",
-     "from": "news"
-    },
-    {
-     "label": "첼시",
-     "from": "news"
-    },
-    {
-     "label": "타운",
-     "from": "news"
-    },
-    {
-     "label": "ipswich town vs chelsea f.c. lineups",
-     "from": "suggest"
-    },
-    {
-     "label": "ipswich town vs chelsea tickets",
-     "from": "suggest"
-    },
-    {
-     "label": "ipswich town vs chelsea f.c",
-     "from": "suggest"
-    },
-    {
-     "label": "ipswich town vs chelsea prediction",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "첼시, 입스위치 4-0 대파",
-     "source": "bnt뉴스",
-     "published_at": "2026-12-31T08:01:29+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xSWp0STJjUk4xQnJnczZKNmdTUXBlOHhWQmVTTjNsOGJQVm9HVmlzd2NfZTlTWWNfMGJRbnVVNnBVaXlIWDNWM0pYa0RMLW9JZ29ZYkdXQlVpQmpIcFZjWElhOEE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "첼시, 입스위치 타운 4-0 완파…카이세도 멀티골",
-     "source": "재경일보",
-     "published_at": "2026-12-31T07:27:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9saFVGQVdzS2RwbS16SllvX0g2alVQQ2pwVU84TFFCNHFDaXlsTEhoQTVYR1hHR1o4TDNTTTJ4VVl1cEpta1YtenNpRQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Xabi Alonso “매일 더 나아지는 것” Chelsea 새해 목표, Joao Pedro 무릎 부상은 피해",
-     "source": "懂球帝",
-     "published_at": "2026-12-31T06:33:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qUU1sSnNkakZqOFNkNTVXQ2lHVU9aQVhOOENvYjB1Zi11bHUxV1hwZFp1VmhEMjBycUVBNHdvemg5Q01TMWxjSElmaVZTNGs?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Chelsea, Wesley Fofana 임대 거부…충분한 완전 이적 제안 없으면 Stamford Bridge 잔류",
-     "source": "懂球帝",
-     "published_at": "2026-12-31T06:33:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBEZzMtSHRRWjF0Mmc2b1d4eVdkWFNmLW1YVHZ0end2bDZhczRIRGNUWDYzcUxKc050YzFoNS03dWQ4dzhaZklrd3lnbHBrbEU?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "2026/27 프리미어 리그, 12월 31일 오전 3시 15분 입스위치 타운 대 첼시 경기 생중계 링크",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-31T01:20:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYlZkWlUzNmZPR2pUcEFwdXdCZVY0SUJuT0pmNHlsbXNxWGd5SVM2S2prbUt6LVJUR0RhOVpIZjJwLWRVNEZOSkdjdTN5cVprU1dBNG5sYS1NYnJkTnBVR3JESzdpZFVzd0hmSnZQemNRV2VkQkp0b0E2My1kRnZWS09JQjBaVFc4a3RkV2gzVm1aa2tsWnplNmJIUU4yQTZONmRrWlNraHhBY0E?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-31T07:20:00+09:00"
-  },
-  {
-   "rank": 6,
+   "rank": 10,
    "keyword": "알렉산더 왕",
-   "prev_rank": 3,
-   "rank_change": "▼3",
+   "prev_rank": 6,
+   "rank_change": "▼4",
    "traffic": "500+",
-   "heat_score": 59,
-   "news_count": 40,
-   "news_new_1h": 2,
+   "heat_score": 64,
+   "news_count": 42,
+   "news_new_1h": 4,
    "news_provider": "Google News",
-   "summary": "\"\"인간은 저능아, AI가 돈 더 잘 벌어\" 저커버그가 영입한 29세 천재의 막말\" — 아시아경제 등 40건이 함께 보도됐어요.",
+   "summary": "\"알렉산더 왕 메타 CAIO 발언 파문…\"맥락 벗어나\"\" — 재경일보 등 42건이 함께 보도됐어요.",
    "related_naver": [
     "알렉산더 왕 메타",
     "메타 알렉산더 왕",
@@ -527,10 +820,24 @@
    ],
    "articles": [
     {
+     "title": "알렉산더 왕 메타 CAIO 발언 파문…\"맥락 벗어나\"",
+     "source": "재경일보",
+     "published_at": "2026-12-31T08:41:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBhMmJobzBPdDA1Q3dQN05mQm9kQW0xaHRINEdxT3BVOTdkTnNVczlxX0hCdDRwSmFrLUlLVTh6WkxsN3FNTUlvbVlBZw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "\"인간은 저능아, AI가 돈 더 잘 벌어\" 저커버그가 영입한 29세 천재의 막말",
      "source": "아시아경제",
      "published_at": "2026-12-31T08:37:30+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lYVhIVWFpNi0zVFhBV0xhUHU4SGc4WnRIMHdFT0hoZnpCYVJoLWZBUEliTmZUNXphOVFqbi1VZjcxeWNFZmdjbGNKaTV3OTc2QzV1N3NSRjRyWUEyd3YtYTNUQ0luSjktc3c?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03TVB4UDROcjF1djZndHF3TTlveC1aUUg3cFVONHpNbmRoMTNrYXlOYUIxcXN4SE5WMjl5aXItOHdDaVVkMF84S0MzOTF5N1hiUGdPaVBwSjBia2tRWDMyYQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "알렉산더 왕 발언 논란…“어리석고 잘못됐다” 사과",
+     "source": "재경일보",
+     "published_at": "2026-12-31T08:35:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9YcVRKdXpVRVRSc2lNVmxXVm14a0tuVkJydmxmMS1uX2tYd0ZXVWYyVzdjME9faWtqOWpRVV9JeWNiWE5icmZ3RFRvYw?oc=5",
      "provider": "google_news"
     },
     {
@@ -546,328 +853,9 @@
      "published_at": "2026-12-31T07:02:44+09:00",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKTVFYc1lHRGs3ZU9CWlFqaGp6MVZTZmF1ZDcxeE90S0VNbmFlVDhVNnltVFRVS0RkYjhlQmJXYS10b09GeFB0NkhRWlU3dTl1Y1dsd09CNDQ1WF8zRTd5OTRn?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "[인공지능 줌인] \"세상이 노르웨이처럼 될지도\"… 메타 AI 수장 알렉산더 왕의 '부의 재분배' 발언",
-     "source": "위키리크스한국",
-     "published_at": "2026-12-31T06:03:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ybTY1Y18yS1h3SkJSTC1LajJZTmdlNEZZZTJxc01lTGRmOExRUkt4OHlMNGk4T1dTbzFvQVRpbzNWc2hjbXJUV3VoNXMtVTRRR09xb21XOHRrVkNmMFBzbnZBbjBKdUFYVUdWTy12Z00?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "저커버그가 영입한 ‘29살 천재’ 메타 AI 수장 “인간은 저능아” 막말 논란",
-     "source": "한겨레",
-     "published_at": "2026-12-31T00:56:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWUN2UEdUX2tXSFJHZjlfZE94TnBKR3dLVktRTEJpZ2dxNHhMZDVtQnpzcVpzRW5UNGRlWWdpc21SMm9UY0s2cjRJWFlNMzhNamlDSXZNOU5VekVkYXdJNjliUGphaVNRWG91a21Pd1JWbF9TdmMwNHNkQTRDNXpqb09B?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-31T07:20:00+09:00"
-  },
-  {
-   "rank": 7,
-   "keyword": "thứ hạng của man utd gặp sunderland",
-   "prev_rank": 4,
-   "rank_change": "▼3",
-   "traffic": "500+",
-   "heat_score": 42,
-   "news_count": 4,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"선덜랜드의 강등권 탈출 우려는 다소 완화된 반면, 에버턴은 홈에서 뼈아픈 패배…\" — Vietnam.vn 등 4건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "선덜랜드",
-     "from": "news"
-    },
-    {
-     "label": "에버튼",
-     "from": "news"
-    },
-    {
-     "label": "생중계",
-     "from": "news"
-    },
-    {
-     "label": "경기",
-     "from": "news"
-    }
-   ],
-   "articles": [
-    {
-     "title": "선덜랜드의 강등권 탈출 우려는 다소 완화된 반면, 에버턴은 홈에서 뼈아픈 패배를 당했다.",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-27T02:55:14+09:00",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUDNQTjBJZEZyalhDazBidDhHaTlmQ2FZaktsY2JKdldhZWJvX05qbkNjVTNLSXJHb1hYVy1yTWVLRmR6dG1CYTlfN2pRV3gxeXlkb25JLW4tSGNiZE5Bb2IwSkp4cDZyUkNEdjJoN2J0Nl9CNFZycUp3QXdOeTBUaTA2Mms0YXB0TXNVYURqY1V5QQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "에버튼 대 선덜랜드 경기 생중계: 전반전 종료, 선덜랜드 1-0 리드",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-27T01:31:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeGRPWklRVXVBSEo0MHdFX1FUZWd3cWFEVHMwaURFS2xQNmtRUTNUUEFzR1d4VHdpbGh4UkVBcEdDbWJCQnRJdllpVGM4WlBkSjd6MmNZOUF3NjBBcTBnaWoxRUVVZnBBZUdRbmZ3eDFVZV9YV29mNDVkTUpzN2NkNk9CZklTYzFjMzV6V2xINE0wMW1tcjZtbWJ3Qng?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "에버튼 대 선덜랜드 경기 생중계: 후반전 시작, 선덜랜드 1-0 리드",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-27T01:30:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMXJScHFPUVV2R3dtYWkyUkF4ZW95WG1paTAzMXJET3U0Z3RDSXhMRTZRU1l5ak00Um1GamlNaVczeENOUVh2RUFyTkNsZzh3eHdxRVF3cEdmczgxQUR1QXNhNnFORTU2M2YyX3N0RnNDeHJYaUFXdE9IVUcwZXlDMksyOHVTSWxPY3d2SFoxWTBFZlNFcmRmVEhTUDhTUDhEV0E?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "에버튼 대 선덜랜드 생중계: 접전 끝에 선덜랜드가 우위를 점하고 있지만, 아직 득점은 나오지 않았습니다.",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-27T01:30:16+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZTZQWFA5cUFMckl6bDc4aXlDMlB2eXRkOGhlZDFCaHNXMmxhb2U5a0MxZC1mM2NxYzZvQTRBYTl5aEQ1bTZyV2Zsc0tiUm1XTUJsV01oRjllRnNuR0JCc3YyRGsya2pqVG5JQkdpZFhGbXd5dE9heVk1M1pPM2xmVzFQMGhGYUJxQ09hcUdfWFZBWVBKOUxCc2pjSnhSc3J3YWdodjhrLUNLSUNNbTBLWkFkWDRoZzJYMVBaUWxOd201bkRsMVBLeg?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-31T07:10:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "天氣",
-   "prev_rank": 5,
-   "rank_change": "▼3",
-   "traffic": "100+",
-   "heat_score": 28,
-   "news_count": 1,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"상속 농지, 전수조사 전 확인할 5가지ㅣ농지 처분의무·농지은행 위탁 明天的天氣\" — Fathom Journal 보도로 순위에 올랐어요.",
-   "related_naver": [
-    "天氣 뜻"
-   ],
-   "related_topics": [
-    {
-     "label": "농지",
-     "from": "news"
-    },
-    {
-     "label": "天氣預報 韓文",
-     "from": "suggest"
-    },
-    {
-     "label": "天氣 釜山",
-     "from": "suggest"
-    },
-    {
-     "label": "天氣太熱",
-     "from": "suggest"
-    },
-    {
-     "label": "天氣先生 大風",
-     "from": "suggest"
-    },
-    {
-     "label": "天氣之子 意思",
-     "from": "suggest"
-    },
-    {
-     "label": "天氣上升 地氣下降",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "상속 농지, 전수조사 전 확인할 5가지ㅣ농지 처분의무·농지은행 위탁 明天的天氣",
-     "source": "Fathom Journal",
-     "published_at": "2026-12-30T05:43:14+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xVzVCU0JZTjQ5WHNnelBONGxTWFFQZVc4RGJldS0xcHlLbXpBTjZRLS10a2YzMEhHZFk3UC1USjhrVkdMOGN5RmNSNDNzeldKbG1qMXNhc1RxdXJ5?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-31T07:10:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "날씨",
-   "prev_rank": 6,
-   "rank_change": "▼3",
-   "traffic": "500000+",
-   "heat_score": 76,
-   "news_count": 92,
-   "news_new_1h": 8,
-   "news_provider": "Google News",
-   "summary": "\"[전국 지역별 해넘이 해돋이 시각 등 오늘의 날씨 및 연휴날씨]...오늘 전국…\" — 이코노미톡뉴스 등 92건이 함께 보도됐어요.",
-   "related_naver": [
-    "오늘날씨",
-    "잔잔한 파도에, 부부의 화창한 날씨 시즌2",
-    "서울 날씨",
-    "부산 날씨",
-    "날씨예보",
-    "전국날씨",
-    "대구날씨",
-    "날씨 서울"
-   ],
-   "related_topics": [
-    {
-     "label": "전국",
-     "from": "news"
-    },
-    {
-     "label": "새해",
-     "from": "news"
-    },
-    {
-     "label": "마지막",
-     "from": "news"
-    },
-    {
-     "label": "한파",
-     "from": "news"
-    },
-    {
-     "label": "날씨예보",
-     "from": "suggest"
-    },
-    {
-     "label": "날씨누리",
-     "from": "suggest"
-    },
-    {
-     "label": "날씨 서울",
-     "from": "suggest"
-    },
-    {
-     "label": "날씨부산",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "[전국 지역별 해넘이 해돋이 시각 등 오늘의 날씨 및 연휴날씨]...오늘 전국 대부분 비/눈, 빙판길/도로 살얼음, 강풍/풍랑 유의",
-     "source": "이코노미톡뉴스",
-     "published_at": "2026-12-31T08:29:15+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LVjZfTlhtdW90VUhxRnJCZjBaNDlGTWZ2OUliVTV6bHhwd2pMSkZ6VFdUbU5fcXBYM19Qc2c4SkYzXzl2YU1OSFpSeWlBQlBWaDd5RE9OTkdMX1V6NjE3dlpONFpDQnlyMmFEanZn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[오늘(31일) 날씨] 올해 마지막 퇴근길 ’눈’ 온다…동파 대비 필요 By EBN",
-     "source": "Investing.com 한국어",
-     "published_at": "2026-12-31T08:28:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ESEkydGRPR1Z3VmtlLXNDOFlvc2pFWFRqWXFHc0xFcnhfb1YyR2EtYnBUdFNDcWtIX3lKQWJjOC1yOFVTWUFFZmtWQ3VKMml3YkVCVkZ2NnJEa0hMbmhSMG5vbXQ5dkppSTFFNEpET1g?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[모닝와이드 날씨 ] 새해 첫날 강추위..늦은 오후부터 경남 서부내륙 눈비",
-     "source": "부산경남대표방송 KNN 뉴스",
-     "published_at": "2026-12-31T08:27:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sWENlWGVLb1h5THRnOGxiRUJpUm5WOWtleVVFa3hyc0stYmYtck15bHFzV3FtSEVlQ2xMeG5haVBScnFmbm01aUcwSzJITWFHYk5iUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[오늘날씨] 전국 곳곳 눈·비…경기 북동부·강원 최대 7㎝",
-     "source": "신아일보",
-     "published_at": "2026-12-31T08:23:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13a1c5ZnJlWXB5eGZYSWlPYlJLcDNXeVlXSV9lcXBFNGpmbWVHVGlNNnh5OXNscnRTVms3Y0k0UWwxUnB3Vk4wNW9fOVFPdS1KaHdvZGVITkVITUdiYk9WT1ZEN0FKakRjSmxNcE1vVGU?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[오늘날씨] 2026년 마지막 날, 전국에 비나 눈 내린다⋯밤부터는 기온 '뚝'",
-     "source": "아이뉴스24",
-     "published_at": "2026-12-31T08:13:12+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEVmdweTFPeVVHanhGV1R2aTlUcEVvZURiMzZlYmNIYXJQdWhvWi1WaGhYTDNNZl9QdkNXWDhMRUhaWDRmWGhZdWZzTQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-31T07:00:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "부산 도시철도",
-   "prev_rank": 7,
-   "rank_change": "▼3",
-   "traffic": "500+",
-   "heat_score": 50,
-   "news_count": 69,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"부산지하철 1호선, 양산선 도시철도 개통식…'31일 정식 개통'\" — 투데이 부산 등 69건이 함께 보도됐어요.",
-   "related_naver": [
-    "부산 도시철도 2호선",
-    "부산 도시철도 1호선",
-    "부산 도시철도 노선",
-    "부산 도시철도 시간표",
-    "부산 도시철도 3호선",
-    "부산 도시철도 요금",
-    "부산 도시철도 5호선",
-    "부산 도시철도 4호선"
-   ],
-   "related_topics": [
-    {
-     "label": "31일",
-     "from": "news"
-    },
-    {
-     "label": "양산도시철도",
-     "from": "news"
-    },
-    {
-     "label": "개통",
-     "from": "news"
-    },
-    {
-     "label": "부산도시철도",
-     "from": "news"
-    },
-    {
-     "label": "부산 도시철도 5호선",
-     "from": "suggest"
-    },
-    {
-     "label": "부산 도시철도 노선도",
-     "from": "suggest"
-    },
-    {
-     "label": "부산 도시철도 2호선",
-     "from": "suggest"
-    },
-    {
-     "label": "부산 도시철도 1호선",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "부산지하철 1호선, 양산선 도시철도 개통식…'31일 정식 개통'",
-     "source": "투데이 부산",
-     "published_at": "2026-12-31T00:45:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUMGFqNi1XMEVUOXZ1d1o4SGRFWk9nQXNDRmVWTVRWLVc2c19VZm1fMi1WYnJmUlpEcmp5c1hLM1pZQ2ZDQVNtOHN1WGU1RmJGRElibjFzZ3lFa2J0NEYyaks1VHF3UF91M3k4?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "양산도시철도 오늘 개통…부산·양산 교통망 완성",
-     "source": "경상일보",
-     "published_at": "2026-12-31T00:00:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JeW1fOW0ydjFaVFdmSFpRWEVsYk4zaXFkNGt5MXFTWklIcHlMenJyczJycmZ1WDdVTjlkRXhITy1fRUo5eWMxeGJsOWlhZ2dkZk1VcElVN1RMajU1dkZCQkRlZTNlaW5sRTJqWQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "부산 1·2호선 잇는 양산도시철도 개통",
-     "source": "한국공공정책신문",
-     "published_at": "2026-12-30T23:15:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5waHJUOVNnRW9uWlEteHFjSlNYX3lURUs5UzhBcHFhUWNBTlR5QkJGZHVTemNQU3l5ZHNxajdhOEV6Ynpt?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "부산 노포~양산 북정 잇는 ‘양산도시철도’ 개통···북정서 노포역까지 25분 만에 주파",
-     "source": "더경남뉴스",
-     "published_at": "2026-12-30T22:35:43+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnSTg2a19YZFlyZjJRWW1xTUQtTldYaEtGWDd1YVdTLUltRWtsN1V2WnR6NjE2bzd1dHgxeGRVOVExMkh1Q0lkc2k4Q2JLT2JIQmFYVA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "양산도시철도 31일 전격 개통, 북정~노포 25분 생활권 > 뉴스",
-     "source": "더코리아",
-     "published_at": "2026-12-30T21:39:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5IMm91d29YRmp5OHFWcDJwcVRPQTNpb3NRSHlBdTQ4SGlyWHZSSzFoaTJPOTAzSmQxZlhLVWExQ2ZDMG9idzJRUHpVTQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-31T07:00:00+09:00"
   }
  ],
  "daily": [
@@ -1048,5 +1036,5 @@
   "news_count": 90,
   "at": "2026-12-30T23:55:24+09:00"
  },
- "daily_runs": 36
+ "daily_runs": 37
 }
