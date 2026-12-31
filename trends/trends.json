@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-31",
- "updated_at": "2026-12-31T19:25:24+09:00",
- "updated_at_unix": 1798712724,
+ "updated_at": "2026-12-31T19:40:24+09:00",
+ "updated_at_unix": 1798713624,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,31 +22,31 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 9,
-   "total": 633,
+   "ok": 10,
+   "total": 637,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 1,
-   "total": 10,
-   "http": 200
+   "ok": 0,
+   "total": 0,
+   "http": null
   },
   "news_provider_last": "google_news",
-  "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-31T19:25:24+09:00"
+  "news_provider": "Google News",
+  "fetched_at": "2026-12-31T19:40:24+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "김흥국",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "1000+",
-   "heat_score": 82,
-   "news_count": 10,
+   "heat_score": 81,
+   "news_count": 9,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"유나 '소녀의 화려한 변신'[엑's HD포토]\" — 엑스포츠뉴스 등 10건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"'정치 활동 중단 선언' 김흥국, 얼굴 부쩍 달라져…\"안타까워\"\" — 뉴시스 등 9건이 함께 보도됐어요.",
    "related_naver": [
     "김흥국근황",
     "김흥국 호랑나비",
@@ -55,19 +55,19 @@
    ],
    "related_topics": [
     {
-     "label": "얼굴",
-     "from": "news"
-    },
-    {
-     "label": "근황",
-     "from": "news"
-    },
-    {
-     "label": "몰라보게",
-     "from": "news"
-    },
-    {
      "label": "안타까워",
+     "from": "news"
+    },
+    {
+     "label": "달라진",
+     "from": "news"
+    },
+    {
+     "label": "정치",
+     "from": "news"
+    },
+    {
+     "label": "자리",
      "from": "news"
     },
     {
@@ -89,52 +89,146 @@
    ],
    "articles": [
     {
-     "title": "유나 '소녀의 화려한 변신'[엑's HD포토]",
-     "source": "엑스포츠뉴스",
-     "published_at": "2026-12-31T06:12:00+09:00",
-     "url": "https://www.xportsnews.com/article/2234145",
-     "provider": "bing_news"
+     "title": "'정치 활동 중단 선언' 김흥국, 얼굴 부쩍 달라져…\"안타까워\"",
+     "source": "뉴시스",
+     "published_at": "2026-12-31T16:11:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZWnM3UjhIaUJRRFRJOTdmYWF1RkZsb2J2cU9ZcjZaelFuMmN6ZDVtRFdFSmp5NVJsblM0U05hYnVSejh0azF4Zy1jRGd0MHROR0xSSTlIUmM4Vk1MYVUxRUYzVE9PVS1RRmw0alpJYkRyTGQ1UmJQYnJNRnVIYWfSAXhBVV95cUxQbF9QTV9takM5T1JsZTkwUmxvbTJoUGhidk9SWkxUWWljV1MweXh3Z2Y3NlZYTGxyV2pSXzlWUS1LZzJwTEZvM3d5UHpzN24zdjRienpNU0F4QVo3MnJNMVJIUllaQXpBczdGN294NkF2OGZaeUR3Zkc?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "윤유선 ‘소녀감성, 손하트’ [MK포토]",
+     "title": "몰라보게 달라진 김흥국…남궁옥분 “자기 자리 잃어 안타까워” 싸늘한 여론",
      "source": "매일경제",
-     "published_at": "2026-12-31T05:24:00+09:00",
-     "url": "https://www.mk.co.kr/news/entertain/12247326",
-     "provider": "bing_news"
+     "published_at": "2026-12-31T16:02:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XMlFWRS0wZVA2WE5TTkdNVFhpT1VSSUp0RnBXZmZ1VmNKbFZMYVBaanRJNVdLTllGdVNZSndMbnJiTkg4VW1kLWNpWkl3OW5GekRfRw?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "김흥국이라고? 몰라보게 퉁퉁 부은 얼굴…수염까지 하얗게 세더니 \"가수들이 지켜 주지 못해 미안해\"",
-     "source": "tenasia.co.kr",
-     "published_at": "2026-12-31T04:30:00+09:00",
-     "url": "https://www.tenasia.co.kr/article/2026123133354",
-     "provider": "bing_news"
+     "title": "몰라보게 달라진 김흥국…남궁옥분 “자기 자리 잃어 안타까워” 싸늘한 여론",
+     "source": "매일경제",
+     "published_at": "2026-12-31T16:02:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5BU09scTVvWkZSUFV0VzlXMU13aU5vRFhYMHhGbXdHWk5rWHFTZDBDX0plY1Z4bUh1aGVvWU1ud3ViMm1iM2c?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "'정치 활동 중단' 김흥국, 몰라보게 달라진 근황…남궁옥분 \"지켜주지 못해 미안\"",
-     "source": "마이데일리 on MSN",
-     "published_at": "2026-12-31T04:15:24+09:00",
-     "url": "https://www.msn.com/ko-kr/news/news/%EC%A0%95%EC%B9%98-%ED%99%9C%EB%8F%99-%EC%A4%91%EB%8B%A8-%EA%B9%80%ED%9D%A5%EA%B5%AD-%EB%AA%B0%EB%9D%BC%EB%B3%B4%EA%B2%8C-%EB%8B%AC%EB%9D%BC%EC%A7%84-%EA%B7%BC%ED%99%A9-%EB%82%A8%EA%B6%81%EC%98%A5%EB%B6%84-%EC%A7%80%EC%BC%9C%EC%A3%BC%EC%A7%80-%EB%AA%BB%ED%95%B4-%EB%AF%B8%EC%95%88/ar-AA2kE32l",
-     "provider": "bing_news"
+     "title": "'내란나비 오명' 김흥국, 극심한 탈모에 부은 얼굴 안타까운 근황..\"일자리 잃어\" [핫피플]",
+     "source": "OSEN",
+     "published_at": "2026-12-31T15:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YdUdhU1ZMOGotS2NWcnQ1Z0NqYmpRcm95UVhKUDFjdzNCaXM0QVRwZ0JoUEZCYWRrYVE0ZEJXS2R0dExpVmlOenZGUDcwVjJfSWxj?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "김흥국, 퉁퉁 부은 얼굴에 부쩍 나이 든 근황.. 자리 잃고 안타까워",
-     "source": "스포츠조선 on MSN",
-     "published_at": "2026-12-31T03:28:17+09:00",
-     "url": "https://www.msn.com/ko-kr/entertainment/%EC%9D%BC%EB%B0%98/%EA%B9%80%ED%9D%A5%EA%B5%AD-%ED%89%81%ED%89%81-%EB%B6%80%EC%9D%80-%EC%96%BC%EA%B5%B4%EC%97%90-%EB%B6%80%EC%A9%8D-%EB%82%98%EC%9D%B4-%EB%93%A0-%EA%B7%BC%ED%99%A9-%EC%9E%90%EB%A6%AC-%EC%9E%83%EA%B3%A0-%EC%95%88%ED%83%80%EA%B9%8C%EC%9B%8C/ar-AA2kE2zj",
-     "provider": "bing_news"
+     "title": "김흥국 맞아? 정치 손절하더니 달라진 얼굴…\"자리 잃고 상처받아\" 남궁옥분이 전한 근황 [★해시태그]",
+     "source": "엑스포츠뉴스",
+     "published_at": "2026-12-31T14:24:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lN1VNNUgyekhnazJib1RtRlU2U08zazdvRW83NG5HSHZzS215Q1d6MVkxYUZscmJJNVNIZGthNU0wbHJfQWYzSzRVY3ZCVDNpbmJydg?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-31T18:20:00+09:00"
   },
   {
    "rank": 2,
+   "keyword": "sbs 연기대상",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 81,
+   "news_count": 100,
+   "news_new_1h": 56,
+   "news_provider": "Google News",
+   "summary": "\"안보현, 서있기만 해도 화보야\" — 뉴스핌 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "2026 sbs 연기대상 후보",
+    "2026 sbs 연기대상",
+    "2025 sbs 연기대상",
+    "sbs 연기대상 후보",
+    "sbs 연기대상 방청",
+    "2026 sbs 연기대상 방청",
+    "2024 sbs 연기대상",
+    "sbs 연기대상 축하공연"
+   ],
+   "related_topics": [
+    {
+     "label": "소지섭",
+     "from": "news"
+    },
+    {
+     "label": "장나라",
+     "from": "news"
+    },
+    {
+     "label": "임지연",
+     "from": "news"
+    },
+    {
+     "label": "김지원",
+     "from": "news"
+    },
+    {
+     "label": "sbs 연기대상 2026",
+     "from": "suggest"
+    },
+    {
+     "label": "sbs 연기대상 후보",
+     "from": "suggest"
+    },
+    {
+     "label": "sbs 연기대상 베스트 커플상",
+     "from": "suggest"
+    },
+    {
+     "label": "sbs 연기대상 방청",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "안보현, 서있기만 해도 화보야",
+     "source": "뉴스핌",
+     "published_at": "2026-12-31T19:36:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sVnNFVmxYZ0M5MTBaWEtCTW1uSmVDVUptdG02QzdJUmJCd000djZxVUJzdmtjdmlaZEZET2UzbWZ4Y3I3MC1rODRVa2FNNWZSOEJYZVRTTEowVTJk?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[포토] 정은채, 김충재와 결별 후 첫 공식석상",
+     "source": "조이뉴스24",
+     "published_at": "2026-12-31T19:35:43+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sTnlzbUpnZzdWbnBGbXRqcEtDOGJscVpiRDhMcEtpUldqQnQ0ekNId3JabmNseTRfaGhEeW9mNG0zYUMyVkF5RFRHcnhEVjg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[사진]정은채,'여신 미모'",
+     "source": "조선일보",
+     "published_at": "2026-12-31T19:32:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSTBBRU9PYWt0emxwbHlKc05vNXB6ZmxVdlhGZGRQUFBnYjgwVlhpY3JmQS0yQ0tTNzdfVkdfQzdBbjg5clc1S1I0bjE4aFcxWHdLd0R2c0diZENYZGZmVE9TWE1oOU1VUEFsUWdPUzZlMG5HeVVnZWgtRjliZWkxTURkdUdPcndTemNQNXNKZ0ZCY3NIYVFF?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "정은채, 계단 오르기",
+     "source": "뉴스핌",
+     "published_at": "2026-12-31T19:32:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRZXUxODVrS1VFYTVfWktfcWZZUmttb0ZsLXlLNTNUelA0bG1OOWxpWllvWXZ6ZVNvNTVZR01rMnExWEFCVHppQlFoSElVeVd3QUhsSVkxRWQ5NE5p?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "정은채, 블랙에 화이트 꽃",
+     "source": "뉴스핌",
+     "published_at": "2026-12-31T19:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GbFFmS1luUDV4SjFVaXp6WVR6TUNGaWRFV25lT1JMY241X3U4eUV5VTZsZDFjaHpNUGhjMWZDM19Zc3NBMFpOY0hPWFZBX0JDQlVEUS1ILWM3T1NQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-31T18:20:00+09:00"
+  },
+  {
+   "rank": 3,
    "keyword": "홍수",
-   "prev_rank": 1,
+   "prev_rank": 2,
    "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 93,
+   "heat_score": 90,
    "news_count": 92,
-   "news_new_1h": 3,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"네팔 홍수로 실종된 한국인 9명 중 2명 사망 확인, 사고 발생 4개월 만\" — 비즈니스포스트 등 92건이 함께 보도됐어요.",
    "related_naver": [
@@ -211,22 +305,22 @@
      "provider": "google_news"
     },
     {
-     "title": "네팔 대홍수로 실종된 한국인 9명 중 2명 시신 확인",
-     "source": "YTN",
-     "published_at": "2026-12-31T18:13:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5VTZkU3MwdnlsLU80LUV0TVFBM0dSX01ZNC15YUZsNU9MQ1VvSmphSEtBVkFSNGU2ZVJRQ3FWcDc5TmtMLTZZa0F6aHh1QUpBTFE3cUUweWdxd3BWcWc?oc=5",
+     "title": "네팔 홍수 넉 달 만에 한국인 2명 사망 확인",
+     "source": "쿠키뉴스",
+     "published_at": "2026-12-31T18:18:54+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HMWZCV3hTN1hNekhIcE1mVGdvVG9BSlEzd1prU2wybXB1dDRPbmVIV1JIbkZ2WTJnT2FPRlFrSVhHRE5JUjVrNXJKcXhFQk42cDBaWmstdFdDN20yUWtSamFEbw?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-31T18:00:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "international adoption",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 53,
+   "heat_score": 50,
    "news_count": 1,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -270,14 +364,14 @@
    "pub_at": "2026-12-31T17:40:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "승리",
-   "prev_rank": 2,
-   "rank_change": "▼2",
-   "traffic": "1000+",
-   "heat_score": 87,
+   "prev_rank": 4,
+   "rank_change": "▼1",
+   "traffic": "2000+",
+   "heat_score": 88,
    "news_count": 99,
-   "news_new_1h": 6,
+   "news_new_1h": 4,
    "news_provider": "Google News",
    "summary": "\"[mhn포토] 김세빈, 2026 마지막은 승리다\" — mhnse.com 등 99건이 함께 보도됐어요.",
    "related_naver": [
@@ -355,21 +449,21 @@
     },
     {
      "title": "[포토] '2026년 마지막 경기는 승리로 장식해야지!' 강소휘와 박정아",
-     "source": "스타뉴스",
+     "source": "머니투데이",
      "published_at": "2026-12-31T18:38:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTV2hpMzdGZkdVeDQxVWlrbjRTaV9rUndiZkxlbFhIZFI1VnJqV0hqQWU0djRZeGFjSzFvSnBVMTF2cHJ5aDF1ZFk5QUgtQThLMGxtTE5ob2Zyc1djbUtIZk9jYlFsX0VQTzAzNjlkc05rYnBZSkE?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tN1hyelJNWGdqMXlaUmVvUXJzVE11dEJwbGljOUwzSU4zd3hmTXlPTmhDQUlIRS1BX3Z5SUhkYllzbDdBTW1XVnVWN3NEdFhIWG1qMXZ0dHZ6Uzl4eEsxa21aZm5zaENmV2fSAW9BVV95cUxPOEFYcV8xcWRpdHJJNG5Vem5VeHVmbkhVUHJGbmo0UlE0NzAwSkFjWXIydjNtRmZ4OHNzSjhBd1hfSVMwQkxOREVoMFlLN2d1enNMNngtdXp4WU5Dc05PZ2MwOGg5MVM3Znk5eGVwdmM?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-31T17:30:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "배스킨라빈스",
-   "prev_rank": 3,
-   "rank_change": "▼2",
+   "prev_rank": 5,
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 76,
+   "heat_score": 73,
    "news_count": 49,
    "news_new_1h": 1,
    "news_provider": "Google News",
@@ -458,16 +552,16 @@
    "pub_at": "2026-12-31T17:20:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "경기일보",
-   "prev_rank": 4,
-   "rank_change": "▼2",
+   "prev_rank": 6,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 73,
+   "heat_score": 70,
    "news_count": 100,
-   "news_new_1h": 9,
+   "news_new_1h": 8,
    "news_provider": "Google News",
-   "summary": "\"‘1조5천억원대 사기 혐의’ 김광일 MBK 부회장 등 재판행\" — 경기일보 등 100건이 함께 보도됐어요.",
+   "summary": "\"경기도 장애인기회소득 참여자 개인정보 유출…합동대응반·비상창구 가동\" — 경기일보 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "경기일보오늘의운세",
     "경기일보 운세",
@@ -492,7 +586,7 @@
      "from": "news"
     },
     {
-     "label": "시흥시",
+     "label": "경기도",
      "from": "news"
     },
     {
@@ -504,15 +598,29 @@
      "from": "suggest"
     },
     {
-     "label": "경기일보 구독",
+     "label": "경기일보 운세",
      "from": "suggest"
     },
     {
-     "label": "경기일보 운세",
+     "label": "경기일보 구독",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "경기도 장애인기회소득 참여자 개인정보 유출…합동대응반·비상창구 가동",
+     "source": "경기일보",
+     "published_at": "2026-12-31T19:37:10+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4U2RUMWgtZlo5YmpvcGhrYkk1X0MyQmZCLS1Ed3RRSmZ5dVVtS09CRE5HWTV6OE9yUHlyckZhOVFnbkFJdW14UmkzRVdyaFZvZTFoVXVzVmREZVk?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김어준 “10대들 ‘노’ 자만 들어도 웃어…청년·청소년 우경화 심각”",
+     "source": "경기일보",
+     "published_at": "2026-12-31T19:24:09+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MbGpsd1ZtLXJfcjg0MnI4aExfclRhXzJSMkZxd2I3bnFkVTV1WlRZZTA3ZWdQZmZ0b1lhX2wtcGtGY2hWUDk3dEdseW93bTltZ2FELUhHakVBSWM?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "‘1조5천억원대 사기 혐의’ 김광일 MBK 부회장 등 재판행",
      "source": "경기일보",
@@ -533,35 +641,21 @@
      "published_at": "2026-12-31T18:55:32+09:00",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oWVhIRklkdUxTUENQcHdaQ2wyS0FoMGRLcks3RFZFXzJ5NVZnNDBhSDZlbThHRXdRcVlYcE5sN0JRa21vR0FpYk9UbWJtQXRvNklNLTA4U2JudFE?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "경기 광주시, 경기도 특별조정교부금 152억원 확보…현안 사업 29건 추진",
-     "source": "경기일보",
-     "published_at": "2026-12-31T18:43:37+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RRUFVdm5QMWN5T0lDandTUnpHb09RSG9GQWxIWjRJWkxCUTNwM0taNDlUaDVDS3JLUFZWWndiN1NLUzhxYWM3X2dHVzhxMUJkX2JHakliZ21qNE0?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "한국마사회, 지역사회 상생 성과 인정… 지자체장 표창 10건 수상",
-     "source": "경기일보",
-     "published_at": "2026-12-31T18:42:31+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5Nm8xNlFMaEY5ZnVfN196TVRQX3FMNzE1VVZnRzhmLWt0WGZVTERlMkEySzZOcTNXcTZQRjFEdU5VZzlhOVh1SVJzLWtBZklub0JZaFNJcVdIRmc?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-31T17:20:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "보신각",
-   "prev_rank": 5,
-   "rank_change": "▼2",
+   "prev_rank": 7,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 66,
-   "news_count": 100,
-   "news_new_1h": 6,
+   "heat_score": 63,
+   "news_count": 97,
+   "news_new_1h": 4,
    "news_provider": "Google News",
-   "summary": "\"재난안전관리본부장, 보신각 타종행사 현장 점검...\"인파·한파 대비 만전\"\" — 서울Pn 등 100건이 함께 보도됐어요.",
+   "summary": "\"최대 인파 몰리는 보신각 앞 '사고' 막아라…정부, 현장점검\" — MTN 머니투데이방송 등 97건이 함께 보도됐어요.",
    "related_naver": [
     "보신각 제야의 종",
     "보신각 타종행사",
@@ -586,7 +680,7 @@
      "from": "news"
     },
     {
-     "label": "통제",
+     "label": "서울",
      "from": "news"
     },
     {
@@ -594,11 +688,11 @@
      "from": "suggest"
     },
     {
-     "label": "보신각 제야 의 종",
+     "label": "보신각 타종",
      "from": "suggest"
     },
     {
-     "label": "보신각 타종",
+     "label": "보신각 제야 의 종",
      "from": "suggest"
     },
     {
@@ -608,10 +702,24 @@
    ],
    "articles": [
     {
+     "title": "최대 인파 몰리는 보신각 앞 '사고' 막아라…정부, 현장점검",
+     "source": "MTN 머니투데이방송",
+     "published_at": "2026-12-31T19:27:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NRmFCZ1lvbTNQdktMZTN1NVJWN3pfcXdMalE3NWs2emJZVy1NQndielVpMlZ6MkZZSEpiTnJpbVg5dExNMzFpTUMwQ0dITEtCM2g1MjdoTWc5MHU2c2J3?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "재난안전관리본부장, 보신각 타종행사 현장 점검...\"인파·한파 대비 만전\"",
      "source": "서울Pn",
      "published_at": "2026-12-31T19:01:30+09:00",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE43cldMN3F0Tnlhd1JWWGR4Umw3QUtETUQzMGRBZHV4Q0VxVFg5V3d1YWl3aGZwNFdWTWpudVRac25vN1ZyVENQNExmdlhlRGhvdG9DUW01RXNwWG1zLW5PV0xB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"2026 잘가!\" 보신각 인파…새해 첫 종, 누가 울리나",
+     "source": "JTBC",
+     "published_at": "2026-12-31T18:52:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YUnc3S2VqNWE5elZLY0NZcTRtY3N1MWtUdE5Xb1Job2ZCbExDbVdiUEJnTGM3MU5DaElPOWhzdmpBVFIxQ28yeDExWEkzc3VQbVgzYg?oc=5",
      "provider": "google_news"
     },
     {
@@ -622,40 +730,26 @@
      "provider": "google_news"
     },
     {
-     "title": "행안부, 보신각 '제야의 종' 인파 관리 점검…\"방한용품 챙겨달라\"",
-     "source": "머니투데이",
+     "title": "보신각 '제야의 종' 인파 몰린다…행안부, 현장 안전점검",
+     "source": "뉴스1",
      "published_at": "2026-12-31T18:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnckg1NXIxZnVTa09OYXNSdkFRQ2xRRU1KX3dHM0Z6bWJkeWdKQ3FjTllwVmFlMkUwWFFrOUg3Q05lYUtnLVJZUE5pUzd0REVjd2xLNXJabnlCVVRDUDgxVVNrUnktMTViaGfSAW9BVV95cUxQV0l5bmoxTUwwbnc2ZDZCWGlwZnZQMmRtelNHTl9oQUdFakgwYnZOUkVHT3RIR3licFk2TW9qRjNoVW43RXVmSG5QSTB0bkRvNV92M3phZEFDcUVxR1JobTNkSXUxbDVhQUx2cHRseFU?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "오늘 밤 '보신각 타종' 인파 몰린다…행안부, 안전관리 점검",
-     "source": "뉴시스",
-     "published_at": "2026-12-31T18:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0cEcySEdTQ3c1LUdRYTNkMVVwUkllbmUzbVZNeHFBUUczWHVjOWVhQ2hseDB5TmlvV3JUOTlCRWhWZGRwV2Z3WHBsbEJFU0ppU1JwdjhWU2wyaFhibUxJaNIBeEFVX3lxTE1uMm91RjE2cHJQWDZpc1JDTFMxZlYtdl9MRkFPdk1Qa2h3WlVJWkRsc2doWDhxcVpISzlBV09OX1JRSjh1SGRyU2tJeWJhSlVMVnZLX21nVE1kSHd4WkZxVHRrM1hTZjYxYzNZZWwtWnhQdnVudE9SdQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "타종 행사에 인파 몰리는 보신각…정부, 안전대책 점검",
-     "source": "연합뉴스",
-     "published_at": "2026-12-31T18:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uR082b2s1SVBaMFZOWHVrQ2ZKTjRaTVVfRWtRRmhzZHh5LWMtdXFuS2JkcVdUQXk2SEVWeTBIWEttWHJKNUVhVW5DY2RYMHlHeXhRcTJLZHlCQ1XSAWBBVV95cUxQS3Axblplc2RPUXgwdkk5R2ZETlhqTVF5V2tDUGtHbE9oWk8yY2VoOF92WWFGb2U2Um5oT1lydTNRZWxXMVpsR2ZGWHlpbUNsSjF0amhza1BPZk9meVhFN24?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FNXBycVAzVElvTFhkbkRhTGlhUm9ma2JkeXoxWlRDVkhwVHhoaWNZeDI1a05NTDFTU1A3dEhLWVNoMDNKMzVST2VvUjl0eU0?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-31T17:20:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "가요대제전 2026",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 8,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 65,
-   "news_count": 76,
-   "news_new_1h": 2,
+   "heat_score": 62,
+   "news_count": 74,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"‘2026 MBC 가요대제전’ 오늘 밤 8시 50분…민호·카리나·도훈 3MC,…\" — 이뉴스코리아 등 76건이 함께 보도됐어요.",
+   "summary": "\"‘2026 MBC 가요대제전’ 오늘 밤 8시 50분…민호·카리나·도훈 3MC,…\" — 이뉴스코리아 등 74건이 함께 보도됐어요.",
    "related_naver": [
     "가요대제전 2026 장소",
     "가요대제전 2026 순서",
@@ -737,12 +831,12 @@
    "pub_at": "2026-12-31T17:00:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "초과근무",
-   "prev_rank": 6,
-   "rank_change": "▼3",
+   "prev_rank": 9,
+   "rank_change": "▼1",
    "traffic": "2000+",
-   "heat_score": 64,
+   "heat_score": 61,
    "news_count": 16,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -775,19 +869,19 @@
      "from": "news"
     },
     {
+     "label": "초과근무 상한",
+     "from": "suggest"
+    },
+    {
      "label": "초과근무 인정 시간",
      "from": "suggest"
     },
     {
+     "label": "초과근무수당 단가",
+     "from": "suggest"
+    },
+    {
      "label": "초과근무수당 계산기",
-     "from": "suggest"
-    },
-    {
-     "label": "초과근무 총량제",
-     "from": "suggest"
-    },
-    {
-     "label": "초과근무 상한 폐지",
      "from": "suggest"
     }
    ],
@@ -829,100 +923,6 @@
     }
    ],
    "pub_at": "2026-12-31T16:40:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "항공기",
-   "prev_rank": 7,
-   "rank_change": "▼3",
-   "traffic": "200+",
-   "heat_score": 61,
-   "news_count": 100,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"美 항공업계, 브라질산 항공기 10% 관세 철회 요구\" — 토큰포스트 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "항공기예매",
-    "실시간 항공기 위치",
-    "항공기상청",
-    "항공기 보조배터리",
-    "대한항공 기내식",
-    "항공기사",
-    "항공기 지연",
-    "제주항공 기내식"
-   ],
-   "related_topics": [
-    {
-     "label": "이스타항공",
-     "from": "news"
-    },
-    {
-     "label": "파라타항공",
-     "from": "news"
-    },
-    {
-     "label": "윤철민",
-     "from": "news"
-    },
-    {
-     "label": "매출",
-     "from": "news"
-    },
-    {
-     "label": "항공기상청",
-     "from": "suggest"
-    },
-    {
-     "label": "항공기 추적",
-     "from": "suggest"
-    },
-    {
-     "label": "항공기 사고 조사 중간 보고서",
-     "from": "suggest"
-    },
-    {
-     "label": "항공기 사고 중간 보고서",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "美 항공업계, 브라질산 항공기 10% 관세 철회 요구",
-     "source": "토큰포스트",
-     "published_at": "2026-12-31T18:41:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85LWEydUx5S2Nqd05UU2dmTzA5X2pROWRySmt6TVQxTzBCeDRXOGotbTlhNmZiYmdZT3F5VEV3X0VReUFHWUpoVVJ6Z09uMnUzT1pkSHh30gFbQVVfeXFMTzI2U3JUOFNYNUNxWVN5cW9iOWhVcFd0UlZoVUJoeDdaLXhTcnFacXFuZ2tyNGRCNWoxb3RELWZSMVY2SExWM01FVjFkempSb2p1UTZwWE1yVl9Ccw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘항공기 기내화재 초기 대응’...초당대, 남악고 학생 소화체험교육",
-     "source": "전남타임스",
-     "published_at": "2026-12-31T18:22:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SbDhBRWY0WEs0aWhndUhtU1o5bF9nMzk3YlVRS2JXbFcyVF9BYzl1Mk9yRVljQmV3Z0ZLdjR4TjdNZWw2V195TWdIaUdfT1lsb05DcGctT1BCSjJiRl92Mmh2QVJKQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[2027 신무기⑪] KAI, 장거리 저가 타격 무인기 '루카스' 개발…2027년 1월 첫 비행 목표",
-     "source": "시큐리티팩트",
-     "published_at": "2026-12-31T18:22:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCMFgyZXpTYjVkeWtHVEk0XzJiamRvRmgtUDJ5V2ZaRGdFdnlOaHNhWmtrQjJ3ckNrRks0ODBDel8yY1dQNlN4STJBUlNtRVd0by1raWFBMXZPTDh2cm1JbA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "승객 하차 뒤 기내에 오르는 객실 청소팀",
-     "source": "비건뉴스",
-     "published_at": "2026-12-31T18:04:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41RXFWbGpVem5jMEhSWUlXNWs1V2ZGOTJsbHRxa0FkWG00OEFJY2c3RUpkVGdQUnEzclVEWkZNcW1US3lycUpSZ2dnU0xFalB1dkZKYmJCYXdkUzUteGJzQjR3YmxkUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[사이언스게시판] 한국항공우주학회, 제40대 회장에 이관중 서울대 교수 外",
-     "source": "DongA Science",
-     "published_at": "2026-12-31T17:25:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MVGVWQVpEcGpXMkF2Y0dEenYyZVc2MmdQVmRJSlFxbmpLblpfTjA1MTdYT1J5VVZWaXhzd1ZEWUJjRHdXbTJVX0ZZNW9HVEhfMmFqTw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-31T16:20:00+09:00"
   }
  ],
  "daily": [
@@ -953,20 +953,12 @@
    "total_heat": 743.0,
    "news_count": 100,
    "traffic": "200+",
-   "summary": "\"美 항공업계, 브라질산 항공기 10% 관세 철회 요구\" — 토큰포스트 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "항공기예매",
-    "실시간 항공기 위치",
-    "항공기상청"
-   ],
-   "related_topics": [
-    "이스타항공",
-    "파라타항공",
-    "윤철민"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2026-12-31T17:25:22+09:00",
    "last_seen": "2026-12-31T19:25:24+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
    "rank": 3,
@@ -1004,6 +996,31 @@
   },
   {
    "rank": 5,
+   "keyword": "초과근무",
+   "heat_score": 68,
+   "peak_heat": 78,
+   "appearances": 9,
+   "best_rank": 1,
+   "total_heat": 629.0,
+   "news_count": 16,
+   "traffic": "2000+",
+   "summary": "\"나트랑 교사, 노동 신문 보도 후 초과 근무 수당 전액 수령\" — Laodong.vn 등 16건이 함께 보도됐어요.",
+   "related_naver": [
+    "초과근무수당",
+    "공무원 초과근무수당",
+    "교사 초과근무수당"
+   ],
+   "related_topics": [
+    "공무원",
+    "해임",
+    "법원"
+   ],
+   "first_seen": "2026-12-31T17:55:23+09:00",
+   "last_seen": "2026-12-31T19:40:24+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 6,
    "keyword": "캐디",
    "heat_score": 65,
    "peak_heat": 82,
@@ -1020,7 +1037,7 @@
    "in_realtime": false
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "한경",
    "heat_score": 62,
    "peak_heat": 92,
@@ -1035,31 +1052,6 @@
    "first_seen": "2026-12-31T10:54:35+09:00",
    "last_seen": "2026-12-31T12:10:34+09:00",
    "in_realtime": false
-  },
-  {
-   "rank": 7,
-   "keyword": "초과근무",
-   "heat_score": 61,
-   "peak_heat": 78,
-   "appearances": 8,
-   "best_rank": 1,
-   "total_heat": 568.0,
-   "news_count": 16,
-   "traffic": "2000+",
-   "summary": "\"나트랑 교사, 노동 신문 보도 후 초과 근무 수당 전액 수령\" — Laodong.vn 등 16건이 함께 보도됐어요.",
-   "related_naver": [
-    "초과근무수당",
-    "공무원 초과근무수당",
-    "교사 초과근무수당"
-   ],
-   "related_topics": [
-    "공무원",
-    "해임",
-    "법원"
-   ],
-   "first_seen": "2026-12-31T17:55:23+09:00",
-   "last_seen": "2026-12-31T19:25:24+09:00",
-   "in_realtime": true
   },
   {
    "rank": 8,
