@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-31",
- "updated_at": "2026-12-31T19:10:19+09:00",
- "updated_at_unix": 1798711819,
+ "updated_at": "2026-12-31T19:25:24+09:00",
+ "updated_at_unix": 1798712724,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,29 +22,119 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 10,
-   "total": 640,
+   "ok": 9,
+   "total": 633,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": null
+   "ok": 1,
+   "total": 10,
+   "http": 200
   },
   "news_provider_last": "google_news",
-  "news_provider": "Google News",
-  "fetched_at": "2026-12-31T19:10:19+09:00"
+  "news_provider": "Bing News · Google News",
+  "fetched_at": "2026-12-31T19:25:24+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "홍수",
+   "keyword": "김흥국",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "500+",
-   "heat_score": 86,
+   "traffic": "1000+",
+   "heat_score": 82,
+   "news_count": 10,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"유나 '소녀의 화려한 변신'[엑's HD포토]\" — 엑스포츠뉴스 등 10건이 함께 보도됐어요.",
+   "related_naver": [
+    "김흥국근황",
+    "김흥국 호랑나비",
+    "김흥국 나무위키",
+    "김흥국 해병대"
+   ],
+   "related_topics": [
+    {
+     "label": "얼굴",
+     "from": "news"
+    },
+    {
+     "label": "근황",
+     "from": "news"
+    },
+    {
+     "label": "몰라보게",
+     "from": "news"
+    },
+    {
+     "label": "안타까워",
+     "from": "news"
+    },
+    {
+     "label": "김흥국 근황",
+     "from": "suggest"
+    },
+    {
+     "label": "김흥국나이",
+     "from": "suggest"
+    },
+    {
+     "label": "김흥국 별세 이유",
+     "from": "suggest"
+    },
+    {
+     "label": "김흥국 호랑나비",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "유나 '소녀의 화려한 변신'[엑's HD포토]",
+     "source": "엑스포츠뉴스",
+     "published_at": "2026-12-31T06:12:00+09:00",
+     "url": "https://www.xportsnews.com/article/2234145",
+     "provider": "bing_news"
+    },
+    {
+     "title": "윤유선 ‘소녀감성, 손하트’ [MK포토]",
+     "source": "매일경제",
+     "published_at": "2026-12-31T05:24:00+09:00",
+     "url": "https://www.mk.co.kr/news/entertain/12247326",
+     "provider": "bing_news"
+    },
+    {
+     "title": "김흥국이라고? 몰라보게 퉁퉁 부은 얼굴…수염까지 하얗게 세더니 \"가수들이 지켜 주지 못해 미안해\"",
+     "source": "tenasia.co.kr",
+     "published_at": "2026-12-31T04:30:00+09:00",
+     "url": "https://www.tenasia.co.kr/article/2026123133354",
+     "provider": "bing_news"
+    },
+    {
+     "title": "'정치 활동 중단' 김흥국, 몰라보게 달라진 근황…남궁옥분 \"지켜주지 못해 미안\"",
+     "source": "마이데일리 on MSN",
+     "published_at": "2026-12-31T04:15:24+09:00",
+     "url": "https://www.msn.com/ko-kr/news/news/%EC%A0%95%EC%B9%98-%ED%99%9C%EB%8F%99-%EC%A4%91%EB%8B%A8-%EA%B9%80%ED%9D%A5%EA%B5%AD-%EB%AA%B0%EB%9D%BC%EB%B3%B4%EA%B2%8C-%EB%8B%AC%EB%9D%BC%EC%A7%84-%EA%B7%BC%ED%99%A9-%EB%82%A8%EA%B6%81%EC%98%A5%EB%B6%84-%EC%A7%80%EC%BC%9C%EC%A3%BC%EC%A7%80-%EB%AA%BB%ED%95%B4-%EB%AF%B8%EC%95%88/ar-AA2kE32l",
+     "provider": "bing_news"
+    },
+    {
+     "title": "김흥국, 퉁퉁 부은 얼굴에 부쩍 나이 든 근황.. 자리 잃고 안타까워",
+     "source": "스포츠조선 on MSN",
+     "published_at": "2026-12-31T03:28:17+09:00",
+     "url": "https://www.msn.com/ko-kr/entertainment/%EC%9D%BC%EB%B0%98/%EA%B9%80%ED%9D%A5%EA%B5%AD-%ED%89%81%ED%89%81-%EB%B6%80%EC%9D%80-%EC%96%BC%EA%B5%B4%EC%97%90-%EB%B6%80%EC%A9%8D-%EB%82%98%EC%9D%B4-%EB%93%A0-%EA%B7%BC%ED%99%A9-%EC%9E%90%EB%A6%AC-%EC%9E%83%EA%B3%A0-%EC%95%88%ED%83%80%EA%B9%8C%EC%9B%8C/ar-AA2kE2zj",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-31T18:20:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "홍수",
+   "prev_rank": 1,
+   "rank_change": "▼1",
+   "traffic": "1000+",
+   "heat_score": 93,
    "news_count": 92,
-   "news_new_1h": 5,
+   "news_new_1h": 3,
    "news_provider": "Google News",
    "summary": "\"네팔 홍수로 실종된 한국인 9명 중 2명 사망 확인, 사고 발생 4개월 만\" — 비즈니스포스트 등 92건이 함께 보도됐어요.",
    "related_naver": [
@@ -131,14 +221,63 @@
    "pub_at": "2026-12-31T18:00:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
+   "keyword": "international adoption",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 53,
+   "news_count": 1,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"Insurers Still Short on Dividend Capacity D…\" — Seoul Economic Daily 보도로 순위에 올랐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "international adoption agencies",
+     "from": "suggest"
+    },
+    {
+     "label": "international adoption cost",
+     "from": "suggest"
+    },
+    {
+     "label": "international adoption canada",
+     "from": "suggest"
+    },
+    {
+     "label": "international adoption day",
+     "from": "suggest"
+    },
+    {
+     "label": "international adoption australia",
+     "from": "suggest"
+    },
+    {
+     "label": "international adoption photolisting",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "Insurers Still Short on Dividend Capacity Despite 39 Trillion Won Cut",
+     "source": "Seoul Economic Daily",
+     "published_at": "2026-12-28T16:44:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMlA3LUFDUUxLNkhpNUhBWHJyem1Kd29qaVdRdGxOWGZ4bjJhUWdvVXo4ZnFnMjhIMVQ1enZkOFBEYWNudGJxLVQ1OGtOY2pDZDZHVGg5b0RPRnRsUjFwc19xQnBCMjB0LUNSWThrLU90TVNsWmJGNTJUUDBLTlNRR0YyWXNYTVdtX095aWdlS2stX0tCZVA4anNR?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-31T17:40:00+09:00"
+  },
+  {
+   "rank": 4,
    "keyword": "승리",
    "prev_rank": 2,
-   "rank_change": "-",
+   "rank_change": "▼2",
    "traffic": "1000+",
    "heat_score": 87,
    "news_count": 99,
-   "news_new_1h": 4,
+   "news_new_1h": 6,
    "news_provider": "Google News",
    "summary": "\"[mhn포토] 김세빈, 2026 마지막은 승리다\" — mhnse.com 등 99건이 함께 보도됐어요.",
    "related_naver": [
@@ -177,11 +316,11 @@
      "from": "suggest"
     },
     {
-     "label": "승리 근황",
+     "label": "승리 이문호",
      "from": "suggest"
     },
     {
-     "label": "승리 이문호",
+     "label": "승리 근황",
      "from": "suggest"
     }
    ],
@@ -208,27 +347,27 @@
      "provider": "google_news"
     },
     {
-     "title": "[포토] '2026년 마지막 경기는 승리로 장식해야지!' 강소휘와 박정아",
-     "source": "머니투데이",
-     "published_at": "2026-12-31T18:38:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tN1hyelJNWGdqMXlaUmVvUXJzVE11dEJwbGljOUwzSU4zd3hmTXlPTmhDQUlIRS1BX3Z5SUhkYllzbDdBTW1XVnVWN3NEdFhIWG1qMXZ0dHZ6Uzl4eEsxa21aZm5zaENmV2fSAW9BVV95cUxPOEFYcV8xcWRpdHJJNG5Vem5VeHVmbkhVUHJGbmo0UlE0NzAwSkFjWXIydjNtRmZ4OHNzSjhBd1hfSVMwQkxOREVoMFlLN2d1enNMNngtdXp4WU5Dc05PZ2MwOGg5MVM3Znk5eGVwdmM?oc=5",
+     "title": "[포토] '오늘도 승리하는거야!' 강소휘",
+     "source": "스타뉴스",
+     "published_at": "2026-12-31T18:42:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtQm03VHN5SjVpMGtycXNUSE4tMjdRN2l4M1QzdTR1YTJBamZtSUdnS2ZsNTNxaU9uLVhhUW1yZlNOM3l6OXJ0Y1BZcHdiOWgyZzRjOFZTVUxDTFNWaFo2ejFZUDZsTmRlZjhsVGtVdURZMGRZbnc?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "'약한 사람들' 버닝썬 승리, 6억 초호화 파티 재조명…\"일주일에 두세 번 유흥업소\"",
-     "source": "내외일보",
-     "published_at": "2026-12-31T17:34:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UZHJsakd1clEzcFJveGlualNQRGlzUGl1RXFXZXVZZ2tqMzV3dEl6aXk3S3F6QXN6a3hQMlBLSzZWcmRZekFoVWlGOEZYSkc3X1dVbDBqQlZmUUZpMVdLQ29jOXpnR0Z6MzZ1eGh5NA?oc=5",
+     "title": "[포토] '2026년 마지막 경기는 승리로 장식해야지!' 강소휘와 박정아",
+     "source": "스타뉴스",
+     "published_at": "2026-12-31T18:38:19+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTV2hpMzdGZkdVeDQxVWlrbjRTaV9rUndiZkxlbFhIZFI1VnJqV0hqQWU0djRZeGFjSzFvSnBVMTF2cHJ5aDF1ZFk5QUgtQThLMGxtTE5ob2Zyc1djbUtIZk9jYlFsX0VQTzAzNjlkc05rYnBZSkE?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-31T17:30:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 5,
    "keyword": "배스킨라빈스",
    "prev_rank": 3,
-   "rank_change": "-",
+   "rank_change": "▼2",
    "traffic": "500+",
    "heat_score": 76,
    "news_count": 49,
@@ -319,16 +458,16 @@
    "pub_at": "2026-12-31T17:20:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 6,
    "keyword": "경기일보",
    "prev_rank": 4,
-   "rank_change": "-",
+   "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 74,
+   "heat_score": 73,
    "news_count": 100,
-   "news_new_1h": 7,
+   "news_new_1h": 9,
    "news_provider": "Google News",
-   "summary": "\"80대 운전자 몰던 승용차, 대전 유성구 식당 돌진해 6명 다쳐\" — 경기일보 등 100건이 함께 보도됐어요.",
+   "summary": "\"‘1조5천억원대 사기 혐의’ 김광일 MBK 부회장 등 재판행\" — 경기일보 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "경기일보오늘의운세",
     "경기일보 운세",
@@ -375,6 +514,20 @@
    ],
    "articles": [
     {
+     "title": "‘1조5천억원대 사기 혐의’ 김광일 MBK 부회장 등 재판행",
+     "source": "경기일보",
+     "published_at": "2026-12-31T19:15:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56ZjJJQWZtNzRycG9ZU1h3enR5djZZcEZQUGQ3MmUxbWJRdTRhWE1zLVJtb3VibWRwcTM5YWZKME52OGpBOEh5UTl5cFZMVjJjb1lIdFZCVXJTazQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "추미애 “한파·대설 피해 없도록”…연말연시 안전관리 특별지시",
+     "source": "경기일보",
+     "published_at": "2026-12-31T19:14:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TYjZvNU5Cb3dSTjJMRHpPbmljWk5PQWVHMDFXME04dXd4ZHV1aUJfek9odWR6XzBRRGY2bzdyeHVxbkl3MmpmTklsa3BSUW9hNFlIdkNEcGhMTFU?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "80대 운전자 몰던 승용차, 대전 유성구 식당 돌진해 6명 다쳐",
      "source": "경기일보",
      "published_at": "2026-12-31T18:55:32+09:00",
@@ -394,31 +547,17 @@
      "published_at": "2026-12-31T18:42:31+09:00",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5Nm8xNlFMaEY5ZnVfN196TVRQX3FMNzE1VVZnRzhmLWt0WGZVTERlMkEySzZOcTNXcTZQRjFEdU5VZzlhOVh1SVJzLWtBZklub0JZaFNJcVdIRmc?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "경기 광주시, 1천413억원 투입 ‘태전·고산~직동 우회도로’ 용역 착수",
-     "source": "경기일보",
-     "published_at": "2026-12-31T18:41:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PdHBGa2FIU0YxM09QeVFLbWpwcXBFZDBnVy14d0Q4eFN0N04yNVZmdUc3QmNrVVBfT2lBTkVLTUlkbnpsajYwVG1qY1FvaVpwS2YyOUo1eWlqa1E?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "김진희 남양주시의회 의장 “정미년, 화합과 배려로 인구 100만 자족도시 도약 이끌 것”",
-     "source": "경기일보",
-     "published_at": "2026-12-31T18:39:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBMW5qRE5iUVpfMDdYNUlTV0k1MFJXakczNXBaZzlfa2xDbHlPN2FkZkI4ajJUUEQ0Z240N2pZSlJ5VXBadS1FZnZDSGpzeVEwbEU5cjlXbHhMblU?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-31T17:20:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 7,
    "keyword": "보신각",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 5,
+   "rank_change": "▼2",
    "traffic": "100+",
-   "heat_score": 68,
+   "heat_score": 66,
    "news_count": 100,
    "news_new_1h": 6,
    "news_provider": "Google News",
@@ -483,17 +622,17 @@
      "provider": "google_news"
     },
     {
-     "title": "오늘 밤 '보신각 타종' 인파 몰린다…행안부, 안전관리 점검",
-     "source": "뉴시스",
-     "published_at": "2026-12-31T18:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0cEcySEdTQ3c1LUdRYTNkMVVwUkllbmUzbVZNeHFBUUczWHVjOWVhQ2hseDB5TmlvV3JUOTlCRWhWZGRwV2Z3WHBsbEJFU0ppU1JwdjhWU2wyaFhibUxJaNIBeEFVX3lxTE1uMm91RjE2cHJQWDZpc1JDTFMxZlYtdl9MRkFPdk1Qa2h3WlVJWkRsc2doWDhxcVpISzlBV09OX1JRSjh1SGRyU2tJeWJhSlVMVnZLX21nVE1kSHd4WkZxVHRrM1hTZjYxYzNZZWwtWnhQdnVudE9SdQ?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "행안부, 보신각 '제야의 종' 인파 관리 점검…\"방한용품 챙겨달라\"",
      "source": "머니투데이",
      "published_at": "2026-12-31T18:30:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnckg1NXIxZnVTa09OYXNSdkFRQ2xRRU1KX3dHM0Z6bWJkeWdKQ3FjTllwVmFlMkUwWFFrOUg3Q05lYUtnLVJZUE5pUzd0REVjd2xLNXJabnlCVVRDUDgxVVNrUnktMTViaGfSAW9BVV95cUxQV0l5bmoxTUwwbnc2ZDZCWGlwZnZQMmRtelNHTl9oQUdFakgwYnZOUkVHT3RIR3licFk2TW9qRjNoVW43RXVmSG5QSTB0bkRvNV92M3phZEFDcUVxR1JobTNkSXUxbDVhQUx2cHRseFU?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "오늘 밤 '보신각 타종' 인파 몰린다…행안부, 안전관리 점검",
+     "source": "뉴시스",
+     "published_at": "2026-12-31T18:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0cEcySEdTQ3c1LUdRYTNkMVVwUkllbmUzbVZNeHFBUUczWHVjOWVhQ2hseDB5TmlvV3JUOTlCRWhWZGRwV2Z3WHBsbEJFU0ppU1JwdjhWU2wyaFhibUxJaNIBeEFVX3lxTE1uMm91RjE2cHJQWDZpc1JDTFMxZlYtdl9MRkFPdk1Qa2h3WlVJWkRsc2doWDhxcVpISzlBV09OX1JRSjh1SGRyU2tJeWJhSlVMVnZLX21nVE1kSHd4WkZxVHRrM1hTZjYxYzNZZWwtWnhQdnVudE9SdQ?oc=5",
      "provider": "google_news"
     },
     {
@@ -507,12 +646,103 @@
    "pub_at": "2026-12-31T17:20:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 8,
+   "keyword": "가요대제전 2026",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 65,
+   "news_count": 76,
+   "news_new_1h": 2,
+   "news_provider": "Google News",
+   "summary": "\"‘2026 MBC 가요대제전’ 오늘 밤 8시 50분…민호·카리나·도훈 3MC,…\" — 이뉴스코리아 등 76건이 함께 보도됐어요.",
+   "related_naver": [
+    "가요대제전 2026 장소",
+    "가요대제전 2026 순서",
+    "가요대제전 2026 라인업 순서",
+    "가요대제전 2026 투바투",
+    "가요대제전 2026 티켓팅"
+   ],
+   "related_topics": [
+    {
+     "label": "MBC",
+     "from": "news"
+    },
+    {
+     "label": "투어스",
+     "from": "news"
+    },
+    {
+     "label": "지훈",
+     "from": "news"
+    },
+    {
+     "label": "불참",
+     "from": "news"
+    },
+    {
+     "label": "가요대제전 2026 라인업",
+     "from": "suggest"
+    },
+    {
+     "label": "가요대제전 2026 티켓팅",
+     "from": "suggest"
+    },
+    {
+     "label": "가요대제전 2026 응모",
+     "from": "suggest"
+    },
+    {
+     "label": "가요대제전 2026 시간",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "‘2026 MBC 가요대제전’ 오늘 밤 8시 50분…민호·카리나·도훈 3MC, 38팀·컬래버 11개",
+     "source": "이뉴스코리아",
+     "published_at": "2026-12-31T19:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QbnpFSDlBSW01aUNZeEs3akpickk0THJkTTd5RFV3UHBGOWlpQkNJSmNmWHA5U29vSXZxTGJ6WTFidVNVUEtLUnVUUXRHMkk?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "투어스 지훈, 2026 MBC 가요대제전 오늘 개최→불참",
+     "source": "톱스타뉴스",
+     "published_at": "2026-12-31T18:36:10+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE51bXdtYnlYX1YyOWgwTWphWVpFVEFuMDNSLU5GSzh1OGNPWE1hUzNWXzRaVHRZWjFwN1NpSzhnMXUwTXh1RW1WVko4bEg2eVJhMGR6YWhlRHZtTmtxZVRkeEhBTF9HQkVDbFBpVDgxQlFSQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "투어스 지훈, A형 독감에 ‘2026 가요대제전’ 생방송도 불참..“안정 필요” [공식]",
+     "source": "조선일보",
+     "published_at": "2026-12-31T18:24:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcmdiWHVJMlotYlZDVURKSUNkanBlV2VEdXpiRVYzbUdCU1Rncms0MEFmM0dsM19pV1IwUWY1RV93aGdjVjVIYjY5U3hHd3lwaVpPRHlqVkhzSjhwU3ZUeG4wMkFDVlFTVER2QlE5bTRfQWRZYVR3N3JxemlDZWJJbVoxXzhIY0RKTlNta1hFOA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "투어스 지훈, A형 독감에 ‘2026 가요대제전’ 생방송도 불참..“안정 필요” [공식]",
+     "source": "Chosunbiz",
+     "published_at": "2026-12-31T18:24:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOGRhU3pnTjJES3pXaXNwUHJpWjM1a1A1cGxubm0wODJfSUlYVW0tdTZCbnlfR0dFUEtOMWlNSGozQkRHQWRnYktXWW1TbVl1VGc4UVZDNWRHS2x6ZzI4clRkOEJKTlBqWUQtZDgzTXM3OF9CS0tHNmV4VmdONlN3RlN6UVVualRzWjlrWE5PcmtGM1nSAacBQVVfeXFMTTd1V0tSa3V0TEgxcDNXeFFfTGpUY25LYmlJNEZGQnFibUtDQ0lneGJxLW1VSllRcTlodE91dEMxNlJDaGtOZnZtbkpnU2lOZm91RWhPU3R2OXpIenJUMVJZMHp1aDVTelhQUzdjcjltbVhKMy1MdnFCaTBjY1Y0LXlPN3MzeEFTaVRJSHlIX2lucDl0cUZtcm8xV2U5QkNWQk1PVmZIenc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘MBC 가요대제전' 화려한 라인업, 아이쇼스피드 스페셜 무대",
+     "source": "비즈엔터",
+     "published_at": "2026-12-31T18:10:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDVUdGMjVhQ1FBZkJSM2FEZVVZMkF2N0NveHhUbGNOdmxZQUk0N3A2c29TbGhOMlk0djdXajFTX3A1RUhIM0xBY3c3QVF5clc2TFNTM2hB?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-31T17:00:00+09:00"
+  },
+  {
+   "rank": 9,
    "keyword": "초과근무",
-   "prev_rank": 5,
-   "rank_change": "▼1",
+   "prev_rank": 6,
+   "rank_change": "▼3",
    "traffic": "2000+",
-   "heat_score": 66,
+   "heat_score": 64,
    "news_count": 16,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -601,14 +831,14 @@
    "pub_at": "2026-12-31T16:40:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 10,
    "keyword": "항공기",
-   "prev_rank": 6,
-   "rank_change": "▼1",
+   "prev_rank": 7,
+   "rank_change": "▼3",
    "traffic": "200+",
-   "heat_score": 65,
+   "heat_score": 61,
    "news_count": 100,
-   "news_new_1h": 3,
+   "news_new_1h": 1,
    "news_provider": "Google News",
    "summary": "\"美 항공업계, 브라질산 항공기 10% 관세 철회 요구\" — 토큰포스트 등 100건이 함께 보도됐어요.",
    "related_naver": [
@@ -631,11 +861,11 @@
      "from": "news"
     },
     {
-     "label": "매출",
+     "label": "윤철민",
      "from": "news"
     },
     {
-     "label": "윤철민",
+     "label": "매출",
      "from": "news"
     },
     {
@@ -693,279 +923,6 @@
     }
    ],
    "pub_at": "2026-12-31T16:20:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "골든스테이트 워리어스 대 휴스턴 로키츠",
-   "prev_rank": 7,
-   "rank_change": "▼1",
-   "traffic": "1000+",
-   "heat_score": 51,
-   "news_count": 5,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"어수선했던 골든스테이트, 해결사 나선 브랜딘 포지엠스키,\" — 바스켓코리아 등 5건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "포지엠스키",
-     "from": "news"
-    },
-    {
-     "label": "데이비스",
-     "from": "news"
-    },
-    {
-     "label": "결장",
-     "from": "news"
-    },
-    {
-     "label": "골든스테이트 워리어스 대 휴스턴 로키츠 통계",
-     "from": "suggest"
-    },
-    {
-     "label": "골든스테이트 워리어스 대 휴스턴 로키츠 방송 채널",
-     "from": "suggest"
-    },
-    {
-     "label": "골든스테이트 워리어스 대 휴스턴 로키츠 순위",
-     "from": "suggest"
-    },
-    {
-     "label": "골든스테이트 워리어스 대 휴스턴 로키츠 경기 선수 통계",
-     "from": "suggest"
-    },
-    {
-     "label": "골든스테이트 워리어스 대 휴스턴 로키츠 경기",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "어수선했던 골든스테이트, 해결사 나선 브랜딘 포지엠스키,",
-     "source": "바스켓코리아",
-     "published_at": "2026-12-31T15:42:43+09:00",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01WllqWGJnY0Z5YW12aFRDNElSb3o5Rk93aFZETVFhM2VBdUdUcWs1NThVSG5wY09FMEpYTnZCT3RkZjBHM085cWp6T19lRnoybTlIcHcxM1VxcmRFU0hZblhySEZhLU9BampObVZ4blM2R2xidkpZ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "골든스테이트, 휴스턴에 106-105 승리…포지엠스키 26점",
-     "source": "재경일보",
-     "published_at": "2026-12-31T14:36:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFByR3A3U1hHUFF4aHdZM0Izc2pmRWd3NHFJYUdwQjRtemVpOEhOQmpkTExyS2tYeVFNR1VCVUgwSWtFUW90TmVOTGxtaw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "앤서니 데이비스 골든스테이트 경기장 방문",
-     "source": "재경일보",
-     "published_at": "2026-12-31T14:25:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yVkplbE1vMlVSVURtMnBScy16RlhWTlZyY05uMGRFOW5zY1czMU9NMUJFR0tFQlJKb2tYa1dCWTR1X0JXNDJjMDBpaw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "휴스턴, 골든스테이트 원정 백투백…Anthony Davis 결장·Fred VanVleet·Steven Adams도 결장 가능성",
-     "source": "懂球帝",
-     "published_at": "2026-12-30T23:20:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DR0thb3IxaHVWMXQ1dWotZXpwNlVoTkd1SDRfVmR2YktKYVdxOUIyZEI5WDIwcWJFbUNxbGM2eGhnNlJtMWhjd2FqbmhpVGc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "NBA 골든스테이트, 그린·무디 주고 데이비스 영입…대형 트레이드 성사",
-     "source": "뉴시스",
-     "published_at": "2026-12-30T12:24:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHRlZRV2xCNHNEam54MXhndjhFb3V1bFVOZlBWcFY1RU8wVi16MjJVVEl4a1EwRWVpY09zOERzRHZ6ZUMzNTVXWlEyLWxHamdPb3ptdV9TNGh0eVNJb2thRdIBeEFVX3lxTFBNUnhpVkRsdFpEZ2JldDlTNVNaUWpqN3ozSkNTQWlUSENpN21RR3lSOFk2YlFlaHdvZ2hXb0ZWUFBnOXRBdWgwbGQtR091RzlyWmZoNjFrWkpBZEVrWm05QkZxeEtKSUhYM3YwYjlIanN2dDNyUktGaQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-31T16:10:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "홍백가합전",
-   "prev_rank": 8,
-   "rank_change": "▼1",
-   "traffic": "200+",
-   "heat_score": 47,
-   "news_count": 14,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"“솔직히 질린다”…’4연패 논란’ 유명 밴드, 연말 가요제 세 번 나온다 [M…\" — MHN스포츠 등 14건이 함께 보도됐어요.",
-   "related_naver": [
-    "홍백가합전 보는법",
-    "2026 홍백가합전",
-    "홍백가합전 2026",
-    "nhk홍백가합전",
-    "일본 홍백가합전",
-    "홍백가합전 라인업",
-    "홍백가합전 시간",
-    "홍백가합전 2026 출연진"
-   ],
-   "related_topics": [
-    {
-     "label": "0명",
-     "from": "news"
-    },
-    {
-     "label": "NHK",
-     "from": "news"
-    },
-    {
-     "label": "쇠락",
-     "from": "news"
-    },
-    {
-     "label": "정통",
-     "from": "news"
-    },
-    {
-     "label": "홍백가합전 보는 법",
-     "from": "suggest"
-    },
-    {
-     "label": "홍백가합전 2026",
-     "from": "suggest"
-    },
-    {
-     "label": "홍백가합전 라인업",
-     "from": "suggest"
-    },
-    {
-     "label": "홍백가합전 시간",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "“솔직히 질린다”…’4연패 논란’ 유명 밴드, 연말 가요제 세 번 나온다 [MHN:글로벌]",
-     "source": "MHN스포츠",
-     "published_at": "2026-12-31T14:11:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBsbFFkbk9mbHp2S1JyM3lyMS1yR09HMjRESWtYS2JET3lBVDNvVzJvVnlWcWk2cHB4eXUyQnByTDhkeDNZMHpUNXVyU1gxZThRU0Q3dEZSOWh5d0lZaWlYdTVRRQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Mrs. GREEN APPLE–GOOD DAY (제77회 NHK 홍백가합전 가창곡)【LIVE from “ZENJIN MITO TO IM/MUTABLE",
-     "source": "Mrs. GREEN APPLE OFFICIAL SITE",
-     "published_at": "2026-12-31T12:52:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSYktaQWJEempUYmlnT09ZQ0pOMEVBQUtoV0RhQ1lWSW52RjdGOVgwLUNucTZfdFpUcTFpb2pVcGlGMTJidlFWc1B2Y2hwekZPT3czTU9CQUpBU2l4REh6Rw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'37년 전 옛 연인' 마주칠까 봐?…유명 女가수, 가요 프로그램 출연 막판 거절 이유 [MHN:글로벌]",
-     "source": "MHN스포츠",
-     "published_at": "2026-12-31T12:51:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UQzc0Y3BYOHUtcUxZc1VNaVI1SUtQMUtVdDhWRzhTSjdmaktQTUtZSldOMHBVQW9BQ0RrcTJ4NEZoT2lReGRxUWpqYzIwb0pGNTVhUVNibWxCS1hlU1daRnhWTQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "원로 가수와 아이돌, 애니송 가수가 한 무대에서 대결한다…일본 대중음악의 역사 '홍백가합전'",
-     "source": "자투리경제",
-     "published_at": "2026-12-30T18:06:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Gb2hZR3B1UTA4UEk3dlNma0lacS1aUGd6VzI3X1prNTNUbGU4amxlcXNQTFJEN1ZvWml1dzJSa2RTRnNyZUViVGlIa1pHTnN2U25GaFpzd201SFEycnNtNUtDZ1pHdw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "\"그럼 아일릿을 못 만나잖아\"…아빠 홍백가합전 탈락에 운 日 유명가수 딸 [MD재팬]",
-     "source": "마이데일리",
-     "published_at": "2026-12-30T16:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oWWUzZmRPODdla3FmV3VaVmViNTJLamxia1B5NUJRTnNmYmh3M3VxQzZIU1BqS1FtNG1FbTQ3TmhTVmdiN25DeXV2TFVjTVN1TEJPQWxNaVZ6MFJGYUdNMQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-31T16:00:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "장례",
-   "prev_rank": 9,
-   "rank_change": "▼1",
-   "traffic": "10000+",
-   "heat_score": 70,
-   "news_count": 65,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"장례 문화 변화…1일장·무빈소 확산한 이유\" — 재경일보 등 65건이 함께 보도됐어요.",
-   "related_naver": [
-    "장례식장 예절",
-    "장례식 절차",
-    "장례 위로말",
-    "장례식장 복장",
-    "장례식장",
-    "무빈소 장례",
-    "장례 답례품",
-    "장례식"
-   ],
-   "related_topics": [
-    {
-     "label": "LG전자",
-     "from": "news"
-    },
-    {
-     "label": "올해",
-     "from": "news"
-    },
-    {
-     "label": "장례식",
-     "from": "news"
-    },
-    {
-     "label": "4544시간",
-     "from": "news"
-    },
-    {
-     "label": "장례식장 예절",
-     "from": "suggest"
-    },
-    {
-     "label": "장례식 예절",
-     "from": "suggest"
-    },
-    {
-     "label": "장례식장",
-     "from": "suggest"
-    },
-    {
-     "label": "장례식 복장",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "장례 문화 변화…1일장·무빈소 확산한 이유",
-     "source": "재경일보",
-     "published_at": "2026-12-31T17:05:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4ta1Bib0E5V0pjRzR1Z0ZzYi0teUlwOWlsTGMyRmc1RmE0dUsyUWNUbkMwc0VtcVdzYjZ1eENzbWFZRGxKWHdKLVJoOA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "송일국 故 최불암 특별감사패 대리 수상…장례 운구 이어 추모",
-     "source": "재경일보",
-     "published_at": "2026-12-31T17:00:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5pUjdSeFNodnVEMS1sT3d1elQtTUs5S3B3dWVYaFVjdVpsSXVwVnFpdHV3UDZZTDdjblVKUU4wUy11RkpyWUE2QjVKNA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "속초의료원 장례식장, 금강새마을금고와 협약… 회원·가족 장례 지원",
-     "source": "이코노미스트",
-     "published_at": "2026-12-31T15:45:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aRFdIbmpNbzZ3eXpYMTMtMVJmNzU0S1V3bTJLY2YycVhkb1JxbUFxU1BYSUJVSnFxVkJFN0VKYlZiYUNSeVFRd2xXYnh4V01BQlV6YUtBOTU1b3BtZGF0U1R3?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "장례식 관 직접 만드는 ‘코핀 클럽’",
-     "source": "위클리코리아",
-     "published_at": "2026-12-31T15:32:37+09:00",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZFFUcnpJSjgtSGZMWUhxSERSNVdzQmx0ZXJ3LVVnMkQzUjJWSWtMNDhLcmZPOGg3b3dwemo0UFpUNUw4SFlOYjZoQlJCNWx5LWsxLXRsTUtXNTl6cFA3VG9aNjRwbk8xS1BjNU02Wm5HNWNVbUdWSm95c1c1M2hJMXMyZVZvNjJURjlLOXRURk5oT25sMmpBb3dJVXRlUUZubW1xaW51X1ktdDZrTzRLdXB2N0t3SGh3aUZQbHRzbHBZU1NwSkZhMk1odi1YemhSYlVrLXBWOF9waVdTaFVBWkE3Z2xmbmcwTVNDN3dn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[현장1열] 결혼식 대신 세 번의 장례식… 제주항공 참사 2년",
-     "source": "뉴스타파",
-     "published_at": "2026-12-31T14:20:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5seldOUmdDTllBYV90Tl9DMWRuV3JwZGV0RzJkZUV3VVNocGt4UmtpSjFoUTM5azg5elNBQVZuMmRBWmZpdjZBR2pR?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-31T15:50:00+09:00"
   }
  ],
  "daily": [
@@ -979,23 +936,40 @@
    "total_heat": 925.0,
    "news_count": 65,
    "traffic": "10000+",
-   "summary": "\"장례 문화 변화…1일장·무빈소 확산한 이유\" — 재경일보 등 65건이 함께 보도됐어요.",
-   "related_naver": [
-    "장례식장 예절",
-    "장례식 절차",
-    "장례 위로말"
-   ],
-   "related_topics": [
-    "LG전자",
-    "올해",
-    "장례식"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2026-12-31T16:55:19+09:00",
    "last_seen": "2026-12-31T19:10:19+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
    "rank": 2,
+   "keyword": "항공기",
+   "heat_score": 80,
+   "peak_heat": 85,
+   "appearances": 10,
+   "best_rank": 1,
+   "total_heat": 743.0,
+   "news_count": 100,
+   "traffic": "200+",
+   "summary": "\"美 항공업계, 브라질산 항공기 10% 관세 철회 요구\" — 토큰포스트 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "항공기예매",
+    "실시간 항공기 위치",
+    "항공기상청"
+   ],
+   "related_topics": [
+    "이스타항공",
+    "파라타항공",
+    "윤철민"
+   ],
+   "first_seen": "2026-12-31T17:25:22+09:00",
+   "last_seen": "2026-12-31T19:25:24+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 3,
    "keyword": "차승원",
    "heat_score": 76,
    "peak_heat": 100,
@@ -1010,31 +984,6 @@
    "first_seen": "2026-12-31T16:25:22+09:00",
    "last_seen": "2026-12-31T18:16:49+09:00",
    "in_realtime": false
-  },
-  {
-   "rank": 3,
-   "keyword": "항공기",
-   "heat_score": 74,
-   "peak_heat": 85,
-   "appearances": 9,
-   "best_rank": 1,
-   "total_heat": 682.0,
-   "news_count": 100,
-   "traffic": "200+",
-   "summary": "\"美 항공업계, 브라질산 항공기 10% 관세 철회 요구\" — 토큰포스트 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "항공기예매",
-    "실시간 항공기 위치",
-    "항공기상청"
-   ],
-   "related_topics": [
-    "이스타항공",
-    "파라타항공",
-    "매출"
-   ],
-   "first_seen": "2026-12-31T17:25:22+09:00",
-   "last_seen": "2026-12-31T19:10:19+09:00",
-   "in_realtime": true
   },
   {
    "rank": 4,
@@ -1089,6 +1038,31 @@
   },
   {
    "rank": 7,
+   "keyword": "초과근무",
+   "heat_score": 61,
+   "peak_heat": 78,
+   "appearances": 8,
+   "best_rank": 1,
+   "total_heat": 568.0,
+   "news_count": 16,
+   "traffic": "2000+",
+   "summary": "\"나트랑 교사, 노동 신문 보도 후 초과 근무 수당 전액 수령\" — Laodong.vn 등 16건이 함께 보도됐어요.",
+   "related_naver": [
+    "초과근무수당",
+    "공무원 초과근무수당",
+    "교사 초과근무수당"
+   ],
+   "related_topics": [
+    "공무원",
+    "해임",
+    "법원"
+   ],
+   "first_seen": "2026-12-31T17:55:23+09:00",
+   "last_seen": "2026-12-31T19:25:24+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 8,
    "keyword": "총학생회",
    "heat_score": 60,
    "peak_heat": 96,
@@ -1105,7 +1079,7 @@
    "in_realtime": false
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "서동주",
    "heat_score": 58,
    "peak_heat": 66,
@@ -1122,7 +1096,7 @@
    "in_realtime": false
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "골든스테이트 워리어스 대 휴스턴 로키츠",
    "heat_score": 58,
    "peak_heat": 68,
@@ -1131,32 +1105,11 @@
    "total_heat": 535.0,
    "news_count": 5,
    "traffic": "1000+",
-   "summary": "\"어수선했던 골든스테이트, 해결사 나선 브랜딘 포지엠스키,\" — 바스켓코리아 등 5건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    "포지엠스키",
-    "데이비스",
-    "결장"
-   ],
-   "first_seen": "2026-12-31T17:25:22+09:00",
-   "last_seen": "2026-12-31T19:10:19+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 10,
-   "keyword": "일몰법",
-   "heat_score": 58,
-   "peak_heat": 86,
-   "appearances": 8,
-   "best_rank": 1,
-   "total_heat": 534.0,
-   "news_count": 92,
-   "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-31T16:40:22+09:00",
-   "last_seen": "2026-12-31T18:16:49+09:00",
+   "first_seen": "2026-12-31T17:25:22+09:00",
+   "last_seen": "2026-12-31T19:10:19+09:00",
    "in_realtime": false
   }
  ],
