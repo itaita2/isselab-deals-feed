@@ -3,9 +3,9 @@
  "app": "isselab-trends-top10",
  "geo": "KR",
  "lang": "ko",
- "date": "2026-12-31",
- "updated_at": "2026-12-31T23:55:39+09:00",
- "updated_at_unix": 1798728939,
+ "date": "2027-01-01",
+ "updated_at": "2027-01-01T00:10:24+09:00",
+ "updated_at_unix": 1798729824,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 558,
+   "total": 528,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,14 +33,14 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2026-12-31T23:55:39+09:00"
+  "fetched_at": "2027-01-01T00:10:24+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "박성현",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 80,
    "news_count": 53,
@@ -133,12 +133,12 @@
   {
    "rank": 2,
    "keyword": "연준",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 85,
    "news_count": 98,
-   "news_new_1h": 1,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"미국 10년물 국채금리, 연준 기조 전환에 2001년 이후 첫 5%대 연말 마…\" — Investing.com 한국어 등 98건이 함께 보도됐어요.",
    "related_naver": [
@@ -157,11 +157,11 @@
      "from": "news"
     },
     {
-     "label": "인상",
+     "label": "금리",
      "from": "news"
     },
     {
-     "label": "금리",
+     "label": "인상",
      "from": "news"
     },
     {
@@ -227,10 +227,10 @@
   {
    "rank": 3,
    "keyword": "청년문화예술패스",
-   "prev_rank": 2,
-   "rank_change": "▼1",
-   "traffic": "200+",
-   "heat_score": 71,
+   "prev_rank": 3,
+   "rank_change": "-",
+   "traffic": "500+",
+   "heat_score": 76,
    "news_count": 17,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -324,11 +324,11 @@
    "prev_rank": 4,
    "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 68,
-   "news_count": 18,
-   "news_new_1h": 2,
+   "heat_score": 67,
+   "news_count": 16,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"박후성 육군사관학교장 이임 및 전역…39년 군 생활 마무리\" — 재경일보 등 18건이 함께 보도됐어요.",
+   "summary": "\"박후성 육군사관학교장 이임 및 전역…39년 군 생활 마무리\" — 재경일보 등 16건이 함께 보도됐어요.",
    "related_naver": [
     "육군사관학교 내신",
     "육군사관학교 컷",
@@ -419,10 +419,10 @@
    "rank_change": "-",
    "traffic": "100+",
    "heat_score": 65,
-   "news_count": 31,
-   "news_new_1h": 1,
+   "news_count": 33,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"진세연·박기웅, 14년 만에 재회 ''각시탈' 비극, 이번 생엔 해피엔딩!'\" — 비하인드 등 31건이 함께 보도됐어요.",
+   "summary": "\"진세연·박기웅, 14년 만에 재회 ''각시탈' 비극, 이번 생엔 해피엔딩!'\" — 비하인드 등 33건이 함께 보도됐어요.",
    "related_naver": [
     "배우 진세연",
     "진세연 아나운서",
@@ -447,11 +447,11 @@
      "from": "news"
     },
     {
-     "label": "진세연 아나운서",
+     "label": "진세연 근황",
      "from": "suggest"
     },
     {
-     "label": "진세연 근황",
+     "label": "진세연 아나운서",
      "from": "suggest"
     },
     {
@@ -459,7 +459,7 @@
      "from": "suggest"
     },
     {
-     "label": "진세연 방송",
+     "label": "진세연 성형전",
      "from": "suggest"
     }
    ],
@@ -469,6 +469,20 @@
      "source": "비하인드",
      "published_at": "2026-12-31T23:49:52+09:00",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BLXRHS3EtSnNnVXBkbmZSNHdrOElLTm5oNjV6WERadmJPR29pSDNhLU5sbWpzVG9WaHpIV1B4bjdoeG54Zm9pRkFfQ1Q5TXlZRXFWNVZlVlRoUHhteXItdjhCNTBtTTNNMHhWNEl3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[영상] 박기웅-진세연, '각시탈' 이후 로맨스로 재회 \"다음엔 오누이로 만나요\"(KBS 연기대상)",
+     "source": "iMBC 연예",
+     "published_at": "2026-12-31T23:43:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aWVdrOWJqUElOWXRrRWZtZHhlSEM1ZnZfRDVZSmpVUENIZWhreWRUZkRhWWZMbm4ydTZxSE51MzUxSlNNZVh1NW5ERk5RYllvTmRnUktzRy0wUmpHRHF6Uw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[영상] 박기웅-진세연, '각시탈' 이후 로맨스로 재회 \"다음엔 오누이로 만나요\"(KBS 연기대상)",
+     "source": "파이낸셜포스트",
+     "published_at": "2026-12-31T23:43:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01cC0tWVM3M20wZ25GMG9TaVJwbTRYV1ZlOWN2akVZcFZzOS0zSXJMZnpNa2dQVW9SS29UcmtYWk81cG8yS3Z2QTBGd3VycHBZSnpzRmpPakRpNFpaTjN1ZmtxWVlwSVk2ZGZYajh2QmFSSFZw?oc=5",
      "provider": "google_news"
     },
     {
@@ -484,20 +498,6 @@
      "published_at": "2026-12-31T22:13:04+09:00",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBicmJmSW4xQVUxS19rUUhaS0E2Mm53cFhSLUVfU1ZvR0o2eTdCNGpnbV9YU2NYd2xsb1dJdm5UcFBkamtyS0xvNmRvZGpocFRKUjExd1VKNnI5dnZMUy1heXZ5dmpaTmN5VmYxZXhGQzR1RVk?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "안희연, 남친 논란 딛고 우수상…“나보다 먼저 믿어준 분들 감사” [2026 KBS 연기대상]",
-     "source": "매일경제",
-     "published_at": "2026-12-31T22:10:29+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3NUMyY1RNd0pNTG81MTFkc1lKS1g5NS1tYlV6RU1aUGx0T3BIMXJ1NnN1b0F6VXdQQ3JScktvb1laMnZSbnBKOVQwRGd3VFVTbXI3RU9uU2FxT3FjY3h2Ql82QnZqdw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "박기웅 “부친 사고로 세상 떠나” 父와 힘든 시간 보낸 가족에 우수상 바쳤다[KBS 연기대상]",
-     "source": "뉴스엔",
-     "published_at": "2026-12-31T22:07:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5raTZ3XzVqVDFiaG11VnBxSGNjTEpXVm54bE82dElyd1dsTGJCRDcyUlhVZjF2empadm9IcjVFUkhuWC1KWHl5M25KbTlKZFNwRE5lWlgwbDBBbUlyeGtYTHhPZDBaRy15?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-31T22:00:00+09:00"
@@ -509,10 +509,10 @@
    "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 75,
-   "news_count": 37,
+   "news_count": 38,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"‘경찰의 별’ 38명 승진 내정…수사 전문가 15명 발탁\" — 펜앤마이크 등 37건이 함께 보도됐어요.",
+   "summary": "\"‘경찰의 별’ 38명 승진 내정…수사 전문가 15명 발탁\" — 펜앤마이크 등 38건이 함께 보도됐어요.",
    "related_naver": [
     "경무관 인사",
     "경무관 승진",
@@ -553,7 +553,7 @@
      "from": "suggest"
     },
     {
-     "label": "경무관 계급",
+     "label": "경무관 파워",
      "from": "suggest"
     }
    ],
@@ -601,8 +601,8 @@
    "keyword": "김해시",
    "prev_rank": 7,
    "rank_change": "-",
-   "traffic": "100+",
-   "heat_score": 66,
+   "traffic": "200+",
+   "heat_score": 70,
    "news_count": 100,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -619,15 +619,15 @@
    ],
    "related_topics": [
     {
+     "label": "청소년",
+     "from": "news"
+    },
+    {
      "label": "신년사",
      "from": "news"
     },
     {
      "label": "김해시의회",
-     "from": "news"
-    },
-    {
-     "label": "청소년",
      "from": "news"
     },
     {
@@ -692,109 +692,15 @@
   },
   {
    "rank": 8,
-   "keyword": "남지현",
-   "prev_rank": 8,
-   "rank_change": "-",
-   "traffic": "200+",
-   "heat_score": 62,
-   "news_count": 46,
-   "news_new_1h": 8,
-   "news_provider": "Google News",
-   "summary": "\"[KBS 연기대상] 남궁민·장혁 공동 대상…그랜드슬램 달성에 서강준·남지현 3…\" — 일간스포츠 등 46건이 함께 보도됐어요.",
-   "related_naver": [
-    "굿파트너2 남지현",
-    "남지현 굿파트너2",
-    "남지현갤러리",
-    "남지현 나무위키",
-    "남지현 굿파트너",
-    "남지현 김재영",
-    "남지현 드라마",
-    "굿파트너 남지현"
-   ],
-   "related_topics": [
-    {
-     "label": "연기대상",
-     "from": "news"
-    },
-    {
-     "label": "KBS",
-     "from": "news"
-    },
-    {
-     "label": "남궁민",
-     "from": "news"
-    },
-    {
-     "label": "대상",
-     "from": "news"
-    },
-    {
-     "label": "남지현 배우",
-     "from": "suggest"
-    },
-    {
-     "label": "남지현 수학",
-     "from": "suggest"
-    },
-    {
-     "label": "남지현 드라마",
-     "from": "suggest"
-    },
-    {
-     "label": "남지현 김재영",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "[KBS 연기대상] 남궁민·장혁 공동 대상…그랜드슬램 달성에 서강준·남지현 3관왕 (종합)",
-     "source": "일간스포츠",
-     "published_at": "2026-12-31T23:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GR3pILXhKYTBweU5UQmp1SXpkN3YwWXVTWFA3REJYdjRJRHEyRGlWU3RUbnVsZHhCRFpEQ0dVT2tmYVNTcHA0S045VlB1c0hHeE42Q2h6RFItYVU?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "결국 대상도 두 명..남궁민·장혁 공동 대상, 서강준·남지현 3관왕 [2026 KBS 연기대상][종합]",
-     "source": "스타뉴스",
-     "published_at": "2026-12-31T23:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XSDRCTmY4Ny1DMWswZnZ0YkRoaU0ySVZkbnZOT2FHY1VYX3lhdFRjUjBuWnlOLUJjZlRUUzIzNnlJeTdGaEJ2enl5bFlxZE1faFJXQjl5LURCZThYRkZrV0c0ZGdqblhJZTE1WE1RbU1zeGM?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "남궁민, 장혁과 공동 대상 3사 그랜드슬램 달성 “아픈 부친께 상 바쳐”(종합)[KBS 연기대상]",
-     "source": "뉴스엔",
-     "published_at": "2026-12-31T23:24:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CMVppMHJKUHRpQkpPV3Q1UUg1ZFVYbEhDOVFKVjBseVVmdHVfMHFLVkhIbHFkd0NvLVY4QzQ1SjhIeE5fcGk2cDdJbDIxR3BnaUhIWEJWWlQtazhvVEtmQWo1dU1yX2xh?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'KBS연기대상' 남궁민, 지상파 그랜드슬램 성공⋯장혁 16년만 '대상' [종합]",
-     "source": "조이뉴스24",
-     "published_at": "2026-12-31T23:22:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0ZEFJMEJ3NkJva2pOVVZDUkF5ZVJMaWNaZDlTeF9tMkY0TVdrX2x6WnE0T1BnUWZOaU9GenRSTlQ5SlhjWjQ2LUZscUhyOTQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "남지현, 최우수상으로 3관왕…\"믿음직한 배우 될 것\" [KBS연기대상]",
-     "source": "뉴스1",
-     "published_at": "2026-12-31T23:08:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lOC1Xdl9CdkpSYjlxa0gwUURJSUp2ejJyZm9KalU2am9vMFViWlluaDBCWE1MYTBjNFZNc09xZGhMQ2d0TnlNNGdtWHdWOG44bnBkYVF5Wlk3SGV1NlJEdQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-31T21:30:00+09:00"
-  },
-  {
-   "rank": 9,
    "keyword": "변우석",
    "prev_rank": 9,
-   "rank_change": "-",
+   "rank_change": "▲1",
    "traffic": "200+",
-   "heat_score": 61,
-   "news_count": 67,
-   "news_new_1h": 0,
+   "heat_score": 65,
+   "news_count": 74,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"변우석, 서울 앙코르 팬미팅 참석…‘연기대상’은 불참\" — 재경일보 등 67건이 함께 보도됐어요.",
+   "summary": "\"변우석 '130억 한남더힐'·임영웅 '51억 펜트하우스'…양띠 스타들 부동산은\" — 뉴시스 등 74건이 함께 보도됐어요.",
    "related_naver": [
     "변우석 나무위키",
     "변우석 갤러리",
@@ -841,6 +747,13 @@
    ],
    "articles": [
     {
+     "title": "변우석 '130억 한남더힐'·임영웅 '51억 펜트하우스'…양띠 스타들 부동산은",
+     "source": "뉴시스",
+     "published_at": "2027-01-01T00:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xeFlDd2dQTWt0SkVBTnVWU2FlWlp4bzNNSmRxLXhaYllZTFcxUTdVdUg4M1EzZ2VkWjVuRnlMODVEOVZ5WFFDN29ZZnp0XzQ4NDM1b2ExM1ZUcjY0cUZUR9IBeEFVX3lxTFA2dnRqcjF6c25nY1Zmcl9JMTFqN2pyZ2FZenQxNWdmQXpiV0ZEczYyNkN5cWZROWwtSnhlWUR6OFZFaVpFY1U2c0FncDFZNXFkejJWSi1rQkdkOU1Dck5tejdyRThzdVJGSWNIRGxoczViV2g0SGtrTg?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "변우석, 서울 앙코르 팬미팅 참석…‘연기대상’은 불참",
      "source": "재경일보",
      "published_at": "2026-12-31T22:49:02+09:00",
@@ -867,28 +780,21 @@
      "published_at": "2026-12-31T17:20:02+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2U1dScDBieHpGSUdOeG5YV2dLMkdpblM3T2tlOXdweE9GaV9DUmEtWkd5YXdpNUpUR2VZUlZqOVFRaTgxbW0xSE9wcmd6Y0lHYkhXeg?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "'MBC 연기대상 불참' 변우석, 팬미팅서 연말 인사…'대군부인'은 올해의 드라마상",
-     "source": "스포츠조선",
-     "published_at": "2026-12-31T16:45:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ1NMZTdMaXRlOXJ2eEF3N0FtRVJVaXQ2RU4xS0FYZ2E2OUxrbFFBanByaGhTdXRBTHpUYmZvYjFnVlZkNEJZbmVHR19hOVpzRHhMNmZqcmE3LUpkVHZGTzh5ZWVhVjRGc1JXWVIweXIzNWtVdXR1bnotb2poUldwalh3eGk?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-31T21:30:00+09:00"
   },
   {
-   "rank": 10,
+   "rank": 9,
    "keyword": "황연주",
    "prev_rank": 10,
-   "rank_change": "-",
+   "rank_change": "▲1",
    "traffic": "2000+",
-   "heat_score": 72,
+   "heat_score": 75,
    "news_count": 91,
-   "news_new_1h": 2,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"'뜨거운 그리고 아쉬운 눈물 흘린 꽃사슴' 황연주, 올해 마지막 날 은퇴식…현…\" — 마이데일리 등 91건이 함께 보도됐어요.",
+   "summary": "\"'황연주 매치' 풀세트 대접전 승자는 도로공사 '5연승 질주', 현대건설 2연…\" — 미주중앙일보 등 91건이 함께 보도됐어요.",
    "related_naver": [
     "배구선수 황연주",
     "황연주 은퇴식",
@@ -935,6 +841,20 @@
    ],
    "articles": [
     {
+     "title": "'황연주 매치' 풀세트 대접전 승자는 도로공사 '5연승 질주', 현대건설 2연패...'꽃사슴' 눈물의 은퇴식",
+     "source": "미주중앙일보",
+     "published_at": "2027-01-01T00:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzSTFiM2NkUmZSTmM5X1REcUxXU1dzeFE0X2xjQjlZSy1za3ZGTExId3ltbl82dTMxeXp0V05QdFJIaUYwQnZ4SkFKY2NHNm1yQ1RhVm11NUUyanEyc2ZLTGl3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[핌in수원] 신인왕에서 V리그의 전설로…황연주, 22시즌 정든 코트와 작별",
+     "source": "뉴스핌",
+     "published_at": "2027-01-01T00:01:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3M3RSMVhJM0xCWXd5ejJ4YWQ5VFI1UzFmcDZwdXlrTWpOdVpKZEhLbXZnZ0xKbkt4NG1seVVNWk5TRzduVjNSZ0lzVTE1eXJlOTYzY1BpQ2xSVGFp?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "'뜨거운 그리고 아쉬운 눈물 흘린 꽃사슴' 황연주, 올해 마지막 날 은퇴식…현대건설·한국도로공사 선수들도 함께 [MD수원]",
      "source": "마이데일리",
      "published_at": "2026-12-31T23:10:28+09:00",
@@ -954,19 +874,99 @@
      "published_at": "2026-12-31T22:53:26+09:00",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBteGswZWFMNVpGWDRrOThYbFU2ZUxWWFJVQ09HRUFVLVZNUTdyUlROWXZPcm00OWJrVG5McXhoWjJsSWYxQVRRX1NzTkVZbjRfVkFlb3ZEWmlfNGVPcFFFZjBUdDhSTUVpb1hWU0Q3LXdrSDJ0bkE?oc=5",
      "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-31T21:20:00+09:00"
+  },
+  {
+   "rank": 10,
+   "keyword": "수원발 ktx",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 50,
+   "news_count": 8,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"수원발 KTX 2027년 2~3월 개통 목표\" — 재경일보 등 8건이 함께 보도됐어요.",
+   "related_naver": [
+    "수원발 ktx 노선",
+    "수원발 ktx 개통일",
+    "수원발 ktx 개통",
+    "수원발 ktx 정차역",
+    "수원발 ktx 시운전",
+    "수원발 ktx 오산",
+    "수원발 ktx 노선도",
+    "수원발 ktx 나무위키"
+   ],
+   "related_topics": [
+    {
+     "label": "개통",
+     "from": "news"
     },
     {
-     "title": "\"이제야 은퇴가 실감 나네요\" 21년 코트 누빈 '영원한 꽃사슴' 황연주, 팬들 박수 속 '아름다운 퇴장' [수원 현장]",
-     "source": "머니투데이",
-     "published_at": "2026-12-31T22:53:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55MHNCZ3gyN0NzTnhOeHZ1Q3J0b3RoMVFwSGdnOWxmLUpyczNFeWlvMW1WYloxTENpUko0eU1xbVA3Qy16T1RQNzlxUEpOdThOZ08za3g3YkZKLVRmblY2UmY4OE1pRUpaUWfSAW9BVV95cUxQQ0tfQjUzTElNTFVaMWNnaFoxbng5NFpQMmtDRWRhMjk0TWRrWVV2UkRLa3ZnWVJUbGU1VVBGREVIRFNlUGdXc0RzMDZoazR5Y3pZdzF1Y2NOSVRLUXUzVzF6aXQ1bjdWbDdsY2VxWHM?oc=5",
+     "label": "인천발",
+     "from": "news"
+    },
+    {
+     "label": "2000원",
+     "from": "news"
+    },
+    {
+     "label": "커피",
+     "from": "news"
+    },
+    {
+     "label": "수원발 ktx 개통",
+     "from": "suggest"
+    },
+    {
+     "label": "수원발 ktx 개통시기",
+     "from": "suggest"
+    },
+    {
+     "label": "수원발 ktx 개통일",
+     "from": "suggest"
+    },
+    {
+     "label": "수원발 ktx 노선",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "수원발 KTX 2027년 2~3월 개통 목표",
+     "source": "재경일보",
+     "published_at": "2026-12-31T23:05:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MdTNDOGZ0c20zZjBWSC1tSXdoeEs1d1Zjb0h4aXNkTUxXandTemJ5ZUZ5N2stRS1LX2xpZGN5NGxmRUs1MFNMRmd3bw?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "김연경·황연주 '원더독스' 17명 총출동…연예대상 5관왕",
-     "source": "재경일보",
-     "published_at": "2026-12-31T22:48:59+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yT2tkYTM4YUVKM2h2LXF5c1B4SGE4ZHpES3B5cWRlZ1JKbmo2YjFoX050LXhOSFV2aXNIUThNZnFEQVZaNkxzSkFrVQ?oc=5",
+     "title": "[2027 달라지는 것] 수원·인천서 KTX 탄다… 휴게소엔 2000원 이하 커피·24시간 편의점",
+     "source": "Chosunbiz",
+     "published_at": "2026-12-31T10:02:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdl9pV3lOYW16SlhUSE5Ja01JVk9mUUNRUmMyZTd1M3BCVUpBaDIxdmtvc1Z3dUVsaG1JdGNaVmh2a2tFZUVJTm1SX01VQ05yd09YeENIUXFjSjN1aHA5RjA2X3Y1X1o4NVh6R1IzejBTZjh5UlFPNnd4dTh3TFhxYXg4ZUJpUdIBmgFBVV95cUxNYThUd2JxV2N4M0NYLTRCbkc0NkZ0ZERUaTUxUURfQ0ZOOWpHLXE4ZWZJVGgyWmh6YVdkOXVpQ2hrRmo5OUtfVm9WVWdtcVN1OXVfdjVpazUyRlhKemhPdXEyXzBIeEhMb2tuQ3pmZ1hHNVB0MXdVdGtSVk1Xbk53VWN5QlhIRzZFdDNtb245RVpNUkNEcXN4TVp3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "고속도로 휴게소에 2000원 커피…수원·인천발 KTX 개통 추진 [2027년 이렇게 달라집니다]",
+     "source": "서울경제",
+     "published_at": "2026-12-31T10:00:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85bmV4c0ZjR29hbU5rVjNkcmEzdHFXdjFvdVpGUjVWcm9XdGFQYWZMMjd4OEdreFZGVTJIWHNubkxvMlpoMHhGUC00MWdPR3NNVHfSAVNBVV95cUxQQmNoQlBvQ1BoQTd6cU1KUzY0dEZ3QUdxX3FPRUZ0MFV0eEFLbkc3ZGtzTm4xcG91Q2pNb3Rfb3Fqd0JINVNjM05GVkZ1LUo4eWpyRQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "고속도로 휴게소 커피 2000원 이하…수원·인천발 KTX 개통",
+     "source": "뉴스1",
+     "published_at": "2026-12-31T10:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5INm1LanMxRm1iLVEyMU1tMVdYWEtUcHUweWFPZkw2LTJlZEo2X21XUmtodTV1MEtpNk15a3dDNldmVi01NHpPUUFUY1dUU2poYWVMQ0J5SlRpOXc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "휴게소 커피 2000원 이하 판매⋯수원·인천발 KTX 개통[새해 달라지는 것]",
+     "source": "이투데이",
+     "published_at": "2026-12-31T10:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1peHRxU0pnNEY1YkFkUmF1eUpfSWoteGpoWVR2WVFvRkhnd0RWaEFBVURjM0pBbm0xaVg2VTdxTk1pd3lla3QyOU04X1hqdk5fY3hvLQ?oc=5",
      "provider": "google_news"
     }
    ],
@@ -976,134 +976,115 @@
  "daily": [
   {
    "rank": 1,
-   "keyword": "장례",
+   "keyword": "연준",
    "heat_score": 100,
-   "peak_heat": 98,
-   "appearances": 11,
-   "best_rank": 1,
-   "total_heat": 925.0,
-   "news_count": 65,
-   "traffic": "10000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-31T16:55:19+09:00",
-   "last_seen": "2026-12-31T19:10:19+09:00",
-   "in_realtime": false
+   "peak_heat": 85,
+   "appearances": 1,
+   "best_rank": 2,
+   "total_heat": 85.0,
+   "news_count": 98,
+   "traffic": "200+",
+   "summary": "\"미국 10년물 국채금리, 연준 기조 전환에 2001년 이후 첫 5%대 연말 마…\" — Investing.com 한국어 등 98건이 함께 보도됐어요.",
+   "related_naver": [
+    "연준 투바투",
+    "연준 뜻",
+    "투바투 연준"
+   ],
+   "related_topics": [
+    "추가",
+    "금리",
+    "인상"
+   ],
+   "first_seen": "2027-01-01T00:10:24+09:00",
+   "last_seen": "2027-01-01T00:10:24+09:00",
+   "in_realtime": true
   },
   {
    "rank": 2,
-   "keyword": "항공기",
-   "heat_score": 80,
-   "peak_heat": 85,
-   "appearances": 10,
+   "keyword": "박성현",
+   "heat_score": 94,
+   "peak_heat": 80,
+   "appearances": 1,
    "best_rank": 1,
-   "total_heat": 743.0,
-   "news_count": 100,
-   "traffic": "200+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-31T17:25:22+09:00",
-   "last_seen": "2026-12-31T19:25:24+09:00",
-   "in_realtime": false
+   "total_heat": 80.0,
+   "news_count": 53,
+   "traffic": "100+",
+   "summary": "\"박성현·팬카페 ‘남달라’, 동물보호에 2,500만원 기부…'팬심이 만든 나눔의…\" — 한국NGO신문 등 53건이 함께 보도됐어요.",
+   "related_naver": [
+    "박성현 배우",
+    "기프트 박성현",
+    "박성현프로"
+   ],
+   "related_topics": [
+    "기프트",
+    "기부",
+    "김우빈"
+   ],
+   "first_seen": "2027-01-01T00:10:24+09:00",
+   "last_seen": "2027-01-01T00:10:24+09:00",
+   "in_realtime": true
   },
   {
    "rank": 3,
-   "keyword": "차승원",
-   "heat_score": 76,
-   "peak_heat": 100,
-   "appearances": 9,
-   "best_rank": 1,
-   "total_heat": 703.0,
-   "news_count": 81,
-   "traffic": "2000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-31T16:25:22+09:00",
-   "last_seen": "2026-12-31T18:16:49+09:00",
-   "in_realtime": false
+   "keyword": "청년문화예술패스",
+   "heat_score": 89,
+   "peak_heat": 76,
+   "appearances": 1,
+   "best_rank": 3,
+   "total_heat": 76.0,
+   "news_count": 17,
+   "traffic": "500+",
+   "summary": "\"[새해 달라지는 것 - 문화·관광·환경]‘청년문화패스’ 19~34세 확대…체육…\" — 경향신문 등 17건이 함께 보도됐어요.",
+   "related_naver": [
+    "청년문화예술패스 2027",
+    "청년문화예술패스 사용처",
+    "청년문화예술패스 도서"
+   ],
+   "related_topics": [
+    "청년문화패스",
+    "확대",
+    "지원"
+   ],
+   "first_seen": "2027-01-01T00:10:24+09:00",
+   "last_seen": "2027-01-01T00:10:24+09:00",
+   "in_realtime": true
   },
   {
    "rank": 4,
-   "keyword": "초과근무",
-   "heat_score": 68,
-   "peak_heat": 78,
-   "appearances": 9,
-   "best_rank": 1,
-   "total_heat": 629.0,
-   "news_count": 16,
-   "traffic": "2000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-31T17:55:23+09:00",
-   "last_seen": "2026-12-31T19:40:24+09:00",
-   "in_realtime": false
+   "keyword": "경무관",
+   "heat_score": 88,
+   "peak_heat": 75,
+   "appearances": 1,
+   "best_rank": 6,
+   "total_heat": 75.0,
+   "news_count": 38,
+   "traffic": "1000+",
+   "summary": "\"‘경찰의 별’ 38명 승진 내정…수사 전문가 15명 발탁\" — 펜앤마이크 등 38건이 함께 보도됐어요.",
+   "related_naver": [
+    "경무관 인사",
+    "경무관 승진",
+    "경무관 계급"
+   ],
+   "related_topics": [
+    "승진",
+    "38명",
+    "경찰의"
+   ],
+   "first_seen": "2027-01-01T00:10:24+09:00",
+   "last_seen": "2027-01-01T00:10:24+09:00",
+   "in_realtime": true
   },
   {
    "rank": 5,
-   "keyword": "캐디",
-   "heat_score": 65,
-   "peak_heat": 82,
-   "appearances": 9,
-   "best_rank": 3,
-   "total_heat": 597.0,
-   "news_count": 27,
-   "traffic": "1000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-31T16:55:19+09:00",
-   "last_seen": "2026-12-31T18:40:25+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 6,
-   "keyword": "승리",
-   "heat_score": 64,
-   "peak_heat": 88,
-   "appearances": 7,
-   "best_rank": 1,
-   "total_heat": 591.0,
-   "news_count": 97,
-   "traffic": "2000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-31T18:40:25+09:00",
-   "last_seen": "2026-12-31T20:10:24+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 7,
-   "keyword": "배스킨라빈스",
-   "heat_score": 63,
-   "peak_heat": 80,
-   "appearances": 8,
-   "best_rank": 1,
-   "total_heat": 586.0,
-   "news_count": 50,
-   "traffic": "500+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-31T18:25:19+09:00",
-   "last_seen": "2026-12-31T20:10:24+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 8,
    "keyword": "황연주",
-   "heat_score": 63,
-   "peak_heat": 99,
-   "appearances": 7,
-   "best_rank": 1,
-   "total_heat": 585.0,
+   "heat_score": 88,
+   "peak_heat": 75,
+   "appearances": 1,
+   "best_rank": 9,
+   "total_heat": 75.0,
    "news_count": 91,
    "traffic": "2000+",
-   "summary": "\"'뜨거운 그리고 아쉬운 눈물 흘린 꽃사슴' 황연주, 올해 마지막 날 은퇴식…현…\" — 마이데일리 등 91건이 함께 보도됐어요.",
+   "summary": "\"'황연주 매치' 풀세트 대접전 승자는 도로공사 '5연승 질주', 현대건설 2연…\" — 미주중앙일보 등 91건이 함께 보도됐어요.",
    "related_naver": [
     "배구선수 황연주",
     "황연주 은퇴식",
@@ -1114,50 +1095,141 @@
     "31일",
     "현대건설"
    ],
-   "first_seen": "2026-12-31T22:25:18+09:00",
-   "last_seen": "2026-12-31T23:55:39+09:00",
+   "first_seen": "2027-01-01T00:10:24+09:00",
+   "last_seen": "2027-01-01T00:10:24+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 6,
+   "keyword": "김해시",
+   "heat_score": 82,
+   "peak_heat": 70,
+   "appearances": 1,
+   "best_rank": 7,
+   "total_heat": 70.0,
+   "news_count": 100,
+   "traffic": "200+",
+   "summary": "\"경남 김해시, 2027년 새해 민생경제 지원 확대···청소년 버스 500원·사…\" — 더경남뉴스 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "김해시청",
+    "김해 신세계백화점",
+    "김해시 인구"
+   ],
+   "related_topics": [
+    "청소년",
+    "신년사",
+    "김해시의회"
+   ],
+   "first_seen": "2027-01-01T00:10:24+09:00",
+   "last_seen": "2027-01-01T00:10:24+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 7,
+   "keyword": "육군사관학교",
+   "heat_score": 79,
+   "peak_heat": 67,
+   "appearances": 1,
+   "best_rank": 4,
+   "total_heat": 67.0,
+   "news_count": 16,
+   "traffic": "200+",
+   "summary": "\"박후성 육군사관학교장 이임 및 전역…39년 군 생활 마무리\" — 재경일보 등 16건이 함께 보도됐어요.",
+   "related_naver": [
+    "육군사관학교 내신",
+    "육군사관학교 컷",
+    "육군사관학교 이전"
+   ],
+   "related_topics": [
+    "육사",
+    "서경석",
+    "수석"
+   ],
+   "first_seen": "2027-01-01T00:10:24+09:00",
+   "last_seen": "2027-01-01T00:10:24+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 8,
+   "keyword": "진세연",
+   "heat_score": 76,
+   "peak_heat": 65,
+   "appearances": 1,
+   "best_rank": 5,
+   "total_heat": 65.0,
+   "news_count": 33,
+   "traffic": "100+",
+   "summary": "\"진세연·박기웅, 14년 만에 재회 ''각시탈' 비극, 이번 생엔 해피엔딩!'\" — 비하인드 등 33건이 함께 보도됐어요.",
+   "related_naver": [
+    "배우 진세연",
+    "진세연 아나운서",
+    "진세연 나무위키"
+   ],
+   "related_topics": [
+    "박기웅",
+    "KBS",
+    "연기대상"
+   ],
+   "first_seen": "2027-01-01T00:10:24+09:00",
+   "last_seen": "2027-01-01T00:10:24+09:00",
    "in_realtime": true
   },
   {
    "rank": 9,
-   "keyword": "서동주",
-   "heat_score": 58,
-   "peak_heat": 66,
-   "appearances": 10,
-   "best_rank": 2,
-   "total_heat": 537.0,
-   "news_count": 10,
+   "keyword": "변우석",
+   "heat_score": 76,
+   "peak_heat": 65,
+   "appearances": 1,
+   "best_rank": 8,
+   "total_heat": 65.0,
+   "news_count": 74,
    "traffic": "200+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-31T16:55:19+09:00",
-   "last_seen": "2026-12-31T18:55:19+09:00",
-   "in_realtime": false
+   "summary": "\"변우석 '130억 한남더힐'·임영웅 '51억 펜트하우스'…양띠 스타들 부동산은\" — 뉴시스 등 74건이 함께 보도됐어요.",
+   "related_naver": [
+    "변우석 나무위키",
+    "변우석 갤러리",
+    "변우석 팬미팅"
+   ],
+   "related_topics": [
+    "MBC",
+    "연기대상",
+    "아이유"
+   ],
+   "first_seen": "2027-01-01T00:10:24+09:00",
+   "last_seen": "2027-01-01T00:10:24+09:00",
+   "in_realtime": true
   },
   {
    "rank": 10,
-   "keyword": "골든스테이트 워리어스 대 휴스턴 로키츠",
-   "heat_score": 58,
-   "peak_heat": 68,
-   "appearances": 9,
-   "best_rank": 2,
-   "total_heat": 535.0,
-   "news_count": 5,
-   "traffic": "1000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-31T17:25:22+09:00",
-   "last_seen": "2026-12-31T19:10:19+09:00",
-   "in_realtime": false
+   "keyword": "수원발 ktx",
+   "heat_score": 59,
+   "peak_heat": 50,
+   "appearances": 1,
+   "best_rank": 10,
+   "total_heat": 50.0,
+   "news_count": 8,
+   "traffic": "500+",
+   "summary": "\"수원발 KTX 2027년 2~3월 개통 목표\" — 재경일보 등 8건이 함께 보도됐어요.",
+   "related_naver": [
+    "수원발 ktx 노선",
+    "수원발 ktx 개통일",
+    "수원발 ktx 개통"
+   ],
+   "related_topics": [
+    "개통",
+    "인천발",
+    "2000원"
+   ],
+   "first_seen": "2027-01-01T00:10:24+09:00",
+   "last_seen": "2027-01-01T00:10:24+09:00",
+   "in_realtime": true
   }
  ],
  "yesterday": {
-  "date": "2026-12-30",
-  "keyword": "고독사",
-  "news_count": 90,
-  "at": "2026-12-30T23:55:24+09:00"
+  "date": "2026-12-31",
+  "keyword": "박성현",
+  "news_count": 53,
+  "at": "2026-12-31T23:55:39+09:00"
  },
- "daily_runs": 48
+ "daily_runs": 1
 }
