@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-01",
- "updated_at": "2027-01-01T05:25:19+09:00",
- "updated_at_unix": 1798748719,
+ "updated_at": "2027-01-01T05:40:20+09:00",
+ "updated_at_unix": 1798749620,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 623,
+   "total": 542,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,14 +33,14 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2027-01-01T05:25:19+09:00"
+  "fetched_at": "2027-01-01T05:40:20+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "넥슨",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 66,
    "news_count": 23,
@@ -83,11 +83,11 @@
      "from": "suggest"
     },
     {
-     "label": "넥슨 채용",
+     "label": "넥슨닷컴",
      "from": "suggest"
     },
     {
-     "label": "넥슨닷컴",
+     "label": "넥슨카드",
      "from": "suggest"
     }
    ],
@@ -133,14 +133,14 @@
   {
    "rank": 2,
    "keyword": "new year's day",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 74,
-   "news_count": 41,
-   "news_new_1h": 0,
+   "news_count": 40,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"CORTIS Community Post - happy new year😚\" — Weverse 등 41건이 함께 보도됐어요.",
+   "summary": "\"홍콩 2027년 새해 첫날 신정 공휴일…주홍콩총영사관 오늘 휴무\" — 데일리홍콩 등 40건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -178,6 +178,13 @@
    ],
    "articles": [
     {
+     "title": "홍콩 2027년 새해 첫날 신정 공휴일…주홍콩총영사관 오늘 휴무",
+     "source": "데일리홍콩",
+     "published_at": "2027-01-01T05:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONGJaQVpxNE9FbUNhS0hPbHF1Q0kwdHRtRk9xbzIwaC1vbU01RGl6emdsMEdyUFEwYVBVS1ZuV0FQMkpaVkRyc0lFOGJTQm4xWVJxZlVXbzh4QTZEWnJTZ2xzUVozcEN5RzdrTnM4aEU1dGoxNEhZUTRHODZlWGVZaEFybVhQV1lWZTZlemJzR0JqWXRfakJyNWdfM3hKeHc5V3k4VnNsQ3JITWcyOHJnTTM0RXpzRl80eFlvczRmdERrS21QMjhBMWtCNlozMHJKczI4V01YVHBOMVVqRU1iMkVyY2p3NU1EMUFDVWZxWXhxVVBGSm9HQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "CORTIS Community Post - happy new year😚",
      "source": "Weverse",
      "published_at": "2027-01-01T03:01:09+09:00",
@@ -204,13 +211,6 @@
      "published_at": "2026-12-31T18:34:50+09:00",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYTJGZXZxRzRfSUdJWHczZWdLQVFrOW9LWktHYXY2QTBodjJEWlFrUFBmdFZqUHliY2NZNHI0aVJkU3J1aTFXbTZzUFpZcTFTajBnX05XbGVaU0NaN0E0dTFxSmlGM25zd1ZBT05rNlJuZVhDQ2hHZU1lQnpYcXBIbUFadTdDMzI1STIwVnJHYWpEczRJS2FEYlpTck00WEpaYkE?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "Goyang, Guri Cancel New Year Sunrise Events Over Snow and Cold",
-     "source": "Seoul Economic Daily",
-     "published_at": "2026-12-31T16:51:51+09:00",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLS1zNXFFcFdmd2hQWjd3ZnFqLW1qVXZ4cU1oYTE1d2REcVV1SC14S1REMU9sQURmWnJoXzdncnJVdU4tdGpFOThiZVBQRm1nOXgxTUczTkJkSVhvQ1FmUFhCd0lrbU1sLWhsa3ByeTViZzhyU0owWjVtdHFEZ2plQ3hSNEZmYVB1WWVBQzFnU3Nhc2M3UUx6bVRDNmFpeGc?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-01T01:10:00+09:00"
@@ -218,12 +218,12 @@
   {
    "rank": 3,
    "keyword": "새해 첫날",
-   "prev_rank": 2,
-   "rank_change": "▼1",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "200000+",
    "heat_score": 93,
    "news_count": 92,
-   "news_new_1h": 9,
+   "news_new_1h": 8,
    "news_provider": "Google News",
    "summary": "\"새해 첫날부터 양양서 산불…인명피해 없어\" — SBS 뉴스 등 92건이 함께 보도됐어요.",
    "related_naver": [
@@ -238,19 +238,19 @@
    ],
    "related_topics": [
     {
-     "label": "한파",
-     "from": "news"
-    },
-    {
      "label": "날씨",
      "from": "news"
     },
     {
-     "label": "강추위",
+     "label": "한파",
      "from": "news"
     },
     {
      "label": "영하",
+     "from": "news"
+    },
+    {
+     "label": "강추위",
      "from": "news"
     },
     {
@@ -312,8 +312,8 @@
   {
    "rank": 4,
    "keyword": "주가",
-   "prev_rank": 3,
-   "rank_change": "▼1",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "2000+",
    "heat_score": 76,
    "news_count": 100,
@@ -332,11 +332,11 @@
    ],
    "related_topics": [
     {
-     "label": "이유는",
+     "label": "52주",
      "from": "news"
     },
     {
-     "label": "52주",
+     "label": "이유는",
      "from": "news"
     },
     {
@@ -348,11 +348,11 @@
      "from": "news"
     },
     {
-     "label": "주가 일하시네",
+     "label": "주가지수",
      "from": "suggest"
     },
     {
-     "label": "주가지수",
+     "label": "주가 일하시네",
      "from": "suggest"
     },
     {
@@ -373,10 +373,10 @@
      "provider": "google_news"
     },
     {
-     "title": "[美특징주]에너지株, 중동 긴장 고조에 국제유가 급등세에 주가 동반 상승",
-     "source": "이데일리",
-     "published_at": "2027-01-01T05:07:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeXdvNGFVeDJSMk41NEFwUHlHT2ZjT2Y4QVc3bVhxZG1vbXA4Znc2SC1lV1RVMTQtQ1A0Qk01NEsyZHhlNEVTSkRmQm1GT2tEWWh1QmlyWmZFMC1BNWVNcnRiRW9RcmZRWVpka1l6WnlJM1VlWGtNTlRBT21KNV9nRg?oc=5",
+     "title": "데이터도그, 내부 시스템 해킹에 고객 정보 유출 우려…주가 하락",
+     "source": "마켓인",
+     "published_at": "2027-01-01T04:57:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjV2VkOUtDcjJ0ajlLUmhKQ3FUQkRkRHh3bGRBVTI1Q09CeUlKcmxzbEhIY0o4eXhVWXFRVUVqZkRmZ29uNkkyU3l0UGpFNmJveHhWUWtTeWZSVFlJZnZlaURWRGZleGI0REc5UDV6MkNKa28?oc=5",
      "provider": "google_news"
     },
     {
@@ -406,8 +406,8 @@
   {
    "rank": 5,
    "keyword": "멜론",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 61,
    "news_count": 51,
@@ -438,7 +438,7 @@
      "from": "news"
     },
     {
-     "label": "핫100",
+     "label": "천천히",
      "from": "news"
     },
     {
@@ -454,7 +454,7 @@
      "from": "suggest"
     },
     {
-     "label": "멜론 탑100",
+     "label": "멜론ds",
      "from": "suggest"
     }
    ],
@@ -500,8 +500,8 @@
   {
    "rank": 6,
    "keyword": "이상미",
-   "prev_rank": 5,
-   "rank_change": "▼1",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 61,
    "news_count": 36,
@@ -540,15 +540,15 @@
      "from": "suggest"
     },
     {
-     "label": "이상민 재혼",
-     "from": "suggest"
-    },
-    {
-     "label": "이상민 장관",
-     "from": "suggest"
-    },
-    {
      "label": "이상민 이혜영",
+     "from": "suggest"
+    },
+    {
+     "label": "이상미 ex",
+     "from": "suggest"
+    },
+    {
+     "label": "이상민 재혼",
      "from": "suggest"
     }
    ],
@@ -594,14 +594,14 @@
   {
    "rank": 7,
    "keyword": "이찬원",
-   "prev_rank": 6,
-   "rank_change": "▼1",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 58,
-   "news_count": 77,
-   "news_new_1h": 2,
+   "news_count": 76,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"이찬원, '미스터트롯4'서 특별 마스터로 맹활약…참가자 경험 살린 냉철하고 따…\" — 톱스타뉴스 등 77건이 함께 보도됐어요.",
+   "summary": "\"이찬원, '미스터트롯4'서 특별 마스터로 맹활약…참가자 경험 살린 냉철하고 따…\" — 톱스타뉴스 등 76건이 함께 보도됐어요.",
    "related_naver": [
     "이찬원 콘서트",
     "이찬원예비신부",
@@ -630,19 +630,19 @@
      "from": "news"
     },
     {
+     "label": "이찬원 나이",
+     "from": "suggest"
+    },
+    {
      "label": "이찬원 결혼",
      "from": "suggest"
     },
     {
+     "label": "이찬원 동생",
+     "from": "suggest"
+    },
+    {
      "label": "이찬원 재산",
-     "from": "suggest"
-    },
-    {
-     "label": "이찬원 결혼 상대",
-     "from": "suggest"
-    },
-    {
-     "label": "이찬원 콘서트",
      "from": "suggest"
     }
    ],
@@ -688,8 +688,8 @@
   {
    "rank": 8,
    "keyword": "디스패치",
-   "prev_rank": 7,
-   "rank_change": "▼1",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 60,
    "news_count": 79,
@@ -781,105 +781,11 @@
   },
   {
    "rank": 9,
-   "keyword": "오늘",
-   "prev_rank": 8,
-   "rank_change": "▼1",
-   "traffic": "500+",
-   "heat_score": 56,
-   "news_count": 100,
-   "news_new_1h": 5,
-   "news_provider": "Google News",
-   "summary": "\"김민석, 오늘 당사서 신년인사회…盧묘역 참배·文예방도\" — 연합뉴스 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "오늘날씨",
-    "오늘의운세",
-    "오늘의집",
-    "오늘의금시세",
-    "오늘 날짜",
-    "오늘 서울 날씨",
-    "서울 오늘 날씨",
-    "오늘의날씨"
-   ],
-   "related_topics": [
-    {
-     "label": "오늘의",
-     "from": "news"
-    },
-    {
-     "label": "운세",
-     "from": "news"
-    },
-    {
-     "label": "1월",
-     "from": "news"
-    },
-    {
-     "label": "1일",
-     "from": "news"
-    },
-    {
-     "label": "오늘날씨",
-     "from": "suggest"
-    },
-    {
-     "label": "오늘의집",
-     "from": "suggest"
-    },
-    {
-     "label": "오늘의 날씨",
-     "from": "suggest"
-    },
-    {
-     "label": "오늘 서울 날씨",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "김민석, 오늘 당사서 신년인사회…盧묘역 참배·文예방도",
-     "source": "연합뉴스",
-     "published_at": "2027-01-01T05:00:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hMmc4LUFOSzNGcElXZ0VWUTJCYm5yQ3NiUGpKLUNlVGpaT3hkelBuOXItTllLT3J2ajBKYXFpSnBjWEVHRFV6NjUwblF3bzJfQ3d6MTM5aTBNbkHSAWBBVV95cUxQdkZ5dVpyZE54aGFQd0VWcmFWNHkxZE9HbUFRNEU0RE5vR0NiZ2IwMURoM2NLWUdtclFMZEdOc24xbHBNT1RRSkRoT3FudWwyLXNoZ0ZTck9aUUQwSEpTbE4?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "국힘, 오늘 현충원 참배·봉사활동…서울시당은 별도 신년인사회",
-     "source": "연합뉴스",
-     "published_at": "2027-01-01T05:00:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IUkVzVjdTMjZ1c1paUTJ4a3lpZ3hJOXE3ZzFRWUJZMGliY09BVGJfazhpTmdDNkJGMVlKeExBeGJLVl9SVWFmZWtIcWxZUjd5cTFTNFJTOFBUUjDSAWBBVV95cUxPZDV0c2R5SmRCc1llNWo1MWNMaV96Y19PelBXdlpSWDRXMlFUeEVUMzJHN2Roc2xPT2dUX0ZjcFFNbEVMWnNDZmFQNmdtRTl3c2lZcGFSN0FIc2Jfd3dtbjE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "1월 1일 [오늘의 역사] - 조선의 새해를 바꾼 태양력 시행",
-     "source": "캐어유 뉴스",
-     "published_at": "2027-01-01T05:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54a3MyVGlKcjR2ZEpnamR3cVZZMXVmM0FLOHJCQVA4Wk4yMVNGeW9NN0JpOHozWHp3djNHWVVrRDMxRy1NdG5paXc4NGtsWGl2SFUyTWExVUZxQWRKYkptRnZOVGp2a3VzT3o3MWVR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[기상속보]오늘날씨 정미년 새해 첫날 충남·전라 최고 20㎝ 눈 최저 영하 15도서울 낮 -8도...주말예보",
-     "source": "퍼블릭타임스",
-     "published_at": "2027-01-01T05:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56Y1pLdHprUW5WQ0lBeFFkVlcxaXZDMTM4VlVDREhDc3VOeXVINXdNLVhObnVQUmZxNC1pQkFNcGxmTG8wY2h4OHgxS2xnSWhCSi0weWNoN3pUa3FpUnphNWpiV1RvTFIzcFHSAW5BVV95cUxOUnFEZ2pQekc0RXV5a3FRRWFfSlJzZG9kcTNuMHI0WE9QZ3FvLUtGWXVkbWo1VW5wME1MTW9QZzBwZkM4T3dadG0wR1dmcVZnZm1qUFlEeGtXNHhLNFZLS1A3ZUVCT0xHSWotVm9BZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[더사주 오늘의 띠별 운세]",
-     "source": "매일신문",
-     "published_at": "2027-01-01T04:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zamstTUlrVUJsaTFaZ0ZsWGp0Y2t6UFlKYnZkVERENWQxcnRqUkZ5dU9XTTNMQkNGc25LQzh4MlZ4UHItN1RoUEljT2pzbW5EVVRFcGRnTlJndzFudkVIRWdR?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-01T00:10:00+09:00"
-  },
-  {
-   "rank": 10,
    "keyword": "이도현",
-   "prev_rank": 9,
-   "rank_change": "▼1",
+   "prev_rank": 10,
+   "rank_change": "▲1",
    "traffic": "100+",
-   "heat_score": 39,
+   "heat_score": 42,
    "news_count": 24,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -940,7 +846,7 @@
      "title": "‘이도현과 결별’ 임지연, 공식석상서 수줍 미소..男가수에 꽃받고 상복까지 [핫피플]",
      "source": "OSEN",
      "published_at": "2026-12-31T23:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1adktId0ZsTE8tWlZjTTZjLWRULUx3NU45aG1WdU9PcVY0UDNhWlU1RTVaUG4zMHJLNVM3WnctamlZeV9feFdYdlJrZEhoZWlfVWtV?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xWThqSUJEZUdrS3NudkdKSnNkMVZ0TGVNZ0hXZjlyN0wxd2gwcEZnelViZVJXak56aThBMEs5UTU0d3VvV0pETGFESFBtcmgwUkMxMg?oc=5",
      "provider": "google_news"
     },
     {
@@ -966,6 +872,100 @@
     }
    ],
    "pub_at": "2027-01-01T00:10:00+09:00"
+  },
+  {
+   "rank": 10,
+   "keyword": "황정음",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "2000+",
+   "heat_score": 48,
+   "news_count": 21,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"황정음 유튜브서 근황 공개…두 아들 육아와 일상 전해\" — 재경일보 등 21건이 함께 보도됐어요.",
+   "related_naver": [
+    "황정음 징역",
+    "황정음 강아지 이름",
+    "황정음 나무위키",
+    "황정음 이영돈",
+    "황정음 근황",
+    "황정음 리즈",
+    "황정음 염색약",
+    "황정음 드라마"
+   ],
+   "related_topics": [
+    {
+     "label": "예뻤는데",
+     "from": "news"
+    },
+    {
+     "label": "리프팅",
+     "from": "news"
+    },
+    {
+     "label": "옛날엔",
+     "from": "news"
+    },
+    {
+     "label": "어색해",
+     "from": "news"
+    },
+    {
+     "label": "황정음 이혼",
+     "from": "suggest"
+    },
+    {
+     "label": "황정음 남편",
+     "from": "suggest"
+    },
+    {
+     "label": "황정음 이영돈",
+     "from": "suggest"
+    },
+    {
+     "label": "황정음 김용준",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "황정음 유튜브서 근황 공개…두 아들 육아와 일상 전해",
+     "source": "재경일보",
+     "published_at": "2027-01-01T01:52:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5DRUZ2TnQtRlBYWHFCTnRwdER1V1UyZ1dTNnVXMEh4Nk1DbTBWR0EzekNDNWktY0h1eElOV3lUYVc0RjBhcm5NZWpLOA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "황정음 리프팅 후 근황 공개 “아직 어색해”",
+     "source": "재경일보",
+     "published_at": "2027-01-01T01:04:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQMFB1MGx3aHNrRXFKOUtIN3VQU2NwTFNjYV9JNVhudHVnVG53d1RNa1NLMDh1d2ptU2FpS3JDMERxdWFGQmxCOXM5Zw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "황정음, 얼굴 리프팅 시술 후 아직도 어색해…“옛날엔 엄청 예뻤는데”",
+     "source": "앳스타일",
+     "published_at": "2026-12-31T18:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0bGktTXQ1WjlGZ2hwZlVqeG1vSDI5Zmxja2tZckd3dHN1LXBnb2VVNzZzX09UaE1kQTQ4eDh4RDdnNzJ2ZVFCUlhFajl4N25EdW5OS1AwcmZPaTN2Q0djTU9ycnU4U0YwQUN30gFuQVVfeXFMTkVCOEhVQUtrRW1OYW1yY3dOOV85ZFV4dG5sSVFoOHBPZHNQTjNOZ1dFU0pMRUx5dnVwdlhzV1dsUkdlcjFwTHdEQzdCSVRqQWtSb1hVS19JZGU3NXg5NE9uSXBWN1l3SmZCMXk3clE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "황정음, 신년호 화보 촬영서 실리프팅 후 달라진 미소 언급",
+     "source": "스페셜경제",
+     "published_at": "2026-12-31T17:43:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNWVNrNFotWXlPLWMxOHdBZ1ZZZzNuSjlxNm5vSGtjcmg4blZBUlZUMzYwU1hNLU9qY1ZlREk1OUp2UENnN2pMSW5aVUFBVm9PWm9DdlJGUTBvWFBGNUdOQnlaTzB0ZE01ZmhGOA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "황정음, 두 아들 돌반지까지 팔았던 과거는 지웠다…단아한 미모로 전한 연말",
+     "source": "텐아시아",
+     "published_at": "2026-12-31T16:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zd3JmVV9aNlk1RTllOWJrVXVORTMwMURnbDZxTjViUHhYUkJVbENUN3hWa05ZOTROTUE1azlkd3VycGhKdktIRVlqSjg4UXQyUTRyeGtMYXE1YXc?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-01T00:00:00+09:00"
   }
  ],
  "daily": [
@@ -974,9 +974,9 @@
    "keyword": "새해 첫날",
    "heat_score": 100,
    "peak_heat": 100,
-   "appearances": 17,
+   "appearances": 18,
    "best_rank": 1,
-   "total_heat": 1640.0,
+   "total_heat": 1733.0,
    "news_count": 92,
    "traffic": "200000+",
    "summary": "\"새해 첫날부터 양양서 산불…인명피해 없어\" — SBS 뉴스 등 92건이 함께 보도됐어요.",
@@ -986,12 +986,12 @@
     "새해 첫날 데이트"
    ],
    "related_topics": [
-    "한파",
     "날씨",
-    "강추위"
+    "한파",
+    "영하"
    ],
    "first_seen": "2027-01-01T01:55:22+09:00",
-   "last_seen": "2027-01-01T05:25:19+09:00",
+   "last_seen": "2027-01-01T05:40:20+09:00",
    "in_realtime": true
   },
   {
@@ -999,9 +999,9 @@
    "keyword": "주가",
    "heat_score": 88,
    "peak_heat": 96,
-   "appearances": 18,
+   "appearances": 19,
    "best_rank": 1,
-   "total_heat": 1445.0,
+   "total_heat": 1521.0,
    "news_count": 100,
    "traffic": "2000+",
    "summary": "\"[美특징주]AMD, 中 반도체 수출규제 부담 지속…주가 2%↓\" — 이데일리 등 100건이 함께 보도됐어요.",
@@ -1011,22 +1011,22 @@
     "하이닉스 주가"
    ],
    "related_topics": [
-    "이유는",
     "52주",
+    "이유는",
     "최저치"
    ],
    "first_seen": "2027-01-01T01:40:26+09:00",
-   "last_seen": "2027-01-01T05:25:19+09:00",
+   "last_seen": "2027-01-01T05:40:20+09:00",
    "in_realtime": true
   },
   {
    "rank": 3,
    "keyword": "이상미",
-   "heat_score": 77,
+   "heat_score": 76,
    "peak_heat": 84,
-   "appearances": 19,
+   "appearances": 20,
    "best_rank": 1,
-   "total_heat": 1261.0,
+   "total_heat": 1322.0,
    "news_count": 36,
    "traffic": "1000+",
    "summary": "\"소연·이상미, MBC 가요대제전서 ‘잘 부탁드립니다’·‘퇴사할게여’ 합동무대\" — 재경일보 등 36건이 함께 보도됐어요.",
@@ -1041,17 +1041,17 @@
     "22년"
    ],
    "first_seen": "2027-01-01T01:25:20+09:00",
-   "last_seen": "2027-01-01T05:25:19+09:00",
+   "last_seen": "2027-01-01T05:40:20+09:00",
    "in_realtime": true
   },
   {
    "rank": 4,
    "keyword": "디스패치",
-   "heat_score": 75,
+   "heat_score": 74,
    "peak_heat": 80,
-   "appearances": 19,
+   "appearances": 20,
    "best_rank": 3,
-   "total_heat": 1230.0,
+   "total_heat": 1290.0,
    "news_count": 79,
    "traffic": "1000+",
    "summary": "\"디스패치 1월 1일 열애설 뜰까…역대 커플은?\" — 스포츠월드 등 79건이 함께 보도됐어요.",
@@ -1066,20 +1066,20 @@
     "열애설"
    ],
    "first_seen": "2027-01-01T01:25:20+09:00",
-   "last_seen": "2027-01-01T05:25:19+09:00",
+   "last_seen": "2027-01-01T05:40:20+09:00",
    "in_realtime": true
   },
   {
    "rank": 5,
    "keyword": "이찬원",
-   "heat_score": 73,
+   "heat_score": 72,
    "peak_heat": 78,
-   "appearances": 19,
+   "appearances": 20,
    "best_rank": 2,
-   "total_heat": 1195.0,
-   "news_count": 77,
+   "total_heat": 1253.0,
+   "news_count": 76,
    "traffic": "200+",
-   "summary": "\"이찬원, '미스터트롯4'서 특별 마스터로 맹활약…참가자 경험 살린 냉철하고 따…\" — 톱스타뉴스 등 77건이 함께 보도됐어요.",
+   "summary": "\"이찬원, '미스터트롯4'서 특별 마스터로 맹활약…참가자 경험 살린 냉철하고 따…\" — 톱스타뉴스 등 76건이 함께 보도됐어요.",
    "related_naver": [
     "이찬원 콘서트",
     "이찬원예비신부",
@@ -1091,7 +1091,7 @@
     "KBS"
    ],
    "first_seen": "2027-01-01T01:25:20+09:00",
-   "last_seen": "2027-01-01T05:25:19+09:00",
+   "last_seen": "2027-01-01T05:40:20+09:00",
    "in_realtime": true
   },
   {
@@ -1099,9 +1099,9 @@
    "keyword": "멜론",
    "heat_score": 71,
    "peak_heat": 81,
-   "appearances": 18,
+   "appearances": 19,
    "best_rank": 2,
-   "total_heat": 1165.0,
+   "total_heat": 1226.0,
    "news_count": 51,
    "traffic": "200+",
    "summary": "\"볼거리 '쿠플' 뜨고 들을거리 '멜론' 주춤… 토종 플랫폼 희비\" — 파이낸셜뉴스 등 51건이 함께 보도됐어요.",
@@ -1116,20 +1116,20 @@
     "강렬하게"
    ],
    "first_seen": "2027-01-01T01:40:26+09:00",
-   "last_seen": "2027-01-01T05:25:19+09:00",
+   "last_seen": "2027-01-01T05:40:20+09:00",
    "in_realtime": true
   },
   {
    "rank": 7,
    "keyword": "new year's day",
-   "heat_score": 65,
+   "heat_score": 66,
    "peak_heat": 77,
-   "appearances": 14,
+   "appearances": 15,
    "best_rank": 1,
-   "total_heat": 1064.0,
-   "news_count": 41,
+   "total_heat": 1138.0,
+   "news_count": 40,
    "traffic": "1000+",
-   "summary": "\"CORTIS Community Post - happy new year😚\" — Weverse 등 41건이 함께 보도됐어요.",
+   "summary": "\"홍콩 2027년 새해 첫날 신정 공휴일…주홍콩총영사관 오늘 휴무\" — 데일리홍콩 등 40건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     "Year",
@@ -1137,34 +1137,42 @@
     "Sunrise"
    ],
    "first_seen": "2027-01-01T02:21:41+09:00",
-   "last_seen": "2027-01-01T05:25:19+09:00",
+   "last_seen": "2027-01-01T05:40:20+09:00",
    "in_realtime": true
   },
   {
    "rank": 8,
    "keyword": "황정음",
-   "heat_score": 62,
+   "heat_score": 61,
    "peak_heat": 80,
-   "appearances": 19,
+   "appearances": 20,
    "best_rank": 1,
-   "total_heat": 1014.0,
+   "total_heat": 1062.0,
    "news_count": 21,
    "traffic": "2000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
+   "summary": "\"황정음 유튜브서 근황 공개…두 아들 육아와 일상 전해\" — 재경일보 등 21건이 함께 보도됐어요.",
+   "related_naver": [
+    "황정음 징역",
+    "황정음 강아지 이름",
+    "황정음 나무위키"
+   ],
+   "related_topics": [
+    "예뻤는데",
+    "리프팅",
+    "옛날엔"
+   ],
    "first_seen": "2027-01-01T01:10:22+09:00",
-   "last_seen": "2027-01-01T05:10:20+09:00",
-   "in_realtime": false
+   "last_seen": "2027-01-01T05:40:20+09:00",
+   "in_realtime": true
   },
   {
    "rank": 9,
    "keyword": "이도현",
    "heat_score": 52,
    "peak_heat": 62,
-   "appearances": 19,
+   "appearances": 20,
    "best_rank": 4,
-   "total_heat": 851.0,
+   "total_heat": 893.0,
    "news_count": 24,
    "traffic": "100+",
    "summary": "\"이도현과 결별 후 임지연, 허남준과 베스트 커플상\" — 국제뉴스 등 24건이 함께 보도됐어요.",
@@ -1179,33 +1187,25 @@
     "이병헌"
    ],
    "first_seen": "2027-01-01T01:25:20+09:00",
-   "last_seen": "2027-01-01T05:25:19+09:00",
+   "last_seen": "2027-01-01T05:40:20+09:00",
    "in_realtime": true
   },
   {
    "rank": 10,
    "keyword": "오늘",
-   "heat_score": 50,
+   "heat_score": 47,
    "peak_heat": 59,
    "appearances": 14,
    "best_rank": 8,
    "total_heat": 823.0,
    "news_count": 100,
    "traffic": "500+",
-   "summary": "\"김민석, 오늘 당사서 신년인사회…盧묘역 참배·文예방도\" — 연합뉴스 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "오늘날씨",
-    "오늘의운세",
-    "오늘의집"
-   ],
-   "related_topics": [
-    "오늘의",
-    "운세",
-    "1월"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2027-01-01T02:21:41+09:00",
    "last_seen": "2027-01-01T05:25:19+09:00",
-   "in_realtime": true
+   "in_realtime": false
   }
  ],
  "yesterday": {
@@ -1214,5 +1214,5 @@
   "news_count": 53,
   "at": "2026-12-31T23:55:39+09:00"
  },
- "daily_runs": 24
+ "daily_runs": 25
 }
