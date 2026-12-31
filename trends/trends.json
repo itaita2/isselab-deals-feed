@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-31",
- "updated_at": "2026-12-31T12:25:23+09:00",
- "updated_at_unix": 1798687523,
+ "updated_at": "2026-12-31T12:40:24+09:00",
+ "updated_at_unix": 1798688424,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 9,
+   "ok": 8,
    "total": 10
   },
   "google_suggest": {
@@ -22,31 +22,31 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 9,
-   "total": 597,
+   "ok": 10,
+   "total": 575,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 1,
-   "total": 12,
-   "http": 200
+   "ok": 0,
+   "total": 0,
+   "http": null
   },
   "news_provider_last": "google_news",
-  "news_provider": "Bing News · Google News",
-  "fetched_at": "2026-12-31T12:25:23+09:00"
+  "news_provider": "Google News",
+  "fetched_at": "2026-12-31T12:40:24+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "해병대",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "500+",
-   "heat_score": 96,
+   "prev_rank": 1,
+   "rank_change": "-",
+   "traffic": "1000+",
+   "heat_score": 100,
    "news_count": 100,
    "news_new_1h": 6,
    "news_provider": "Google News",
-   "summary": "\"해병 1사단 작전통제권 53년 만에 육군서 해병대 품으로\" — 대경일보 등 100건이 함께 보도됐어요.",
+   "summary": "\"해병 1사단 작전통제권 53년 만에 해병대로 환원, 준4군 체제 첫발\" — 파이낸셜뉴스 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "해병대 지원",
     "해병대 복무기간",
@@ -71,7 +71,7 @@
      "from": "news"
     },
     {
-     "label": "청새치",
+     "label": "계약",
      "from": "news"
     },
     {
@@ -93,6 +93,20 @@
    ],
    "articles": [
     {
+     "title": "해병 1사단 작전통제권 53년 만에 해병대로 환원, 준4군 체제 첫발",
+     "source": "파이낸셜뉴스",
+     "published_at": "2026-12-31T12:22:27+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ycGNXd1I5WUlGWDl2NEM1ZGVpdGt0SzBzV1lXNVpYQ09IS2RIbTB0cnRCTkk1eVZnSkdTVzFEeHdJaHB4Y2N6WFRnM1NFZ28xVGhTdW9UTFExdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "해병 1사단 작전통제권, 육군서 해병대로 전환",
+     "source": "재경일보",
+     "published_at": "2026-12-31T12:15:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UbzlfTERXb1RPbWRRMkEzVnZXaWVFb3JsXzhHUmlKYy1zb04wUnYtaU1scll2NGpTZ05xeGE5aUNNYlNmQ3BaSDNoMA?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "해병 1사단 작전통제권 53년 만에 육군서 해병대 품으로",
      "source": "대경일보",
      "published_at": "2026-12-31T11:58:50+09:00",
@@ -112,20 +126,6 @@
      "published_at": "2026-12-31T11:50:53+09:00",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QNmNEMHk2QXUwWUtDV0ZhTERXdEJwTW5pc3ZPQ0ctb0ppRzVWR25IYVUwaE1KNTZOQm5oblptcF9EaDA1TVFpUFVtWjRVYm5DbjVTbjZlZ2ZPY2vSAWBBVV95cUxPQjdLMGZIUGRDbjVmUEdoWWpFc1dOeGRuU0xsSDE2ZGcxUzBxT2o1U19HRzBmQmJLSFRUNlNDU1dySjZKbnJMa0lfc0xEeTB4XzN4Q09lQmpSU015QzJud3Y?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "해병 1사단 작전통제권, 53년 만에 육군서 해병대로 전환",
-     "source": "한겨레",
-     "published_at": "2026-12-31T11:48:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBYVFORW1KUW82LWN0WnhsZlBTMk9pZWpJdGh4YXNzUG0xdDlkbFdaSGFtYUoyRGEwSFB5R0JQd0tUUnpoeDRNUFZZNms4NmJ4b2ZMeS1UTmI0Nm5lUnliTTctWUQwaV9y?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "해병대 장성 인사…신병들과 함께 비 맞은 김수용 장군, 포항 해병대 1사단장에",
-     "source": "경북매일",
-     "published_at": "2026-12-31T11:38:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYRUJ6VzR3UHh6T1lmU0dfZXQ5SkRxWmZ3MmRvQU5HSmo4OXdmUWdvYUFXVV9HZDh5d2R4V084dVkydGlyd3dicHBhaVpLSkVKOTBfanhZbjB5UQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-31T11:20:00+09:00"
@@ -133,14 +133,14 @@
   {
    "rank": 2,
    "keyword": "이승우",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 84,
-   "news_count": 24,
-   "news_new_1h": 2,
+   "news_count": 25,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"K리그1도 아닌 K리그2서 전체 연봉 1위 나왔다... 세징야 무려 20억50…\" — 스타뉴스 등 24건이 함께 보도됐어요.",
+   "summary": "\"K리그1도 아닌 K리그2서 전체 연봉 1위 나왔다... 세징야 무려 20억50…\" — 머니투데이 등 25건이 함께 보도됐어요.",
    "related_naver": [
     "축구 이승우",
     "이승우 이적",
@@ -153,19 +153,19 @@
    ],
    "related_topics": [
     {
-     "label": "세징야",
-     "from": "news"
-    },
-    {
      "label": "K리그",
      "from": "news"
     },
     {
-     "label": "국내",
+     "label": "세징야",
      "from": "news"
     },
     {
      "label": "연봉",
+     "from": "news"
+    },
+    {
+     "label": "국내",
      "from": "news"
     },
     {
@@ -188,9 +188,16 @@
    "articles": [
     {
      "title": "K리그1도 아닌 K리그2서 전체 연봉 1위 나왔다... 세징야 무려 20억5000만원, 국내 선수는 이승우 17억6000만원",
-     "source": "스타뉴스",
+     "source": "머니투데이",
      "published_at": "2026-12-31T12:14:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZdEczVnJ0OElyMWlPQm52ZXRhRDA3RUd5YXlmNE1iRXBRdUczdUJZR1NhazQwdGs3aUlWNDhueFVlcmdEbUk5dGpGSWJtbzRKVFlJd3dKSUpvOWF1Q1RsNDZTVDFudmlWTlpCV0ZQdjk4cUJZLXc?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96YXg3eUZkdmE5WXc1bUc2eXN0Zy1HZk51Z0ZLZFpodEVBVFVCaGhmUENKZXJ4WVJmVlo1a2ZCQkMtQkhZb05kXzlOUnBzd2trZDZ3eXhMdG50TktHQ01CaEJJLXhnb3B3a0HSAW9BVV95cUxNNHFGOGo3S2hYaTVzMk9yOUtET1BYYTByUzJPNW41WEhLUnBsUzNROGpSOC1Dd1dZczVBRTkyb1BreE52MnpRckZyUWJXa0FPQnVxcWVCRlVIUmtCbW8wRU0wTzZxRThmVDFocG9Nb28?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "2026년 K리그, ‘이 팀’이 돈 제일 많이 썼다...연봉 1위는 이승우",
+     "source": "매일경제",
+     "published_at": "2026-12-31T12:04:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94LXNRT0Q4NEI1VzlUWXdWVXNPUERKUHB0NHZ3ZzZJZkFaSjN4andoWmhaYi1ZcHN0WmFRVWlOMFMxQTF4NXl4UVMxOGJfTHNhYTRn?oc=5",
      "provider": "google_news"
     },
     {
@@ -213,24 +220,66 @@
      "published_at": "2026-12-31T10:58:52+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40U3phNGluUHhxdmZwMWxVN0t6RmVJc2ZxZ0V3S2d0Y18xcVdoNUFqMnNya3NKS0kwWURkeHdDdGZ1M2ROYWhRRFFOalgxYlZZZHhuaXpwWEcwdEVLX0FIbUtKNXc?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "[공식발표] 국내 선수 최고 연봉 이승우 17억 6000만원→전체 1위는 세징야…대전은 연봉 지출 1위 구단",
-     "source": "마이데일리",
-     "published_at": "2026-12-31T10:46:37+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uYnhCc1VPTTJCai0yS0tYUlJybl9DcmVvSEg0clhQaEJmYW92dU55Mlk0Y1FTc2dwQ08tcmFHbGxQSkpCZTBpT3RWUTV6Smw4SlQ2YjdHblAxSXhXNXlUMQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-31T11:20:00+09:00"
   },
   {
    "rank": 3,
-   "keyword": "청년문화패스",
+   "keyword": "новый год",
    "prev_rank": null,
    "rank_change": "NEW",
    "traffic": "100+",
-   "heat_score": 70,
+   "heat_score": 55,
+   "news_count": 1,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"Итоги региона: новые возможности для учебы,…\" — “Адырна” ұлттық порталы 보도로 순위에 올랐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "новый год на корейском",
+     "from": "suggest"
+    },
+    {
+     "label": "новый год 2027",
+     "from": "suggest"
+    },
+    {
+     "label": "новый год рисунок",
+     "from": "suggest"
+    },
+    {
+     "label": "новый год 2009",
+     "from": "suggest"
+    },
+    {
+     "label": "новый год в харбине",
+     "from": "suggest"
+    },
+    {
+     "label": "новый год новый год",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "Итоги региона: новые возможности для учебы, развития и здоровья жителей Карагандинской области",
+     "source": "“Адырна” ұлттық порталы",
+     "published_at": "2026-12-29T05:45:10+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1fYmZHcm56N3hfQmNiUTdFSmw4dlJDMzZxME5xNUtMVEQwR1haRkhqTkJtMDgyd2c3RVJmZEZQVzJvVE80Vi01NA?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-31T11:10:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "청년문화패스",
+   "prev_rank": 3,
+   "rank_change": "▼1",
+   "traffic": "100+",
+   "heat_score": 67,
    "news_count": 18,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -284,7 +333,7 @@
      "title": "34세 직장인도 매년 15만원 받는다...2027년 달라지는 ‘청년문화패스’",
      "source": "더쎈뉴스",
      "published_at": "2026-12-31T10:36:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56ejFqNXJBc3h2b3gzYzZER0VKMlBHNVd4U2JLS3lsdGRvdDFXLUs4amFXUy14b3FZem1JZ3IxcG9EWDRwQmdEaHIwUzlqcTJCMEVfRDJILWJ5bF9za3BUSmphamJROUZ0?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNWUZ2RXNKMkZJUGFSWEdkUEllT1pKVElGVUtMY2RYajdzME1HT0FkREdhNjVCb0tSWjFrd0hnaVNKRXE5Nlp3TC04d2pVX0FaOVM5bnFFV2p2NFVZekM5Ny1feVB5SUU?oc=5",
      "provider": "google_news"
     },
     {
@@ -309,26 +358,26 @@
      "provider": "google_news"
     },
     {
-     "title": "청년문화패스 19~34세 확대…반값여행 40만명 지원[새해 달라지는 것]",
-     "source": "뉴시스",
+     "title": "청년문화패스 내년 34세까지 확대…반값여행 40만 명 지원",
+     "source": "뉴스1",
      "published_at": "2026-12-31T10:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RV0U5MVJycG82am9Xd0s1V1dCem10S0tlZThJbi1VSmtNSDdDRXdHQk9hTTYyRU1wQnpfMW5sVF95OFg3dk5DTlFtMmQ1U2JpUXBRM2JsczZ6YTNJTzAtONIBeEFVX3lxTE03XzhYelFCaEt6Z1ZOSGJTMDR4TGd0S1RkYzdpNzVsNHJVMUZvOUxzdEFPWTMzOVU2QW1TenRzV2VfZ0NPOU5tYkQ1cm45LVZBS3IyX3J0MEctazZvMWtVRVNQbEgyX0U4YmJiQ0dqZE9wcHRVMFNDaA?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WOGRCdEtURUszQXhpdGtxSFIzMEhGcWt5M2VzQTZ6QV83T1VZUkFLRkhrbTljNzN5UVE3TDk2UjM0S0R3bV9YcThId0x1REZEbFFTMFlrb2JfeWFBbC1EYW1vVlg0Q2Frd3c?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-31T11:10:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "하나은행",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 4,
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 87,
-   "news_count": 98,
-   "news_new_1h": 7,
+   "heat_score": 84,
+   "news_count": 100,
+   "news_new_1h": 4,
    "news_provider": "Google News",
-   "summary": "\"하나은행 신용대출 1억 한도 푼다…새해 은행권 대출 정상화\" — 한국신용신문 등 98건이 함께 보도됐어요.",
+   "summary": "\"하나은행 인도네시아 법인서 14억원 규모 금융사고…외부 비정상 접근 추정\" — 알파경제 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "하나은행 고객센터",
     "하나은행 atm",
@@ -345,11 +394,11 @@
      "from": "news"
     },
     {
-     "label": "대출",
+     "label": "새해",
      "from": "news"
     },
     {
-     "label": "새해",
+     "label": "대출",
      "from": "news"
     },
     {
@@ -374,6 +423,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "하나은행 인도네시아 법인서 14억원 규모 금융사고…외부 비정상 접근 추정",
+     "source": "알파경제",
+     "published_at": "2026-12-31T12:23:10+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WckZ6X1lmck1PTXVRSm9HMjlxZkl6SWU4MFNUWFNNZjNfNmFUWGpzcGVJa2R0eXBkdnlJMHBoTExhNjg0RDJGcll4ZWUzVWVLWUJaQndTakhZdkJ5T01WUF9QNzBMY2NGVUM1aXNB?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "하나은행 신용대출 1억 한도 푼다…새해 은행권 대출 정상화",
      "source": "한국신용신문",
@@ -401,24 +457,17 @@
      "published_at": "2026-12-31T11:36:21+09:00",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZZ1JVUXQwYjhYbWU1M2IxdlJwNkJDOTdBVVhjOFpiaGFqSy1tYk1QcEo2eWRhSC0yVWtXSzlZLTlVT3loT1Y3eXFDYlNDRTlTSF9lN0lzQ0xWZGp0Wk9HM9IBeEFVX3lxTFBzamN6ZUctRWFfeGR5amsyaUNHendwcFhaV0U0VjlxLWFabjVhSFd0N0gzZWtHcnNfUm9YNk52U1JuYm9ka3l3R0gwY1BOdmNERWVfMFhuTGlMcmJaVTVuQmhpeTdPelBMZi10TjVqdlpkN0Qwb3BQUg?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "새해 은행권 대출 빗장 풀린다···국민·하나銀 제한 완화",
-     "source": "서울파이낸스",
-     "published_at": "2026-12-31T11:30:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jYnV6ZVpqN1BocDNXemZyU0Npb2lOWGlxX3l3TU91ZXhyR0xoaG13WWxFRHRvd1E3a2hGbG1MWkxoUURkZ1hicmxUcXhVU21LeUk4a1FneVFZc3lsQUlHZlhSUS1fcS1aWEE?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-31T11:10:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "피닉스 대 필라데피아",
-   "prev_rank": 1,
-   "rank_change": "▼4",
+   "prev_rank": 5,
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 58,
+   "heat_score": 55,
    "news_count": 1,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -442,16 +491,16 @@
    "pub_at": "2026-12-31T11:00:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "롯데하이마트",
-   "prev_rank": 2,
-   "rank_change": "▼4",
+   "prev_rank": 6,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 62,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"[위클리오늘] 쿠팡, 롯데하이마트(12.31)\" — 위클리오늘 등 12건이 함께 보도됐어요.",
+   "heat_score": 71,
+   "news_count": 73,
+   "news_new_1h": 2,
+   "news_provider": "Google News",
+   "summary": "\"롯데하이마트, 1월 신년 행사…갤럭시Z폴드8 107만원\" — 재경일보 등 73건이 함께 보도됐어요.",
    "related_naver": [
     "롯데하이마트몰",
     "롯데하이마트 재고조회",
@@ -468,15 +517,15 @@
      "from": "news"
     },
     {
-     "label": "가전",
+     "label": "난방가전",
      "from": "news"
     },
     {
-     "label": "혜택",
+     "label": "매출",
      "from": "news"
     },
     {
-     "label": "구독",
+     "label": "세일",
      "from": "news"
     },
     {
@@ -498,54 +547,54 @@
    ],
    "articles": [
     {
+     "title": "롯데하이마트, 1월 신년 행사…갤럭시Z폴드8 107만원",
+     "source": "재경일보",
+     "published_at": "2026-12-31T11:51:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9oQjJtVmJpc0JRT29Hdm5MUVhjclphNnhnUUMxRlZjWnRPanE3dEJ4ZEgxSF9XeTZWdnhWV1dpRmNwZ1Y3Q0Vhb0hhbw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "롯데하이마트 폴드8 107만원…새해 가전·유통 할인",
+     "source": "재경일보",
+     "published_at": "2026-12-31T11:50:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB2OFhOT2JKeEVkVW43b28tbjFNbkVnekotRVpDYllpM3k4SE0yMVBnb3duSE9nRnFTS1E3ZFduN3E1Si00RUZnbTFNOA?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "[위클리오늘] 쿠팡, 롯데하이마트(12.31)",
      "source": "위클리오늘",
-     "published_at": "2026-12-30T21:13:00+09:00",
-     "url": "https://www.weeklytoday.com/news/articleView.html?idxno=807448",
-     "provider": "bing_news"
+     "published_at": "2026-12-31T10:13:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqdWtybVBsM2FZWnctbHZwbGQ4dDlMd0RDY2NnY0VzWnFzWlRTb3pKZWdqWTZVQW1rRTRiSHhpLVRMbGlqNkcwaWZTdWFhN1poQkpRYlUxbzhmcGdCSUd4NU1sVUVwLWNXTUxmSEZn?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "롯데하이마트, 새해 가전 구매 혜택 강화···리워드 도입",
-     "source": "현대경제신문",
-     "published_at": "2026-12-30T17:52:00+09:00",
-     "url": "https://www.finomy.com/news/articleView.html?idxno=271520",
-     "provider": "bing_news"
+     "title": "올리브영 오프라인, 실질 판매수수료율 10%p 하락…롯데하이마트는 소폭 상승",
+     "source": "소비자가 만드는 신문",
+     "published_at": "2026-12-31T06:10:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CMTBXbEJDYkxhXzNuamhnWUVuQUNOOHVRM3lvaXd3LW5ZRUM2cFBWb3JqMzA1aVpLeFRyU3hTd0Q2bjI3SWVvanR3OFd0Sl9fUlhucWR4V0JITWktajZqbGJkaEM5Z2VHWU1WSzRlWFYxQ1k?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "[유통레이더] 신세계백화점, 롯데백화점, 현대백화점, 이마트, 롯데하이마트, CJ온스타일 外",
-     "source": "데일리한국",
-     "published_at": "2026-12-30T17:25:00+09:00",
-     "url": "https://daily.hankooki.com/news/articleView.html?idxno=1440073",
-     "provider": "bing_news"
-    },
-    {
-     "title": "롯데하이마트, 새해 가전 할인전…구독·적립 혜택 강화",
-     "source": "스페셜경제",
-     "published_at": "2026-12-30T16:04:00+09:00",
-     "url": "https://www.speconomy.com/news/articleView.html?idxno=421415",
-     "provider": "bing_news"
-    },
-    {
-     "title": "롯데하이마트, 새해 첫 세일…가전 할인·구독 혜택 확대",
-     "source": "핀포인트뉴스",
-     "published_at": "2026-12-30T15:23:00+09:00",
-     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519239",
-     "provider": "bing_news"
+     "title": "롯데하이마트, 새해 첫 세일에 밥솥·청소기 '0원 구독'…1% 적립도 신설",
+     "source": "뉴스웍스",
+     "published_at": "2026-12-30T22:01:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ObGdUcHRqdmlwSGQ3N3ZQOGh4U0VQSlNaQ1J4TV9JSl81VWVZYS1VdXVqdV9zc2xGY2JJdGdJdlpDT1h4NF9waDNnT3EzRERUdDdWYWtZTmpnQ3J1c3huWFZpeDVXQlJqWS1DRw?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-31T10:40:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "전북은행",
-   "prev_rank": 3,
-   "rank_change": "▼4",
+   "prev_rank": 7,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 65,
-   "news_count": 59,
+   "heat_score": 62,
+   "news_count": 60,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"[인사] 전북은행\" — 한국사회복지저널 등 59건이 함께 보도됐어요.",
+   "summary": "\"[인사] 전북은행\" — 한국사회복지저널 등 60건이 함께 보도됐어요.",
    "related_naver": [
     "전북은행 고객센터",
     "전북은행 지점",
@@ -630,16 +679,16 @@
    "pub_at": "2026-12-31T10:40:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "정부",
-   "prev_rank": 4,
-   "rank_change": "▼4",
+   "prev_rank": 8,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 66,
+   "heat_score": 63,
    "news_count": 100,
-   "news_new_1h": 17,
+   "news_new_1h": 14,
    "news_provider": "Google News",
-   "summary": "\"돔구장 유치 고배 마신 충남···박수현 “추가 건설 정부에 건의할 것”\" — 경향신문 등 100건이 함께 보도됐어요.",
+   "summary": "\"모바일 신분증부터 정부 혜택까지…정부24 '내 지갑' 60종 서비스 통합\" — 지디넷코리아 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "정부24",
     "정부24시",
@@ -664,7 +713,7 @@
      "from": "news"
     },
     {
-     "label": "선정",
+     "label": "내년",
      "from": "news"
     },
     {
@@ -676,15 +725,22 @@
      "from": "suggest"
     },
     {
-     "label": "정부24시",
+     "label": "정부25",
      "from": "suggest"
     },
     {
-     "label": "정부25",
+     "label": "정부23",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "모바일 신분증부터 정부 혜택까지…정부24 '내 지갑' 60종 서비스 통합",
+     "source": "지디넷코리아",
+     "published_at": "2026-12-31T12:35:25+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VNmFFRkphcDc4Tkx1NkctRndJRXMzSV83WkxzRFRIRVhycGtIQVpvY25aVHRhZDB0bFlWVHZFRC1FckYwWDBqek1pMU9adU12TkNmbkJ3?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "돔구장 유치 고배 마신 충남···박수현 “추가 건설 정부에 건의할 것”",
      "source": "경향신문",
@@ -712,28 +768,21 @@
      "published_at": "2026-12-31T12:00:02+09:00",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiR2p4Q2tGa0ZOa2dmdEZpSVRTdEdnaFJrOXlBSGhERUNvb3hScnB2Y1hCWWZlVXZvRUQxU0FhdWZDUkd3T3hVMVZ4bEJXMjNtYjBkcnU2SnlpSnfSAWBBVV95cUxORHBMSmFwenBoYXl3VGJZdEp6alZWMW1EZzMyd3lZUjY1NTNkLXZzVUtGT2F3V1RYQ3ZlZm16X2kzNGxUeWVpUmFxeExBVktIRWt2SURYVHU1eHM1cDExdkI?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "정부24 '내 지갑'서 공공서비스 60종 한눈에…상훈 이력도 조회",
-     "source": "전자신문",
-     "published_at": "2026-12-31T12:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBhMk9DMUZVRWFrUjdqdTQ4SmN2VTF4anQ4R20xdDJlTHF5LW5PODMwcUJTNXpKMF9XWUpmUzItZkVIT09wc3N5czBpV0RGdw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-31T10:40:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "연휴",
-   "prev_rank": 5,
-   "rank_change": "▼4",
+   "prev_rank": 9,
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 76,
+   "heat_score": 73,
    "news_count": 97,
-   "news_new_1h": 3,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"한진트래블, 와카야마 남부 시라하마 설 연휴 직항 전세기로 열린다\" — 디스커버리뉴스(DISCOVERYNEWS) 등 97건이 함께 보도됐어요.",
+   "summary": "\"바다 전망부터 황리단길·안국까지…투썸플레이스, 새해 연휴 특화 매장 3곳 소개\" — 뉴스탭 등 97건이 함께 보도됐어요.",
    "related_naver": [
     "연휴 뜻",
     "2027 설 연휴",
@@ -754,7 +803,7 @@
      "from": "news"
     },
     {
-     "label": "성탄절",
+     "label": "성탄",
      "from": "news"
     },
     {
@@ -779,6 +828,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "바다 전망부터 황리단길·안국까지…투썸플레이스, 새해 연휴 특화 매장 3곳 소개",
+     "source": "뉴스탭",
+     "published_at": "2026-12-31T12:16:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyeUxlemhoUkRrQUdMMFFYY0prcjNvOGY2cFBqU1UzVnlDa2tCc0d6WTJTSHRscFNZWnZzRWE2aXEyYlA4ZndWVkZMbkZ4TVZfay1GRTFEc29tQVd4ajIxdDB6bUFtQUhwYjVOaQ?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "한진트래블, 와카야마 남부 시라하마 설 연휴 직항 전세기로 열린다",
      "source": "디스커버리뉴스(DISCOVERYNEWS)",
@@ -806,107 +862,6 @@
      "published_at": "2026-12-31T11:22:38+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9yVDF2bHdMZUpNWmk5amU5dDBDNE9xQVpMZ3JnckpnMEJrZTM2YXlMS2phdjZ6aUlZcjlCcTF2b01Bd1lMYjRveEVTWkczUHdpV2M1eFBzQklWWkIxeWtMZEVGLUp4Zw?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "[날씨체크] 새해 첫날, 매서운 한파···연휴 내내 추위 이어져",
-     "source": "대구MBC",
-     "published_at": "2026-12-31T11:13:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBkcXVHMlo5NTRGNV8ycGJ3b2lneGVBZG4xV0k0S0lZWk11dzI2aEo4cC1SYWNzTElZdWJkWFBld3RyXzFMZHVXY0V3NEg?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-31T10:20:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "캄보디아",
-   "prev_rank": 6,
-   "rank_change": "▼4",
-   "traffic": "1000+",
-   "heat_score": 73,
-   "news_count": 100,
-   "news_new_1h": 3,
-   "news_provider": "Google News",
-   "summary": "\"국제우편·캐리어에 숨겨 183억 마약 유통…‘캄보디아 마약왕’ 등 2명 송치\" — 한국NGO신문 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "캄보디아 납치",
-    "캄보디아 여행",
-    "캄보디아 환율",
-    "캄보디아 시간",
-    "캄보디아 날씨",
-    "캄보디아 수도",
-    "캄보디아 언어",
-    "경주 캄보디아"
-   ],
-   "related_topics": [
-    {
-     "label": "공무원",
-     "from": "news"
-    },
-    {
-     "label": "구금",
-     "from": "news"
-    },
-    {
-     "label": "경주시",
-     "from": "news"
-    },
-    {
-     "label": "캄보디아서",
-     "from": "news"
-    },
-    {
-     "label": "캄보디아 공무원 구금",
-     "from": "suggest"
-    },
-    {
-     "label": "캄보디아 여행 금지",
-     "from": "suggest"
-    },
-    {
-     "label": "캄보디아 공무원",
-     "from": "suggest"
-    },
-    {
-     "label": "캄보디아 수도",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "국제우편·캐리어에 숨겨 183억 마약 유통…‘캄보디아 마약왕’ 등 2명 송치",
-     "source": "한국NGO신문",
-     "published_at": "2026-12-31T11:47:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xYlFQQzV4bTNNUmY0VmxBRzgwS1d3c1Rodm52dzNjZXcxVVp3eEJpd1V0WVBQOWRieXp4eWZ5ZUNTYUpvMHJKaFVnWUsyYVlkcG9lZ01fWDJpc2RBaGZKTHRib1dmYmxH?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'캄보디아 마약왕' 등 2명 구속 송치… 필로폰·헤로인 183억 원대 밀반입·유통",
-     "source": "경기신문",
-     "published_at": "2026-12-31T11:45:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BWEdsYUJubXJHT0NkTUdVWk5kTUJsaHhuNjZ1RDdxdzhId1ZVaG9nYXhVbXFOblZrbUFmaVBwM1hjYmpQSEtWU0lJcWRQc0xVWHAtMXJmUmlxQjJtcUtaQk9R?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "인천경찰청, 캄보디아발 마약 45.85kg 밀반입 적발…유통책 2명 구속 송치",
-     "source": "THE NEWS",
-     "published_at": "2026-12-31T11:30:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TUTBENWpzSHNHSXo5UFpHdDVlLU9TUlhGanRuSGNvdHVIOWx1TjY0dkhuVXBCN0dReElsbnJOMWRLbDdDS2xGWjkteVJua2pPUjk4QmZDd0RpMzlZTmtScm12YWEzb2xDbVlZ0gFvQVVfeXFMTkVUSkJHNVdsVVBHRXQyRmNkT1pULXZxcllReko4cS0xUVBHVXpUZjlQZFUyOHhQVzg1cDBuOTNEM3Z1U3NQMEJRaHVrdVZFR1U0ekxjTV9IY3lZRVdiLUNqTlo2VW9sNzNTdEpOUDhJ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "캄보디아 교도소 수감 중 국내 마약 판매한 2명 소환 송치",
-     "source": "한겨레",
-     "published_at": "2026-12-31T11:16:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QY0VQOWxleXpULUhxWU1udzRIOHlZNGhMdzJPOXQ0UDZEcWotRkNEdGF2Y3NRa3hZaE1ZdGhSODBObnI4U2U0SF9hdThRMFNEWHVKb1gtSGQ3dDhONF8wdWhoWQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "캄보디아서 183억 상당 마약 국내 밀반입…총책 2명 구속 송치",
-     "source": "경인일보",
-     "published_at": "2026-12-31T11:14:43+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6N0NCa0NRLWtocU1ENTJEdGI3ekNOSnMzY3c4ZmdhZVRwRDB0MlFhUGRXalBibG5sTEx0ZFFKaDVSV283dWRTaTVaZE01ei1IQmc?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-31T10:20:00+09:00"
@@ -932,35 +887,35 @@
   },
   {
    "rank": 2,
-   "keyword": "올리브영",
-   "heat_score": 88,
-   "peak_heat": 92,
-   "appearances": 19,
-   "best_rank": 1,
-   "total_heat": 1466.0,
-   "news_count": 94,
-   "traffic": "1000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-31T00:55:45+09:00",
-   "last_seen": "2026-12-31T05:25:24+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 3,
    "keyword": "사찰",
-   "heat_score": 88,
-   "peak_heat": 85,
-   "appearances": 19,
-   "best_rank": 2,
-   "total_heat": 1465.0,
+   "heat_score": 83,
+   "peak_heat": 81,
+   "appearances": 18,
+   "best_rank": 3,
+   "total_heat": 1380.0,
    "news_count": 99,
    "traffic": "1000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-31T00:55:45+09:00",
+   "first_seen": "2026-12-31T01:10:24+09:00",
+   "last_seen": "2026-12-31T05:25:24+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 3,
+   "keyword": "올리브영",
+   "heat_score": 83,
+   "peak_heat": 87,
+   "appearances": 18,
+   "best_rank": 2,
+   "total_heat": 1374.0,
+   "news_count": 94,
+   "traffic": "1000+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-31T01:10:24+09:00",
    "last_seen": "2026-12-31T05:25:24+09:00",
    "in_realtime": false
   },
@@ -984,17 +939,17 @@
   {
    "rank": 5,
    "keyword": "시그널",
-   "heat_score": 69,
-   "peak_heat": 75,
-   "appearances": 18,
-   "best_rank": 4,
-   "total_heat": 1143.0,
+   "heat_score": 64,
+   "peak_heat": 68,
+   "appearances": 17,
+   "best_rank": 5,
+   "total_heat": 1068.0,
    "news_count": 92,
    "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-31T00:55:45+09:00",
+   "first_seen": "2026-12-31T01:10:24+09:00",
    "last_seen": "2026-12-31T05:10:41+09:00",
    "in_realtime": false
   },
@@ -1018,68 +973,68 @@
   {
    "rank": 7,
    "keyword": "고독사",
-   "heat_score": 55,
-   "peak_heat": 69,
-   "appearances": 16,
-   "best_rank": 6,
-   "total_heat": 912.0,
+   "heat_score": 51,
+   "peak_heat": 61,
+   "appearances": 15,
+   "best_rank": 7,
+   "total_heat": 843.0,
    "news_count": 90,
    "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-31T00:55:45+09:00",
+   "first_seen": "2026-12-31T01:10:24+09:00",
    "last_seen": "2026-12-31T04:40:30+09:00",
    "in_realtime": false
   },
   {
    "rank": 8,
    "keyword": "한양증권",
-   "heat_score": 52,
-   "peak_heat": 66,
-   "appearances": 16,
-   "best_rank": 5,
-   "total_heat": 864.0,
+   "heat_score": 48,
+   "peak_heat": 58,
+   "appearances": 15,
+   "best_rank": 6,
+   "total_heat": 798.0,
    "news_count": 35,
    "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-31T00:55:45+09:00",
+   "first_seen": "2026-12-31T01:10:24+09:00",
    "last_seen": "2026-12-31T04:40:30+09:00",
    "in_realtime": false
   },
   {
    "rank": 9,
    "keyword": "공소청",
-   "heat_score": 52,
-   "peak_heat": 82,
-   "appearances": 13,
-   "best_rank": 3,
-   "total_heat": 862.0,
+   "heat_score": 47,
+   "peak_heat": 74,
+   "appearances": 12,
+   "best_rank": 4,
+   "total_heat": 780.0,
    "news_count": 100,
    "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-31T00:55:45+09:00",
+   "first_seen": "2026-12-31T01:10:24+09:00",
    "last_seen": "2026-12-31T05:25:24+09:00",
    "in_realtime": false
   },
   {
    "rank": 10,
    "keyword": "lck",
-   "heat_score": 43,
-   "peak_heat": 59,
-   "appearances": 15,
-   "best_rank": 7,
-   "total_heat": 724.0,
+   "heat_score": 40,
+   "peak_heat": 52,
+   "appearances": 14,
+   "best_rank": 8,
+   "total_heat": 665.0,
    "news_count": 36,
    "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-31T00:55:45+09:00",
+   "first_seen": "2026-12-31T01:10:24+09:00",
    "last_seen": "2026-12-31T04:40:30+09:00",
    "in_realtime": false
   }
