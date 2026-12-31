@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-31",
- "updated_at": "2026-12-31T13:10:22+09:00",
- "updated_at_unix": 1798690222,
+ "updated_at": "2026-12-31T13:25:38+09:00",
+ "updated_at_unix": 1798691138,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,31 +22,31 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 10,
-   "total": 646,
-   "http": 200
-  },
-  "bing_news_rss": {
    "ok": 0,
    "total": 0,
-   "http": null
+   "http": 503
   },
-  "news_provider_last": "google_news",
-  "news_provider": "Google News",
-  "fetched_at": "2026-12-31T13:10:22+09:00"
+  "bing_news_rss": {
+   "ok": 10,
+   "total": 113,
+   "http": 200
+  },
+  "news_provider_last": "bing_news",
+  "news_provider": "Bing News",
+  "fetched_at": "2026-12-31T13:25:38+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "한국대학신문",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "100+",
-   "heat_score": 83,
-   "news_count": 85,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"연성대 치위생과, 치과위생사 국가시험 100% 합격\" — 한국대학신문 등 85건이 함께 보도됐어요.",
+   "prev_rank": 1,
+   "rank_change": "-",
+   "traffic": "200+",
+   "heat_score": 88,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"퇴근길 눈길 조심…올해 마지막 해넘이는 보기 어려워[오늘날씨]\" — 한국대학신문 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "한국대학신문 대상",
     "한국대학신문 채용",
@@ -54,19 +54,19 @@
    ],
    "related_topics": [
     {
-     "label": "정시",
+     "label": "치과위생사",
      "from": "news"
     },
     {
-     "label": "AI",
+     "label": "국가시험",
      "from": "news"
     },
     {
-     "label": "고등교육",
+     "label": "대표발의",
      "from": "news"
     },
     {
-     "label": "개최",
+     "label": "합격",
      "from": "news"
     },
     {
@@ -88,39 +88,39 @@
    ],
    "articles": [
     {
+     "title": "퇴근길 눈길 조심…올해 마지막 해넘이는 보기 어려워[오늘날씨]",
+     "source": "한국대학신문",
+     "published_at": "2026-12-31T01:00:00+09:00",
+     "url": "https://news.unn.net/news/articleView.html?idxno=603617",
+     "provider": "bing_news"
+    },
+    {
      "title": "연성대 치위생과, 치과위생사 국가시험 100% 합격",
      "source": "한국대학신문",
-     "published_at": "2026-12-31T12:39:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10bDItOTRNREhINFdfWHotOTBnanhFNU9yR3JFc2xrdEhqaUVzOFhfNTVCekxlMndKTXp4emRLUThoTVlXcV9kRFZ3a0pmX2QwLUVmSmxnTG1lWHF2Z0lqajExRVlYZw?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-30T23:39:00+09:00",
+     "url": "https://news.unn.net/news/articleView.html?idxno=603661",
+     "provider": "bing_news"
     },
     {
      "title": "대진대 연기예술학과, 제3회 경기 대학생 뮤지컬 페스티벌 ‘4관왕’",
      "source": "한국대학신문",
-     "published_at": "2026-12-31T12:18:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DYkVqTEdHNVpUY196NHlvWWoyNkY2WC1Ld2xvbGUwVExhX19kejV5V3phdlJnaEFsWmZaeVMzZHZGUk40UjB0dTg5RHplbTVobHdiSl9xTzJsczlLTFE2RGlCZ0hKUQ?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-30T23:18:00+09:00",
+     "url": "https://news.unn.net/news/articleView.html?idxno=603660",
+     "provider": "bing_news"
     },
     {
      "title": "건국대, 실험실 기술 창업팀 1년 성과 선보인 ‘KU 랩스타트업 데모데이’ 개최",
      "source": "한국대학신문",
-     "published_at": "2026-12-31T12:04:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9COG5hMjFXOFYzaXl2b1JzODlZWHV2UDM2Wm5VWWxxMkM0c3dkcnJCT3lUbVNIRVdyQllUVFNhMGd1N3JxNzVNaldsRnJPaWhxWXFTWU11ZlRyY3F1LW1veVRzRm9zZw?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-30T23:04:00+09:00",
+     "url": "https://news.unn.net/news/articleView.html?idxno=603658",
+     "provider": "bing_news"
     },
     {
      "title": "김문수 의원, 교육부 소관 역사기관 3곳 통합법 대표발의",
      "source": "한국대학신문",
-     "published_at": "2026-12-31T11:26:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nX3VyRWFFSG5aZWEtM2J0bWJMdFRzTVFkY2x5Z1BaeEdsLVEwRmFHR2ZNRm5RZjdCUFRBc2ZWTFJONFo1bUg2QUdVZWJOVTZzSjJQVE04WHlZSE9FWDRGaW9qQkZ3QQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "인천대 앵커사업단, 외국인 유학생 역량 강화 멘토링 프로그램 운영",
-     "source": "한국대학신문",
-     "published_at": "2026-12-31T11:19:43+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wc1lESVVpWVpjV2I3S1A1RmtKb2MzX2xXUkl5NGF5U3FOdHI2TG9wUUlJMGVQSWgwN1RKT0RIX1M2WW9sbUdaQlRBUUZGNG1kel9KVTYydF9HWXdHOVB3U3VZcUpoZw?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-30T22:26:00+09:00",
+     "url": "https://news.unn.net/news/articleView.html?idxno=603657",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-31T12:00:00+09:00"
@@ -128,18 +128,22 @@
   {
    "rank": 2,
    "keyword": "디에고 시메오네",
-   "prev_rank": 1,
-   "rank_change": "▼1",
-   "traffic": "1000+",
-   "heat_score": 89,
-   "news_count": 50,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"이강인 청천벽력…사우디 4200억 초대형 프로젝트 추진한다, 시메오네 감독 '…\" — 포포투 등 50건이 함께 보도됐어요.",
+   "prev_rank": 2,
+   "rank_change": "-",
+   "traffic": "2000+",
+   "heat_score": 97,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"디에고 시메오네 재계약 합의 못 해…알 힐랄 영입 추진\" — 재경일보 등 12건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
      "label": "이강인",
+     "from": "news"
+    },
+    {
+     "label": "감독",
      "from": "news"
     },
     {
@@ -148,10 +152,6 @@
     },
     {
      "label": "아시안컵",
-     "from": "news"
-    },
-    {
-     "label": "스페인",
      "from": "news"
     },
     {
@@ -167,45 +167,45 @@
      "from": "suggest"
     },
     {
-     "label": "디에고 시메오네 재계약",
+     "label": "디에고 시메오네 와이프",
      "from": "suggest"
     }
    ],
    "articles": [
     {
+     "title": "디에고 시메오네 재계약 합의 못 해…알 힐랄 영입 추진",
+     "source": "재경일보",
+     "published_at": "2026-12-31T00:04:00+09:00",
+     "url": "https://news.jkn.co.kr/post/1215157",
+     "provider": "bing_news"
+    },
+    {
      "title": "이강인 청천벽력…사우디 4200억 초대형 프로젝트 추진한다, 시메오네 감독 '축구 역사상 최고 연봉' 제안 직면",
      "source": "포포투",
-     "published_at": "2026-12-31T12:55:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50T0hBNWFCYnVLY1NlVnplSVpZN0tlWWl5WEZxT2k1Y05XREdJc2pFOFRnVEdoeU9uUV9jTlNpVmUta1BCVHNFMi15MWI5c2VMU0I3NnRFVmd5cnpRbm5tVm5yV1JDR0FtcEZKX2JtZnQxUQ?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-30T23:56:00+09:00",
+     "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103084",
+     "provider": "bing_news"
     },
     {
      "title": "'4250억 어떻게 거절해' 이강인 배신해도 할 말 없다...'명장' 시메오네, 축구 역사상 최고 대우 제안 받아",
      "source": "스포츠조선",
-     "published_at": "2026-12-31T07:25:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE92ZnZrRUM3WTVBczhGY1BkWDNrTVkyYU94dF9KQk5oTnFmOExtRXRzQjZPNlZUUmtGT292bWNiYXY0Q3c2NUJvc0d2bHdDSFZ3Q3BFakRZZzV0Y3V4TFcwaWthWUpvYjFFaVB2Y3o3c1B3VTZ5UEFuRUxwcHgxUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이강인이 시메오네의 마음을 제대로 사로잡았다!…벌써 세 차례 연속 주전조→2027년 첫 경기부터 선발 출격 유력",
-     "source": "포포투",
-     "published_at": "2026-12-31T06:10:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5PZldTU21tOTdqU2xLNm1PWnVTTnZ3bHZKX2VWMkRnMFhQY0hsbnpueDgySHhoT2pRMjdGcl9CV1dMUEJZR1JHMGpBV2xIbDhRQ1ZLVTBaV3dKenZsRC01Z011N2RXS1hWMlpxeE56blVUZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'굿바이 강인' 현실화 되나...이강인 '새 스승' 후보 공개! '아틀레티코+스페인 전설' 시메오네 후임 거론, \"내부 사정 잘 알고 소속감 강해\"",
-     "source": "마이데일리",
-     "published_at": "2026-12-31T03:28:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vNElCQ291NlYxR3J0ZXRCN3lpT1UwQzJwbkNkQ3NJejNYeGhtNGl4ZW1SMkRsV0JaUnNvMXB3X0QwdGVvcWFtWWFFeFdZVnFLWExaRnVwWUJBWmtBbUo5MQ?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-30T18:25:00+09:00",
+     "url": "https://www.sportschosun.com/football/2026-12-31/202612310100177630013187",
+     "provider": "bing_news"
     },
     {
      "title": "빅뱅 패러디로 웃음 안긴 이강인, 이번엔 스페인 공영방송... 시메오네 아들과 몰래카메라, 14억 원 자선 모금",
-     "source": "조선일보",
-     "published_at": "2026-12-30T17:43:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS3U4Q090alJ2MHkwMzBQbU1xalQ5RzN1dEVMNVVkdHo0eGRSTVZBdXlRZlFONnBOQlhmSGp5S3JGTTN6T3lfSG5Ybk41T1pRNFA5R2FvRHpmQzhDT0NoSkNPRktpRjBLT3RkSjNvQmRrTXNIdUZZdzF5RElHTnhYeXFiZWJQb0tvZjFF?oc=5",
-     "provider": "google_news"
+     "source": "OSEN on MSN",
+     "published_at": "2026-12-30T09:40:02+09:00",
+     "url": "https://www.msn.com/ko-kr/entertainment/%EC%9C%A0%EB%AA%85-%EC%9D%B8%EC%82%AC/%EB%B9%85%EB%B1%85-%ED%8C%A8%EB%9F%AC%EB%94%94%EB%A1%9C-%EC%9B%83%EC%9D%8C-%EC%95%88%EA%B8%B4-%EC%9D%B4%EA%B0%95%EC%9D%B8-%EC%9D%B4%EB%B2%88%EC%97%94-%EC%8A%A4%ED%8E%98%EC%9D%B8-%EA%B3%B5%EC%98%81%EB%B0%A9%EC%86%A1-%EC%8B%9C%EB%A9%94%EC%98%A4%EB%84%A4-%EC%95%84%EB%93%A4%EA%B3%BC-%EB%AA%B0%EB%9E%98%EC%B9%B4%EB%A9%94%EB%9D%BC-14%EC%96%B5-%EC%9B%90-%EC%9E%90%EC%84%A0-%EB%AA%A8%EA%B8%88/ar-AA2kALDL",
+     "provider": "bing_news"
+    },
+    {
+     "title": "이강인 새 스승이 '엘니뇨'라니...'15년 만 결별설' 시메오네 후임으로 토레스 급부상, 타 구단 제안도 거절",
+     "source": "포포투",
+     "published_at": "2026-12-29T18:00:00+09:00",
+     "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102978",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-31T11:50:00+09:00"
@@ -213,14 +213,14 @@
   {
    "rank": 3,
    "keyword": "최혜진",
-   "prev_rank": 2,
-   "rank_change": "▼1",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 73,
-   "news_count": 26,
+   "heat_score": 82,
+   "news_count": 12,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"최혜진 프로, 팬클럽 '월드퀸'과 보바스어린이재활센터에 기부금 1억 쾌척!\" — 경기신문 등 26건이 함께 보도됐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"'子 멱살 잡고 절연' 이혜정 \"아들과 연락 안 해, 너무 불행.. 반가운 마…\" — 스타뉴스 on MSN 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "최혜진 배우",
     "최혜진 프로",
@@ -233,11 +233,11 @@
    ],
    "related_topics": [
     {
-     "label": "기부",
+     "label": "1억",
      "from": "news"
     },
     {
-     "label": "1억원",
+     "label": "기부",
      "from": "news"
     },
     {
@@ -245,12 +245,8 @@
      "from": "news"
     },
     {
-     "label": "팬클럽",
+     "label": "팬클럽과",
      "from": "news"
-    },
-    {
-     "label": "최혜진 프로",
-     "from": "suggest"
     },
     {
      "label": "최혜진 나이",
@@ -263,43 +259,47 @@
     {
      "label": "최혜진 상금",
      "from": "suggest"
+    },
+    {
+     "label": "최혜진 고향",
+     "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "최혜진 프로, 팬클럽 '월드퀸'과 보바스어린이재활센터에 기부금 1억 쾌척!",
-     "source": "경기신문",
-     "published_at": "2026-12-31T10:05:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1reF9rc3hMYTRfandralB4SWI1ZE1lZ2xnTFpOU09vVDhnTUdrX3hDYjFtWWhEbW5HeHNQNmYtdmZ3dTVmbVdLSHJXbUwyVFQ1VWluYldXaDBDUS15dFVLWjZR?oc=5",
-     "provider": "google_news"
+     "title": "'子 멱살 잡고 절연' 이혜정 \"아들과 연락 안 해, 너무 불행.. 반가운 마음도 아냐\"",
+     "source": "스타뉴스 on MSN",
+     "published_at": "2026-12-31T02:40:41+09:00",
+     "url": "https://www.msn.com/ko-kr/news/other/%E5%AD%90-%EB%A9%B1%EC%82%B4-%EC%9E%A1%EA%B3%A0-%EC%A0%88%EC%97%B0-%EC%9D%B4%ED%98%9C%EC%A0%95-%EC%95%84%EB%93%A4%EA%B3%BC-%EC%97%B0%EB%9D%BD-%EC%95%88-%ED%95%B4-%EB%84%88%EB%AC%B4-%EB%B6%88%ED%96%89-%EB%B0%98%EA%B0%80%EC%9A%B4-%EB%A7%88%EC%9D%8C%EB%8F%84-%EC%95%84%EB%83%90/ar-AA2kEz3r",
+     "provider": "bing_news"
+    },
+    {
+     "title": "QWER, 새해 카운트다운.. 2027년 힘찬 포문 연다",
+     "source": "스타뉴스 on MSN",
+     "published_at": "2026-12-31T01:58:09+09:00",
+     "url": "https://www.msn.com/ko-kr/entertainment/music/qwer-%EC%83%88%ED%95%B4-%EC%B9%B4%EC%9A%B4%ED%8A%B8%EB%8B%A4%EC%9A%B42027%EB%85%84-%ED%9E%98%EC%B0%AC-%ED%8F%AC%EB%AC%B8-%EC%97%B0%EB%8B%A4/ar-AA2kDtii",
+     "provider": "bing_news"
     },
     {
      "title": "최혜진, 롯데골프단 입단 10주년 앞두고 1억 기부…팬클럽도 함께 뛰었다",
-     "source": "Radio Seoul",
-     "published_at": "2026-12-31T09:42:31+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2QXJOU053TkxrV3V4NUpEMXRWdFltaTM3UzRnV19wbEM2d25kU0NGcG52WmFEQmVCRmMyQVVhYXRxZkdyTGpST240ZmZYNFBXTjZ4TmUzTUVsZw?oc=5",
-     "provider": "google_news"
+     "source": "radioseoul1650",
+     "published_at": "2026-12-31T01:36:00+09:00",
+     "url": "https://www.radioseoul1650.com/archives/167705",
+     "provider": "bing_news"
     },
     {
-     "title": "“통산 준우승 10번의 아픔… 극적인 첫 승 위한 빌드업”",
-     "source": "동아일보",
-     "published_at": "2026-12-31T04:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsNmM1bTdvM2xtcWJLZTZCakRlbldOWXZ3SFFLanItcDRHcVVLZjRyeWM4Vjg4SEdtbG50bG40QTMzdWRIUG5QYnF6ZldTemQwc0ZVNnRqdThvUFBCZlpQVFRjTlMxVkZ4T0lrUFdqVW1XYTJp0gFmQVVfeXFMTUFMLVhRYTNVeWdPZWJ2WVEtT1pFa3QyTG1zMHdkTEZIdGVWekxwblNWTTFQYnllWUhQOGY0UzkySk9JcDZtSzFnWkxvS2s3cHRjSmRZeV9IcW8wNUJ2Uk5BZ1RRbExn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "프로골퍼 최혜진, 팬들과 1억 기부… 윤이나도 팬클럽과 2883만원 성금",
-     "source": "조선일보",
-     "published_at": "2026-12-31T00:42:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObUJScmlOdE9BQmJmQXFoY3ZmVnd4dlMtSjBpc0hBeTJqNGQ2emJwQzdrbE5fMkFLZWdYRVRnREZ6MjdIdWR5dVhQYVpjdVFSNmxhOGVzZXRHYXVIeHRzdm9fd2xSWGpQVFRFVzdLSmpVMUhnSXRQUnE2RE1NSnFyNi1zVQ?oc=5",
-     "provider": "google_news"
+     "title": "유해란 타이틀방어, 매킬로이 마스터스 3연패, 셰플러 그랜드슬램… 2027 세계 골프 희망뉴스",
+     "source": "smartbizn",
+     "published_at": "2026-12-30T23:47:00+09:00",
+     "url": "https://www.smartbizn.com/news/articleView.html?idxno=163999",
+     "provider": "bing_news"
     },
     {
      "title": "LPGA 멤버 최혜진, 보바스어린이재활센터에 1억원 쾌척",
      "source": "아시아경제",
-     "published_at": "2026-12-30T20:52:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52anVnMTJRaUtBMGE1eWxLY3UycDVoeVc5WGtibUlVTGxzZk1UdmM5UUZSd3lfRnV3NG9RVUJvUzJEbVBXNWJUTFJZd2pXT3VzWi1LVFFEZWcyVU1sZUZkaA?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-30T21:52:00+09:00",
+     "url": "https://www.asiae.co.kr/article/2026123020524803604",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-31T11:50:00+09:00"
@@ -307,14 +307,14 @@
   {
    "rank": 4,
    "keyword": "대한민국 해군",
-   "prev_rank": 3,
-   "rank_change": "▼1",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 75,
-   "news_count": 54,
+   "heat_score": 79,
+   "news_count": 12,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"[국방칼럼] 첫 해군 출신 합참 작전본부장…‘자군 이기주의’ 넘어 진정한 ‘합…\" — 위키트리 등 54건이 함께 보도됐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"[속보] “中, 한국 서해에 핵잠 기지 구축 중…미국 본토 표적지 늘어” 美국…\" — 디지털타임스 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "대한민국 해군 군복",
     "대한민국 해군 홈페이지",
@@ -327,19 +327,19 @@
    ],
    "related_topics": [
     {
+     "label": "작전본부장에",
+     "from": "news"
+    },
+    {
      "label": "호위함",
      "from": "news"
     },
     {
-     "label": "인도",
+     "label": "장성",
      "from": "news"
     },
     {
-     "label": "최신예",
-     "from": "news"
-    },
-    {
-     "label": "전남함",
+     "label": "합참",
      "from": "news"
     },
     {
@@ -355,60 +355,146 @@
      "from": "suggest"
     },
     {
-     "label": "대한민국 해군 로고",
+     "label": "대한민국 해군 함정 수",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "[국방칼럼] 첫 해군 출신 합참 작전본부장…‘자군 이기주의’ 넘어 진정한 ‘합동성’으로",
-     "source": "위키트리",
-     "published_at": "2026-12-31T10:47:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14Rjk4UjVjVnlSZ083ZEJ2aUlvaXh5aEtxamRZR1MwQkNrZFp5aUVIa19RU1hveXU0Mmdwa3doWVdXRTZsT1liZUlRNmF6YTVWZ002RWpn?oc=5",
-     "provider": "google_news"
+     "title": "[속보] “中, 한국 서해에 핵잠 기지 구축 중…미국 본토 표적지 늘어” 美국방부",
+     "source": "디지털타임스",
+     "published_at": "2026-12-31T03:10:00+09:00",
+     "url": "https://www.dt.co.kr/article/12103304",
+     "provider": "bing_news"
     },
     {
-     "title": "SK오션플랜트, 3600t급 최신예 호위함 ‘전남함’ 해군에 인도",
-     "source": "유스연합",
-     "published_at": "2026-12-31T10:39:59+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ybE9DTVVGUDZUV1ZIN1p1S0VQM1hGaWpDcWt3ZkpCZldnZEk5OUN2RmktcE4tWW1zMDhXNmwtOF9DaFduZGZYczh5YXVSbGNHRXdJ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "SK오션플랜트, 3600톤급 최신예 호위함 ‘전남함’ 해군 인도",
-     "source": "서울파이낸스",
-     "published_at": "2026-12-31T09:11:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jZE9PX2ZlV1IzdnM4Vk5aUUQ5YWVyVE90aUFCcDlEeWFuaE50UDAtOTlNbzFfSUJHM043SWEyV3AxckU3NHQ3NFZiR254OHVOU0NHZGFPR1lsTlpMUk5hMG5fTDUzSXNhcmc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "SK오션플랜트, 3600t급 최신예 호위함 ‘전남함’ 해군에 인도",
+     "title": "국방부, 후반기 장성 인사 단행…여성 최초 사단장·합참 작전본부장에 첫 해군(종합)",
      "source": "뉴시스",
-     "published_at": "2026-12-30T20:53:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaRjlCV1BDMU5LemhBNE1yMDZPY2FxUUNKQlZlUDdzb1I4dGpPLWdDdl9qNUlpYlhvX041cVJDRHZtcFVhaVU4YmpTOFN3UWJXZWh4VFdNUmJodGVuTjdfZ9IBeEFVX3lxTE5YUDhQRF9UaDlvQXRjNG16RUxURzc5Wjhxa0haREh4am5ZTVRSVkY5dUhoUnloOHo5V0d3LTdlcE8yMTdzWWJwX1lpWEZpU21hNjNWcUpWeGlGXzlMeWlmNDExY0taWjVsUzFvUGRTY1hoRFFDdTMzWg?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-30T22:42:00+09:00",
+     "url": "https://www.newsis.com/view/NISX20261231_0003930977",
+     "provider": "bing_news"
     },
     {
-     "title": "SK오션플랜트, 최신예 호위함 ‘전남함’ 적기 인도… 2027년 제주함 인도 예정",
-     "source": "비즈트리뷴",
-     "published_at": "2026-12-30T19:55:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByVFFDU2k2OHZodGgzRTlGNnFyUjlROG01c0ZqVlZOOGVuek5jeU5ZUURQckRwbnVoT3dsaGVIREEtbExIbVJiakx6Y2FmY0h2VGNCNzRUZTVTYkFMRHFDYVRCeGtEcU1hU2pkajRMclY?oc=5",
-     "provider": "google_news"
+     "title": "軍, 후반기 장성 인사…'해군' 약진",
+     "source": "데일리안",
+     "published_at": "2026-12-30T21:34:00+09:00",
+     "url": "https://www.dailian.co.kr/news/view/1734311/%E8%BB%8D-%ED%9B%84%EB%B0%98%EA%B8%B0-%EC%9E%A5%EC%84%B1-%EC%9D%B8%EC%82%AC%ED%95%B4%EA%B5%B0-%EC%95%BD%EC%A7%84-2026",
+     "provider": "bing_news"
+    },
+    {
+     "title": "육군 독점 합참 작전본부장에 첫 해군 발탁...여군 첫 사단장도 탄생",
+     "source": "한국일보",
+     "published_at": "2026-12-30T21:30:00+09:00",
+     "url": "https://www.hankookilbo.com/news/article/A2026123109490005566",
+     "provider": "bing_news"
+    },
+    {
+     "title": "육군 창군 이래 최초 여군 사단장 탄생···합참 작전본부장에 최초로 해군 장성 임명",
+     "source": "한국NGO신문",
+     "published_at": "2026-12-30T20:55:00+09:00",
+     "url": "https://www.ngonews.kr/news/articleView.html?idxno=247609",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-31T11:50:00+09:00"
   },
   {
    "rank": 5,
-   "keyword": "ces",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "keyword": "2026 mbc 연기대상",
+   "prev_rank": 6,
+   "rank_change": "▲1",
    "traffic": "2000+",
    "heat_score": 88,
-   "news_count": 100,
-   "news_new_1h": 5,
-   "news_provider": "Google News",
-   "summary": "\"류재철의 LG전자, CES 2027서 AI 통합 전장 솔루션 'LG 온스파이어…\" — 팍스경제TV 등 100건이 함께 보도됐어요.",
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"2026 MBC 연기대상, 베스트 커플상 제외…왜?\" — 톱스타뉴스 on MSN 등 12건이 함께 보도됐어요.",
+   "related_naver": [
+    "2026 mbc 연기대상 후보",
+    "2026 mbc 연기대상 대상 후보",
+    "2026 mbc 연기대상 축하공연",
+    "2026 mbc 연기대상 라인업",
+    "2026 mbc 연기대상 투표",
+    "2026 MBC 연기대상 후보 공개",
+    "2026 mbc 연기대상 나무위키",
+    "2026 mbc 연기대상 mc"
+   ],
+   "related_topics": [
+    {
+     "label": "베스트",
+     "from": "news"
+    },
+    {
+     "label": "수상",
+     "from": "news"
+    },
+    {
+     "label": "지성",
+     "from": "news"
+    },
+    {
+     "label": "남편",
+     "from": "news"
+    },
+    {
+     "label": "2026 mbc 연기대상 후보",
+     "from": "suggest"
+    },
+    {
+     "label": "2026 mbc 연기대상 mc",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "2026 MBC 연기대상, 베스트 커플상 제외…왜?",
+     "source": "톱스타뉴스 on MSN",
+     "published_at": "2026-12-31T03:42:33+09:00",
+     "url": "https://www.msn.com/ko-kr/entertainment/%EC%9D%BC%EB%B0%98/2026-mbc-%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81-%EB%B2%A0%EC%8A%A4%ED%8A%B8-%EC%BB%A4%ED%94%8C%EC%83%81-%EC%A0%9C%EC%99%B8-%EC%99%9C/ar-AA2kEGVo",
+     "provider": "bing_news"
+    },
+    {
+     "title": "손태진, 2026 MBC 연기대상 초대 베스트 OST상 수상",
+     "source": "iMBC 연예 on MSN",
+     "published_at": "2026-12-31T02:23:00+09:00",
+     "url": "https://www.msn.com/ko-kr/entertainment/%EC%9C%A0%EB%AA%85-%EC%9D%B8%EC%82%AC/%EC%86%90%ED%83%9C%EC%A7%84-2026-mbc-%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81-%EC%B4%88%EB%8C%80-%EB%B2%A0%EC%8A%A4%ED%8A%B8-ost%EC%83%81-%EC%88%98%EC%83%81/ar-AA2kEeLw",
+     "provider": "bing_news"
+    },
+    {
+     "title": "지성, 11년만에 'MBC 연기대상' 대상..\"이보영♥, 부족한 남편 멋지게 만들어줘\"",
+     "source": "스포츠조선",
+     "published_at": "2026-12-31T01:06:00+09:00",
+     "url": "https://www.sportschosun.com/entertainment/2026-12-31/202612310100177440013162",
+     "provider": "bing_news"
+    },
+    {
+     "title": "'2026 MBC 연기대상' 지성, 대상 영예⋯'킬미, 힐미' 이후 두번째 수상",
+     "source": "이투데이",
+     "published_at": "2026-12-31T01:05:00+09:00",
+     "url": "https://www.etoday.co.kr/news/view/2667129",
+     "provider": "bing_news"
+    },
+    {
+     "title": "‘판사 이한영’ 지성, ‘킬미힐미’ 이후 11년 만에 두 번째 대상…아이유·변우석 무관 [MBC 연기대상 종합]",
+     "source": "매일경제",
+     "published_at": "2026-12-31T01:05:00+09:00",
+     "url": "https://www.mk.co.kr/news/broadcasting-service/12246579",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-31T11:40:00+09:00"
+  },
+  {
+   "rank": 6,
+   "keyword": "ces",
+   "prev_rank": 5,
+   "rank_change": "▼1",
+   "traffic": "2000+",
+   "heat_score": 85,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"에이아이매틱스, CES서 AI 비전검사 양산 성과 공개\" — MSN 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "ces 2027 일정",
     "ces 2027",
@@ -425,15 +511,15 @@
      "from": "news"
     },
     {
-     "label": "AI",
-     "from": "news"
-    },
-    {
-     "label": "LG전자",
+     "label": "CES서",
      "from": "news"
     },
     {
      "label": "온스파이어",
+     "from": "news"
+    },
+    {
+     "label": "LG전자",
      "from": "news"
     },
     {
@@ -455,125 +541,39 @@
    ],
    "articles": [
     {
-     "title": "류재철의 LG전자, CES 2027서 AI 통합 전장 솔루션 'LG 온스파이어' 공개",
-     "source": "팍스경제TV",
-     "published_at": "2026-12-31T13:06:09+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hSmFkaDEwTkF3MHlOQzduV19od04wSjRkanlyTkJtRzJoVUdpNTE2ZnFEeUJfZVBhd2xlN2V5UFQ2cDE3dUNvenY0MWU4SUdGc2Jlek5SbzFSVnVkeEpwejBldWJ3VzQ?oc=5",
-     "provider": "google_news"
+     "title": "에이아이매틱스, CES서 AI 비전검사 양산 성과 공개",
+     "source": "MSN",
+     "published_at": "2026-12-31T05:15:00+09:00",
+     "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EA%B8%B0%EC%88%A0-%ED%9A%8C%EC%82%AC/%EC%97%90%EC%9D%B4%EC%95%84%EC%9D%B4%EB%A7%A4%ED%8B%B1%EC%8A%A4-ces%EC%84%9C-ai-%EB%B9%84%EC%A0%84%EA%B2%80%EC%82%AC-%EC%96%91%EC%82%B0-%EC%84%B1%EA%B3%BC-%EA%B3%B5%EA%B0%9C/ar-AA2kECso",
+     "provider": "bing_news"
     },
     {
-     "title": "LG전자, CES서 ‘온스파이어’ 공개…AI 중심 자동차 시장 공략",
-     "source": "매일일보",
-     "published_at": "2026-12-31T12:45:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRDFhdWcyMWZJSnFwa0w2TVJlVWY3RTNjUnZRbjNTTGpJYnhhb2JDYmQ0b28xYWxFbTRIaFdkZFl0OC1UQ2JaT0l1Y1kzUlpDN0Rla3l3YThXUVVaZGFPbF9NT00?oc=5",
-     "provider": "google_news"
+     "title": "[CES 2027 미리보기] 헬륨으로 뜨는 반려로봇…울루피아, '오르비' 비행 시연 예고",
+     "source": "뉴스핌 on MSN",
+     "published_at": "2026-12-31T03:36:01+09:00",
+     "url": "https://www.msn.com/ko-kr/news/other/ces-2027-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0-%ED%97%AC%EB%A5%A8%EC%9C%BC%EB%A1%9C-%EB%9C%A8%EB%8A%94-%EB%B0%98%EB%A0%A4%EB%A1%9C%EB%B4%87-%EC%9A%B8%EB%A3%A8%ED%94%BC%EC%95%84-%EC%98%A4%EB%A5%B4%EB%B9%84-%EB%B9%84%ED%96%89-%EC%8B%9C%EC%97%B0-%EC%98%88%EA%B3%A0/ar-AA2kDVEp",
+     "provider": "bing_news"
     },
     {
-     "title": "LG전자, CES 2027서 ‘LG 온스파이어’ 공개",
-     "source": "비즈월드",
-     "published_at": "2026-12-31T12:19:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOQjRkSmJjQmVhYm9TTG5kaEpwQnViSHk2X1VwZFFwV1p0cUlsNXAteVNzQUhobGtxdW8yM0FnaTYwQmFDa1IzWlQtUkRSSjNFUjRUeEJONUg2OURCRzlmSXlHNVk1RW9YRHc?oc=5",
-     "provider": "google_news"
+     "title": "휴머노이드부터 자율주행까지…CES 2027 미래산업 격전",
+     "source": "재경일보",
+     "published_at": "2026-12-30T21:38:00+09:00",
+     "url": "https://news.jkn.co.kr/post/1212765",
+     "provider": "bing_news"
     },
     {
-     "title": "[민경중의 CES 역사와 미래](4) CES를 만든 남자, 할리우드와 싸우다",
-     "source": "금융소비자뉴스",
-     "published_at": "2026-12-31T12:18:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDOEhIRUhEQzZtcGhaVGxoOUtaVGl1YUNyRUlwd2RKck9hWmRlX1NSaGxYR1ZNcVZZZlRLelhEODlCQ2o1Ny1mVkpoY3A5dXFKMUJ1dXBJbFF1THBkXzVBX0xtV0NCZkpBUlE?oc=5",
-     "provider": "google_news"
+     "title": "LG전자, CES서 AI 전장 '온스파이어' 첫선…통합 설루션 시장 공략",
+     "source": "뉴스1",
+     "published_at": "2026-12-30T21:00:00+09:00",
+     "url": "https://www.news1.kr/industry/general-industry/6403970",
+     "provider": "bing_news"
     },
     {
-     "title": "검사 모델 설정 72시간→4시간…에이아이매틱스, CES서 AI 비전검사 공개",
-     "source": "동행일보",
-     "published_at": "2026-12-31T12:12:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LU3BMSWI5cWpxaDc4cmh3MHIxOHFxTjJmSVozZ1VjOW9EZU5mVlRySm84bDcwd05uRGZZamNveENNTXNUM2NBQVpiOVdIZG9BWGlod2lWLVlhYjhuNldhMHBFT2NjS0V0?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-31T11:40:00+09:00"
-  },
-  {
-   "rank": 6,
-   "keyword": "2026 mbc 연기대상",
-   "prev_rank": 5,
-   "rank_change": "▼1",
-   "traffic": "1000+",
-   "heat_score": 81,
-   "news_count": 100,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"정준원, MBC 연기대상 우수연기상…‘유부녀 킬러’로 첫 수상\" — 톱스타뉴스 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "2026 mbc 연기대상 후보",
-    "2026 mbc 연기대상 대상 후보",
-    "2026 mbc 연기대상 축하공연",
-    "2026 mbc 연기대상 라인업",
-    "2026 mbc 연기대상 투표",
-    "2026 MBC 연기대상 후보 공개",
-    "2026 mbc 연기대상 나무위키",
-    "2026 mbc 연기대상 mc"
-   ],
-   "related_topics": [
-    {
-     "label": "지성",
-     "from": "news"
-    },
-    {
-     "label": "수상",
-     "from": "news"
-    },
-    {
-     "label": "11년",
-     "from": "news"
-    },
-    {
-     "label": "이한영",
-     "from": "news"
-    },
-    {
-     "label": "2026 mbc 연기대상 후보",
-     "from": "suggest"
-    },
-    {
-     "label": "2026 mbc 연기대상 mc",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "정준원, MBC 연기대상 우수연기상…‘유부녀 킬러’로 첫 수상",
-     "source": "톱스타뉴스",
-     "published_at": "2026-12-31T12:34:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wRE1CQ0dGM1RaYUw1UEdmQ19ueWJYSy1aY0VBQjVJaFpwM1g3OFNDeEpSWTRIMDVoUmpBQmhvZE4zZE5zMFVFMTBuRC1vMnBzQnhiZGREM09xckRoSkliUmJZSVZwdGpqYUdTd2sxeEV6UQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "손태진, '2026 MBC 연기대상' 초대 베스트 OST상 수상...'Dear My Sun'으로 트로피",
-     "source": "뉴스컬처",
-     "published_at": "2026-12-31T12:03:40+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vbnU3di04SlZGbUhhcVhPeHZmWDJERlJ5MHJMV0FIdnhUQlBJVmNUYlJFczhxdUN6S1VIV3R3RkRhOXJCdXF5ZHUyVGxPVmFTMGZQNGk4cEdvMVJLd2xHWEhTYjJZUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "채종협, \\'찬란한 너의 계절에\\'로 MBC 우수연기상…2026년 2관왕",
-     "source": "티브이데일리",
-     "published_at": "2026-12-31T12:02:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNUTQwWkt4VmRDWG9lSUMyTnlYTEU3Vno4ZzZPaGVPd05kSnVXQXhPQlBPcEhNMmhNQTFzSHdyb2ZGMm9ZTTBTdTU1ay1jak5HbFhsb1BfcE5xcXBPdG5fVzVEczU0Si1yVmZN?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "2026 MBC 연기대상, 베스트 커플상 없는 이유",
-     "source": "bnt뉴스",
-     "published_at": "2026-12-31T11:53:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rbjhueUZUaTF6MmZlMWQ3MXJSdkNMTzBwS25PYmpXZWJKa0RZYmNLc3c0NllCOFphd1VSYzB3QzVfZTNxTkxRZUNyWHAwMGpqN05BeHoteEZWc3dINVZnREw1OFk?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "한효주, 화이트 드레스로 완성한 우아한 자태…'MBC 연기대상' 빛냈다",
-     "source": "iMBC 연예",
-     "published_at": "2026-12-31T11:53:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jaDZLOWMzLXBERkVIT1JnVFlKeXRhdkVWNi01MFp0WUNzQ19uTkVwb1R6QklZR1htMmY5UEFBbzVFSmYtZ1F2TW9INmxaaHZHdF92a2NySTczaWJOLU9jVQ?oc=5",
-     "provider": "google_news"
+     "title": "LG디스플레이, 사람과 눈 맞추고 섬세한 표정…CES 로보틱스 ‘혁신상’",
+     "source": "경향신문",
+     "published_at": "2026-12-30T20:23:00+09:00",
+     "url": "https://www.khan.co.kr/article/202612301922015",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-31T11:40:00+09:00"
@@ -581,14 +581,14 @@
   {
    "rank": 7,
    "keyword": "지참금",
-   "prev_rank": 6,
-   "rank_change": "▼1",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 57,
-   "news_count": 6,
+   "heat_score": 66,
+   "news_count": 5,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"아파트 5채에 금괴 3㎏…중국 결혼식 지참금 화제\" — 재경일보 등 6건이 함께 보도됐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"아파트 5채에 금괴 3㎏…중국 결혼식 지참금 화제\" — 재경일보 등 5건이 함께 보도됐어요.",
    "related_naver": [
     "지참금 뜻",
     "중국 결혼 지참금",
@@ -604,15 +604,15 @@
      "from": "news"
     },
     {
-     "label": "60억대",
-     "from": "news"
-    },
-    {
      "label": "결혼식",
      "from": "news"
     },
     {
      "label": "금괴",
+     "from": "news"
+    },
+    {
+     "label": "중국",
      "from": "news"
     },
     {
@@ -624,11 +624,11 @@
      "from": "suggest"
     },
     {
-     "label": "지참금 문화",
+     "label": "지참금 영어",
      "from": "suggest"
     },
     {
-     "label": "지참금 문제",
+     "label": "지참금 이란",
      "from": "suggest"
     }
    ],
@@ -636,37 +636,37 @@
     {
      "title": "아파트 5채에 금괴 3㎏…중국 결혼식 지참금 화제",
      "source": "재경일보",
-     "published_at": "2026-12-30T07:20:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zb1p3OXJqUnVVSWhjSTE1a2xoUEpZQmxKOTBldy15akh3TjZ2dUdlVFc5UlJPLW01TmRnZjJ2dk8yei00SjFDY1F4RQ?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-29T23:20:00+09:00",
+     "url": "https://news.jkn.co.kr/post/1209824",
+     "provider": "bing_news"
     },
     {
      "title": "지참금 아닌 혼수…중국 신부 측 60억 원대 결혼 지원",
      "source": "재경일보",
-     "published_at": "2026-12-29T20:49:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hd2RFellzWWFPLUJOWHJ2X3JaWFRzbW5Hd0dwSi1rRV91TlFBZ0VWSmpjWGFpX3hDWDhzMXpQcGJ0MWtmNjNjdm1yMA?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-29T22:05:00+09:00",
+     "url": "https://news.jkn.co.kr/post/1208842",
+     "provider": "bing_news"
     },
     {
      "title": "중국은 스케일부터 다르네… 결혼식 날 신부가 가져온 어마어마한 '지참금'",
      "source": "위키트리",
-     "published_at": "2026-12-29T15:25:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81UjVCTlA1NlhxRDhhNkNaZEE4ZDllQkt1OGVtY0lGbFdoZzF5ZVhsckUyQ21XWEFYTTJTc2hUY1dCWWhwYXZPT19VcFByNUc3Ym9rY19n?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-29T16:25:00+09:00",
+     "url": "https://www.wikitree.co.kr/articles/1187388",
+     "provider": "bing_news"
     },
     {
-     "title": "“오빠, 결혼 선물이야”…아파트 5채 등 ‘60억대’ 혼수 받은 신랑 화제 [월드픽]",
-     "source": "TWIG",
-     "published_at": "2026-12-29T14:44:10+09:00",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RaTFFaXdjYjZidkhLbFNnVjJiei15TjBPMDdoR25oeXd5czNVOU1CLVY3MW5qOXBQNUNSTW4wdFpGbXJnMU1lYmJHWEt0RkEzSjFLbEFXWGRMc01PemdPYmFIMXZPNUg0WU56b2pYZnVJTFY1Ym1pR2Y3UDk?oc=5",
-     "provider": "google_news"
+     "title": "아파트 5채, 포르셰, 금괴… 60억대 지참금 자랑한 中신부",
+     "source": "동아일보 on MSN",
+     "published_at": "2026-12-29T06:40:00+09:00",
+     "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EC%95%84%ED%8C%8C%ED%8A%B8-5%EC%B1%84-%ED%8F%AC%EB%A5%B4%EC%85%B0-%EA%B8%88%EA%B4%B4-60%EC%96%B5%EB%8C%80-%EC%A7%80%EC%B0%B8%EA%B8%88-%EC%9E%90%EB%9E%91%ED%95%9C-%E4%B8%AD%EC%8B%A0%EB%B6%80/ar-AA2kvWwu",
+     "provider": "bing_news"
     },
     {
-     "title": "아파트 5채, 포르셰, 금괴…60억대 지참금 자랑한 中신부",
-     "source": "동아일보",
-     "published_at": "2026-12-29T14:40:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JZTdOaS1vTHFna19IbnB6MEZoemg4MGdIUlpiMXZWMnNfa3FjR2o0Q1d2bk8zdDRVTVRxZ0V6bHJyUlYwczBEdFhKVFVLVno0UVpNNGlEOU51QXM0TVEzNGV3LUcxU1pKamotdGZOMGtoWjjSAWZBVV95cUxOSGNXQlYwSkNuMU1CUlNma2VfQXVqV1ZqdURiSmtjckhvWDI2OFBUODlqTC05QzNtV2EtcUprOW1WVnhDVWIzQnlMNXJwQ3VENEVuckRIU3d4RFhsMVNESkhnZFBLc1E?oc=5",
-     "provider": "google_news"
+     "title": "10년간 6000만원 모았는데 맞선 5번 퇴짜…中 남성들의 눈물 [차이나 워치]",
+     "source": "한국경제",
+     "published_at": "2026-12-27T10:43:00+09:00",
+     "url": "https://www.hankyung.com/article/202612273638i",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-31T11:40:00+09:00"
@@ -674,14 +674,14 @@
   {
    "rank": 8,
    "keyword": "해병대",
-   "prev_rank": 7,
-   "rank_change": "▼1",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 75,
-   "news_count": 99,
-   "news_new_1h": 3,
-   "news_provider": "Google News",
-   "summary": "\"해병1사단 작전통제권, 53년만에 육군서 해병대로 전환…\"준4군체제 첫걸음\"\" — 뉴시스 등 99건이 함께 보도됐어요.",
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"제1해병사단 작전통제, 31일부로 육군 2작전사에서 해병대사령부로 전환\" — 문화일보 on MSN 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "해병대 지원",
     "해병대 복무기간",
@@ -694,19 +694,19 @@
    ],
    "related_topics": [
     {
-     "label": "K2",
+     "label": "작전통제권",
      "from": "news"
     },
     {
-     "label": "전차",
+     "label": "53년",
      "from": "news"
     },
     {
-     "label": "현대로템",
+     "label": "청새치",
      "from": "news"
     },
     {
-     "label": "계약",
+     "label": "해군",
      "from": "news"
     },
     {
@@ -714,11 +714,11 @@
      "from": "suggest"
     },
     {
-     "label": "해병대 청새치",
+     "label": "해병대 기수",
      "from": "suggest"
     },
     {
-     "label": "해병대 기수",
+     "label": "해병대 청새치",
      "from": "suggest"
     },
     {
@@ -728,39 +728,39 @@
    ],
    "articles": [
     {
-     "title": "해병1사단 작전통제권, 53년만에 육군서 해병대로 전환…\"준4군체제 첫걸음\"",
-     "source": "뉴시스",
-     "published_at": "2026-12-31T12:56:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FZE5hblZqWVk1alFlUDhyMHJWanlVVXhSQzR2N2JuWUtZNmduVmY5MHk1R3I0dVB5TExpR215amVkTGlKeXpmVDItcGtIY3QxMjBtU2YxMnNUU2stMS05YdIBeEFVX3lxTE50NjdVRlVwcklXN1BIMV9SOHBMVGphY21Dc2xoZS01UVJkck5QT2RQR1hqQWt3ZkxkNnJJZTgxSC1XVXZaNmlNTjFFMXJ6bEE1Mm1adW5GWkNLNV9NMXhQSDcwdUlZRDhoNXl0RDdmSzBsUTZsMlBLaQ?oc=5",
-     "provider": "google_news"
+     "title": "제1해병사단 작전통제, 31일부로 육군 2작전사에서 해병대사령부로 전환",
+     "source": "문화일보 on MSN",
+     "published_at": "2026-12-31T03:00:13+09:00",
+     "url": "https://www.msn.com/ko-kr/news/news/%EC%A0%9C1%ED%95%B4%EB%B3%91%EC%82%AC%EB%8B%A8-%EC%9E%91%EC%A0%84%ED%86%B5%EC%A0%9C-31%EC%9D%BC%EB%B6%80%EB%A1%9C-%EC%9C%A1%EA%B5%B0-2%EC%9E%91%EC%A0%84%EC%82%AC%EC%97%90%EC%84%9C-%ED%95%B4%EB%B3%91%EB%8C%80%EC%82%AC%EB%A0%B9%EB%B6%80%EB%A1%9C-%EC%A0%84%ED%99%98/ar-AA2kEJty",
+     "provider": "bing_news"
     },
     {
-     "title": "해병대 9여단, 제주 해안 기름 유출 방제 대민지원 실시",
-     "source": "제주환경일보",
-     "published_at": "2026-12-31T12:35:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UM3kxLUk2UDRhZk43WDB4UGlNVUtXZHExNzZWQk1JOXA2T3FOanFWcG1rUUJsYXFfb2o4SGhvSk5TaWstVWVrSnNEaF9fWURYd25VblRLQ0FBZ29sMVFEMGJQMXdQZ25U?oc=5",
-     "provider": "google_news"
+     "title": "해병대 장성 인사…신병들과 함께 비 맞은 김수용 장군, 포항 해병대 1사단장에",
+     "source": "경북매일",
+     "published_at": "2026-12-30T22:37:00+09:00",
+     "url": "https://www.kbmaeil.com/article/20261231500138",
+     "provider": "bing_news"
     },
     {
-     "title": "해병 1사단 작전통제권, 육군서 해병대로 전환",
-     "source": "재경일보",
-     "published_at": "2026-12-31T12:15:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UbzlfTERXb1RPbWRRMkEzVnZXaWVFb3JsXzhHUmlKYy1zb04wUnYtaU1scll2NGpTZ05xeGE5aUNNYlNmQ3BaSDNoMA?oc=5",
-     "provider": "google_news"
+     "title": "해병대 1사단 작전통제권, 53년 만에 해병대 품으로",
+     "source": "데일리안",
+     "published_at": "2026-12-30T22:12:00+09:00",
+     "url": "https://www.dailian.co.kr/news/view/1734366/%ED%95%B4%EB%B3%91%EB%8C%80-1%EC%82%AC%EB%8B%A8-%EC%9E%91%EC%A0%84%ED%86%B5%EC%A0%9C%EA%B6%8C-53%EB%85%84-%EB%A7%8C%EC%97%90-2026",
+     "provider": "bing_news"
     },
     {
-     "title": "해병 1사단 작전통제권 53년 만에 육군서 해병대 품으로",
-     "source": "대경일보",
-     "published_at": "2026-12-31T11:58:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMVjZrRm5nWERnMldIVC1oNDhPUUJOREdHcE0ydzFGYUN2MV93V1ZQTWpHYnZFaUNOVTRkamJRVTJZQkJVZmtmbjF6dVFJTmg4OGMtM2hqY0lwOVJhS3h1QVpneDgzUTYx?oc=5",
-     "provider": "google_news"
+     "title": "내년부터 해군·해병대 일반병 공개 전산선발…자녀 돌봄 땐 동원훈련 연기",
+     "source": "이데일리",
+     "published_at": "2026-12-30T21:54:00+09:00",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02499366645684096",
+     "provider": "bing_news"
     },
     {
-     "title": "해병1사단 작전통제 53년 만에 육군서 해병대로 전환",
-     "source": "스페셜타임스",
-     "published_at": "2026-12-31T11:53:37+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4VGNDQW02RGVRanlSd3NQQ1cwYjRyamhRcVprbE40d29NUktvN1lobXJiaGJid1JUVk80bDF2VkNXZ0E0V1ZNdF9aRXR1TVZrOFYzXzUyYkFxZk1mRmlSVWlrMEdzZ0ZSMEdjSHR3Z0VJNEU?oc=5",
-     "provider": "google_news"
+     "title": "제주 동부 해안 기름띠 '비상'…해병대 장병 200명 방제 투입",
+     "source": "한국NGO신문",
+     "published_at": "2026-12-30T21:39:00+09:00",
+     "url": "https://www.ngonews.kr/news/articleView.html?idxno=247573",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-31T11:20:00+09:00"
@@ -768,14 +768,14 @@
   {
    "rank": 9,
    "keyword": "이승우",
-   "prev_rank": 8,
-   "rank_change": "▼1",
-   "traffic": "500+",
-   "heat_score": 60,
-   "news_count": 26,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"이승우, 2년 연속 K리그 국내 선수 연봉 1위\" — 재경일보 등 26건이 함께 보도됐어요.",
+   "prev_rank": 9,
+   "rank_change": "-",
+   "traffic": "1000+",
+   "heat_score": 72,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"K리그1도 아닌 K리그2서 전체 연봉 1위 나왔다... 세징야 무려 20억50…\" — 머니투데이 on MSN 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "축구 이승우",
     "이승우 이적",
@@ -792,15 +792,15 @@
      "from": "news"
     },
     {
-     "label": "세징야",
-     "from": "news"
-    },
-    {
      "label": "연봉",
      "from": "news"
     },
     {
      "label": "국내",
+     "from": "news"
+    },
+    {
+     "label": "세징야",
      "from": "news"
     },
     {
@@ -822,39 +822,39 @@
    ],
    "articles": [
     {
-     "title": "이승우, 2년 연속 K리그 국내 선수 연봉 1위",
-     "source": "재경일보",
-     "published_at": "2026-12-31T12:38:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE41WDVnelc4b1NSeTVqTFBGbFdsc19GNUtLek5Mc2Z3R3ZMNTk3YklLSVlvd2V2c1Vhb1MzYVdsejM1aUR0RGRDWmZIOA?oc=5",
-     "provider": "google_news"
+     "title": "K리그1도 아닌 K리그2서 전체 연봉 1위 나왔다... 세징야 무려 20억5000만원, 국내 선수는 이승우 17억6000만원",
+     "source": "머니투데이 on MSN",
+     "published_at": "2026-12-31T04:14:11+09:00",
+     "url": "https://www.msn.com/ko-kr/sports/soccer/k%EB%A6%AC%EA%B7%B81%EB%8F%84-%EC%95%84%EB%8B%8C-k%EB%A6%AC%EA%B7%B82%EC%84%9C-%EC%A0%84%EC%B2%B4-%EC%97%B0%EB%B4%89-1%EC%9C%84-%EB%82%98%EC%99%94%EB%8B%A4-%EC%84%B8%EC%A7%95%EC%95%BC-%EB%AC%B4%EB%A0%A4-20%EC%96%B55000%EB%A7%8C%EC%9B%90-%EA%B5%AD%EB%82%B4-%EC%84%A0%EC%88%98%EB%8A%94-%EC%9D%B4%EC%8A%B9%EC%9A%B0-17%EC%96%B56000%EB%A7%8C%EC%9B%90/ar-AA2kExew",
+     "provider": "bing_news"
     },
     {
-     "title": "K리그1도 아닌 K리그2서 전체 연봉 1위 나왔다... 세징야 무려 20억5000만원, 국내 선수는 이승우 17억6000만원",
-     "source": "머니투데이",
-     "published_at": "2026-12-31T12:14:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96YXg3eUZkdmE5WXc1bUc2eXN0Zy1HZk51Z0ZLZFpodEVBVFVCaGhmUENKZXJ4WVJmVlo1a2ZCQkMtQkhZb05kXzlOUnBzd2trZDZ3eXhMdG50TktHQ01CaEJJLXhnb3B3a0HSAW9BVV95cUxNNHFGOGo3S2hYaTVzMk9yOUtET1BYYTByUzJPNW41WEhLUnBsUzNROGpSOC1Dd1dZczVBRTkyb1BreE52MnpRckZyUWJXa0FPQnVxcWVCRlVIUmtCbW8wRU0wTzZxRThmVDFocG9Nb28?oc=5",
-     "provider": "google_news"
+     "title": "[공식발표] 국내 선수 최고 연봉 이승우 17억 6000만원→전체 1위는 세징야…대전은 연봉 지출 1위 구단",
+     "source": "마이데일리 on MSN",
+     "published_at": "2026-12-31T02:46:37+09:00",
+     "url": "https://www.msn.com/ko-kr/sports/%EC%9D%BC%EB%B0%98/%EA%B3%B5%EC%8B%9D%EB%B0%9C%ED%91%9C-%EA%B5%AD%EB%82%B4-%EC%84%A0%EC%88%98-%EC%B5%9C%EA%B3%A0-%EC%97%B0%EB%B4%89-%EC%9D%B4%EC%8A%B9%EC%9A%B0-17%EC%96%B5-6000%EB%A7%8C%EC%9B%90-%EC%A0%84%EC%B2%B4-1%EC%9C%84%EB%8A%94-%EC%84%B8%EC%A7%95%EC%95%BC-%EB%8C%80%EC%A0%84%EC%9D%80-%EC%97%B0%EB%B4%89-%EC%A7%80%EC%B6%9C-1%EC%9C%84-%EA%B5%AC%EB%8B%A8/ar-AA2kE9ZW",
+     "provider": "bing_news"
+    },
+    {
+     "title": "관세청, 초대 ‘올해의 마약단속왕’에 권영규 인천공항세관 주무관 선정",
+     "source": "chungnamilbo",
+     "published_at": "2026-12-31T00:15:00+09:00",
+     "url": "https://www.chungnamilbo.co.kr/news/articleView.html?idxno=929975",
+     "provider": "bing_news"
+    },
+    {
+     "title": "이승우, 2년 연속 K리그 국내 연봉킹…전체 1위는 ‘20억5000만원’ 세징야",
+     "source": "스포츠한국",
+     "published_at": "2026-12-30T23:10:00+09:00",
+     "url": "https://sports.hankooki.com/news/articleView.html?idxno=6946186",
+     "provider": "bing_news"
     },
     {
      "title": "2026년 K리그, ‘이 팀’이 돈 제일 많이 썼다...연봉 1위는 이승우",
-     "source": "매일경제",
-     "published_at": "2026-12-31T12:04:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94LXNRT0Q4NEI1VzlUWXdWVXNPUERKUHB0NHZ3ZzZJZkFaSjN4andoWmhaYi1ZcHN0WmFRVWlOMFMxQTF4NXl4UVMxOGJfTHNhYTRn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "FC서울, 대전보다 66억 덜 쓰고 K리그 우승…국내 연봉 1위 이승우",
-     "source": "연합뉴스TV",
-     "published_at": "2026-12-31T11:53:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zOUhPbGtyWDZYQ0lDMVZxaDE3N1NxTFV6TDR3aGlkS19NZmstR3RKYmNhZFlYby1kdFkzT3d5emxyVnpha1RyTng3TXg2S3YzbjBGOFJIT0VGSndCWjZaYThPSmtGN0E?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[오피셜] '2026 K리그 연봉 공개' 국내 1위는 17억 6천만 원 이승우...K리그 연봉킹은 올해도 세징야! 홀로 20억 돌파",
-     "source": "SPOTV NEWS",
-     "published_at": "2026-12-31T11:25:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KYWQ2Q2RKN0pEeHRGMWJJVnRxaVYzS1lRUXRzQnBoZThYd3VIaE4xcnZ0aGFFMUtWaG1jOXh0YUxNQjhoWDZaN29Ec0dRVlppMHV0NTBUWlEyN1c2aVVfZHhBTVVPcWVqV2hfY3ZaWWc?oc=5",
-     "provider": "google_news"
+     "source": "MK스포츠",
+     "published_at": "2026-12-30T23:04:00+09:00",
+     "url": "https://www.mksports.co.kr/news/sports/12246824",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-31T11:20:00+09:00"
@@ -862,14 +862,14 @@
   {
    "rank": 10,
    "keyword": "국방부",
-   "prev_rank": 9,
-   "rank_change": "▼1",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 57,
-   "news_count": 100,
-   "news_new_1h": 4,
-   "news_provider": "Google News",
-   "summary": "\"국방부, 후반기 장성 인사…여군 첫 사단장·해군 첫 합참 작전본부장 탄생\" — 뉴시안 등 100건이 함께 보도됐어요.",
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"국방부, 후반기 장성 인사 단행…여성 최초 사단장·합참 작전본부장에 첫 해군\" — 뉴시스 on MSN 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "국방부 나라배움터",
     "국방부장관",
@@ -882,19 +882,19 @@
    ],
    "related_topics": [
     {
-     "label": "경기도",
+     "label": "핵잠",
      "from": "news"
     },
     {
-     "label": "해군",
+     "label": "기지",
      "from": "news"
     },
     {
-     "label": "사단장",
+     "label": "구축",
      "from": "news"
     },
     {
-     "label": "여군",
+     "label": "서해에",
      "from": "news"
     },
     {
@@ -916,39 +916,39 @@
    ],
    "articles": [
     {
-     "title": "국방부, 후반기 장성 인사…여군 첫 사단장·해군 첫 합참 작전본부장 탄생",
-     "source": "뉴시안",
-     "published_at": "2026-12-31T13:07:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52aEtPT0VpeVc3SERUek9QNGlScXFEdzRpU2JoWFJ2ZUktZE5FalNpcElHb1ZtVXYxR3ZWc2FOYnZZNTQ4ZkZBV2lZRWpZa0Q1Y0IwOXFfekZWRURfclBtSlBudlFoVzUtaUtHWg?oc=5",
-     "provider": "google_news"
+     "title": "국방부, 후반기 장성 인사 단행…여성 최초 사단장·합참 작전본부장에 첫 해군",
+     "source": "뉴시스 on MSN",
+     "published_at": "2026-12-31T03:12:48+09:00",
+     "url": "https://www.msn.com/ko-kr/news/other/%EA%B5%AD%EB%B0%A9%EB%B6%80-%ED%9B%84%EB%B0%98%EA%B8%B0-%EC%9E%A5%EC%84%B1-%EC%9D%B8%EC%82%AC-%EB%8B%A8%ED%96%89-%EC%97%AC%EC%84%B1-%EC%B5%9C%EC%B4%88-%EC%82%AC%EB%8B%A8%EC%9E%A5-%ED%95%A9%EC%B0%B8-%EC%9E%91%EC%A0%84%EB%B3%B8%EB%B6%80%EC%9E%A5%EC%97%90-%EC%B2%AB-%ED%95%B4%EA%B5%B0/ar-AA2kDUR2",
+     "provider": "bing_news"
     },
     {
-     "title": "[속보] 해군 최초 합참 작전본부장 곽광섭…육군 첫 여군 사단장 김진희",
-     "source": "강원도민일보",
-     "published_at": "2026-12-31T12:55:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HUEhDT1NLRVdvUWJYdGk0TXJ1SFVDU2t3bnlxUmxnUHBZSzRid3BjRHlQYUp4aGtNVm1nakRHVXN4UFN6OF90ZWFKLVBBX0V5aDloTVFZNmtETk9DTnFzUGl3S2ZYMmtr?oc=5",
-     "provider": "google_news"
+     "title": "美국방부 \"中, 서해에 핵잠 기지 구축…미국 본토 표적지 늘어\"(종합)",
+     "source": "연합뉴스",
+     "published_at": "2026-12-31T01:44:00+09:00",
+     "url": "https://www.yna.co.kr/view/AKR20261230167851009",
+     "provider": "bing_news"
     },
     {
-     "title": "해군 첫 합참 작전본부장 배출·여성 사단장 발탁…군 장성 127명 진급",
-     "source": "JTBC",
-     "published_at": "2026-12-31T12:54:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zVk56RDRmUDI4Qng4N1YtMzRxUDdaLWtlUUQwWVZSLUdNUHhSTGRWSDdhdGVrRzY4ODY0eXN2bWw5VFFRZHo3TmtNNVN5NzFYU0tYbg?oc=5",
-     "provider": "google_news"
+     "title": "미 국방부 “중국, 서해 일대 핵잠 기지 구축 추진... 대만 침공 역량도 강화”",
+     "source": "경향신문 on MSN",
+     "published_at": "2026-12-31T00:39:00+09:00",
+     "url": "https://www.msn.com/ko-kr/news/world/%EB%AF%B8-%EA%B5%AD%EB%B0%A9%EB%B6%80-%EC%A4%91%EA%B5%AD-%EC%84%9C%ED%95%B4-%EC%9D%BC%EB%8C%80-%ED%95%B5%EC%9E%A0-%EA%B8%B0%EC%A7%80-%EA%B5%AC%EC%B6%95-%EC%B6%94%EC%A7%84-%EB%8C%80%EB%A7%8C-%EC%B9%A8%EA%B3%B5-%EC%97%AD%EB%9F%89%EB%8F%84-%EA%B0%95%ED%99%94/ar-AA2kE6z0",
+     "provider": "bing_news"
     },
     {
-     "title": "국방부, 2026년 후반기 장성급 장교 인사 단행",
-     "source": "ROTC뉴스",
-     "published_at": "2026-12-31T12:48:24+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40blJQNVBfZHVGM0d0NHdnREJsbW5PR3NIaHdnd2xZWmpWcFJlQmNlLVYxdF9xdkVxamhyLWdkYXV3R29IUWFxeDBfYTVnX2p3WlNDY2Zn?oc=5",
-     "provider": "google_news"
+     "title": "미 국방부 \"중국 '대만 무력통일' 역량 강화… 美·동맹국 휘말릴 위험 커져\"",
+     "source": "한국일보",
+     "published_at": "2026-12-30T23:19:00+09:00",
+     "url": "https://www.hankookilbo.com/news/article/A2026123021590002586",
+     "provider": "bing_news"
     },
     {
-     "title": "창군 이래 첫 여군 사단장 탄생... 합참 작전본부장에 첫 해군 기용",
-     "source": "www.hidomin.com",
-     "published_at": "2026-12-31T11:50:20+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xZ1B6VUNvOTk5X1N2N1hSUm5GdV9yY1ZnbWFpRklpR0NtS3BES2ktT0NaUjRBUFJDamc3N29SbkJySll2V1M2eTRGZm1JcW5nVE1WNE1NVlhNN3IxSVRXR2ZLUmdsOUduUHc?oc=5",
-     "provider": "google_news"
+     "title": "美국방부 “中, 서해에 핵잠 기지 구축...쿠바서 美 정보수집”",
+     "source": "서울경제",
+     "published_at": "2026-12-30T23:06:00+09:00",
+     "url": "https://www.sedaily.com/article/20133064",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-31T11:20:00+09:00"
@@ -960,15 +960,15 @@
    "keyword": "새해 전야",
    "heat_score": 100,
    "peak_heat": 96,
-   "appearances": 16,
+   "appearances": 15,
    "best_rank": 2,
-   "total_heat": 1471.0,
+   "total_heat": 1376.0,
    "news_count": 80,
    "traffic": "20000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-31T01:40:23+09:00",
+   "first_seen": "2026-12-31T01:55:23+09:00",
    "last_seen": "2026-12-31T05:25:24+09:00",
    "in_realtime": false
   },
@@ -976,16 +976,16 @@
    "rank": 2,
    "keyword": "new year's eve",
    "heat_score": 87,
-   "peak_heat": 81,
-   "appearances": 17,
+   "peak_heat": 79,
+   "appearances": 16,
    "best_rank": 1,
-   "total_heat": 1284.0,
+   "total_heat": 1203.0,
    "news_count": 25,
    "traffic": "2000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-31T01:40:23+09:00",
+   "first_seen": "2026-12-31T01:55:23+09:00",
    "last_seen": "2026-12-31T05:40:41+09:00",
    "in_realtime": false
   },
@@ -993,16 +993,16 @@
    "rank": 3,
    "keyword": "사찰",
    "heat_score": 83,
-   "peak_heat": 81,
-   "appearances": 16,
+   "peak_heat": 79,
+   "appearances": 15,
    "best_rank": 3,
-   "total_heat": 1218.0,
+   "total_heat": 1137.0,
    "news_count": 99,
    "traffic": "1000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-31T01:40:23+09:00",
+   "first_seen": "2026-12-31T01:55:23+09:00",
    "last_seen": "2026-12-31T05:25:24+09:00",
    "in_realtime": false
   },
@@ -1010,23 +1010,23 @@
    "rank": 4,
    "keyword": "올리브영",
    "heat_score": 82,
-   "peak_heat": 81,
-   "appearances": 16,
+   "peak_heat": 79,
+   "appearances": 15,
    "best_rank": 4,
-   "total_heat": 1206.0,
+   "total_heat": 1125.0,
    "news_count": 94,
    "traffic": "1000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-31T01:40:23+09:00",
+   "first_seen": "2026-12-31T01:55:23+09:00",
    "last_seen": "2026-12-31T05:25:24+09:00",
    "in_realtime": false
   },
   {
    "rank": 5,
    "keyword": "의료",
-   "heat_score": 67,
+   "heat_score": 72,
    "peak_heat": 79,
    "appearances": 13,
    "best_rank": 1,
@@ -1044,74 +1044,40 @@
    "rank": 6,
    "keyword": "시그널",
    "heat_score": 63,
-   "peak_heat": 68,
-   "appearances": 15,
+   "peak_heat": 66,
+   "appearances": 14,
    "best_rank": 5,
-   "total_heat": 932.0,
+   "total_heat": 864.0,
    "news_count": 92,
    "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-31T01:40:23+09:00",
+   "first_seen": "2026-12-31T01:55:23+09:00",
    "last_seen": "2026-12-31T05:10:41+09:00",
    "in_realtime": false
   },
   {
    "rank": 7,
    "keyword": "고독사",
-   "heat_score": 49,
-   "peak_heat": 58,
-   "appearances": 13,
+   "heat_score": 48,
+   "peak_heat": 57,
+   "appearances": 12,
    "best_rank": 8,
-   "total_heat": 724.0,
+   "total_heat": 666.0,
    "news_count": 90,
    "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-31T01:40:23+09:00",
+   "first_seen": "2026-12-31T01:55:23+09:00",
    "last_seen": "2026-12-31T04:40:30+09:00",
    "in_realtime": false
   },
   {
    "rank": 8,
-   "keyword": "한양증권",
-   "heat_score": 47,
-   "peak_heat": 55,
-   "appearances": 13,
-   "best_rank": 7,
-   "total_heat": 685.0,
-   "news_count": 35,
-   "traffic": "100+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-31T01:40:23+09:00",
-   "last_seen": "2026-12-31T04:40:30+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 9,
-   "keyword": "공소청",
-   "heat_score": 43,
-   "peak_heat": 68,
-   "appearances": 10,
-   "best_rank": 6,
-   "total_heat": 638.0,
-   "news_count": 100,
-   "traffic": "200+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-31T01:40:23+09:00",
-   "last_seen": "2026-12-31T05:25:24+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 10,
    "keyword": "굿파트너",
-   "heat_score": 43,
+   "heat_score": 46,
    "peak_heat": 100,
    "appearances": 7,
    "best_rank": 1,
@@ -1123,6 +1089,40 @@
    "related_topics": [],
    "first_seen": "2026-12-31T10:54:35+09:00",
    "last_seen": "2026-12-31T12:10:34+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 9,
+   "keyword": "한양증권",
+   "heat_score": 46,
+   "peak_heat": 54,
+   "appearances": 12,
+   "best_rank": 7,
+   "total_heat": 630.0,
+   "news_count": 35,
+   "traffic": "100+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-31T01:55:23+09:00",
+   "last_seen": "2026-12-31T04:40:30+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 10,
+   "keyword": "공소청",
+   "heat_score": 41,
+   "peak_heat": 66,
+   "appearances": 9,
+   "best_rank": 6,
+   "total_heat": 570.0,
+   "news_count": 100,
+   "traffic": "200+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-31T01:55:23+09:00",
+   "last_seen": "2026-12-31T05:25:24+09:00",
    "in_realtime": false
   }
  ],
