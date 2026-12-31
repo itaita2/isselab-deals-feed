@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-01",
- "updated_at": "2027-01-01T02:10:19+09:00",
- "updated_at_unix": 1798737019,
+ "updated_at": "2027-01-01T02:11:01+09:00",
+ "updated_at_unix": 1798737061,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,18 +22,18 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 10,
-   "total": 686,
+   "ok": 9,
+   "total": 633,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": null
+   "ok": 1,
+   "total": 12,
+   "http": 200
   },
   "news_provider_last": "google_news",
-  "news_provider": "Google News",
-  "fetched_at": "2027-01-01T02:10:19+09:00"
+  "news_provider": "Bing News · Google News",
+  "fetched_at": "2027-01-01T02:11:01+09:00"
  },
  "realtime": [
   {
@@ -161,19 +161,19 @@
      "from": "news"
     },
     {
-     "label": "최저치",
-     "from": "news"
-    },
-    {
      "label": "하락",
      "from": "news"
     },
     {
-     "label": "주가 일하시네",
-     "from": "suggest"
+     "label": "최저치",
+     "from": "news"
     },
     {
      "label": "주가지수",
+     "from": "suggest"
+    },
+    {
+     "label": "주가 일하시네",
      "from": "suggest"
     },
     {
@@ -230,11 +230,11 @@
    "prev_rank": 3,
    "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 67,
-   "news_count": 53,
+   "heat_score": 58,
+   "news_count": 12,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"볼거리 '쿠플' 뜨고 들을거리 '멜론' 주춤… 토종 플랫폼 희비\" — 파이낸셜뉴스 등 53건이 함께 보도됐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"방탄소년단 정국, 멜론 주간인기상 3주 연속 1위..개인 통산 13번째 '정상'\" — 스타뉴스 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "멜론 차트",
     "멜론티켓",
@@ -247,19 +247,19 @@
    ],
    "related_topics": [
     {
-     "label": "진입",
+     "label": "일조량",
      "from": "news"
     },
     {
-     "label": "김설현",
+     "label": "부족",
+     "from": "news"
+    },
+    {
+     "label": "피해",
      "from": "news"
     },
     {
      "label": "강렬하게",
-     "from": "news"
-    },
-    {
-     "label": "천천히",
      "from": "news"
     },
     {
@@ -281,39 +281,39 @@
    ],
    "articles": [
     {
-     "title": "볼거리 '쿠플' 뜨고 들을거리 '멜론' 주춤… 토종 플랫폼 희비",
-     "source": "파이낸셜뉴스",
-     "published_at": "2026-12-31T17:36:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JdUF5blpGNzllcy1CbGo4NTVWdmpGaERDX3pmRU5Ncnc3d0lHMXQwajhYTVBXY0F0Ry0weS1ySlZ6dnZreGZUbVNjWjN5bkFNRWNialNHa0xnZw?oc=5",
-     "provider": "google_news"
+     "title": "방탄소년단 정국, 멜론 주간인기상 3주 연속 1위..개인 통산 13번째 '정상'",
+     "source": "스타뉴스",
+     "published_at": "2026-12-31T07:57:00+09:00",
+     "url": "https://www.starnewskorea.com/music/2026/12/31/2026123106541441648",
+     "provider": "bing_news"
     },
     {
-     "title": "송혜교·공유 사이 설현이 터졌다…‘별이 떨어지네’ 멜론 톱10 진입",
-     "source": "매일경제",
-     "published_at": "2026-12-31T16:36:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14QWh5UDkzTXRYQUZER1lSUTZCM210MVZyR1hMZUU0a3MyOTQzbXN1V2tLRHFkME56MHlHS3lNbXYxQ0ljTDFGRFcyVlB1NGdSRmJWNTRZQ2Q?oc=5",
-     "provider": "google_news"
+     "title": "'천천히 강렬하게' 설현, 민희로 멜론 TOP10 뚫었다…연기에 노래까지 섭렵",
+     "source": "마이데일리 on MSN",
+     "published_at": "2026-12-31T00:50:47+09:00",
+     "url": "https://www.msn.com/ko-kr/news/other/%EC%B2%9C%EC%B2%9C%ED%9E%88-%EA%B0%95%EB%A0%AC%ED%95%98%EA%B2%8C-%EC%84%A4%ED%98%84-%EB%AF%BC%ED%9D%AC%EB%A1%9C-%EB%A9%9C%EB%A1%A0-top10-%EB%9A%AB%EC%97%88%EB%8B%A4-%EC%97%B0%EA%B8%B0%EC%97%90-%EB%85%B8%EB%9E%98%EA%B9%8C%EC%A7%80-%EC%84%AD%EB%A0%B5/ar-AA2kE97t",
+     "provider": "bing_news"
     },
     {
-     "title": "설현, ‘천천히 강렬하게’ 최대 수혜자 됐다…‘별이 떨어지네’ 멜론 9위로 껑충 [왓IS]",
-     "source": "일간스포츠",
-     "published_at": "2026-12-31T14:22:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01U0pTdjdma0JBNU04R0YtTENBTlJUX0lUd014VXZwYkNhYkJsNmo5eTdIYmwtb3kteUgyenQ5NDRWRHduZ3JyLUxFNnpVejNGWWdLWlJXT1BhOUE?oc=5",
-     "provider": "google_news"
+     "title": "김설현 ‘천강’ 최대 수혜자 됐다…‘별이 떨어지네’ 멜론 TOP 10 진입",
+     "source": "뉴스엔 on MSN",
+     "published_at": "2026-12-31T00:34:30+09:00",
+     "url": "https://www.msn.com/ko-kr/entertainment/%EC%9C%A0%EB%AA%85-%EC%9D%B8%EC%82%AC/%EA%B9%80%EC%84%A4%ED%98%84-%EC%B2%9C%EA%B0%95-%EC%B5%9C%EB%8C%80-%EC%88%98%ED%98%9C%EC%9E%90-%EB%90%90%EB%8B%A4-%EB%B3%84%EC%9D%B4-%EB%96%A8%EC%96%B4%EC%A7%80%EB%84%A4-%EB%A9%9C%EB%A1%A0-top-10-%EC%A7%84%EC%9E%85/ar-AA2kDnCL",
+     "provider": "bing_news"
     },
     {
-     "title": "설현, '천강' 최대 수혜자 등극…AOA 아닌 '민희'로 멜론 '톱10' 진입 [엑's 이슈]",
-     "source": "엑스포츠뉴스",
-     "published_at": "2026-12-31T13:56:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xVXA4S2xnTkljU3Y4b29UeTlDMlQteGY5c1R3ZURjVGQxZzVkcGE1LXppMlpHZTBoZkNDWXFHQTE0SWpuSkRtZmJGZEpManZ3RDctRQ?oc=5",
-     "provider": "google_news"
+     "title": "전남광주특별시, 일조량 부족 농작물 피해 현장 점검",
+     "source": "위키트리",
+     "published_at": "2026-12-30T13:59:00+09:00",
+     "url": "https://www.wikitree.co.kr/articles/1187541",
+     "provider": "bing_news"
     },
     {
-     "title": "바이오페티스, 4종 효소 치약으로 멜론향 구취 94% 감소",
-     "source": "스페셜타임스",
-     "published_at": "2026-12-31T11:13:12+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lcGZyUEUzcGE2V1A1VG1XLVBHemtjWFNsOFE1OVJIUkNiQjJkZ2tVVklsb0d0ZEpDQjJKajZiVUJZYWJUcUtzUWtVVzAwN3ltczk2RlQ3cGhDSVhvejBsZW9Sb1pNUGNiN0I2Uk1KS1FGaTA?oc=5",
-     "provider": "google_news"
+     "title": "\"네이버는 바이브 접지만\"…카카오가 멜론 못 놓는 이유는 [재무NOTE]",
+     "source": "디지털데일리",
+     "published_at": "2026-12-30T13:00:00+09:00",
+     "url": "https://www.ddaily.co.kr/page/view/2026123011301562164",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2027-01-01T00:30:00+09:00"
@@ -365,11 +365,11 @@
      "from": "suggest"
     },
     {
-     "label": "이상미 ex",
+     "label": "이상민 재혼",
      "from": "suggest"
     },
     {
-     "label": "이상민 재혼",
+     "label": "이상민 결혼",
      "from": "suggest"
     }
    ],
@@ -455,7 +455,7 @@
      "from": "suggest"
     },
     {
-     "label": "이찬원 나이",
+     "label": "이찬원 동생",
      "from": "suggest"
     },
     {
@@ -463,7 +463,7 @@
      "from": "suggest"
     },
     {
-     "label": "이찬원 동생",
+     "label": "이찬원 결혼 상대",
      "from": "suggest"
     }
    ],
@@ -557,7 +557,7 @@
      "from": "suggest"
     },
     {
-     "label": "디스패치 장원영",
+     "label": "디스패치 장원영 뷔",
      "from": "suggest"
     }
    ],
@@ -827,11 +827,11 @@
      "from": "news"
     },
     {
-     "label": "설날 음식",
+     "label": "설날 언제",
      "from": "suggest"
     },
     {
-     "label": "설날 언제",
+     "label": "설날 음식",
      "from": "suggest"
     },
     {
@@ -983,9 +983,9 @@
    "keyword": "황정음",
    "heat_score": 100,
    "peak_heat": 80,
-   "appearances": 5,
+   "appearances": 6,
    "best_rank": 1,
-   "total_heat": 332.0,
+   "total_heat": 387.0,
    "news_count": 23,
    "traffic": "2000+",
    "summary": "\"황정음 유튜브서 근황 공개…두 아들 육아와 일상 전해\" — 재경일보 등 23건이 함께 보도됐어요.",
@@ -1000,7 +1000,7 @@
     "옛날엔"
    ],
    "first_seen": "2027-01-01T01:10:22+09:00",
-   "last_seen": "2027-01-01T02:10:19+09:00",
+   "last_seen": "2027-01-01T02:11:01+09:00",
    "in_realtime": true
   },
   {
@@ -1008,9 +1008,9 @@
    "keyword": "설날",
    "heat_score": 96,
    "peak_heat": 77,
-   "appearances": 5,
+   "appearances": 6,
    "best_rank": 3,
-   "total_heat": 318.0,
+   "total_heat": 371.0,
    "news_count": 95,
    "traffic": "200+",
    "summary": "\"2027년 새해 연휴 기간 교통 안전을 확보하기 위한 사전 예방 조치.\" — Vietnam.vn 등 95건이 함께 보도됐어요.",
@@ -1025,17 +1025,17 @@
     "연휴"
    ],
    "first_seen": "2027-01-01T01:10:22+09:00",
-   "last_seen": "2027-01-01T02:10:19+09:00",
+   "last_seen": "2027-01-01T02:11:01+09:00",
    "in_realtime": true
   },
   {
    "rank": 3,
    "keyword": "이상미",
-   "heat_score": 91,
+   "heat_score": 95,
    "peak_heat": 84,
-   "appearances": 4,
+   "appearances": 5,
    "best_rank": 1,
-   "total_heat": 301.0,
+   "total_heat": 368.0,
    "news_count": 35,
    "traffic": "1000+",
    "summary": "\"아이들 소연 ‘잘 부탁드립니다’ 하더니 ‘퇴사할게여’…익스 이상미와 만났다 (…\" — MHN스포츠 등 35건이 함께 보도됐어요.",
@@ -1050,42 +1050,17 @@
     "22년"
    ],
    "first_seen": "2027-01-01T01:25:20+09:00",
-   "last_seen": "2027-01-01T02:10:19+09:00",
+   "last_seen": "2027-01-01T02:11:01+09:00",
    "in_realtime": true
   },
   {
    "rank": 4,
-   "keyword": "1월 1일",
-   "heat_score": 90,
-   "peak_heat": 71,
-   "appearances": 5,
-   "best_rank": 5,
-   "total_heat": 300.0,
-   "news_count": 100,
-   "traffic": "200+",
-   "summary": "\"트럼프, 2027년 1월 1일부터 구리 수입 관세 15% 부과\" — IDNFinancials 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "1월 1일 공휴일",
-    "1월 1일 일출시간",
-    "1월 1일 날씨"
-   ],
-   "related_topics": [
-    "운세",
-    "오늘의",
-    "2027년"
-   ],
-   "first_seen": "2027-01-01T01:10:22+09:00",
-   "last_seen": "2027-01-01T02:10:19+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 5,
    "keyword": "디스패치",
-   "heat_score": 87,
+   "heat_score": 92,
    "peak_heat": 80,
-   "appearances": 4,
+   "appearances": 5,
    "best_rank": 3,
-   "total_heat": 290.0,
+   "total_heat": 355.0,
    "news_count": 88,
    "traffic": "500+",
    "summary": "\"디스패치 1월 1일 열애설 뜰까…역대 커플은?\" — 스포츠월드 등 88건이 함께 보도됐어요.",
@@ -1100,17 +1075,42 @@
     "열애설"
    ],
    "first_seen": "2027-01-01T01:25:20+09:00",
-   "last_seen": "2027-01-01T02:10:19+09:00",
+   "last_seen": "2027-01-01T02:11:01+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 5,
+   "keyword": "1월 1일",
+   "heat_score": 90,
+   "peak_heat": 71,
+   "appearances": 6,
+   "best_rank": 5,
+   "total_heat": 350.0,
+   "news_count": 100,
+   "traffic": "200+",
+   "summary": "\"트럼프, 2027년 1월 1일부터 구리 수입 관세 15% 부과\" — IDNFinancials 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "1월 1일 공휴일",
+    "1월 1일 일출시간",
+    "1월 1일 날씨"
+   ],
+   "related_topics": [
+    "운세",
+    "오늘의",
+    "2027년"
+   ],
+   "first_seen": "2027-01-01T01:10:22+09:00",
+   "last_seen": "2027-01-01T02:11:01+09:00",
    "in_realtime": true
   },
   {
    "rank": 6,
    "keyword": "이찬원",
-   "heat_score": 85,
+   "heat_score": 90,
    "peak_heat": 78,
-   "appearances": 4,
+   "appearances": 5,
    "best_rank": 2,
-   "total_heat": 283.0,
+   "total_heat": 347.0,
    "news_count": 76,
    "traffic": "200+",
    "summary": "\"TV조선 ‘미스터트롯4’ 이찬원, 특별 마스터로 돌아왔다…“진짜 역대급으로 고…\" — 뉴스인스타 등 76건이 함께 보도됐어요.",
@@ -1125,17 +1125,17 @@
     "KBS"
    ],
    "first_seen": "2027-01-01T01:25:20+09:00",
-   "last_seen": "2027-01-01T02:10:19+09:00",
+   "last_seen": "2027-01-01T02:11:01+09:00",
    "in_realtime": true
   },
   {
    "rank": 7,
    "keyword": "주가",
-   "heat_score": 78,
+   "heat_score": 88,
    "peak_heat": 96,
-   "appearances": 3,
+   "appearances": 4,
    "best_rank": 1,
-   "total_heat": 260.0,
+   "total_heat": 342.0,
    "news_count": 100,
    "traffic": "2000+",
    "summary": "\"쿠바 공습 직후, 트럼프 측근 관련 기업 주가 폭등\" — 동아일보 등 100건이 함께 보도됐어요.",
@@ -1147,62 +1147,86 @@
    "related_topics": [
     "이유는",
     "52주",
-    "최저치"
+    "하락"
    ],
    "first_seen": "2027-01-01T01:40:26+09:00",
-   "last_seen": "2027-01-01T02:10:19+09:00",
+   "last_seen": "2027-01-01T02:11:01+09:00",
    "in_realtime": true
   },
   {
    "rank": 8,
-   "keyword": "네이버",
-   "heat_score": 78,
+   "keyword": "새해 첫날",
+   "heat_score": 77,
    "peak_heat": 100,
    "appearances": 3,
    "best_rank": 1,
-   "total_heat": 258.0,
-   "news_count": 100,
-   "traffic": "10000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-01T00:55:18+09:00",
-   "last_seen": "2027-01-01T01:25:20+09:00",
-   "in_realtime": false
+   "total_heat": 298.0,
+   "news_count": 92,
+   "traffic": "200000+",
+   "summary": "\"새해 첫날 대형마트·은행·우체국 휴무… 쇼핑·장보기는 일부 가능\" — 라디오코리아 등 92건이 함께 보도됐어요.",
+   "related_naver": [
+    "새해 첫날 날씨",
+    "새해 첫날 음식",
+    "새해 첫날 데이트"
+   ],
+   "related_topics": [
+    "영하",
+    "한파",
+    "날씨"
+   ],
+   "first_seen": "2027-01-01T01:55:22+09:00",
+   "last_seen": "2027-01-01T02:11:01+09:00",
+   "in_realtime": true
   },
   {
    "rank": 9,
-   "keyword": "연준",
-   "heat_score": 74,
-   "peak_heat": 85,
-   "appearances": 3,
+   "keyword": "멜론",
+   "heat_score": 71,
+   "peak_heat": 81,
+   "appearances": 4,
    "best_rank": 2,
-   "total_heat": 246.0,
-   "news_count": 99,
+   "total_heat": 273.0,
+   "news_count": 12,
    "traffic": "200+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-01T00:10:24+09:00",
-   "last_seen": "2027-01-01T00:40:41+09:00",
-   "in_realtime": false
+   "summary": "\"방탄소년단 정국, 멜론 주간인기상 3주 연속 1위..개인 통산 13번째 '정상'\" — 스타뉴스 등 12건이 함께 보도됐어요.",
+   "related_naver": [
+    "멜론 차트",
+    "멜론티켓",
+    "멜론 이용권"
+   ],
+   "related_topics": [
+    "일조량",
+    "부족",
+    "피해"
+   ],
+   "first_seen": "2027-01-01T01:40:26+09:00",
+   "last_seen": "2027-01-01T02:11:01+09:00",
+   "in_realtime": true
   },
   {
    "rank": 10,
-   "keyword": "유튜브",
-   "heat_score": 71,
-   "peak_heat": 91,
-   "appearances": 3,
-   "best_rank": 3,
-   "total_heat": 237.0,
-   "news_count": 100,
-   "traffic": "5000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-01T00:55:18+09:00",
-   "last_seen": "2027-01-01T01:25:20+09:00",
-   "in_realtime": false
+   "keyword": "이도현",
+   "heat_score": 69,
+   "peak_heat": 62,
+   "appearances": 5,
+   "best_rank": 4,
+   "total_heat": 266.0,
+   "news_count": 24,
+   "traffic": "100+",
+   "summary": "\"이도현과 결별 후 임지연, 허남준과 베스트 커플상\" — 국제뉴스 등 24건이 함께 보도됐어요.",
+   "related_naver": [
+    "이도현 임지연",
+    "이도현 나무위키",
+    "이도현 고민시"
+   ],
+   "related_topics": [
+    "남벌",
+    "고윤정",
+    "이병헌"
+   ],
+   "first_seen": "2027-01-01T01:25:20+09:00",
+   "last_seen": "2027-01-01T02:11:01+09:00",
+   "in_realtime": true
   }
  ],
  "yesterday": {
@@ -1211,5 +1235,5 @@
   "news_count": 53,
   "at": "2026-12-31T23:55:39+09:00"
  },
- "daily_runs": 9
+ "daily_runs": 10
 }
