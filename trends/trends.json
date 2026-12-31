@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-31",
- "updated_at": "2026-12-31T15:40:33+09:00",
- "updated_at_unix": 1798699233,
+ "updated_at": "2026-12-31T15:55:22+09:00",
+ "updated_at_unix": 1798700122,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,31 +22,306 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": 503
-  },
-  "bing_news_rss": {
-   "ok": 10,
-   "total": 111,
+   "ok": 9,
+   "total": 443,
    "http": 200
   },
-  "news_provider_last": "bing_news",
-  "news_provider": "Bing News",
-  "fetched_at": "2026-12-31T15:40:33+09:00"
+  "bing_news_rss": {
+   "ok": 1,
+   "total": 11,
+   "http": 200
+  },
+  "news_provider_last": "google_news",
+  "news_provider": "Bing News · Google News",
+  "fetched_at": "2026-12-31T15:55:22+09:00"
  },
  "realtime": [
   {
    "rank": 1,
+   "keyword": "대한민국 해병대",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 69,
+   "news_count": 8,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"北 기습 상륙 땐 시속 80㎞로 급파…韓 해병대, 77년 만에 받은 ‘첫 함정…\" — 나우뉴스 등 8건이 함께 보도됐어요.",
+   "related_naver": [
+    "대한민국 해병대 마크",
+    "대한민국 해병대 한자",
+    "대한민국 해병대 2사단",
+    "대한민국 해병대 군복",
+    "대한민국 해병대 패치",
+    "대한민국 해병대 나무위키",
+    "대한민국 해병대 병력",
+    "대한민국 해병대 로고"
+   ],
+   "related_topics": [
+    {
+     "label": "K2",
+     "from": "news"
+    },
+    {
+     "label": "전차",
+     "from": "news"
+    },
+    {
+     "label": "현대로템",
+     "from": "news"
+    },
+    {
+     "label": "함정",
+     "from": "news"
+    },
+    {
+     "label": "대한민국 해병대 기수",
+     "from": "suggest"
+    },
+    {
+     "label": "대한민국 해병대 병력 수",
+     "from": "suggest"
+    },
+    {
+     "label": "대한민국 해병대 홈페이지",
+     "from": "suggest"
+    },
+    {
+     "label": "대한민국 해병대 1사단",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "北 기습 상륙 땐 시속 80㎞로 급파…韓 해병대, 77년 만에 받은 ‘첫 함정’ [밀리터리+]",
+     "source": "나우뉴스",
+     "published_at": "2026-12-31T14:40:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Ka1M3ekpSNjBtTEh1WFJ6aDV4dUllczRUUkREaDlkSzZzZ0w5VGhEUzc2bi0tWi1NTG1oWS1rQkh2TTdwTGl6RnFObFB3SUQ0MEhJdzNqU0p2Rk1SR0ctSVpxNnFoQVFjQWxPLUVNMHk?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "첫 ‘해군’ 합참 작전본부장·여군 사단장 나왔다…후반기 장성급 인사",
+     "source": "매일경제",
+     "published_at": "2026-12-31T14:04:40+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2QkJXTnBPUWt0TEJtVFNMdlk1Y19xaVYzOTlDTWxWZkxSdVdQR2dWcU1fa3NKYUtsWkVXamxfRngzN3lFamplUFhhdUswWXcxNTFqeUV3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "해병1사단 작전통제권, 53년만에 육군서 해병대로 전환…\"준4군체제 첫걸음\"",
+     "source": "뉴시스",
+     "published_at": "2026-12-31T12:56:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FZE5hblZqWVk1alFlUDhyMHJWanlVVXhSQzR2N2JuWUtZNmduVmY5MHk1R3I0dVB5TExpR215amVkTGlKeXpmVDItcGtIY3QxMjBtU2YxMnNUU2stMS05YdIBeEFVX3lxTE50NjdVRlVwcklXN1BIMV9SOHBMVGphY21Dc2xoZS01UVJkck5QT2RQR1hqQWt3ZkxkNnJJZTgxSC1XVXZaNmlNTjFFMXJ6bEE1Mm1adW5GWkNLNV9NMXhQSDcwdUlZRDhoNXl0RDdmSzBsUTZsMlBLaQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "해병대 장성 인사…신병들과 함께 비 맞은 김수용 장군, 포항 해병대 1사단장에",
+     "source": "경북매일",
+     "published_at": "2026-12-31T11:38:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYRUJ6VzR3UHh6T1lmU0dfZXQ5SkRxWmZ3MmRvQU5HSmo4OXdmUWdvYUFXVV9HZDh5d2R4V084dVkydGlyd3dicHBhaVpLSkVKOTBfanhZbjB5UQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘해병대 첫 함정 청새치 인도’…3,600t 전남함도 해군에, 후속함 예산 143억",
+     "source": "유스연합",
+     "published_at": "2026-12-30T16:24:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5keXJXZXV3Wk4xWUpFNkFwR2JCVTV6eC1rcTBlYXR3dnpCMWdyZzVYclR2S3BoOFBoR002QU9xN1gybFpCYkFWM2pXLWtjdUlvZE1J?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-31T14:50:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "지예은",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "1000+",
+   "heat_score": 90,
+   "news_count": 58,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"‘새 신부’ 지예은 연예대상 참석…신혼여행 미루고 시상\" — 재경일보 등 58건이 함께 보도됐어요.",
+   "related_naver": [
+    "지예은 결혼식",
+    "지예은 바타",
+    "지예은 나무위키",
+    "지예은 갑상선",
+    "지예은 프로필",
+    "런닝맨 지예은",
+    "지예은 훠궈",
+    "지예은 남동생"
+   ],
+   "related_topics": [
+    {
+     "label": "결혼반지",
+     "from": "news"
+    },
+    {
+     "label": "연예대상",
+     "from": "news"
+    },
+    {
+     "label": "SBS",
+     "from": "news"
+    },
+    {
+     "label": "바타",
+     "from": "news"
+    },
+    {
+     "label": "지예은 결혼",
+     "from": "suggest"
+    },
+    {
+     "label": "지예은 바타",
+     "from": "suggest"
+    },
+    {
+     "label": "지예은 남친",
+     "from": "suggest"
+    },
+    {
+     "label": "지예은 암",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "‘새 신부’ 지예은 연예대상 참석…신혼여행 미루고 시상",
+     "source": "재경일보",
+     "published_at": "2026-12-31T15:51:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSZG9PTnlhMnhSS0FTNWlqRWd5emZmc3ZONzlXUDRzUTVfUmFJdjc3ZnBueUhKbENzZDhwQ3JnVGpmMHZHUHN5RWpiSQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘스마일 클리닉’ 지예은 결국 폭발…김규원과 실장 자리 걸고 ‘개진상’ 대결",
+     "source": "위키트리",
+     "published_at": "2026-12-31T12:56:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wclFhSFF6TklxRlNoQ0l3RDBJdkQzUHh6TFotSlRPZENja3Q4V2VlSzN4S001S1J5d1hDWHJvS05JQ3J1Q2lXWENFY015RHdoWncxOFNn?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'결혼 19일차' 지예은♥바타, 혼인신고는 아직? 이서진은 알고 있었나",
+     "source": "조선일보",
+     "published_at": "2026-12-31T12:24:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSXhtNWpGZzg5M3NpRnZ4UHU4QXNmZnpvb0d3WWh3Z0xYRUxnZGo2Smc2aWRvMU1uSzBuM0pGQmdUMkFmSW5vTUI5aC16d0RpRnZwNXh2M2tiVWZlZU5nUjNGTHR6d2NORnUtMEVpVUVVMGxtb2dVTzdPR3BkZUhmU0ZJempTQzVsOU1BdXVJRVdwNXc4?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘바타와 결혼’ 지예은, 레드카펫서 포착된 웨딩링…”남편이 귀여워해” (‘SBS연예대상’)",
+     "source": "MHN스포츠",
+     "published_at": "2026-12-31T12:11:10+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5Q0FFX05pcmxOQlBVQjhkdDZlWU50enBjNHhPUy1tMFVrRjkxVlAwUXl0RjZIekJiZzMxZFB5dXdWejNFUFBaYjZ4Nm5Pdk5aVlJvM2JVaUdreXRRRUMzU0dKMA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'새신부' 지예은, ♥바타와 혼인신고는 아직?…이서진 \"빨리 하시고\"에 말문 '턱' (SBS 연예대상)",
+     "source": "www.xportsnews.com",
+     "published_at": "2026-12-31T11:46:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14Nl9mVkpVaXVVcE9ydXNiMkNVcGJfODFmVTRXa295Nm5PS3lYdnVWdHo1MGNOQkhsVi1LcHlyRjc2X1dUak5zTGc1VlpPTjRnTlVTWQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-31T14:40:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "천대엽",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "1000+",
+   "heat_score": 84,
+   "news_count": 34,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"천대엽 “초유의 비상 상황, 하루빨리 해소되길”\" — 시사저널 등 34건이 함께 보도됐어요.",
+   "related_naver": [
+    "천대엽 대법관"
+   ],
+   "related_topics": [
+    {
+     "label": "대법원장",
+     "from": "news"
+    },
+    {
+     "label": "권한대행",
+     "from": "news"
+    },
+    {
+     "label": "초유의",
+     "from": "news"
+    },
+    {
+     "label": "비상",
+     "from": "news"
+    },
+    {
+     "label": "천대엽 대법관",
+     "from": "suggest"
+    },
+    {
+     "label": "천대엽 성향",
+     "from": "suggest"
+    },
+    {
+     "label": "천대엽 대법관 성향",
+     "from": "suggest"
+    },
+    {
+     "label": "천대엽 재산",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "천대엽 “초유의 비상 상황, 하루빨리 해소되길”",
+     "source": "시사저널",
+     "published_at": "2026-12-31T13:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sQlhTUmY0dHNzb3AwS0lzeGlhQkJDTlZfczBuQTJINmNjZlFuMEpiVkpSTWpSdWlqZG1UcTY0Q1QwMVlrUDNlY1BINjRESjJrcEU1V01GXzVjYVExd3RtSlNBSUJab0RGRWIteGJQd9IBc0FVX3lxTFBuSmt4eWVadHJ5LXJWSW1yakhMMkRocWYxUks1ZG02SGFnT3QySlVTbG5YdHgyek5BUkNBNHdaZFQycFpwSHVmWlFNb3hnU0p2WlluLXQwVzZ6TlhRcGw4bm1CUUQ5aENsWkprMWpPemxjR00?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[이슈 직썰] 천대엽 “초유의 비상 상황, 해소”…김상환 “첨예한 대립 사건, 숙고”",
+     "source": "직썰",
+     "published_at": "2026-12-31T12:58:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80eUV2ajVHVmtyUHZnN0FzQzV0aHVPRGYzenNkZXlOb2RLLXVXQWxHMDVJcGliRlJ6XzhBRFhkSVVoTEI3UmwxTlFabDdCclZ5WXlOaS1IUGlmeVNsOC1vbUNYNGdNNDAw0gFsQVVfeXFMTmpGVzh4UmxtWjMwX3IwdUVSdlItZFFGR0kzX3BxS0dVdUUtWENQWEtCUVdlTkFvU1dhRnhnTTRPQndINkR1bDhUNUVESjFDR0U0Nlg0bm53VXl6ZjVubzl3UjlCWmVPUDV3MF9W?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "천대엽 대법원장 권한대행 \"초유의 비상 상황…하루빨리 해소되길\"",
+     "source": "데일리안",
+     "published_at": "2026-12-31T12:50:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQc0dHQXJoMTd5WTA5ak9mV1R3ckFvZTVoVURRVzd1NVhDb1huNG1ZRzdvbU1HRVJrUXVDck5BcGZXWlItTjIzQmktdmlaNlp2ZzJtY0hfc0xQVnRwelZnbUtiemRIa0szYU51UHA5UFN4V25MeWVaNDNXRmlRSjY2TldBTmJfM2wtSlItNWgwTV94M0dhbGZxcld6RktVSHdYN1prSzNaZTZ1c0t3b1N0ZTBJbF8xcFM2dllNV1Q2amJVNm4xT05Cb1FUMmJKR19BNGFtdEwtdUVVSEphekR4cWllUWVLb19ONjFFekg1UUF6VExVT3hCSWVLbGl3TzN2QjFDVEE5NzV0WWlWaVZLajI1M2UtdFE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "대법원장 대행 \"사법부 비상 상황 하루빨리 해소되길\"",
+     "source": "연합뉴스TV",
+     "published_at": "2026-12-31T12:45:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iNXk0RkNLX1NoV3ktUlhtbjBNVWg4UzFLQVdiZWFzcnlBRHRWaTJUV1A1V3dtT3dZLVQwdW04bGJBeDQwREREQk1HWE1MdEMzYVowYmNTelB3Mm5qTGpxUjVGa1ViRms?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "천대엽 권한대행 신년사 “초유의 비상 상황”",
+     "source": "재경일보",
+     "published_at": "2026-12-31T12:42:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5kQmRlbFFKRU44dDRkTnJYNTBFYzFhU1N4MkJlQ2sxcm5aNmJVa2h6aXZ1a2pweXd5VDhCbHluSkU5VjU2TlhTNEw0Yw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2026-12-31T14:40:00+09:00"
+  },
+  {
+   "rank": 4,
    "keyword": "박용진",
    "prev_rank": 1,
-   "rank_change": "-",
-   "traffic": "200+",
-   "heat_score": 87,
-   "news_count": 11,
+   "rank_change": "▼3",
+   "traffic": "500+",
+   "heat_score": 69,
+   "news_count": 9,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"PR 팜아카데미 리뉴얼 오픈 : 건기식 성분 100 오픈기념 특가 (1월까지)…\" — 데일리팜 등 11건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"[전격시사] 박용진 규제합리화위원회 부위원장 - “안전성 전제로 FSD 국내…\" — KBS 뉴스 등 9건이 함께 보도됐어요.",
    "related_naver": [
     "박용진 의원",
     "박용진 fsd",
@@ -58,7 +333,7 @@
    ],
    "related_topics": [
     {
-     "label": "테슬라",
+     "label": "부위원장",
      "from": "news"
     },
     {
@@ -66,7 +341,7 @@
      "from": "news"
     },
     {
-     "label": "팜아카데미",
+     "label": "테슬라",
      "from": "news"
     },
     {
@@ -92,54 +367,54 @@
    ],
    "articles": [
     {
-     "title": "PR 팜아카데미 리뉴얼 오픈 : 건기식 성분 100 오픈기념 특가 (1월까지) 팜아카데미",
-     "source": "데일리팜",
-     "published_at": "2026-12-31T07:00:00+09:00",
-     "url": "https://www.dailypharm.com/user/news/346320",
-     "provider": "bing_news"
-    },
-    {
-     "title": "현대차 위해 테슬라 FSD 막자? 한미 술렁케 한 박용진 발언",
-     "source": "중앙일보",
-     "published_at": "2026-12-31T01:00:00+09:00",
-     "url": "https://www.joongang.co.kr/article/25492286",
-     "provider": "bing_news"
+     "title": "[전격시사] 박용진 규제합리화위원회 부위원장 - “안전성 전제로 FSD 국내 도입 허용해야 내년 자율주행 특구 속도 낼 것” 미국도 중국도 자율주행 중 우리나라는 언제?",
+     "source": "KBS 뉴스",
+     "published_at": "2026-12-31T13:03:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wdWRUU055ckhibGUxSUZCRHJwbGJlNk5ISHJWY2llVTM3ZTJEdHhUTG00Y0hLZFl5RS1rYUY1dmhBME9qa1FSc3J2UC1yX3N6S00tSWdXTHItaU0?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "박용진, 테슬라 FSD 도입 규제 논란에 \"안전성 전제로 풀어야\"",
-     "source": "스포탈코리아",
-     "published_at": "2026-12-30T22:37:00+09:00",
-     "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553829018",
-     "provider": "bing_news"
+     "source": "뉴스1",
+     "published_at": "2026-12-31T11:38:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Bc2lGaVBoNXBHWW5JUVp6UzhqdkdDV1FUeTN5S0ZDUHlfVHhvaVpZQllUMEtTQmRwbzZFZE50ZVJyZmwyaEZtSHFlaEh4bVZkN1lieTJMRGhWWVhTZXc?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "박용진, 최민희 징계 불복에 \"저는 법원까지 안 갔다…당 전체 생각해야\"",
      "source": "파이낸셜뉴스",
-     "published_at": "2026-12-30T22:31:00+09:00",
-     "url": "https://www.fnnews.com/news/202612311131266278",
-     "provider": "bing_news"
+     "published_at": "2026-12-31T11:31:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2OU15RDY1YTdBWHdtTWdkWjgyb1lVcUROMGdZWFhPSUNXNVE1RkNUUDFhVGZhbTF6M0hVNHFGcXN0RERwbTROVDNod0F4YkdsanVKS3Ftcjh3QQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "“지금부터 다 조치”…초강수 꺼내든 김민석, 당내 반발 잠재울까",
+     "title": "박용진 규제합리화위 부위원장 “안전성 전제로 테슬라 FSD 국내 도입 허용해야”",
      "source": "매일경제",
-     "published_at": "2026-12-30T22:26:00+09:00",
-     "url": "https://www.mk.co.kr/news/politics/12246807",
-     "provider": "bing_news"
+     "published_at": "2026-12-31T10:48:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKcm50NFdFNmlYc2gzWTZjLXhWZXVFU1cybkltX2ZxWW0xZWFrVEhSR3poOEo0SjNMVFZPNGNiRDRnWjB4eHU0emIyeTVoenF0X2FPV2F3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "현대차 위해 테슬라 FSD 막자? 한미 술렁케 한 박용진 발언",
+     "source": "중앙일보",
+     "published_at": "2026-12-31T05:00:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pTTFvQVlEZ1MyUlN2Wi1PYms1Z251eWpHZlB3QkQ2QXVMWElnX0JrVzNaYTFneVZwVExmMUE5Zy1CTDFfREt0ZG1FYzNRX0JHcGFJREtR?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-31T14:20:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 5,
    "keyword": "이서진",
    "prev_rank": 2,
-   "rank_change": "-",
+   "rank_change": "▼3",
    "traffic": "1000+",
-   "heat_score": 92,
-   "news_count": 11,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"이서진 \"대상 후보에 난처…김광규 울부짖었다\" [RE:TV]\" — 파이낸셜뉴스 등 11건이 함께 보도됐어요.",
+   "heat_score": 84,
+   "news_count": 89,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"[똑똑한교육] 스피킹맥스, NE능률, 미래엔, 교원그룹, 빨간펜, EBS, 금…\" — 에너지경제신문 등 89건이 함께 보도됐어요.",
    "related_naver": [
     "이서진 나무위키",
     "이서진 한지민",
@@ -152,11 +427,7 @@
    ],
    "related_topics": [
     {
-     "label": "예능인상",
-     "from": "news"
-    },
-    {
-     "label": "올해의",
+     "label": "SBS",
      "from": "news"
     },
     {
@@ -164,7 +435,11 @@
      "from": "news"
     },
     {
-     "label": "김광규",
+     "label": "대상",
+     "from": "news"
+    },
+    {
+     "label": "불참",
      "from": "news"
     },
     {
@@ -180,60 +455,60 @@
      "from": "suggest"
     },
     {
-     "label": "이서진 형 이용진",
+     "label": "이서진 대상",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "이서진 \"대상 후보에 난처…김광규 울부짖었다\" [RE:TV]",
-     "source": "파이낸셜뉴스",
-     "published_at": "2026-12-31T05:50:00+09:00",
-     "url": "https://www.fnnews.com/news/202612310450547321",
-     "provider": "bing_news"
+     "title": "[똑똑한교육] 스피킹맥스, NE능률, 미래엔, 교원그룹, 빨간펜, EBS, 금성출판사, 아이스크림에듀, 위버스마인드, YBM",
+     "source": "에너지경제신문",
+     "published_at": "2026-12-31T15:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hZWJZRExjbVdVd09rUC1OeHJzejIwSVk4ak9nYzNhZ3RRT3B3Y3FDbHo3NHQ3WVBRTkN2WG9tc2xKSEx6OXhwaHF0TzMtTHZpRkwtUGdneE1YTFNTdUVVOTE2VQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "광규형 술취해 울부짖었다… 올해의 예능인상 수상 이서진 폭로, 왜?",
-     "source": "매일경제 on MSN",
-     "published_at": "2026-12-31T05:49:45+09:00",
-     "url": "https://www.msn.com/ko-kr/entertainment/%EC%9C%A0%EB%AA%85-%EC%9D%B8%EC%82%AC/%EA%B4%91%EA%B7%9C%ED%98%95-%EC%88%A0%EC%B7%A8%ED%95%B4-%EC%9A%B8%EB%B6%80%EC%A7%96%EC%97%88%EB%8B%A4-%EC%98%AC%ED%95%B4%EC%9D%98-%EC%98%88%EB%8A%A5%EC%9D%B8%EC%83%81-%EC%88%98%EC%83%81-%EC%9D%B4%EC%84%9C%EC%A7%84-%ED%8F%AD%EB%A1%9C-%EC%99%9C/ar-AA2kEvJI",
-     "provider": "bing_news"
+     "title": "이서진, 2026 SBS 연예대상 2관왕… “시즌3 더 재미있게 노력할 것” (‘비서진2’)",
+     "source": "MHN스포츠",
+     "published_at": "2026-12-31T13:41:17+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9mSzZVbXJMOTFqSkZ1NmNxeXBKaDFhVFM1ZXVxNlVhR3l2M2dIa2VEakNEOW9pM2FPWklFLTZoTVlON1JhcFIzdnM3dE9nS2V4c3FmSDByODZUdl96c183TFRFcw?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "'SBS연예대상' 이서진-김광규, '프로듀서상' 공동 수상···\"하는 거 없이 자꾸 상 받아서 예능인들께 죄송\"",
-     "source": "SBS연예뉴스",
-     "published_at": "2026-12-31T03:05:00+09:00",
-     "url": "https://ent.sbs.co.kr/news/article.do?article_id=E10010327157",
-     "provider": "bing_news"
+     "title": "이서진, 시상식 불참 선언하더니…원이 “야호” 한마디에 활짝 미소 (‘연예대상’)",
+     "source": "MHN스포츠",
+     "published_at": "2026-12-31T13:18:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRNnZQRTdtMTBMZ19HZnd3ZHA0MmxvYWtpZHcwdmdyVmlIRndVckp6TWJPVWxHbUxsai1xQXVCbGpsczMwb3p2UTRybFJ4cGxYUWRZXzRubWlKSThRdmpuQnFxNA?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "'독설' 이서진 덕분인가…SBS 연예대상, MBC보다 1시간 빨리 끝났다 [이슈S]",
-     "source": "SPOTV NEWS on MSN",
-     "published_at": "2026-12-31T02:50:29+09:00",
-     "url": "https://www.msn.com/ko-kr/entertainment/%EC%9D%BC%EB%B0%98/%EB%8F%85%EC%84%A4-%EC%9D%B4%EC%84%9C%EC%A7%84-%EB%8D%95%EB%B6%84%EC%9D%B8%EA%B0%80-sbs-%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81-mbc%EB%B3%B4%EB%8B%A4-1%EC%8B%9C%EA%B0%84-%EB%B9%A8%EB%A6%AC-%EB%81%9D%EB%82%AC%EB%8B%A4-%EC%9D%B4%EC%8A%88s/ar-AA2kDSOx",
-     "provider": "bing_news"
+     "title": "'결혼 19일차' 지예은♥바타, 혼인신고는 아직? 이서진은 알고 있었나",
+     "source": "조선일보",
+     "published_at": "2026-12-31T12:24:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSXhtNWpGZzg5M3NpRnZ4UHU4QXNmZnpvb0d3WWh3Z0xYRUxnZGo2Smc2aWRvMU1uSzBuM0pGQmdUMkFmSW5vTUI5aC16d0RpRnZwNXh2M2tiVWZlZU5nUjNGTHR6d2NORnUtMEVpVUVVMGxtb2dVTzdPR3BkZUhmU0ZJempTQzVsOU1BdXVJRVdwNXc4?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "유재석, 지석진·이서진 제치고…지상파 20번째 대상 \"소중한 일터 지켜야\" [SBS 연예대상]",
-     "source": "엑스포츠뉴스",
-     "published_at": "2026-12-31T01:47:00+09:00",
-     "url": "https://www.xportsnews.com/article/2233856",
-     "provider": "bing_news"
+     "title": "'새신부' 지예은, ♥바타와 혼인신고는 아직?…이서진 \"빨리 하시고\"에 말문 '턱' (SBS 연예대상)",
+     "source": "www.xportsnews.com",
+     "published_at": "2026-12-31T11:46:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14Nl9mVkpVaXVVcE9ydXNiMkNVcGJfODFmVTRXa295Nm5PS3lYdnVWdHo1MGNOQkhsVi1LcHlyRjc2X1dUak5zTGc1VlpPTjRnTlVTWQ?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-31T14:10:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 6,
    "keyword": "담보 대출",
    "prev_rank": 3,
-   "rank_change": "-",
+   "rank_change": "▼3",
    "traffic": "1000+",
-   "heat_score": 90,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"금값 고점서 37% 하락…인도 금 담보대출에 상환 압박\" — 경북매일 등 12건이 함께 보도됐어요.",
+   "heat_score": 80,
+   "news_count": 82,
+   "news_new_1h": 8,
+   "news_provider": "Google News",
+   "summary": "\"4대 은행 새해 주담대·신용대출·마통 문턱 낮춘다… 실수요자 지원 확대\" — 글로벌이코노믹 등 82건이 함께 보도됐어요.",
    "related_naver": [
     "담보대출",
     "상가담보대출",
@@ -244,7 +519,7 @@
    ],
    "related_topics": [
     {
-     "label": "문턱",
+     "label": "새해",
      "from": "news"
     },
     {
@@ -252,11 +527,11 @@
      "from": "news"
     },
     {
-     "label": "새해",
+     "label": "은행",
      "from": "news"
     },
     {
-     "label": "은행",
+     "label": "신용대출",
      "from": "news"
     },
     {
@@ -278,50 +553,50 @@
    ],
    "articles": [
     {
-     "title": "금값 고점서 37% 하락…인도 금 담보대출에 상환 압박",
-     "source": "경북매일",
-     "published_at": "2026-12-31T07:39:00+09:00",
-     "url": "https://www.kbmaeil.com/article/20261231500030",
-     "provider": "bing_news"
+     "title": "4대 은행 새해 주담대·신용대출·마통 문턱 낮춘다… 실수요자 지원 확대",
+     "source": "글로벌이코노믹",
+     "published_at": "2026-12-31T15:51:42+09:00",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZHNwVE9GZnM5b2tsZkt0WGlJdktnampMQ1N3S3A5d1VPMG9vVHhPQks2Vmw0d3MzZjdpNF9mZWNnRy1icmhmVGN5b0h3R0lsdjdkeUhDNHlTejZMNTRIQ3RKSXpONUpzc0dQcG52bHQwSE1rUnB0QnVLZ1NoQVF2MTk0YU8?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "美·英보다 대출 문턱 높은 韓…생애최초 LTV 60%대로 뚝",
-     "source": "서울경제",
-     "published_at": "2026-12-31T07:00:00+09:00",
-     "url": "https://www.sedaily.com/article/20132796",
-     "provider": "bing_news"
+     "title": "은행 대출 빗장 풀렸지만…연초 공급 여력 은행별 온도차",
+     "source": "더트래커",
+     "published_at": "2026-12-31T15:43:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83djlFa1RDS2xhNUFWb3htblFBRTRBN0k4ektvaGJNNnZoalBxVEJtY1g4LTQzNEZLM3dOQ1M5c3FMWGFOMFJSVjR4S3pWWXF3QUJsSGtoMUI?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "새해 은행 대출 문턱 낮아진다…신한·우리·하나 신용대출 확대(종합2보)",
-     "source": "연합뉴스",
-     "published_at": "2026-12-31T02:15:00+09:00",
-     "url": "https://www.yna.co.kr/view/AKR20261231050052002",
-     "provider": "bing_news"
+     "title": "새해 초, 대출문턱 낮아진다…4대은행, 신용대출 확대·주담대 모기지 재개",
+     "source": "한겨레",
+     "published_at": "2026-12-31T15:37:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iclZrLThsWWkzcVN5Q2FTLURmSmRBdFMtb2tZT3JOVU5DRmZaLUR6UVE3SlBUZjZhdkQ2b0JiU1daQU44TjdNamlJbU1CSExzSDVENlpyMThvZUVic3JSNTgzZ25ZaGs?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "마통 갚을까 주담대 갚을까… 연말 보너스 ‘빚테크’",
-     "source": "twig24",
-     "published_at": "2026-12-31T00:49:00+09:00",
-     "url": "https://www.twig24.com/news/2026/12/31/20261231031004",
-     "provider": "bing_news"
+     "title": "4대 은행, 새해 가계대출 제한 완화…신용대출 한도 확대·주담대 대환 재개",
+     "source": "알파경제",
+     "published_at": "2026-12-31T15:23:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Tc0xZeGtSbkNsZXNGQ2NabmlIMlRlZnRkSFlNR201ZUxpcGw4Y2ExVUU4em5BNm1ZTWxRQnl3cWJ0U1NqNmF3aXNRb25weFMzc19rekJlSzVXdF9lMU4yc1FNUE4xRWFGSTlzNGdn?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "대부업체 중복담보대출 파문…한투證 추가 부실 위험 주시해야",
-     "source": "조선비즈 on MSN",
-     "published_at": "2026-12-30T23:50:48+09:00",
-     "url": "https://www.msn.com/ko-kr/money/other/%EB%8C%80%EB%B6%80%EC%97%85%EC%B2%B4-%EC%A4%91%EB%B3%B5%EB%8B%B4%EB%B3%B4%EB%8C%80%EC%B6%9C-%ED%8C%8C%EB%AC%B8-%ED%95%9C%ED%88%AC%E8%AD%89-%EC%B6%94%EA%B0%80-%EB%B6%80%EC%8B%A4-%EC%9C%84%ED%97%98-%EC%A3%BC%EC%8B%9C%ED%95%B4%EC%95%BC/ar-AA2kDxIs",
-     "provider": "bing_news"
+     "title": "대부업 중복담보대출…금융권 잔액 3287억원",
+     "source": "재경일보",
+     "published_at": "2026-12-31T15:22:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9yMERVNlY3YnVDUEFSUDJ5U1hrNUpFZ1pFcmlDVlUyMlVJRnppanV4WXpOT081R1E4dEJwQ2lVSGk0aVFWaFpNY0c0WQ?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-31T14:10:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 7,
    "keyword": "енпф",
    "prev_rank": 4,
-   "rank_change": "-",
+   "rank_change": "▼3",
    "traffic": "100+",
-   "heat_score": 74,
+   "heat_score": 53,
    "news_count": 11,
    "news_new_1h": 0,
    "news_provider": "Bing News",
@@ -393,16 +668,16 @@
    "pub_at": "2026-12-31T14:10:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 8,
    "keyword": "골프장",
    "prev_rank": 5,
-   "rank_change": "-",
+   "rank_change": "▼3",
    "traffic": "500+",
-   "heat_score": 81,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"골프장 캐디피…카드·칸편결제도 가능해진다\" — 쿠키뉴스 등 12건이 함께 보도됐어요.",
+   "heat_score": 72,
+   "news_count": 97,
+   "news_new_1h": 6,
+   "news_provider": "Google News",
+   "summary": "\"대전 중구, 중촌 파크골프장 준공식…내년 봄 정식 개장 계획\" — 충남일보 등 97건이 함께 보도됐어요.",
    "related_naver": [
     "골프장갑",
     "스크린골프장",
@@ -415,7 +690,7 @@
    ],
    "related_topics": [
     {
-     "label": "표준약관",
+     "label": "캐디피",
      "from": "news"
     },
     {
@@ -423,11 +698,11 @@
      "from": "news"
     },
     {
-     "label": "개정",
+     "label": "간편결제",
      "from": "news"
     },
     {
-     "label": "캐디피",
+     "label": "한컴",
      "from": "news"
     },
     {
@@ -449,73 +724,73 @@
    ],
    "articles": [
     {
-     "title": "골프장 캐디피…카드·칸편결제도 가능해진다",
-     "source": "쿠키뉴스",
-     "published_at": "2026-12-31T07:41:00+09:00",
-     "url": "https://www.kukinews.com/article/view/kuk202612310067",
-     "provider": "bing_news"
+     "title": "대전 중구, 중촌 파크골프장 준공식…내년 봄 정식 개장 계획",
+     "source": "충남일보",
+     "published_at": "2026-12-31T15:46:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yQzIyLTdXWV9DMW05VUVWS1RFbFBPa205X3lkR0FqVVRkVVNZdTlXQTZBZnZpVUUxeU5tdkRjQ1VsX3ZDbFk5bXF2Tzd1SDlFeFlEMVZsQzJ1UUxuTHlGQWo0ei0yVVVRRzNiT2hkTldhSDg?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "골프장 캐디피 카드·간편결제 유도…표준약관 개정",
-     "source": "데일리안 on MSN",
-     "published_at": "2026-12-31T02:29:00+09:00",
-     "url": "https://www.msn.com/ko-kr/news/other/%EA%B3%A8%ED%94%84%EC%9E%A5-%EC%BA%90%EB%94%94%ED%94%BC-%EC%B9%B4%EB%93%9C-%EA%B0%84%ED%8E%B8%EA%B2%B0%EC%A0%9C-%EC%9C%A0%EB%8F%84-%ED%91%9C%EC%A4%80%EC%95%BD%EA%B4%80-%EA%B0%9C%EC%A0%95/ar-AA2kDIIg",
-     "provider": "bing_news"
+     "title": "27년째 13억 원 넘게 푼 골프장…1.2.3 골프클럽, 고양시에 5천만 원 추가 기탁",
+     "source": "녹색경제신문",
+     "published_at": "2026-12-31T15:38:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tQ0p1Ukh2WlBSbkZrQ3JrZWx0Xy1kUFV3cFZWOHpGN1pzWlhlemFTZ1BESmkyVDlxR2tjSmJBZFZZVjdzRTVIS1BzWW5JeDdMeUE3TmxGRTFLLWpsN3h0emNGak1YSXpG?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "공정위 골프장 캐디피, 현금 외 결제수단도 선택할 수 있도록 표준약관 개선",
-     "source": "일간 NTN",
-     "published_at": "2026-12-31T02:11:00+09:00",
-     "url": "https://www.intn.co.kr/news/articleView.html?idxno=3001366",
-     "provider": "bing_news"
+     "title": "‘현금만 받던’ 골프장 캐디피…카드·간편결제 확대 추진",
+     "source": "헤럴드경제",
+     "published_at": "2026-12-31T15:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjc2hlWGI3eC13X1JkUHlRbjdKNm1RRGZaN2lqU0ZSNTB5dGJaSXRqMERwUHlNczgzR0xGX3FwVUhwaTlKM3RNeFVlekcycVBlOTJBRzBR?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "골프장 캐디 비용도 현금 외 카드·간편결제 가능해진다",
-     "source": "이투데이 on MSN",
-     "published_at": "2026-12-31T02:00:00+09:00",
-     "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EA%B3%A8%ED%94%84%EC%9E%A5-%EC%BA%90%EB%94%94-%EB%B9%84%EC%9A%A9%EB%8F%84-%ED%98%84%EA%B8%88-%EC%99%B8-%EC%B9%B4%EB%93%9C-%EA%B0%84%ED%8E%B8%EA%B2%B0%EC%A0%9C-%EA%B0%80%EB%8A%A5%ED%95%B4%EC%A7%84%EB%8B%A4/ar-AA2kEtZc",
-     "provider": "bing_news"
+     "title": "골프장 캐디피도 신용카드·간편결제 가능해진다",
+     "source": "동아일보",
+     "published_at": "2026-12-31T15:26:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5KUnFaM2xyYTFaYUVBSk9NQ2RhY2R6NDRpT29OeG5WU2ktQ3Z0eV80ZFZrejBFbkIxemVpX1A4YmpDZkhNTWRhVE45cWRyRFFteVBLU2FwZ1UyZVVobmliV1RMdmJiTnlwTU9tLWF4UmZFa0VVTlHSAWZBVV95cUxQbGQ4YUJYcTU2NTItQmdab1Z2RlBVMnd2c2lfVlFNVEgwQkZOWDA4ZWx4SDZHdEhRa2UtaFFGVlJDdV9XRm9fbmg0UGRtbFNZckxlV3htTzVtZWxtMFM3VmtrWW92Qmc?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "골프장 캐디피, 현금 외 신용카드·간편결제로 지불 가능해진다… 표준약관 개정",
-     "source": "세계일보",
-     "published_at": "2026-12-31T00:35:00+09:00",
-     "url": "https://www.segye.com/newsView/20261231505355",
-     "provider": "bing_news"
+     "title": "현금으로만 내던 캐디피, 신용카드·페이로도 낸다",
+     "source": "서울경제",
+     "published_at": "2026-12-31T15:25:40+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tREZiTEExRUM5VGp6LTNROHAtZVpWR1g2QUZ2eWMwaUgtYmdKUDdvR3NJTXRfYllqdWRIWk9uM1gtRWttS1AyMXFTb0l1Mmd4T1HSAVNBVV95cUxNV2U2TnNmUFlRNnZkX3J6Szh6SC1jU015LTgteG9jSEtUOGJyOElOSjI0R1Rpelh2TXpPWm9jdnd3ZmpIbkVjTlhIQXo0bG1jekR1Zw?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-31T13:50:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 9,
    "keyword": "삼성 갤럭시 z 시리즈",
    "prev_rank": 6,
-   "rank_change": "-",
+   "rank_change": "▼3",
    "traffic": "2000+",
-   "heat_score": 85,
-   "news_count": 12,
+   "heat_score": 65,
+   "news_count": 16,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"아이폰 에어·갤럭시S25 엣지 기능 적고 값만 비싼 초슬림폰 초라한 성적표\" — 더스쿠프 on MSN 등 12건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"삼성전자 세일 페스타 진행…갤럭시 Z 폴드8 등 23종 대상\" — 재경일보 등 16건이 함께 보도됐어요.",
    "related_naver": [
     "삼성 갤럭시 Z 시리즈",
     "삼성 갤럭시 Z 시리즈비교"
    ],
    "related_topics": [
     {
-     "label": "삼성전자",
+     "label": "S펜",
      "from": "news"
     },
     {
-     "label": "2027년",
+     "label": "폴드9",
      "from": "news"
     },
     {
-     "label": "아이폰",
+     "label": "부활하나",
      "from": "news"
     },
     {
-     "label": "성적표",
+     "label": "스마트폰",
      "from": "news"
     },
     {
@@ -537,54 +812,54 @@
    ],
    "articles": [
     {
-     "title": "아이폰 에어·갤럭시S25 엣지 기능 적고 값만 비싼 초슬림폰 초라한 성적표",
-     "source": "더스쿠프 on MSN",
-     "published_at": "2026-12-31T06:41:13+09:00",
-     "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EA%B8%B0%EC%88%A0-%ED%9A%8C%EC%82%AC/%EC%95%84%EC%9D%B4%ED%8F%B0-%EC%97%90%EC%96%B4-%EA%B0%A4%EB%9F%AD%EC%8B%9Cs25-%EC%97%A3%EC%A7%80-%EA%B8%B0%EB%8A%A5-%EC%A0%81%EA%B3%A0-%EA%B0%92%EB%A7%8C-%EB%B9%84%EC%8B%BC-%EC%B4%88%EC%8A%AC%EB%A6%BC%ED%8F%B0-%EC%B4%88%EB%9D%BC%ED%95%9C-%EC%84%B1%EC%A0%81%ED%91%9C/ar-AA2kEozR",
-     "provider": "bing_news"
-    },
-    {
-     "title": "하이마트, 갤Z폴드8 107만원에 한정 판매",
+     "title": "삼성전자 세일 페스타 진행…갤럭시 Z 폴드8 등 23종 대상",
      "source": "재경일보",
-     "published_at": "2026-12-31T02:18:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1215633",
-     "provider": "bing_news"
+     "published_at": "2026-12-31T14:50:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA5UlJSUEhSNm5KQlhLYjI3UDgySnd0YUI4dE85d1l6ZXkxZTN6b2U1dTltX2dCUlc4aVlPSF9SUURUbGRQcjM0WmllWQ?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "삼성 갤럭시 Z 시리즈 8세대 3종 출시…사전 판매 144만대",
      "source": "재경일보",
-     "published_at": "2026-12-31T01:48:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1215541",
-     "provider": "bing_news"
+     "published_at": "2026-12-31T14:48:31+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE53cS1ZM0Jrc3F3NWhwSFlzYWROSE92Nk5uM21HRFZkdmZUN3R0QTdTSWZEdl85bkx3NmtEQk1DUHJHZUNsSmhXcXZLaw?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "최대 700만원 혜택…'2027 삼성전자 세일 페스타 (삼세페)' 조건 총정리",
-     "source": "위키트리",
-     "published_at": "2026-12-30T23:13:00+09:00",
-     "url": "https://www.wikitree.co.kr/articles/1188004",
-     "provider": "bing_news"
+     "title": "삼성 갤럭시 Z8 시리즈: 일상생활에 최적화",
+     "source": "Vietnam.vn",
+     "published_at": "2026-12-31T14:20:12+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYUIxMjNTcnZ2OFctZjRFbHVRTjg5bzk2UjRqc2JRVUdnejJULUU1YmFZUEw0cDUxZzZmaWRXZnNJMlpzR0w2WWczMGJGSGJRMm16RHh5NDN3SHA0Wml0VDRCUGJvdWlEVjE2RWljbk1nbWhtcV9Sd2Z2bGRVdzdrVFFIdk9reXU2enR3?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "삼성전자, 2027년 폴더블폰 'S펜' 부활 검토",
-     "source": "지디넷코리아",
-     "published_at": "2026-12-30T22:35:00+09:00",
-     "url": "https://zdnet.co.kr/view/?no=20261231111558",
-     "provider": "bing_news"
+     "title": "아이폰 듀오 2부터 갤럭시 Z 폴드9까지…2027년 스마트폰 시장 달굴 신제품",
+     "source": "디지털투데이",
+     "published_at": "2026-12-31T10:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81MUlNazJxcjMzdDBCNFRLZkVPZF9BLUlqSjYwMHZBeWZsV3hhZk95Skw0RmZJZS1faWM3VkRhcFJES21zZjN4SmtOd2pFZzF6QXRYR1JPN05tZUVMMmNWODB6ZS00QjVpbXdLbHpfMkFwbG8?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "갤럭시 Z 시리즈, 폴드 펼치자 '텍스트힙' 플립 접으니 '인생셀피'…완성형 폴더블에 MZ 열광",
+     "source": "한국경제",
+     "published_at": "2026-12-30T16:43:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNNXFUOUhUcmpUZE0yNG9fcmtmV2hvSnk0QzVCR3NyUnpacExQaXgzcHB4N3VLNkpUa2pqMkdjaDNjM1l2S0pWMno3UENvbTBqam5objlBX0RaZw?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-31T13:40:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 10,
    "keyword": "t1",
    "prev_rank": 7,
-   "rank_change": "-",
+   "rank_change": "▼3",
    "traffic": "100+",
-   "heat_score": 65,
-   "news_count": 11,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"72시간 걸리던 AI 검사 준비, 4시간 만에… 에이아이매틱스 AIM-T1,…\" — 디지틀조선일보 on MSN 등 11건이 함께 보도됐어요.",
+   "heat_score": 53,
+   "news_count": 50,
+   "news_new_1h": 5,
+   "news_provider": "Google News",
+   "summary": "\"페이커, 연말 맞아 3000만원 기부\" — bnt뉴스 등 50건이 함께 보도됐어요.",
    "related_naver": [
     "t1 shop",
     "t1 멤버",
@@ -597,19 +872,19 @@
    ],
    "related_topics": [
     {
-     "label": "협업",
+     "label": "멤버십",
      "from": "news"
     },
     {
-     "label": "에이아이매틱스",
+     "label": "공식",
      "from": "news"
     },
     {
-     "label": "OHTNYC와",
+     "label": "판매",
      "from": "news"
     },
     {
-     "label": "31일",
+     "label": "페이커",
      "from": "news"
     },
     {
@@ -631,324 +906,42 @@
    ],
    "articles": [
     {
-     "title": "72시간 걸리던 AI 검사 준비, 4시간 만에… 에이아이매틱스 AIM-T1, 베트남 공장 적용",
-     "source": "디지틀조선일보 on MSN",
-     "published_at": "2026-12-31T03:23:12+09:00",
-     "url": "https://www.msn.com/ko-kr/news/other/72%EC%8B%9C%EA%B0%84-%EA%B1%B8%EB%A6%AC%EB%8D%98-ai-%EA%B2%80%EC%82%AC-%EC%A4%80%EB%B9%84-4%EC%8B%9C%EA%B0%84-%EB%A7%8C%EC%97%90-%EC%97%90%EC%9D%B4%EC%95%84%EC%9D%B4%EB%A7%A4%ED%8B%B1%EC%8A%A4-aim-t1-%EB%B2%A0%ED%8A%B8%EB%82%A8-%EA%B3%B5%EC%9E%A5-%EC%A0%81%EC%9A%A9/ar-AA2kDAEZ",
-     "provider": "bing_news"
+     "title": "페이커, 연말 맞아 3000만원 기부",
+     "source": "bnt뉴스",
+     "published_at": "2026-12-31T15:28:54+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zVnAxSFlnSVZoQzVNbENIdk04cFFOY0Z2b195UThHTnJ6Q0dOYUZyLWJqYzdHLW5xaWZDeXVUUDVrZEVDSG83c195X3E4Vms5ZkppSzlZa2dZTURKdE1DLVRncnk?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "T1, 패션 브랜드 OHTNYC와 협업 컬렉션 'STARBOUND' 출시…31일 더현대 서울 팝업",
-     "source": "엑스포츠뉴스",
-     "published_at": "2026-12-31T01:59:00+09:00",
-     "url": "https://www.xportsnews.com/article/2233554",
-     "provider": "bing_news"
+     "title": "\"페이커\" 이상혁, 연말에도 따뜻한 나눔…취약계층 위해 3000만원 기부",
+     "source": "스포츠월드",
+     "published_at": "2026-12-31T15:27:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wcGh5VkJJX0lDbGMxSHd2eGhqTWhMSzRoZ1cwUnRCNEpjUWVQNzlISlBLMWx3OGtyb1dWSFN5enFnalpTcXhKaWFMVHl4a2txaXNYa2dlSGdVZ29GdVh4RHdB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'페이커' 이상혁, 강서구에 3천만 원 기부…취약계층 겨울나기 지원",
+     "source": "파이낸셜신문",
+     "published_at": "2026-12-31T15:18:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0zUzRxb3EzbS01Y0hGNlFfSl9jWnhqa253N3RQR1VqRTR6cVdLUm8tUFh4QnFUMlYyUmIwT2lqalVUOTZHREh2LU5RRmFhNDBSVmhiQ1FETGhSUGpzN0RIUno0NmF6dDZQcUdR?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "'페이커' 이상혁, 강서구 취약계층에 3천만원 기부",
-     "source": "파이낸셜뉴스",
-     "published_at": "2026-12-31T01:56:00+09:00",
-     "url": "https://www.fnnews.com/news/202612311457401555",
-     "provider": "bing_news"
+     "source": "연합뉴스",
+     "published_at": "2026-12-31T14:57:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAteVJyTjVUSy05Sm9MTFozU09WUzVuYmt0MTVDRWZIZWoxRlVVVU43R3JYdmFlZEtyMkpvbDhVVUY0OU5LMnFSOV9ieWFkckN2V2FpMWpZaXBFRm_SAWBBVV95cUxNVWJIYTBMem14QVhRcTZiY1FzUzJ6UVdqWU10eTByYUhyS2dxOFowNkhwN0t6bVpKS24tcU1jX294Ni1DUGJRS0s3SXJWY1d5SjVMTWdYRDJCNWZBek9lRlM?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "'페이커' 이상혁, 따뜻한 겨울나기에 3000만 원 기부",
-     "source": "포모스",
-     "published_at": "2026-12-31T01:11:00+09:00",
-     "url": "https://www.fomos.kr/esports/news_view?entry_id=158619",
-     "provider": "bing_news"
-    },
-    {
-     "title": "에이아이매틱스, CES 2027서 AI 비전검사 AIM-T1 공개",
-     "source": "베타뉴스 on MSN",
-     "published_at": "2026-12-31T00:45:14+09:00",
-     "url": "https://www.msn.com/ko-kr/news/other/%EC%97%90%EC%9D%B4%EC%95%84%EC%9D%B4%EB%A7%A4%ED%8B%B1%EC%8A%A4-ces-2027%EC%84%9C-ai-%EB%B9%84%EC%A0%84%EA%B2%80%EC%82%AC-aim-t1-%EA%B3%B5%EA%B0%9C/ar-AA2kDqvo",
-     "provider": "bing_news"
+     "title": "'페이커' 이상혁, 강서구 취약계층에 3천만원 기부",
+     "source": "매일경제 마켓",
+     "published_at": "2026-12-31T14:57:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rSGhiUmplZnFwNGM2VHZuNW02ZTR4WWw1M1BPOFd2VUdMQW9Kd3F6b0paOGMxVExtUlRlTmwtajl0Qy1aeHZldUxwdkdsSTd3alE?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2026-12-31T13:40:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "한국투자공사",
-   "prev_rank": 8,
-   "rank_change": "-",
-   "traffic": "200+",
-   "heat_score": 67,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"국토부, 한국투자공사 등 전북 이전기관 6곳 고시\" — 전주MBC on MSN 등 12건이 함께 보도됐어요.",
-   "related_naver": [
-    "한국투자공사 지방이전",
-    "한국투자공사 채용",
-    "한국투자공사 연봉",
-    "한국투자공사 이전",
-    "한국투자공사 전주",
-    "한국투자공사 위치",
-    "한국투자공사 본사",
-    "한국투자공사 전북"
-   ],
-   "related_topics": [
-    {
-     "label": "이전",
-     "from": "news"
-    },
-    {
-     "label": "공공기관",
-     "from": "news"
-    },
-    {
-     "label": "국토부",
-     "from": "news"
-    },
-    {
-     "label": "세는가",
-     "from": "news"
-    },
-    {
-     "label": "한국투자공사 채용",
-     "from": "suggest"
-    },
-    {
-     "label": "한국투자공사 연봉",
-     "from": "suggest"
-    },
-    {
-     "label": "한국투자공사 지방이전",
-     "from": "suggest"
-    },
-    {
-     "label": "한국투자공사 이전",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "국토부, 한국투자공사 등 전북 이전기관 6곳 고시",
-     "source": "전주MBC on MSN",
-     "published_at": "2026-12-31T02:32:48+09:00",
-     "url": "https://www.msn.com/ko-kr/news/other/%EC%86%8D%EB%B3%B4-%EA%B5%AD%ED%86%A0%EB%B6%80-%ED%95%9C%EA%B5%AD%ED%88%AC%EC%9E%90%EA%B3%B5%EC%82%AC-%EB%93%B1-%EC%A0%84%EB%B6%81-%EC%9D%B4%EC%A0%84%EA%B8%B0%EA%B4%80-6%EA%B3%B3-%EA%B3%A0%EC%8B%9C/ar-AA2kDV7k",
-     "provider": "bing_news"
-    },
-    {
-     "title": "[신년 특별기획 ②] 관광객 2000만 명의 실체…대한민국은 관광객을 세는가, 국경 통과 횟수를 세는가",
-     "source": "여행레저신문",
-     "published_at": "2026-12-31T01:00:00+09:00",
-     "url": "https://thetravelnews.co.kr/2026/12/korea-inbound-tourism-statistics-visitors-border-crossings/",
-     "provider": "bing_news"
-    },
-    {
-     "title": "정부, 외국인 투자자 위한 한국 데이터센터 가이드북 발간",
-     "source": "지디넷코리아",
-     "published_at": "2026-12-30T23:19:00+09:00",
-     "url": "https://zdnet.co.kr/view/?no=20261231121942",
-     "provider": "bing_news"
-    },
-    {
-     "title": "한국투자공사·서울보증보험 등 2차 공공기관 이전 대상 140개 고시",
-     "source": "조선비즈",
-     "published_at": "2026-12-30T21:33:00+09:00",
-     "url": "https://biz.chosun.com/policy/policy_sub/2026/12/31/AVQRFYMM3VFURJDL4XJ57TW7HM/",
-     "provider": "bing_news"
-    },
-    {
-     "title": "전북-정치권 이전 공공기관 달래기 속도",
-     "source": "전북중앙",
-     "published_at": "2026-12-30T19:40:00+09:00",
-     "url": "https://www.jjn.co.kr/news/articleView.html?idxno=1061524",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-31T13:30:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "최가온",
-   "prev_rank": 10,
-   "rank_change": "▲1",
-   "traffic": "200+",
-   "heat_score": 58,
-   "news_count": 7,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"최가온·김윤지 '설상 새 역사'… '경기·행정력 바닥' 한국 축구는 설상가상\" — 한국일보 등 7건이 함께 보도됐어요.",
-   "related_naver": [
-    "최가온 나무위키",
-    "스노보드 최가온",
-    "최가온 가족",
-    "최가온 집",
-    "최가온정",
-    "최가온 인스타",
-    "스노우보드 최가온",
-    "최가온정 본점"
-   ],
-   "related_topics": [
-    {
-     "label": "스포츠",
-     "from": "news"
-    },
-    {
-     "label": "2026년",
-     "from": "news"
-    },
-    {
-     "label": "축구는",
-     "from": "news"
-    },
-    {
-     "label": "스타들",
-     "from": "news"
-    },
-    {
-     "label": "최가온 키",
-     "from": "suggest"
-    },
-    {
-     "label": "최가온 디시",
-     "from": "suggest"
-    },
-    {
-     "label": "최가온 미드",
-     "from": "suggest"
-    },
-    {
-     "label": "최가온 나이",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "최가온·김윤지 '설상 새 역사'… '경기·행정력 바닥' 한국 축구는 설상가상",
-     "source": "한국일보",
-     "published_at": "2026-12-31T05:30:00+09:00",
-     "url": "https://www.hankookilbo.com/news/article/A2026123015330004115",
-     "provider": "bing_news"
-    },
-    {
-     "title": "최가온 설상 첫 금메달…2026년 빛낸 스포츠 스타들",
-     "source": "재경일보",
-     "published_at": "2026-12-31T01:55:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1215556",
-     "provider": "bing_news"
-    },
-    {
-     "title": "2026년 올림픽 새역사 최가온, 다음 목표는 2027년 세계선수권 첫 메달 [IS 스타]",
-     "source": "일간스포츠 on MSN",
-     "published_at": "2026-12-31T01:05:11+09:00",
-     "url": "https://www.msn.com/ko-kr/sports/other/2026%EB%85%84-%EC%98%AC%EB%A6%BC%ED%94%BD-%EC%83%88%EC%97%AD%EC%82%AC-%EC%B5%9C%EA%B0%80%EC%98%A8-%EB%8B%A4%EC%9D%8C-%EB%AA%A9%ED%91%9C%EB%8A%94-2027%EB%85%84-%EC%84%B8%EA%B3%84%EC%84%A0%EC%88%98%EA%B6%8C-%EC%B2%AB-%EB%A9%94%EB%8B%AC-is-%EC%8A%A4%ED%83%80/ar-AA2kDG2b",
-     "provider": "bing_news"
-    },
-    {
-     "title": "올림픽 종목 2026시즌: 안세영부터 최가온, 최민정까지 팀 코리아 월별 주요 하이라이트",
-     "source": "Olympics",
-     "published_at": "2026-12-31T00:37:00+09:00",
-     "url": "https://www.olympics.com/ko/news/team-korea-2026-olympic-sport-review-highlights-year",
-     "provider": "bing_news"
-    },
-    {
-     "title": "빅이벤트 줄줄이 열린 2026년을 빛낸 아마추어 스포츠 스타들…최가온·김길리·안세영·오상욱·김영범 금빛 행진에 행복했네!",
-     "source": "스포츠동아",
-     "published_at": "2026-12-29T00:59:00+09:00",
-     "url": "https://sports.donga.com/sports/article/all/20261228/135276700/1",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-31T13:30:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "광고",
-   "prev_rank": 9,
-   "rank_change": "▼1",
-   "traffic": "200+",
-   "heat_score": 61,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"이순채(이삭토스트 알바), 마침내 광고 따냈다... 광고 준 회사가 정말 뜻밖…\" — 위키트리 on MSN 등 12건이 함께 보도됐어요.",
-   "related_naver": [
-    "광고주센터",
-    "네이버광고",
-    "광고 영어로",
-    "광고 차단",
-    "검색광고",
-    "네이버 검색광고",
-    "메타광고",
-    "구인광고"
-   ],
-   "related_topics": [
-    {
-     "label": "이순채",
-     "from": "news"
-    },
-    {
-     "label": "AI",
-     "from": "news"
-    },
-    {
-     "label": "적발",
-     "from": "news"
-    },
-    {
-     "label": "이삭토스트",
-     "from": "news"
-    },
-    {
-     "label": "광고관리자",
-     "from": "suggest"
-    },
-    {
-     "label": "광고정보센터",
-     "from": "suggest"
-    },
-    {
-     "label": "광고라이브러리",
-     "from": "suggest"
-    },
-    {
-     "label": "광고 차단",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "이순채(이삭토스트 알바), 마침내 광고 따냈다... 광고 준 회사가 정말 뜻밖이다",
-     "source": "위키트리 on MSN",
-     "published_at": "2026-12-31T06:23:17+09:00",
-     "url": "https://www.msn.com/ko-kr/entertainment/%EC%9C%A0%EB%AA%85-%EC%9D%B8%EC%82%AC/%EC%9D%B4%EC%88%9C%EC%B1%84-%EC%9D%B4%EC%82%AD%ED%86%A0%EC%8A%A4%ED%8A%B8-%EC%95%8C%EB%B0%94-%EB%A7%88%EC%B9%A8%EB%82%B4-%EA%B4%91%EA%B3%A0-%EB%94%B0%EB%83%88%EB%8B%A4-%EA%B4%91%EA%B3%A0-%EC%A4%80-%ED%9A%8C%EC%82%AC%EA%B0%80-%EC%A0%95%EB%A7%90-%EB%9C%BB%EB%B0%96%EC%9D%B4%EB%8B%A4/ar-AA2kEGUV",
-     "provider": "bing_news"
-    },
-    {
-     "title": "이삭토스트 알바생 ‘이순채’ 첫 유료 광고⋯알고보니 ‘감동’",
-     "source": "국민일보",
-     "published_at": "2026-12-31T01:08:00+09:00",
-     "url": "https://www.kmib.co.kr/article/20261231500721",
-     "provider": "bing_news"
-    },
-    {
-     "title": "2800만뷰 알바생 ‘이순채’ 첫 광고 받았다…뜻밖의 내용 ‘뭉클’",
-     "source": "중앙일보",
-     "published_at": "2026-12-31T01:00:00+09:00",
-     "url": "https://www.joongang.co.kr/article/25492418",
-     "provider": "bing_news"
-    },
-    {
-     "title": "의사와 상의하세요… 미국 TV 점령한 처방약 광고, 어떻게 확산됐나",
-     "source": "메디컬투데이 on MSN",
-     "published_at": "2026-12-31T00:23:24+09:00",
-     "url": "https://www.msn.com/ko-kr/health/%EC%9D%BC%EB%B0%98/%EC%9D%98%EC%82%AC%EC%99%80-%EC%83%81%EC%9D%98%ED%95%98%EC%84%B8%EC%9A%94-%EB%AF%B8%EA%B5%AD-tv-%EC%A0%90%EB%A0%B9%ED%95%9C-%EC%B2%98%EB%B0%A9%EC%95%BD-%EA%B4%91%EA%B3%A0-%EC%96%B4%EB%96%BB%EA%B2%8C-%ED%99%95%EC%82%B0%EB%90%90%EB%82%98/ar-AA2kDtbr",
-     "provider": "bing_news"
-    },
-    {
-     "title": "SNS 판치던 ‘AI 가짜 광고’ 365건 적발… “의사가 추천하길래 믿었는데”",
-     "source": "서울신문",
-     "published_at": "2026-12-30T22:59:00+09:00",
-     "url": "https://www.seoul.co.kr/news/policy-info/2026/12/30/20261230500143",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2026-12-31T13:30:00+09:00"
   }
  ],
  "daily": [
@@ -1005,57 +998,6 @@
   },
   {
    "rank": 4,
-   "keyword": "새해 전야",
-   "heat_score": 85,
-   "peak_heat": 93,
-   "appearances": 6,
-   "best_rank": 3,
-   "total_heat": 534.0,
-   "news_count": 80,
-   "traffic": "20000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-31T04:10:23+09:00",
-   "last_seen": "2026-12-31T05:25:24+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 5,
-   "keyword": "의료",
-   "heat_score": 81,
-   "peak_heat": 79,
-   "appearances": 7,
-   "best_rank": 1,
-   "total_heat": 511.0,
-   "news_count": 100,
-   "traffic": "200+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-31T04:10:23+09:00",
-   "last_seen": "2026-12-31T05:40:41+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 6,
-   "keyword": "new year's eve",
-   "heat_score": 81,
-   "peak_heat": 79,
-   "appearances": 7,
-   "best_rank": 2,
-   "total_heat": 510.0,
-   "news_count": 25,
-   "traffic": "2000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-31T04:10:23+09:00",
-   "last_seen": "2026-12-31T05:40:41+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 7,
    "keyword": "연휴",
    "heat_score": 77,
    "peak_heat": 90,
@@ -1072,7 +1014,7 @@
    "in_realtime": false
   },
   {
-   "rank": 8,
+   "rank": 5,
    "keyword": "광명시",
    "heat_score": 74,
    "peak_heat": 85,
@@ -1089,37 +1031,88 @@
    "in_realtime": false
   },
   {
-   "rank": 9,
-   "keyword": "사찰",
+   "rank": 6,
+   "keyword": "새해 전야",
    "heat_score": 70,
-   "peak_heat": 79,
-   "appearances": 6,
-   "best_rank": 4,
-   "total_heat": 444.0,
-   "news_count": 99,
-   "traffic": "1000+",
+   "peak_heat": 93,
+   "appearances": 5,
+   "best_rank": 3,
+   "total_heat": 441.0,
+   "news_count": 80,
+   "traffic": "20000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-31T04:10:23+09:00",
+   "first_seen": "2026-12-31T04:25:24+09:00",
    "last_seen": "2026-12-31T05:25:24+09:00",
    "in_realtime": false
   },
   {
-   "rank": 10,
-   "keyword": "올리브영",
+   "rank": 7,
+   "keyword": "의료",
    "heat_score": 68,
-   "peak_heat": 76,
+   "peak_heat": 79,
    "appearances": 6,
-   "best_rank": 5,
+   "best_rank": 1,
    "total_heat": 432.0,
-   "news_count": 94,
+   "news_count": 100,
+   "traffic": "200+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-31T04:25:24+09:00",
+   "last_seen": "2026-12-31T05:40:41+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 8,
+   "keyword": "new year's eve",
+   "heat_score": 68,
+   "peak_heat": 79,
+   "appearances": 6,
+   "best_rank": 2,
+   "total_heat": 431.0,
+   "news_count": 25,
+   "traffic": "2000+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-31T04:25:24+09:00",
+   "last_seen": "2026-12-31T05:40:41+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 9,
+   "keyword": "리그 오브 레전드 챔피언스 코리아",
+   "heat_score": 67,
+   "peak_heat": 89,
+   "appearances": 6,
+   "best_rank": 1,
+   "total_heat": 425.0,
+   "news_count": 20,
+   "traffic": "2000+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-31T10:40:19+09:00",
+   "last_seen": "2026-12-31T11:40:22+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 10,
+   "keyword": "해병대",
+   "heat_score": 67,
+   "peak_heat": 100,
+   "appearances": 5,
+   "best_rank": 1,
+   "total_heat": 424.0,
+   "news_count": 12,
    "traffic": "1000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-31T04:10:23+09:00",
-   "last_seen": "2026-12-31T05:25:24+09:00",
+   "first_seen": "2026-12-31T12:25:23+09:00",
+   "last_seen": "2026-12-31T13:25:38+09:00",
    "in_realtime": false
   }
  ],
