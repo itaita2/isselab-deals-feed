@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-01",
- "updated_at": "2027-01-01T06:40:18+09:00",
- "updated_at_unix": 1798753218,
+ "updated_at": "2027-01-01T06:55:19+09:00",
+ "updated_at_unix": 1798754119,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 535,
+   "total": 532,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,7 +33,7 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2027-01-01T06:40:18+09:00"
+  "fetched_at": "2027-01-01T06:55:19+09:00"
  },
  "realtime": [
   {
@@ -44,7 +44,7 @@
    "traffic": "100+",
    "heat_score": 66,
    "news_count": 25,
-   "news_new_1h": 3,
+   "news_new_1h": 2,
    "news_provider": "Google News",
    "summary": "\"넥슨·엔씨 새 판 짜는데…게임업계 전문경영인 체제 향배는?\" — 디지털데일리 등 25건이 함께 보도됐어요.",
    "related_naver": [
@@ -83,11 +83,11 @@
      "from": "suggest"
     },
     {
-     "label": "넥슨닷컴",
+     "label": "넥슨 채용",
      "from": "suggest"
     },
     {
-     "label": "넥슨카드",
+     "label": "넥슨닷컴",
      "from": "suggest"
     }
    ],
@@ -137,10 +137,10 @@
    "rank_change": "-",
    "traffic": "2000+",
    "heat_score": 76,
-   "news_count": 41,
+   "news_count": 42,
    "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"Cheers Fill Seoul Streets, First Cries Fill…\" — Seoul Economic Daily 등 41건이 함께 보도됐어요.",
+   "summary": "\"Cheers Fill Seoul Streets, First Cries Fill…\" — Seoul Economic Daily 등 42건이 함께 보도됐어요.",
    "related_naver": [
     "new year's day 가사 해석"
    ],
@@ -225,9 +225,9 @@
    "traffic": "200000+",
    "heat_score": 93,
    "news_count": 92,
-   "news_new_1h": 11,
+   "news_new_1h": 12,
    "news_provider": "Google News",
-   "summary": "\"[오늘날씨] 새해 첫날 강추위...일부 지역 눈·비\" — 뉴스핌 등 92건이 함께 보도됐어요.",
+   "summary": "\"아침 기온 대관령 -16도·강릉 -7.1도…강원 새해 첫날 강추위\" — 연합뉴스 등 92건이 함께 보도됐어요.",
    "related_naver": [
     "새해 첫날 음식",
     "새해 첫날 데이트",
@@ -240,11 +240,11 @@
    ],
    "related_topics": [
     {
-     "label": "강추위",
+     "label": "한파",
      "from": "news"
     },
     {
-     "label": "한파",
+     "label": "강추위",
      "from": "news"
     },
     {
@@ -274,6 +274,20 @@
    ],
    "articles": [
     {
+     "title": "아침 기온 대관령 -16도·강릉 -7.1도…강원 새해 첫날 강추위",
+     "source": "연합뉴스",
+     "published_at": "2027-01-01T06:38:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QbnFPWW5KSThlNEhEeEVsbWNUblEwMll2M3pRSldpNEdGbmF3SVNQMUpPWmRGV2lwem1kWUtUclMzQmhJOVdRRF9ndHRYSmhBRnZkc3NMU0tmdnPSAWBBVV95cUxNdENWOHFWTlFxV2NlNzVJNmM2Wk1sUHNqaXZjZ2EzamFQQmpDdmI0Uko4ZVh3QVd6MnBSMVhDUGtqbE5KWkwxYm9CZ0hPbVUxZTJJaE9wc05QQjRVeXZpSGo?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[날씨] 새해 첫날 체감 -20℃ 안팎 한파…서쪽 곳곳 대설특보",
+     "source": "연합뉴스TV",
+     "published_at": "2027-01-01T06:38:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JZGR2VklhWmV1VjRNVXF0SGU0ckNSeElFSXNOTkpsQ1RZRUJ0NV90WE40THJINmpsemVvUHdiOGd3WEY0VldIWWFNSUhsNjR0bWJHY1dBUjNLLUpEaVludnhoc2tyQnc?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "[오늘날씨] 새해 첫날 강추위...일부 지역 눈·비",
      "source": "뉴스핌",
      "published_at": "2027-01-01T06:30:00+09:00",
@@ -293,20 +307,6 @@
      "published_at": "2027-01-01T06:22:05+09:00",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YektTSmFTR2RYOTFCeTVlWUs5SW1aLU8zRWRvM1VOU3ktam1ncVJrOXJsMnJ0TkxzS1NBa2xleXpUb2h4Vng3UjMzWU1uTUw0d0RHMHgwSU5YWFnSAWBBVV95cUxOTUE1MENoQUo3ZmtnSExXa0ZoaTFyX1dsS3FBdnVqeU5GVldXcVFSd0M2Y2JydDBYY2d5dXg0aG5Qc1daYklCU0ZOMTkteUVwOU16Vk1heXFiMUFKeGQ5ZFE?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "새해 첫날 올겨울 최강 한파…충청·호남 폭설",
-     "source": "SBS 뉴스",
-     "published_at": "2027-01-01T06:17:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9aYjNlTGFIN3p6ZHJKV3ByWHZ2QTNrNGFZQnpkM2J6Q1A2akRkLWNveTB1WHFyM3REeGhxbzRTdnNNX3RwZWRTTlAwbTJ4UnJJM2FpdkNPdXU3SDI4M1o1UGRfNk5fN1dRRmfSAWZBVV95cUxNY3ZCbWdjX0IzZkhzMkcycmtpOExIS01zMk1JSFhuTFFJUjhwWGlKRzlEX1ByR0l2T2RyR1ZjZnVZeEJjRHZndHJMdkpHY0RYTjNINnVPVWgtdGV6dHgwelNydHd1Snc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "새해 첫날 충북 맹추위…낮 최고 -5도",
-     "source": "연합뉴스",
-     "published_at": "2027-01-01T06:15:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHYW1xSkNMX1VCbnlBNEtZNjJrWU9UeDFlaHRKcVAtZHJUZ202ZWdwYVlEV3ZyZlh6VDFBMFlpS2lSRXJXX2JKQ2Q3Z3BEeThkcTN1YjVVcVlxYXPSAWBBVV95cUxPVklrMzBvOXFJNjQ4eVE0QTFjSEVsNURLOVJrZEVxNm02VzRJTkF5TW41VTBXT3duQjZvX1B2MmEwQkVhMVE4MFY5TDNCNFcwRUxDUVlsejZhUG43akYwaEE?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-01T00:50:00+09:00"
@@ -319,7 +319,7 @@
    "traffic": "2000+",
    "heat_score": 76,
    "news_count": 100,
-   "news_new_1h": 5,
+   "news_new_1h": 6,
    "news_provider": "Google News",
    "summary": "\"[美특징주]엔비디아, 올해 주가 28% 하락…시총 1조3000억달러 증발\" — 이데일리 등 100건이 함께 보도됐어요.",
    "related_naver": [
@@ -362,7 +362,7 @@
      "from": "suggest"
     },
     {
-     "label": "주가 일하시네 악보",
+     "label": "주가누르기 방지법",
      "from": "suggest"
     }
    ],
@@ -372,6 +372,13 @@
      "source": "이데일리",
      "published_at": "2027-01-01T06:30:53+09:00",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTTh3dk0zamhlbjNQeW1wenJCMlYwOThRdlhpdGp0T3pHVXRFSjEwVWNicHppbmg4cmVybGRKbVBtamUzTXNOTzM1YVRYbTBrOWlRMS1VbmZMZURWR2w3ZjVhdWNCMnhBd3gtMHprUDRVSXdfeTk0bnNFTnkyOU9tbw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "AMD, AI 반도체 경쟁 속 기업가치 재평가…엔비디아와 엇갈린 주가 흐름",
+     "source": "제민일보",
+     "published_at": "2027-01-01T06:20:42+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ydUJDOWlXVjBBeDJTenFwNGZRYTlwSkoxTkg4c0tCeUk1N2J4Z2RCWkJqUlhzMWdMTjVpU2pPYlJEeFllV0pFV0V0VFlMLVExUjQzWEVXcU9EaEJwSEVQT1FlalZUcm8?oc=5",
      "provider": "google_news"
     },
     {
@@ -393,13 +400,6 @@
      "source": "의약뉴스",
      "published_at": "2027-01-01T06:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YeS00alBwSlhmQ3U4aEpPMENIOWt0Ri1wdVZEVDJMZjF5bkU0aHE2YXVPd2V5Ul9zVk5RbzJJRFNQVk1Cckk5WU44MEt2c1hpZDZrbGNOdFZEeWhFU1FhVURMQnNqMU0?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "귀금속株, 금·은 가격 반등에 주가 동반 강세",
-     "source": "마켓인",
-     "published_at": "2027-01-01T05:42:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wVnpyOUY3ZnhIUG1XWWsxRzMzUV93YVBuM0hkRkxyU2pMcjM2WGJpYWhnbU9SUWNXd0kxcGdsSU0zdmt2Nm56aFUxdWlpLTZCTXVwV0VtRzEwbzNXLTN4Z1ZsWXFKWUYxOHpnNnl2aDdEejQ?oc=5",
      "provider": "google_news"
     }
    ],
@@ -600,10 +600,10 @@
    "rank_change": "-",
    "traffic": "200+",
    "heat_score": 57,
-   "news_count": 70,
+   "news_count": 66,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"이찬원, '미스터트롯4'서 특별 마스터로 맹활약…참가자 경험 살린 냉철하고 따…\" — 톱스타뉴스 등 70건이 함께 보도됐어요.",
+   "summary": "\"이찬원, '미스터트롯4'서 특별 마스터로 맹활약…참가자 경험 살린 냉철하고 따…\" — 톱스타뉴스 등 66건이 함께 보도됐어요.",
    "related_naver": [
     "이찬원예비신부",
     "이찬원 콘서트",
@@ -640,11 +640,11 @@
      "from": "suggest"
     },
     {
-     "label": "이찬원 동생",
+     "label": "이찬원 재산",
      "from": "suggest"
     },
     {
-     "label": "이찬원 재산",
+     "label": "이찬원 동생",
      "from": "suggest"
     }
    ],
@@ -976,34 +976,34 @@
    "keyword": "새해 첫날",
    "heat_score": 100,
    "peak_heat": 100,
-   "appearances": 22,
+   "appearances": 23,
    "best_rank": 1,
-   "total_heat": 2105.0,
+   "total_heat": 2198.0,
    "news_count": 92,
    "traffic": "200000+",
-   "summary": "\"[오늘날씨] 새해 첫날 강추위...일부 지역 눈·비\" — 뉴스핌 등 92건이 함께 보도됐어요.",
+   "summary": "\"아침 기온 대관령 -16도·강릉 -7.1도…강원 새해 첫날 강추위\" — 연합뉴스 등 92건이 함께 보도됐어요.",
    "related_naver": [
     "새해 첫날 음식",
     "새해 첫날 데이트",
     "새해 첫날 여행지"
    ],
    "related_topics": [
-    "강추위",
     "한파",
+    "강추위",
     "날씨"
    ],
    "first_seen": "2027-01-01T01:55:22+09:00",
-   "last_seen": "2027-01-01T06:40:18+09:00",
+   "last_seen": "2027-01-01T06:55:19+09:00",
    "in_realtime": true
   },
   {
    "rank": 2,
    "keyword": "주가",
-   "heat_score": 87,
+   "heat_score": 86,
    "peak_heat": 96,
-   "appearances": 23,
+   "appearances": 24,
    "best_rank": 1,
-   "total_heat": 1825.0,
+   "total_heat": 1901.0,
    "news_count": 100,
    "traffic": "2000+",
    "summary": "\"[美특징주]엔비디아, 올해 주가 28% 하락…시총 1조3000억달러 증발\" — 이데일리 등 100건이 함께 보도됐어요.",
@@ -1018,7 +1018,7 @@
     "최저치"
    ],
    "first_seen": "2027-01-01T01:40:26+09:00",
-   "last_seen": "2027-01-01T06:40:18+09:00",
+   "last_seen": "2027-01-01T06:55:19+09:00",
    "in_realtime": true
   },
   {
@@ -1026,9 +1026,9 @@
    "keyword": "이상미",
    "heat_score": 74,
    "peak_heat": 84,
-   "appearances": 24,
+   "appearances": 25,
    "best_rank": 1,
-   "total_heat": 1566.0,
+   "total_heat": 1627.0,
    "news_count": 36,
    "traffic": "1000+",
    "summary": "\"소연·이상미, MBC 가요대제전서 ‘잘 부탁드립니다’·‘퇴사할게여’ 합동무대\" — 재경일보 등 36건이 함께 보도됐어요.",
@@ -1043,17 +1043,17 @@
     "22년"
    ],
    "first_seen": "2027-01-01T01:25:20+09:00",
-   "last_seen": "2027-01-01T06:40:18+09:00",
+   "last_seen": "2027-01-01T06:55:19+09:00",
    "in_realtime": true
   },
   {
    "rank": 4,
    "keyword": "디스패치",
-   "heat_score": 73,
+   "heat_score": 72,
    "peak_heat": 80,
-   "appearances": 24,
+   "appearances": 25,
    "best_rank": 3,
-   "total_heat": 1530.0,
+   "total_heat": 1590.0,
    "news_count": 75,
    "traffic": "1000+",
    "summary": "\"디스패치 1월 1일 열애설 뜰까…역대 커플은?\" — 스포츠월드 등 75건이 함께 보도됐어요.",
@@ -1068,7 +1068,7 @@
     "열애설"
    ],
    "first_seen": "2027-01-01T01:25:20+09:00",
-   "last_seen": "2027-01-01T06:40:18+09:00",
+   "last_seen": "2027-01-01T06:55:19+09:00",
    "in_realtime": true
   },
   {
@@ -1076,12 +1076,12 @@
    "keyword": "이찬원",
    "heat_score": 70,
    "peak_heat": 78,
-   "appearances": 24,
+   "appearances": 25,
    "best_rank": 2,
-   "total_heat": 1484.0,
-   "news_count": 70,
+   "total_heat": 1541.0,
+   "news_count": 66,
    "traffic": "200+",
-   "summary": "\"이찬원, '미스터트롯4'서 특별 마스터로 맹활약…참가자 경험 살린 냉철하고 따…\" — 톱스타뉴스 등 70건이 함께 보도됐어요.",
+   "summary": "\"이찬원, '미스터트롯4'서 특별 마스터로 맹활약…참가자 경험 살린 냉철하고 따…\" — 톱스타뉴스 등 66건이 함께 보도됐어요.",
    "related_naver": [
     "이찬원예비신부",
     "이찬원 콘서트",
@@ -1093,7 +1093,7 @@
     "특별"
    ],
    "first_seen": "2027-01-01T01:25:20+09:00",
-   "last_seen": "2027-01-01T06:40:18+09:00",
+   "last_seen": "2027-01-01T06:55:19+09:00",
    "in_realtime": true
   },
   {
@@ -1101,9 +1101,9 @@
    "keyword": "멜론",
    "heat_score": 70,
    "peak_heat": 81,
-   "appearances": 23,
+   "appearances": 24,
    "best_rank": 2,
-   "total_heat": 1470.0,
+   "total_heat": 1531.0,
    "news_count": 50,
    "traffic": "200+",
    "summary": "\"볼거리 '쿠플' 뜨고 들을거리 '멜론' 주춤… 토종 플랫폼 희비\" — 파이낸셜뉴스 등 50건이 함께 보도됐어요.",
@@ -1118,20 +1118,20 @@
     "강렬하게"
    ],
    "first_seen": "2027-01-01T01:40:26+09:00",
-   "last_seen": "2027-01-01T06:40:18+09:00",
+   "last_seen": "2027-01-01T06:55:19+09:00",
    "in_realtime": true
   },
   {
    "rank": 7,
    "keyword": "new year's day",
-   "heat_score": 68,
+   "heat_score": 69,
    "peak_heat": 77,
-   "appearances": 19,
+   "appearances": 20,
    "best_rank": 1,
-   "total_heat": 1436.0,
-   "news_count": 41,
+   "total_heat": 1512.0,
+   "news_count": 42,
    "traffic": "2000+",
-   "summary": "\"Cheers Fill Seoul Streets, First Cries Fill…\" — Seoul Economic Daily 등 41건이 함께 보도됐어요.",
+   "summary": "\"Cheers Fill Seoul Streets, First Cries Fill…\" — Seoul Economic Daily 등 42건이 함께 보도됐어요.",
    "related_naver": [
     "new year's day 가사 해석"
    ],
@@ -1141,17 +1141,17 @@
     "Sunrise"
    ],
    "first_seen": "2027-01-01T02:21:41+09:00",
-   "last_seen": "2027-01-01T06:40:18+09:00",
+   "last_seen": "2027-01-01T06:55:19+09:00",
    "in_realtime": true
   },
   {
    "rank": 8,
    "keyword": "황정음",
-   "heat_score": 60,
+   "heat_score": 59,
    "peak_heat": 80,
-   "appearances": 24,
+   "appearances": 25,
    "best_rank": 1,
-   "total_heat": 1254.0,
+   "total_heat": 1302.0,
    "news_count": 21,
    "traffic": "2000+",
    "summary": "\"황정음 유튜브서 근황 공개…두 아들 육아와 일상 전해\" — 재경일보 등 21건이 함께 보도됐어요.",
@@ -1166,7 +1166,7 @@
     "옛날엔"
    ],
    "first_seen": "2027-01-01T01:10:22+09:00",
-   "last_seen": "2027-01-01T06:40:18+09:00",
+   "last_seen": "2027-01-01T06:55:19+09:00",
    "in_realtime": true
   },
   {
@@ -1174,9 +1174,9 @@
    "keyword": "이도현",
    "heat_score": 50,
    "peak_heat": 62,
-   "appearances": 24,
+   "appearances": 25,
    "best_rank": 4,
-   "total_heat": 1061.0,
+   "total_heat": 1103.0,
    "news_count": 25,
    "traffic": "100+",
    "summary": "\"이도현 김충재와 결별 후 더 잘나가네‥임지연 정은채, 솔로 되자마자 경사 터졌…\" — 뉴스엔 등 25건이 함께 보도됐어요.",
@@ -1191,13 +1191,13 @@
     "이병헌"
    ],
    "first_seen": "2027-01-01T01:25:20+09:00",
-   "last_seen": "2027-01-01T06:40:18+09:00",
+   "last_seen": "2027-01-01T06:55:19+09:00",
    "in_realtime": true
   },
   {
    "rank": 10,
    "keyword": "오늘",
-   "heat_score": 39,
+   "heat_score": 37,
    "peak_heat": 59,
    "appearances": 14,
    "best_rank": 8,
@@ -1218,5 +1218,5 @@
   "news_count": 53,
   "at": "2026-12-31T23:55:39+09:00"
  },
- "daily_runs": 29
+ "daily_runs": 30
 }
