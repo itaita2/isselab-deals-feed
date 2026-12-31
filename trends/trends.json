@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2026-12-31",
- "updated_at": "2026-12-31T11:55:24+09:00",
- "updated_at_unix": 1798685724,
+ "updated_at": "2026-12-31T12:10:34+09:00",
+ "updated_at_unix": 1798686634,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,39 +14,108 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 10,
+   "ok": 9,
    "total": 10
   },
   "google_suggest": {
-   "ok": 10,
+   "ok": 9,
    "total": 10
   },
   "google_news_rss": {
-   "ok": 10,
-   "total": 856,
-   "http": 200
-  },
-  "bing_news_rss": {
    "ok": 0,
    "total": 0,
-   "http": null
+   "http": 503
   },
-  "news_provider_last": "google_news",
-  "news_provider": "Google News",
-  "fetched_at": "2026-12-31T11:55:24+09:00"
+  "bing_news_rss": {
+   "ok": 10,
+   "total": 115,
+   "http": 200
+  },
+  "news_provider_last": "bing_news",
+  "news_provider": "Bing News",
+  "fetched_at": "2026-12-31T12:10:34+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "롯데하이마트",
+   "keyword": "피닉스 대 필라데피아",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "1000+",
-   "heat_score": 88,
-   "news_count": 71,
+   "traffic": "500+",
+   "heat_score": 84,
+   "news_count": 9,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"[위클리오늘] 쿠팡, 롯데하이마트(12.31)\" — 위클리오늘 등 71건이 함께 보도됐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"르브론·엠비드 피닉스전 결장, 제일런 브라운 복귀\" — 재경일보 등 9건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "NBA",
+     "from": "news"
+    },
+    {
+     "label": "르브론",
+     "from": "news"
+    },
+    {
+     "label": "보스턴",
+     "from": "news"
+    },
+    {
+     "label": "플래그",
+     "from": "news"
+    }
+   ],
+   "articles": [
+    {
+     "title": "르브론·엠비드 피닉스전 결장, 제일런 브라운 복귀",
+     "source": "재경일보",
+     "published_at": "2026-12-30T21:25:00+09:00",
+     "url": "https://news.jkn.co.kr/post/1214386",
+     "provider": "bing_news"
+    },
+    {
+     "title": "르브론, 42세 생일 앞두고 NBA 최고령 트리플더블 경신",
+     "source": "이투데이",
+     "published_at": "2026-12-30T21:06:00+09:00",
+     "url": "https://www.etoday.co.kr/news/view/2667278",
+     "provider": "bing_news"
+    },
+    {
+     "title": "AD 골든스테이트행…커리와 4번 우승한 ‘왕조 주역’ 그린 워싱턴으로 트레이드",
+     "source": "쿠키뉴스",
+     "published_at": "2026-12-30T09:51:00+09:00",
+     "url": "https://www.kukinews.com/article/view/kuk202612300022?mtm_campaign=naver",
+     "provider": "bing_news"
+    },
+    {
+     "title": "NBA 보스턴, 클리블랜드 꺾고 12연승…프리처드, 3점슛 7개 맹활약",
+     "source": "뉴시스 on MSN",
+     "published_at": "2026-12-29T07:30:51+09:00",
+     "url": "https://www.msn.com/ko-kr/sports/other/nba-%EB%B3%B4%EC%8A%A4%ED%84%B4-%ED%81%B4%EB%A6%AC%EB%B8%94%EB%9E%9C%EB%93%9C-%EA%BA%BE%EA%B3%A0-12%EC%97%B0%EC%8A%B9-%ED%94%84%EB%A6%AC%EC%B2%98%EB%93%9C-3%EC%A0%90%EC%8A%9B-7%EA%B0%9C-%EB%A7%B9%ED%99%9C%EC%95%BD/ar-AA2kwruT",
+     "provider": "bing_news"
+    },
+    {
+     "title": "‘맥케인 29점’ 오클라호마시티, 주축 줄부상에도 휴스턴 완파",
+     "source": "이투데이",
+     "published_at": "2026-12-28T11:15:00+09:00",
+     "url": "https://www.etoday.co.kr/news/view/2665722",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2026-12-31T11:00:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "롯데하이마트",
+   "prev_rank": 1,
+   "rank_change": "▼1",
+   "traffic": "1000+",
+   "heat_score": 87,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"[위클리오늘] 쿠팡, 롯데하이마트(12.31)\" — 위클리오늘 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "롯데하이마트몰",
     "롯데하이마트 재고조회",
@@ -63,15 +132,15 @@
      "from": "news"
     },
     {
-     "label": "난방가전",
+     "label": "가전",
      "from": "news"
     },
     {
-     "label": "매출",
+     "label": "혜택",
      "from": "news"
     },
     {
-     "label": "세일",
+     "label": "구독",
      "from": "news"
     },
     {
@@ -95,52 +164,52 @@
     {
      "title": "[위클리오늘] 쿠팡, 롯데하이마트(12.31)",
      "source": "위클리오늘",
-     "published_at": "2026-12-31T10:13:31+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqdWtybVBsM2FZWnctbHZwbGQ4dDlMd0RDY2NnY0VzWnFzWlRTb3pKZWdqWTZVQW1rRTRiSHhpLVRMbGlqNkcwaWZTdWFhN1poQkpRYlUxbzhmcGdCSUd4NU1sVUVwLWNXTUxmSEZn?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-30T21:13:00+09:00",
+     "url": "https://www.weeklytoday.com/news/articleView.html?idxno=807448",
+     "provider": "bing_news"
     },
     {
-     "title": "올리브영 오프라인, 실질 판매수수료율 10%p 하락…롯데하이마트는 소폭 상승",
-     "source": "소비자가 만드는 신문",
-     "published_at": "2026-12-31T06:10:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CMTBXbEJDYkxhXzNuamhnWUVuQUNOOHVRM3lvaXd3LW5ZRUM2cFBWb3JqMzA1aVpLeFRyU3hTd0Q2bjI3SWVvanR3OFd0Sl9fUlhucWR4V0JITWktajZqbGJkaEM5Z2VHWU1WSzRlWFYxQ1k?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "롯데하이마트, 새해 첫 세일에 밥솥·청소기 '0원 구독'…1% 적립도 신설",
-     "source": "뉴스웍스",
-     "published_at": "2026-12-30T22:01:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ObGdUcHRqdmlwSGQ3N3ZQOGh4U0VQSlNaQ1J4TV9JSl81VWVZYS1VdXVqdV9zc2xGY2JJdGdJdlpDT1h4NF9waDNnT3EzRERUdDdWYWtZTmpnQ3J1c3huWFZpeDVXQlJqWS1DRw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "롯데하이마트, 새해 첫 세일에 밥솥·청소기 '0원 구독'…1% 적립도 신설",
-     "source": "뉴스웍스",
-     "published_at": "2026-12-30T21:48:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hX1MyVmVRSWdYUThPNy01Vk1aZHphZDlVZkhQVXV3bFhqSTJTVlhnZFZhQ3hob0tld1dGM3ZaSjJENjhLZ1RWUS03UEJMS2NSRDZvR280WnliYlU1aUg4akRYX0FFdEkwY0pEX1lRWdIBc0FVX3lxTE5wZmExaEI5X2dxVFRMd2FkZlVQM1VOamdCdTBJMDg0Nnl1OVlObExYc1pWWTRUM2xjVFdJTkVZeHRQN0gtbHBKTDVya2hibjFvWXRyMGZIc1cxZ3pzNFJkYUpRNTlfWEgxTmd5RVd0R0NMT00?oc=5",
-     "provider": "google_news"
+     "title": "롯데하이마트, 새해 가전 구매 혜택 강화···리워드 도입",
+     "source": "현대경제신문",
+     "published_at": "2026-12-30T17:52:00+09:00",
+     "url": "https://www.finomy.com/news/articleView.html?idxno=271520",
+     "provider": "bing_news"
     },
     {
      "title": "[유통레이더] 신세계백화점, 롯데백화점, 현대백화점, 이마트, 롯데하이마트, CJ온스타일 外",
      "source": "데일리한국",
-     "published_at": "2026-12-30T15:36:20+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SNnJMcHUyVEZtaDJpdUFiR1VPczNRTGFmbWNRTWhSaEx2VjE3SGhibmpGanNPRU12TFRIZ3RnZDBZOWR0MmVqWS0wZ1JYVGRqNzNkSFk1WW5HVlY2eTM3a1NOODdGLWhEdm5HSTNTONIBc0FVX3lxTE5YY19KM0ZqbmJUWjFMYTlUbHFEMDNTRnhwbTBjeHRjUVZheE5ySU0tWVRJZlNiSjJfTGxGSWxtTGFxSnlXd0doSW9DdjhvWG1NMUc0cnNLeFFUOFFCSDZVRGVXWFF1Yk5MY21WRC1JT3NVZU0?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-30T17:25:00+09:00",
+     "url": "https://daily.hankooki.com/news/articleView.html?idxno=1440073",
+     "provider": "bing_news"
+    },
+    {
+     "title": "롯데하이마트, 새해 가전 할인전…구독·적립 혜택 강화",
+     "source": "스페셜경제",
+     "published_at": "2026-12-30T16:04:00+09:00",
+     "url": "https://www.speconomy.com/news/articleView.html?idxno=421415",
+     "provider": "bing_news"
+    },
+    {
+     "title": "롯데하이마트, 새해 첫 세일…가전 할인·구독 혜택 확대",
+     "source": "핀포인트뉴스",
+     "published_at": "2026-12-30T15:23:00+09:00",
+     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519239",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-31T10:40:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "전북은행",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 74,
-   "news_count": 58,
+   "heat_score": 73,
+   "news_count": 11,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"[인사] 전북은행\" — 오늘경제 등 58건이 함께 보도됐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"[인사] 전북은행\" — 파이낸셜뉴스 등 11건이 함께 보도됐어요.",
    "related_naver": [
     "전북은행 고객센터",
     "전북은행 지점",
@@ -153,19 +222,19 @@
    ],
    "related_topics": [
     {
-     "label": "가입자",
-     "from": "news"
-    },
-    {
-     "label": "브라보코리아",
-     "from": "news"
-    },
-    {
      "label": "부행장",
      "from": "news"
     },
     {
-     "label": "외국인",
+     "label": "4명",
+     "from": "news"
+    },
+    {
+     "label": "선임",
+     "from": "news"
+    },
+    {
+     "label": "신임",
      "from": "news"
     },
     {
@@ -188,53 +257,53 @@
    "articles": [
     {
      "title": "[인사] 전북은행",
-     "source": "오늘경제",
-     "published_at": "2026-12-31T10:17:16+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9SdkRnZmNfU1RkdTM2d0tOREZ6TkpTckNocG43WHgzbzk1MktKUG5pLVFCZmtTd3g5aFNhelBPQVA1SDd1bmR3UzRvb3hGV0ZVMW9FaHBDRWVWLUlqX25rN05hNVlUZjItcUYxN3JNZUF0bjA?oc=5",
-     "provider": "google_news"
+     "source": "파이낸셜뉴스",
+     "published_at": "2026-12-30T22:31:00+09:00",
+     "url": "https://www.fnnews.com/news/202612311120466357",
+     "provider": "bing_news"
     },
     {
-     "title": "[인사] 전북은행",
-     "source": "퍼블릭타임스",
-     "published_at": "2026-12-31T10:11:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EZU91WW1MTUE5dEx3RTRHWmZHbkdnOThDcmx1QlZKOUJpSlR1RmlkSTZKdERoQWNBbVlnVDEwQklzX1duWktWUHNxdGYyejZCZ1k3UURTVExyUFh3Rl9tR3prYUxtaVZwN2fSAW5BVV95cUxOUDl0NGlmNVd0T1FTTmJFa0UyQ1JIaE5UWDlMZUNEX0UxVXVFSXliQnVPTDZ1bFJxTjNYaHQxQjV1dFBJLUNTd2k1ektaTUpKaHJld0hzNlRPMDdIc0g3OEViWXpJWkRWVHpHWlpwdw?oc=5",
-     "provider": "google_news"
+     "title": "전북은행, 신임 부행장 4명 선임...\"경쟁력 강화\"",
+     "source": "뉴스웨이",
+     "published_at": "2026-12-30T22:26:00+09:00",
+     "url": "https://www.newsway.co.kr/news/view?ud=2026123021271821858",
+     "provider": "bing_news"
     },
     {
-     "title": "\"전문성과 업무능력 인정\" 전북은행, '부행장 총 4명' 신임 임원인사 단행",
-     "source": "한국정경신문",
-     "published_at": "2026-12-31T10:06:31+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hUFhlbEREQzFFQzFSTkVlYjlhV2VRaTVicllYSUlkUDlsUl82V2tScTNwdlJMRldicTJRMmg2SnRLY0tVZ3JTTVNONEhObnBsRWc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[인사] 전북은행",
-     "source": "연합뉴스",
-     "published_at": "2026-12-31T09:51:43+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EaXpFR1FXM0xkODVES3psNXc3TUl6ZFpVZkJmSEhDZXBRd3NucWw0clZYVERHYThxa25SU1k3VjVkZGx6OTQ4d2djamFuSE9EbzFDVnYxaFdtVFXSAWBBVV95cUxQTXptWjRBbVFQMEJsemxqRE1LdnRlazhpUFlGYVdVU0lET25CT2J0NVduTWF0ZlRiMXU2MjRON0xvRnY2TE5TLWZHVm0zX3ZxWklPQTVYM21pd2RYNXkxMWQ?oc=5",
-     "provider": "google_news"
+     "title": "전북은행, 신임 부행장 4명 선임…사업 경쟁력 강화",
+     "source": "전라일보",
+     "published_at": "2026-12-30T22:11:00+09:00",
+     "url": "https://www.jeollailbo.com/news/articleView.html?idxno=821357",
+     "provider": "bing_news"
     },
     {
      "title": "전북은행 신임임원인사 단행",
      "source": "마일드경제",
-     "published_at": "2026-12-31T09:38:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91cWtVSEtQREk0V2h2c1lpS3UxT1FRM1RjRTdNYXBlcFdrMi12X3pJa3hpV0pabVJGbHlFSXRTcUpYWWtRcGQyNkYtOWowRVZJVzJybklkZ2FGYjhFalN6UFdseGxQS3VCeDk4?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-30T20:38:00+09:00",
+     "url": "https://www.todaymild.com/news/articleView.html?idxno=43052",
+     "provider": "bing_news"
+    },
+    {
+     "title": "전북은행, 신임 부행장 4명 선임",
+     "source": "sidae",
+     "published_at": "2026-12-30T20:29:00+09:00",
+     "url": "https://www.sidae.com/article/2026123109184010322",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-31T10:40:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "정부",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 74,
-   "news_count": 100,
-   "news_new_1h": 15,
-   "news_provider": "Google News",
-   "summary": "\"박찬대 '제문부' 첫발…문학경기장, 정부 복합돔 최종 후보지로\" — 뉴스토마토 등 100건이 함께 보도됐어요.",
+   "heat_score": 71,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"정점식 \"조정식, 본회의 통과한 3개 민생 법안 정부 이송해야…극악무도한 집권…\" — 뉴시스 on MSN 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "정부24",
     "정부24시",
@@ -247,24 +316,20 @@
    ],
    "related_topics": [
     {
-     "label": "이전",
+     "label": "YTN",
      "from": "news"
     },
     {
-     "label": "공공기관",
-     "from": "news"
-    },
-    {
-     "label": "내년",
-     "from": "news"
-    },
-    {
-     "label": "AI",
+     "label": "문학경기장",
      "from": "news"
     },
     {
      "label": "정부24",
-     "from": "suggest"
+     "from": "news"
+    },
+    {
+     "label": "정점식",
+     "from": "news"
     },
     {
      "label": "정부24 홈페이지",
@@ -277,58 +342,62 @@
     {
      "label": "정부25",
      "from": "suggest"
+    },
+    {
+     "label": "정부24 가족관계증명서",
+     "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "박찬대 '제문부' 첫발…문학경기장, 정부 복합돔 최종 후보지로",
-     "source": "뉴스토마토",
-     "published_at": "2026-12-31T11:49:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2a3pPU1RReTlqYTBQaGdiQnozYjVvSi1Ca2F3OWFSaDdpZ0hXTlpPeDZ4UGpVQUZsVmNFY2JmYzhRaW1POG5tbkcxMWVTSHgwc2RXcmJQMEhJbTJpazR2dQ?oc=5",
-     "provider": "google_news"
+     "title": "정점식 \"조정식, 본회의 통과한 3개 민생 법안 정부 이송해야…극악무도한 집권 여당\"",
+     "source": "뉴시스 on MSN",
+     "published_at": "2026-12-31T03:41:02+09:00",
+     "url": "https://www.msn.com/ko-kr/news/politics/%EC%A0%95%EC%A0%90%EC%8B%9D-%EC%A1%B0%EC%A0%95%EC%8B%9D-%EB%B3%B8%ED%9A%8C%EC%9D%98-%ED%86%B5%EA%B3%BC%ED%95%9C-3%EA%B0%9C-%EB%AF%BC%EC%83%9D-%EB%B2%95%EC%95%88-%EC%A0%95%EB%B6%80-%EC%9D%B4%EC%86%A1%ED%95%B4%EC%95%BC-%EA%B7%B9%EC%95%85%EB%AC%B4%EB%8F%84%ED%95%9C-%EC%A7%91%EA%B6%8C-%EC%97%AC%EB%8B%B9/ar-AA2kEx0w",
+     "provider": "bing_news"
     },
     {
-     "title": "인천 문학경기장 ‘복합돔구장’ 정부 공모 최종 선정…2034년 준공",
-     "source": "기호일보",
-     "published_at": "2026-12-31T11:44:30+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Id2MwSmJXTkp4SFVhWEtudlhENldMd3U5YkRmTjB1dzZxc3VtTlJjbGU3UGgwc3BfN09GUUg4UlRDcTlQQmpodEo5c1lMdWpLamI2a1JLc2ZNYzEwSno1Nm9OcnNJOWE2OXpLMm9zNA?oc=5",
-     "provider": "google_news"
+     "title": "정점식 \"정부, '공공기관 이전' 결정 과정 공개하지 않으면 국정조사 추진\"",
+     "source": "뉴시스 on MSN",
+     "published_at": "2026-12-31T03:28:21+09:00",
+     "url": "https://www.msn.com/ko-kr/news/other/%EC%A0%95%EC%A0%90%EC%8B%9D-%EC%A0%95%EB%B6%80-%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80-%EC%9D%B4%EC%A0%84-%EA%B2%B0%EC%A0%95-%EA%B3%BC%EC%A0%95-%EA%B3%B5%EA%B0%9C%ED%95%98%EC%A7%80-%EC%95%8A%EC%9C%BC%EB%A9%B4-%EA%B5%AD%EC%A0%95%EC%A1%B0%EC%82%AC-%EC%B6%94%EC%A7%84/ar-AA2kEkqb",
+     "provider": "bing_news"
     },
     {
-     "title": "정점식 \"국회의장, 일몰법 정부 이송 거부…폐지되길 바라나\"",
-     "source": "news.sbs.co.kr",
-     "published_at": "2026-12-31T11:44:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxON2VJOGRFQmMyWTczdmFqZWRYVmE5Z1VrUkNzd3VqX2N6Rks1YnoweWRDNF9yRk9nWG4tSVcxV0NMSmk4WEtLdC1GZkVFeEZtb0FkT24yY2hwd2s0TFBBbVFFcF90RFp3THgwbjdhVGlKeXZVWnpPTjNvczNaZHhpRFluYUNMOEItZnVkbUNnUEdnQkE?oc=5",
-     "provider": "google_news"
+     "title": "K-AI 네트워크 기술력 입증…사업화·수출 기반 다진다",
+     "source": "전자신문",
+     "published_at": "2026-12-31T01:00:00+09:00",
+     "url": "https://www.etnews.com/?lang=ko",
+     "provider": "bing_news"
     },
     {
-     "title": "정점식 \"국회의장, 일몰법 정부 이송 거부…폐지되길 바라나\"",
-     "source": "SBS 뉴스",
-     "published_at": "2026-12-31T11:44:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CeUZlZ0xDY18wdmtoTjFIY1BYWW56QkFqTUpNR1l0dDc1d0FIV2hYNnpDYUR2bzBVS1QxUGJUMWxnNUJhakRQeTBXa3VFeFJqTFlPczg4OW44eVR1ZmtXMnJ5aDRBZlNQZmc?oc=5",
-     "provider": "google_news"
+     "title": "윤석열 정부 YTN 민영화 의결···방미통위 직권 취소",
+     "source": "주간경향",
+     "published_at": "2026-12-30T23:09:00+09:00",
+     "url": "https://weekly.khan.co.kr/article/202612301846001",
+     "provider": "bing_news"
     },
     {
-     "title": "정점식 \"조의장, 일몰법 정부 이송 거부…폐지되길 바라나\"",
-     "source": "매일경제 마켓",
-     "published_at": "2026-12-31T11:34:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YNjE4b2psOWotUThXdE9NdlpDTi1heWtrQ1JwYUlGZG4zVlB6QXNmRkZVZzNTaGV1aTZqQTN4b01ya3dLWDlCU1VkWU9jSEtQdVE?oc=5",
-     "provider": "google_news"
+     "title": "정부24 '내 지갑'서 공공서비스 60종 한눈에…상훈 이력도 조회",
+     "source": "전자신문",
+     "published_at": "2026-12-30T22:59:00+09:00",
+     "url": "https://www.etnews.com/20261231000044",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-31T10:40:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "연휴",
-   "prev_rank": 1,
-   "rank_change": "▼3",
+   "prev_rank": 4,
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 81,
-   "news_count": 96,
-   "news_new_1h": 6,
-   "news_provider": "Google News",
-   "summary": "\"한진트래블, 와카야마 남부 시라하마 설 연휴 직항 전세기로 열린다\" — 디스커버리뉴스(DISCOVERYNEWS) 등 96건이 함께 보도됐어요.",
+   "heat_score": 78,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"새해 연휴 뭐 먹고 어디 갈까 '소원 돌탑'부터 복 담은 먹거리까지\" — 머니투데이 on MSN 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "연휴 뜻",
     "2027 설 연휴",
@@ -345,15 +414,15 @@
      "from": "news"
     },
     {
-     "label": "2027년",
-     "from": "news"
-    },
-    {
      "label": "예매",
      "from": "news"
     },
     {
-     "label": "성탄절",
+     "label": "시작",
+     "from": "news"
+    },
+    {
+     "label": "예매는",
      "from": "news"
     },
     {
@@ -375,54 +444,54 @@
    ],
    "articles": [
     {
-     "title": "한진트래블, 와카야마 남부 시라하마 설 연휴 직항 전세기로 열린다",
-     "source": "디스커버리뉴스(DISCOVERYNEWS)",
-     "published_at": "2026-12-31T11:32:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3Q3BoTnRXZ0tHVjNYbXliWU12OUlqOHpQWWNLdWtuZEFVU3VrOUNJRlRiOTB6bElDdl9SeDBUTFNZT1BJT2ZUMWYxMUxnMTNLZlpRTGNtYUxfaGRBc2tNZ2t2bERRT0UtSUZaRUd1Y0s3QQ?oc=5",
-     "provider": "google_news"
+     "title": "새해 연휴 뭐 먹고 어디 갈까 '소원 돌탑'부터 복 담은 먹거리까지",
+     "source": "머니투데이 on MSN",
+     "published_at": "2026-12-31T03:03:07+09:00",
+     "url": "https://www.msn.com/ko-kr/news/other/%EC%83%88%ED%95%B4-%EC%97%B0%ED%9C%B4-%EB%AD%90-%EB%A8%B9%EA%B3%A0-%EC%96%B4%EB%94%94-%EA%B0%88%EA%B9%8C-%EC%86%8C%EC%9B%90-%EB%8F%8C%ED%83%91%EB%B6%80%ED%84%B0-%EB%B3%B5-%EB%8B%B4%EC%9D%80-%EB%A8%B9%EA%B1%B0%EB%A6%AC%EA%B9%8C%EC%A7%80/ar-AA2kEcqD",
+     "provider": "bing_news"
     },
     {
-     "title": "새해 첫날 영하 16도 강추위…연휴 내내 서해안 폭설 [내일 날씨]",
-     "source": "한국경제",
-     "published_at": "2026-12-31T11:29:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JV1A1ZVNjNm5Va1hOaDJQMExBY3JWYVdGbzRCYXdaa0c2ekM2cFVsdnp5OVU1MTF6aGwxRjZGTXNoWFBJa3RUY3otc2xVXy1Vemp0b3hXMGwzZw?oc=5",
-     "provider": "google_news"
+     "title": "[CMG중국통신] 하얼빈행 비행기 90% 찼다…中 새해 연휴 앞두고 겨울 여행 인기",
+     "source": "중앙일보",
+     "published_at": "2026-12-31T01:00:00+09:00",
+     "url": "https://www.joongang.co.kr/article/25492353",
+     "provider": "bing_news"
     },
     {
-     "title": "중국에서는 음력 설 연휴 기간 동안 여행 수요가 증가합니다.",
-     "source": "Vietnam.vn",
-     "published_at": "2026-12-31T11:28:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeTZiUUxWRTgzS3ZweUotbV9lM1NaR3Y0MUhkRmRKaW4tTGdET1E0dzlrZ2lfUFZmREFzaVF5M2NMdEYteWJjLVkyU1Jla0MtRXJHS2NlU1loX0JrMGJqNlUxVXV5c3Y4ODhoNzRZd2tGMk9QZUQtRTF5bUJqdlltTjFn?oc=5",
-     "provider": "google_news"
+     "title": "“신년맞이는 애틀랜타에서” 새해 연휴 보내기 좋은 곳 5위",
+     "source": "애틀랜타 중앙일보",
+     "published_at": "2026-12-30T23:32:00+09:00",
+     "url": "https://www.atlantajoongang.com/149917",
+     "provider": "bing_news"
     },
     {
-     "title": "전북자치도, 새해 연휴 대설 예보에 선제적 대응 강화",
-     "source": "전북엔비전",
-     "published_at": "2026-12-31T11:22:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9yVDF2bHdMZUpNWmk5amU5dDBDNE9xQVpMZ3JnckpnMEJrZTM2YXlMS2phdjZ6aUlZcjlCcTF2b01Bd1lMYjRveEVTWkczUHdpV2M1eFBzQklWWkIxeWtMZEVGLUp4Zw?oc=5",
-     "provider": "google_news"
+     "title": "설 연휴 승차권 1월7일부터 예매...‘모두의 AI’ 예매는 일시 중단",
+     "source": "경향신문",
+     "published_at": "2026-12-30T22:28:00+09:00",
+     "url": "https://www.khan.co.kr/article/202612311128001",
+     "provider": "bing_news"
     },
     {
-     "title": "[날씨체크] 새해 첫날, 매서운 한파···연휴 내내 추위 이어져",
-     "source": "대구MBC",
-     "published_at": "2026-12-31T11:13:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBkcXVHMlo5NTRGNV8ycGJ3b2lneGVBZG4xV0k0S0lZWk11dzI2aEo4cC1SYWNzTElZdWJkWFBld3RyXzFMZHVXY0V3NEg?oc=5",
-     "provider": "google_news"
+     "title": "설 연휴 열차표 내달 7일 예매 시작… 코레일 부정승차 단속 강화",
+     "source": "기독일보",
+     "published_at": "2026-12-30T21:34:00+09:00",
+     "url": "https://www.christiandaily.co.kr/news/170190",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-31T10:20:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "캄보디아",
-   "prev_rank": 2,
-   "rank_change": "▼3",
+   "prev_rank": 5,
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 78,
-   "news_count": 100,
-   "news_new_1h": 8,
-   "news_provider": "Google News",
-   "summary": "\"'캄보디아 마약왕' 등 2명 구속 송치… 필로폰·헤로인 183억 원대 밀반입·…\" — 경기신문 등 100건이 함께 보도됐어요.",
+   "heat_score": 75,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"국내 송환된 '캄보디아 마약왕' 등 2명 공소청 송치\" — 이데일리 on MSN 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "캄보디아 납치",
     "캄보디아 여행",
@@ -435,19 +504,19 @@
    ],
    "related_topics": [
     {
-     "label": "공무원",
+     "label": "마약왕",
      "from": "news"
     },
     {
-     "label": "구금",
+     "label": "송치",
      "from": "news"
     },
     {
-     "label": "경주시",
+     "label": "마약",
      "from": "news"
     },
     {
-     "label": "캄보디아서",
+     "label": "유통",
      "from": "news"
     },
     {
@@ -469,54 +538,54 @@
    ],
    "articles": [
     {
-     "title": "'캄보디아 마약왕' 등 2명 구속 송치… 필로폰·헤로인 183억 원대 밀반입·유통",
-     "source": "경기신문",
-     "published_at": "2026-12-31T11:45:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BWEdsYUJubXJHT0NkTUdVWk5kTUJsaHhuNjZ1RDdxdzhId1ZVaG9nYXhVbXFOblZrbUFmaVBwM1hjYmpQSEtWU0lJcWRQc0xVWHAtMXJmUmlxQjJtcUtaQk9R?oc=5",
-     "provider": "google_news"
+     "title": "국내 송환된 '캄보디아 마약왕' 등 2명 공소청 송치",
+     "source": "이데일리 on MSN",
+     "published_at": "2026-12-31T02:48:53+09:00",
+     "url": "https://www.msn.com/ko-kr/news/other/%EA%B5%AD%EB%82%B4-%EC%86%A1%ED%99%98%EB%90%9C-%EC%BA%84%EB%B3%B4%EB%94%94%EC%95%84-%EB%A7%88%EC%95%BD%EC%99%95-%EB%93%B1-2%EB%AA%85-%EA%B3%B5%EC%86%8C%EC%B2%AD-%EC%86%A1%EC%B9%98/ar-AA2kDSOC",
+     "provider": "bing_news"
     },
     {
-     "title": "인천경찰청, 캄보디아발 마약 45.85kg 밀반입 적발…유통책 2명 구속 송치",
-     "source": "THE NEWS",
-     "published_at": "2026-12-31T11:30:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TUTBENWpzSHNHSXo5UFpHdDVlLU9TUlhGanRuSGNvdHVIOWx1TjY0dkhuVXBCN0dReElsbnJOMWRLbDdDS2xGWjkteVJua2pPUjk4QmZDd0RpMzlZTmtScm12YWEzb2xDbVlZ0gFvQVVfeXFMTkVUSkJHNVdsVVBHRXQyRmNkT1pULXZxcllReko4cS0xUVBHVXpUZjlQZFUyOHhQVzg1cDBuOTNEM3Z1U3NQMEJRaHVrdVZFR1U0ekxjTV9IY3lZRVdiLUNqTlo2VW9sNzNTdEpOUDhJ?oc=5",
-     "provider": "google_news"
+     "title": "캄보디아 마약왕 국내 공급망 실체 드러나…183억원대 마약 유통 혐의",
+     "source": "브릿지경제 on MSN",
+     "published_at": "2026-12-31T02:46:17+09:00",
+     "url": "https://www.msn.com/ko-kr/news/other/%EC%BA%84%EB%B3%B4%EB%94%94%EC%95%84-%EB%A7%88%EC%95%BD%EC%99%95-%EA%B5%AD%EB%82%B4-%EA%B3%B5%EA%B8%89%EB%A7%9D-%EC%8B%A4%EC%B2%B4-%EB%93%9C%EB%9F%AC%EB%82%98-183%EC%96%B5%EC%9B%90%EB%8C%80-%EB%A7%88%EC%95%BD-%EC%9C%A0%ED%86%B5-%ED%98%90%EC%9D%98/ar-AA2kDAop",
+     "provider": "bing_news"
     },
     {
-     "title": "캄보디아서 183억 상당 마약 국내 밀반입…총책 2명 구속 송치",
-     "source": "경인일보",
-     "published_at": "2026-12-31T11:14:43+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6N0NCa0NRLWtocU1ENTJEdGI3ekNOSnMzY3c4ZmdhZVRwRDB0MlFhUGRXalBibG5sTEx0ZFFKaDVSV283dWRTaTVaZE01ei1IQmc?oc=5",
-     "provider": "google_news"
+     "title": "국제우편·캐리어에 숨겨 183억 마약 유통…‘캄보디아 마약왕’ 등 2명 송치",
+     "source": "한국NGO신문",
+     "published_at": "2026-12-30T22:47:00+09:00",
+     "url": "https://www.ngonews.kr/news/articleView.html?idxno=247646",
+     "provider": "bing_news"
+    },
+    {
+     "title": "캄보디아 교도소 수감 중 국내 마약 판매한 2명 소환 송치",
+     "source": "한겨레",
+     "published_at": "2026-12-30T22:15:00+09:00",
+     "url": "https://www.hani.co.kr/arti/area/capital/1294477.html",
+     "provider": "bing_news"
     },
     {
      "title": "‘캄보디아 마약왕’ 등 마약류 밀반입·유통 2명 구속 송치",
      "source": "국민일보",
-     "published_at": "2026-12-31T11:09:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EUElabFRTM2d3VVpsaXJkWDZ3SEVnVmxPWXFmaWlFZVRsd3JkQTlNWjJfYmJWZjQxWE41UWd6eEF0VnBiM2RNQzJEX25Ea0pKZi1uQkl0dGY?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "캄보디아 교도소에서 국내 마약 유통…60대, 40대 공소청행",
-     "source": "한겨레",
-     "published_at": "2026-12-31T11:08:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QY0VQOWxleXpULUhxWU1udzRIOHlZNGhMdzJPOXQ0UDZEcWotRkNEdGF2Y3NRa3hZaE1ZdGhSODBObnI4U2U0SF9hdThRMFNEWHVKb1gtSGQ3dDhONF8wdWhoWQ?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-30T22:09:00+09:00",
+     "url": "https://www.kmib.co.kr/article/20261231500448",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-31T10:20:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "차태현",
-   "prev_rank": 3,
-   "rank_change": "▼3",
+   "prev_rank": 6,
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 70,
-   "news_count": 71,
+   "heat_score": 69,
+   "news_count": 12,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"이지혜 딸 출연 철회→KCM 딸 틱톡 데뷔…'연예인 세습' 논란 속 차태현의…\" — OSEN 등 71건이 함께 보도됐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"차태현, ‘무빙’ 시즌2·‘복직경찰’·‘을앗차차’ 2027년 열일 예고\" — 티브이데일리 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "차태현 나무위키",
     "차태현 영화",
@@ -529,19 +598,19 @@
    ],
    "related_topics": [
     {
-     "label": "SBS",
-     "from": "news"
-    },
-    {
      "label": "연예대상",
      "from": "news"
     },
     {
-     "label": "전현무",
+     "label": "SBS",
      "from": "news"
     },
     {
-     "label": "주우재",
+     "label": "연예인",
+     "from": "news"
+    },
+    {
+     "label": "이름",
      "from": "news"
     },
     {
@@ -563,54 +632,54 @@
    ],
    "articles": [
     {
-     "title": "이지혜 딸 출연 철회→KCM 딸 틱톡 데뷔…'연예인 세습' 논란 속 차태현의 눈물 \"아들에게 미안\" [Oh!쎈 이슈]",
-     "source": "OSEN",
-     "published_at": "2026-12-31T09:51:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBIMFBXNEtnTUNDLURQeFY5Y0pkOGl4NVhpeV9MbmJscXZ6cUgxcnl5eEM0MVJDSlpWNUNsaWpybkdFSU1hRkZsMXlPYjBfY0xoNXg1Rg?oc=5",
-     "provider": "google_news"
+     "title": "차태현, ‘무빙’ 시즌2·‘복직경찰’·‘을앗차차’ 2027년 열일 예고",
+     "source": "티브이데일리",
+     "published_at": "2026-12-31T04:11:00+09:00",
+     "url": "https://www.tvdaily.co.kr/read.php3?aid=17986773551815661002",
+     "provider": "bing_news"
     },
     {
-     "title": "'수찬아' 세 글자에 울컥한 차태현…\"연예인 아들, 원치않은 일 미안해\"",
-     "source": "조선일보",
-     "published_at": "2026-12-31T09:47:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQUhtd2dBRDU5by1uUXNFUklCaTJ2RGxZcWVVVHBWZnB1bXRnR0lnTlpGX1RUYVJrY0pza0tjX05SMk1wSEJWckRBcDdzNlRTMm5VTE9kZFV2blUzWTdCWDNnREVNbUlBbmlnbi1zc1hLa3RWa1phcmtnMW9TUWtkSmYwZVVsM1hiRFM1UVVlQWltX3Bj?oc=5",
-     "provider": "google_news"
+     "title": "SBS연예대상 ‘최우수상’ 받은 차태현, 아들 이름 부르며 눈물... “수찬아 사랑한다”",
+     "source": "인사이트 on MSN",
+     "published_at": "2026-12-31T02:15:41+09:00",
+     "url": "https://www.msn.com/ko-kr/news/other/sbs%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81-%EC%B5%9C%EC%9A%B0%EC%88%98%EC%83%81-%EB%B0%9B%EC%9D%80-%EC%B0%A8%ED%83%9C%ED%98%84-%EC%95%84%EB%93%A4-%EC%9D%B4%EB%A6%84-%EB%B6%80%EB%A5%B4%EB%A9%B0-%EB%88%88%EB%AC%BC-%EC%88%98%EC%B0%AC%EC%95%84-%EC%82%AC%EB%9E%91%ED%95%9C%EB%8B%A4/ar-AA2kDie6",
+     "provider": "bing_news"
     },
     {
-     "title": "차태현, 큰아들 수찬이 이름 부르다 울컥…“연예인의 아들이라는 것 때문에”",
-     "source": "스타패션",
-     "published_at": "2026-12-31T09:38:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03QVA1cEZTdXZ2ZWFVYjNtTU5uTWdJSDZEbUdMWWF0MVVxTG4zVVVHNnRWc25xM0pmUEFYLWVIeVFZV2VoZzRJVkJuZmk3ZnhVbWFXb0FQdkxBUVhrd2c4?oc=5",
-     "provider": "google_news"
+     "title": "'SBS연예대상' 최우수상 차태현, \"연예인의 아들이라 원치 않는 일 겪어 미안해\"···아들 수찬 언급하며 '울컥'",
+     "source": "SBS연예뉴스",
+     "published_at": "2026-12-31T02:04:00+09:00",
+     "url": "https://ent.sbs.co.kr/news/article.do?article_id=E10010327153",
+     "provider": "bing_news"
     },
     {
-     "title": "아묻따밴드, '2026 SBS 연예대상' 축하무대 성료",
-     "source": "비즈엔터",
-     "published_at": "2026-12-31T09:35:20+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtQm9tZzRDMXcxanEzUDg1T2YtZXdNVXNVV0tfSEkwX2RYb2owRk5WcERpSlg2QTQ0OG1tb0lpVkNYVTRESHdJNU5rSllKcmR0NzdHMGZpSW1yTnRLMDZldWdtMEpDNjhaUU14Q1Z2ZEU?oc=5",
-     "provider": "google_news"
+     "title": "'SBS 연예대상' 차태현, 아들 언급하다 울컥… \"연예인 자식이라 고생해\"",
+     "source": "한국일보",
+     "published_at": "2026-12-31T01:19:00+09:00",
+     "url": "https://www.hankookilbo.com/news/article/A2026123023300005634",
+     "provider": "bing_news"
     },
     {
-     "title": "차태현, ‘개인적인 택시’·‘우리들의 발라드2’로 채운 2026년..연출 도전",
-     "source": "브레이크뉴스",
-     "published_at": "2026-12-31T09:22:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Dc0M3YUJzRHJjN01ucGJQd2F0eGdoZjQxdzB2dE1icTVRVS1yOHZFXzRYM2RVTi1PdXM4Z05RU2l4akFpU2dn?oc=5",
-     "provider": "google_news"
+     "title": "차태현→유연석, 최우수상 “재석이형, 건강만 해!” [2026 SBS 연예대상]",
+     "source": "매일경제",
+     "published_at": "2026-12-31T01:11:00+09:00",
+     "url": "https://www.mk.co.kr/news/broadcasting-service/12246580",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-31T10:20:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "이상일",
-   "prev_rank": 4,
-   "rank_change": "▼3",
+   "prev_rank": 7,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 61,
-   "news_count": 79,
-   "news_new_1h": 4,
-   "news_provider": "Google News",
-   "summary": "\"무대 오른 이상일 시장…1300명 앞 ‘타임 투 세이 굿바이’ 원어 열창\" — 아시아경제 등 79건이 함께 보도됐어요.",
+   "heat_score": 58,
+   "news_count": 11,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"용인시, 이상일 약속 206건 '민선9기 공약지도' 공개\" — 머니투데이 등 11건이 함께 보도됐어요.",
    "related_naver": [
     "이상일 용인시장",
     "이상일 감독",
@@ -635,7 +704,7 @@
      "from": "news"
     },
     {
-     "label": "용인특례시장",
+     "label": "처인구",
      "from": "news"
     },
     {
@@ -651,60 +720,60 @@
      "from": "suggest"
     },
     {
-     "label": "이상일 교수",
+     "label": "이상일 시장",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "무대 오른 이상일 시장…1300명 앞 ‘타임 투 세이 굿바이’ 원어 열창",
-     "source": "아시아경제",
-     "published_at": "2026-12-31T11:48:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWNlV1aWVpRUpsb0tEbXVNczhfMEF3YzY2S3gxRnhkalR2WXlIMHZKdjF2ejRFallOM3NRLUluOVJpSXFCdzJEZFdwV3VYU21MNG03MmVSWEZBQnNvQy1MZQ?oc=5",
-     "provider": "google_news"
+     "title": "용인시, 이상일 약속 206건 '민선9기 공약지도' 공개",
+     "source": "머니투데이",
+     "published_at": "2026-12-30T20:44:00+09:00",
+     "url": "https://www.mt.co.kr/policy/2026/12/31/2026123109345878084",
+     "provider": "bing_news"
     },
     {
-     "title": "이상일 용인시장, ‘조아용 콘서트’서 시민과 송년 소통",
-     "source": "비욘드포스트",
-     "published_at": "2026-12-31T11:33:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uSnR4ZTU5RUpoOUxXYk1ScmRYUFZDclQwQXMwa0c2MG1sbGhkS2w0WmpvbHdaQUJERnl0cGxpVkN2eXBhMl9xb1h0N2s0SGV4T0pIelpCQUhLTDI2SUlGcjU3MTdFVWJBb3E3dkNla0pMQmpqMDg3SDlmT2E?oc=5",
-     "provider": "google_news"
+     "title": "이상일 용인시장 \"경강선 연장 추가검토 유감... 처인구 철도 포기 않겠다\"",
+     "source": "미디어와이",
+     "published_at": "2026-12-30T20:42:00+09:00",
+     "url": "http://www.mediawhy.com/news/articleView.html?idxno=139905",
+     "provider": "bing_news"
     },
     {
-     "title": "이상일 용인시장, 송년 콘서트서 시민 1300여 명과 문화 소통",
-     "source": "경인매일",
-     "published_at": "2026-12-31T10:57:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KUURUMTQyaDdtendWcWlOd0NZZld5U1B4anR0bmtrYjJCa2g1M3NYWFF6NUgtV2VmZTY3SzYwVEMzaEVDZF9NRFlNYUhpdTdobXR5aTBFeFVtWWg2c3l3Mk1IUVlGSDZX?oc=5",
-     "provider": "google_news"
+     "title": "위세아이텍, 감정 흐름 기억하는 AI 개발…뇌파·표정 등 8종 데이터 수집",
+     "source": "디지털데일리",
+     "published_at": "2026-12-30T20:42:00+09:00",
+     "url": "https://www.ddaily.co.kr/page/view/2026123109415774749",
+     "provider": "bing_news"
     },
     {
-     "title": "이상일 용인특례시장, '2026 송년의 밤 조아용 콘서트' 참석",
-     "source": "수도권지역뉴스",
-     "published_at": "2026-12-31T10:57:34+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuTWNQU2V5b3NJaHVKckNsSnRneVdVeWpZNjk5NzRldHBxRWxiTWZ0TzNYdkhJRXRoUUtadjl6dmZoYVdVcy1LTGpuVHIyZWJJSGFtcmp3UGZnT3NDWlhLT2tmVXZINFFz?oc=5",
-     "provider": "google_news"
+     "title": "'분양 청탁' 임대아파트 뇌물로 받은 전 공무원 기소",
+     "source": "연합뉴스",
+     "published_at": "2026-12-30T20:38:00+09:00",
+     "url": "https://www.yna.co.kr/view/AKR20261230171900054",
+     "provider": "bing_news"
     },
     {
-     "title": "이상일 용인시장 “시민 눈높이에서 해법 찾은 결과”…올해 수상 77건",
-     "source": "비욘드포스트",
-     "published_at": "2026-12-31T10:46:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3aWRZUjZOVTdvYW1yQjFmbzlPWjZ4ei1jNHZQeFpDMVVyUXZ3WWpUYkxBcHJzMGFIbHphUFMzczdPZ1JXREZyM29pcWdWci1NbmhZbFBBNEdDTnlVTDdRZnNVREpfZGZSay1WNkVrV1ZFUFc4MUotZnlrLUo?oc=5",
-     "provider": "google_news"
+     "title": "용인특례시 이상일 시장, 국토부에 경강선 연장 약속 이행 촉구",
+     "source": "메트로신문",
+     "published_at": "2026-12-30T17:07:00+09:00",
+     "url": "https://www.metroseoul.co.kr/article/20261230500890",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-31T10:00:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "굿파트너",
-   "prev_rank": 5,
-   "rank_change": "▼3",
+   "prev_rank": 8,
+   "rank_change": "▼1",
    "traffic": "10000+",
-   "heat_score": 79,
-   "news_count": 93,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"‘굿파트너2’ 시청률 17.5% 기록…자체 최고치 경신\" — 재경일보 등 93건이 함께 보도됐어요.",
+   "heat_score": 76,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"지승현 \"친가·처가서 내 직업 금기어..'굿파트너' 난리 나도 연락 無\"[스타…\" — 스타뉴스 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "굿파트너2",
     "굿파트너1",
@@ -729,7 +798,7 @@
      "from": "news"
     },
     {
-     "label": "최고",
+     "label": "지승현",
      "from": "news"
     },
     {
@@ -751,54 +820,54 @@
    ],
    "articles": [
     {
-     "title": "‘굿파트너2’ 시청률 17.5% 기록…자체 최고치 경신",
-     "source": "재경일보",
-     "published_at": "2026-12-31T11:00:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTcUlJUEpaZ3BuNWVCNExIRk1sZzFqaHdZRVVSdHJxRk5IaEJOalVYci00V2JNUEVESHZCOTYtYXMzMmFCTDZvajlzbw?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "지승현 \"친가·처가서 내 직업 금기어..'굿파트너' 난리 나도 연락 無\"[스타이슈]",
      "source": "스타뉴스",
-     "published_at": "2026-12-31T10:56:34+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGbFN0QW1TT1FXUlVkcmR1dnZuV29aUEhXVkM3NmlVek9za3hDYnh5SURjM3hsaDdUbUc4U2FSVUJxMldJZHdaS2Q0LVVqdVVuWmdGNERmNHU3VldqUnJ1Vm9NNjRDTW80c2VmRUlvOW1JcmM?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-30T21:56:00+09:00",
+     "url": "https://www.starnewskorea.com/star/2026/12/31/2026123110503870930",
+     "provider": "bing_news"
     },
     {
-     "title": "굿파트너2 12회 시청률 17.5%…자체 최고 기록",
-     "source": "재경일보",
-     "published_at": "2026-12-31T10:50:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9seFF5R0cwUTRpTE5rREliZXZnUWxBNVRBNnAyVk84S1R2WUJDdFpvMWJKcnhJUi00Yl85VUdVdUtOVUIxbzdKN1l0NA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘역대급 집안싸움’ SBS 연기대상, 최후의 1인은?",
+     "title": "장나라·김혜윤은 연대, 박해진은 변화…‘굿파트너2’ 끝까지 예측불가",
      "source": "매일경제",
-     "published_at": "2026-12-31T10:19:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zd19Qd3dFR3pmVnJoU3ZJaENEN3ktbjgtWnFqTE9MZnlpeV9oWExYZXgwaUZKNXpWS18xZktIQkMzYWpBTkRGWEN3UHFxcmYxUU5rYzFZYw?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-30T11:57:00+09:00",
+     "url": "https://www.mk.co.kr/news/entertain/12245865",
+     "provider": "bing_news"
     },
     {
-     "title": "'SBS 연기대상' 소지섭vs김지원vs장나라, 대상 경쟁 피 튀긴다",
+     "title": "'굿파트너2' 장나라·김혜윤, 시즌1 기록 깨기 직전…무서운 뒷심",
      "source": "머니투데이",
-     "published_at": "2026-12-31T10:12:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1aNjhRZW1GRklibXJkRUJ5ZVBKc1pDV0hKaWpJZVd1dUFxRXYwaFVpeHNtZkc0RjZJZ0pRZ3B5bEZlcmUxRmhLVFMxSFlWaDcxUHNkaUU5TGZHaVlRVkU2MEpCSnh3bTlIZFZidVBXVzNLUG_SAXhBVV95cUxPLWFWejVSOWZWLWpzemg1RDY3UnJiaTQ4dExBVVZfak9POUdxRFFNMEQxbGFPaTZGQUVtd0VwTVZfODY3SlFHamZWbWRLMlJpRHp3TGMwTEFMOTRNdDhqVFFiSm1qX0hJeTA2TE41VUtzX2hUMmR3T3Y?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-30T11:32:00+09:00",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/30/2026123010277241015",
+     "provider": "bing_news"
+    },
+    {
+     "title": "장나라 딸로 눈도장 찍더니 물오른 연기력…'굿파트너2' 유나, 한층 성숙해진 근황 눈길",
+     "source": "tenasia.co.kr",
+     "published_at": "2026-12-30T11:22:00+09:00",
+     "url": "https://www.tenasia.co.kr/article/2026123003894",
+     "provider": "bing_news"
+    },
+    {
+     "title": "최고 20.1% 돌파 '굿파트너2', 장나라X김혜윤 연대→박해진 신경전…관계성 총정리",
+     "source": "SBS연예뉴스",
+     "published_at": "2026-12-30T10:32:00+09:00",
+     "url": "https://ent.sbs.co.kr/news/article.do?article_id=E10010327091",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-31T09:40:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "한경",
-   "prev_rank": 6,
-   "rank_change": "▼3",
+   "prev_rank": 9,
+   "rank_change": "▼1",
    "traffic": "2000+",
-   "heat_score": 69,
-   "news_count": 93,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"개미들 88조 쓸어담을 때…외국인 232조 '역대급 매도' [분석+]\" — 한국경제 등 93건이 함께 보도됐어요.",
+   "heat_score": 66,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"심상치 않은 달러 질주…엔비디아 겨냥한 삼각 동맹[박신영의 개장전 요것만]\" — 한국경제 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "한경국립대학교",
     "한경대",
@@ -811,19 +880,15 @@
    ],
    "related_topics": [
     {
-     "label": "한경협",
+     "label": "경제가",
      "from": "news"
     },
     {
-     "label": "AI",
+     "label": "다른",
      "from": "news"
     },
     {
-     "label": "류진",
-     "from": "news"
-    },
-    {
-     "label": "회장",
+     "label": "인사",
      "from": "news"
     },
     {
@@ -841,137 +906,47 @@
     {
      "label": "한경닷컴",
      "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "개미들 88조 쓸어담을 때…외국인 232조 '역대급 매도' [분석+]",
-     "source": "한국경제",
-     "published_at": "2026-12-31T11:21:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UUU12Snp1MUl5Y3lNQk1mT0hDd0ZEUVpjT1pqSXIxcEkzdXRZNGNZZFE2ZzkyYUNsR1dTVmZIUkozZzgxVjctVmRnalBnQWwxVVN3TG9GYmhyQQ?oc=5",
-     "provider": "google_news"
     },
     {
-     "title": "간첩에 위장기업·밀수까지…대만 반도체 기술 노리는 中",
-     "source": "한국경제",
-     "published_at": "2026-12-31T10:57:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XVFZZRGFodVBaTVF2elZqRmVhM1pFc3Z2TlAtajNCQk9aRlEyS0JJXzZrYzE1TlRGX09QYTdBMGVzYmhNcFVoZlRNVWpfY2J5cy1IZ2lsRzVPdw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "1월 자금이 가를 상반기… 'AI'는 이제 선별의 시간",
-     "source": "한국경제",
-     "published_at": "2026-12-31T10:39:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBETE82Y242RGFoU25wcTRMNEJkbE8zSGhKcXhjaDV1ampES296UXR3Ql9BWGYxYmxHZ3JyUE9VdXpOLVlmVG93NS1pTGZFNjlyc1lnU2w1S0JPQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "대학 편입시험에도 AI 썼나…경희대 '편입냥이' 자체 조사",
-     "source": "한국경제",
-     "published_at": "2026-12-31T10:34:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzbDJNZnJiWE5BRF80Tm5CVG0tZHFlb1pXa1pUZGljVGIwTlc4TnVfdFozMGFfc3EzUkIxRC1ZR0FoUENCU1ZuSlJTM2RGQVBld19jX2thTW13dw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[단독] RGA재보험 한국 대표에 이은화",
-     "source": "한국경제",
-     "published_at": "2026-12-31T10:33:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rOE9KMjdiazFzYmEwS3hFRFVlV1k5UUhfM01YVEpaODJWWlFHUHBWa185bFRabUFpdHBGRGJxYXhxTk9TZFZ3aExHM1ZhWDQ2VWtJVGJLcUVqUQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2026-12-31T09:40:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "새해 인사",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "200+",
-   "heat_score": 56,
-   "news_count": 95,
-   "news_new_1h": 6,
-   "news_provider": "Google News",
-   "summary": "\"모레노 감독이 한국 축구 팬들에게 전한 새해 인사... \"한 가족처럼 모두가…\" — 스타뉴스 등 95건이 함께 보도됐어요.",
-   "related_naver": [
-    "새해 인사말",
-    "2027년 새해 인사말",
-    "새해 인사말 문구",
-    "2027년 새해 인사 카드",
-    "2027 새해 인사말",
-    "새해 인사 문구",
-    "연말 새해 인사말",
-    "정미년 새해 인사말"
-   ],
-   "related_topics": [
-    {
-     "label": "2027년",
-     "from": "news"
-    },
-    {
-     "label": "카카오뱅크",
-     "from": "news"
-    },
-    {
-     "label": "세뱃돈",
-     "from": "news"
-    },
-    {
-     "label": "정동하",
-     "from": "news"
-    },
-    {
-     "label": "새해 인사 이미지",
-     "from": "suggest"
-    },
-    {
-     "label": "새해 인사말",
-     "from": "suggest"
-    },
-    {
-     "label": "새해 인사 카드",
-     "from": "suggest"
-    },
-    {
-     "label": "새해 인사말 모음",
+     "label": "한경대 학생 총회",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "모레노 감독이 한국 축구 팬들에게 전한 새해 인사... \"한 가족처럼 모두가 하나로 뭉쳐 나아가길\"",
-     "source": "스타뉴스",
-     "published_at": "2026-12-31T11:41:57+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PN0UyU1d0SHZ1aE50R0lqRjJXRzh2UlNhWlhMMXEzY19ZZzJHZ3R4YTk2Q0tWOWliNGotNWgtVjZ1bzVwV3ZWemJ6UHRxclVtcml0c29ZWkpWLWVzMzRFd29fNGJlcTEwUjlnQjBZdU1xZzFGUGc?oc=5",
-     "provider": "google_news"
+     "title": "심상치 않은 달러 질주…엔비디아 겨냥한 삼각 동맹[박신영의 개장전 요것만]",
+     "source": "한국경제",
+     "published_at": "2026-12-31T01:37:00+09:00",
+     "url": "https://www.hankyung.com/article/202612312332i",
+     "provider": "bing_news"
     },
     {
-     "title": "카카오뱅크, 세뱃돈도 모바일로…코카-콜라와 함께하는 디지털 새해 인사",
-     "source": "이코노미사이언스",
-     "published_at": "2026-12-31T11:36:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuZGlyVS0xWGtkN0dERUlJbGtPQXhaTUhUbEVzNEc1aldGbGxmTEtIcGE0eDdrbER5UENiUlluRUpHNVpMYTJuaVEzS2Yxdm5DY211MWtRN2VKVGNXN0hEN0F2T29DVmk1TWJPQnBiYw?oc=5",
-     "provider": "google_news"
+     "title": "역사 왜곡 논란 '21세기 대군부인', MBC서 '올해의 드라마상'",
+     "source": "한국경제",
+     "published_at": "2026-12-31T01:11:00+09:00",
+     "url": "https://www.hankyung.com/article/202612312329H",
+     "provider": "bing_news"
     },
     {
-     "title": "박지선, 2호 ‘의정활동보고서’ 발행… 주민에 새해 인사",
-     "source": "송파타임즈",
-     "published_at": "2026-12-31T11:30:09+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Bd2xyUWRodW1wdVd1XzU0dFhIS3lQN3FZTlVWMjVMaDBGb1doX0FxWDhCMjcybkloZXhWelNHd2E3YnR2d0ZIRVE0c3RaT2x2TEEtdlZhWUVzV3ZGeEk1aEtLT25EVzV3b1pOTFZ1OA?oc=5",
-     "provider": "google_news"
+     "title": "\"집값 경착륙해도 개입 않겠다\" | 집코노미 타임즈",
+     "source": "한국경제",
+     "published_at": "2026-12-30T22:45:00+09:00",
+     "url": "https://www.hankyung.com/article/202612313331i",
+     "provider": "bing_news"
     },
     {
-     "title": "정동하·알리·권인서, 뮤직원컴퍼니 새해 인사 영상 공개",
-     "source": "한스경제",
-     "published_at": "2026-12-31T11:29:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnUWNrZzVXRFF6M2VRQlJSNTVPUGVnRlJac0tCdFZDbEthdHJpay1leFBtOVBaSDNyNFVMOC1nNEg4dUpyV09Ea0ZvZWdpY3NOVkFjc1BaMWdBclJPVWZaUUVSY0VKT0ZYZXYw?oc=5",
-     "provider": "google_news"
+     "title": "한국소비자원 신임 원장에 윤영미 소비자와함께 상임대표",
+     "source": "한국경제",
+     "published_at": "2026-12-30T22:42:00+09:00",
+     "url": "https://www.hankyung.com/article/202612313317i",
+     "provider": "bing_news"
     },
     {
-     "title": "정동하·알리·권인서 새해 인사…“건강과 평안 기원”",
-     "source": "재경일보",
-     "published_at": "2026-12-31T11:10:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1vaEtCcWx0UGxwRjF3TGZYUWNUdm54OG02czRvR1ZNN280NkN5VkUtaHFZOXpad05IWUUzbVZVZlE4c215ZVFnUlQzOA?oc=5",
-     "provider": "google_news"
+     "title": "지지층에 SOS 보낸 李…친명계가 읽은 또 다른 메시지 [여의도는 지금]",
+     "source": "한국경제",
+     "published_at": "2026-12-30T22:30:00+09:00",
+     "url": "https://www.hankyung.com/article/202612312881i",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2026-12-31T09:40:00+09:00"
@@ -1066,39 +1041,22 @@
   {
    "rank": 6,
    "keyword": "고독사",
-   "heat_score": 65,
+   "heat_score": 60,
    "peak_heat": 81,
-   "appearances": 18,
+   "appearances": 17,
    "best_rank": 2,
-   "total_heat": 1074.0,
+   "total_heat": 993.0,
    "news_count": 90,
    "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-31T00:25:22+09:00",
+   "first_seen": "2026-12-31T00:40:23+09:00",
    "last_seen": "2026-12-31T04:40:30+09:00",
    "in_realtime": false
   },
   {
    "rank": 7,
-   "keyword": "한양증권",
-   "heat_score": 61,
-   "peak_heat": 78,
-   "appearances": 18,
-   "best_rank": 1,
-   "total_heat": 1020.0,
-   "news_count": 35,
-   "traffic": "100+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2026-12-31T00:25:22+09:00",
-   "last_seen": "2026-12-31T04:40:30+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 8,
    "keyword": "의료",
    "heat_score": 59,
    "peak_heat": 79,
@@ -1115,24 +1073,24 @@
    "in_realtime": false
   },
   {
-   "rank": 9,
-   "keyword": "lck",
-   "heat_score": 52,
-   "peak_heat": 71,
+   "rank": 8,
+   "keyword": "한양증권",
+   "heat_score": 57,
+   "peak_heat": 78,
    "appearances": 17,
-   "best_rank": 3,
-   "total_heat": 866.0,
-   "news_count": 36,
+   "best_rank": 1,
+   "total_heat": 942.0,
+   "news_count": 35,
    "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2026-12-31T00:25:22+09:00",
+   "first_seen": "2026-12-31T00:40:23+09:00",
    "last_seen": "2026-12-31T04:40:30+09:00",
    "in_realtime": false
   },
   {
-   "rank": 10,
+   "rank": 9,
    "keyword": "공소청",
    "heat_score": 52,
    "peak_heat": 82,
@@ -1146,6 +1104,23 @@
    "related_topics": [],
    "first_seen": "2026-12-31T00:55:45+09:00",
    "last_seen": "2026-12-31T05:25:24+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 10,
+   "keyword": "lck",
+   "heat_score": 48,
+   "peak_heat": 71,
+   "appearances": 16,
+   "best_rank": 3,
+   "total_heat": 795.0,
+   "news_count": 36,
+   "traffic": "100+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2026-12-31T00:40:23+09:00",
+   "last_seen": "2026-12-31T04:40:30+09:00",
    "in_realtime": false
   }
  ],
