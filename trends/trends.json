@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-01",
- "updated_at": "2027-01-01T15:40:19+09:00",
- "updated_at_unix": 1798785619,
+ "updated_at": "2027-01-01T15:55:18+09:00",
+ "updated_at_unix": 1798786518,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 528,
+   "total": 512,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,16 +33,110 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2027-01-01T15:40:19+09:00"
+  "fetched_at": "2027-01-01T15:55:18+09:00"
  },
  "realtime": [
   {
    "rank": 1,
+   "keyword": "다시보기",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 77,
+   "news_count": 63,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"2026 제6회 대한민국 드론·UAM 박람회 드론 라이트쇼\" — 인천광역시 등 63건이 함께 보도됐어요.",
+   "related_naver": [
+    "티비다시보기",
+    "듄 다시보기",
+    "kbs 다시보기",
+    "가요대전 다시보기",
+    "듄 1 다시보기",
+    "1박2일 다시보기",
+    "sbs 연예대상 다시보기",
+    "듄 파트1 다시보기"
+   ],
+   "related_topics": [
+    {
+     "label": "12월",
+     "from": "news"
+    },
+    {
+     "label": "안동MBC",
+     "from": "news"
+    },
+    {
+     "label": "사이언스",
+     "from": "news"
+    },
+    {
+     "label": "투데이",
+     "from": "news"
+    },
+    {
+     "label": "다시보기 채널 디시",
+     "from": "suggest"
+    },
+    {
+     "label": "다시보기 애니",
+     "from": "suggest"
+    },
+    {
+     "label": "다시보기 영어로",
+     "from": "suggest"
+    },
+    {
+     "label": "다시보기 웹툰",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "2026 제6회 대한민국 드론·UAM 박람회 드론 라이트쇼",
+     "source": "인천광역시",
+     "published_at": "2027-01-01T12:37:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kTDNGV1hBajhFdjBkbFhrU3lsLWZlMlh6cjVGUW9tYm14Vlh0YVBPeDUtNzVjVmN0dUFVVUFkUjBPNkVGSzB0Z2t2NHlBQnZjQjNzOEZsbU9Rbnc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "좋은아침 7402회 다시보기 : 인생을 바꾸는 좋은 피부 만들기 프로젝트",
+     "source": "programs.sbs.co.kr",
+     "published_at": "2027-01-01T10:18:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFcFpLX2FLNEppN0JacjJEQlY3WmZvS0VYY0NZc3hUcWszYVo4TUVIYm15d2Q0S3dSQzNFRllMZFBMX2xqUnI4UDNfb2R3a29YeDBUOTZrZ3pBSzhqNnNmOGlhVDVCRl93UkJDVWEyTEF4QS1qSnZN?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[2027.1.1] 김진의 돌직구쇼 다시보기",
+     "source": "채널A",
+     "published_at": "2027-01-01T10:16:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qWm9jVFpUWHgzQklTWlJKcGxkMTRyNkluUEFnYmpzUTFWS0IweUgyemVJUUMzY2dkYVpxMVVoOUtIS09nQXlqMHdDdnJnclg3STViLTFWRU5Cc3BlelBR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "2026 KBS 연기대상 남궁민 장혁 공동 대상 수상자 명단 축하무대 다시보기 : 네이버 블로그",
+     "source": "Howl.Link",
+     "published_at": "2027-01-01T09:46:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1jc0NlbmhNVGRhRDMwbGVDbXRLSGdiQ0REYkFMbnU1bVlJU0hmSGJVTGFGZWNhbUt0bGNB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "모닝와이드 다시보기 2027-01-01 (금)",
+     "source": "KBC광주방송",
+     "published_at": "2027-01-01T09:40:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10YV9ZUlRSeEdJcVRUUjZQdDVsTmhvTEkzU01qN0pLaTdiWW51aXNuUzdWUGFPTmpieWg3TUEyVW1SQVAtbExzSDB4OE4wMlVXT1FSN2RmUmVCN0dxN19IMmN3?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-01T14:50:00+09:00"
+  },
+  {
+   "rank": 2,
    "keyword": "김연경",
    "prev_rank": 1,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "10000+",
-   "heat_score": 99,
+   "heat_score": 96,
    "news_count": 91,
    "news_new_1h": 1,
    "news_provider": "Google News",
@@ -79,11 +173,11 @@
      "from": "suggest"
     },
     {
-     "label": "김연경 시즌 2",
+     "label": "김연경 키",
      "from": "suggest"
     },
     {
-     "label": "김연경 키",
+     "label": "김연경 시즌 2",
      "from": "suggest"
     },
     {
@@ -131,16 +225,16 @@
    "pub_at": "2027-01-01T14:20:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "옌스 카스트로프",
    "prev_rank": 2,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 74,
-   "news_count": 13,
-   "news_new_1h": 2,
+   "heat_score": 72,
+   "news_count": 16,
+   "news_new_1h": 4,
    "news_provider": "Google News",
-   "summary": "\"[오피셜]깜짝 '공식발표' 떴다! 국가대표 미드필더 옌스 카스트로프 104㎞…\" — 스포츠조선 등 13건이 함께 보도됐어요.",
+   "summary": "\"[오피셜] 韓 축구 희소식...홍명보가 외면했던 옌스, 묀헨글라트바흐 2026…\" — 인터풋볼 등 16건이 함께 보도됐어요.",
    "related_naver": [
     "옌스 카스트로프 최고속도",
     "옌스카스트로프 국가",
@@ -156,11 +250,11 @@
      "from": "news"
     },
     {
-     "label": "수상",
+     "label": "묀헨글라트바흐",
      "from": "news"
     },
     {
-     "label": "묀헨글라트바흐",
+     "label": "수상",
      "from": "news"
     },
     {
@@ -182,10 +276,24 @@
    ],
    "articles": [
     {
+     "title": "[오피셜] 韓 축구 희소식...홍명보가 외면했던 옌스, 묀헨글라트바흐 2026년 올해의 골 주인공! \"시속 104km 환상골\"",
+     "source": "인터풋볼",
+     "published_at": "2027-01-01T15:35:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kYXpTZ2ljLW5zb2lyLUZwOHpMUl91VER5WVZtQUstSktNLUlpX3ZiMjB5aU8tTTRHTzdka0hMeVpFRHVkd1NwMVVFNi0yMENYUlFNc1N2QlQzMWpNOTVHRXFvOEhFQmRuQXBmQm80b3AwNkxs?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "[오피셜]깜짝 '공식발표' 떴다! 국가대표 미드필더 옌스 카스트로프 104㎞ 초강력 슈팅…묀헨글라트바흐 2026년 '올해의 골' 영광",
      "source": "스포츠조선",
      "published_at": "2027-01-01T15:25:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBOMFZTNVlfUGFIdU1EUVdWSmxpSkdOajRucDZ6VUdSZGhWRzhuaE5YaklqeUtsb0hxUjkyUHNfQW9ULVlwVDBremNQVWMxZU1ycVJvcXFrOV9MWnpUREtWSFFtLVkzT2pna056eTI5U0NCaWRMSWNzUnhkYlZWdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "옌스 카스트로프, 묀헨글라트바흐 올해의 골 수상",
+     "source": "재경일보",
+     "published_at": "2027-01-01T15:18:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1odmRVVmhIMFBGUzdDek1yX28tSXR6cDlVZ3BMZUtPckZYaVZmNTFsQXJyb0hSSHRrZ2lMT2JPQnplNHBJbm9xaEFJZw?oc=5",
      "provider": "google_news"
     },
     {
@@ -201,31 +309,17 @@
      "published_at": "2027-01-01T14:27:41+09:00",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00MXBYd3FYV2d5UkFMMkhHQnlOeXVYUlV4VDd1N3JWeTlwTjNOTjVReEFaZkpfbnI0WGUteUQxMC1xSVhERFZqcUotYzZYRjRNbXQwTUNZeXh2T2lMTjF6OGFuVmtvMlIwdHc?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "카스트로프 '시속 104㎞' 대포알슛…구단 '올해의 골' 선정",
-     "source": "뉴시스",
-     "published_at": "2027-01-01T13:28:59+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rczNIOEN4NGwxSk5hb0ZPTXBvNnlIWXExNXBTS1pZR2pQeGlHZFBTUlVFVnNTVjlSN2Rpc1BNZWduMTV4WGRxSE9uZzhaSVhhc1hWUjAtVUV2enNkSEJZV9IBeEFVX3lxTE1Ic0k4MGhWNndjc05KdFp2dTgxei1tdVdLWmF1bG1UTDVqTVUxSzdZN3VORkZXdjVINnB1dnRiZjMwV2NaTkZ3VmZkcUtrZWsyNDBrU2RGN1dXYmZZNVBmNHJZc0hhbTV2WFV2WTlvdG00bzY0SkpoVg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "옌스 카스트로프, 시속 104㎞ 중거리포로 묀헨글라트바흐 올해의 골",
-     "source": "톱스타뉴스",
-     "published_at": "2027-01-01T13:06:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1SLUpDZjFhenpOQktNZkxneWFjQUJOOUJRUUU4MEpLTEx2YmNyRXlGZk9TUjNoaWd5SVplaGkwOVEtVXE5aDFBMkNvNEZ4WTVxUk91RzI5TEJzbElCUlBTcEs4MWctcWk0d3pDTFExWEhLQQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-01T14:10:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "리영직",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 54,
+   "heat_score": 51,
    "news_count": 2,
    "news_new_1h": 2,
    "news_provider": "Google News",
@@ -284,12 +378,12 @@
    "pub_at": "2027-01-01T14:10:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "김중연",
-   "prev_rank": 3,
+   "prev_rank": 4,
    "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 61,
+   "heat_score": 58,
    "news_count": 6,
    "news_new_1h": 2,
    "news_provider": "Google News",
@@ -378,16 +472,16 @@
    "pub_at": "2027-01-01T14:00:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "군인",
-   "prev_rank": 4,
+   "prev_rank": 5,
    "rank_change": "▼1",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "heat_score": 78,
-   "news_count": 94,
+   "news_count": 93,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"윈터, 생일 기념 2억 기부…군인·환우 치료비 지원\" — 디스패치 등 94건이 함께 보도됐어요.",
+   "summary": "\"윈터, 생일 기념 2억 기부…군인·환우 치료비 지원\" — 디스패치 등 93건이 함께 보도됐어요.",
    "related_naver": [
     "군인공제회",
     "2027 군인 월급",
@@ -400,11 +494,11 @@
    ],
    "related_topics": [
     {
-     "label": "이승엽",
+     "label": "밥값",
      "from": "news"
     },
     {
-     "label": "밥값",
+     "label": "이승엽",
      "from": "news"
     },
     {
@@ -424,11 +518,11 @@
      "from": "suggest"
     },
     {
-     "label": "군인 계급",
+     "label": "군인연금",
      "from": "suggest"
     },
     {
-     "label": "군인 영어로",
+     "label": "군인공제회 적금",
      "from": "suggest"
     }
    ],
@@ -438,13 +532,6 @@
      "source": "디스패치",
      "published_at": "2027-01-01T13:57:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8wMXJVME5welRlNm96akFDUGRGUnZwaWdTT1dZVlR5TjB0NjVVT3VJN2pNU1hIZHFDajRkQlJnN1FRTlVTMnBLOUR3?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "北 지뢰에 우리 군인 다쳤지만…그럼에도 'DMZ 평화'를 꺼내 든 이유는",
-     "source": "프레시안",
-     "published_at": "2027-01-01T13:28:34+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Oa1h2RXN0SWJhclFibzE4Ymt0ejhUeW0zQ3JyX2E3WEtVN2hiVXRzN19tZW9IRnd2dXZsdi1XM1dDOTlQcjBfZzNab2ZNWnBPVjVjb3l1a1FhbGd1VDlDX2otT1I1ZkxELV93aUxNWU9NN2hKLW1hdHpR?oc=5",
      "provider": "google_news"
     },
     {
@@ -467,17 +554,24 @@
      "published_at": "2027-01-01T13:26:41+09:00",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONm5HLTRjUmlkUW5lZGt4QktISDFWT1gzT2xEd0haV0N5U25qVzZ0QmZPQm00ZVp3UHNvTVUwR3FKNGVKd0RIOUVxZ1lLSnNHdlFmcjFjZW9BdnV0NzlDR2d3RVNyek9pdndZTFlSQk9NbjZvMGxaQllDRjlERE1CVzhBellKVGx5YWFGREs2Ti0?oc=5",
      "provider": "google_news"
+    },
+    {
+     "title": "'군인 가족' 에스파 윈터, 생일 맞아 2억 기부…순직·부상 군인 위해 나섰다",
+     "source": "SPOTV NEWS",
+     "published_at": "2027-01-01T13:19:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PQXJXbjI5Y09rQmQ3eXppbXpKeG1JXzcwN0NEZnlfVWdPN09LMDFXVzlnZVpiNTFSX1ZPV0xpSWZMOTVtZHN4bjM4ZWp2eVQ5TUYycE5kVlVyemtRdThJUkh4MHlHNVVlbHFpLWF6TWY?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-01T13:40:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "총학생회",
-   "prev_rank": 5,
+   "prev_rank": 6,
    "rank_change": "▼1",
    "traffic": "2000+",
-   "heat_score": 78,
+   "heat_score": 75,
    "news_count": 100,
    "news_new_1h": 1,
    "news_provider": "Google News",
@@ -566,16 +660,16 @@
    "pub_at": "2027-01-01T13:30:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "만성",
-   "prev_rank": 6,
+   "prev_rank": 7,
    "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 67,
-   "news_count": 75,
+   "heat_score": 63,
+   "news_count": 58,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"검체검사 수익 줄어드는 동네 내과…‘10분 진료’로 손실 메울 수 있을까\" — MEDI:GATE NEWS 등 75건이 함께 보도됐어요.",
+   "summary": "\"검체검사 수익 줄어드는 동네 내과…‘10분 진료’로 손실 메울 수 있을까\" — MEDI:GATE NEWS 등 58건이 함께 보도됐어요.",
    "related_naver": [
     "만성염증",
     "만성위염",
@@ -596,11 +690,11 @@
      "from": "news"
     },
     {
-     "label": "사망",
+     "label": "97조",
      "from": "news"
     },
     {
-     "label": "97조",
+     "label": "건보",
      "from": "news"
     },
     {
@@ -660,16 +754,110 @@
    "pub_at": "2027-01-01T13:20:00+09:00"
   },
   {
-   "rank": 8,
-   "keyword": "김영훈",
-   "prev_rank": 7,
-   "rank_change": "▼1",
-   "traffic": "500+",
-   "heat_score": 62,
-   "news_count": 52,
-   "news_new_1h": 2,
+   "rank": 9,
+   "keyword": "백진희",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "5000+",
+   "heat_score": 65,
+   "news_count": 30,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"김영훈 노동 “정년 연장 미룰 수 없는 과제…미래 세대 상생방안 마련“\" — 동아일보 등 52건이 함께 보도됐어요.",
+   "summary": "\"백진희 드라마 '판사 이한영' 조연상 수상…1월 23일 결혼\" — 재경일보 등 30건이 함께 보도됐어요.",
+   "related_naver": [
+    "백진희 윤현민",
+    "백진희 헨리",
+    "백진희 짤",
+    "백진희 나무위키",
+    "백진희 박서준",
+    "백진희 신랑",
+    "윤현민 백진희",
+    "헨리 백진희"
+   ],
+   "related_topics": [
+    {
+     "label": "결혼",
+     "from": "news"
+    },
+    {
+     "label": "연기대상",
+     "from": "news"
+    },
+    {
+     "label": "조연상",
+     "from": "news"
+    },
+    {
+     "label": "MBC",
+     "from": "news"
+    },
+    {
+     "label": "백진희 헨리",
+     "from": "suggest"
+    },
+    {
+     "label": "백진희 결혼",
+     "from": "suggest"
+    },
+    {
+     "label": "백진희 윤현민",
+     "from": "suggest"
+    },
+    {
+     "label": "백진희 남편",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "백진희 드라마 '판사 이한영' 조연상 수상…1월 23일 결혼",
+     "source": "재경일보",
+     "published_at": "2027-01-01T15:51:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqMTlFUm1ZcDJrbUtacm9CRExDeEViUzZYSmR2LW5ORy05SV9fTXlFMVhLQ3FoRXVMMEZPeVd5ZGNXLTI2LTY2NV9FTQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "백진희 조연상 수상…“연기하는 초심 잃지 않겠다”",
+     "source": "재경일보",
+     "published_at": "2026-12-31T22:20:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KVENITUxJUnlDSXBiYXZBWEhLbnM1Ym1wN1B5eWhhT0FZeHpGbnJ6TXVpaEpybWZTVU5zSFJQZk43bFZocXJ6VlhMQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'1월 결혼' 백진희, 사랑하면 예뻐진다더니 결혼 앞두고 미모 물 올랐네",
+     "source": "조이뉴스24",
+     "published_at": "2026-12-31T22:11:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8wYmk4aVNvWXNpSXRsc0RNV2VtZml1eHFPNWwtTUZrVjlZUmJ4d29PUVVzQ3pMbkw0OVBWWW94enNJRjhKRC1TMlRlZ18xOVU?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "백진희, 결혼 앞두고 MBC 연기대상 여자 조연상 수상",
+     "source": "스페셜타임스",
+     "published_at": "2026-12-31T20:35:57+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQQ0NVd2hBTGlGM0lkNzY0MVZ2ZUk4WW5lazY0MGtZcWpFdVhNT0Z1QlF0Wk9JcUFzZUs5TmVSXzF3QmZEMFg0WVM2bWJkaUpGajRrNFpvVm5pMU9OQ2VGYUJLWXEtSFQtYm9lejJkazByMWs?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'헨리♥' 백진희, 결혼 앞두고 겹경사 터졌다…한껏 성숙해진 비주얼",
+     "source": "텐아시아",
+     "published_at": "2026-12-31T20:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhVmI3LTgyRTZyWVZKZmdNWjJXWTM3aWlsdFl2OEJobnNRdGZjQzRZb2hYTm5lbFBfMEdjbURZLW5henRwVy1ydENHNFd4cFBrVm9EbFN1RHV5Wkk?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-01T13:20:00+09:00"
+  },
+  {
+   "rank": 10,
+   "keyword": "김영훈",
+   "prev_rank": 8,
+   "rank_change": "▼2",
+   "traffic": "500+",
+   "heat_score": 56,
+   "news_count": 53,
+   "news_new_1h": 3,
+   "news_provider": "Google News",
+   "summary": "\"김영훈 장관 “변화의 중심은 사람, 그리고 노동”\" — 재경일보 등 53건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -707,6 +895,13 @@
    ],
    "articles": [
     {
+     "title": "김영훈 장관 “변화의 중심은 사람, 그리고 노동”",
+     "source": "재경일보",
+     "published_at": "2027-01-01T15:33:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JNWZKSXdXZzlZWWluYVYydjd5OVdvU2p3X0haaktBM3p5aEs5MWhGbWFEa1lwSXBHQ0NEVEJJLUlNNk8yTWl6cWJvOA?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "김영훈 노동 “정년 연장 미룰 수 없는 과제…미래 세대 상생방안 마련“",
      "source": "동아일보",
      "published_at": "2027-01-01T15:02:00+09:00",
@@ -733,201 +928,6 @@
      "published_at": "2027-01-01T11:12:47+09:00",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9leVNGU0NUSl9OcUlqZ1g4WHdpcjduVXM5aTBSc29NbU5lVXctVVdycFhScFdhUDZwU1U5S3NhLWNiNVFaLWVVY2tHdjgza2RrVWhPdklzTFFiRERLb2RaeV92Mi1ZMzU3OHhJ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "김영훈 “정년연장, 더 이상 미룰 수 없는 과제”",
-     "source": "한겨레",
-     "published_at": "2027-01-01T10:18:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lMTJhaGx0d2tYUXhiZWltNmFlc2lWaXBrUGg5SlR5d2VVcW11NWpCNnhUWTZGVWlMQTM4dUdtRFo2ZGZXdmQzYjhoNkstSlFIUUNNQUYwNjNxN2kyNUR1MXJxaEc?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-01T13:10:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "해변",
-   "prev_rank": 8,
-   "rank_change": "▼1",
-   "traffic": "1000+",
-   "heat_score": 65,
-   "news_count": 86,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"2027년 첫날 밝힌 세계…도심·해변마다 새해맞이 행사\" — 재경일보 등 86건이 함께 보도됐어요.",
-   "related_naver": [
-    "해운대 해변열차",
-    "부산 해변열차",
-    "안목해변",
-    "경포해변",
-    "강문해변",
-    "해변열차",
-    "안목해변 카페",
-    "모모치해변"
-   ],
-   "related_topics": [
-    {
-     "label": "새해",
-     "from": "news"
-    },
-    {
-     "label": "제주",
-     "from": "news"
-    },
-    {
-     "label": "해맞이",
-     "from": "news"
-    },
-    {
-     "label": "일출",
-     "from": "news"
-    },
-    {
-     "label": "해변의 카프카",
-     "from": "suggest"
-    },
-    {
-     "label": "해변 영어로",
-     "from": "suggest"
-    },
-    {
-     "label": "해변의 여인",
-     "from": "suggest"
-    },
-    {
-     "label": "해변의 에트랑제",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "2027년 첫날 밝힌 세계…도심·해변마다 새해맞이 행사",
-     "source": "재경일보",
-     "published_at": "2027-01-01T15:14:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50M1FCSmpEdmduV08ta0hPbWYyOW9JRlFzaEEyekhZQ0h0MzJQODViZEJRVHZRalFEQ0pWZHJCQS1FbW1CekwtLTRKSQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "제주 해변까지 번진 벙커C유…강풍에 방제작업 차질",
-     "source": "재경일보",
-     "published_at": "2027-01-01T15:06:30+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pdW9lVTVCRDIwVjlDTnNRUTNDTnZXeF92dXA5S014VnhKSFROd2dJMW9ZVy0wb2x6RXBmWk9TRE1UYUpTT2M1ODdYNA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "삼척해변 새해 첫 일출",
-     "source": "시사일보",
-     "published_at": "2027-01-01T14:12:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1rSTBvNWc4cFdMOExXR0Z5aWNaYVEtVXRnN2FvWHdHMkRSQzh3ZXp6LU1Qajk0a2hvay1STkc3ZFlwWTBldXRacVdQSW8?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "강추위 속...해맞이객 가득한 강릉 경포해변",
-     "source": "이슈밸리",
-     "published_at": "2027-01-01T13:29:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHS28tazVHd2hUbWRueDktSnRBSi1OanVsaG5GMjl2cXBrVjItWFhEdkYtNGNFUC1ldmVCc19YUDFISllBcnA2SEZHT2VIOHVkaUYyS2MzalFLa2EzMldRSmd4TUFvemNwalNNLV9R?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "동해시, 새해 첫날 현장 근로자 격려…망상해변엔 해맞이 발길",
-     "source": "http://www.reporternside.com/",
-     "published_at": "2027-01-01T13:19:12+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ScE5QaU93RjNoQjZ6d0I4dXBPY1FndmUxRlZJdE5pZjdUNlZGS2Y1TmxnQ29XZDhrUzNnWmo0NC14MHFjZk5La2VOYUpUa1NCdDJmRHF3SjJXVDJPTEpXaFR2UTl4cmNVMFVSb0sxNEZVZw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-01T13:10:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "대한민국 해병대",
-   "prev_rank": 9,
-   "rank_change": "▼1",
-   "traffic": "200+",
-   "heat_score": 41,
-   "news_count": 9,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"해병사령관, 새해 첫날 최전방 2사단 방문…\"유사시 단호 대응\"\" — 한국일보 등 9건이 함께 보도됐어요.",
-   "related_naver": [
-    "대한민국 해병대 마크",
-    "대한민국 해병대 한자",
-    "대한민국 해병대 2사단",
-    "대한민국 해병대 군복",
-    "대한민국 해병대 패치",
-    "대한민국 해병대 나무위키",
-    "대한민국 해병대 병력",
-    "대한민국 해병대 로고"
-   ],
-   "related_topics": [
-    {
-     "label": "준4군",
-     "from": "news"
-    },
-    {
-     "label": "새해",
-     "from": "news"
-    },
-    {
-     "label": "함정",
-     "from": "news"
-    },
-    {
-     "label": "K2",
-     "from": "news"
-    },
-    {
-     "label": "대한민국 해병대 기수",
-     "from": "suggest"
-    },
-    {
-     "label": "대한민국 해병대 병력 수",
-     "from": "suggest"
-    },
-    {
-     "label": "대한민국 해병대 홈페이지",
-     "from": "suggest"
-    },
-    {
-     "label": "대한민국 해병대 1사단",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "해병사령관, 새해 첫날 최전방 2사단 방문…\"유사시 단호 대응\"",
-     "source": "한국일보",
-     "published_at": "2027-01-01T13:56:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51eURRdU5VMURsSmFMNWUxXzNXUkJkemdwM3BMV2IzNzFhQ2hGSXBLd2VZYVl1WlVfNUMyak1RU2RFdWpTRzBtYkxhX3R2d3JjeExhWUhuUW9TOElGS1YtUlhjaThZU1hNd0tsTGlB0gFzQVVfeXFMTnlCSGhCbmxBYzVXNWZkQzYtbkFsa1VyOGhnY2FOUlV6QkNGbThYZFBDYkJOUUR1Yy1zRXk1VjJhVVNWbDd6cWwxZmFGeTdvdDF1dm4xTXVoMGp2V0JFWnpyTGU1OHplaW0wWU5VZnNjRnowaw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "국방장관, KF-21 타고 새해 대비태세 점검…\"도발 단호히 응징\"",
-     "source": "연합뉴스",
-     "published_at": "2027-01-01T12:00:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjQ05ZYUNKRE1jM1ZYUVI4SWZMUXViV21CbkctMGExTENIbUJCRUVJZUlzTno5a3FhNXVpdHFIZDRDSm1NaGVScVB4U0JpMXZQYWw4ZkVVWTVLNUk?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "해병대, 53년 만에 1사단 작전통제권 확보… ‘준4군 체제’ 첫발",
-     "source": "샌드타임즈",
-     "published_at": "2026-12-31T15:01:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OTWdiZWs3dGJXQ1RWbTlVQXJxQlhmQ0ZiLXVDc0tVeDU3cU9zVWw1Q3A5NWhxQ3NKd3Y5T1ZZTldoUzFLUlg3V1N4YzRsM0RNb1Z0VUxfMEM1a3Bkb1dUWW5NTVloQm40YVpPYQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "北 기습 상륙 땐 시속 80㎞로 급파…韓 해병대, 77년 만에 받은 ‘첫 함정’ [밀리터리+]",
-     "source": "나우뉴스",
-     "published_at": "2026-12-31T14:40:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Ka1M3ekpSNjBtTEh1WFJ6aDV4dUllczRUUkREaDlkSzZzZ0w5VGhEUzc2bi0tWi1NTG1oWS1rQkh2TTdwTGl6RnFObFB3SUQ0MEhJdzNqU0p2Rk1SR0ctSVpxNnFoQVFjQWxPLUVNMHk?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "해병대 장성 인사…신병들과 함께 비 맞은 김수용 장군, 포항 해병대 1사단장에",
-     "source": "경북매일",
-     "published_at": "2026-12-31T11:38:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYRUJ6VzR3UHh6T1lmU0dfZXQ5SkRxWmZ3MmRvQU5HSmo4OXdmUWdvYUFXVV9HZDh5d2R4V084dVkydGlyd3dicHBhaVpLSkVKOTBfanhZbjB5UQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-01T13:10:00+09:00"
@@ -939,90 +939,56 @@
    "keyword": "새해 첫날",
    "heat_score": 100,
    "peak_heat": 97,
-   "appearances": 16,
+   "appearances": 15,
    "best_rank": 2,
-   "total_heat": 1448.0,
+   "total_heat": 1352.0,
    "news_count": 100,
    "traffic": "20000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-01T04:25:19+09:00",
+   "first_seen": "2027-01-01T04:40:18+09:00",
    "last_seen": "2027-01-01T07:55:18+09:00",
    "in_realtime": false
   },
   {
    "rank": 2,
    "keyword": "new year's day",
-   "heat_score": 86,
+   "heat_score": 87,
    "peak_heat": 79,
-   "appearances": 17,
+   "appearances": 16,
    "best_rank": 1,
-   "total_heat": 1249.0,
+   "total_heat": 1172.0,
    "news_count": 44,
    "traffic": "2000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-01T04:25:19+09:00",
+   "first_seen": "2027-01-01T04:40:18+09:00",
    "last_seen": "2027-01-01T08:10:19+09:00",
    "in_realtime": false
   },
   {
    "rank": 3,
    "keyword": "주가",
-   "heat_score": 79,
+   "heat_score": 78,
    "peak_heat": 79,
-   "appearances": 15,
+   "appearances": 14,
    "best_rank": 3,
-   "total_heat": 1140.0,
+   "total_heat": 1061.0,
    "news_count": 100,
    "traffic": "2000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-01T04:25:19+09:00",
+   "first_seen": "2027-01-01T04:40:18+09:00",
    "last_seen": "2027-01-01T07:44:26+09:00",
    "in_realtime": false
   },
   {
    "rank": 4,
-   "keyword": "이상미",
-   "heat_score": 63,
-   "peak_heat": 64,
-   "appearances": 15,
-   "best_rank": 5,
-   "total_heat": 913.0,
-   "news_count": 38,
-   "traffic": "1000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-01T04:25:19+09:00",
-   "last_seen": "2027-01-01T07:44:26+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 5,
-   "keyword": "멜론",
-   "heat_score": 63,
-   "peak_heat": 64,
-   "appearances": 15,
-   "best_rank": 4,
-   "total_heat": 907.0,
-   "news_count": 50,
-   "traffic": "200+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-01T04:25:19+09:00",
-   "last_seen": "2027-01-01T07:44:26+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 6,
    "keyword": "넥슨",
-   "heat_score": 59,
+   "heat_score": 64,
    "peak_heat": 67,
    "appearances": 14,
    "best_rank": 1,
@@ -1037,43 +1003,77 @@
    "in_realtime": false
   },
   {
+   "rank": 5,
+   "keyword": "이상미",
+   "heat_score": 63,
+   "peak_heat": 64,
+   "appearances": 14,
+   "best_rank": 5,
+   "total_heat": 849.0,
+   "news_count": 38,
+   "traffic": "1000+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2027-01-01T04:40:18+09:00",
+   "last_seen": "2027-01-01T07:44:26+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 6,
+   "keyword": "멜론",
+   "heat_score": 62,
+   "peak_heat": 64,
+   "appearances": 14,
+   "best_rank": 4,
+   "total_heat": 843.0,
+   "news_count": 50,
+   "traffic": "200+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2027-01-01T04:40:18+09:00",
+   "last_seen": "2027-01-01T07:44:26+09:00",
+   "in_realtime": false
+  },
+  {
    "rank": 7,
    "keyword": "이찬원",
    "heat_score": 52,
    "peak_heat": 61,
-   "appearances": 13,
+   "appearances": 12,
    "best_rank": 6,
-   "total_heat": 757.0,
+   "total_heat": 697.0,
    "news_count": 65,
    "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-01T04:25:19+09:00",
+   "first_seen": "2027-01-01T04:40:18+09:00",
    "last_seen": "2027-01-01T07:44:26+09:00",
    "in_realtime": false
   },
   {
    "rank": 8,
    "keyword": "디스패치",
-   "heat_score": 51,
+   "heat_score": 50,
    "peak_heat": 63,
-   "appearances": 12,
+   "appearances": 11,
    "best_rank": 7,
-   "total_heat": 733.0,
+   "total_heat": 670.0,
    "news_count": 66,
    "traffic": "1000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-01T04:25:19+09:00",
+   "first_seen": "2027-01-01T04:40:18+09:00",
    "last_seen": "2027-01-01T07:10:19+09:00",
    "in_realtime": false
   },
   {
    "rank": 9,
    "keyword": "용인반도체클러스터",
-   "heat_score": 43,
+   "heat_score": 46,
    "peak_heat": 87,
    "appearances": 8,
    "best_rank": 1,
@@ -1090,7 +1090,7 @@
   {
    "rank": 10,
    "keyword": "김상환",
-   "heat_score": 42,
+   "heat_score": 45,
    "peak_heat": 99,
    "appearances": 7,
    "best_rank": 1,
