@@ -3,9 +3,9 @@
  "app": "isselab-trends-top10",
  "geo": "KR",
  "lang": "ko",
- "date": "2027-01-01",
- "updated_at": "2027-01-01T23:55:19+09:00",
- "updated_at_unix": 1798815319,
+ "date": "2027-01-02",
+ "updated_at": "2027-01-02T00:10:19+09:00",
+ "updated_at_unix": 1798816219,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,31 +22,31 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 9,
-   "total": 458,
+   "ok": 10,
+   "total": 543,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 1,
-   "total": 12,
-   "http": 200
+   "ok": 0,
+   "total": 0,
+   "http": null
   },
   "news_provider_last": "google_news",
-  "news_provider": "Bing News · Google News",
-  "fetched_at": "2027-01-01T23:55:19+09:00"
+  "news_provider": "Google News",
+  "fetched_at": "2027-01-02T00:10:19+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "임세령",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "1000+",
-   "heat_score": 74,
-   "news_count": 10,
-   "news_new_1h": 0,
+   "heat_score": 72,
+   "news_count": 12,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"이정재♥임세령, 벌써 공개 열애 12년차…지인들과 함께 ‘미소’ 가득 [MHN…\" — MHN스포츠 등 10건이 함께 보도됐어요.",
+   "summary": "\"고소영·장동건 부부 신년 모임…이정재·임세령 참석\" — 재경일보 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "임세령 이정재",
     "임세령 이재용",
@@ -93,6 +93,13 @@
    ],
    "articles": [
     {
+     "title": "고소영·장동건 부부 신년 모임…이정재·임세령 참석",
+     "source": "재경일보",
+     "published_at": "2027-01-01T23:52:37+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0zNTR6Q0VmQlRTUzRhY1E3czB2NnE2enpXcHJrYW9NSS1OdXZkUUZld3F6d3I4bDdPOEtERzY0a0NvQmhOX0hLaE1MMA?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "이정재♥임세령, 벌써 공개 열애 12년차…지인들과 함께 ‘미소’ 가득 [MHN:피드]",
      "source": "MHN스포츠",
      "published_at": "2027-01-01T21:24:22+09:00",
@@ -117,14 +124,7 @@
      "title": "이정재♥임세령, 공개 열애 12주년⋯올해도 함께 맞은 새해",
      "source": "이투데이",
      "published_at": "2027-01-01T20:03:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82dHBNLXBUeGRueU02R25wNThoWUx6R2ZOQU90M3lMQzIyN3BWams2YkZsUGdGSExteVc1UU12dm1ncmZkdzhjRnRiQW40MGpfTFdqZFlLZ2QxMG9pZEtwbmtBMUJoZWY0bFAxZzdn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "임세령 공개 열애 12주년…이정재와 새해 함께 맞아",
-     "source": "재경일보",
-     "published_at": "2027-01-01T19:39:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DQ3d5TXZDRTJfVnlPai1yS3lxYlVvbXR0QUh4UjR1Vk1QRDR3SnFfVnBTQ1F2UTJfNEI4bUdVMU5NaXhKU0p3WmdwSQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmUGhpazl3T0VjM1NDOFQ5czJlZC1QVG1qRlQzaUlOaGVWMFJWWTF5UHZYcXlvcUt0UkZwTGU1OUU5Rm9pNUVRQ1Q1TXE2N3JwZVlueQ?oc=5",
      "provider": "google_news"
     }
    ],
@@ -133,12 +133,12 @@
   {
    "rank": 2,
    "keyword": "굿파트너2",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "5000+",
-   "heat_score": 91,
+   "heat_score": 88,
    "news_count": 88,
-   "news_new_1h": 6,
+   "news_new_1h": 5,
    "news_provider": "Google News",
    "summary": "\"윤상정, '멋진 신세계' 이어 '굿파트너2'까지…SBS 흥행작 잇단 합류\" — 케이트렌디뉴스 등 88건이 함께 보도됐어요.",
    "related_naver": [
@@ -161,11 +161,11 @@
      "from": "news"
     },
     {
-     "label": "박해진",
+     "label": "시청률",
      "from": "news"
     },
     {
-     "label": "시청률",
+     "label": "박해진",
      "from": "news"
     },
     {
@@ -227,10 +227,10 @@
   {
    "rank": 3,
    "keyword": "도심",
-   "prev_rank": 1,
-   "rank_change": "▼2",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 75,
+   "heat_score": 74,
    "news_count": 99,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -247,15 +247,11 @@
    ],
    "related_topics": [
     {
-     "label": "새해",
-     "from": "news"
-    },
-    {
      "label": "서울",
      "from": "news"
     },
     {
-     "label": "주택공급",
+     "label": "새해",
      "from": "news"
     },
     {
@@ -263,15 +259,19 @@
      "from": "news"
     },
     {
+     "label": "영천",
+     "from": "news"
+    },
+    {
      "label": "도심공항터미널",
      "from": "suggest"
     },
     {
-     "label": "도심공공주택복합사업",
+     "label": "도심속도마뱀",
      "from": "suggest"
     },
     {
-     "label": "도심공항",
+     "label": "도심산장",
      "from": "suggest"
     },
     {
@@ -321,14 +321,14 @@
   {
    "rank": 4,
    "keyword": "현금",
-   "prev_rank": 2,
-   "rank_change": "▼2",
-   "traffic": "20000+",
-   "heat_score": 78,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"'스타일난다' 6000억에 팔더니…김소희, 성수동 빌딩 470억 전액 현금 매입\" — 머니투데이 on MSN 등 12건이 함께 보도됐어요.",
+   "prev_rank": 4,
+   "rank_change": "-",
+   "traffic": "50000+",
+   "heat_score": 90,
+   "news_count": 82,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"[사설]양극화 해소에 등장한 ‘기본시리즈’… ‘현금 살포’ 변질 안 된다\" — 동아일보 등 82건이 함께 보도됐어요.",
    "related_naver": [
     "현금영수증조회",
     "현금영수증",
@@ -341,15 +341,19 @@
    ],
    "related_topics": [
     {
+     "label": "골프장",
+     "from": "news"
+    },
+    {
      "label": "캐디피",
      "from": "news"
     },
     {
-     "label": "전액",
+     "label": "카드",
      "from": "news"
     },
     {
-     "label": "개선",
+     "label": "관행",
      "from": "news"
     },
     {
@@ -361,53 +365,49 @@
      "from": "suggest"
     },
     {
-     "label": "현금영수증 발행",
-     "from": "suggest"
-    },
-    {
      "label": "현금영수증 하는이유",
      "from": "suggest"
     },
     {
-     "label": "현금영수증 소득공제",
+     "label": "현금영수증 발행",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "'스타일난다' 6000억에 팔더니…김소희, 성수동 빌딩 470억 전액 현금 매입",
-     "source": "머니투데이 on MSN",
-     "published_at": "2027-01-01T14:55:52+09:00",
-     "url": "https://www.msn.com/ko-kr/money/%EB%B6%80%EB%8F%99%EC%82%B0/%EC%8A%A4%ED%83%80%EC%9D%BC%EB%82%9C%EB%8B%A4-6000%EC%96%B5%EC%97%90-%ED%8C%94%EB%8D%94%EB%8B%88-%EA%B9%80%EC%86%8C%ED%9D%AC-%EC%84%B1%EC%88%98%EB%8F%99-%EB%B9%8C%EB%94%A9-470%EC%96%B5-%EC%A0%84%EC%95%A1-%ED%98%84%EA%B8%88-%EB%A7%A4%EC%9E%85/ar-AA2kJRYf",
-     "provider": "bing_news"
+     "title": "[사설]양극화 해소에 등장한 ‘기본시리즈’… ‘현금 살포’ 변질 안 된다",
+     "source": "동아일보",
+     "published_at": "2027-01-01T23:24:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NV0YwVXl6OG45MmVuTVR2eFRkWXc0bWs2NXcwMUFoRHRva0M3QmVxYW9fUndFSFpOemZsVmtsQkRFbTQ5b0Z6VWtzQXMxVjNaWUd2YTZpaG5OTUV2SUplOU40QURHTzNwNlFLMGRjV0NsT2xwMFHSAWZBVV95cUxNYkVxZ2lyRUN4MDByeXN1dVNMNTBqekFhaDdLNXQ1T0g5UnRNRHhhZkQ2TXhrSHhwbVVUQW15eU9pUE9wTzJmcUEzSGhrLTBhTXdpNlNHTWptMjhZZ0dKeDNzU1cxQmc?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "부부가 따로 둔 비상금 현금 108만 원, 우리 집은 얼마나 있나",
-     "source": "뷰어스 on MSN",
-     "published_at": "2027-01-01T13:45:20+09:00",
-     "url": "https://www.msn.com/ko-kr/news/other/%EB%B6%80%EB%B6%80%EA%B0%80-%EB%94%B0%EB%A1%9C-%EB%91%94-%EB%B9%84%EC%83%81%EA%B8%88-%ED%98%84%EA%B8%88-108%EB%A7%8C-%EC%9B%90-%EC%9A%B0%EB%A6%AC-%EC%A7%91%EC%9D%80-%EC%96%BC%EB%A7%88%EB%82%98-%EC%9E%88%EB%82%98/ar-AA2kJ8sm",
-     "provider": "bing_news"
-    },
-    {
-     "title": "운영사 지분 55% 전액 현금 인수…최대 4억400만 루피 투입",
-     "source": "더구루",
-     "published_at": "2027-01-01T07:30:00+09:00",
-     "url": "https://www.theguru.co.kr/news/article.html?no=111588",
-     "provider": "bing_news"
+     "title": "싱가포르뉴스 범죄 수익 알선하고 삼촌을 '현금 수거책'으로 내몬 20대… 싱가포르 법원, 징역 2년 9개월 선고",
+     "source": "뉴스케이",
+     "published_at": "2027-01-01T20:16:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OSzV0dnJ1aHF6ci1QS3kxZUxhZENLMFlXbGRNM1BMSldmWUctUHlEZ0ZPa3hoU3lnX2hWaGw3QmltNHFwSmhCX1VXRHU2ejVweFVoYkM4ZV9aUQ?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "현금 없으면 기름도 못 넣는다…은행도 관공서도 '올스톱'",
      "source": "한국경제",
-     "published_at": "2027-01-01T05:00:00+09:00",
-     "url": "https://www.hankyung.com/article/2027010152371",
-     "provider": "bing_news"
+     "published_at": "2027-01-01T18:00:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVT0JrT09CS25ENkNkWUQxM0VPSXJONG5JUy1qZHFxdTFRTmFSdk83bjFYX2M4MVdYX1pBTVVLcThkVExjQUNrRW00aGhWakNNR0JpMmxsUS1BUQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "캐디피=‘캐시’피? 현금 안 찾아도 카드 결제 됩니다",
-     "source": "중앙일보",
-     "published_at": "2027-01-01T01:00:00+09:00",
-     "url": "https://www.joongang.co.kr/article/25492551",
-     "provider": "bing_news"
+     "title": "이수만, 청담동 부지 271억 현금으로 매입해 새 사옥 준비",
+     "source": "전남일보|진일보",
+     "published_at": "2027-01-01T16:27:42+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hYkloVlg4VVdEV09QcFpvX2s4U1U5U1FZalNTV3lPVmwxSFc4a3hhaUhQQjdmVUhHWWFDWDI0SGtSU0IzejljTUFkQ01xQlhMSVUxemY5LVlXX1FUMnlMaXdMOGlUSkttanFNb3Ezaw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"뱅크런 아니다\"…캐나다 ATM서 소액권 동난 이유는?",
+     "source": "한국경제",
+     "published_at": "2027-01-01T15:25:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FdnJ6TVpKMy1hQVAtNVpmZHQxNG5rOE1La2N3dkdqeTdNTy16dUJEMmp3QjB3QkF2emU5NHFwZ2JqRFVseHdSNnc5M2NMalBzb0U1NEpIN2RKUQ?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-01T21:50:00+09:00"
@@ -415,14 +415,14 @@
   {
    "rank": 5,
    "keyword": "김신영",
-   "prev_rank": 3,
-   "rank_change": "▼2",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 63,
-   "news_count": 39,
+   "heat_score": 61,
+   "news_count": 38,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"전현무, 새해부터 통큰 미담...스튜디오에 의자 쐈다 (나 혼자 산다)\" — www.xportsnews.com 등 39건이 함께 보도됐어요.",
+   "summary": "\"전현무, 새해부터 통큰 미담...스튜디오에 의자 쐈다 (나 혼자 산다)\" — www.xportsnews.com 등 38건이 함께 보도됐어요.",
    "related_naver": [
     "김신영 양념게장",
     "김신영 나무위키",
@@ -509,14 +509,14 @@
   {
    "rank": 6,
    "keyword": "ai 데이터 센터",
-   "prev_rank": 4,
-   "rank_change": "▼2",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 66,
+   "heat_score": 64,
    "news_count": 93,
-   "news_new_1h": 0,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"[데이터센터 REPORT ⑮] 2035년, 데이터센터가 국가 경쟁력을 결정한다…\" — https://www.climatepol.com/ 등 93건이 함께 보도됐어요.",
+   "summary": "\"AI 투자 더 늘어난다…데이터센터 암초에도 K반도체는 ‘이상 무’\" — 중앙일보 등 93건이 함께 보도됐어요.",
    "related_naver": [
     "ai 데이터 센터 설립",
     "ai 데이터센터",
@@ -563,6 +563,20 @@
    ],
    "articles": [
     {
+     "title": "AI 투자 더 늘어난다…데이터센터 암초에도 K반도체는 ‘이상 무’",
+     "source": "중앙일보",
+     "published_at": "2027-01-02T00:01:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yRXRWdGcydFJIeUZYZW01RlBaa0tNNnZUWEc0YW1oQWlwWm1uTFhWXzVscWJON0V0QUIxTDA5aUM4S2lfU3JZd1pYR0pNVUdwU2FNOEN3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "美데이터센터, 전력망 비용 부담 떠안는다...블루웨이브發 정책 현실화",
+     "source": "더구루",
+     "published_at": "2027-01-02T00:00:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xRWVwWGlLem9UMzgyYm9aclBVTWN0XzVrU0k5LUFzYXFWQ0tvbWFTZ21RSmhRX1RKaGZVR0cyR1hkNUpUSjhmaGh5NHpXTWNQWWdadlZ1QUg5a3h3VVRGTA?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "[데이터센터 REPORT ⑮] 2035년, 데이터센터가 국가 경쟁력을 결정한다… 대한민국의 생존전략",
      "source": "https://www.climatepol.com/",
      "published_at": "2027-01-01T21:51:22+09:00",
@@ -582,20 +596,6 @@
      "published_at": "2027-01-01T21:10:23+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oQWpYNUZmdWNCcTR3cEpFWG5LU0lIMWw2enhUU3ZhcG53VzVoVS15TTE3a2pPWmp1VFQxMkxnNThWQnBwUTdDc3pJWQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "[DATA CENTER REPORT ⑭] 제주 데이터센터는 성공할 수 있을까… 그린 AI와 특화 발전전략",
-     "source": "https://www.climatepol.com/",
-     "published_at": "2027-01-01T20:45:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NREktLWlUeVllQmx6ckpFbjdENVlPTElxd3VuT2N1ejVzTkdQTVpLcHlkTW55Y0FFYTdkUjhMLXVrY3g4UTZtRzdOWWpEOXNVMlpmc3pqQzlLTHBKY0c1UGV4OXdKZTYwMy0xdQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[데이터센터 REPORT ⑫] 데이터센터는 기후위기의 새로운 주범인가… 탄소배출·용수·냉각기술의 대전환",
-     "source": "www.climatepol.com",
-     "published_at": "2027-01-01T19:43:07+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83Nnp4cldVbHRPNjRxQzkzVUNEemdMREZ3eGFrR3VwVmM5a3p4TGhISGEzZk1EZXdmU1FpNjFEbms4LVRjam5ULWtyYkR1bHhfRjBoUDJmZUdYbEtJdlRabUV6UThUd1MtTWxMTQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-01T21:30:00+09:00"
@@ -603,10 +603,10 @@
   {
    "rank": 7,
    "keyword": "대한민국 행정안전부",
-   "prev_rank": 5,
-   "rank_change": "▼2",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 62,
+   "heat_score": 60,
    "news_count": 44,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -676,14 +676,14 @@
   {
    "rank": 8,
    "keyword": "르노 그랑 콜레오스",
-   "prev_rank": 6,
-   "rank_change": "▼2",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 61,
-   "news_count": 57,
-   "news_new_1h": 2,
+   "heat_score": 59,
+   "news_count": 60,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"르노 그랑 콜레오스, 1월 최대 200만원 유류비 지원\" — 재경일보 등 57건이 함께 보도됐어요.",
+   "summary": "\"르노코리아, 2027년 1월 필랑트·그랑 콜레오스 연 1.99% 특별할부\" — 와우투데이 등 60건이 함께 보도됐어요.",
    "related_naver": [
     "르노 그랑 콜레오스 중고",
     "르노 그랑 콜레오스 가격표",
@@ -708,7 +708,7 @@
      "from": "news"
     },
     {
-     "label": "혜택",
+     "label": "구매",
      "from": "news"
     },
     {
@@ -729,6 +729,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "르노코리아, 2027년 1월 필랑트·그랑 콜레오스 연 1.99% 특별할부",
+     "source": "와우투데이",
+     "published_at": "2027-01-02T00:06:12+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43b1B2VE9OVDVldXZfMmlfekZ0U29YdHNoZDBSWjNpRlFaUzVQS0xIcmxVX3dXWGx5bmhvN2RBZ0d0bElYdUd1TEk4Ym8tTVN2d3B4Z0JR?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "르노 그랑 콜레오스, 1월 최대 200만원 유류비 지원",
      "source": "재경일보",
@@ -756,13 +763,6 @@
      "published_at": "2027-01-01T16:55:45+09:00",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TQnBuY081a0JUczNRbE9PbDFtbmYzSzNUSVVISDk4WVdCMklHT3JTakF6dTdDRkgxVmVIeUZKRVJQckh3THZoSkdPZFhydUpneTl3bXFvYm5QekxCNHRsNVFSaFhCMzZwbzN3emU2RVdQQQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "르노코리아, 그랑 콜레오스·필랑트 450대 한정 연 1.99% 할부",
-     "source": "오토레이싱",
-     "published_at": "2027-01-01T16:00:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51SGJKLW1vd1NsbmwxaXpQSDY4ZC01WFlqbURWc2xRODl1MXJQdzJPUGdkSU9sOWFHVW1EWHZuTXlFYThyTHJ5dEdiZHBLMXROalJqZHZSeUM1VVV1a1pNeXh2MjJuY3FnX254cE1Cbw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-01T21:10:00+09:00"
@@ -770,10 +770,10 @@
   {
    "rank": 9,
    "keyword": "김효주",
-   "prev_rank": 7,
-   "rank_change": "▼2",
+   "prev_rank": 9,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 47,
+   "heat_score": 45,
    "news_count": 11,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -864,14 +864,14 @@
   {
    "rank": 10,
    "keyword": "김인석",
-   "prev_rank": 8,
-   "rank_change": "▼2",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 47,
-   "news_count": 17,
+   "heat_score": 44,
+   "news_count": 16,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"김인석 갑상선암 고백 “29세에 진단받았다”\" — 재경일보 등 17건이 함께 보도됐어요.",
+   "summary": "\"김인석 갑상선암 고백 “29세에 진단받았다”\" — 재경일보 등 16건이 함께 보도됐어요.",
    "related_naver": [
     "개그맨 김인석",
     "김인석 목사",
@@ -954,180 +954,256 @@
  "daily": [
   {
    "rank": 1,
-   "keyword": "이투데이",
+   "keyword": "현금",
    "heat_score": 100,
-   "peak_heat": 93,
-   "appearances": 17,
-   "best_rank": 1,
-   "total_heat": 1446.0,
-   "news_count": 99,
-   "traffic": "2000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-01T18:25:23+09:00",
-   "last_seen": "2027-01-01T22:10:34+09:00",
-   "in_realtime": false
+   "peak_heat": 90,
+   "appearances": 1,
+   "best_rank": 4,
+   "total_heat": 90.0,
+   "news_count": 82,
+   "traffic": "50000+",
+   "summary": "\"[사설]양극화 해소에 등장한 ‘기본시리즈’… ‘현금 살포’ 변질 안 된다\" — 동아일보 등 82건이 함께 보도됐어요.",
+   "related_naver": [
+    "현금영수증조회",
+    "현금영수증",
+    "현금영수증 등록"
+   ],
+   "related_topics": [
+    "골프장",
+    "캐디피",
+    "카드"
+   ],
+   "first_seen": "2027-01-02T00:10:19+09:00",
+   "last_seen": "2027-01-02T00:10:19+09:00",
+   "in_realtime": true
   },
   {
    "rank": 2,
-   "keyword": "광주광역시",
-   "heat_score": 97,
-   "peak_heat": 86,
-   "appearances": 18,
-   "best_rank": 1,
-   "total_heat": 1406.0,
-   "news_count": 57,
-   "traffic": "1000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-01T18:10:21+09:00",
-   "last_seen": "2027-01-01T22:10:34+09:00",
-   "in_realtime": false
+   "keyword": "굿파트너2",
+   "heat_score": 98,
+   "peak_heat": 88,
+   "appearances": 1,
+   "best_rank": 2,
+   "total_heat": 88.0,
+   "news_count": 88,
+   "traffic": "5000+",
+   "summary": "\"윤상정, '멋진 신세계' 이어 '굿파트너2'까지…SBS 흥행작 잇단 합류\" — 케이트렌디뉴스 등 88건이 함께 보도됐어요.",
+   "related_naver": [
+    "굿파트너2 몇부작",
+    "굿파트너2 재방송",
+    "굿파트너2 나무위키"
+   ],
+   "related_topics": [
+    "장나라",
+    "김혜윤",
+    "시청률"
+   ],
+   "first_seen": "2027-01-02T00:10:19+09:00",
+   "last_seen": "2027-01-02T00:10:19+09:00",
+   "in_realtime": true
   },
   {
    "rank": 3,
-   "keyword": "음악회",
-   "heat_score": 95,
-   "peak_heat": 88,
-   "appearances": 17,
-   "best_rank": 1,
-   "total_heat": 1374.0,
-   "news_count": 100,
-   "traffic": "500+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-01T18:55:34+09:00",
-   "last_seen": "2027-01-01T22:40:19+09:00",
-   "in_realtime": false
+   "keyword": "도심",
+   "heat_score": 82,
+   "peak_heat": 74,
+   "appearances": 1,
+   "best_rank": 3,
+   "total_heat": 74.0,
+   "news_count": 99,
+   "traffic": "200+",
+   "summary": "\"강추위 새해 첫날 대구 도심 동시 정전…신암동·만촌3동 등 오후 6시 1분\" — 매일신문 등 99건이 함께 보도됐어요.",
+   "related_naver": [
+    "도심속바다",
+    "도심역",
+    "도심공항터미널"
+   ],
+   "related_topics": [
+    "서울",
+    "새해",
+    "1호선"
+   ],
+   "first_seen": "2027-01-02T00:10:19+09:00",
+   "last_seen": "2027-01-02T00:10:19+09:00",
+   "in_realtime": true
   },
   {
    "rank": 4,
-   "keyword": "최주환",
-   "heat_score": 70,
-   "peak_heat": 69,
-   "appearances": 16,
-   "best_rank": 2,
-   "total_heat": 1017.0,
-   "news_count": 10,
-   "traffic": "500+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-01T18:55:34+09:00",
-   "last_seen": "2027-01-01T22:25:39+09:00",
-   "in_realtime": false
+   "keyword": "임세령",
+   "heat_score": 80,
+   "peak_heat": 72,
+   "appearances": 1,
+   "best_rank": 1,
+   "total_heat": 72.0,
+   "news_count": 12,
+   "traffic": "1000+",
+   "summary": "\"고소영·장동건 부부 신년 모임…이정재·임세령 참석\" — 재경일보 등 12건이 함께 보도됐어요.",
+   "related_naver": [
+    "임세령 이정재",
+    "임세령 이재용",
+    "임세령 나무위키"
+   ],
+   "related_topics": [
+    "이정재",
+    "열애",
+    "공개"
+   ],
+   "first_seen": "2027-01-02T00:10:19+09:00",
+   "last_seen": "2027-01-02T00:10:19+09:00",
+   "in_realtime": true
   },
   {
    "rank": 5,
-   "keyword": "김밥",
-   "heat_score": 65,
-   "peak_heat": 88,
-   "appearances": 12,
-   "best_rank": 1,
-   "total_heat": 947.0,
-   "news_count": 60,
-   "traffic": "2000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-01T17:25:18+09:00",
-   "last_seen": "2027-01-01T20:10:18+09:00",
-   "in_realtime": false
+   "keyword": "ai 데이터 센터",
+   "heat_score": 71,
+   "peak_heat": 64,
+   "appearances": 1,
+   "best_rank": 6,
+   "total_heat": 64.0,
+   "news_count": 93,
+   "traffic": "200+",
+   "summary": "\"AI 투자 더 늘어난다…데이터센터 암초에도 K반도체는 ‘이상 무’\" — 중앙일보 등 93건이 함께 보도됐어요.",
+   "related_naver": [
+    "ai 데이터 센터 설립",
+    "ai 데이터센터",
+    "당진 ai 데이터센터"
+   ],
+   "related_topics": [
+    "데이터센터",
+    "수주",
+    "대우건설"
+   ],
+   "first_seen": "2027-01-02T00:10:19+09:00",
+   "last_seen": "2027-01-02T00:10:19+09:00",
+   "in_realtime": true
   },
   {
    "rank": 6,
-   "keyword": "대한민국의 국회의장",
-   "heat_score": 63,
-   "peak_heat": 77,
-   "appearances": 14,
-   "best_rank": 1,
-   "total_heat": 914.0,
-   "news_count": 31,
-   "traffic": "500+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-01T17:55:19+09:00",
-   "last_seen": "2027-01-01T20:55:19+09:00",
-   "in_realtime": false
+   "keyword": "김신영",
+   "heat_score": 68,
+   "peak_heat": 61,
+   "appearances": 1,
+   "best_rank": 5,
+   "total_heat": 61.0,
+   "news_count": 38,
+   "traffic": "200+",
+   "summary": "\"전현무, 새해부터 통큰 미담...스튜디오에 의자 쐈다 (나 혼자 산다)\" — www.xportsnews.com 등 38건이 함께 보도됐어요.",
+   "related_naver": [
+    "김신영 양념게장",
+    "김신영 나무위키",
+    "김신영 냄비"
+   ],
+   "related_topics": [
+    "구성환",
+    "이선민",
+    "MBC"
+   ],
+   "first_seen": "2027-01-02T00:10:19+09:00",
+   "last_seen": "2027-01-02T00:10:19+09:00",
+   "in_realtime": true
   },
   {
    "rank": 7,
-   "keyword": "레알 마드리드 cf",
-   "heat_score": 63,
-   "peak_heat": 64,
-   "appearances": 16,
-   "best_rank": 3,
-   "total_heat": 904.0,
-   "news_count": 10,
-   "traffic": "200+",
-   "summary": "",
+   "keyword": "대한민국 행정안전부",
+   "heat_score": 67,
+   "peak_heat": 60,
+   "appearances": 1,
+   "best_rank": 7,
+   "total_heat": 60.0,
+   "news_count": 44,
+   "traffic": "500+",
+   "summary": "\"서울대 철학과? 한준호 장관 영문 프로필에 전임 장관 학력 표기 행안부 사과\" — 퍼블릭타임스 등 44건이 함께 보도됐어요.",
    "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-01T18:25:23+09:00",
-   "last_seen": "2027-01-01T21:55:19+09:00",
-   "in_realtime": false
+   "related_topics": [
+    "수상",
+    "지방재정대상",
+    "장관상"
+   ],
+   "first_seen": "2027-01-02T00:10:19+09:00",
+   "last_seen": "2027-01-02T00:10:19+09:00",
+   "in_realtime": true
   },
   {
    "rank": 8,
-   "keyword": "장동혁",
-   "heat_score": 60,
-   "peak_heat": 90,
-   "appearances": 11,
-   "best_rank": 1,
-   "total_heat": 873.0,
-   "news_count": 100,
-   "traffic": "1000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-01T17:40:19+09:00",
-   "last_seen": "2027-01-01T20:40:18+09:00",
-   "in_realtime": false
+   "keyword": "르노 그랑 콜레오스",
+   "heat_score": 66,
+   "peak_heat": 59,
+   "appearances": 1,
+   "best_rank": 8,
+   "total_heat": 59.0,
+   "news_count": 60,
+   "traffic": "500+",
+   "summary": "\"르노코리아, 2027년 1월 필랑트·그랑 콜레오스 연 1.99% 특별할부\" — 와우투데이 등 60건이 함께 보도됐어요.",
+   "related_naver": [
+    "르노 그랑 콜레오스 중고",
+    "르노 그랑 콜레오스 가격표",
+    "르노 그랑 콜레오스 와이퍼"
+   ],
+   "related_topics": [
+    "르노코리아",
+    "필랑트",
+    "새해"
+   ],
+   "first_seen": "2027-01-02T00:10:19+09:00",
+   "last_seen": "2027-01-02T00:10:19+09:00",
+   "in_realtime": true
   },
   {
    "rank": 9,
-   "keyword": "김정은",
-   "heat_score": 60,
-   "peak_heat": 90,
-   "appearances": 11,
-   "best_rank": 1,
-   "total_heat": 865.0,
-   "news_count": 100,
-   "traffic": "1000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-01T20:55:19+09:00",
-   "last_seen": "2027-01-01T23:40:19+09:00",
-   "in_realtime": false
+   "keyword": "김효주",
+   "heat_score": 50,
+   "peak_heat": 45,
+   "appearances": 1,
+   "best_rank": 9,
+   "total_heat": 45.0,
+   "news_count": 11,
+   "traffic": "500+",
+   "summary": "\"김효주, 롯데와 재계약…2027시즌에도 동행\" — 재경일보 등 11건이 함께 보도됐어요.",
+   "related_naver": [
+    "김효주 프로",
+    "김효주 김",
+    "김효준"
+   ],
+   "related_topics": [
+    "유해란",
+    "김세영",
+    "재계약"
+   ],
+   "first_seen": "2027-01-02T00:10:19+09:00",
+   "last_seen": "2027-01-02T00:10:19+09:00",
+   "in_realtime": true
   },
   {
    "rank": 10,
-   "keyword": "아버지",
-   "heat_score": 60,
-   "peak_heat": 81,
-   "appearances": 11,
-   "best_rank": 6,
-   "total_heat": 864.0,
-   "news_count": 84,
-   "traffic": "2000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-01T18:55:34+09:00",
-   "last_seen": "2027-01-01T21:10:19+09:00",
-   "in_realtime": false
+   "keyword": "김인석",
+   "heat_score": 49,
+   "peak_heat": 44,
+   "appearances": 1,
+   "best_rank": 10,
+   "total_heat": 44.0,
+   "news_count": 16,
+   "traffic": "500+",
+   "summary": "\"김인석 갑상선암 고백 “29세에 진단받았다”\" — 재경일보 등 16건이 함께 보도됐어요.",
+   "related_naver": [
+    "개그맨 김인석",
+    "김인석 목사",
+    "김인석치과"
+   ],
+   "related_topics": [
+    "투병",
+    "갑상선암",
+    "29세에"
+   ],
+   "first_seen": "2027-01-02T00:10:19+09:00",
+   "last_seen": "2027-01-02T00:10:19+09:00",
+   "in_realtime": true
   }
  ],
  "yesterday": {
-  "date": "2026-12-31",
-  "keyword": "박성현",
-  "news_count": 53,
-  "at": "2026-12-31T23:55:39+09:00"
+  "date": "2027-01-01",
+  "keyword": "임세령",
+  "news_count": 10,
+  "at": "2027-01-01T23:55:19+09:00"
  },
- "daily_runs": 48
+ "daily_runs": 1
 }
