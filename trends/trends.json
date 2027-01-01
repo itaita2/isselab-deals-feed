@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-01",
- "updated_at": "2027-01-01T18:55:34+09:00",
- "updated_at_unix": 1798797334,
+ "updated_at": "2027-01-01T19:10:19+09:00",
+ "updated_at_unix": 1798798219,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 601,
+   "total": 602,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,16 +33,16 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2027-01-01T18:55:34+09:00"
+  "fetched_at": "2027-01-01T19:10:19+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "음악회",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "100+",
-   "heat_score": 84,
+   "prev_rank": 1,
+   "rank_change": "-",
+   "traffic": "200+",
+   "heat_score": 88,
    "news_count": 100,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -133,14 +133,14 @@
   {
    "rank": 2,
    "keyword": "최주환",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 68,
-   "news_count": 7,
-   "news_new_1h": 1,
+   "heat_score": 69,
+   "news_count": 8,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"[오피셜]방출 요청한 최주환, 키움은 이별 생각 없다…\"새해가 밝았으니 다시…\" — MHN스포츠 등 7건이 함께 보도됐어요.",
+   "summary": "\"\"새로운 환경에서 뛰고 싶다고…\" 주전 밀려난 최주환 방출 요청 사실이었다 \"…\" — SPOTV NEWS 등 8건이 함께 보도됐어요.",
    "related_naver": [
     "최주환 fa",
     "키움 최주환",
@@ -152,7 +152,7 @@
      "from": "news"
     },
     {
-     "label": "키움",
+     "label": "요청",
      "from": "news"
     },
     {
@@ -182,6 +182,13 @@
    ],
    "articles": [
     {
+     "title": "\"새로운 환경에서 뛰고 싶다고…\" 주전 밀려난 최주환 방출 요청 사실이었다 \"계속 대화 할 것\"",
+     "source": "SPOTV NEWS",
+     "published_at": "2027-01-01T18:25:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnWjhld19JVFdwUmZHcVdLTFVodEhVanNJOXlzY3NvMnFpXy13bkFTWER5ZGx1N3pCVUN1MlRUNVJMNU1XMVFiSjh5dEl6U25COG5fY2FuYnJXRWRIdEVJbWVxMnFNUzRqM1YwdnRlRmw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "[오피셜]방출 요청한 최주환, 키움은 이별 생각 없다…\"새해가 밝았으니 다시 협상 시작할 것\"",
      "source": "MHN스포츠",
      "published_at": "2027-01-01T18:13:59+09:00",
@@ -203,17 +210,10 @@
      "provider": "google_news"
     },
     {
-     "title": "최주환 방출 요청설에 당혹스러운 키움…\"재계약 대상자\"",
-     "source": "뉴스1",
-     "published_at": "2027-01-01T16:56:30+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zWUVWTmZhN3R5SFVqaXpWVkFZNi1qWU9tcTYyVUtWWlZrVUhPOXNhMXpyMnpfVWI3Qm1oUENhbWpWamhkUTMxWFpFRjFmNlp4UzE3TnVOSQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "올해 왜 이렇게 안 풀렸을까…'잠실→인천→고척' 38살 베테랑 선수, 진심의 메시지 남기다 \"결과로 보답하지 못해 죄송하다\"",
-     "source": "마이데일리",
-     "published_at": "2026-12-31T17:41:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QWGtCLW1FMkVCTG1SSlJWOWpQb2ppNzJhOGJ2T245SzI1N2hMSERfRmtMNDY4Y3FQNzlZMEF5cGxvdWdOTWtlTXJXVGR6bWdibzVCeW5yblduQ3NSUWlkUA?oc=5",
+     "title": "[단독] '옵션 미충족' 최주환, 키움에 자진 방출 요청…7G가 만들어낸 '서운함'",
+     "source": "조선일보",
+     "published_at": "2027-01-01T17:11:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQS3F2anNTbHlyZHZta1hWM1pfNDc0WDhYUk9rMVNjOHA4b3ViVGZ5UUl0LXI0ajRjSTNUSEpnSzFHUDZPckVrMURkV0dEUjB2dk5YV0VyX19sUUd0WkczZC1aTU1nSjBFdE1qLUUzd043QmRDZFBpdUd6UDV0RFNFeC02Yw?oc=5",
      "provider": "google_news"
     }
    ],
@@ -222,8 +222,8 @@
   {
    "rank": 3,
    "keyword": "이투데이",
-   "prev_rank": 1,
-   "rank_change": "▼2",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 87,
    "news_count": 99,
@@ -279,7 +279,7 @@
      "title": "서울대, 한 달 만에 또 개인정보 유출…메일 업체 해킹",
      "source": "이투데이",
      "published_at": "2027-01-01T18:44:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyM21BZC1NbE9tUXI3dWY1a0k0ZnFPVlFTQk8zeWVsUWJ6Tzc1Qzg4SmM1YUpmcnZZMnlYMEg1R0tSQThBclQtUVdseklQa0oyUmVmcFNIXzZGakZTU2FlOTRJOEFwbEVJcjI5Yg?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jdWc5QVh4enpxTk8xN3NVTnlGZEJyWml3VTNVZmZ5cTA1WnB1cmM1TWRHNWFkSC0yUzc5ZzJSX1VFWldNSXFkdFB5cTZxS1o0SVltWQ?oc=5",
      "provider": "google_news"
     },
     {
@@ -316,8 +316,8 @@
   {
    "rank": 4,
    "keyword": "광주광역시",
-   "prev_rank": 2,
-   "rank_change": "▼2",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 80,
    "news_count": 58,
@@ -410,8 +410,8 @@
   {
    "rank": 5,
    "keyword": "레알 마드리드 cf",
-   "prev_rank": 3,
-   "rank_change": "▼2",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 57,
    "news_count": 9,
@@ -499,14 +499,14 @@
   {
    "rank": 6,
    "keyword": "아버지",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 77,
-   "news_count": 85,
+   "news_count": 88,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"'문무' 이현욱, 부상 입은 父 김강우에 울컥…백성들 원망에 멱살까지\" — 뉴스1 등 85건이 함께 보도됐어요.",
+   "summary": "\"'문무' 이현욱, 부상 입은 父 김강우에 울컥…백성들 원망에 멱살까지\" — 뉴스1 등 88건이 함께 보도됐어요.",
    "related_naver": [
     "아버지 생신선물",
     "박서진아버지별세",
@@ -581,10 +581,10 @@
      "provider": "google_news"
     },
     {
-     "title": "아프간서 아들 잃은 아버지의 소송, '이란 가상자산'으로 배상받는다",
-     "source": "OhmyNews",
-     "published_at": "2027-01-01T15:15:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HcDVGRFVXbFlNZkFULWQ1WnlzcDdTYTNMUFRBLXl2RTBNNlRudk1Jb0ExUkRLZnZLUG9lanNxOWdHck5mUm9MT3oteFBmWHhzZG9pWnNqZzhlZGl4RHRueVRTM2dOem51b25nNWtOaDkxSVA1MnVF0gF0QVVfeXFMTmlYZElLRUhMZmp4Wk5JOXRDdU5iekc0bmRLQ2EweC15c0oydkw0MmZyRXhCR3lRcHkzWlFTRXlucTVBQlVfWk9ONkhneGdDNjdWMG41a3ZaakdVMXRxZHpScHZIdnJiZFpQcC1TV2xTR1pGVGI?oc=5",
+     "title": "김강우 결국 부상 입었다‥이현욱, 父 희생에 울컥(문무)",
+     "source": "뉴스엔",
+     "published_at": "2027-01-01T15:36:09+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaR0ItU3RoNWNqcl90VXRyT2ZRaDNmd0dkcDlfbmVBZWViZlB0TjdhUzd5aTl3d3o2SGo0YXpOZGRqM3ZZMHRjOGsxQkZLZzB6TTdZcko2MUUtVnN4R25xZ1FXX285QQ?oc=5",
      "provider": "google_news"
     }
    ],
@@ -593,8 +593,8 @@
   {
    "rank": 7,
    "keyword": "대한민국의 국회의장",
-   "prev_rank": 4,
-   "rank_change": "▼3",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 62,
    "news_count": 30,
@@ -662,14 +662,14 @@
   {
    "rank": 8,
    "keyword": "장동혁",
-   "prev_rank": 5,
-   "rank_change": "▼3",
-   "traffic": "500+",
-   "heat_score": 72,
+   "prev_rank": 8,
+   "rank_change": "-",
+   "traffic": "1000+",
+   "heat_score": 75,
    "news_count": 100,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"[맞수토론] 장동혁 ‘노쇼 만찬’ 떠올리며…면담 가능성 묻자 전부 ‘X’\" — JTBC 등 100건이 함께 보도됐어요.",
+   "summary": "\"새해 첫날 장동혁 때렸다…오세훈 “윤리위·법원 정치 지양하라” [지금뉴스]\" — KBS 뉴스 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "장동혁프로필",
     "장동혁 임기",
@@ -680,11 +680,11 @@
    ],
    "related_topics": [
     {
-     "label": "대표",
+     "label": "오세훈",
      "from": "news"
     },
     {
-     "label": "오세훈",
+     "label": "대표",
      "from": "news"
     },
     {
@@ -714,6 +714,13 @@
    ],
    "articles": [
     {
+     "title": "새해 첫날 장동혁 때렸다…오세훈 “윤리위·법원 정치 지양하라” [지금뉴스]",
+     "source": "KBS 뉴스",
+     "published_at": "2027-01-01T18:55:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XaU9aSHJCMlZHN3N6a2pLSThJcTNOWEFGWUVVaWtsU3c0S0tCRkNvWTI3b3NCYVM4SUgwcHl4ejF5MFVqMjl3eWQxdnNHVVB0aUlLQXg5azJoWjg?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "[맞수토론] 장동혁 ‘노쇼 만찬’ 떠올리며…면담 가능성 묻자 전부 ‘X’",
      "source": "JTBC",
      "published_at": "2027-01-01T17:56:00+09:00",
@@ -740,13 +747,6 @@
      "published_at": "2027-01-01T16:48:56+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44SkRHYTdabGEyLVlGcnNoa0VmSkJpQk90dnp1VmRQYTJoTVhyNjJqcWRKeHFKSEYxZ2ljR0lDVnZVQ2pmU0xWUkZtTW1nUGtlUk1acFFZS1czQQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "[속보] 장동혁 “내년 8월까지 임기 채울 것”…사퇴론 일축",
-     "source": "국제신문",
-     "published_at": "2027-01-01T16:46:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ0IzRHN5RkZjN0tSMjZVd09mNTg4elRHb0wtb3hZME5SUXR3cEdnNmJscmVMWkhSSzlibDlFV3lPNXVILVc0V3p2RDREeTZZMTd1VHlnYW55T2FhR2h6Z1BwVVFXaDBiVVhObl9wOG8ycjFhTkRSRmRfcEVfNlpVdWU1WHZyQ0ZEY3ZJ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-01T16:30:00+09:00"
@@ -754,14 +754,14 @@
   {
    "rank": 9,
    "keyword": "김밥",
-   "prev_rank": 6,
-   "rank_change": "▼3",
+   "prev_rank": 9,
+   "rank_change": "-",
    "traffic": "2000+",
    "heat_score": 72,
-   "news_count": 51,
+   "news_count": 50,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"\"1만 원 한 장으론 먹을 게 없네\"…서울 대표 외식 메뉴 8개 중 3개만 '…\" — KBC광주방송 등 51건이 함께 보도됐어요.",
+   "summary": "\"\"1만 원 한 장으론 먹을 게 없네\"…서울 대표 외식 메뉴 8개 중 3개만 '…\" — KBC광주방송 등 50건이 함께 보도됐어요.",
    "related_naver": [
     "김밥천국",
     "김밥 만들기",
@@ -848,14 +848,14 @@
   {
    "rank": 10,
    "keyword": "대동모빌리티",
-   "prev_rank": 7,
-   "rank_change": "▼3",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 58,
-   "news_count": 62,
+   "news_count": 60,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"대동 회생신청! 67개사 323억 미수금 막나\" — CTN 등 62건이 함께 보도됐어요.",
+   "summary": "\"대동 회생신청! 67개사 323억 미수금 막나\" — CTN 등 60건이 함께 보도됐어요.",
    "related_naver": [
     "대동모빌리티 매각",
     "대동모빌리티 주가",
@@ -888,15 +888,15 @@
      "from": "suggest"
     },
     {
-     "label": "대동모빌리티 gs100 가격",
-     "from": "suggest"
-    },
-    {
      "label": "대동모빌리티 채용",
      "from": "suggest"
     },
     {
      "label": "대동모빌리티 디시",
+     "from": "suggest"
+    },
+    {
+     "label": "대동모빌리티 매각",
      "from": "suggest"
     }
    ],
@@ -977,6 +977,31 @@
   },
   {
    "rank": 3,
+   "keyword": "김밥",
+   "heat_score": 90,
+   "peak_heat": 88,
+   "appearances": 8,
+   "best_rank": 1,
+   "total_heat": 648.0,
+   "news_count": 50,
+   "traffic": "2000+",
+   "summary": "\"\"1만 원 한 장으론 먹을 게 없네\"…서울 대표 외식 메뉴 8개 중 3개만 '…\" — KBC광주방송 등 50건이 함께 보도됐어요.",
+   "related_naver": [
+    "김밥천국",
+    "김밥 만들기",
+    "김밥집"
+   ],
+   "related_topics": [
+    "외식",
+    "1만원",
+    "3개뿐"
+   ],
+   "first_seen": "2027-01-01T17:25:18+09:00",
+   "last_seen": "2027-01-01T19:10:19+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 4,
    "keyword": "군인",
    "heat_score": 88,
    "peak_heat": 92,
@@ -993,7 +1018,7 @@
    "in_realtime": false
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "엘니뇨",
    "heat_score": 87,
    "peak_heat": 85,
@@ -1010,7 +1035,7 @@
    "in_realtime": false
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "용인반도체클러스터",
    "heat_score": 86,
    "peak_heat": 87,
@@ -1027,7 +1052,7 @@
    "in_realtime": false
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "김상환",
    "heat_score": 85,
    "peak_heat": 99,
@@ -1044,7 +1069,7 @@
    "in_realtime": false
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "대구신문",
    "heat_score": 83,
    "peak_heat": 97,
@@ -1061,7 +1086,7 @@
    "in_realtime": false
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "이승엽",
    "heat_score": 81,
    "peak_heat": 79,
@@ -1078,7 +1103,7 @@
    "in_realtime": false
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "만성",
    "heat_score": 80,
    "peak_heat": 84,
@@ -1093,31 +1118,6 @@
    "first_seen": "2027-01-01T14:25:18+09:00",
    "last_seen": "2027-01-01T16:10:19+09:00",
    "in_realtime": false
-  },
-  {
-   "rank": 10,
-   "keyword": "김밥",
-   "heat_score": 80,
-   "peak_heat": 88,
-   "appearances": 7,
-   "best_rank": 1,
-   "total_heat": 576.0,
-   "news_count": 51,
-   "traffic": "2000+",
-   "summary": "\"\"1만 원 한 장으론 먹을 게 없네\"…서울 대표 외식 메뉴 8개 중 3개만 '…\" — KBC광주방송 등 51건이 함께 보도됐어요.",
-   "related_naver": [
-    "김밥천국",
-    "김밥 만들기",
-    "김밥집"
-   ],
-   "related_topics": [
-    "외식",
-    "1만원",
-    "3개뿐"
-   ],
-   "first_seen": "2027-01-01T17:25:18+09:00",
-   "last_seen": "2027-01-01T18:55:34+09:00",
-   "in_realtime": true
   }
  ],
  "yesterday": {
