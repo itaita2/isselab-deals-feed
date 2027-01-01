@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-01",
- "updated_at": "2027-01-01T12:19:43+09:00",
- "updated_at_unix": 1798773583,
+ "updated_at": "2027-01-01T12:25:18+09:00",
+ "updated_at_unix": 1798773918,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 9,
+   "ok": 10,
    "total": 10
   },
   "google_suggest": {
@@ -22,31 +22,125 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 10,
-   "total": 654,
-   "http": 200
-  },
-  "bing_news_rss": {
    "ok": 0,
    "total": 0,
-   "http": null
+   "http": 503
   },
-  "news_provider_last": "google_news",
-  "news_provider": "Google News",
-  "fetched_at": "2027-01-01T12:19:43+09:00"
+  "bing_news_rss": {
+   "ok": 9,
+   "total": 100,
+   "http": 200
+  },
+  "news_provider_last": "bing_news",
+  "news_provider": "Bing News",
+  "fetched_at": "2027-01-01T12:25:18+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "장윤기",
+   "keyword": "발전",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "100+",
-   "heat_score": 63,
-   "news_count": 5,
+   "traffic": "200+",
+   "heat_score": 85,
+   "news_count": 12,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"[R]'장윤기' 사과에도‥ 경찰관 '제 식구 감싸기' 수사 유출\" — 안동MBC 등 5건이 함께 보도됐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"남부발전, 가스복합 LNG 조달 '투트랙' 전환…연료비 경쟁력 30% 향상 기대\" — 데일리안 on MSN 등 12건이 함께 보도됐어요.",
+   "related_naver": [
+    "발전기",
+    "한국남동발전",
+    "한국동서발전",
+    "한국중부발전",
+    "중부발전",
+    "한국남부발전",
+    "부울경발전카페",
+    "서부발전"
+   ],
+   "related_topics": [
+    {
+     "label": "남부발전",
+     "from": "news"
+    },
+    {
+     "label": "가스복합",
+     "from": "news"
+    },
+    {
+     "label": "전환",
+     "from": "news"
+    },
+    {
+     "label": "기대",
+     "from": "news"
+    },
+    {
+     "label": "발전기",
+     "from": "suggest"
+    },
+    {
+     "label": "발전소",
+     "from": "suggest"
+    },
+    {
+     "label": "발전기 원리",
+     "from": "suggest"
+    },
+    {
+     "label": "발전 영어로",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "남부발전, 가스복합 LNG 조달 '투트랙' 전환…연료비 경쟁력 30% 향상 기대",
+     "source": "데일리안 on MSN",
+     "published_at": "2027-01-01T01:27:00+09:00",
+     "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%BC%EB%B0%98/%EB%82%A8%EB%B6%80%EB%B0%9C%EC%A0%84-%EA%B0%80%EC%8A%A4%EB%B3%B5%ED%95%A9-lng-%EC%A1%B0%EB%8B%AC-%ED%88%AC%ED%8A%B8%EB%9E%99-%EC%A0%84%ED%99%98-%EC%97%B0%EB%A3%8C%EB%B9%84-%EA%B2%BD%EC%9F%81%EB%A0%A5-30-%ED%96%A5%EC%83%81-%EA%B8%B0%EB%8C%80/ar-AA2kHscz",
+     "provider": "bing_news"
+    },
+    {
+     "title": "전력공급 안정화 역할 기대…남부발전, 대형 가스복합 2기 연료공급 전환",
+     "source": "매일경제 on MSN",
+     "published_at": "2027-01-01T01:21:35+09:00",
+     "url": "https://www.msn.com/ko-kr/news/other/%EC%A0%84%EB%A0%A5%EA%B3%B5%EA%B8%89-%EC%95%88%EC%A0%95%ED%99%94-%EC%97%AD%ED%95%A0-%EA%B8%B0%EB%8C%80-%EB%82%A8%EB%B6%80%EB%B0%9C%EC%A0%84-%EB%8C%80%ED%98%95-%EA%B0%80%EC%8A%A4%EB%B3%B5%ED%95%A9-2%EA%B8%B0-%EC%97%B0%EB%A3%8C%EA%B3%B5%EA%B8%89-%EC%A0%84%ED%99%98/ar-AA2kHORm",
+     "provider": "bing_news"
+    },
+    {
+     "title": "[신년사] 최영일 순창군수 \"군민과 함께 더 큰 순창 발전·행복 만들 것\"",
+     "source": "뉴스1",
+     "published_at": "2026-12-31T17:01:00+09:00",
+     "url": "https://www.news1.kr/local/jeonbuk/6401996",
+     "provider": "bing_news"
+    },
+    {
+     "title": "한국동서발전 제주사업추진단, 연말맞이 성금 기탁",
+     "source": "제주도민일보",
+     "published_at": "2026-12-31T15:31:00+09:00",
+     "url": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403883",
+     "provider": "bing_news"
+    },
+    {
+     "title": "사업자 부담 대폭 완화…제주 추자해상풍력발전 재공모",
+     "source": "jeju.nocutnews.co.kr",
+     "published_at": "2026-12-31T14:26:00+09:00",
+     "url": "https://jeju.nocutnews.co.kr/news/6629649",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2027-01-01T11:10:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "장윤기",
+   "prev_rank": 1,
+   "rank_change": "▼1",
+   "traffic": "100+",
+   "heat_score": 77,
+   "news_count": 10,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"[취재수첩]-숙박 취소 2배 배상, 강제력은 없다?\" — 부산경남대표방송 KNN 등 10건이 함께 보도됐어요.",
    "related_naver": [
     "장윤기 이채원",
     "장윤기 형량",
@@ -59,19 +153,19 @@
    ],
    "related_topics": [
     {
-     "label": "여고생",
+     "label": "강원경찰",
      "from": "news"
     },
     {
-     "label": "수사",
+     "label": "순환근무",
      "from": "news"
     },
     {
-     "label": "살해",
+     "label": "일방적",
      "from": "news"
     },
     {
-     "label": "경찰",
+     "label": "직협",
      "from": "news"
     },
     {
@@ -93,54 +187,54 @@
    ],
    "articles": [
     {
-     "title": "[R]'장윤기' 사과에도‥ 경찰관 '제 식구 감싸기' 수사 유출",
-     "source": "안동MBC",
-     "published_at": "2026-12-31T07:52:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYW9obmdGbzZITkg4U1BNZ08ycDVsUTNoRTdtQjhpWVRWbDRUa0U4SDh1dk1HelR6OURwd3RPeXI3TGRicndxSEtTOFZZR1pHOC1wWDdfbG4xVC11OUFRUE5kNmY4QlRiYV9jUUhFLTZNeFA5SlhWUVREbVJmT28xbVIzNWE0SERobXh3WU9yOEtQcTNLM1JhTHFGak5BSVVGaUxOd2ZEcHIwcU0?oc=5",
-     "provider": "google_news"
+     "title": "[취재수첩]-숙박 취소 2배 배상, 강제력은 없다?",
+     "source": "부산경남대표방송 KNN",
+     "published_at": "2027-01-01T04:25:00+09:00",
+     "url": "https://news.knn.co.kr/news/article/196570",
+     "provider": "bing_news"
+    },
+    {
+     "title": "\"차라리 풀어줘라, 내가 죽이겠다\"⋯장윤기 사건이 불 지핀 '가석방 없는 무기징역' 논란",
+     "source": "로톡뉴스",
+     "published_at": "2026-12-31T15:59:00+09:00",
+     "url": "https://lawtalknews.co.kr/article/WIZROVM4LUF6",
+     "provider": "bing_news"
+    },
+    {
+     "title": "거품과 공포 사이···요동친 ‘롤러코스피’",
+     "source": "경향신문",
+     "published_at": "2026-12-30T23:17:00+09:00",
+     "url": "https://www.khan.co.kr/article/202612302059005",
+     "provider": "bing_news"
     },
     {
      "title": "방 곳곳 채원이 흔적 그대로…\"버텨왔다는 말조차 사치\"",
-     "source": "네이트",
-     "published_at": "2026-12-30T21:14:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54cEhVYnhFckc0dkM3UGpDMndxSGNpeEhJM1NaN3YtRGRvdE0teGJtS3BMb1V4MGtBVjJiNFNVLWdISzZvU1ZUc3M3Y194cDRORHh3?oc=5",
-     "provider": "google_news"
+     "source": "SBS 뉴스",
+     "published_at": "2026-12-30T22:09:00+09:00",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917073",
+     "provider": "bing_news"
     },
     {
      "title": "장윤기 사건부터 스타벅스 '탱크데이'까지…분노·아픔의 전남광주",
      "source": "노컷뉴스",
-     "published_at": "2026-12-30T20:59:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHMlA3Q0JyNkR3Vl8tcWVVN0MtZWQ0ZC1CcUluaXMzRE9sV2VoTzhTbFBuekRoVUtXcnl3Vmk5WlE3Ry1IYkVGQngtTHc0MG81Tnc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "2026 전남일보 10대뉴스〉 여고생 살해 '장윤기 사건' 경찰 수사 논란",
-     "source": "전남일보|진일보",
-     "published_at": "2026-12-30T00:07:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoMkN6RjNBdVU0MVpWTDhfV3NRck5CSUNtbmJ1bjJYZHRfRnJrLUxIMkZGOUVPMmM0SkRsbE1UMjVUaVZrTDR3cE1ocU1sdmFlR3d0QXM5R19OX3RfSFk0RVNRM1FKQUhLMkdrSXkwYw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[뉴시스 선정 국내 10대 뉴스] '여고생 살해' 장윤기 사건과 경찰 부실수사 의혹",
-     "source": "뉴시스",
-     "published_at": "2026-12-26T06:20:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80Y1JJNW5KQTVtTmpoUDFPbGVkd2dHc0pLT3B4QmJSWmFxT0QzaTJKX2J1dmliTjlTQnJYbmNtWllOeDR5UjU3T1ZEOFFaT25Tb0VfLVNoUU00cGt5c05RU9IBeEFVX3lxTE5RaENjWG1uWU83TVhLRjluaUpBLUd1aWVjUUhFT0E1dVIyaEJyaG5ld3VLaXpwQ3hFbTR4MXlVSEpCMEtpcmF3UlBXeXF6SEsweXNLMENLajQyQnR3c0xfZnI5Mzk2MjNqcWFVZXlBN1hmRmVyc1lDZw?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-30T21:58:00+09:00",
+     "url": "https://www.nocutnews.co.kr/news/6629375",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2027-01-01T11:10:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "해양 오염",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 77,
-   "news_count": 73,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"\"바다에 쓰레기 더미 던져\"…해양 오염 우려 키운 행동에 '눈살'\" — 뉴시스 등 73건이 함께 보도됐어요.",
+   "heat_score": 76,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"[2027 신년사] 강용석 해양환경공단 이사장 “해양보호구역 넓히고 오염사고…\" — 한국농어민신문 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "해양 오염 문제",
     "해양 오염 사례",
@@ -153,19 +247,19 @@
    ],
    "related_topics": [
     {
-     "label": "해양오염",
-     "from": "news"
-    },
-    {
-     "label": "진도",
-     "from": "news"
-    },
-    {
      "label": "제주",
      "from": "news"
     },
     {
-     "label": "대응",
+     "label": "유조선",
+     "from": "news"
+    },
+    {
+     "label": "벙커C유",
+     "from": "news"
+    },
+    {
+     "label": "사고",
      "from": "news"
     },
     {
@@ -187,166 +281,166 @@
    ],
    "articles": [
     {
-     "title": "\"바다에 쓰레기 더미 던져\"…해양 오염 우려 키운 행동에 '눈살'",
-     "source": "뉴시스",
-     "published_at": "2027-01-01T12:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1EeUp3NmdlZWRzeXE2WE9vcHRKMENhMVBBT0RGR3ZwcThGX1YtV1Z6TkZUSTR0U0ZDODBzTzB5Y3lXMjVQc2w5dDFkTjFfcGh3WTNBWFVHempEck82UTFKNdIBeEFVX3lxTE5CTWtUNFBlM19GdzJCY24tV2gtVXMtUUEyWFdtMVlEaWFqNjdzM2V2VkZqNjlodktJbFgzMUl6MVR4N1U3eE4xYWhOTUVURFdILU8zU3pSRUEzbG96c2xSRjUzSHRHMVlieGEzcHc1Nk9DUzhZNDJUbg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[신년사] 강용석 해양환경공단 이사장, 갯벌·식생 복원 확대",
-     "source": "비건뉴스",
-     "published_at": "2027-01-01T10:33:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDVHVXLW9IcWJETTI3Ql9kR0sxUFp0Y2ptRXgwSXl6cjN3Y1NRaG5Za05oSXplWWpqbVpwaWtJLWtBMHlnSUR3dXpvR253b2JDaGlIYmJCNERlM3lwZEZfcFZLc2Y5dw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[현장] 김태현 의원 “정말 슬픕니다, 재앙입니다”…검은 기름에 뒤덮인 제주 바다에 분노",
-     "source": "뉴스N제주",
-     "published_at": "2027-01-01T03:05:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kQ2RFa0R3Znp0ZGpBM1Q3S29hcExVeTlBU2pCUGFVZnRDY0RWSExCOFhyVjdla21GUlhJT2xZbVpSZmNraVpTem9nUTNybUhKeTVaajJwb2VQU2hrUTlGNnBJaWx6UWNCVUYtVg?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "[2027 신년사] 강용석 해양환경공단 이사장 “해양보호구역 넓히고 오염사고 대응 강화”",
      "source": "한국농어민신문",
-     "published_at": "2027-01-01T00:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBucmVYaG5YM3Q4RHNqQVI4M3pFSmxmVWRCbnQ4YW5hYnBoSk1VaTJ1MF9VZ2tmRFo2VTJETHdDanU0ZFl1bG9QSTJwQU4xSmxEWUR1MXV5NnZLdVJneGpOdW9RYl9yVmFwd0RYRg?oc=5",
-     "provider": "google_news"
+     "published_at": "2027-01-01T01:00:00+09:00",
+     "url": "https://www.agrinet.co.kr/news/articleView.html?idxno=410053",
+     "provider": "bing_news"
     },
     {
-     "title": "제주 기름 유출, 오염된 바닷새 발견하면 신고부터",
-     "source": "비건뉴스",
-     "published_at": "2026-12-31T22:02:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zaHRyZ3BXdVlRUVg4VmVhYlhQRGNUOFU1OTdJdEZWMzVCRi12WG5oNW5XRC1pRERqU3ZSeXV6aS05TFFOTUlRNUxqS0ozVE1vSFZBSTg0a0pZdk9tSEFTYmVRY2ZqUQ?oc=5",
-     "provider": "google_news"
+     "title": "김광용 재난안전관리본부장, 제주 해양오염 사고 육상 방제 상황 점검",
+     "source": "연합뉴스",
+     "published_at": "2026-12-31T15:11:00+09:00",
+     "url": "https://www.yna.co.kr/view/PYH20261231089700013",
+     "provider": "bing_news"
+    },
+    {
+     "title": "[오늘의 주요일정·31일] 행안부, 해양오염 사고 방제 현장점검",
+     "source": "세이프타임즈",
+     "published_at": "2026-12-31T08:49:00+09:00",
+     "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=249079",
+     "provider": "bing_news"
+    },
+    {
+     "title": "경북 어업기술원 북부지원, 강도다리 등 양식수산물 미세플라스틱 검출·저감 연구 확대",
+     "source": "스페셜타임스",
+     "published_at": "2026-12-29T21:10:00+09:00",
+     "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=503550",
+     "provider": "bing_news"
+    },
+    {
+     "title": "진도 유조선 사고 유출 기름, 제주 본섬 3㎞ 앞까지 접근",
+     "source": "국민일보",
+     "published_at": "2026-12-29T12:27:00+09:00",
+     "url": "https://www.kmib.co.kr/article/20261229500409",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2027-01-01T11:00:00+09:00"
   },
   {
-   "rank": 3,
-   "keyword": "조세",
+   "rank": 4,
+   "keyword": "채널a",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "1000+",
-   "heat_score": 86,
-   "news_count": 94,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"새해 첫 메시지도 '조희대'…김민석 \"탄핵에 총력\"\" — 조세일보 등 94건이 함께 보도됐어요.",
+   "traffic": "100+",
+   "heat_score": 71,
+   "news_count": 10,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"배우 한상진, 2026 부산시 홍보대사 선정\" — KBS 뉴스 등 10건이 함께 보도됐어요.",
    "related_naver": [
-    "조세호",
-    "조셉트",
-    "조셉앤스테이시",
-    "조세 뜻",
-    "조세일보",
-    "조셉",
-    "조세심판원",
-    "조셉피자"
+    "채널a편성표",
+    "채널a 온에어",
+    "채널a 아나운서",
+    "채널a 번호",
+    "채널a 뉴스",
+    "채널A플러스",
+    "채널A 프라임 다큐 지구는 엄마다 늑대",
+    "채널a 앵커"
    ],
    "related_topics": [
     {
-     "label": "조세심판원",
+     "label": "이정현",
      "from": "news"
     },
     {
-     "label": "달라지는",
+     "label": "수사",
      "from": "news"
     },
     {
-     "label": "새해",
+     "label": "검찰총장",
      "from": "news"
     },
     {
-     "label": "세금",
+     "label": "유튜브",
      "from": "news"
     },
     {
-     "label": "조세호",
+     "label": "채널a 편성표",
      "from": "suggest"
     },
     {
-     "label": "조세호 논란",
+     "label": "채널a 온에어",
      "from": "suggest"
     },
     {
-     "label": "조세 뜻",
+     "label": "채널a 실시간",
      "from": "suggest"
     },
     {
-     "label": "조세 무리뉴",
+     "label": "채널a 뉴스 top 10",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "새해 첫 메시지도 '조희대'…김민석 \"탄핵에 총력\"",
-     "source": "조세일보",
-     "published_at": "2027-01-01T12:17:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wQWo1SU0waUdHd1ZCSWNmaEJiZzlCZXZlNzEtaWUtTXJIc0Q4UmxLMUkwWGkweXpleFJvUzc4LUlqeEgweEh1eWZKbTNHWlZmTnRZODlQa2xqZkFMSk5IRjZPdm1zV29pMEQzYXEwOA?oc=5",
-     "provider": "google_news"
+     "title": "배우 한상진, 2026 부산시 홍보대사 선정",
+     "source": "KBS 뉴스",
+     "published_at": "2027-01-01T01:00:00+09:00",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753781",
+     "provider": "bing_news"
     },
     {
-     "title": "트럼프, 캐나다차 관세 25→35%…부품까지 겨눴다",
-     "source": "조세일보",
-     "published_at": "2027-01-01T12:10:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TWlI3U2xJdU0xN1Y1Nm85SU1TZTJ1ZDdLVVJ6dVAwNmxYMGplaHNEbHZkZE5fQXYtVEZZNGRKcWxGSFZFZXQwcEg3dDlIdGw2MlFxUmM0d2N6ZFlOYWduM0dRc2NTNlhFanBYTkxzSQ?oc=5",
-     "provider": "google_news"
+     "title": "'에일리 前남편' 최시훈, 부부 유튜브 채널 가져갔다…\"나중에 인사드리겠습니다\"",
+     "source": "네이트 뉴스",
+     "published_at": "2026-12-31T01:00:00+09:00",
+     "url": "https://news.nate.com/view/20261231n13214",
+     "provider": "bing_news"
     },
     {
-     "title": "트럼프의 '워싱턴 정원 가꾸기' 사업들, 새해 전 몰아치기 표결",
-     "source": "조세금융신문",
-     "published_at": "2027-01-01T08:54:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qdVl5S2VnUjF2bjJPZUlwazJ6MGZfdWVjQmZ3TkpsQ2JJYUdMY3lwNEFULXpFYmU5SXc1NVRtYWkwZlJqckhiZ2FMRzN2ZjRLYUhnMzlweFYzb0dUOTFyTEs4aw?oc=5",
-     "provider": "google_news"
+     "title": "李대통령, 검찰총장에 ‘채널A 검언유착 의혹’ 수사 지휘 이정현 검사 지명",
+     "source": "미디어오늘",
+     "published_at": "2026-12-30T19:21:00+09:00",
+     "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339453",
+     "provider": "bing_news"
     },
     {
-     "title": "전기차 세금혜택 줄어든다…개별소비세·취득세 점점 축소",
-     "source": "부산일보",
-     "published_at": "2027-01-01T08:47:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCVEs0bUd6Y3l5YVZveUJYN0Jlc0NlTEFSNUxOZTJkOG00MG5Zckg2LXV5QkFHQ3Vfc25OZFh0dUZjWmxUSkRDbkFmSW5RRWNYbWRDOE5jNFN3V1lseVZBN2cyQ3RPU0xBWVNvZGVsYi1sRGJT?oc=5",
-     "provider": "google_news"
+     "title": "이 대통령, 초대 공소청장 후보로 이정현 지명···‘채널A 수사’ 때 윤석열과 대립",
+     "source": "경향신문",
+     "published_at": "2026-12-30T17:51:00+09:00",
+     "url": "https://www.khan.co.kr/article/202612301501001",
+     "provider": "bing_news"
     },
     {
-     "title": "[새해 달라지는 장보기②] 간장·식용유·물엿도 ‘GMO 완전표시’",
-     "source": "조세금융신문",
-     "published_at": "2027-01-01T08:31:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Ick5KSGxLZG93Ym84SjAxUm55dHFDVk4zdW1NcU9zcWl0UG1nckxxQTFhM0oyekZnQ190N0x0aGtSOGNmdU1xRTBTTi1WWFRiM1VBYjV4ZTI0YzJFeklmckRJZw?oc=5",
-     "provider": "google_news"
+     "title": "이태성 류효영 프러포즈 “이거 내 로망이었어”",
+     "source": "재경일보",
+     "published_at": "2026-12-30T17:51:00+09:00",
+     "url": "https://news.jkn.co.kr/post/1212175",
+     "provider": "bing_news"
     }
    ],
-   "pub_at": "2027-01-01T10:50:00+09:00"
+   "pub_at": "2027-01-01T11:00:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "김상환",
-   "prev_rank": 1,
-   "rank_change": "▼3",
+   "prev_rank": 4,
+   "rank_change": "▼1",
    "traffic": "2000+",
-   "heat_score": 86,
-   "news_count": 91,
+   "heat_score": 84,
+   "news_count": 12,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"천대엽 “사법부 본령 지킬 것” 김상환 “겸허한 자세로 국민신뢰 보답”\" — 세계일보 등 91건이 함께 보도됐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"김상환 헌법재판소장 \"갈등 넘어 헌법적 가치로 사회통합\"…독립·공정성 강조\" — 한국NGO신문 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "김상환 헌재소장"
    ],
    "related_topics": [
     {
-     "label": "오영준",
-     "from": "news"
-    },
-    {
-     "label": "조희대",
-     "from": "news"
-    },
-    {
      "label": "헌재소장",
      "from": "news"
     },
     {
-     "label": "회피",
+     "label": "숙고",
+     "from": "news"
+    },
+    {
+     "label": "첨예한",
+     "from": "news"
+    },
+    {
+     "label": "깊이",
      "from": "news"
     },
     {
@@ -368,54 +462,54 @@
    ],
    "articles": [
     {
-     "title": "천대엽 “사법부 본령 지킬 것” 김상환 “겸허한 자세로 국민신뢰 보답”",
-     "source": "세계일보",
-     "published_at": "2027-01-01T05:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAweUtKNk54UTFFeEhmUUtjU0ppSzUwVDBrZFk1T0pucVVwcVdDcVRIemw1dmZBSnZTUG5DWk93dDdxeXNSVXFCLVE3UHV0UUlVeTM4eTNmZ9IBV0FVX3lxTFAweUtKNk54UTFFeEhmUUtjU0ppSzUwVDBrZFk1T0pucVVwcVdDcVRIemw1dmZBSnZTUG5DWk93dDdxeXNSVXFCLVE3UHV0UUlVeTM4eTNmZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "장동혁 '김상환 헌재소장 형이 민주당 김준환 의원…형이 보낸 曺탄핵안 동생이 판결'",
-     "source": "뉴스통",
-     "published_at": "2027-01-01T03:45:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWlBhanFOOVp5S3JjVEljVktvX2dYUVZocGtzV0JWSDJ5U2FHZjNzdFlSNW9tVVlGREYwWHBjVkJJdGp0amJqdi02TzB1UDZILVJra3lVQm13UFdtMWxhYXNnYlU1OHQ2MVJaZmJuV25lLWVabGdrN21COU5DN3RsYU14YkdoRlpFMl9mMVpVZTR2NUNaWkVTM0I3a2l5UzIzcU91MzFRVC1VZDlrVnN2Wi1JaGlrdzA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "천대엽 “사법부 초유 비상상황 빨리 해소되길”",
-     "source": "동아일보",
-     "published_at": "2027-01-01T01:40:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QLWNPS01uemZaNnk4Y0JIQVlEUU5UTUVlNHRmS0FSWWstWWxCRzFDRk9MYnROSlJ1T0ZtTVBaLTh1QjE5MVd1c3ZVYldvNFdHS1ZST2pFU01iQ1dhNFBRTXJ2d2lUanVZUEtqZjE5ZkpZTGNyT2fSAWZBVV95cUxNNS1pTmpxejFfZW1mRE1IWTNCM3JwbDVxd05iY09pcXpPSkdSWHV6UzdsX2dweVNFSFhSbnFOYjN2R3RCZFEyMFJuNkhJS2ZTX1BpUEd3d0pmcEN2TEFOWm9qTVRyblE?oc=5",
-     "provider": "google_news"
+     "title": "김상환 헌법재판소장 \"갈등 넘어 헌법적 가치로 사회통합\"…독립·공정성 강조",
+     "source": "한국NGO신문",
+     "published_at": "2027-01-01T00:13:00+09:00",
+     "url": "https://www.ngonews.kr/news/articleView.html?idxno=247654",
+     "provider": "bing_news"
     },
     {
      "title": "천대엽 “비상 상황 빨리 해소를” 김상환 “첨예한 사건 깊이 숙고”",
      "source": "서울신문",
-     "published_at": "2026-12-31T22:47:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zczY0ZXpZaVZ2X01HSGs4MFhfTzFodDBZS05MbXljcUJXQk9ZQXBsNWpORGRscEpFQUVqYUxSVF9HcEtSTHU0Q193QXBMck9KUXlZaVRFTTRzQ0cyUHR0TlJaQjRBMTY5czR3MFp5dktFRVJD?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-31T23:47:00+09:00",
+     "url": "https://m.seoul.co.kr/news/society/law/2027/01/01/20270101006006",
+     "provider": "bing_news"
     },
     {
-     "title": "[신년사] 김상환 헌법재판소장 \"갈등 넘어 헌법적 가치로 사회통합\"…독립·공정성 강조",
-     "source": "한국NGO신문",
-     "published_at": "2026-12-31T22:10:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95ZUZDaU9GQWdJOHNzY0haSHM3RmhSLWViWklFYVNKUEdLeTRQb3kwSk1SRFFGQTJ2NDQ4RXFPMEVhcVFad0pXcFdsVTRqaFNfVURJSTBsWTRGUEpqbGtwRHhsZE9HeUN5?oc=5",
-     "provider": "google_news"
+     "title": "김상환 헌재소장 \"헌법재판 독립성·공정성 지키겠다\"",
+     "source": "연합뉴스",
+     "published_at": "2026-12-31T19:56:00+09:00",
+     "url": "https://www.yna.co.kr/view/MYH20270101006300038",
+     "provider": "bing_news"
+    },
+    {
+     "title": "김상환 헌법재판소장 “국민의 신뢰, 헌재가 지켜야 할 소중한 가치”",
+     "source": "로리더",
+     "published_at": "2026-12-31T16:10:00+09:00",
+     "url": "https://www.lawleader.co.kr/news/articleView.html?idxno=20763",
+     "provider": "bing_news"
+    },
+    {
+     "title": "천대엽 “사법부 본령 지킬 것” 김상환 “겸허한 자세로 국민신뢰 보답”",
+     "source": "세계일보",
+     "published_at": "2026-12-31T16:00:00+09:00",
+     "url": "https://www.segye.com/newsView/20261231510610",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2027-01-01T10:30:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "여자 월드컵",
-   "prev_rank": 2,
-   "rank_change": "▼3",
-   "traffic": "200+",
-   "heat_score": 63,
-   "news_count": 20,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"여자 월드컵 6월 개막…한국, 노르웨이·독일과 격돌\" — 재경일보 등 20건이 함께 보도됐어요.",
+   "prev_rank": 5,
+   "rank_change": "▼1",
+   "traffic": "500+",
+   "heat_score": 73,
+   "news_count": 11,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"여자월드컵·프리미어12·아시안컵…2027년에도 이어지는 땀의 그라운드\" — 한겨레 on MSN 등 11건이 함께 보도됐어요.",
    "related_naver": [
     "2027 여자 월드컵",
     "여자 월드컵 조추첨",
@@ -432,15 +526,15 @@
      "from": "news"
     },
     {
-     "label": "올림픽",
+     "label": "2026년",
      "from": "news"
     },
     {
-     "label": "한국",
+     "label": "아시안컵",
      "from": "news"
     },
     {
-     "label": "세계",
+     "label": "축구는",
      "from": "news"
     },
     {
@@ -462,54 +556,54 @@
    ],
    "articles": [
     {
-     "title": "여자 월드컵 6월 개막…한국, 노르웨이·독일과 격돌",
-     "source": "재경일보",
-     "published_at": "2027-01-01T11:52:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5lcVNnaXNlYzBlT3U2WmFnQ0t6ZlFxeTh6TzJLTzlfYmFuUVdwZ1JWc2xTX3MtNVlqS0V1SnowQjlVazIyU0Q5VUJiOA?oc=5",
-     "provider": "google_news"
+     "title": "여자월드컵·프리미어12·아시안컵…2027년에도 이어지는 땀의 그라운드",
+     "source": "한겨레 on MSN",
+     "published_at": "2027-01-01T01:37:39+09:00",
+     "url": "https://www.msn.com/ko-kr/sports/other/%EC%97%AC%EC%9E%90%EC%9B%94%EB%93%9C%EC%BB%B5-%ED%94%84%EB%A6%AC%EB%AF%B8%EC%96%B412-%EC%95%84%EC%8B%9C%EC%95%88%EC%BB%B5-2027%EB%85%84%EC%97%90%EB%8F%84-%EC%9D%B4%EC%96%B4%EC%A7%80%EB%8A%94-%EB%95%80%EC%9D%98-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C/ar-AA2kHBZC",
+     "provider": "bing_news"
     },
     {
-     "title": "여자 월드컵 6월 브라질서 개막…한국 대표팀 16강 도전",
-     "source": "재경일보",
-     "published_at": "2027-01-01T11:30:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zQjcxdVlYczVMX1NORFBEalk1QkhHV0JvbW9fLUJManB3OGNzSDdJblBWVmltbnRDeVZFcEJYUldTSEo2MUVrMVA3bw?oc=5",
-     "provider": "google_news"
+     "title": "여자 월드컵, 유니버시아드, 올림픽 예선, 아시안컵... '붉은 양의 해' 2027년도 스포츠 행사는 '풍년'",
+     "source": "매일경제 on MSN",
+     "published_at": "2026-12-31T23:00:00+09:00",
+     "url": "https://www.msn.com/ko-kr/news/other/%EC%97%AC%EC%9E%90-%EC%9B%94%EB%93%9C%EC%BB%B5-%EC%9C%A0%EB%8B%88%EB%B2%84%EC%8B%9C%EC%95%84%EB%93%9C-%EC%98%AC%EB%A6%BC%ED%94%BD-%EC%98%88%EC%84%A0-%EC%95%84%EC%8B%9C%EC%95%88%EC%BB%B5-%EB%B6%89%EC%9D%80-%EC%96%91%EC%9D%98-%ED%95%B4-2027%EB%85%84%EB%8F%84-%EC%8A%A4%ED%8F%AC%EC%B8%A0-%ED%96%89%EC%82%AC%EB%8A%94-%ED%92%8D%EB%85%84/ar-AA2kHrmP",
+     "provider": "bing_news"
     },
     {
-     "title": "2027년 가장 기대되는 세계 스포츠 이벤트 10선",
-     "source": "Vietnam.vn",
-     "published_at": "2027-01-01T09:42:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPclNXU0FIOHBTVkxuYXU2WVR1UGJZSmIxUlR5NXpnNVRhSmN5aFMyQ3hUNWRBNnpQcjJmbk9FTzZ2Qm5yX3AwS0xsTnpZbVFRS01ld1N6ZTVtYVZWT1kwdWJSM04zcmN4LWVLMFdtMHRZbk1rcUowekdRem5aT1NOaTZaWFo3aG10?oc=5",
-     "provider": "google_news"
+     "title": "[오피셜]창단 43년 만에 첫 외국인 사령탑!...울산, 'ACL 우승+월드컵 32강' 호주 출신 토니 포포비치 감독 선임",
+     "source": "스포츠조선",
+     "published_at": "2026-12-31T20:14:00+09:00",
+     "url": "https://www.sportschosun.com/football/2026-12-31/202612310100180000013604",
+     "provider": "bing_news"
     },
     {
-     "title": "여자월드컵·프리미어12…2027년에도 이어지는 땀의 그라운드",
-     "source": "한겨레",
-     "published_at": "2027-01-01T09:37:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uVTZpS0lqRVB5OUtfVjdZSmVlV2J3VHRCX09EQ29CM0lRSWtCWWl5VkliLUNnRzhGVEF5LWc4VzdORFNWSHV4cWtFWW9mZHBFOHotMGE3NjZwa0RWbXl0WTgxZEtaX1VhVEVEbnlJZw?oc=5",
-     "provider": "google_news"
+     "title": "홍명보·손흥민·김도영·안세영까지, 2026년 스포츠 '10번의' 장면",
+     "source": "뉴데일리",
+     "published_at": "2026-12-31T08:00:00+09:00",
+     "url": "https://www.newdaily.co.kr/site/data/html/2026/12/30/2026123050090.html",
+     "provider": "bing_news"
     },
     {
-     "title": "올림픽·월드컵 없어도 숨 가쁜 정미년 스포츠…무엇이 바뀌나[2027 달라지는 것]",
-     "source": "데일리안",
-     "published_at": "2027-01-01T09:15:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOV0Vyal9yME5QMU5mRjRlSUh1clB1RmZ1QVdIdkN0X09xbDdZQjV0bjh5ckkyc0plMm1EcHRMaGRRdklJVlpCWkZhSndhaHZNUjBjNHljVHdHT2pTTFdMLVdsNzNYNUx2ZlNlSmQwYmc3Y0R1NlBiTE4zZVNXM0VYakVFZEJubktiV0pPTHJ5RTBqU0J4VS1uMm9wSTJMcFh3Sk5YbWt6QjdIUVM0cGh6dnBfM0Y3R3NPRzlTd0hxbWt3eW5BQW5kZTBlbnBQOGRnWEsyYzdFV1hHV0hJcmFtMFg3OHR0blp5ajl0NVZhdHowTEdoaVNsSGdEd3pTTjdXek1CRXF1WVItSGdIeXJtNG10bjZMZlU?oc=5",
-     "provider": "google_news"
+     "title": "⑩ ‘칸테라’의 힘, 재능은 타고나지만 챔피언은 만들어진다",
+     "source": "스포츠경향",
+     "published_at": "2026-12-30T18:28:00+09:00",
+     "url": "https://sports.khan.co.kr/article/202612301729003",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2027-01-01T10:20:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "대구신문",
-   "prev_rank": 3,
-   "rank_change": "▼3",
+   "prev_rank": 6,
+   "rank_change": "▼1",
    "traffic": "5000+",
-   "heat_score": 85,
-   "news_count": 100,
+   "heat_score": 52,
+   "news_count": 0,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"“새해 첫 해 보며 소원 빌어요”…대구 동촌유원지 해맞이 인파\" — 대구신문 등 100건이 함께 보도됐어요.",
+   "news_provider": "",
+   "summary": "아직 잡힌 기사가 없어요. 검색량 5000+으로 TOP 10에 올랐어요.",
    "related_naver": [
     "대구 신문사",
     "대구 신문 파는 곳",
@@ -521,22 +615,6 @@
     "대구 신문 가판대"
    ],
    "related_topics": [
-    {
-     "label": "기탁",
-     "from": "news"
-    },
-    {
-     "label": "전국",
-     "from": "news"
-    },
-    {
-     "label": "수상",
-     "from": "news"
-    },
-    {
-     "label": "AI",
-     "from": "news"
-    },
     {
      "label": "대구신문 디카시 공모전",
      "from": "suggest"
@@ -552,58 +630,30 @@
     {
      "label": "대구신문 pdf",
      "from": "suggest"
+    },
+    {
+     "label": "대구신문 오늘의 운세",
+     "from": "suggest"
+    },
+    {
+     "label": "대구신문 홈페이지",
+     "from": "suggest"
     }
    ],
-   "articles": [
-    {
-     "title": "“새해 첫 해 보며 소원 빌어요”…대구 동촌유원지 해맞이 인파",
-     "source": "대구신문",
-     "published_at": "2027-01-01T11:05:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZM0tFUE5ReWgyLXo4dFlxVjdmdFN5TkN0dms5SGhhUUphZ3VPdnNlUWJmUXNhcGxSQjJyN0lxUVUyVkJ4YTU3Yk9DRzBPWlZlWGVXMlBDUjdGd1JUWDBtMEY3d21yU01LUWFz?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "경주시 공무원 등 한국인 2명, 캄보디아 구금 18일 만에 석방",
-     "source": "대구신문",
-     "published_at": "2026-12-31T20:50:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LcWhyLXhTOVVpVHlBR0JEQ3o5aHdiSGNuMVhUeVlKNTFVam9fZUd3VU1iUm9nQmFMbldWMklPdTFqa2hjRkhyUDh6VG9IbG04aU9hZk12bnFKWnFkUjhCdzBmZzRxb0NXVXRV?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "대구·경북 대학가 '조희대 규탄' 들불…11개 대학 총회 가결, 새해에도 확산",
-     "source": "대구신문",
-     "published_at": "2026-12-31T20:37:29+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BUm1NRlFaZ3lVTExMMUxTUmNMNk8xN0daRHpVNkI0bXhRWHJ1WV9jNk9oVWs0YnRIdGxWdHlsSHJVQld4cXRUTnBzcTEyNnNuZmJobjdvakhKYkpuQUdUX2xWLUNiMzRDQ0E0?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "대구 강북소방서장에 서동진 전 대구119특수대응단장 취임",
-     "source": "대구신문",
-     "published_at": "2026-12-31T16:53:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04WmNWeEpmeU1HTmJoN0U3Q3lZczdOeXJFWEJ6RlJsNER5MzA5Wm5OWjJkNHBXcHJTcVBWZWlZNUpRSFFJT2RrVFptRXptZndsanF6QUlPc1dxZTVwQlMzTlI4WmZjZ1k1QkQ4?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "전국 대학 총학생회, 오는 8일 2차 총궐기 예고…정치권에 답변 촉구",
-     "source": "대구신문",
-     "published_at": "2026-12-31T16:43:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNZ1hNTzBERkNvV3czX3gwQ1NkWnpfZEJMdjIxcDlOZkswazdmZVdvVkl3VkVYSkxsc05ZV25ud1d6aDRIV1ZES3BodGpYWDJxSHFFOFZfVzJha3BuX2lGQU4taHotTnA2Vkc0?oc=5",
-     "provider": "google_news"
-    }
-   ],
+   "articles": [],
    "pub_at": "2027-01-01T10:10:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "용인반도체클러스터",
-   "prev_rank": 4,
-   "rank_change": "▼3",
+   "prev_rank": 7,
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 73,
-   "news_count": 82,
-   "news_new_1h": 3,
-   "news_provider": "Google News",
-   "summary": "\"용인반도체매가시티 본격 가동...26만5000톤 공업용수 공급으로 반도체 생산…\" — 투어코리아 등 82건이 함께 보도됐어요.",
+   "heat_score": 71,
+   "news_count": 11,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"용인반도체클러스터 공업용수 공급 개시…하루 최대 '26만5000톤'\" — 전자신문 등 11건이 함께 보도됐어요.",
    "related_naver": [
     "용인 반도체 클러스터",
     "용인 반도체 클러스터 아파트",
@@ -616,19 +666,19 @@
    ],
    "related_topics": [
     {
-     "label": "수주",
+     "label": "이상일",
      "from": "news"
     },
     {
-     "label": "SK하이닉스",
+     "label": "공업용수",
      "from": "news"
     },
     {
-     "label": "동부건설",
+     "label": "공급",
      "from": "news"
     },
     {
-     "label": "공사",
+     "label": "하루",
      "from": "news"
     },
     {
@@ -650,54 +700,54 @@
    ],
    "articles": [
     {
-     "title": "용인반도체매가시티 본격 가동...26만5000톤 공업용수 공급으로 반도체 생산 본격화",
-     "source": "투어코리아",
-     "published_at": "2027-01-01T11:56:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPZG0taGZHTEV1QmZ3Y1I1Mk5lZm5RbE9nRk4wUkRKOFhiSWgxdWFlRnA1c0ZvSlVqQ3lUbHNaeVc4ZkREX2RPdjNJSk8yQW5jNzhoT3lJRWhWX0NxUE9WZURQOHBwMl9Qd2o5NjJn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "용인반도체클러스터 공업용수 1단계 가동..하루 최대 26만5000t 공급",
-     "source": "일간경기",
-     "published_at": "2027-01-01T11:43:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1V0IwUFhtWEtRbVNTbVVyRE5QNDQ5b1NxMzJMUUFSVGwyUENjbk1MNjJheTJIWE1aWTliZDYtZ2x4dFZBRm1KZVk1VzRlYVg1aDlzaGc2QXFVckI2el9NX0Z6a3o3VGZa?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "용인반도체클러스터 공업용수 공급 시작…하루 26만5000톤",
-     "source": "재경일보",
-     "published_at": "2027-01-01T11:20:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0zN2p6OUM3NllYVDRSUUpneDRiaWVrWnIzdnk4VmJjbEt3S3huNzUzT2VDUTBBaGczV29lR0gyWkx3Z01FRkNWM25kcw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이상일 용인특례시장 “세계 최대 반도체 메가클러스터 완성… 용인 르네상스 시즌2 본격 추진”",
-     "source": "경기포커스",
-     "published_at": "2027-01-01T11:13:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PUmZWRDZsaTZ1R0NCcFI5b2NfVzJ6VGFaNjR1SFBwSUFJdEg3UGhwbldmZFRlcEU3bzJCaVc1SnJpam5tZFFQQlNWVHMtSkZCcU85ajlPSmlQc1lESGJRN2N2aDRSRmJYeEFYTg?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "용인반도체클러스터 공업용수 공급 개시…하루 최대 '26만5000톤'",
      "source": "전자신문",
-     "published_at": "2027-01-01T10:53:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDOTJtVFNRWjdGRUgxdzNGYmZXLXYtQlg4SmNUYm9FT2JabHF5WnBabjlfTFZ1QW9fZ3NJVTRpWkpsWFVJdEQ2SHRjbEtEZw?oc=5",
-     "provider": "google_news"
+     "published_at": "2027-01-01T04:26:00+09:00",
+     "url": "https://www.etnews.com/20270101000055",
+     "provider": "bing_news"
+    },
+    {
+     "title": "새해 첫날 ‘용인반도체클러스터’ 1단계 공업용수 공급 시작…하루 26.5만톤",
+     "source": "서울신문",
+     "published_at": "2027-01-01T04:26:00+09:00",
+     "url": "https://www.seoul.co.kr/news/publicnews/local_govern/2027/01/01/20270101500021",
+     "provider": "bing_news"
+    },
+    {
+     "title": "용인특례시 이상일 시장, \"새해에도 새 역사 만들 것\"",
+     "source": "메트로신문",
+     "published_at": "2027-01-01T04:26:00+09:00",
+     "url": "https://www.metroseoul.co.kr/article/20261231500346",
+     "provider": "bing_news"
+    },
+    {
+     "title": "이상일 “‘용인반도체클러스터’ 1일 26.5만톤 공업용수 공급 시작”",
+     "source": "스포츠서울 on MSN",
+     "published_at": "2027-01-01T02:16:13+09:00",
+     "url": "https://www.msn.com/ko-kr/news/other/%EC%9D%B4%EC%83%81%EC%9D%BC-%EC%9A%A9%EC%9D%B8%EB%B0%98%EB%8F%84%EC%B2%B4%ED%81%B4%EB%9F%AC%EC%8A%A4%ED%84%B0-1%EC%9D%BC-26-5%EB%A7%8C%ED%86%A4-%EA%B3%B5%EC%97%85%EC%9A%A9%EC%88%98-%EA%B3%B5%EA%B8%89-%EC%8B%9C%EC%9E%91/ar-AA2kI6Rc",
+     "provider": "bing_news"
+    },
+    {
+     "title": "[신년사] 이상일 용인특례시장",
+     "source": "용인시민신문",
+     "published_at": "2026-12-31T20:55:00+09:00",
+     "url": "https://www.yongin21.co.kr/news/articleView.html?idxno=86272",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2027-01-01T10:00:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "구금",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 8,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 60,
-   "news_count": 92,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"경주시 공무원 등 캄보디아 구금 한국인 2명…18일 만에 석방\" — 아이뉴스24 등 92건이 함께 보도됐어요.",
+   "heat_score": 58,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"캄보디아 구금 경주시 공무원 등 2명 18일 만에 풀려나\" — 뉴스클레임 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "구금 뜻",
     "캄보디아 구금",
@@ -710,7 +760,7 @@
    ],
    "related_topics": [
     {
-     "label": "공무원",
+     "label": "캄보디아",
      "from": "news"
     },
     {
@@ -718,7 +768,7 @@
      "from": "news"
     },
     {
-     "label": "캄보디아",
+     "label": "공무원",
      "from": "news"
     },
     {
@@ -734,64 +784,64 @@
      "from": "suggest"
     },
     {
-     "label": "구금하다",
+     "label": "구금산 회의",
      "from": "suggest"
     },
     {
-     "label": "구금 구속 차이",
+     "label": "구금하다",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "경주시 공무원 등 캄보디아 구금 한국인 2명…18일 만에 석방",
-     "source": "아이뉴스24",
-     "published_at": "2027-01-01T11:36:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9DTVFHeXBiTHhGVVEySE1NSnRQR1puVlNiV3Y0ZmFNNGdiNVBQRkFCWjJFR3NBNllQRldsMjRRWGRmbHdhSU9LSU1XTnY?oc=5",
-     "provider": "google_news"
+     "title": "캄보디아 구금 경주시 공무원 등 2명 18일 만에 풀려나",
+     "source": "뉴스클레임",
+     "published_at": "2027-01-01T04:26:00+09:00",
+     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089594",
+     "provider": "bing_news"
     },
     {
-     "title": "경주시, 캄보디아 구금 공무원·통역사 18일 만에 석방…불구속 상태로 현지 재판 대응",
-     "source": "메트로신문",
-     "published_at": "2027-01-01T11:00:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RWWRFRXBnTVlEYUJ2SVdCdWtaR0JpNTRtZmhXa1BmYUg3VTVWMVlNQ2RPM01NTlNNTU1ROXE5YXlsUndNYVl2b0ZxYW82NXNGMUE5dG5qVlNFcFlTYWNUcA?oc=5",
-     "provider": "google_news"
+     "title": "캄보디아 구금 경주시 공무원 등 한국인 2명 18일 만에 석방···현지서 불구속 상태 재판",
+     "source": "주간경향",
+     "published_at": "2027-01-01T00:41:00+09:00",
+     "url": "https://weekly.khan.co.kr/article/202612312250001",
+     "provider": "bing_news"
     },
     {
-     "title": "‘캄보디아 구금’ 사태에…경북도, 계절노동자 도입 실태 파악 나서",
+     "title": "캄보디아 구금 경주시 공무원·통역사 한국인 2명 18일 만에 석방",
+     "source": "데일리안 on MSN",
+     "published_at": "2027-01-01T00:36:00+09:00",
+     "url": "https://www.msn.com/ko-kr/news/news/%EC%BA%84%EB%B3%B4%EB%94%94%EC%95%84-%EA%B5%AC%EA%B8%88-%EA%B2%BD%EC%A3%BC%EC%8B%9C-%EA%B3%B5%EB%AC%B4%EC%9B%90-%ED%86%B5%EC%97%AD%EC%82%AC-%ED%95%9C%EA%B5%AD%EC%9D%B8-2%EB%AA%85-18%EC%9D%BC-%EB%A7%8C%EC%97%90-%EC%84%9D%EB%B0%A9/ar-AA2kHVMn",
+     "provider": "bing_news"
+    },
+    {
+     "title": "캄보디아 구금 경주시 공무원 등 한국인 2명 석방",
+     "source": "한국경제",
+     "published_at": "2027-01-01T00:06:00+09:00",
+     "url": "https://www.hankyung.com/article/202612314421h",
+     "provider": "bing_news"
+    },
+    {
+     "title": "‘캄보디아 구금’ 경주시 공무원 등 한국인 2명, 18일 만에 석방",
      "source": "한겨레",
-     "published_at": "2027-01-01T10:46:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZUkNGazJEWndXdmRUdDNoZndZbGVZRU5FUThEYzdjUVJiMWN6Rmc4X1JOcmFUUWJRcl9QVzN5WVhpNUczSlVFR0g5a1l5el9RQzdiRV9tU3BKc3dTdDZzbjZ4RzU?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "경주시 공무원 등 캄보디아 구금 한국인 2명 석방… 18일간의 기다림 '끝' 자유의 몸 됐다",
-     "source": "폴리뉴스 Polinews",
-     "published_at": "2027-01-01T10:37:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yUDBhZ1JTT0FlcWFjYmZ2VUxnLTByb01QNXpqUEZJNzZyQnRKanZINVRkWmh5c2l0S1BOVjIxUWRLQVZZaWVnbzFKdXJhY1llN1p4cXJ2MFNZSkNmQ2daUjI4Si1oTUwxZlNhRzlR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "캄보디아 구금 경주시 공무원 18일 만에 석방…외교·행정 공조 결실",
-     "source": "경북일보",
-     "published_at": "2027-01-01T10:25:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95QVNacmFlQngxLXRLSElNazdPM1IwcTktVGg3TmZkb2NJc1FTdFVKbEc1SGdRblpacW05MW1PNlloUEJWYlBJR1FUcWl5R08yUEQ0V2E5VXZSMDVWUnVTWFVkRGpUZkJyWjZQQzhtTQ?oc=5",
-     "provider": "google_news"
+     "published_at": "2026-12-31T23:11:00+09:00",
+     "url": "https://www.hani.co.kr/arti/area/yeongnam/1294590.html",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2027-01-01T10:00:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "신춘문예",
-   "prev_rank": 5,
-   "rank_change": "▼4",
+   "prev_rank": 9,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 57,
-   "news_count": 96,
+   "heat_score": 53,
+   "news_count": 10,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"[2027 부산일보 신춘문예] 문학의 새봄 기대해주세요\" — 부산일보 등 96건이 함께 보도됐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"[2027 부산일보 신춘문예] 문학의 새봄 기대해주세요\" — 부산일보 등 10건이 함께 보도됐어요.",
    "related_naver": [
     "2027 신춘문예",
     "신춘문예 연락",
@@ -804,7 +854,7 @@
    ],
    "related_topics": [
     {
-     "label": "부문",
+     "label": "심사평",
      "from": "news"
     },
     {
@@ -813,10 +863,6 @@
     },
     {
      "label": "부산일보",
-     "from": "news"
-    },
-    {
-     "label": "심사평",
      "from": "news"
     },
     {
@@ -834,91 +880,50 @@
     {
      "label": "신춘문예 2026 일정",
      "from": "suggest"
+    },
+    {
+     "label": "신춘문예 2027",
+     "from": "suggest"
     }
    ],
    "articles": [
     {
      "title": "[2027 부산일보 신춘문예] 문학의 새봄 기대해주세요",
      "source": "부산일보",
-     "published_at": "2027-01-01T07:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UZ0huaHZaMVJXNmUwMTZJQ0V2cGN4b3Nyd1ZHN04zZ2REV1p3TEE0UjdIX2cxOU5mTHRocTRPcDdjdGxMQ29GNjd1MmZLNGFxZWVJZ3VGQWJ5M2dGNnFNMXc1Z1JCbEhSdUg1Qm1SdS1FcTkt?oc=5",
-     "provider": "google_news"
+     "published_at": "2027-01-01T04:26:00+09:00",
+     "url": "https://mobile.busan.com/view/election/view.php?code=2026123114211650236",
+     "provider": "bing_news"
     },
     {
-     "title": "[2027 부산일보 신춘문예-시 당선 소감] “시 쓰기는 이름 없는 것들의 이야기를 듣는 과정”",
+     "title": "[2027 부산일보 신춘문예-아동문학 심사평] 어린이의 삶과 밀접한 소재로 탄탄하게 엮은 판타지",
      "source": "부산일보",
-     "published_at": "2027-01-01T07:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9CTGVrMmM1dGdkcjlhR2d1bUFvT3dwN0pvZkhPNlRtWUdKSV9uTGhyem9NRzhiVDVfbG9jSVg4OEVuNHZfeTd5S3lndm9jN3dSUDZwZnJoTGQxR2VVNE9nM1RxUmRpM1FsN2M0TVdrbl84RldO?oc=5",
-     "provider": "google_news"
+     "published_at": "2027-01-01T04:26:00+09:00",
+     "url": "https://mobile.busan.com/view/election/view.php?code=2026123020461170454",
+     "provider": "bing_news"
     },
     {
-     "title": "[2027 부산일보 신춘문예-희곡 심사평] 당선작, 인간을 바라보는 은유·무대 이해 수준 뛰어나",
-     "source": "부산일보",
-     "published_at": "2027-01-01T07:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50WlZLbXNITkFHU0pQdDVib3NGNko3bXV0OEtfTGJpZFFlM1NrZHZaSWNPNF83U0o0Mk5QX2trSXVjUl94TGNJY0VTS2pqOWpyMkxScl92bi11ekNvVmdwVVZqa2ZJbkp6c0tPZVEtbHVseTMxNkZQS0ZNcw?oc=5",
-     "provider": "google_news"
+     "title": "[2027 매일신춘문예] 시조 부문 심사평",
+     "source": "매일신문",
+     "published_at": "2027-01-01T01:30:00+09:00",
+     "url": "https://www.imaeil.com/page/view/2026121510230134261",
+     "provider": "bing_news"
     },
     {
-     "title": "[2027 부산일보 신춘문예-희곡 당선 소감] “세계를 사랑하면서 그 세계로부터 벗어나고자 노력”",
-     "source": "부산일보",
-     "published_at": "2027-01-01T07:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81bWljQXVjc3BVcDZjWHYyc2YwTkRVbWRvNDRtTkd4WkpsdGRiNHNXMDVkX0ZJNEdRazVEempqSUpSRmxCYXNiQ2hSdW53VjBwU0JFZjJyWUd4RGp1cGRlWTF0and5b2JfWVVYYk1lQmNKVFJG?oc=5",
-     "provider": "google_news"
+     "title": "[신춘문예-시 당선작] 벽의 눈금-김은총",
+     "source": "농민신문",
+     "published_at": "2027-01-01T01:00:00+09:00",
+     "url": "https://www.nongmin.com/article/20261229500530",
+     "provider": "bing_news"
     },
     {
-     "title": "[2027 부산일보 신춘문예-평론 당선 소감] “어둡고 춥기만 한 긴 터널을 빠져나온 것 같은데…”",
-     "source": "부산일보",
-     "published_at": "2027-01-01T07:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5zWjlzRk9WX2J1OHBLamhFcGRGWEVjelJ3UnFqQ1N6aEUyamR0cVNKT1dneHQtQjIwbGR5ZG0tY2s0S3c1ZjJXWl9uRVdxVTZpQWxRbHJjcXVRZmFqNDBPdklFVi1NWUZXZUdsN1REd1BnU3I2V1cyMQ?oc=5",
-     "provider": "google_news"
+     "title": "본지 신춘문예 당선작 선정",
+     "source": "농민신문",
+     "published_at": "2027-01-01T01:00:00+09:00",
+     "url": "https://www.nongmin.com/article/20261229500592",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2027-01-01T10:00:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "뉴올리언스 대 la 레이커스",
-   "prev_rank": 6,
-   "rank_change": "▼4",
-   "traffic": "1000+",
-   "heat_score": 40,
-   "news_count": 1,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"Zion Williamson 하부 요통 결장, New Orleans Pelic…\" — 懂球帝 보도로 순위에 올랐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "뉴올리언스 펠리컨스 대 la 레이커스 경기 선수 통계",
-     "from": "suggest"
-    },
-    {
-     "label": "뉴올리언스 펠리컨스 대 la 레이커스 순위",
-     "from": "suggest"
-    },
-    {
-     "label": "뉴올리언스 펠리컨스 대 la 레이커스 통계",
-     "from": "suggest"
-    },
-    {
-     "label": "뉴올리언스 펠리컨스 대 la 레이커스",
-     "from": "suggest"
-    },
-    {
-     "label": "뉴올리언스 펠리컨스 대 la 레이커스 경기",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "Zion Williamson 하부 요통 결장, New Orleans Pelicans가 12월 31일 Los Angeles Lakers와 맞붙는다",
-     "source": "懂球帝",
-     "published_at": "2027-01-01T04:47:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9INDJqZTZzcnZpQkxNbTFDT2VTN1ZuNlpfa2FlQkdYT2xvU3RHSXVBWmdiNmR2bExwNWxoUzNWOXNaZHZJYmVPbmdhbjFNUFk?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-01T09:50:00+09:00"
   }
  ],
  "daily": [
@@ -976,17 +981,17 @@
   {
    "rank": 4,
    "keyword": "이상미",
-   "heat_score": 71,
+   "heat_score": 68,
    "peak_heat": 84,
-   "appearances": 29,
-   "best_rank": 1,
-   "total_heat": 1857.0,
+   "appearances": 28,
+   "best_rank": 3,
+   "total_heat": 1774.0,
    "news_count": 38,
    "traffic": "1000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-01T01:25:20+09:00",
+   "first_seen": "2027-01-01T01:40:26+09:00",
    "last_seen": "2027-01-01T07:44:26+09:00",
    "in_realtime": false
   },
@@ -1010,68 +1015,68 @@
   {
    "rank": 6,
    "keyword": "이찬원",
-   "heat_score": 63,
-   "peak_heat": 78,
-   "appearances": 27,
-   "best_rank": 2,
-   "total_heat": 1651.0,
+   "heat_score": 60,
+   "peak_heat": 77,
+   "appearances": 26,
+   "best_rank": 4,
+   "total_heat": 1573.0,
    "news_count": 65,
    "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-01T01:25:20+09:00",
+   "first_seen": "2027-01-01T01:40:26+09:00",
    "last_seen": "2027-01-01T07:44:26+09:00",
    "in_realtime": false
   },
   {
    "rank": 7,
    "keyword": "디스패치",
-   "heat_score": 63,
+   "heat_score": 60,
    "peak_heat": 80,
-   "appearances": 26,
-   "best_rank": 3,
-   "total_heat": 1651.0,
+   "appearances": 25,
+   "best_rank": 5,
+   "total_heat": 1571.0,
    "news_count": 66,
    "traffic": "1000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-01T01:25:20+09:00",
+   "first_seen": "2027-01-01T01:40:26+09:00",
    "last_seen": "2027-01-01T07:10:19+09:00",
    "in_realtime": false
   },
   {
    "rank": 8,
    "keyword": "황정음",
-   "heat_score": 47,
+   "heat_score": 44,
    "peak_heat": 72,
-   "appearances": 24,
-   "best_rank": 5,
-   "total_heat": 1222.0,
+   "appearances": 23,
+   "best_rank": 7,
+   "total_heat": 1151.0,
    "news_count": 21,
    "traffic": "2000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-01T01:25:20+09:00",
+   "first_seen": "2027-01-01T01:40:26+09:00",
    "last_seen": "2027-01-01T06:55:19+09:00",
    "in_realtime": false
   },
   {
    "rank": 9,
    "keyword": "이도현",
-   "heat_score": 44,
-   "peak_heat": 62,
-   "appearances": 26,
-   "best_rank": 4,
-   "total_heat": 1146.0,
+   "heat_score": 42,
+   "peak_heat": 60,
+   "appearances": 25,
+   "best_rank": 6,
+   "total_heat": 1084.0,
    "news_count": 25,
    "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-01T01:25:20+09:00",
+   "first_seen": "2027-01-01T01:40:26+09:00",
    "last_seen": "2027-01-01T07:10:19+09:00",
    "in_realtime": false
   },
