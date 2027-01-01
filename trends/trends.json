@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-02",
- "updated_at": "2027-01-02T04:40:18+09:00",
- "updated_at_unix": 1798832418,
+ "updated_at": "2027-01-02T04:55:42+09:00",
+ "updated_at_unix": 1798833342,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 491,
+   "total": 548,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,18 +33,112 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2027-01-02T04:40:18+09:00"
+  "fetched_at": "2027-01-02T04:55:42+09:00"
  },
  "realtime": [
   {
    "rank": 1,
+   "keyword": "서울역",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "10000+",
+   "heat_score": 100,
+   "news_count": 93,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"서울역 선로서 1명 열차 접촉 사고...\"중상으로 이송\"\" — YTN 등 93건이 함께 보도됐어요.",
+   "related_naver": [
+    "서울역 맛집",
+    "서울역 한정선",
+    "서울역 ktx",
+    "서울역 식당",
+    "서울역 놀거리",
+    "서울역 롯데아울렛",
+    "서울역 1호선",
+    "서울역 카페"
+   ],
+   "related_topics": [
+    {
+     "label": "선로",
+     "from": "news"
+    },
+    {
+     "label": "KTX",
+     "from": "news"
+    },
+    {
+     "label": "충돌",
+     "from": "news"
+    },
+    {
+     "label": "진입하던",
+     "from": "news"
+    },
+    {
+     "label": "서울역 사고",
+     "from": "suggest"
+    },
+    {
+     "label": "서울역사박물관",
+     "from": "suggest"
+    },
+    {
+     "label": "서울역 사상사고",
+     "from": "suggest"
+    },
+    {
+     "label": "서울역 ktx",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "서울역 선로서 1명 열차 접촉 사고...\"중상으로 이송\"",
+     "source": "YTN",
+     "published_at": "2027-01-02T02:17:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uck1iX3dEalRFRjU5UjBOaVNOTWVIV3ZLai10WnJ6MEpRZ3oxLWhnZ0trRkNpNF9lZ05lU3VnWEFNd3J2TTE1bDViVmswTUhqZUIxYVZQZmlKVXBMQzE2TlhEZ3ROblE0bTVnM3BMRl9mQWo5Rnc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "서울역 진입 KTX 선로 진입자와 충돌…1명 병원 이송",
+     "source": "재경일보",
+     "published_at": "2027-01-02T02:01:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5pTTFEektLblh5eGdiVndOdEUxMHMxMU1uWTZDLWtrRFRuVld5SHozckNEVnpvT0JkZ05JRmt5VVVuNFRjZWNIOHZkNA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "새해 첫날 서울역 KTX 충돌 사고…20대 다리 절단·승객 800명 열차 안 대기",
+     "source": "데일리25",
+     "published_at": "2027-01-02T01:01:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9obzNVY2tVZG45WnBxaFJUb2xWbU9VM2pPTk85TVVFM2oxZ1JSTTJlUnBYdDlUWjd3dUFZaHd6UEo5SC1JU280S1RWUmhQT2F0T29Ra0dyTFZKdDFEcGZWb1AwRGRhRDJUS1FoOEVn?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "서울역 진입 KTX, 선로 무단 진입자와 충돌…승객 800명 무사",
+     "source": "국제뉴스",
+     "published_at": "2027-01-02T00:54:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05OE1td0pUZDJmUWstTGFBQ1RsSjdCck1MaFo3bDEtWTRXUXZPS19EdFA3UEtYRmtKR2xhREJtVjdGRTJFUlljNnJLemh1c2F0dFRPSFhONWxXSzMxSnFhM2JzZURVYUpqaE51NEJ3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "서울역 선로서 KTX열차·20대 충돌...승객 800명 '발동동'",
+     "source": "YTN",
+     "published_at": "2027-01-02T00:47:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54Tkp4c0ZUdlEwUXlIUmY0MnU5T2ZtczB1YnJXdVo0ajdBaldrYXo4cGNBdUpwQzEwY3dUMXZWNm1MamZYNF9HX0luUHNxdG5jbTRlMkhXU3JzQW1sTVg0czMybmpjRFUxdEFyemY5bw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-02T01:40:00+09:00"
+  },
+  {
+   "rank": 2,
    "keyword": "엄지성",
    "prev_rank": 1,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 100,
+   "heat_score": 87,
    "news_count": 90,
-   "news_new_1h": 1,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"엄지성 12월 5골 2도움 맹활약…BBC 재계약 촉구\" — 재경일보 등 90건이 함께 보도됐어요.",
    "related_naver": [
@@ -131,12 +225,12 @@
    "pub_at": "2027-01-02T01:10:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "al-nassr vs al-hilal",
    "prev_rank": 2,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 82,
+   "heat_score": 70,
    "news_count": 18,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -216,12 +310,12 @@
    "pub_at": "2027-01-02T01:10:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "종합병원",
    "prev_rank": 3,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 84,
+   "heat_score": 73,
    "news_count": 82,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -310,12 +404,12 @@
    "pub_at": "2027-01-02T01:10:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "롯데하이마트",
    "prev_rank": 4,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 85,
+   "heat_score": 73,
    "news_count": 69,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -404,14 +498,14 @@
    "pub_at": "2027-01-02T01:10:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "알나스르 대 알힐랄",
    "prev_rank": 5,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 83,
+   "heat_score": 70,
    "news_count": 41,
-   "news_new_1h": 2,
+   "news_new_1h": 1,
    "news_provider": "Google News",
    "summary": "\"사우디 프로리그: 알나스르, 알 힐랄전 홈 6년 무승…호날두 홈 4경기 무득점\" — 懂球帝 등 41건이 함께 보도됐어요.",
    "related_naver": [],
@@ -489,12 +583,12 @@
    "pub_at": "2027-01-02T01:00:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "배준호",
    "prev_rank": 6,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 76,
+   "heat_score": 65,
    "news_count": 93,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -576,12 +670,12 @@
    "pub_at": "2027-01-02T00:30:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "브리스틀 시티 대 웨스트 햄",
    "prev_rank": 7,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 66,
+   "heat_score": 54,
    "news_count": 15,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -651,22 +745,22 @@
      "provider": "google_news"
     },
     {
-     "title": "챔피언십: 램지 \"브리스톨 시티, 진짜 실력 있다…웨스트 햄전이 완벽한 첫 경기\"",
+     "title": "Souček 300경기 멀티골로 West Ham 3-0 승리, Pablo도 빛났다",
      "source": "懂球帝",
-     "published_at": "2027-01-01T01:19:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5VUW9WWm1wc1lsZTRLYUI2QVk3MGZUNU90Ulpja2Z2aXJOMW9ZMkRvaVd1ejh0MktFaW10X3o1SUxhc3h3X3VQdy1CaVRIazN6Q045LWtxVQ?oc=5",
+     "published_at": "2027-01-01T03:33:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85VVlrQjRzdlRJam40d0tmOUlxOWswN3cyTWxfMG42SzBZS1Y3MExIcEFteC14dGs5cUlkNTFhWFM1OXYzcVFOaGNiN0JpU2c?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-01T23:30:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "네옴 sc 대 알아흘리 사우디",
    "prev_rank": 8,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 63,
+   "heat_score": 52,
    "news_count": 32,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -742,16 +836,16 @@
    "pub_at": "2027-01-01T23:20:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "스완지 시티 대 찰턴",
    "prev_rank": 9,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 64,
-   "news_count": 14,
-   "news_new_1h": 0,
+   "heat_score": 51,
+   "news_count": 15,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"‘韓 축구 새해 기쁜 소식!’ 엄지성 또 해냈다 ‘리그 8호골’ 작렬+5경기…\" — 스포츠경향 등 14건이 함께 보도됐어요.",
+   "summary": "\"Swansea, Charlton 3-1 제압…Alexandersson \"행복하…\" — 懂球帝 등 15건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -789,6 +883,13 @@
    ],
    "articles": [
     {
+     "title": "Swansea, Charlton 3-1 제압…Alexandersson \"행복하고 안도되고 자랑스럽다\"",
+     "source": "懂球帝",
+     "published_at": "2027-01-02T04:32:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5RS3dLTy12Z0liaVpZODdDMXJtdWc4R1JXYlVmTzFHcmhldlNIUTlWNjdzaExjREI0YTBOTFhpR1E3SnQtSXNhNGhsbV9FWW8?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "‘韓 축구 새해 기쁜 소식!’ 엄지성 또 해냈다 ‘리그 8호골’ 작렬+5경기 연속 공포→스완지 시티, 찰튼에 3...",
      "source": "스포츠경향",
      "published_at": "2027-01-02T03:27:00+09:00",
@@ -815,110 +916,9 @@
      "published_at": "2027-01-01T23:50:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jOE9ncWcwX2NJcmwxTVlOcmx0dmw5ajdXOTRmdUp1b05rWmQzNktEclFBR2JKekhFTm1hZWxyb2RVeWpsT0VrajJNb2hKV1BmVkNsUlRUUQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "Charlton, 전 Brighton 윙어 Solly March와 단기 계약… 22개월 부상 공백 딛고 복귀",
-     "source": "懂球帝",
-     "published_at": "2027-01-01T22:35:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5dDVHc0J3OHBDdHBvVXh0NWU0MEo4U0duaWtQS0tZSWhCaXV2S0J2T0FfbUtpUnhVN1Fmd2VPSkdfX2REbFFKWGVPUVFWcDA?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-01T23:10:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "박해진",
-   "prev_rank": 10,
-   "rank_change": "-",
-   "traffic": "100+",
-   "heat_score": 54,
-   "news_count": 37,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"“같이 합시다 우리” 박해진, 표지훈에게 권해효의 만행 털어놓으며 대화 신청!\" — programs.sbs.co.kr 등 37건이 함께 보도됐어요.",
-   "related_naver": [
-    "박해진 이슈",
-    "박해진 나무위키",
-    "박해진 배우",
-    "박해진 리즈",
-    "굿파트너2 박해진",
-    "박해진 소속사",
-    "배우 박해진",
-    "굿파트너 박해진"
-   ],
-   "related_topics": [
-    {
-     "label": "굿파트너2",
-     "from": "news"
-    },
-    {
-     "label": "장나라",
-     "from": "news"
-    },
-    {
-     "label": "김혜윤",
-     "from": "news"
-    },
-    {
-     "label": "리봄",
-     "from": "news"
-    },
-    {
-     "label": "박해진 호스트",
-     "from": "suggest"
-    },
-    {
-     "label": "박해진 과거",
-     "from": "suggest"
-    },
-    {
-     "label": "박해진 논란",
-     "from": "suggest"
-    },
-    {
-     "label": "박해진 드라마",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "“같이 합시다 우리” 박해진, 표지훈에게 권해효의 만행 털어놓으며 대화 신청!",
-     "source": "programs.sbs.co.kr",
-     "published_at": "2027-01-02T00:55:40+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNFNLWEhhZWtGQzl1MmxOX2pqdndTVGw3b2FMWXVlcFNtY0FGdDRZNjVjV2RSUFMzMTZJS2owMWtIUXdFbUMtUkdiNzByOFZfWXRDSjMwOW5ndWczcF9JSWlWWFpIWU41b0MycHJQMmdCLVpNajFOV0RVaVRyQVBsNEh6N3VwMS1H?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘굿파트너2’ 차은경·강혜성·전은호, 법무법인 리봄 사수 나섰다…박해진·표지훈 대면",
-     "source": "CBC뉴스",
-     "published_at": "2027-01-02T00:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFaTBoa1ZDSDZkZXRtdk9qdzdKU2pOVklnTEY2SjRNTmc0bV9Iakd2ZG1Qdmp5ekdIWFMxSktrbU93LXJkTnhJSkZYOG14T0NpdU8xLXFGQ0VURE5oaUxmS2V1Wkp4Qk9r?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'굿파트너2' 박해진, 권해효 아닌 장나라 손 잡았다...\"같이 합시다\" [종합]",
-     "source": "www.xportsnews.com",
-     "published_at": "2027-01-01T23:24:34+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9odGtWLXJMbzJYSGo2eC1PTGtGR1diUnlQUWZmc0U4VDViUjFVM0hNYTJUTUJ1emRqR1JvLWkxcDEtcHdWVEtLbzJpb0lHRzZ4OC05Vg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "박해진, 이제 장나라와 같은 편… 권해효 부정 증거 모아 장나라에게 넘겼다 (‘굿파트너2’)",
-     "source": "MHN스포츠",
-     "published_at": "2027-01-01T23:14:59+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xakViaXVZZWVNVnJFUjZlQnFlSXIxX0N6WlI5ZzVBdURPUnhXb1BjWVVDQkgyel9idmc2RXJsSW9pUl93OHR6ZEkzRC0yUE05cHlmcm8ydFdSeGl3ZDVtb2NHTQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "굿파트너2 : 박해진, 장나라에게 ‘권해효 재판 청탁’ 관련 결정적 증거 건네며 지원 사격",
-     "source": "programs.sbs.co.kr",
-     "published_at": "2027-01-01T23:12:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mZXVpRVlVQWJHc1BsTjVWMFhKWVN3NF9aR1ZvVXJReld2RGo5VjdaMUpvYS03dXZ3LTIwZzktZWtSRHhmaFR5VnVaaF9uYmdKNmRObTlMbkVpRlU0VFNFWFgwa1A1LWV6UUM5SGhlSHFubV9SSGNR?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-01T22:50:00+09:00"
   }
  ],
  "daily": [
@@ -927,9 +927,9 @@
    "keyword": "네옴 sc 대 알아흘리 사우디",
    "heat_score": 100,
    "peak_heat": 70,
-   "appearances": 19,
+   "appearances": 20,
    "best_rank": 1,
-   "total_heat": 1192.0,
+   "total_heat": 1244.0,
    "news_count": 32,
    "traffic": "200+",
    "summary": "\"네옴 SC 대 알아흘리 경기 결과 (2-2): Ahmed Al-Anzi 막판…\" — 懂球帝 등 32건이 함께 보도됐어요.",
@@ -940,7 +940,7 @@
     "Football"
    ],
    "first_seen": "2027-01-02T00:25:40+09:00",
-   "last_seen": "2027-01-02T04:40:18+09:00",
+   "last_seen": "2027-01-02T04:55:42+09:00",
    "in_realtime": true
   },
   {
@@ -948,9 +948,9 @@
    "keyword": "브리스틀 시티 대 웨스트 햄",
    "heat_score": 97,
    "peak_heat": 67,
-   "appearances": 18,
+   "appearances": 19,
    "best_rank": 1,
-   "total_heat": 1158.0,
+   "total_heat": 1212.0,
    "news_count": 15,
    "traffic": "500+",
    "summary": "\"브리스틀 시티 대 웨스트햄 경기 결과 (1-2): Taty Castellano…\" — 懂球帝 등 15건이 함께 보도됐어요.",
@@ -961,7 +961,7 @@
     "All"
    ],
    "first_seen": "2027-01-02T00:40:19+09:00",
-   "last_seen": "2027-01-02T04:40:18+09:00",
+   "last_seen": "2027-01-02T04:55:42+09:00",
    "in_realtime": true
   },
   {
@@ -969,12 +969,12 @@
    "keyword": "스완지 시티 대 찰턴",
    "heat_score": 97,
    "peak_heat": 66,
-   "appearances": 19,
+   "appearances": 20,
    "best_rank": 2,
-   "total_heat": 1156.0,
-   "news_count": 14,
+   "total_heat": 1207.0,
+   "news_count": 15,
    "traffic": "1000+",
-   "summary": "\"‘韓 축구 새해 기쁜 소식!’ 엄지성 또 해냈다 ‘리그 8호골’ 작렬+5경기…\" — 스포츠경향 등 14건이 함께 보도됐어요.",
+   "summary": "\"Swansea, Charlton 3-1 제압…Alexandersson \"행복하…\" — 懂球帝 등 15건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     "엄지성",
@@ -982,40 +982,17 @@
     "중계"
    ],
    "first_seen": "2027-01-02T00:25:40+09:00",
-   "last_seen": "2027-01-02T04:40:18+09:00",
+   "last_seen": "2027-01-02T04:55:42+09:00",
    "in_realtime": true
   },
   {
    "rank": 4,
-   "keyword": "배준호",
-   "heat_score": 89,
-   "peak_heat": 79,
-   "appearances": 14,
-   "best_rank": 1,
-   "total_heat": 1058.0,
-   "news_count": 93,
-   "traffic": "200+",
-   "summary": "\"배준호 영입 재추진 나선 프랑스 리옹…1월 이적시장 속도\" — 재경일보 등 93건이 함께 보도됐어요.",
-   "related_naver": [
-    "배준환"
-   ],
-   "related_topics": [
-    "시즌",
-    "엄지성",
-    "스토크"
-   ],
-   "first_seen": "2027-01-02T01:40:22+09:00",
-   "last_seen": "2027-01-02T04:40:18+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 5,
    "keyword": "엄지성",
-   "heat_score": 88,
+   "heat_score": 91,
    "peak_heat": 100,
-   "appearances": 11,
+   "appearances": 12,
    "best_rank": 1,
-   "total_heat": 1048.0,
+   "total_heat": 1135.0,
    "news_count": 90,
    "traffic": "1000+",
    "summary": "\"엄지성 12월 5골 2도움 맹활약…BBC 재계약 촉구\" — 재경일보 등 90건이 함께 보도됐어요.",
@@ -1030,17 +1007,40 @@
     "스완지"
    ],
    "first_seen": "2027-01-02T02:25:19+09:00",
-   "last_seen": "2027-01-02T04:40:18+09:00",
+   "last_seen": "2027-01-02T04:55:42+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 5,
+   "keyword": "배준호",
+   "heat_score": 90,
+   "peak_heat": 79,
+   "appearances": 15,
+   "best_rank": 1,
+   "total_heat": 1123.0,
+   "news_count": 93,
+   "traffic": "200+",
+   "summary": "\"배준호 영입 재추진 나선 프랑스 리옹…1월 이적시장 속도\" — 재경일보 등 93건이 함께 보도됐어요.",
+   "related_naver": [
+    "배준환"
+   ],
+   "related_topics": [
+    "시즌",
+    "엄지성",
+    "스토크"
+   ],
+   "first_seen": "2027-01-02T01:40:22+09:00",
+   "last_seen": "2027-01-02T04:55:42+09:00",
    "in_realtime": true
   },
   {
    "rank": 6,
    "keyword": "알나스르 대 알힐랄",
-   "heat_score": 81,
+   "heat_score": 83,
    "peak_heat": 83,
-   "appearances": 12,
+   "appearances": 13,
    "best_rank": 1,
-   "total_heat": 960.0,
+   "total_heat": 1030.0,
    "news_count": 41,
    "traffic": "1000+",
    "summary": "\"사우디 프로리그: 알나스르, 알 힐랄전 홈 6년 무승…호날두 홈 4경기 무득점\" — 懂球帝 등 41건이 함께 보도됐어요.",
@@ -1051,17 +1051,17 @@
     "경기"
    ],
    "first_seen": "2027-01-02T02:10:17+09:00",
-   "last_seen": "2027-01-02T04:40:18+09:00",
+   "last_seen": "2027-01-02T04:55:42+09:00",
    "in_realtime": true
   },
   {
    "rank": 7,
    "keyword": "롯데하이마트",
-   "heat_score": 78,
+   "heat_score": 80,
    "peak_heat": 85,
-   "appearances": 11,
+   "appearances": 12,
    "best_rank": 3,
-   "total_heat": 926.0,
+   "total_heat": 999.0,
    "news_count": 69,
    "traffic": "500+",
    "summary": "\"2027년 신년 가전 할인…하이마트·삼성전자 어디서 사면 더 저렴할까\" — 강릉뉴스 등 69건이 함께 보도됐어요.",
@@ -1076,17 +1076,17 @@
     "난방가전"
    ],
    "first_seen": "2027-01-02T02:25:19+09:00",
-   "last_seen": "2027-01-02T04:40:18+09:00",
+   "last_seen": "2027-01-02T04:55:42+09:00",
    "in_realtime": true
   },
   {
    "rank": 8,
    "keyword": "종합병원",
-   "heat_score": 76,
+   "heat_score": 79,
    "peak_heat": 84,
-   "appearances": 11,
+   "appearances": 12,
    "best_rank": 3,
-   "total_heat": 909.0,
+   "total_heat": 982.0,
    "news_count": 82,
    "traffic": "200+",
    "summary": "\"[인사] 강동경희대병원 외\" — 조선일보 등 82건이 함께 보도됐어요.",
@@ -1101,17 +1101,17 @@
     "확대"
    ],
    "first_seen": "2027-01-02T02:25:19+09:00",
-   "last_seen": "2027-01-02T04:40:18+09:00",
+   "last_seen": "2027-01-02T04:55:42+09:00",
    "in_realtime": true
   },
   {
    "rank": 9,
    "keyword": "al-nassr vs al-hilal",
-   "heat_score": 76,
+   "heat_score": 78,
    "peak_heat": 85,
-   "appearances": 11,
+   "appearances": 12,
    "best_rank": 1,
-   "total_heat": 901.0,
+   "total_heat": 971.0,
    "news_count": 18,
    "traffic": "500+",
    "summary": "\"Michy Batshuayi 멀티골로 Abha 2-0 승리, 평점 8.2로 경…\" — 懂球帝 등 18건이 함께 보도됐어요.",
@@ -1122,13 +1122,13 @@
     "사우디"
    ],
    "first_seen": "2027-01-02T02:25:19+09:00",
-   "last_seen": "2027-01-02T04:40:18+09:00",
+   "last_seen": "2027-01-02T04:55:42+09:00",
    "in_realtime": true
   },
   {
    "rank": 10,
    "keyword": "임세령",
-   "heat_score": 68,
+   "heat_score": 66,
    "peak_heat": 72,
    "appearances": 13,
    "best_rank": 1,
@@ -1149,5 +1149,5 @@
   "news_count": 10,
   "at": "2027-01-01T23:55:19+09:00"
  },
- "daily_runs": 20
+ "daily_runs": 21
 }
