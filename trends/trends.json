@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-02",
- "updated_at": "2027-01-02T06:25:18+09:00",
- "updated_at_unix": 1798838718,
+ "updated_at": "2027-01-02T06:40:19+09:00",
+ "updated_at_unix": 1798839619,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 620,
+   "total": 624,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,14 +33,14 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2027-01-02T06:25:18+09:00"
+  "fetched_at": "2027-01-02T06:40:19+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "중앙일보",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 83,
    "news_count": 100,
@@ -63,15 +63,15 @@
      "from": "news"
     },
     {
-     "label": "쿠바",
-     "from": "news"
-    },
-    {
      "label": "AI",
      "from": "news"
     },
     {
-     "label": "공습",
+     "label": "쿠바",
+     "from": "news"
+    },
+    {
+     "label": "1월",
      "from": "news"
     },
     {
@@ -83,11 +83,11 @@
      "from": "suggest"
     },
     {
-     "label": "중앙일보 오늘의 운세 동아일보",
+     "label": "중앙일보 인수",
      "from": "suggest"
     },
     {
-     "label": "중앙일보 인수",
+     "label": "중앙일보 매각",
      "from": "suggest"
     }
    ],
@@ -133,14 +133,14 @@
   {
    "rank": 2,
    "keyword": "리즈 유나이티드 대 에버턴",
-   "prev_rank": 1,
-   "rank_change": "▼1",
-   "traffic": "1000+",
-   "heat_score": 80,
+   "prev_rank": 2,
+   "rank_change": "-",
+   "traffic": "2000+",
+   "heat_score": 83,
    "news_count": 32,
-   "news_new_1h": 0,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"Everton, Paderborn Stefano Marino에 접촉… 14경기…\" — 懂球帝 등 32건이 함께 보도됐어요.",
+   "summary": "\"Everton, Leeds전 전반 9분 만에 실점…Rob Green \"Pick…\" — 懂球帝 등 32건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -165,6 +165,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "Everton, Leeds전 전반 9분 만에 실점…Rob Green \"Pickford 패스는 끔찍한 선물\"",
+     "source": "懂球帝",
+     "published_at": "2027-01-02T06:18:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1TblZ0ckhkZVR5bmh3QWNxcFAzcmhCck5Bd0EyY0gxemxnd3R6QXlsRHhoREg1bEZGZlFKRGFLSk9DbW52Q0JxNUFsaFprNDQ?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "Everton, Paderborn Stefano Marino에 접촉… 14경기 5골·€1500만~2000만 유로",
      "source": "懂球帝",
@@ -192,13 +199,6 @@
      "published_at": "2027-01-01T20:49:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94TnVTakR2RzItYWg5elphbktaakJhVmV2LXRObkxVV3hFSDNNVTR3bGlzSGo5elBDTUwyVGs3dVUtQjllNWlzekF6NlhOSVU?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "아브하, 16경기 5무 11패로 무승 최하위…파테흐전 승리 시 격차 1점",
-     "source": "懂球帝",
-     "published_at": "2027-01-01T19:49:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1UelFnc2hLenF0d1BHZDU4TmV3Snd4d1FfbG5oY1ZxcWhxUlA4U1JnR1pkZGw4M3FfWHRsS1lOVHQ3Z3BYNkVGQS1OQUV5SVE?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T04:20:00+09:00"
@@ -206,14 +206,14 @@
   {
    "rank": 3,
    "keyword": "서울역",
-   "prev_rank": 2,
-   "rank_change": "▼1",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "10000+",
    "heat_score": 93,
-   "news_count": 85,
-   "news_new_1h": 0,
+   "news_count": 87,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"서울역 KTX 충돌…승객 800명 한 시간 넘게 대기\" — 재경일보 등 85건이 함께 보도됐어요.",
+   "summary": "\"서울역 진입하던 KTX, 선로 무단 진입한 20대 남성과 충돌\" — 매일경제 등 87건이 함께 보도됐어요.",
    "related_naver": [
     "서울역 맛집",
     "서울역 한정선",
@@ -260,6 +260,20 @@
    ],
    "articles": [
     {
+     "title": "서울역 진입하던 KTX, 선로 무단 진입한 20대 남성과 충돌",
+     "source": "매일경제",
+     "published_at": "2027-01-02T06:36:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01bnFENDJFdWR4N1MweHJiMi1EQlg3VEFtN3cwQTBuSHlad1hXazZGZ2hDWjZ5ZF96dXdrV2h1Ym5fQVFWSTRYMDVZM19NSzNoSm95dw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "서울역 진입 KTX, 선로 진입자와 충돌…20대 남성 중상",
+     "source": "뉴시스",
+     "published_at": "2027-01-02T06:26:17+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HdXlja3BqbnI1VlJqMkFFM3BRSGtsMW1zRm95ZnFYX25rQVVaa0Z3X0xJYXFHRXhTTmlSb2NxTm5xdERyYms3WEpPcllaN29DX2hVRDhlczFYZXpMLW4zY9IBeEFVX3lxTE5OT29mYXd0eGI2d3d0Q1FhMkE0UzIzak1nb1RfcTF4amtVTUh4azhkWVVtUm9maktGc2xCNUotSV9MZ3k5RlBwZEZtdTRfemU2d3E3Yzh1ZEVlUk0wa0VtUEo4bGtQS1NNU0RYTlI4ZkstNDFJcktsXw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "서울역 KTX 충돌…승객 800명 한 시간 넘게 대기",
      "source": "재경일보",
      "published_at": "2027-01-02T04:48:00+09:00",
@@ -279,20 +293,6 @@
      "published_at": "2027-01-02T02:01:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5pTTFEektLblh5eGdiVndOdEUxMHMxMU1uWTZDLWtrRFRuVld5SHozckNEVnpvT0JkZ05JRmt5VVVuNFRjZWNIOHZkNA?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "새해 첫날 서울역 KTX 충돌 사고…20대 다리 절단·승객 800명 열차 안 대기",
-     "source": "데일리25",
-     "published_at": "2027-01-02T01:01:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9obzNVY2tVZG45WnBxaFJUb2xWbU9VM2pPTk85TVVFM2oxZ1JSTTJlUnBYdDlUWjd3dUFZaHd6UEo5SC1JU280S1RWUmhQT2F0T29Ra0dyTFZKdDFEcGZWb1AwRGRhRDJUS1FoOEVn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "서울역 진입 KTX, 선로 무단 진입자와 충돌…승객 800명 무사",
-     "source": "국제뉴스",
-     "published_at": "2027-01-02T00:54:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05OE1td0pUZDJmUWstTGFBQ1RsSjdCck1MaFo3bDEtWTRXUXZPS19EdFA3UEtYRmtKR2xhREJtVjdGRTJFUlljNnJLemh1c2F0dFRPSFhONWxXSzMxSnFhM2JzZURVYUpqaE51NEJ3?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T01:40:00+09:00"
@@ -300,8 +300,8 @@
   {
    "rank": 4,
    "keyword": "엄지성",
-   "prev_rank": 3,
-   "rank_change": "▼1",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 80,
    "news_count": 90,
@@ -340,11 +340,11 @@
      "from": "suggest"
     },
     {
-     "label": "엄지성 연봉",
+     "label": "엄지성 군대",
      "from": "suggest"
     },
     {
-     "label": "엄지성 군대",
+     "label": "엄지성 연봉",
      "from": "suggest"
     },
     {
@@ -394,8 +394,8 @@
   {
    "rank": 5,
    "keyword": "종합병원",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 74,
    "news_count": 81,
@@ -573,8 +573,8 @@
   {
    "rank": 7,
    "keyword": "롯데하이마트",
-   "prev_rank": 5,
-   "rank_change": "▼2",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 67,
    "news_count": 69,
@@ -613,7 +613,7 @@
      "from": "suggest"
     },
     {
-     "label": "롯데하이마트 온라인몰",
+     "label": "롯데하이마트 - 매장 찾기",
      "from": "suggest"
     },
     {
@@ -621,7 +621,7 @@
      "from": "suggest"
     },
     {
-     "label": "롯데하이마트 - 매장 찾기",
+     "label": "롯데하이마트 잠실점",
      "from": "suggest"
     }
    ],
@@ -667,14 +667,14 @@
   {
    "rank": 8,
    "keyword": "알나스르 대 알힐랄",
-   "prev_rank": 7,
-   "rank_change": "▼1",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "1000+",
-   "heat_score": 63,
-   "news_count": 42,
-   "news_new_1h": 0,
+   "heat_score": 64,
+   "news_count": 43,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"Cristiano Ronaldo, Al Hilal전에서 크로스바 맞고 993호…\" — 懂球帝 등 42건이 함께 보도됐어요.",
+   "summary": "\"Cristiano Ronaldo, 82분 뛰고도 무득점…Al Nassr 0-1…\" — 懂球帝 등 43건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -712,6 +712,13 @@
    ],
    "articles": [
     {
+     "title": "Cristiano Ronaldo, 82분 뛰고도 무득점…Al Nassr 0-1 패배로 Al Hilal에 6점 뒤처져",
+     "source": "懂球帝",
+     "published_at": "2027-01-02T06:02:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02UGpwMVJObVVrUWFpc2I3YVZ6SVZTUnNIMDkyZ3E4TDh2VmFtOUFaeUxib19oYVhsbXdUeDBEZFRCWjJCNzV1V2l6S3BUSTQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "Cristiano Ronaldo, Al Hilal전에서 크로스바 맞고 993호 골 무산",
      "source": "懂球帝",
      "published_at": "2027-01-02T05:17:00+09:00",
@@ -738,13 +745,6 @@
      "published_at": "2027-01-02T03:27:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAtaVk1N3pxU2QybkwySTZ6Y2k4ZEE0Q3hTVUFQUmQ0aTdkUU9TX29vUi1HMHN5STdoS280S3BnUEZ1STg5a0pMdVRrMzQ0TVlZWHEtRmVkSQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "사우디 프로리그: 주앙 펠릭스, 알 힐랄전 경고 누적으로 알 파테흐전 결장",
-     "source": "懂球帝",
-     "published_at": "2027-01-02T03:25:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5fLThBX0puZEx0QjdjT3RzdW9DbGNSeVhzaXVuSzUyQV9XOG5vMnpIVUdkdnNzczlKV0phQTdibG00MWg5UkR6REVHSFhMb3FudkJLZEUwSQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T01:00:00+09:00"
@@ -752,14 +752,14 @@
   {
    "rank": 9,
    "keyword": "배준호",
-   "prev_rank": 8,
-   "rank_change": "▼1",
+   "prev_rank": 9,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 59,
-   "news_count": 95,
+   "news_count": 94,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"배준호 영입 재추진 나선 프랑스 리옹…1월 이적시장 속도\" — 재경일보 등 95건이 함께 보도됐어요.",
+   "summary": "\"배준호 영입 재추진 나선 프랑스 리옹…1월 이적시장 속도\" — 재경일보 등 94건이 함께 보도됐어요.",
    "related_naver": [
     "배준환",
     "배준호 리옹"
@@ -794,7 +794,7 @@
      "from": "suggest"
     },
     {
-     "label": "배준호 군대",
+     "label": "배준환",
      "from": "suggest"
     }
    ],
@@ -840,14 +840,14 @@
   {
    "rank": 10,
    "keyword": "고아라 슈가",
-   "prev_rank": 9,
-   "rank_change": "▼1",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "100+",
-   "heat_score": 35,
-   "news_count": 5,
-   "news_new_1h": 1,
+   "heat_score": 37,
+   "news_count": 7,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"고아라, 바르셀로나 여행 사진 공개…손 맞잡은 장면에 관심\" — www.diarypoint.com 등 5건이 함께 보도됐어요.",
+   "summary": "\"“결혼하겠네”…'슈가와 열애설' 고아라, 깜짝 근황에 팬들 발칵\" — bnt뉴스 등 7건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -863,7 +863,7 @@
      "from": "news"
     },
     {
-     "label": "대놓고",
+     "label": "슈가와",
      "from": "news"
     },
     {
@@ -884,6 +884,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "“결혼하겠네”…'슈가와 열애설' 고아라, 깜짝 근황에 팬들 발칵",
+     "source": "bnt뉴스",
+     "published_at": "2027-01-02T06:25:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xY1lQcnNsYWdodlljQ2dXcE9RdFl6OXktaFRhYmdVS2J4elpPeV9sWmp4UHdaUm9FbTNhQjdGZW1mY1g3TFpZNy03M1liWkNlaUhqREpSUC15X04xLUFrbExIOHM?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "고아라, 바르셀로나 여행 사진 공개…손 맞잡은 장면에 관심",
      "source": "www.diarypoint.com",
@@ -911,13 +918,6 @@
      "published_at": "2027-01-02T00:12:01+09:00",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ0M4V0JaV21QYVBqcWNYWXhVNU9ReXY5T1Z5QXhiOUpxWVUwNHVmYzh5YUMxOVhBR0lLdmU3czdvemlUMVhCdC12b1o4TmdJdmVMU2lZQXo0N1kyd1kxaDEyb0lUWmNmUkxSYUlwX0E3bjVnbGhuYnRCNDJGZk9pbDZjdjI?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "고아라, 새해 첫날 대놓고 ‘럽스타’…BTS 슈가와 열애설 재조명",
-     "source": "매일경제",
-     "published_at": "2027-01-02T00:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4taENfM0Y1WHczZTMzWW9HaEp1WTdwLXFJUi1FanJsNy12NWRUUWYxb0ROcm5UWVlQMEVYbk1LQW11WW1GZWRpb2ZobEY4X0QwQm5kMU9VZw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T00:20:00+09:00"
@@ -929,9 +929,9 @@
    "keyword": "엄지성",
    "heat_score": 100,
    "peak_heat": 100,
-   "appearances": 18,
+   "appearances": 19,
    "best_rank": 1,
-   "total_heat": 1638.0,
+   "total_heat": 1718.0,
    "news_count": 90,
    "traffic": "1000+",
    "summary": "\"엄지성 12월 5골 2도움 맹활약…BBC 재계약 촉구\" — 재경일보 등 90건이 함께 보도됐어요.",
@@ -946,20 +946,20 @@
     "1도움"
    ],
    "first_seen": "2027-01-02T02:25:19+09:00",
-   "last_seen": "2027-01-02T06:25:18+09:00",
+   "last_seen": "2027-01-02T06:40:19+09:00",
    "in_realtime": true
   },
   {
    "rank": 2,
    "keyword": "배준호",
-   "heat_score": 91,
+   "heat_score": 90,
    "peak_heat": 79,
-   "appearances": 21,
+   "appearances": 22,
    "best_rank": 1,
-   "total_heat": 1495.0,
-   "news_count": 95,
+   "total_heat": 1554.0,
+   "news_count": 94,
    "traffic": "200+",
-   "summary": "\"배준호 영입 재추진 나선 프랑스 리옹…1월 이적시장 속도\" — 재경일보 등 95건이 함께 보도됐어요.",
+   "summary": "\"배준호 영입 재추진 나선 프랑스 리옹…1월 이적시장 속도\" — 재경일보 등 94건이 함께 보도됐어요.",
    "related_naver": [
     "배준환",
     "배준호 리옹"
@@ -970,34 +970,17 @@
     "리옹"
    ],
    "first_seen": "2027-01-02T01:40:22+09:00",
-   "last_seen": "2027-01-02T06:25:18+09:00",
+   "last_seen": "2027-01-02T06:40:19+09:00",
    "in_realtime": true
   },
   {
    "rank": 3,
-   "keyword": "브리스틀 시티 대 웨스트 햄",
-   "heat_score": 89,
-   "peak_heat": 67,
-   "appearances": 24,
-   "best_rank": 1,
-   "total_heat": 1466.0,
-   "news_count": 17,
-   "traffic": "500+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-02T00:40:19+09:00",
-   "last_seen": "2027-01-02T06:10:21+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 4,
    "keyword": "종합병원",
-   "heat_score": 87,
+   "heat_score": 88,
    "peak_heat": 84,
-   "appearances": 18,
+   "appearances": 19,
    "best_rank": 3,
-   "total_heat": 1432.0,
+   "total_heat": 1506.0,
    "news_count": 81,
    "traffic": "500+",
    "summary": "\"[인사] 강동경희대병원 외\" — 조선일보 등 81건이 함께 보도됐어요.",
@@ -1012,20 +995,20 @@
     "지정"
    ],
    "first_seen": "2027-01-02T02:25:19+09:00",
-   "last_seen": "2027-01-02T06:25:18+09:00",
+   "last_seen": "2027-01-02T06:40:19+09:00",
    "in_realtime": true
   },
   {
-   "rank": 5,
+   "rank": 4,
    "keyword": "알나스르 대 알힐랄",
    "heat_score": 87,
    "peak_heat": 83,
-   "appearances": 19,
+   "appearances": 20,
    "best_rank": 1,
-   "total_heat": 1431.0,
-   "news_count": 42,
+   "total_heat": 1495.0,
+   "news_count": 43,
    "traffic": "1000+",
-   "summary": "\"Cristiano Ronaldo, Al Hilal전에서 크로스바 맞고 993호…\" — 懂球帝 등 42건이 함께 보도됐어요.",
+   "summary": "\"Cristiano Ronaldo, 82분 뛰고도 무득점…Al Nassr 0-1…\" — 懂球帝 등 43건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     "사우디",
@@ -1033,17 +1016,17 @@
     "경기"
    ],
    "first_seen": "2027-01-02T02:10:17+09:00",
-   "last_seen": "2027-01-02T06:25:18+09:00",
+   "last_seen": "2027-01-02T06:40:19+09:00",
    "in_realtime": true
   },
   {
-   "rank": 6,
+   "rank": 5,
    "keyword": "롯데하이마트",
    "heat_score": 87,
    "peak_heat": 85,
-   "appearances": 18,
+   "appearances": 19,
    "best_rank": 3,
-   "total_heat": 1428.0,
+   "total_heat": 1495.0,
    "news_count": 69,
    "traffic": "500+",
    "summary": "\"2027년 신년 가전 할인…하이마트·삼성전자 어디서 사면 더 저렴할까\" — 강릉뉴스 등 69건이 함께 보도됐어요.",
@@ -1058,13 +1041,51 @@
     "난방가전"
    ],
    "first_seen": "2027-01-02T02:25:19+09:00",
-   "last_seen": "2027-01-02T06:25:18+09:00",
+   "last_seen": "2027-01-02T06:40:19+09:00",
    "in_realtime": true
   },
   {
-   "rank": 7,
-   "keyword": "네옴 sc 대 알아흘리 사우디",
+   "rank": 6,
+   "keyword": "브리스틀 시티 대 웨스트 햄",
    "heat_score": 85,
+   "peak_heat": 67,
+   "appearances": 24,
+   "best_rank": 1,
+   "total_heat": 1466.0,
+   "news_count": 17,
+   "traffic": "500+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2027-01-02T00:40:19+09:00",
+   "last_seen": "2027-01-02T06:10:21+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 7,
+   "keyword": "al-nassr vs al-hilal",
+   "heat_score": 82,
+   "peak_heat": 85,
+   "appearances": 19,
+   "best_rank": 1,
+   "total_heat": 1414.0,
+   "news_count": 21,
+   "traffic": "500+",
+   "summary": "\"Cristiano Ronaldo, 82분 뛰고도 무득점…Al Nassr 0-1…\" — 懂球帝 등 21건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    "Al",
+    "Nassr",
+    "사우디"
+   ],
+   "first_seen": "2027-01-02T02:25:19+09:00",
+   "last_seen": "2027-01-02T06:40:19+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 8,
+   "keyword": "네옴 sc 대 알아흘리 사우디",
+   "heat_score": 81,
    "peak_heat": 70,
    "appearances": 23,
    "best_rank": 1,
@@ -1079,30 +1100,9 @@
    "in_realtime": false
   },
   {
-   "rank": 8,
-   "keyword": "al-nassr vs al-hilal",
-   "heat_score": 83,
-   "peak_heat": 85,
-   "appearances": 18,
-   "best_rank": 1,
-   "total_heat": 1352.0,
-   "news_count": 21,
-   "traffic": "500+",
-   "summary": "\"Cristiano Ronaldo, 82분 뛰고도 무득점…Al Nassr 0-1…\" — 懂球帝 등 21건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    "Al",
-    "Nassr",
-    "사우디"
-   ],
-   "first_seen": "2027-01-02T02:25:19+09:00",
-   "last_seen": "2027-01-02T06:25:18+09:00",
-   "in_realtime": true
-  },
-  {
    "rank": 9,
    "keyword": "스완지 시티 대 찰턴",
-   "heat_score": 77,
+   "heat_score": 73,
    "peak_heat": 66,
    "appearances": 21,
    "best_rank": 2,
@@ -1119,7 +1119,7 @@
   {
    "rank": 10,
    "keyword": "임세령",
-   "heat_score": 50,
+   "heat_score": 47,
    "peak_heat": 72,
    "appearances": 13,
    "best_rank": 1,
@@ -1140,5 +1140,5 @@
   "news_count": 10,
   "at": "2027-01-01T23:55:19+09:00"
  },
- "daily_runs": 27
+ "daily_runs": 28
 }
