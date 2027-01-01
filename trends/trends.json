@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-01",
- "updated_at": "2027-01-01T23:25:19+09:00",
- "updated_at_unix": 1798813519,
+ "updated_at": "2027-01-01T23:40:19+09:00",
+ "updated_at_unix": 1798814419,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,18 +22,18 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 10,
-   "total": 595,
+   "ok": 9,
+   "total": 539,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": null
+   "ok": 1,
+   "total": 12,
+   "http": 200
   },
   "news_provider_last": "google_news",
-  "news_provider": "Google News",
-  "fetched_at": "2027-01-01T23:25:19+09:00"
+  "news_provider": "Bing News · Google News",
+  "fetched_at": "2027-01-01T23:40:19+09:00"
  },
  "realtime": [
   {
@@ -42,11 +42,11 @@
    "prev_rank": 1,
    "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 81,
-   "news_count": 99,
+   "heat_score": 68,
+   "news_count": 12,
    "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"강추위 새해 첫날 대구 도심 동시 정전…신암동·만촌3동 등 오후 6시 1분\" — 매일신문 등 99건이 함께 보도됐어요.",
+   "news_provider": "Bing News",
+   "summary": "\"주문진 밤바다 수놓은 불꽃·도심 울린 종소리… 강릉 정미년 힘찬 출발\" — 강원도민일보 등 12건이 함께 보도됐어요.",
    "related_naver": [
     "도심속바다",
     "도심역",
@@ -58,18 +58,6 @@
     "한국도심공항"
    ],
    "related_topics": [
-    {
-     "label": "서울시",
-     "from": "news"
-    },
-    {
-     "label": "주택공급",
-     "from": "news"
-    },
-    {
-     "label": "새해",
-     "from": "news"
-    },
     {
      "label": "서울",
      "from": "news"
@@ -89,43 +77,51 @@
     {
      "label": "도시뮬",
      "from": "suggest"
+    },
+    {
+     "label": "도시뮬 시드",
+     "from": "suggest"
+    },
+    {
+     "label": "도시뮬 대호수",
+     "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "강추위 새해 첫날 대구 도심 동시 정전…신암동·만촌3동 등 오후 6시 1분",
-     "source": "매일신문",
-     "published_at": "2027-01-01T20:29:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12VnZKVlFuck85WGlEeU1ZdWFocXN3UW1qMEFfX2lIQ2UydzlnRVBZTldMMEpneUZzVXo4OFEtZjZYVHZ6QU1yOUpLczF5V0NEcmxsTnctUGdsM2VmNkdZZ1d3?oc=5",
-     "provider": "google_news"
+     "title": "주문진 밤바다 수놓은 불꽃·도심 울린 종소리… 강릉 정미년 힘찬 출발",
+     "source": "강원도민일보",
+     "published_at": "2027-01-01T15:05:00+09:00",
+     "url": "https://www.kado.net/news/articleView.html?idxno=2095011",
+     "provider": "bing_news"
     },
     {
-     "title": "카이로 나일강의 게지라섬, 자말렉과 문화 명소가 모인 도심",
-     "source": "비건뉴스",
-     "published_at": "2027-01-01T20:05:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDRHh3czBxbEU5MDlnZVJHOXFIYjhYNEFIUUlHZmFPTVhLVGpCeXctZHBobGU3ZDU5WFc5eDk4ejZ1TlBVYnZEb2Z4dnRySEtNanVaU09ndGpFN3FxZzE0MkIwRkRUUQ?oc=5",
-     "provider": "google_news"
+     "title": "김이강 서구청장 신년사 “반도체 국가산단·도심융합특구 중심… 서구 새 지평 연다”",
+     "source": "전라일보",
+     "published_at": "2027-01-01T12:11:00+09:00",
+     "url": "https://www.jeollailbo.com/news/articleView.html?idxno=821443",
+     "provider": "bing_news"
     },
     {
-     "title": "도심 한강에서 만나는 겨울 철새…서울시, 관찰 명소 4곳 소개",
-     "source": "톱뉴스",
-     "published_at": "2027-01-01T19:56:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wN3FEQnBYLUFLVUhDUEFOVjRLN1F6b2pXXzN0Z25WYmIyQkV3Q0NlckF4R1c1YjBwNWM2REVwNVJCREJCd0taVjlpYmVEX2RQZW95MmJ0M3A3c0tsbUsxYmZnWGFUeFB1X2Z0YnVYYw?oc=5",
-     "provider": "google_news"
+     "title": "금당산에서 바라본 새해 첫날 도심 풍경",
+     "source": "연합뉴스",
+     "published_at": "2027-01-01T09:25:00+09:00",
+     "url": "https://www.yna.co.kr/view/PYH20270101020300054",
+     "provider": "bing_news"
     },
     {
-     "title": "[쓰리고 1478회-고쳐볼까요] “좌회전 차로서 직진”…거제 도심 교차로 아찔",
-     "source": "거제신문",
-     "published_at": "2027-01-01T18:03:34+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ScmxoNG5KYTFfSXJoaEVSNHNxLVNjODY2RkRXcmI0RllFS0pTdlVsX2xLS2F2SGJNdTNqaE5mYko5Nm1mdTBrZW9kMnBSZjY4NVFzTVJSeURIeFhRM0hHclBMZzUxVXNxU1BuZkhn?oc=5",
-     "provider": "google_news"
+     "title": "\"로봇 기술로 '연대' 강화\" 도심속 실험실 된 日 카페[영상]",
+     "source": "머니투데이",
+     "published_at": "2027-01-01T09:00:00+09:00",
+     "url": "https://www.mt.co.kr/tech/2027/01/01/2026122717355035132",
+     "provider": "bing_news"
     },
     {
-     "title": "명동 한복판서 5만명 새해 카운트다운… 롯데백화점, 새해 도심 밝혔다",
-     "source": "브릿지경제",
-     "published_at": "2027-01-01T17:19:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSZnZ6YndEMUdDaVk1NjNtRkhJazZ4bElWZmpmeHdGcjRZdXU4aE1aZ3F6REpNS3ozZGhqcHExRDBjQ3NhMmZYX2lOdmQ2dnM5OWJfZjlNS1FFdw?oc=5",
-     "provider": "google_news"
+     "title": "\"도심 한복판에서 이런 규모가 가능했어요?\"… 자체 개발한 천연 온천수만 쓰는 온천",
+     "source": "아던트뉴스",
+     "published_at": "2026-12-31T22:43:00+09:00",
+     "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=23619",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2027-01-01T22:00:00+09:00"
@@ -138,9 +134,9 @@
    "traffic": "20000+",
    "heat_score": 96,
    "news_count": 82,
-   "news_new_1h": 0,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"싱가포르뉴스 범죄 수익 알선하고 삼촌을 '현금 수거책'으로 내몬 20대… 싱가…\" — 뉴스케이 등 82건이 함께 보도됐어요.",
+   "summary": "\"[사설]양극화 해소에 등장한 ‘기본시리즈’… ‘현금 살포’ 변질 안 된다\" — 동아일보 등 82건이 함께 보도됐어요.",
    "related_naver": [
     "현금영수증조회",
     "현금영수증",
@@ -187,6 +183,13 @@
    ],
    "articles": [
     {
+     "title": "[사설]양극화 해소에 등장한 ‘기본시리즈’… ‘현금 살포’ 변질 안 된다",
+     "source": "동아일보",
+     "published_at": "2027-01-01T23:24:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NV0YwVXl6OG45MmVuTVR2eFRkWXc0bWs2NXcwMUFoRHRva0M3QmVxYW9fUndFSFpOemZsVmtsQkRFbTQ5b0Z6VWtzQXMxVjNaWUd2YTZpaG5OTUV2SUplOU40QURHTzNwNlFLMGRjV0NsT2xwMFHSAWZBVV95cUxNYkVxZ2lyRUN4MDByeXN1dVNMNTBqekFhaDdLNXQ1T0g5UnRNRHhhZkQ2TXhrSHhwbVVUQW15eU9pUE9wTzJmcUEzSGhrLTBhTXdpNlNHTWptMjhZZ0dKeDNzU1cxQmc?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "싱가포르뉴스 범죄 수익 알선하고 삼촌을 '현금 수거책'으로 내몬 20대… 싱가포르 법원, 징역 2년 9개월 선고",
      "source": "뉴스케이",
      "published_at": "2027-01-01T20:16:38+09:00",
@@ -212,13 +215,6 @@
      "source": "한국경제",
      "published_at": "2027-01-01T15:25:44+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FdnJ6TVpKMy1hQVAtNVpmZHQxNG5rOE1La2N3dkdqeTdNTy16dUJEMmp3QjB3QkF2emU5NHFwZ2JqRFVseHdSNnc5M2NMalBzb0U1NEpIN2RKUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "폐가방 속 현금 2천만 원 주인 찾아준 경비원에 광양시장 표창 > 뉴스",
-     "source": "더코리아",
-     "published_at": "2027-01-01T13:53:29+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qSWJwTUdjZlRELW40VkIxek1xclhSVnlZc0ppeFI3VGdYZGlqWXhaWDBtT3BDd0duMnZ2RFlITV9zc3pwQTEzQlpvOA?oc=5",
      "provider": "google_news"
     }
    ],
@@ -275,7 +271,7 @@
      "from": "suggest"
     },
     {
-     "label": "김신영 결혼",
+     "label": "김신영 다이어트",
      "from": "suggest"
     }
    ],
@@ -321,8 +317,8 @@
   {
    "rank": 4,
    "keyword": "ai 데이터 센터",
-   "prev_rank": 5,
-   "rank_change": "▲1",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 72,
    "news_count": 93,
@@ -365,11 +361,11 @@
      "from": "suggest"
     },
     {
-     "label": "ai 데이터 센터 전력 소비량",
+     "label": "ai 데이터 센터란",
      "from": "suggest"
     },
     {
-     "label": "ai 데이터 센터 냉각 관련주",
+     "label": "ai 데이터 센터 전력 소비량",
      "from": "suggest"
     }
    ],
@@ -403,10 +399,10 @@
      "provider": "google_news"
     },
     {
-     "title": "스페이스X 우주 데이터센터 경쟁자 스타클라우드…고작 위성 1기 성공한 스타트업",
-     "source": "콕스뉴스",
-     "published_at": "2027-01-01T19:45:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aY0dkQVFhNFhkREFnS2RuNks2Ml93NWMwU1MweHo3YW93a1Boc21JcllLRGMzeXZraGZUZWI2aHQ1bjNFLUV3ZEdQZEVnQzZSOWc2dEt1UjNKeUNBSjBHakRaSExFcHVUUXc?oc=5",
+     "title": "[데이터센터 REPORT ⑫] 데이터센터는 기후위기의 새로운 주범인가… 탄소배출·용수·냉각기술의 대전환",
+     "source": "www.climatepol.com",
+     "published_at": "2027-01-01T19:43:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83Nnp4cldVbHRPNjRxQzkzVUNEemdMREZ3eGFrR3VwVmM5a3p4TGhISGEzZk1EZXdmU1FpNjFEbms4LVRjam5ULWtyYkR1bHhfRjBoUDJmZUdYbEtJdlRabUV6UThUd1MtTWxMTQ?oc=5",
      "provider": "google_news"
     }
    ],
@@ -415,8 +411,8 @@
   {
    "rank": 5,
    "keyword": "대한민국 행정안전부",
-   "prev_rank": 6,
-   "rank_change": "▲1",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 68,
    "news_count": 44,
@@ -488,8 +484,8 @@
   {
    "rank": 6,
    "keyword": "르노 그랑 콜레오스",
-   "prev_rank": 7,
-   "rank_change": "▲1",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 66,
    "news_count": 56,
@@ -532,11 +528,11 @@
      "from": "suggest"
     },
     {
-     "label": "르노 그랑 콜레오스 디시",
+     "label": "르노 그랑 콜레오스 하이브리드",
      "from": "suggest"
     },
     {
-     "label": "르노 그랑 콜레오스 연비",
+     "label": "르노 그랑 콜레오스 디시",
      "from": "suggest"
     }
    ],
@@ -582,8 +578,8 @@
   {
    "rank": 7,
    "keyword": "김효주",
-   "prev_rank": 8,
-   "rank_change": "▲1",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 53,
    "news_count": 11,
@@ -676,8 +672,8 @@
   {
    "rank": 8,
    "keyword": "김인석",
-   "prev_rank": 9,
-   "rank_change": "▲1",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 53,
    "news_count": 17,
@@ -764,105 +760,11 @@
   },
   {
    "rank": 9,
-   "keyword": "폐수",
+   "keyword": "김정은",
    "prev_rank": 10,
    "rank_change": "▲1",
-   "traffic": "2000+",
-   "heat_score": 63,
-   "news_count": 55,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"폐수 무단방류·미신고 잇따라…인천서 9곳 적발\" — 재경일보 등 55건이 함께 보도됐어요.",
-   "related_naver": [
-    "폐수종",
-    "강아지 폐수종",
-    "고양이 폐수종",
-    "폐순환",
-    "폐수술",
-    "체순환 폐순환",
-    "폐수처리장",
-    "폐수처리"
-   ],
-   "related_topics": [
-    {
-     "label": "적발",
-     "from": "news"
-    },
-    {
-     "label": "9곳",
-     "from": "news"
-    },
-    {
-     "label": "가좌하수처리구역",
-     "from": "news"
-    },
-    {
-     "label": "인천시",
-     "from": "news"
-    },
-    {
-     "label": "폐수종",
-     "from": "suggest"
-    },
-    {
-     "label": "폐수처리장",
-     "from": "suggest"
-    },
-    {
-     "label": "폐수종 강아지",
-     "from": "suggest"
-    },
-    {
-     "label": "폐수처리시설",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "폐수 무단방류·미신고 잇따라…인천서 9곳 적발",
-     "source": "재경일보",
-     "published_at": "2027-01-01T21:18:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1aN0pUa1Y3ZUgtTHNaZjJzMXNSMDloVVlSWnViNGVsMXRPWk9FU2FZdE9nU0hSUDhiZEl1OElIWHFDQkxGVEVwWkNiUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "안성 농민 “하이닉스 반도체 폐수 저수지 직방류는 농업 사망선고”",
-     "source": "한겨레",
-     "published_at": "2027-01-01T16:26:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9CRzZGUzVQY2VDZkV3VHplMUNoQjlXb3dZYTRiRHFfeS1oWG1qai10NlFJSjdqc3VTNWFPUG1kaFFXcW5SYk84T000MEwySDV2dEF5Zm5fbElKbFFFZjc0VTM4NA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "생활 폐수 따로 거르는 크라카타우 포스코…하루 500㎥ 설비 가동 준비",
-     "source": "글로벌이코노믹",
-     "published_at": "2027-01-01T06:38:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLXF5VmpQX2s5NTJicHdlWkJycXlrOEVLc0x3TXdmeFpKeExmUFk1elJfeDYyTWl4U1RUc0VZdXZ5MGFKY05WZkZzR2NPZ1A0ZnNESVBSb0w3ZGFDTmJzQzhOeWZvV2xzeHhvYTMxUjZ0U2R4by1RenNReDNhSHhLN3d3?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "수세미 복합 필터, 세탁 폐수 부유물질 69% 저감",
-     "source": "비건뉴스",
-     "published_at": "2027-01-01T04:05:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXSzJBMWo5MXJ6QjJGakZTdHpsM1R0ekl0TUlHT09CX25kb1Y1dDBmQ0pPZHdsbEJRZDdrTldOaV9aeVFrR25wTS1zSDFNbWdQWUE3M2dnREpqMXBLZ1RoMURQNDRoZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "포스코, 인니 폐수 500㎥ 버리지 않는다…'전량 재활용' 돌입",
-     "source": "한국신용신문",
-     "published_at": "2026-12-31T17:52:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ldS1RbmZ5OVZBcFdCRzhyWjRaV2RvZnM3VklibWJXQW1yZzc1NVpVWDdIZVBBZlJyM2dJTF9sSXUzY0kzT3NGakZKbUIyV0JsV0xldVhJazJYSTQ5allyTk5TUjBIQjJmbFBj?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-01T20:00:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "김정은",
-   "prev_rank": null,
-   "rank_change": "NEW",
    "traffic": "1000+",
-   "heat_score": 61,
+   "heat_score": 64,
    "news_count": 100,
    "news_new_1h": 2,
    "news_provider": "Google News",
@@ -949,6 +851,100 @@
     }
    ],
    "pub_at": "2027-01-01T19:50:00+09:00"
+  },
+  {
+   "rank": 10,
+   "keyword": "전력",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 52,
+   "news_count": 98,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"열병합 불시정지 막는다…한난, 전력계통 자동화·표준화 추진\" — 에너지타임즈 등 98건이 함께 보도됐어요.",
+   "related_naver": [
+    "전력 관련주",
+    "한국전력",
+    "한국전력공사",
+    "전력거래소",
+    "전력 etf",
+    "한국전력 주가",
+    "한국전력 배구단",
+    "한국전력 빅스톰"
+   ],
+   "related_topics": [
+    {
+     "label": "AI",
+     "from": "news"
+    },
+    {
+     "label": "데이터센터",
+     "from": "news"
+    },
+    {
+     "label": "남부발전",
+     "from": "news"
+    },
+    {
+     "label": "신년기획",
+     "from": "news"
+    },
+    {
+     "label": "전력거래소",
+     "from": "suggest"
+    },
+    {
+     "label": "전력기술인협회",
+     "from": "suggest"
+    },
+    {
+     "label": "전력반도체",
+     "from": "suggest"
+    },
+    {
+     "label": "전력전자학회",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "열병합 불시정지 막는다…한난, 전력계통 자동화·표준화 추진",
+     "source": "에너지타임즈",
+     "published_at": "2027-01-01T21:49:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZanBGcTZwVzYwRmI5NjkxX1I4RUJoeUNNM0loUHNfLUVVc0F0UnNBU0k0WVlmbGFaZU9zLUxNMEVnR2lQaWFwVkJNanNTLTUtUXVtQU1aZU5yYmMwYmhuNHY1dFcydkY5M1Izbg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김준동의 남부발전, 새해 첫날 신인천빛드림본부 찾아 동계 전력수급 점검",
+     "source": "팍스경제TV",
+     "published_at": "2027-01-01T21:38:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VR01FNllTZnQzVm9rb040WnJZR1V4ZG1Sb3gtUUNhV3RLamFZa0hSMjZtdFNWcDRvYURHajNPOWF6NFFDNU9MYmFDbzNmNWdaS1VMSERFaHZiVjZmMnlzM0RQY3Nhc00?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "남부발전 김준동 사장, 새해 첫날 신인천빛드림본부 안전 확보 위한 ‘현장행보’",
+     "source": "에너지플랫폼뉴스",
+     "published_at": "2027-01-01T21:16:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EVWxNSmN6THZoanhQTHg4SFNtVjZTV2FtM3BaZlVuLXpWcXRVSEYtUDFFSjBUTk1mV2QzSzNSOEp5TUpwWU0wSm41MnhjejNBOXN4VFZEZTJXbjllNW5TTDRRbks2cnoxRkJGRNIBcEFVX3lxTFBfb1lhSWVnNi1yREJzdXBuLXIxOUU5dXNmMUdJek9LM3hSdncxWkdxUF92T09yX1k5Y3ltOTJ4Q015TjIxRzN1RG92Z2NLc2s2dlE1X0tid19PZTRpMzAwZU9fT0lSSWhGRWdXVW5nYzM?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[신년사] 김일동 방사청장 “핵잠·KF-21 핵심전력 빈틈없이 관리…올해는 K-방산 제2 도약의 해”",
+     "source": "문화일보",
+     "published_at": "2027-01-01T20:26:47+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE12RHEzb1YtSU9rR2NCbEh1WjdKenNLY3VfRWl5U1FleTVKNjNLclF4VU9ibHlORTUyVmo1TklTNTM4YzJhYUd0U0J0amJyZTdI?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "허진규 일진그룹 회장 “위기 넘는 혁신으로 도약할 것”",
+     "source": "전기신문",
+     "published_at": "2027-01-01T20:24:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJc1dVNnNEWlo4cWRYMkI5Y1Z5ZUhaU25zUy1LbkpoUDQzSmU4ZUp2cTI3WnZvOEdCbmhVUkx3UE1mcDdpeVRzWWY3MjB1alZTSlVodVZvQkxGUFVwMVh5cHd5TGJNMmdYZEYtWtIBcEFVX3lxTFBrelBmLTR3LU5CRzJGN3RQdzlNRGhQTk5HUGRnTGEzaFZrSnE5anlwajRiZ0tycGF0TlJBMHZTUnJRZGkxR3ZjQUhnRjREM1BpOFpIUnNINHhZNG9WWldfSGdsdjV3QWxvTll1UjdZRGE?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-01T19:30:00+09:00"
   }
  ],
  "daily": [
@@ -1090,6 +1086,31 @@
   },
   {
    "rank": 9,
+   "keyword": "김정은",
+   "heat_score": 60,
+   "peak_heat": 90,
+   "appearances": 11,
+   "best_rank": 1,
+   "total_heat": 865.0,
+   "news_count": 100,
+   "traffic": "1000+",
+   "summary": "\"중국·베트남 등 10개국 정상급, 김정은에 연하장…김정은은 쿠바에 축전\" — SPN 서울평양뉴스 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "김정은 배우",
+    "김정은 자녀",
+    "김정은 나무위키"
+   ],
+   "related_topics": [
+    "탄도미사일",
+    "요격",
+    "축전"
+   ],
+   "first_seen": "2027-01-01T20:55:19+09:00",
+   "last_seen": "2027-01-01T23:40:19+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 10,
    "keyword": "아버지",
    "heat_score": 60,
    "peak_heat": 81,
@@ -1103,23 +1124,6 @@
    "related_topics": [],
    "first_seen": "2027-01-01T18:55:34+09:00",
    "last_seen": "2027-01-01T21:10:19+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 10,
-   "keyword": "송가인",
-   "heat_score": 58,
-   "peak_heat": 88,
-   "appearances": 11,
-   "best_rank": 1,
-   "total_heat": 839.0,
-   "news_count": 71,
-   "traffic": "200+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-01T20:25:18+09:00",
-   "last_seen": "2027-01-01T22:40:19+09:00",
    "in_realtime": false
   }
  ],
