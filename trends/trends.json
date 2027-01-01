@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-02",
- "updated_at": "2027-01-02T06:55:18+09:00",
- "updated_at_unix": 1798840518,
+ "updated_at": "2027-01-02T07:10:20+09:00",
+ "updated_at_unix": 1798841420,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,31 +22,125 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": 503
-  },
-  "bing_news_rss": {
    "ok": 10,
-   "total": 102,
+   "total": 672,
    "http": 200
   },
-  "news_provider_last": "bing_news",
-  "news_provider": "Bing News",
-  "fetched_at": "2027-01-02T06:55:18+09:00"
+  "bing_news_rss": {
+   "ok": 0,
+   "total": 0,
+   "http": null
+  },
+  "news_provider_last": "google_news",
+  "news_provider": "Google News",
+  "fetched_at": "2027-01-02T07:10:20+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "버닝썬",
+   "keyword": "중국",
    "prev_rank": null,
    "rank_change": "NEW",
    "traffic": "100+",
    "heat_score": 80,
-   "news_count": 12,
+   "news_count": 100,
+   "news_new_1h": 5,
+   "news_provider": "Google News",
+   "summary": "\"중국, 매립형 손잡이 금지·레벨2 규제 시행…충돌 작동률 67% vs 98%…\" — 글로벌이코노믹 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "중국 환율",
+    "중국집",
+    "중국 여행",
+    "중국 입국신고서",
+    "중국 이심",
+    "중국 무비자",
+    "중국 지도",
+    "중국어사전"
+   ],
+   "related_topics": [
+    {
+     "label": "중국차",
+     "from": "news"
+    },
+    {
+     "label": "보복",
+     "from": "news"
+    },
+    {
+     "label": "AI",
+     "from": "news"
+    },
+    {
+     "label": "예고",
+     "from": "news"
+    },
+    {
+     "label": "중국어 번역기",
+     "from": "suggest"
+    },
+    {
+     "label": "중국환율",
+     "from": "suggest"
+    },
+    {
+     "label": "중국어",
+     "from": "suggest"
+    },
+    {
+     "label": "중국구글",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "중국, 매립형 손잡이 금지·레벨2 규제 시행…충돌 작동률 67% vs 98% 격차",
+     "source": "글로벌이코노믹",
+     "published_at": "2027-01-02T07:01:57+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdnZVX29FRjdDMkVTbHN2YlFvcWd1ZDhrcWtYMHFzWURBeUVSUHNwQjRNaTBhdlV0ZFBlMHR0SExBU1N1VGRjTkg2WGphQ3gyQkRycjNoTEV1UWRpaUdvNFJpLVRmVEhvS3V1SnJWUDgzSmd1UU9MV1Nzb0E3Q1h5Wm9B?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[2026 숫자로 본 중국 ⑤] 발전 설비 40억kW 돌파, 중국은 어떻게 세계 최대 전력 대국이 되었나 - www.cn-insight.kr",
+     "source": "www.cn-insight.kr",
+     "published_at": "2027-01-02T06:44:27+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MOVdBNWtUTEhMSlZKX2YxNVhGbGRhR2tBYmRrXzltb1Q5YThVeDRtME11ZnFNZzhCbjhVcHI3dlpud2puMTUyLTE2cmhlcERhd0ItbnpqN1lRQi1FaEtSNC1mZGc0Rk83T2c?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[AI 프리즘] 중국, '폭주 AI' 강제 폐기법 꺼내들었다…미·중 AI 안전 협정 물꼬 트나",
+     "source": "뉴시안",
+     "published_at": "2027-01-02T06:40:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lRlRQMUVtcWxfQmQ4bFY0a3BVbG1NWG9ZcldNWTlDZ2FzZXJZWEVJS2FiS2tlWWtBS3hXOWV5SXB4emx1NHR3ZjNYS24taElkQ09KMTBZWWJ1bDVyNVMzNGVLQzlYa0l6ODR0Sw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "쿠바, 폭격된 ‘드론 시설’ 첫 공개…미 “쿠바, 중국 의존해 드론 개발”",
+     "source": "KBS 뉴스",
+     "published_at": "2027-01-02T06:39:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNQUFzSlBxMHZSLUdIX0llZHpZSm9NUUwxWkVvS0Iwb1ZVREl5OWl0dlZDY0RORlZJNmJJQTFDdGFhQ0otRHBRQTdaNWJqSTVYVUs1V04yVmZJWUU?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "작년 국내기업 반덤핑 조사신청 15건 역대 최다…4년새 3배로",
+     "source": "매일경제 마켓",
+     "published_at": "2027-01-02T06:31:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RckU4bE1KZmc0cVZ6WVNiZy1kNFk4RjZVMFJmSWx6X25wdUo1Z2xDZ2lneTJvaURXb2R3NjYzbHNycnZXenRmdVdMaHBNVW54T1E?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-02T06:00:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "버닝썬",
+   "prev_rank": 1,
+   "rank_change": "▼1",
+   "traffic": "100+",
+   "heat_score": 72,
+   "news_count": 49,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"승리의 6억원대 초호화 생일파티에 모인 사람들... 넷플릭스가 다시 파헤친 '…\" — 인사이트 등 12건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"버닝썬 다시 조명한 넷플릭스…승리의 화려한 파티도 공개\" — 재경일보 등 49건이 함께 보도됐어요.",
    "related_naver": [
     "버닝썬 이문호",
     "버닝썬 넷플릭스",
@@ -59,19 +153,19 @@
    ],
    "related_topics": [
     {
+     "label": "사람들",
+     "from": "news"
+    },
+    {
+     "label": "마약",
+     "from": "news"
+    },
+    {
      "label": "승리",
      "from": "news"
     },
     {
-     "label": "아내",
-     "from": "news"
-    },
-    {
-     "label": "폭로",
-     "from": "news"
-    },
-    {
-     "label": "출산",
+     "label": "약한",
      "from": "news"
     },
     {
@@ -93,54 +187,54 @@
    ],
    "articles": [
     {
-     "title": "승리의 6억원대 초호화 생일파티에 모인 사람들... 넷플릭스가 다시 파헤친 '버닝썬'",
-     "source": "인사이트",
-     "published_at": "2027-01-01T20:59:00+09:00",
-     "url": "https://www.insight.co.kr/news/588243",
-     "provider": "bing_news"
-    },
-    {
      "title": "버닝썬 다시 조명한 넷플릭스…승리의 화려한 파티도 공개",
      "source": "재경일보",
-     "published_at": "2027-01-01T15:32:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1219294",
-     "provider": "bing_news"
-    },
-    {
-     "title": "승리, 아내 출산 앞두고 버닝썬 재소환…6억 팔라완 파티 재조명",
-     "source": "뉴시스",
-     "published_at": "2027-01-01T14:17:00+09:00",
-     "url": "https://www.newsis.com/view/NISX20270101_0003932286",
-     "provider": "bing_news"
+     "published_at": "2027-01-01T14:32:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qbXNXUDMxWjhfMXJQajEwWWNmbGt2LUU0NllXY0lWMFFLaVh4dGZZLW9UdVZPRWpzNzExQjByZUotYldpZjlycUs0cw?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "승리, ♥아내 출산 앞두고 \"주3회 유흥업소·6억 생일파티\" 폭로..버닝썬 실체 '파묘'[Oh!쎈 이슈]",
      "source": "OSEN",
-     "published_at": "2027-01-01T06:07:00+09:00",
-     "url": "https://www.osen.co.kr/article/G1112931040",
-     "provider": "bing_news"
+     "published_at": "2027-01-01T14:07:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlbFMteDdlSEpsX0dUTC1PZFFPcWxiQ1RHNi1iUm44aDh6eWJDQ1ZpaVJFb00tSWRSbGhBaklqQURjWEg2UWNYRTVMYWRNcUFiRWVrbA?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "승리, 와이프 출산 전 버닝썬 추가 폭로",
-     "source": "bntnews",
-     "published_at": "2026-12-31T21:55:00+09:00",
-     "url": "https://www.bntnews.co.kr/article/view/bnt202612310265",
-     "provider": "bing_news"
+     "title": "승리, 아내 출산 앞두고 버닝썬 재소환…6억 팔라완 파티 재조명",
+     "source": "뉴시스",
+     "published_at": "2027-01-01T13:17:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RYUpabjZWT0tWSXJuMG43MnFSWjhsbjdoVk1DT1BXUndwbXAyLXF1X2hMR1NQVFh6U3EtbFRCT21lS0xHaFItTWRydDB1MWsybW9LMVhUVVpsaElkSnNhUw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "승리 새 증언 나왔다…6억 파티에 모인 사람들, 버닝썬 연결고리?",
+     "source": "JTBC",
+     "published_at": "2027-01-01T09:19:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nSE9DNnI5Y1l0amg1TDNzTEU2VVdlbFFaemJJcTJKdGtCaTFVVG01aHVURkVaMExkUWZYcjZXbzVrbF9jSFdab0JRN0w1S1Znb0E?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "버닝썬부터 청소년 마약까지…넷플릭스가 조명한 마약의 실태",
+     "source": "스포츠월드",
+     "published_at": "2027-01-01T08:47:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VT1ZUZkZGaTFNNVJSQnZkUlZRMDN5T05sOEVnLXp0cnBPSkpNQmpiT2pGWk12bFBqTm91S3RSbkRMTWVfVDNfSElDVi1CX3FnbFRjQnpHRzQtX0E4ejc1WXdR?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T05:40:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "중앙일보",
-   "prev_rank": 1,
+   "prev_rank": 2,
    "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 84,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"LG유플러스, ‘Simply. U+’ 1주년 맞아 고객 초청 행사 개최\" — 매일일보 등 12건이 함께 보도됐어요.",
+   "heat_score": 81,
+   "news_count": 100,
+   "news_new_1h": 4,
+   "news_provider": "Google News",
+   "summary": "\"AI가 일할수록 폰·노트북값 뛴다…현실이 된 ‘칩플레이션’ [트랜D]\" — 중앙일보 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "중앙일보 대학평가",
     "중앙일보 미술대회",
@@ -153,19 +247,19 @@
    ],
    "related_topics": [
     {
-     "label": "여론조사",
+     "label": "새해",
      "from": "news"
     },
     {
-     "label": "신년",
+     "label": "AI",
      "from": "news"
     },
     {
-     "label": "대선주자",
+     "label": "1월",
      "from": "news"
     },
     {
-     "label": "대법원장",
+     "label": "오늘의",
      "from": "news"
     },
     {
@@ -177,72 +271,80 @@
      "from": "suggest"
     },
     {
-     "label": "중앙일보 매각",
+     "label": "중앙일보 인수",
      "from": "suggest"
     },
     {
-     "label": "중앙일보 인수",
+     "label": "중앙일보 매각",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "LG유플러스, ‘Simply. U+’ 1주년 맞아 고객 초청 행사 개최",
-     "source": "매일일보",
-     "published_at": "2027-01-01T15:55:00+09:00",
-     "url": "https://www.m-i.kr/news/articleView.html?idxno=2037526",
-     "provider": "bing_news"
-    },
-    {
-     "title": "‘진격의 오세훈’ 대선주자 적합도 선두…범여권 ‘훈·국·석·청’ 합해도 역부족 [중앙일보·케이스탯]",
-     "source": "경향신문 on MSN",
-     "published_at": "2027-01-01T05:44:00+09:00",
-     "url": "https://www.msn.com/ko-kr/news/other/%EC%A7%84%EA%B2%A9%EC%9D%98-%EC%98%A4%EC%84%B8%ED%9B%88-%EB%8C%80%EC%84%A0%EC%A3%BC%EC%9E%90-%EC%A0%81%ED%95%A9%EB%8F%84-%EC%84%A0%EB%91%90-%EB%B2%94%EC%97%AC%EA%B6%8C-%ED%9B%88-%EA%B5%AD-%EC%84%9D-%EC%B2%AD-%ED%95%A9%ED%95%B4%EB%8F%84-%EC%97%AD%EB%B6%80%EC%A1%B1-%EC%A4%91%EC%95%99%EC%9D%BC%EB%B3%B4-%EC%BC%80%EC%9D%B4%EC%8A%A4%ED%83%AF/ar-AA2kIcF1",
-     "provider": "bing_news"
-    },
-    {
-     "title": "AI는 호황인데 내 지갑은 불황…새해 스마트폰·PC값 더 뛴다",
+     "title": "AI가 일할수록 폰·노트북값 뛴다…현실이 된 ‘칩플레이션’ [트랜D]",
      "source": "중앙일보",
-     "published_at": "2027-01-01T02:16:00+09:00",
-     "url": "https://www.joongang.co.kr/article/25492692",
-     "provider": "bing_news"
+     "published_at": "2027-01-02T07:00:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzaDBMN3NvaVVuajJFNHl1QTYwOUwzeWtPRjVnMVQzZUM4V3BMMUg1dGRnNTRuTXhQZkxPazB1eFNobG9qTFpLM0NvMzVxWXBlWDJIX0x3?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "내년 총선 “여당 지지” 39% “야당” 50%…李 긍정 35% 부정 61% [중앙일보 신년 여론조사]",
+     "title": "한겨울 반팔 입고 얼음물 풍덩…강원 겨울축제 릴레이 개막",
      "source": "중앙일보",
-     "published_at": "2026-12-31T22:00:00+09:00",
-     "url": "https://www.joongang.co.kr/article/25492614",
-     "provider": "bing_news"
+     "published_at": "2027-01-02T07:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjQ3BQdkJjNXNXUVdOQUxVaEU3a0JMNFoycVNWLWx5OTIySExPZUNkUnVYTDBObld3amdHbC0zZ2lyUlNiZUxEVlJlUE0zVEVjZjJlZTJn?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "대통령 지지율, 20대서 최저…가장 큰 이유는 대법원장 탄핵 [중앙일보 신년 여론조사]",
-     "source": "미주중앙일보",
-     "published_at": "2026-12-31T14:00:00+09:00",
-     "url": "https://www.koreadaily.com/article/20261231130111664",
-     "provider": "bing_news"
+     "title": "역대급 업무량에 조직 사기 최악…새 검찰총장 앞에 놓인 과제",
+     "source": "중앙일보",
+     "published_at": "2027-01-02T07:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxd285OWpVTXJkYWczcFh0SHV0Wm1LT0ZEMUhvUXFENXpSNVU0VWQtbVItSjl3MjUxcWlHaXZkTVBCSFgxY3hwWnhtdVl3SkpfWkhKdmh3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "암환자 가발비 100만원 지원?…청년 탈모에 200만원 주는 곳",
+     "source": "중앙일보",
+     "published_at": "2027-01-02T07:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43TGFVWkF4ZmxsSVF3VGh4M3hEbjdrb09WSG94ejdFOUlvLW5DSmp3Zk9iVl9HbmcwOUJrUEpJSmpzYktaTzNTaVlBbk9hVUwtYy1nNnVn?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "돔구장 탈락 발끈했던 대구…독자 건립 나선다",
+     "source": "중앙일보",
+     "published_at": "2027-01-02T06:00:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LaTdGMF9uTnN4c3FuYkVSN01mSHZkUzhTWjFTbHhfVVdJY1loeEQyYnVRMTY2YXlnTGs2bzJsT25qLUFOSnNraHYwMW1TYWw4MGZ0T3VR?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T05:20:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "리즈 유나이티드 대 에버턴",
-   "prev_rank": 2,
+   "prev_rank": 3,
    "rank_change": "▼1",
    "traffic": "2000+",
-   "heat_score": 76,
-   "news_count": 4,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"리즈 시절의 원조 리즈가 리즈 시절로 부활! 24년 전 그때처럼 4위 등극,…\" — 풋볼리스트 등 4건이 함께 보도됐어요.",
+   "heat_score": 77,
+   "news_count": 32,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"Everton, Leeds전 전반 9분 만에 실점…Rob Green \"Pick…\" — 懂球帝 등 32건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
+    {
+     "label": "맨시티",
+     "from": "news"
+    },
     {
      "label": "프리미어리그",
      "from": "news"
     },
     {
-     "label": "연말",
+     "label": "경기",
+     "from": "news"
+    },
+    {
+     "label": "파운드",
      "from": "news"
     },
     {
@@ -252,47 +354,54 @@
    ],
    "articles": [
     {
-     "title": "리즈 시절의 원조 리즈가 리즈 시절로 부활! 24년 전 그때처럼 4위 등극, 역대급 대승으로 '기쁨 두 배'",
-     "source": "풋볼리스트",
-     "published_at": "2026-12-30T11:07:00+09:00",
-     "url": "http://www.footballist.co.kr/news/articleView.html?idxno=218341",
-     "provider": "bing_news"
+     "title": "Everton, Leeds전 전반 9분 만에 실점…Rob Green \"Pickford 패스는 끔찍한 선물\"",
+     "source": "懂球帝",
+     "published_at": "2027-01-02T06:18:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1TblZ0ckhkZVR5bmh3QWNxcFAzcmhCck5Bd0EyY0gxemxnd3R6QXlsRHhoREg1bEZGZlFKRGFLSk9DbW52Q0JxNUFsaFprNDQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "토트넘·맨시티 나란히 무승부…프리미어리그 연말 일정은?",
-     "source": "이투데이",
-     "published_at": "2026-12-30T08:39:00+09:00",
-     "url": "https://www.etoday.co.kr/news/view/2666628",
-     "provider": "bing_news"
+     "title": "Everton, Paderborn Stefano Marino에 접촉… 14경기 5골·€1500만~2000만 유로",
+     "source": "懂球帝",
+     "published_at": "2027-01-01T23:50:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nMno4V2lhYXAwRGRWRTR2aElRcGNWdjVwNWU2MGNKdzI1R0xHelE2cDd0NUg2WC10YUpGcG5CVDlKQXgtcXIwakczME1ZWEU?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "5억원대 1등 적중금 안고 연말 승부로…축구토토 승무패 77회차 결산·78회차 전망",
-     "source": "매일경제TV",
-     "published_at": "2026-12-29T14:26:00+09:00",
-     "url": "https://mbnmoney.mbn.co.kr/news/view?news_no=MM1005994000",
-     "provider": "bing_news"
+     "title": "마레스카, 토트넘전 골키퍼 선택 미정… 도나룸마 리그 4회 실책 최다",
+     "source": "懂球帝",
+     "published_at": "2027-01-01T21:04:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51ZHBQQ0ZXMWlvcmxidEdRZ1g5amVEVG9QQ2xFNUZHc3ptM2VRQWZIQ1p4LURFOXh6aGY5a0stOW9kamFIMXJ0clM0ZlBxRkE?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "맨유 강등권 탈출…프리미어리그 순위는?",
-     "source": "이투데이",
-     "published_at": "2026-12-28T08:39:00+09:00",
-     "url": "https://www.etoday.co.kr/news/view/2665569",
-     "provider": "bing_news"
+     "title": "Leeds United, Everton전 Gudmundsson 선발 예상…Rodon 벤치행",
+     "source": "懂球帝",
+     "published_at": "2027-01-01T20:50:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZTXI3TTlDbUJ5TjN4ZDZRWm5lZFVrcGlHRVd0SUN0dDBSOVB2NVhaVEplUnJQeGQ4dnIwUHpYOGpkZ1JySlAxNVFkYVJxX1k?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "리즈, 챔피언십 19골 Jack Moylan 주시…카디프 \"이적 문제 없어\"",
+     "source": "懂球帝",
+     "published_at": "2027-01-01T20:49:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94TnVTakR2RzItYWg5elphbktaakJhVmV2LXRObkxVV3hFSDNNVTR3bGlzSGo5elBDTUwyVGs3dVUtQjllNWlzekF6NlhOSVU?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T04:20:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "서울역",
-   "prev_rank": 3,
+   "prev_rank": 4,
    "rank_change": "▼1",
    "traffic": "10000+",
-   "heat_score": 91,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"장동혁, 새해 \"다시 국민의 나라로\"…떡국 봉사, 서울역 1인 시위도(종합)\" — 파이낸셜뉴스 등 12건이 함께 보도됐어요.",
+   "heat_score": 87,
+   "news_count": 87,
+   "news_new_1h": 2,
+   "news_provider": "Google News",
+   "summary": "\"새해 첫날 밤 서울역서 20대 남성 KTX 충돌로 중상\" — 뉴시스 등 87건이 함께 보도됐어요.",
    "related_naver": [
     "서울역 맛집",
     "서울역 한정선",
@@ -305,19 +414,19 @@
    ],
    "related_topics": [
     {
-     "label": "선로",
-     "from": "news"
-    },
-    {
-     "label": "20대",
-     "from": "news"
-    },
-    {
      "label": "KTX",
      "from": "news"
     },
     {
+     "label": "선로",
+     "from": "news"
+    },
+    {
      "label": "충돌",
+     "from": "news"
+    },
+    {
+     "label": "진입",
      "from": "news"
     },
     {
@@ -339,54 +448,54 @@
    ],
    "articles": [
     {
-     "title": "장동혁, 새해 \"다시 국민의 나라로\"…떡국 봉사, 서울역 1인 시위도(종합)",
-     "source": "파이낸셜뉴스",
-     "published_at": "2027-01-01T17:49:00+09:00",
-     "url": "https://www.fnnews.com/news/202701011649078212",
-     "provider": "bing_news"
+     "title": "새해 첫날 밤 서울역서 20대 남성 KTX 충돌로 중상",
+     "source": "뉴시스",
+     "published_at": "2027-01-02T06:43:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWSzduWGhDLUhXRXJ3cmdyNFB0Smd2dWFWY1lESzhKNmZrODQ3RnlveTE1eWtQclc5MFl3R3dtUlpWNlBUZHJza0hiaFFtUEM0NVpnUVlNMDcyUEZkVGQ2S9IBeEFVX3lxTFBaOGpCT0dTS19CaHhOR3dCb29yeVktTDZvZC1KSU5VTUdqSnFzT3I3S1JMTE9ORU5tWDQzLXNYY21LZ0Z0VUNZYWpJakQ3ME5KM0ZEQ2pPU3R5dC0zYy1aOE80QzdicnRFYXZPdU5Nck5VTkJTQkRVVg?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "장동혁 대표, 새해 첫날 서울역 시위",
-     "source": "연합뉴스",
-     "published_at": "2027-01-01T17:29:00+09:00",
-     "url": "https://www.yna.co.kr/view/PYH20270101088900013",
-     "provider": "bing_news"
+     "title": "서울역 진입하던 KTX, 선로 무단 진입한 20대 남성과 충돌",
+     "source": "매일경제",
+     "published_at": "2027-01-02T06:36:03+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01bnFENDJFdWR4N1MweHJiMi1EQlg3VEFtN3cwQTBuSHlad1hXazZGZ2hDWjZ5ZF96dXdrV2h1Ym5fQVFWSTRYMDVZM19NSzNoSm95dw?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "장동혁 대표, 서울역 시위",
-     "source": "연합뉴스",
-     "published_at": "2027-01-01T17:28:00+09:00",
-     "url": "https://www.yna.co.kr/view/PYH20270101088800013",
-     "provider": "bing_news"
+     "title": "새해 첫날 밤 서울역 철로서 20대 중상...\"무단 진입 뒤 KTX 충돌\"",
+     "source": "YTN",
+     "published_at": "2027-01-02T04:50:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5Q1RMZHBzQVZOYllrVHEySVZiS29ERnUwX3JrTzQwbkdBc1NkcE9Ec0d4SEdDWVl2U0FfMmtudUhFUDJVcExmd3B5YW1nVjZyRnFRTWIzU3E3Nl9YRk1MX3hwMTc3RHowOG9uaUZkTQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "국민의힘 지도부, 새해 첫날 배식 봉사와 서울역 시위",
-     "source": "스페셜타임스",
-     "published_at": "2027-01-01T17:28:00+09:00",
-     "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=504686",
-     "provider": "bing_news"
+     "title": "서울역 KTX 충돌…승객 800명 한 시간 넘게 대기",
+     "source": "재경일보",
+     "published_at": "2027-01-02T04:48:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5seUUwVEliN3A1OXVqSi13eFNSei0tZWhoYzUzZ1RWRF8xMFZHWlllTGo5dWFpV3RmMGo2NVhWLVNhVTMyZlB1RGs3Zw?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "서울역 선로서 KTX열차·20대 충돌...승객 800명 '발동동' / YTN",
-     "source": "Dailymotion on MSN",
-     "published_at": "2027-01-01T17:00:40+09:00",
-     "url": "https://www.msn.com/ko-kr/news/other/%EC%84%9C%EC%9A%B8%EC%97%AD-%EC%84%A0%EB%A1%9C%EC%84%9C-ktx%EC%97%B4%EC%B0%A8-20%EB%8C%80-%EC%B6%A9%EB%8F%8C-%EC%8A%B9%EA%B0%9D-800%EB%AA%85-%EB%B0%9C%EB%8F%99%EB%8F%99-ytn/vi-AA2kKtNw",
-     "provider": "bing_news"
+     "title": "서울역 선로서 1명 열차 접촉 사고...\"중상으로 이송\"",
+     "source": "YTN",
+     "published_at": "2027-01-02T02:17:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uck1iX3dEalRFRjU5UjBOaVNOTWVIV3ZLai10WnJ6MEpRZ3oxLWhnZ0trRkNpNF9lZ05lU3VnWEFNd3J2TTE1bDViVmswTUhqZUIxYVZQZmlKVXBMQzE2TlhEZ3ROblE0bTVnM3BMRl9mQWo5Rnc?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T01:40:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "엄지성",
-   "prev_rank": 4,
+   "prev_rank": 5,
    "rank_change": "▼1",
    "traffic": "2000+",
-   "heat_score": 80,
-   "news_count": 11,
+   "heat_score": 77,
+   "news_count": 90,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"‘10점 만점 9.1점’ 엄지성 ‘7G·6골+5경기 연속 공포’ 멈출 줄 모르…\" — 스포츠경향 on MSN 등 11건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"엄지성 12월 5골 2도움 맹활약…BBC 재계약 촉구\" — 재경일보 등 90건이 함께 보도됐어요.",
    "related_naver": [
     "엄지성 나무위키",
     "엄지성 군대",
@@ -399,19 +508,19 @@
    ],
    "related_topics": [
     {
+     "label": "연속",
+     "from": "news"
+    },
+    {
+     "label": "1도움",
+     "from": "news"
+    },
+    {
      "label": "스완지",
      "from": "news"
     },
     {
-     "label": "감독",
-     "from": "news"
-    },
-    {
-     "label": "않을",
-     "from": "news"
-    },
-    {
-     "label": "잔류",
+     "label": "1골",
      "from": "news"
     },
     {
@@ -427,60 +536,60 @@
      "from": "suggest"
     },
     {
-     "label": "엄지성 배우",
+     "label": "엄지성 포지션",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "‘10점 만점 9.1점’ 엄지성 ‘7G·6골+5경기 연속 공포’ 멈출 줄 모르는 득점포, 찰튼전 양 팀 합쳐 최고 평점",
-     "source": "스포츠경향 on MSN",
-     "published_at": "2027-01-01T21:05:00+09:00",
-     "url": "https://www.msn.com/ko-kr/sports/other/10%EC%A0%90-%EB%A7%8C%EC%A0%90-91%EC%A0%90-%EC%97%84%EC%A7%80%EC%84%B1-7g-6%EA%B3%A8-5%EA%B2%BD%EA%B8%B0-%EC%97%B0%EC%86%8D-%EA%B3%B5%ED%8F%AC-%EB%A9%88%EC%B6%9C-%EC%A4%84-%EB%AA%A8%EB%A5%B4%EB%8A%94-%EB%93%9D%EC%A0%90%ED%8F%AC-%EC%B0%B0%ED%8A%BC%EC%A0%84-%EC%96%91-%ED%8C%80-%ED%95%A9%EC%B3%90-%EC%B5%9C%EA%B3%A0-%ED%8F%89%EC%A0%90/ar-AA2kL4H4",
-     "provider": "bing_news"
+     "title": "엄지성 12월 5골 2도움 맹활약…BBC 재계약 촉구",
+     "source": "재경일보",
+     "published_at": "2027-01-02T03:52:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iTkRROVZDSVBlSkZGQkZoV04wRmI3RGtTTVgzRkQzc2VKUDFlcUZjR0hkcGt4bjNmMTdKd3REdlF5cXZQWjlEVHV1SQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "엄지성 챔피언십 7골 6도움 활약…12월 공격포인트 질주",
+     "source": "재경일보",
+     "published_at": "2027-01-02T02:09:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mYTBNVUxOUWdvVEg4ckFwQUdGZi1zTmMxT0p5a1doVHptam11V3lrZjJ1eURROVhVbVE2WVJlWDlLRzl3bWd5cEhHVQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[ec.review] ‘환상 감아차기’ 엄지성 리그 8호골 폭발! 스완지, 찰튼에 3-1 승...5G 무승 탈출",
+     "source": "포포투",
+     "published_at": "2027-01-02T01:58:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTOTgzNGVKd2dpWHhKdE5ubHRUSmNwQ3ctc0tpeWw5dExmaVhlYmZqb0E4OVNsenNNcnJtQXpTd0ZTQXRtSnlEUjBoYkhxT0ZMOTh4NHNoczkzWlprV1lMcEY5a0RHZDZtQjJrZ1MyOGFqUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[챔피언십 REVIEW] “월드클래스처럼 뛰고 있다” 극찬받더니 새해에도 폭발! 엄지성, 7G 6골 미친 득점 감각→스완지 3-1 승리",
+     "source": "인터풋볼",
+     "published_at": "2027-01-02T01:57:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmWnNLclFwYlQyNDhuYk1tVWZjbER2LVVBNTNVWGtvYW04Z2U0OWRaSS10MlpfX2pndWdVdmdfTnFOcE5sdnNwLVkyWHRTNzVGRDYwQjVfcWRjU3ZfX1dTNHhjNUdEOEdTTHFpTl9veS1VMDVJ?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "엄지성 4경기 연속 공격포인트…스완지 감독 잔류 강조",
      "source": "재경일보",
-     "published_at": "2027-01-01T17:51:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1220797",
-     "provider": "bing_news"
-    },
-    {
-     "title": "엄지성 날벼락! \"월드클래스처럼 뛴다\" 감독이 스완지 잔류 못 박아…\"어디로도 못 가\" 6경기 5골 위엄",
-     "source": "스포츠조선",
-     "published_at": "2027-01-01T17:51:00+09:00",
-     "url": "https://www.sportschosun.com/football/2027-01-01/202701010100004290000176",
-     "provider": "bing_news"
-    },
-    {
-     "title": "'미친 활약' 엄지성, 리그 8호골에 최고 평점 '9.2점'",
-     "source": "뉴데일리",
-     "published_at": "2027-01-01T17:38:00+09:00",
-     "url": "https://www.newdaily.co.kr/site/data/html/2027/01/02/2027010250001.html",
-     "provider": "bing_news"
-    },
-    {
-     "title": "이럴 수가! 韓 '16호' EPL 탄생 이대로 무산되나…'7골-6도움' 맹활약 엄지성, 스완지 시티 감독 '판매 불가' 선언 \"어디로도 가지 않을 것\"",
-     "source": "스포츠조선",
-     "published_at": "2027-01-01T12:38:00+09:00",
-     "url": "https://www.sportschosun.com/football/2027-01-01/202701010100003350000098",
-     "provider": "bing_news"
+     "published_at": "2027-01-02T01:52:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9MY0E1UV9DTElDRjR2bDNTaTh0amYyQ2lKT3J1OEI3WnIxeGcwZlVUdGxKNTVHQ1czbXN3d1FndGFVcG5ldkpaSlBwZw?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T01:10:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "종합병원",
-   "prev_rank": 5,
+   "prev_rank": 6,
    "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 72,
-   "news_count": 12,
+   "heat_score": 68,
+   "news_count": 81,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"가벼운 질환에도 상급종합병원?…모든 환자에게 ‘상급’은 아닙니다\" — 한겨레 등 12건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"‘상급종합병원 탈락’ 병원들은 정말 체면을 구겼을까?\" — 한겨레 등 81건이 함께 보도됐어요.",
    "related_naver": [
     "상급종합병원",
     "종합병원 기준",
@@ -497,15 +606,15 @@
      "from": "news"
     },
     {
-     "label": "탈락",
+     "label": "확대",
      "from": "news"
     },
     {
-     "label": "지원",
+     "label": "심층진료",
      "from": "news"
     },
     {
-     "label": "유지",
+     "label": "지정",
      "from": "news"
     },
     {
@@ -527,54 +636,54 @@
    ],
    "articles": [
     {
-     "title": "가벼운 질환에도 상급종합병원?…모든 환자에게 ‘상급’은 아닙니다",
+     "title": "‘상급종합병원 탈락’ 병원들은 정말 체면을 구겼을까?",
      "source": "한겨레",
-     "published_at": "2027-01-01T10:52:00+09:00",
-     "url": "https://www.hani.co.kr/arti/society/health/1294619.html",
-     "provider": "bing_news"
+     "published_at": "2027-01-01T23:50:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9za1BxZjRoOHZMc01vaHJ4TUNkWUVVRGtma3F0Rks3WkJ2ai1MY0Z1RktsOVhNWExuWnpnTzhpUGpzTUNmX1ZNbjFPUm04TnhSb1NZZ0JBTEwzbXc5T2NORGFMUE5BUQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "[줌in제주] 제주 첫 상급종합병원…새해부터 병원 이용 어떻게 달라지나",
-     "source": "연합뉴스",
-     "published_at": "2027-01-01T10:00:00+09:00",
-     "url": "https://www.yna.co.kr/view/AKR20261230142200056",
-     "provider": "bing_news"
+     "title": "순천향대 천안병원, 심평원 ‘중환자실 적정성평가’ 1등급… 충남 유일",
+     "source": "천지일보",
+     "published_at": "2027-01-01T22:38:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtOTcwNXBQRVE0bzljYUlqaWhidk8yUUdVWHJ4UFllY2t6akZXX1Y2NVBYcEV1ZkVnSTBRX3dlaGhuc0t6eVBsa2o0NDRRUENsYmZvTVZSOGRlSGxZWkhaZTVZemZqblQ5YUE?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "공공기관·상급종합병원 놓친 강원 동해안…성장·의료 해법 찾을까",
-     "source": "뉴스1",
-     "published_at": "2027-01-01T10:00:00+09:00",
-     "url": "https://www.news1.kr/local/kangwon/6404393",
-     "provider": "bing_news"
-    },
-    {
-     "title": "센텀종합병원, 6회 연속 '관절 전문병원' 지정",
+     "title": "이태규 의정부성모병원장 “경기북부 의료의 새로운 미래 열겠다”",
      "source": "의학신문",
-     "published_at": "2026-12-31T13:30:00+09:00",
-     "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3020163",
-     "provider": "bing_news"
+     "published_at": "2027-01-01T21:45:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xNlphbXhDSmVsSmJQMzcwZll0TzZuNDByRW01OUJNU1p3OEpDd29ORk01RjJJYlRtOG1OTlFrZDVqdnJzNU9hV0ZUTTdTakZnMEFwbVkxa010RW94M2xWRmRUS1RSX18xZUE?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "강릉아산병원 상급종합병원 지정 탈락, 강릉 보선 쟁점 부상…정부 지원 유지 추진에 여야 예비후보 온도차",
-     "source": "쿠키뉴스",
-     "published_at": "2026-12-30T22:33:00+09:00",
-     "url": "https://www.kukinews.com/article/view/kuk202612300232",
-     "provider": "bing_news"
+     "title": "제주 첫 상급종합병원 \"중증 입원·수술 빨라질 것\"",
+     "source": "제주MBC",
+     "published_at": "2027-01-01T19:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mczVONXc2SnNaR2VkeWlMajkwal9kYWk2blkyV2d6ZGtBYXJ0ZEY5VmpvdmhIY0NpV2dwR2R6QTd0eVdSYjU3R0dhdDRNaWM?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "마취 적정성 평가, 의료기관 종별 ‘격차’…경상권 1등급 75곳",
+     "source": "부산일보",
+     "published_at": "2027-01-01T15:37:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByQ0M4ZzJCYWNUZHVaWE9ZMWI1NVhGdzFRZWtSZDE2d0pvS0RjYkpYcU1YUk5xaWJIMGVIYk5QaENFd3c3SDkyYkNQLS1DcHJQem5SNllxOVhQdHdFNFlNeUJ1cHdGVkpvVlNqMTVlRy1YR3pZ?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T01:10:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "al-nassr vs al-hilal",
-   "prev_rank": 6,
+   "prev_rank": 7,
    "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 68,
-   "news_count": 11,
+   "heat_score": 56,
+   "news_count": 21,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"Al Nassr vs Al Hilal: Ronaldo Hits Bar as M…\" — theopenpress 등 11건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"Cristiano Ronaldo, 82분 뛰고도 무득점…Al Nassr 0-1…\" — 懂球帝 등 21건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -586,11 +695,11 @@
      "from": "news"
     },
     {
-     "label": "Hilal",
+     "label": "사우디",
      "from": "news"
     },
     {
-     "label": "Saudi",
+     "label": "경기",
      "from": "news"
     },
     {
@@ -612,54 +721,54 @@
    ],
    "articles": [
     {
-     "title": "Al Nassr vs Al Hilal: Ronaldo Hits Bar as Mandash Nets Winner, Leaders Six Points Clear",
-     "source": "theopenpress",
-     "published_at": "2027-01-01T21:54:00+09:00",
-     "url": "https://theopenpress.in/article/al-nassr-vs-al-hilal",
-     "provider": "bing_news"
+     "title": "Cristiano Ronaldo, 82분 뛰고도 무득점…Al Nassr 0-1 패배로 Al Hilal에 6점 뒤처져",
+     "source": "懂球帝",
+     "published_at": "2027-01-02T06:02:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02UGpwMVJObVVrUWFpc2I3YVZ6SVZTUnNIMDkyZ3E4TDh2VmFtOUFaeUxib19oYVhsbXdUeDBEZFRCWjJCNzV1V2l6S3BUSTQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "Cristiano Ronaldo subbed off as Al Nassr's title hopes hit by Al Hilal defeat",
-     "source": "ESPN",
-     "published_at": "2027-01-01T20:05:00+09:00",
-     "url": "https://www.espn.com/soccer/story/_/id/50939468/cristiano-ronaldo-al-nassr-al-hilal",
-     "provider": "bing_news"
+     "title": "Cristiano Ronaldo, Al Hilal전에서 크로스바 맞고 993호 골 무산",
+     "source": "懂球帝",
+     "published_at": "2027-01-02T05:17:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04RTQ0Q0dTWUgyMWNZd2FvdW1oc1hYREdYejUzZ3RNOWFYbDI0aHpWOXgzVHRJbGoxY1FXTDh2MXFNaVk1MlNtWVJwSkFtTHc?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "Cristiano Ronaldo's Al Nassr remains second in Saudi Pro League, six points behind Al Hilal after loss",
-     "source": "Bolavip on MSN",
-     "published_at": "2027-01-01T19:35:18+09:00",
-     "url": "https://www.msn.com/en-us/sports/soccer/cristiano-ronaldo-s-al-nassr-remains-second-in-saudi-pro-league-six-points-behind-al-hilal-after-loss/ar-AA2kKiNX",
-     "provider": "bing_news"
+     "title": "호날두의 결정적인 골 찬스 무산, 알 나스르는 알 힐랄에게 뼈아픈 패배를 당했다.",
+     "source": "Vietnam.vn",
+     "published_at": "2027-01-02T04:56:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UdFpBMjdVYjk1WHdGSjYyOHFQNGZ0dkNid3NPejlKWVZfLW01SnpKQkN3TUNneEtvYUNmb0tTdXc2eVRFcllzN0FJNWNmS2JBT2hySXllVGNBa1dTS215OTlZUXdMRzNEUlRKa0w5LWRIS0Z0MnNySDI2NFR6dVU?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "Al Nassr vs. Al Hilal Start Time Today: How to Watch the Riyadh Derby",
-     "source": "Around Prague",
-     "published_at": "2027-01-01T19:06:00+09:00",
-     "url": "https://aroundprague.cz/en/news/world/al-nassr-vs-al-hilal-start-time-today-how-to-watch-the-riyadh-derby",
-     "provider": "bing_news"
+     "title": "Michy Batshuayi 멀티골로 Abha 2-0 승리, 평점 8.2로 경기 최우수 선수",
+     "source": "懂球帝",
+     "published_at": "2027-01-02T02:04:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00OUo1RlZ6RGdqR3hnb0UwQ3ctMkdCdnBYVV9PV0tadHFseEViRVh1b1RjcDAtaUZobVVBS2JiMXVKUVROY3FtM1d6aXhzN3c?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "Will Cristiano Ronaldo play? Al Nassr vs. Al Hilal live stream, TV channel, start time",
-     "source": "The Big Lead",
-     "published_at": "2027-01-01T17:29:00+09:00",
-     "url": "https://www.thebiglead.com/will-cristiano-ronaldo-play-al-nassr-vs-al-hilal-live-stream-tv-channel-start-time/",
-     "provider": "bing_news"
+     "title": "알나스르 대 알힐랄 경기 결과 (0-1): Sultan Mandash 득점",
+     "source": "懂球帝",
+     "published_at": "2027-01-02T01:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WZVB3a1psNU9DU042NnZySHIzdEYteGNtNWZxNTloX09udzhwVzFmdTVDSzZ2aldJVnlTanM5aXJyNkRzVnhXWVBnS2lvSFJRVi1F?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T01:10:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "롯데하이마트",
-   "prev_rank": 7,
+   "prev_rank": 8,
    "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 66,
-   "news_count": 12,
+   "heat_score": 61,
+   "news_count": 69,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"롯데하이마트, 1월 가전 할인…다이슨·밥솥 ‘0원 구독’\" — 재경일보 등 12건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"2027년 신년 가전 할인…하이마트·삼성전자 어디서 사면 더 저렴할까\" — 강릉뉴스 등 69건이 함께 보도됐어요.",
    "related_naver": [
     "롯데하이마트몰",
     "롯데하이마트 재고조회",
@@ -672,19 +781,19 @@
    ],
    "related_topics": [
     {
-     "label": "가전",
-     "from": "news"
-    },
-    {
-     "label": "구독",
-     "from": "news"
-    },
-    {
      "label": "새해",
      "from": "news"
     },
     {
-     "label": "혜택",
+     "label": "가전",
+     "from": "news"
+    },
+    {
+     "label": "난방가전",
+     "from": "news"
+    },
+    {
+     "label": "할인",
      "from": "news"
     },
     {
@@ -706,70 +815,70 @@
    ],
    "articles": [
     {
-     "title": "롯데하이마트, 1월 가전 할인…다이슨·밥솥 ‘0원 구독’",
-     "source": "재경일보",
-     "published_at": "2026-12-31T23:15:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1217863",
-     "provider": "bing_news"
+     "title": "2027년 신년 가전 할인…하이마트·삼성전자 어디서 사면 더 저렴할까",
+     "source": "강릉뉴스",
+     "published_at": "2027-01-01T19:34:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oazQyLUdfVjVNVlo2NWN4blhlaVVnLXV6NFZva2Ytd1NwQ3hET2lSOFRWRXBWd2xoc2JvSmhpOWVCS2xZM3RFRF9tcllOSFQ5Sldtd3JBYzU1NnUwRDVyTjA2aXV0Rzd2WUhNNzRjSQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "[롯데하이마트 신용분석②] 3년 새 매출 1조 증발·적자 전환…롯데하이마트의 끝없는 추락",
-     "source": "경인방송 뉴스",
-     "published_at": "2026-12-31T17:44:00+09:00",
-     "url": "https://news.ifm.kr/news/articleView.html?idxno=488879",
-     "provider": "bing_news"
+     "title": "하이마트 냉장고 240만원대…혼수 가전 가격 보니",
+     "source": "재경일보",
+     "published_at": "2027-01-01T14:13:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1aWTM3WThDTmtodmpQYjc4dS1LTkt3Qm4xMkNKZU13RmprZ18zNV9DQUQybDZtUmZWLXZCUlNFTXZDTDRjR0ZSUTRsYw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "롯데하이마트, 1월 가전 할인…다이슨·밥솥 ‘0원 구독’",
+     "source": "재경일보",
+     "published_at": "2027-01-01T07:14:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SYldxSzNrdUs4Z0xhWWRiVm9BWmFIbjdDUjV5RW9BN1Y3MUszdUwtcEFwWUhTQVRjWURGTnNtNUlCTFNRLTZwT2tmNA?oc=5",
+     "provider": "google_news"
     },
     {
      "title": "롯데하이마트 신용등급 전망 하향…수익성 개선 제한",
      "source": "재경일보",
-     "published_at": "2026-12-31T16:05:00+09:00",
-     "url": "https://news.jkn.co.kr/post/1217386",
-     "provider": "bing_news"
+     "published_at": "2027-01-01T00:05:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MYlVweXJGNnpnTXZmSGxXWDhvNVJubXVfbE9XVVNjUlRVS1dVLWJVZ3g3VmxDc2FIaEN6QWRNWkUxdnBYSm5MeHMtWQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "[롯데하이마트 신용분석①] 빚 758억 줄였는데 신용도 ‘빨간불’…롯데하이마트 재무지표의 이면",
-     "source": "경인방송 뉴스",
-     "published_at": "2026-12-31T16:05:00+09:00",
-     "url": "https://news.ifm.kr/news/articleView.html?idxno=488874",
-     "provider": "bing_news"
-    },
-    {
-     "title": "[위클리오늘] 쿠팡, 롯데하이마트(12.31)",
-     "source": "위클리오늘",
-     "published_at": "2026-12-31T11:13:00+09:00",
-     "url": "https://www.weeklytoday.com/news/articleView.html?idxno=807448",
-     "provider": "bing_news"
+     "title": "하이마트, 갤Z폴드8 107만원에 한정 판매",
+     "source": "재경일보",
+     "published_at": "2026-12-31T15:18:42+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1SSWRYaUtOTkpBaXpaejZib2o1MEdCa1ViMzdCdG1fWXFHOUFJY2twSjJlSS1ZWTZQY1hseXItUGNrSWpqM2J1TFBmcw?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T01:10:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "알나스르 대 알힐랄",
-   "prev_rank": 8,
+   "prev_rank": 9,
    "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 55,
-   "news_count": 4,
+   "heat_score": 58,
+   "news_count": 43,
    "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"‘호날두 결장’ 알나스르, 알와슬에 1-2 패배…ACLE 16강 확정 불발\" — 이투데이 등 4건이 함께 보도됐어요.",
+   "news_provider": "Google News",
+   "summary": "\"Cristiano Ronaldo, 82분 뛰고도 무득점…Al Nassr 0-1…\" — 懂球帝 등 43건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
-     "label": "ACLE",
+     "label": "사우디",
      "from": "news"
     },
     {
-     "label": "호날두",
+     "label": "프로리그",
      "from": "news"
     },
     {
-     "label": "패배",
+     "label": "경기",
      "from": "news"
     },
     {
-     "label": "알와슬전",
+     "label": "Al",
      "from": "news"
     },
     {
@@ -791,123 +900,42 @@
    ],
    "articles": [
     {
-     "title": "‘호날두 결장’ 알나스르, 알와슬에 1-2 패배…ACLE 16강 확정 불발",
-     "source": "이투데이",
-     "published_at": "2026-12-28T11:07:00+09:00",
-     "url": "https://www.etoday.co.kr/news/view/2665712",
-     "provider": "bing_news"
+     "title": "Cristiano Ronaldo, 82분 뛰고도 무득점…Al Nassr 0-1 패배로 Al Hilal에 6점 뒤처져",
+     "source": "懂球帝",
+     "published_at": "2027-01-02T06:02:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02UGpwMVJObVVrUWFpc2I3YVZ6SVZTUnNIMDkyZ3E4TDh2VmFtOUFaeUxib19oYVhsbXdUeDBEZFRCWjJCNzV1V2l6S3BUSTQ?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "호날두 뺀 알나스르, '골키퍼 알까기'로 ACLE 알와슬전 2대 1 패배",
-     "source": "SBS 뉴스",
-     "published_at": "2026-12-28T10:24:00+09:00",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911960",
-     "provider": "bing_news"
+     "title": "Cristiano Ronaldo, Al Hilal전에서 크로스바 맞고 993호 골 무산",
+     "source": "懂球帝",
+     "published_at": "2027-01-02T05:17:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04RTQ0Q0dTWUgyMWNZd2FvdW1oc1hYREdYejUzZ3RNOWFYbDI0aHpWOXgzVHRJbGoxY1FXTDh2MXFNaVk1MlNtWVJwSkFtTHc?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "호날두 뺀 알나스르, '골키퍼 알까기'로 ACLE 알와슬전 1-2 패배",
-     "source": "연합뉴스",
-     "published_at": "2026-12-28T10:03:00+09:00",
-     "url": "https://www.yna.co.kr/view/AKR20261228029700007",
-     "provider": "bing_news"
+     "title": "사우디 프로리그: 알나스르, 알 힐랄전 홈 6년 무승…호날두 홈 4경기 무득점",
+     "source": "懂球帝",
+     "published_at": "2027-01-02T04:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pRmlnVHAtR2xNcFR6M2w1WGZCMmlHRDgxTHZxWXl1YnNfTXU2d09PZWxOT3FSS29mVFhZVEVUMThkcHRnUDZWUnJDSkgxSERfeXhobXppNA?oc=5",
+     "provider": "google_news"
     },
     {
-     "title": "‘수비상 1·2위가 한 팀에’ LG, 박동원 보상선수로 박지훈 지명",
-     "source": "데일리안",
-     "published_at": "2026-12-27T19:18:00+09:00",
-     "url": "https://www.dailian.co.kr/news/view/1732367/%E2%80%98%EC%88%98%EB%B9%84%EC%83%81-12%EC%9C%84-%ED%95%9C-%ED%8C%80%EC%97%90%E2%80%99-LG-%EB%B0%95%EB%8F%99-2026",
-     "provider": "bing_news"
+     "title": "사우디 프로리그: 알나스르, 선두 다툼서 패배…알 힐랄에 승점 6점 뒤져",
+     "source": "懂球帝",
+     "published_at": "2027-01-02T03:50:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5qa203dHRDRklUSmJITjQzcDJ5LTNDSml1aXc5TncwSzlXR0FWellHSWZBTDZGdVdtakM2NTFxQ3JZX1R5M3ZwSUlFVVczQVNuTkF4dWdMOA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "알나스르 0-1 알 힐랄: 호날두 크로스바 강타, 만다시 결승골",
+     "source": "懂球帝",
+     "published_at": "2027-01-02T03:27:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAtaVk1N3pxU2QybkwySTZ6Y2k4ZEE0Q3hTVUFQUmQ0aTdkUU9TX29vUi1HMHN5STdoS280S3BnUEZ1STg5a0pMdVRrMzQ0TVlZWHEtRmVkSQ?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T01:00:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "배준호",
-   "prev_rank": 9,
-   "rank_change": "▼1",
-   "traffic": "500+",
-   "heat_score": 60,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"'한국의 킹' 배준호라더니 50억 파격 거절! 결국 리옹이 영입 재도전…'사전…\" — 스포츠조선 등 12건이 함께 보도됐어요.",
-   "related_naver": [
-    "배준환",
-    "배준호 리옹"
-   ],
-   "related_topics": [
-    {
-     "label": "영입",
-     "from": "news"
-    },
-    {
-     "label": "리옹",
-     "from": "news"
-    },
-    {
-     "label": "축구",
-     "from": "news"
-    },
-    {
-     "label": "엄지성",
-     "from": "news"
-    },
-    {
-     "label": "배준호 이적",
-     "from": "suggest"
-    },
-    {
-     "label": "배준호 리옹",
-     "from": "suggest"
-    },
-    {
-     "label": "배준호 통계",
-     "from": "suggest"
-    },
-    {
-     "label": "배준환",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "'한국의 킹' 배준호라더니 50억 파격 거절! 결국 리옹이 영입 재도전…'사전 계약 가능' 스토크시티 공짜로 뺏기나",
-     "source": "스포츠조선",
-     "published_at": "2027-01-01T22:20:00+09:00",
-     "url": "https://www.sportschosun.com/football/2027-01-01/202701010100004730000201",
-     "provider": "bing_news"
-    },
-    {
-     "title": "[오피셜] 배준호, 스토크서 뜻깊은 기록 세웠다! 통산 150경기 출전 금자탑…'리옹 이적설' 속 선발 출격",
-     "source": "인터풋볼",
-     "published_at": "2027-01-01T16:25:00+09:00",
-     "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701946",
-     "provider": "bing_news"
-    },
-    {
-     "title": "초대박! 韓 축구 이끌 미래 배준호, 스토크 떠나 마침내 유럽 빅 클럽 입성하나… 리옹이 영입 경쟁 선두",
-     "source": "GOAL on MSN",
-     "published_at": "2027-01-01T10:03:18+09:00",
-     "url": "https://www.msn.com/ko-kr/sports/soccer/%EC%B4%88%EB%8C%80%EB%B0%95-%E9%9F%93-%EC%B6%95%EA%B5%AC-%EC%9D%B4%EB%81%8C-%EB%AF%B8%EB%9E%98-%EB%B0%B0%EC%A4%80%ED%98%B8-%EC%8A%A4%ED%86%A0%ED%81%AC-%EB%96%A0%EB%82%98-%EB%A7%88%EC%B9%A8%EB%82%B4-%EC%9C%A0%EB%9F%BD-%EB%B9%85-%ED%81%B4%EB%9F%BD-%EC%9E%85%EC%84%B1%ED%95%98%EB%82%98-%EB%A6%AC%EC%98%B9%EC%9D%B4-%EC%98%81%EC%9E%85-%EA%B2%BD%EC%9F%81-%EC%84%A0%EB%91%90/ar-AA2kIHLa",
-     "provider": "bing_news"
-    },
-    {
-     "title": "15경기 만에 마침내 마수걸이 득점… 배준호 골 극찬한 스토크 로빈스 감독 \"잘 짜인 전개에 이은 훌륭한 마무리\"",
-     "source": "GOAL on MSN",
-     "published_at": "2027-01-01T09:29:20+09:00",
-     "url": "https://www.msn.com/ko-kr/sports/%EC%9D%BC%EB%B0%98/15%EA%B2%BD%EA%B8%B0-%EB%A7%8C%EC%97%90-%EB%A7%88%EC%B9%A8%EB%82%B4-%EB%A7%88%EC%88%98%EA%B1%B8%EC%9D%B4-%EB%93%9D%EC%A0%90-%EB%B0%B0%EC%A4%80%ED%98%B8-%EA%B3%A8-%EA%B7%B9%EC%B0%AC%ED%95%9C-%EC%8A%A4%ED%86%A0%ED%81%AC-%EB%A1%9C%EB%B9%88%EC%8A%A4-%EA%B0%90%EB%8F%85-%EC%9E%98-%EC%A7%9C%EC%9D%B8-%EC%A0%84%EA%B0%9C%EC%97%90-%EC%9D%B4%EC%9D%80-%ED%9B%8C%EB%A5%AD%ED%95%9C-%EB%A7%88%EB%AC%B4%EB%A6%AC/ar-AA2kJbLF",
-     "provider": "bing_news"
-    },
-    {
-     "title": "\"배준호 이미 리옹행 동의\" 韓 축구, 2027년 1호 빅리거 뜬다! '프랑스 최고 명문'이 부른다...\"영입 작업 속도 낼 계획\"",
-     "source": "머니투데이",
-     "published_at": "2026-12-31T22:13:00+09:00",
-     "url": "https://www.mt.co.kr/sports/2026/12/31/202612311750774793O",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2027-01-02T00:30:00+09:00"
   }
  ],
  "daily": [
@@ -916,61 +944,37 @@
    "keyword": "엄지성",
    "heat_score": 100,
    "peak_heat": 100,
-   "appearances": 20,
+   "appearances": 21,
    "best_rank": 1,
-   "total_heat": 1798.0,
-   "news_count": 11,
+   "total_heat": 1875.0,
+   "news_count": 90,
    "traffic": "2000+",
-   "summary": "\"‘10점 만점 9.1점’ 엄지성 ‘7G·6골+5경기 연속 공포’ 멈출 줄 모르…\" — 스포츠경향 on MSN 등 11건이 함께 보도됐어요.",
+   "summary": "\"엄지성 12월 5골 2도움 맹활약…BBC 재계약 촉구\" — 재경일보 등 90건이 함께 보도됐어요.",
    "related_naver": [
     "엄지성 나무위키",
     "엄지성 군대",
     "엄지성선수"
    ],
    "related_topics": [
-    "스완지",
-    "감독",
-    "않을"
+    "연속",
+    "1도움",
+    "스완지"
    ],
    "first_seen": "2027-01-02T02:25:19+09:00",
-   "last_seen": "2027-01-02T06:55:18+09:00",
+   "last_seen": "2027-01-02T07:10:20+09:00",
    "in_realtime": true
   },
   {
    "rank": 2,
-   "keyword": "배준호",
-   "heat_score": 90,
-   "peak_heat": 79,
-   "appearances": 23,
-   "best_rank": 1,
-   "total_heat": 1614.0,
-   "news_count": 12,
-   "traffic": "500+",
-   "summary": "\"'한국의 킹' 배준호라더니 50억 파격 거절! 결국 리옹이 영입 재도전…'사전…\" — 스포츠조선 등 12건이 함께 보도됐어요.",
-   "related_naver": [
-    "배준환",
-    "배준호 리옹"
-   ],
-   "related_topics": [
-    "영입",
-    "리옹",
-    "축구"
-   ],
-   "first_seen": "2027-01-02T01:40:22+09:00",
-   "last_seen": "2027-01-02T06:55:18+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 3,
    "keyword": "종합병원",
    "heat_score": 88,
    "peak_heat": 84,
-   "appearances": 20,
+   "appearances": 21,
    "best_rank": 3,
-   "total_heat": 1578.0,
-   "news_count": 12,
+   "total_heat": 1646.0,
+   "news_count": 81,
    "traffic": "500+",
-   "summary": "\"가벼운 질환에도 상급종합병원?…모든 환자에게 ‘상급’은 아닙니다\" — 한겨레 등 12건이 함께 보도됐어요.",
+   "summary": "\"‘상급종합병원 탈락’ 병원들은 정말 체면을 구겼을까?\" — 한겨레 등 81건이 함께 보도됐어요.",
    "related_naver": [
     "상급종합병원",
     "종합병원 기준",
@@ -978,57 +982,74 @@
    ],
    "related_topics": [
     "상급종합병원",
-    "탈락",
-    "지원"
+    "확대",
+    "심층진료"
    ],
    "first_seen": "2027-01-02T02:25:19+09:00",
-   "last_seen": "2027-01-02T06:55:18+09:00",
+   "last_seen": "2027-01-02T07:10:20+09:00",
    "in_realtime": true
   },
   {
-   "rank": 4,
+   "rank": 3,
    "keyword": "롯데하이마트",
    "heat_score": 87,
    "peak_heat": 85,
-   "appearances": 20,
+   "appearances": 21,
    "best_rank": 3,
-   "total_heat": 1561.0,
-   "news_count": 12,
+   "total_heat": 1622.0,
+   "news_count": 69,
    "traffic": "500+",
-   "summary": "\"롯데하이마트, 1월 가전 할인…다이슨·밥솥 ‘0원 구독’\" — 재경일보 등 12건이 함께 보도됐어요.",
+   "summary": "\"2027년 신년 가전 할인…하이마트·삼성전자 어디서 사면 더 저렴할까\" — 강릉뉴스 등 69건이 함께 보도됐어요.",
    "related_naver": [
     "롯데하이마트몰",
     "롯데하이마트 재고조회",
     "롯데하이마트 잠실점"
    ],
    "related_topics": [
+    "새해",
     "가전",
-    "구독",
-    "새해"
+    "난방가전"
    ],
    "first_seen": "2027-01-02T02:25:19+09:00",
-   "last_seen": "2027-01-02T06:55:18+09:00",
+   "last_seen": "2027-01-02T07:10:20+09:00",
    "in_realtime": true
+  },
+  {
+   "rank": 4,
+   "keyword": "배준호",
+   "heat_score": 86,
+   "peak_heat": 79,
+   "appearances": 23,
+   "best_rank": 1,
+   "total_heat": 1614.0,
+   "news_count": 12,
+   "traffic": "500+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2027-01-02T01:40:22+09:00",
+   "last_seen": "2027-01-02T06:55:18+09:00",
+   "in_realtime": false
   },
   {
    "rank": 5,
    "keyword": "알나스르 대 알힐랄",
    "heat_score": 86,
    "peak_heat": 83,
-   "appearances": 21,
+   "appearances": 22,
    "best_rank": 1,
-   "total_heat": 1550.0,
-   "news_count": 4,
+   "total_heat": 1608.0,
+   "news_count": 43,
    "traffic": "1000+",
-   "summary": "\"‘호날두 결장’ 알나스르, 알와슬에 1-2 패배…ACLE 16강 확정 불발\" — 이투데이 등 4건이 함께 보도됐어요.",
+   "summary": "\"Cristiano Ronaldo, 82분 뛰고도 무득점…Al Nassr 0-1…\" — 懂球帝 등 43건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
-    "ACLE",
-    "호날두",
-    "패배"
+    "사우디",
+    "프로리그",
+    "경기"
    ],
    "first_seen": "2027-01-02T02:10:17+09:00",
-   "last_seen": "2027-01-02T06:55:18+09:00",
+   "last_seen": "2027-01-02T07:10:20+09:00",
    "in_realtime": true
   },
   {
@@ -1036,26 +1057,26 @@
    "keyword": "al-nassr vs al-hilal",
    "heat_score": 82,
    "peak_heat": 85,
-   "appearances": 20,
+   "appearances": 21,
    "best_rank": 1,
-   "total_heat": 1482.0,
-   "news_count": 11,
+   "total_heat": 1538.0,
+   "news_count": 21,
    "traffic": "500+",
-   "summary": "\"Al Nassr vs Al Hilal: Ronaldo Hits Bar as M…\" — theopenpress 등 11건이 함께 보도됐어요.",
+   "summary": "\"Cristiano Ronaldo, 82분 뛰고도 무득점…Al Nassr 0-1…\" — 懂球帝 등 21건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     "Al",
     "Nassr",
-    "Hilal"
+    "사우디"
    ],
    "first_seen": "2027-01-02T02:25:19+09:00",
-   "last_seen": "2027-01-02T06:55:18+09:00",
+   "last_seen": "2027-01-02T07:10:20+09:00",
    "in_realtime": true
   },
   {
    "rank": 7,
    "keyword": "브리스틀 시티 대 웨스트 햄",
-   "heat_score": 82,
+   "heat_score": 78,
    "peak_heat": 67,
    "appearances": 24,
    "best_rank": 1,
@@ -1072,7 +1093,7 @@
   {
    "rank": 8,
    "keyword": "네옴 sc 대 알아흘리 사우디",
-   "heat_score": 78,
+   "heat_score": 74,
    "peak_heat": 70,
    "appearances": 23,
    "best_rank": 1,
@@ -1089,7 +1110,7 @@
   {
    "rank": 9,
    "keyword": "스완지 시티 대 찰턴",
-   "heat_score": 70,
+   "heat_score": 67,
    "peak_heat": 66,
    "appearances": 21,
    "best_rank": 2,
@@ -1106,26 +1127,26 @@
   {
    "rank": 10,
    "keyword": "서울역",
-   "heat_score": 48,
+   "heat_score": 51,
    "peak_heat": 100,
-   "appearances": 9,
+   "appearances": 10,
    "best_rank": 1,
-   "total_heat": 864.0,
-   "news_count": 12,
+   "total_heat": 951.0,
+   "news_count": 87,
    "traffic": "10000+",
-   "summary": "\"장동혁, 새해 \"다시 국민의 나라로\"…떡국 봉사, 서울역 1인 시위도(종합)\" — 파이낸셜뉴스 등 12건이 함께 보도됐어요.",
+   "summary": "\"새해 첫날 밤 서울역서 20대 남성 KTX 충돌로 중상\" — 뉴시스 등 87건이 함께 보도됐어요.",
    "related_naver": [
     "서울역 맛집",
     "서울역 한정선",
     "서울역 식당"
    ],
    "related_topics": [
+    "KTX",
     "선로",
-    "20대",
-    "KTX"
+    "충돌"
    ],
    "first_seen": "2027-01-02T04:55:42+09:00",
-   "last_seen": "2027-01-02T06:55:18+09:00",
+   "last_seen": "2027-01-02T07:10:20+09:00",
    "in_realtime": true
   }
  ],
@@ -1135,5 +1156,5 @@
   "news_count": 10,
   "at": "2027-01-01T23:55:19+09:00"
  },
- "daily_runs": 29
+ "daily_runs": 30
 }
