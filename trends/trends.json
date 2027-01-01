@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-01",
- "updated_at": "2027-01-01T09:10:18+09:00",
- "updated_at_unix": 1798762218,
+ "updated_at": "2027-01-01T09:25:19+09:00",
+ "updated_at_unix": 1798763119,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 528,
+   "total": 580,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,16 +33,761 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2027-01-01T09:10:18+09:00"
+  "fetched_at": "2027-01-01T09:25:19+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "강성형",
+   "keyword": "한화 이글스",
    "prev_rank": null,
    "rank_change": "NEW",
    "traffic": "200+",
+   "heat_score": 82,
+   "news_count": 41,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"한화 '이 투수' 왜 버렸나 논란→부상→FA 신청, 끝내 해 넘겼다…1년 만에…\" — 조선일보 등 41건이 함께 보도됐어요.",
+   "related_naver": [
+    "한화 이글스 로고",
+    "한화 이글스 나무위키",
+    "한화 이글스 영입",
+    "한화 이글스창립기념일",
+    "한화이글스 갤러리",
+    "한화이글스 선수",
+    "한화이글스 유니폼",
+    "한화이글스 샵"
+   ],
+   "related_topics": [
+    {
+     "label": "대만",
+     "from": "news"
+    },
+    {
+     "label": "페어차일드",
+     "from": "news"
+    },
+    {
+     "label": "마운드",
+     "from": "news"
+    },
+    {
+     "label": "문동주",
+     "from": "news"
+    },
+    {
+     "label": "한화 이글스 갤러리",
+     "from": "suggest"
+    },
+    {
+     "label": "한화 이글스 순위",
+     "from": "suggest"
+    },
+    {
+     "label": "한화 이글스 권희 동",
+     "from": "suggest"
+    },
+    {
+     "label": "한화 이글스 선수 명단",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "한화 '이 투수' 왜 버렸나 논란→부상→FA 신청, 끝내 해 넘겼다…1년 만에 위상 급추락, 미계약 신분 언제 탈출할까",
+     "source": "조선일보",
+     "published_at": "2027-01-01T00:10:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcER2Ql9ya3l3TXdFUmR4d24xM0tVR1dGVnJtMWt2OG1qZS1paGRLdEZRWjVhMjdWNGFFY2tyUWZERUJfN3FIVkZwYUJqODRWV09WZGhicVBjaEJJMVk3S0ZoQXMxdlNsX3l2RWdyMVRIZnB3WW5UdnJubWZKNEhWN0lZaw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "한동희 35홈런? 구승민 부활? 10년 만에 PS 노리는 롯데 자이언츠, 2027년 베스트 시나리오",
+     "source": "일간스포츠",
+     "published_at": "2027-01-01T00:10:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGaVhobTc4TnRvNWxDcEJfb29iN09ISlZnX091U0llUmJnYXM4cmJGV3BVSXkyMjE1VmRXMEdoenotZXdFdVg0TlNIbXRwQkZtWktqT2I4S3lTczA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'와 미쳤다' 韓최초 FA 1000억 시대 열렸다! 구자욱 308억-원태인 195억-홍창기 100억→역대급 돈잔치 어떻게 가능했나",
+     "source": "조선일보",
+     "published_at": "2026-12-31T17:12:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORVNDal9jc3RwNUh5NUN2RFo2YU5mel95TkxiNVp6ZEh5QmtsTFBEcXRVcmZyQjk0NUs3cjN1RG1DLWtZTG16Q1dYUnhHWkhwNFJBV1VMc1BwWmhaQUVsdmVDSkFJTDZFLU52TGdKcjBmcnoxRGtJSG4yN0FWMHFtaXRpUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "명장들도 못 넘은 한화의 벽…류지현의 ‘시스템 야구’가 기대되는 이유",
+     "source": "충청투데이",
+     "published_at": "2026-12-31T16:39:46+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sMER0Z1VtVWI4c2x5SFktX3hyQjVxbnBUMi1QcmFSMEdPTEplTGlhZGRwOUI5RGRRVUhDanRRbldBUEdTRVF2V2hhbHFQLVRsSUpoV2xZcmZHSk1yN0UzYWFOXzhOS3hmVHBrYjVB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "신인왕이 던지고 신인왕이 받는다, '양띠' 문동주-허인서에게 걸린 특별한 기대 [IS 피플]",
+     "source": "일간스포츠",
+     "published_at": "2026-12-31T13:42:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nTXJSalp2QmV3T0p1ajd3R195Q0xkNWh6VWRMWTh0d2hsQ2ZJZk03M3BZTDFUUmNJcUs0T3l5dXprX1V4bnNEX3VmcUN5WjZxVGhqcHBqTzlCM2s?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-01T08:20:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "철도",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 81,
+   "news_count": 100,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"화성특례시, 제5차 국가철도망 구축계획에 철도사업 9개 최종 반영 고시...…\" — 더코리아저널 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "한국철도공사",
+    "철도청",
+    "5차 국가철도망",
+    "철도파업",
+    "공항철도",
+    "철도예매",
+    "공항철도 시간표",
+    "국가철도공단"
+   ],
+   "related_topics": [
+    {
+     "label": "반영",
+     "from": "news"
+    },
+    {
+     "label": "국가철도망",
+     "from": "news"
+    },
+    {
+     "label": "국가계획",
+     "from": "news"
+    },
+    {
+     "label": "지하화",
+     "from": "news"
+    },
+    {
+     "label": "철도망",
+     "from": "suggest"
+    },
+    {
+     "label": "철도 파업",
+     "from": "suggest"
+    },
+    {
+     "label": "철도 지하화",
+     "from": "suggest"
+    },
+    {
+     "label": "철도가키",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "화성특례시, 제5차 국가철도망 구축계획에 철도사업 9개 최종 반영 고시... “수도권 남부 광역교통 중심도시 도약”",
+     "source": "더코리아저널",
+     "published_at": "2027-01-01T08:57:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5paWRadGV5S2lNWHU0TTRDSzQtN1ZjWEN4dDNDaXVUR3p4Q1NGOF9jZkhFNkhseXBUVkZSWVl3MHk5amhMM1FtLTVrWVZCQ2oyQ25Ld1NuMUk2bkRR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[새해특집] 2027년 인천발 KTX가 온다··· 제2경인선 향방 가닥",
+     "source": "인천투데이",
+     "published_at": "2027-01-01T08:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UUC1hdVFBWTNEd082TU82NFozQUl3bThPVnhpVkF0NU5TdWhhOTk3X3FBSUFqTHNvbnR3S2gyY3ZGMGYtblRocnBnVm1ZRHZlSnFkMHhnd2JlUkJTWkFJU3BQM0FIRTJuSXltWVRKUHU?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "서울 등 실제 지하철 노선 배경 철도 신호 게임, 스팀 출시",
+     "source": "게임메카",
+     "published_at": "2027-01-01T07:42:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xNDM1MmhaN3B1WWIwcVQ1ZUd6S3NzaDZvbTVveXlVNnRKUFFPUFk2dndNTTd4Tkp0RzEzaEpwUU5nQndFWko0Q2FEeHNweFpNaDNLV2ZQRWLSAVtBVV95cUxOdjJ4d25TRmExbFVoUkt6cjIwWjZjUS1wMVVka3pud2g0Z1BzSjVUWnRVTE1KNy1tZXBZQzMtRERJdF9WWEZMejhMcEh4NXNlSVdMam10TkpMd1Zv?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“北에 4.4배나 뒤처졌다”…30년 만에 한국이 뒤집은 ‘이 숫자’",
+     "source": "중앙일보",
+     "published_at": "2027-01-01T07:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9reGYyVjRkSGpWbEM0SVRkT2R4dTgxbUNndnJod0pJT19UUUQtV2dEazY3ZUk0RkowZG5nMGtMcHlPS3dGU2pIQndaMXVSOXdXMW1sU21B?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“北에 4.4배나 뒤처졌다”…30년 만에 한국이 뒤집은 ‘이 숫자’",
+     "source": "미주중앙일보",
+     "published_at": "2027-01-01T07:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zNGlCcS13YXRYLW9RTjlaVy13Q3lUOTBtRmFpOW44RFRNbmNMbE1VTTlaWEJQS2lvc3pMbzI3Z2R2T0RqZW1DMjRLLVZRbFhSNjZzUGNlRXZHd3I5WERKMWlR?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-01T08:20:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "전북 현대 모터스 fc",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 68,
+   "news_count": 19,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"전북 김진규와 재계약 합의…이도현 단장 '매우 기뻐'\" — 재경일보 등 19건이 함께 보도됐어요.",
+   "related_naver": [
+    "전북현대모터스fc"
+   ],
+   "related_topics": [
+    {
+     "label": "전북현대",
+     "from": "news"
+    },
+    {
+     "label": "서재민",
+     "from": "news"
+    },
+    {
+     "label": "영입",
+     "from": "news"
+    },
+    {
+     "label": "해외",
+     "from": "news"
+    },
+    {
+     "label": "전북 현대 모터스 fc 벤투",
+     "from": "suggest"
+    },
+    {
+     "label": "전북 현대 모터스 fc 감독",
+     "from": "suggest"
+    },
+    {
+     "label": "전북 현대 모터스 fc n",
+     "from": "suggest"
+    },
+    {
+     "label": "전북 현대 모터스 fc n 경기",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "전북 김진규와 재계약 합의…이도현 단장 '매우 기뻐'",
+     "source": "재경일보",
+     "published_at": "2027-01-01T02:02:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1dGhvYlZ6WE9ZWDZ4RmFJcHpySzlFeXl3NmhRX1lXMEdTcXFLTHdsR2hOVjVNRUdhd2w5VE53V2xNV2JxVDJDdmhsOA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김진규, 해외 진출 고심 끝에 잔류 선택…전북 유니폼 입고 다시 뛴다",
+     "source": "MHN스포츠",
+     "published_at": "2026-12-31T22:32:10+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wUlc3dmFvWDhLYjNranhfX3BEcVlUZEVwSll5Ty0tVy11RWJqX0t5eld1d2pmcGRvNlVnamtOeFJiRXVaWkMyeE14OXotUmgzM1VaNEFwOUF5MUgzbEZmTkNiWQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[공식발표] 전북, 김진규와 재계약 체결…'해외 진출 고심 끝, 구단의 진심과 팬들의 성원에 응답'",
+     "source": "네이트",
+     "published_at": "2026-12-31T22:10:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GVW9MdGxwNXlpX1ZOd2ZUZTRwUng0OUhKS3ZjNkx3X1JLUlpTRXdPQXo1UFpjendUUjNqWFVfMGpiRUh6aDNzekFsRXlxb3dNM3Vid3hOc1FOdGY2UG04bDFMOTJpWXBPNmI5VkRLNEl4dFJjcE1wbA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "전북현대, ‘중원 핵심’ 김진규 잡았다…해외 진출 대신 잔류 선택",
+     "source": "투데이안",
+     "published_at": "2026-12-31T21:30:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xSWY1bzZ0SXpyTlAzLVNpWlcweXJseUJRR241TXM1VldETloteWlzOWR6N0ZvZE5rdFhQM3Z5WTQ1TnF1ZkJaci1fUHdDaGprNTdMNHFHVGJOUFF5MVdUZDYwMkdyMnd6?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "전북 김진규, 해외 진출 고민했으나 구단과 재계약… “팬들의 마음 외면할 수 없었다”",
+     "source": "스포츠월드",
+     "published_at": "2026-12-31T21:22:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zOHMxc29BamRqelpzcDdiSHdROWpWNjhIamRrZGFPX0o0TW5DVVFKaUQxTmo0Q2UtdFhVQlBlNkdENnpiRkd6UmZfNjRPWFotYnhwVThOX003NE9EWW9GUG5R?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-01T08:20:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "맥도날드",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 67,
+   "news_count": 29,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"작은 키링에 담은 새해 덕담\" — 뉴스클레임 등 29건이 함께 보도됐어요.",
+   "related_naver": [
+    "맥도날드 메뉴",
+    "맥도날드 치이카와",
+    "맥도날드 행운버거",
+    "맥도날드 맥모닝 시간",
+    "맥도날드 해피밀",
+    "맥도날드 런치시간",
+    "맥도날드 맥모닝",
+    "맥도날드 신메뉴"
+   ],
+   "related_topics": [
+    {
+     "label": "직원에",
+     "from": "news"
+    },
+    {
+     "label": "쓰레기",
+     "from": "news"
+    },
+    {
+     "label": "음료",
+     "from": "news"
+    },
+    {
+     "label": "행운버거",
+     "from": "news"
+    },
+    {
+     "label": "맥도날드 메뉴",
+     "from": "suggest"
+    },
+    {
+     "label": "맥도날드 카리나 포토 카드",
+     "from": "suggest"
+    },
+    {
+     "label": "맥도날드 치이카와",
+     "from": "suggest"
+    },
+    {
+     "label": "맥도날드 빅아치",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "작은 키링에 담은 새해 덕담",
+     "source": "뉴스클레임",
+     "published_at": "2027-01-01T00:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIdmZVYnhjUGdrS2Fwb1NUQ2k0ZFk3MzU2Sk4zNDFuZXRLeTg4M1dPZmFVbnBwVTJOVWQzR1h5UVZQT3RfSUM0OFE5aDBZb0s5LU9rY1lXNGxOSm92SWhUamFXNXFNN2NOTG9PcDh4ZjbSAXRBVV95cUxQN3E2TTlXV29KRzFhcHdhN1NBalhuNU84VmxYdUlTV2FFSUlvcmNVV2ZBb0x5QkFXTTJzLUNkU0ZmTGM2M29HMWFiVUpJZ09DWU5DTkpXODU4STMxemFkRHAtNTJSY1ZlUWJJSVFXY0NxUVhCOA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "맥도날드, 글로벌 마케팅 총괄 수석부사장 보통주 1,774주 매도… 약 51만 달러 규모",
+     "source": "파이낸스투데이",
+     "published_at": "2026-12-31T23:05:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81U3RPZS13bEI1b3hXSnRmay1SRUNUOXRkMUZMejc0cGRyTjFqMHVkWnJXRGl4Zzg1NzhjQk81QnFnYU05WHo5VmQ1VjYtekZHdkpfdGpBOTRhWTFyRW1NNVlkbGFBNFhBeDI5Qw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[자막뉴스] 맥도날드 직원에게 '벼락' 분노…\"냄새 나\" 음료 뿌린 갑질 남성 결국에…",
+     "source": "SBS 뉴스",
+     "published_at": "2026-12-31T14:38:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc1FNZC0wU0FqcEFMYUhsdGJsTzdUeVVNMXRJNXpIN3pScWlmcl9LSWQtdTg1eHNUS2JfVHRsblBQSHJENWE1cGJ5UnVTRUZPUmZmbVFMNGk1NUJ6OVcyaVRUSFdoMjQyYUNtYUNXa1l2VTZXSi1xZXlMZTZqeEhTN2lTTXJKREZfb3R2RmlvMNIBZkFVX3lxTE5iWHdMWmVIR01ZWnRtWkQtMkROYUhOcWFTY2NmbFlONlk5YVVIQ1pyVUx2eVJ3OGVab21CZmtsZXJ4VXpXNjJXMjBmTWdFZVFMaFdidy1LVGIxeHpvNFdsZlhTSFVYQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“왜 내 딸 앞에서 쓰레기 치워” 직원에 음료 투척…맥도날드 고소 나섰다",
+     "source": "미주중앙일보",
+     "published_at": "2026-12-31T14:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tUjkwbmNyTnZhcVV6NTlZNll4RVBZNm1jcmR0SDFMeWdZNTM5aFl1N2pTVHZjM3B5STRpNEM0cGJNUVVVb3VMU1QtOG80anJaMV9JT2hvaE5selV1X242OU13?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "팔란티어·맥도날드·엔비디아 겨눈다···민주당 주도 의회가 조사할 수 있는 8개 기업",
+     "source": "Benzinga",
+     "published_at": "2026-12-31T13:40:46+09:00",
+     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQVlRwNXNKX0llVXR1OEJJU1AyUnNTMDlfeW5DWV9rU2RBVnNnc213dFg4SXBIVmFfb3dvcXFneFk0eWdhU2dRTE5lQi0yYVJjd0ZjVkQ2YkZScEhIZ2RSQ0RYQU5HOUdLeFE2eEVTQ3JzTEdpT1poMldjNlhQSnBBbzBicWMxTXhoMXBHUkdpTHZhMktSZ19LMTBoOXdwZi1KMjVqcTBOQ3BKdXk0TU0yNkxWLXRpVWRDVlhVYVNPdmZiMnhtcEtQRTloNXE2bHIxemZ0UnZUUTFSWFJwUjNlWFp1OTdHSzd1c2htdjBZQTUwS2g0aGVyVmZXaGd2MDdKS05OTlhKNlNGSnFvV2s1anM2MTlDcnVScXpaYnBVLXphSWN0eGx3bjNKeUQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-01T08:20:00+09:00"
+  },
+  {
+   "rank": 5,
+   "keyword": "버스",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
    "heat_score": 80,
+   "news_count": 94,
+   "news_new_1h": 2,
+   "news_provider": "Google News",
+   "summary": "\"섬 곳곳 누비는 신안 공영버스…오늘부터 전면 무료\" — 농민신문 등 94건이 함께 보도됐어요.",
+   "related_naver": [
+    "버스도착정보",
+    "고속버스예매",
+    "버스타고",
+    "버스 시간표",
+    "버스노선검색",
+    "시외버스 예매",
+    "5번버스",
+    "거니버스"
+   ],
+   "related_topics": [
+    {
+     "label": "승객",
+     "from": "news"
+    },
+    {
+     "label": "쓰러진",
+     "from": "news"
+    },
+    {
+     "label": "사망",
+     "from": "news"
+    },
+    {
+     "label": "23명",
+     "from": "news"
+    },
+    {
+     "label": "버스나갤",
+     "from": "suggest"
+    },
+    {
+     "label": "버스타고",
+     "from": "suggest"
+    },
+    {
+     "label": "버스나",
+     "from": "suggest"
+    },
+    {
+     "label": "버스시간표",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "섬 곳곳 누비는 신안 공영버스…오늘부터 전면 무료",
+     "source": "농민신문",
+     "published_at": "2027-01-01T09:02:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WeTVlMWN0VVNYYjktbEZRODU2M2FlVGJzN2M1ZGxQcVVSN0RMR1JUa3JBYXVlbm1QWmFhVkZsWnNRMVJkbFIxcEx5U0FrTGtHbGh0WlN2NmtoUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "목포시, 차고지 이전에 18일부터 공영버스 노선 일부 조정",
+     "source": "연합뉴스",
+     "published_at": "2027-01-01T09:00:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13eWpEdDlxeGVDc0lNSW8xd0RVSWN2eDNzOXhVMk8tSWJSaWx4QktOb0hMeHRIcTZDWFJydW1jWEdDLVIxTHJRbnpTVllXNmFXSWVfYVJmcEtSdFHSAWBBVV95cUxNdlZuVzZfdS1pcGFEMUl0Ynl6YzdVN0tIaVI5OVc4d3hncmlpTzdqV2p3aGR4NVlHRmY2NFlDdzZLQlZpRmNuelh4Nm9RYTF6a2tPdXpHbjF6SGNwWkxIU2M?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "30대 한인, 애틀랜타서 버스에 치여 사망",
+     "source": "미주중앙일보",
+     "published_at": "2027-01-01T07:57:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10VGl0c3NTR19GQnlIVjkzSnZlaERaNi15ZGQwem84T2lsMXNIQnhZbEdhSlBJbWd3bl94aHZ2eUllZ0RrX3NyaTU1N3dnTGtqcjkzRlNRZ3NvbkFVaUh3Q3Vn?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "대구시티투어, 천장 개방형 이층 버스 재도입 추진",
+     "source": "Tbc.co.kr",
+     "published_at": "2027-01-01T07:53:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ0M4Ym96TXpCeTNtTEhZY2hVWlVHeEViQ0FqWE1RdFZZaWhjRDhWZ2dZOHZFU2ZaTndSZzE1WTlTTi1fV2tSS0paSkY4SEUzZWJZNGRuSXAwbk90Y012UnBqTXYwNTNmSnFNMWxiRjlIbjZGNFR3WjBsTXp0aUdBLWZYeHZ6UQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[신년사] 황인홍 무주군수 \"버스 무료화·이동장터 차질 없이 추진\"",
+     "source": "뉴스1",
+     "published_at": "2027-01-01T07:37:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BbGVCUTZXTmsxT05qLTh1NnV4R3BMSmVHNmtURFdQT2NEVzZ1bVpzRzZONUxaZHYzMFk4VS1QQTdYTS1NbnBUTzdPblZLYUV6bnYyaQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-01T08:10:00+09:00"
+  },
+  {
+   "rank": 6,
+   "keyword": "딘딘",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 69,
+   "news_count": 53,
+   "news_new_1h": 6,
+   "news_provider": "Google News",
+   "summary": "\"딘딘, 위기 가정 위해 3000만 원 기부…새해부터 훈훈\" — 스포츠동아 등 53건이 함께 보도됐어요.",
+   "related_naver": [
+    "딘딘 나무위키",
+    "딘딘 닮은꼴",
+    "딘딘 누나",
+    "딘딘의 뮤직하이",
+    "딘딘 콘서트",
+    "딘딘 집안",
+    "안성훈 딘딘",
+    "딘딘 안성훈"
+   ],
+   "related_topics": [
+    {
+     "label": "기부",
+     "from": "news"
+    },
+    {
+     "label": "1박",
+     "from": "news"
+    },
+    {
+     "label": "2일",
+     "from": "news"
+    },
+    {
+     "label": "KBS",
+     "from": "news"
+    },
+    {
+     "label": "딘딘 키",
+     "from": "suggest"
+    },
+    {
+     "label": "딘딘 나이",
+     "from": "suggest"
+    },
+    {
+     "label": "딘딘 이러면 안 될 거 아는데 너 앞에만 서면 나락 가사",
+     "from": "suggest"
+    },
+    {
+     "label": "딘딘 네모의꿈",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "딘딘, 위기 가정 위해 3000만 원 기부…새해부터 훈훈",
+     "source": "스포츠동아",
+     "published_at": "2027-01-01T09:19:09+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnT01FZm0taURtZXNnN2RIa3MyNU9ROGVkeEczZWFaMUdvZkRXckpQeWpObFZULU5NR0NMUTd4WlVGclFsOW5iaFpnM2hHZlFSdlNQYVZUU0R0ZHNTdXlxUU5pWmlGcGQ0SHk5TFh3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“라임 알아요? 랩 한다면서요” 딘딘, 06년생 박재현에 긁혔다(1박2일)",
+     "source": "뉴스엔",
+     "published_at": "2027-01-01T09:11:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pM1A4Y05MdFUwOVd0V0c0akIyOGdmTThWTWsyeXIyNU1fWkVycjY1VkFJUjNWWVd4dFkzZkRSX3ltNnhNQmo4SVZaWGVlQUE4N3I1amFXUm5QVnZrazBCUFY5TEhwMFhWVGlPZGZxUG1FdWtrdXJXVWwwQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "딘딘, 15살 어린 야구선수에 자존심 긁혔다…“형 랩 한다면서요?” (1박2일)",
+     "source": "스포츠동아",
+     "published_at": "2027-01-01T08:48:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtemE3R1lQbl9aRmN1UURCZ0JqM3NMUk5yUWg5SXN6eHVMQXg3SDdpelhyUE9mbFR1OVdkNk0zTW12UzNMMlpyZ0tYNGNPSEFIdjdYWDJmLWJzZjRXMXF5NWVmQkd6MTcteHRiZ3pB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "1박 2일 박재현, 딘딘에 거침없는 디스",
+     "source": "bnt뉴스",
+     "published_at": "2027-01-01T08:31:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UdUpHUUM3SHR4NjI5aDZyMmxCbkwzREJnWjJqOEI1blZoSXViX2RXYmRSbFF5aGlzSmRlWHlSNHZSUEUxX2JZV1B0NVo2b3gxVDVFUV9NSGpqUkR5NmVZMjR5T2I?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'1박 2일' 딘딘, 2006년생 루키 박재현에 말문 막혔다",
+     "source": "톱스타뉴스",
+     "published_at": "2027-01-01T08:30:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QM3RPSkZMa1RYdjNERmt1eXFSS0hjMElzaEFsSHRLR29HMnVIOC1YR0NZcm9kcE5ERmNQak5VNXVSd012WFUtOHJLSWREdzZmWUZhVEZMZXhpdGp3RUQwcnJ4bUtFZEJQYVNPWDlEaFRtQQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-01T08:10:00+09:00"
+  },
+  {
+   "rank": 7,
+   "keyword": "화재",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 66,
+   "news_count": 100,
+   "news_new_1h": 3,
+   "news_provider": "Google News",
+   "summary": "\"춘천 아파트 화재 4명 연기 흡입⋯새해 첫날 강원 곳곳 사고\" — 강원일보 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "화재 실시간",
+    "장흥 화재",
+    "삼성화재",
+    "메리츠화재",
+    "화재보험",
+    "화재 3남매",
+    "동부화재",
+    "흥국화재"
+   ],
+   "related_topics": [
+    {
+     "label": "대응",
+     "from": "news"
+    },
+    {
+     "label": "경기",
+     "from": "news"
+    },
+    {
+     "label": "겨울철",
+     "from": "news"
+    },
+    {
+     "label": "1단계",
+     "from": "news"
+    },
+    {
+     "label": "화재보험",
+     "from": "suggest"
+    },
+    {
+     "label": "화재경보기",
+     "from": "suggest"
+    },
+    {
+     "label": "화재감지기",
+     "from": "suggest"
+    },
+    {
+     "label": "화재의 예방 및 안전관리에 관한 법률",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "춘천 아파트 화재 4명 연기 흡입⋯새해 첫날 강원 곳곳 사고",
+     "source": "강원일보",
+     "published_at": "2027-01-01T09:01:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KdF9NVVI0SmVISHVrOTVEVWNzd3c3aTlYLVcyM1RMT2xWbDFGRjdGWmdzbkpuNE85ZHFwMFVmREVSNHQ0RGRMNV90bHVYRG12OHlHeUl6Z0ZFME0?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[AI프리뷰] 1일 KOVO 대한항공-삼성화재전...나란히 9승 6패, 시즌 10승 선점 경쟁",
+     "source": "뉴스핌",
+     "published_at": "2027-01-01T09:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nekthVl9aSVpNVDRPVkl1RGdnME51ajVUNHk4NU9lbGUyVTI2LXo4YlMwUnlUeXYybHBiN3FwZkNIR294X3piYmFHRkViX1pFTk1wdm0yTjlMLTMx?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "정미년 첫 새벽, 묵호항에 밝은 기운 넘실…화재 그늘 벗어난 선어판매장 '활짝'",
+     "source": "뉴스핌",
+     "published_at": "2027-01-01T08:57:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xakJfeDl6aDNmN2hnTjRTdDdzdDVKUUlXZGhDWU9LTmFUcVpHN0R3MUxTdHhUQTdFd0w4NzFrV3JTcVJTUFcyNWZIN3ZOZ29RYzQwVU84RG1LdXBq?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘차량 화재 초동조치’...국민 안전 지킨 육군 제1산악여단 장병",
+     "source": "강원도민일보",
+     "published_at": "2027-01-01T08:14:13+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CbnVYRDRvTHRra0xpdEtTSmJpZEFIUmdzUnVhMVFnWEQ5OHlSQ0t4V19RVXhCNmZPOEVuaWdYN3prVWZTcmxLOUVNWVlMeEtCdWlxU3A3X1VjZHdRMmVodFFOUVljTjA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "경남 겨울철 비닐하우스 화재 '경고등'…1월에 가장 잦아",
+     "source": "연합뉴스",
+     "published_at": "2027-01-01T08:13:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80QU9DVDJWSS1XZXk2bUlJSmkxVmtpVExCSkxnNUxSOEJGNVpuLTZfLXhyTWltWFdweEQ0c3FneHBiTDluUFJQZDZTdU5OOWtfSlFrX3lCRUNLQUHSAWBBVV95cUxOYUxRRnpuRXlob0VfMGZNb1UxVV84TW82bnF2ZndDQURvNGpLaEdycE1VNHoyOGVUbjY5d25jUTl6NmNtaEtkOFZHR3Q3OHJyaEtMZ2xPZnhyRXVldTdxMkw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-01T08:10:00+09:00"
+  },
+  {
+   "rank": 8,
+   "keyword": "장나라",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "2000+",
+   "heat_score": 79,
+   "news_count": 93,
+   "news_new_1h": 2,
+   "news_provider": "Google News",
+   "summary": "\"'굿파트너2' 장나라x김혜윤, 리봄 지킨다⋯박해진x표지훈 뜻밖의 만남\" — 조이뉴스24 등 93건이 함께 보도됐어요.",
+   "related_naver": [
+    "장나라 신랑",
+    "장나라 나무위키",
+    "장나라 아기",
+    "장나라 아빠",
+    "장나라 드라마",
+    "장나라 자녀",
+    "장나라 기부",
+    "장나라 풀쎄라"
+   ],
+   "related_topics": [
+    {
+     "label": "연기대상",
+     "from": "news"
+    },
+    {
+     "label": "SBS",
+     "from": "news"
+    },
+    {
+     "label": "굿파트너2",
+     "from": "news"
+    },
+    {
+     "label": "김혜윤",
+     "from": "news"
+    },
+    {
+     "label": "장나라 나이",
+     "from": "suggest"
+    },
+    {
+     "label": "장나라 남편",
+     "from": "suggest"
+    },
+    {
+     "label": "장나라 아빠",
+     "from": "suggest"
+    },
+    {
+     "label": "장나라 대상",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "'굿파트너2' 장나라x김혜윤, 리봄 지킨다⋯박해진x표지훈 뜻밖의 만남",
+     "source": "조이뉴스24",
+     "published_at": "2027-01-01T09:23:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RTEJUX1laVk9fNE5neEV5Y0ZVX3UxZEg3U2VEQ1FPeWk4X2oxMFpVQ0xRRDBYdVdDN2Q0RDllcW9xV3o3S2NLM21TbG05UU0?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'굿파트너2' 장나라X김혜윤, 위기의 '리봄' 지키기→박해진X표지훈 '뜻밖의 만남'",
+     "source": "싱글리스트",
+     "published_at": "2027-01-01T09:09:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBsNE5uRVBNVFBuaEplWGFvUkFkSUxWX2lpWU1PODZISk85RTlHejd1TGRwYmZxRGtrRTNNYnd4MkZOM185R0cxVmFpNlNGWkdGMmtkZ1llTFQyc1o2T2xORGxvZzh5dw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "장나라, 동안여신의 청량한 손하트 [포토엔HD]",
+     "source": "뉴스엔",
+     "published_at": "2027-01-01T07:30:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94bkZUTWZmSGtDcmw3bXNfcWwybkN2SEl5RDlER0VtWHhidEdRTmdhN0dEZzB2VEM1LXdDRWlFcWxYVG8zZVFON0dKM2Jpb044OF9OV3JQWXYwQWxXMjdEeFpfcS1iUm1WSkZKSkxoZmM0Q2t5a0dmY3MtSQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "장나라가 울컥하며 부른 ‘현이 씨’…최우수상 받고 마지막에 부른 이름",
+     "source": "스포츠서울",
+     "published_at": "2027-01-01T07:28:46+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16alJ6Skc3UnpQcDc0dHhYQmFrUklOMGdNVndURXFqZHFsN1pEV0lqOVdydW1mUW54MVg4ODZfMGE2WDNCTUFYTk9ZOWd4WHA1LVFEWUVLNVg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "장나라 최우수상…지승현 언급",
+     "source": "bnt뉴스",
+     "published_at": "2027-01-01T06:37:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1aTN6RS1HTE40aDFoOXRlVFhtLXNBdDkzU1VNN3UwTVZDVm80RmIxVjhGd3Fxa2dvcER0ekNnMkM3NllSd2ZfZldlSXBwSHZxU0hlTVR0cElFUGVGMnY3VDUxTHM?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-01T08:00:00+09:00"
+  },
+  {
+   "rank": 9,
+   "keyword": "강성형",
+   "prev_rank": 1,
+   "rank_change": "▼8",
+   "traffic": "500+",
+   "heat_score": 61,
    "news_count": 30,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -126,16 +871,16 @@
    "pub_at": "2027-01-01T08:00:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 10,
    "keyword": "새해 첫날 인사",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "200+",
-   "heat_score": 75,
-   "news_count": 20,
-   "news_new_1h": 3,
+   "prev_rank": 2,
+   "rank_change": "▼8",
+   "traffic": "500+",
+   "heat_score": 56,
+   "news_count": 21,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"2027년 '정미년(丁未年)' 새해...소중한 사람에 전할 인사말은?\" — 뉴스포스트 등 20건이 함께 보도됐어요.",
+   "summary": "\"2027년 '정미년(丁未年)' 새해...소중한 사람에 전할 인사말은?\" — 뉴스포스트 등 21건이 함께 보도됐어요.",
    "related_naver": [
     "새해 첫날 인사말",
     "새해첫날인사"
@@ -212,747 +957,6 @@
     }
    ],
    "pub_at": "2027-01-01T08:00:00+09:00"
-  },
-  {
-   "rank": 3,
-   "keyword": "공연",
-   "prev_rank": 1,
-   "rank_change": "▼2",
-   "traffic": "2000+",
-   "heat_score": 94,
-   "news_count": 100,
-   "news_new_1h": 5,
-   "news_provider": "Google News",
-   "summary": "\"“‘피 묻은 돈’ 받을 건가요” 지적에도 비, 미얀마 공연 강행\" — 매일경제 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "서울 공연",
-    "공연 일정",
-    "크리스마스 공연",
-    "공연 예매",
-    "대구 공연",
-    "부산 공연",
-    "토토 내한공연",
-    "내한공연"
-   ],
-   "related_topics": [
-    {
-     "label": "미얀마",
-     "from": "news"
-    },
-    {
-     "label": "부산",
-     "from": "news"
-    },
-    {
-     "label": "스포츠",
-     "from": "news"
-    },
-    {
-     "label": "돔구장",
-     "from": "news"
-    },
-    {
-     "label": "공연안전지원센터",
-     "from": "suggest"
-    },
-    {
-     "label": "공연장안전지원센터",
-     "from": "suggest"
-    },
-    {
-     "label": "공연장",
-     "from": "suggest"
-    },
-    {
-     "label": "공연 영어로",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "“‘피 묻은 돈’ 받을 건가요” 지적에도 비, 미얀마 공연 강행",
-     "source": "매일경제",
-     "published_at": "2027-01-01T09:02:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KXzA0dTk3SURvQVJqdmVYTXBwSmd4MjBoT0k4em1MbXJsWWNOVzlzX3ZJZkdfWkFOb1VtXzNLRS1ITkNNYm9wWW5rVHJPOVVmNmhvUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'피 묻은 돈' 만류에도…비, 끝내 '미얀마 공연' 강행 \"새해 복 많이 받으시고요\"[이슈S]",
-     "source": "SPOTV NEWS",
-     "published_at": "2027-01-01T09:01:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SN0VISVNLT1ZBYnNNLXhDd1hRMU9mVGRuYUVGOE80azl3SVhTYkI2eVI2WUtGQ2l0Vi1iaUxzNW9tYzQwcl9XS0t0bFdVVU5zVHE1LUFDTlBsVjFRckRHWTVMX0cwZTNET2U2M2FadEo?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "가수 비 끝내 ‘미얀마’ 공연 강행했다···“출연료, 미얀마 시민들에 기부하라”",
-     "source": "주간경향",
-     "published_at": "2027-01-01T08:46:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HRHp2elVKeUFIRk1vWnREVXpUQ3kzbmZjbXhvTHVrb2pBZ2oxVmpRU1FwT09iRHRnUjZVakY3bjJnSzF0WlpYUXB1MXFya3EzM2JibEhFbWRfZGUydFE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "김정은, 신년경축공연 관람...\"인민의 운명 책임지고 인민을 위해 복무하겠다\"",
-     "source": "SPN 서울평양뉴스",
-     "published_at": "2027-01-01T08:43:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14bTFWbkdGbFN3eVJPeTZuYktyXy15RTlBTDNET2dLRHZPZHNDMks2XzJEVC10clZoajlILUU4akN2azZUWXhBZjJseTNMRDNMdldsaHNGWURpSC1POXNZNE1OMmtvWE8xaHUw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "제로베이스원, 마카오 월드투어 2회 공연 추가",
-     "source": "톱스타뉴스",
-     "published_at": "2027-01-01T08:11:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XNzBRUnNucGRDNGpiMzFuSHJHQU5FblZDQ05mbTl3S3lFUW03eEJ4Q2JWYXI1ekxlOWFKY1EyVU9qOHFxZGRUTlVNNk1Sb3QwWHFkUEhZU3RoSi01QnkzbjQyVklKOFVFMjcwcGRmUWdKQQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-01T07:50:00+09:00"
-  },
-  {
-   "rank": 4,
-   "keyword": "오산시",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "100+",
-   "heat_score": 75,
-   "news_count": 100,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"오산시, 분당선 연장 국가계획 확정…예타·세교 연장 추진\" — 한스경제 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "오산시청",
-    "오산시장",
-    "오산시 인구",
-    "오산시 날씨",
-    "오산시보건소",
-    "오산시티자이2차",
-    "오산시티자이",
-    "오산시청 맛집"
-   ],
-   "related_topics": [
-    {
-     "label": "2026년",
-     "from": "news"
-    },
-    {
-     "label": "분당선",
-     "from": "news"
-    },
-    {
-     "label": "국가철도망",
-     "from": "news"
-    },
-    {
-     "label": "반영",
-     "from": "news"
-    },
-    {
-     "label": "오산시 날씨",
-     "from": "suggest"
-    },
-    {
-     "label": "오산시청",
-     "from": "suggest"
-    },
-    {
-     "label": "오산시 인구",
-     "from": "suggest"
-    },
-    {
-     "label": "오산시장",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "오산시, 분당선 연장 국가계획 확정…예타·세교 연장 추진",
-     "source": "한스경제",
-     "published_at": "2026-12-31T20:52:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FaFhyZi05VWlzaUU4ZEdjZ2x3M3VMdlluVmtrZG5PeWNhYlRWTnZSd0RwMkRqanVoX25xc0VlQ0xicVNIU3ljejJvd3RhVDZxTVdLSzlqS1RpSThIV1p6eGRHN05aSzh0NWJ30gFvQVVfeXFMTmlXeTdtUENmb01fZnp5Y0NuMjdYY1B1TzFXbFJnaHVkT000N0NsOXJIUHEwdVNDWFR4RFFkQmh6bUw5c3FmMURPVDlqcTlkYmFxRzh4LU1HbjA2MWxuczlDRnVKLVgyM1VZMktPbGdv?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“따뜻한 떡국 드시고 2027년 건강하세요”…사단법인 푸른봉사단, 오산시 시각장애인들을 위한 떡국 나눔 행사 개최",
-     "source": "투데이경제",
-     "published_at": "2026-12-31T20:03:43+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83SU1RV0xjcFFZMlBqa2RjbTVwbkU0V05PdDhhSWVqcUtmQW1zVlJsQTB6czRORTNoRjhBTjRlQnJjUS1UUHlQa19feG5Bdjl5WDUtSC1ZTW1pZU5UbS1GRERXMUNIZU1WTGtV?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "오산시 “분당선 연장 5차 국가철도망 구축계획 최종 반영 환영”",
-     "source": "아시아투데이",
-     "published_at": "2026-12-31T19:03:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qYnZpVHpnNTEzdVY2NkRlYU1FVDZZYWFsR0FuNWppWDFESEJkbWtCYTl1VkdiQV9zdFBBN0QyemJSQVhRbC1zVmFQeFNpQWlQdWUxdGp3bW10eVdiQ1hBbzFxUlJGNWhpamZOLVJn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "오산시의회, 2027년 적십자 특별회비 전달…나눔문화 확산 동참",
-     "source": "광흥타임즈",
-     "published_at": "2026-12-31T18:57:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WNTRCNC1qMDNPNTF6R3VwNEszaGVBSl9PQlJZcHBJbnNUT1FheEtiWlN2ZklGcWtGd0NOMk5DQm5KSkl2dkxURm5Dc3kteDBuMFR0RGpkaW5SSy04d2Vv?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "오산시 “분당선 연장, 제5차 국가철도망 구축계획 최종 반영”",
-     "source": "공감신문",
-     "published_at": "2026-12-31T18:34:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FRFFycTBZdXhwdTB1NUVkcTB3ZkVHNm9JMmFrSU5lVkYyNFVyS0tZLTFaTFJqMFFqM2dvWEwxQl9WQThHOVJPMHhKeE5MTndlbTlJNXpLZlRINDZpR0VqdDB6aTdJSFQy?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-01T07:50:00+09:00"
-  },
-  {
-   "rank": 5,
-   "keyword": "s&p 500",
-   "prev_rank": 2,
-   "rank_change": "▼3",
-   "traffic": "200+",
-   "heat_score": 75,
-   "news_count": 81,
-   "news_new_1h": 3,
-   "news_provider": "Google News",
-   "summary": "\"[서학개미 레이더] 버크셔 주가 18.2%, 아벨 첫해 S&P500 눌렀다\" — 코인리더스 등 81건이 함께 보도됐어요.",
-   "related_naver": [
-    "S&P 500",
-    "s&p 500 etf",
-    "s&p 500 선물",
-    "SPDR S&P 500 ETF",
-    "Vanguard S&P 500 ETF",
-    "ace 미국 s&p 500",
-    "S&P 500 지수",
-    "s&p 500 주가"
-   ],
-   "related_topics": [
-    {
-     "label": "P500",
-     "from": "news"
-    },
-    {
-     "label": "하락",
-     "from": "news"
-    },
-    {
-     "label": "뉴욕증시",
-     "from": "news"
-    },
-    {
-     "label": "데드크로스",
-     "from": "news"
-    },
-    {
-     "label": "s&p 500 주가",
-     "from": "suggest"
-    },
-    {
-     "label": "s&p 500 etf",
-     "from": "suggest"
-    },
-    {
-     "label": "s&p 500 etf 추천",
-     "from": "suggest"
-    },
-    {
-     "label": "s&p 500 뜻",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "[서학개미 레이더] 버크셔 주가 18.2%, 아벨 첫해 S&P500 눌렀다",
-     "source": "코인리더스",
-     "published_at": "2027-01-01T09:03:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5jQVpxMXFGdU5yVWtCNktZTjNORlRxS1dkWEFaVUs0RmU2U0x4M3p3WGVnWjMyOU53WTNJemkzZ3RKdEdpX0dTSW13?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[뉴욕증시] 나흘째 하락으로 한 해 마감…연간 상승률 4년 만에 최저",
-     "source": "데일리톱텐",
-     "published_at": "2027-01-01T08:35:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yVHZGV000dkZTQnBsSDlXX1ZMZHBDXzJ2UlAtRXdLaHF4Smg5bHhNUmdoZmEzOVdqSS1UcGlhY2c0M2NPaF9kMUFlU0xaR3M5RkNNUGZnMjNkNFZVeVI0RkF2aG80Y2c?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "뉴욕 증시, 산타 없이 마감…나흘 연속 ‘하락’",
-     "source": "KBS 뉴스",
-     "published_at": "2027-01-01T08:11:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WaGNBQWdKclViMktIU0haeHc4d0RoUGZGd25uUFRickwtNlUyOFpWTFZ1X3pjZ1FtWENjSkZ6eHdlVUNhWU5Ld044dl95djNaaDN4LUd4Vk9PRU0?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "유가·구리 급등에 뉴욕증시 나흘째 하락…S&P500 2026년 6.14% 상승 마감",
-     "source": "www.theconnectmoney.com",
-     "published_at": "2027-01-01T08:05:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CRFM2NzBPUzJYZ1FlN0hXZ1hEbnE5cjBaNGZvd2dnMHBnNl82VklVN2lHbHpha2xsQXBZd1Baak9sMjZQV25JYWZhc09JZ2tYb2hMVExMSGc0ak9aWXAxVA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "뉴욕증시 4거래일 연속 하락… AI 신화 제동·유가 90달러 '삼중고'",
-     "source": "내외일보",
-     "published_at": "2027-01-01T07:51:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1seW1KOVVRUFAxWllzQUpfTkFvWElCamh6WkNTamVISi1ObTFzbEsyaTFyU2xvcUJPdkVFbHBKRXRsQXNjUGxiRW9tanVPalFJb1hMR1BScWdpNnBaaFFEVm1RN1laWEZPeEQ2Unp4NA?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-01T07:50:00+09:00"
-  },
-  {
-   "rank": 6,
-   "keyword": "유현조",
-   "prev_rank": 3,
-   "rank_change": "▼3",
-   "traffic": "500+",
-   "heat_score": 58,
-   "news_count": 4,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"유현조, 2027시즌 LPGA 투어 진출 확정\" — 재경일보 등 4건이 함께 보도됐어요.",
-   "related_naver": [
-    "유현종",
-    "유현조프로",
-    "유현종정형외과",
-    "유현조프로 우승",
-    "유현조프로 상금",
-    "유현조프로 일정",
-    "유현조프로 골프화",
-    "유현조프로 퍼터"
-   ],
-   "related_topics": [
-    {
-     "label": "LPGA",
-     "from": "news"
-    },
-    {
-     "label": "유현조 프로",
-     "from": "suggest"
-    },
-    {
-     "label": "유현종",
-     "from": "suggest"
-    },
-    {
-     "label": "유현조 프로 키",
-     "from": "suggest"
-    },
-    {
-     "label": "유현조 골프",
-     "from": "suggest"
-    },
-    {
-     "label": "유현조 프로 나이",
-     "from": "suggest"
-    },
-    {
-     "label": "유현조 lpga",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "유현조, 2027시즌 LPGA 투어 진출 확정",
-     "source": "재경일보",
-     "published_at": "2027-01-01T08:49:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlYV94ZmdZWTN0Qk1RT3F1Yk1Dd2RRMS02MWpIekVDUkp5bVV2QTdQWnZWN3RYQ214RUkyZ3hWbWVHdWwxOWpXZU5xYw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "\"일단 부딪혀볼래요\" 닥공여왕의 LPGA 출사표",
-     "source": "이데일리",
-     "published_at": "2027-01-01T00:03:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOemM3OWEzNnN4cEpDRjZCRkJIdTAzYzhPY3VWdmdJRDhmOE5LdGlPQ2JvY3htc2FqXzYzZXUtenFaMjNGNlk2b1dadGd3WVBEdUIyMl8yMXh1WnFKTTFXWGNucEpVWDJEYkFPNkN0V09fRFdYRnl0U2JjT2RlUHpxMg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[A-포커스] 그린 적중률 1위와 최저타수 1위, 왜 달랐을까",
-     "source": "https://www.asportstv.kr/",
-     "published_at": "2026-12-31T17:17:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CMUZ0S1E4WXJjTE9JejVIZEJWTjNUcW5fTnM1OFQwMXRZcGJ5YXNUZWloNUp0ME1RZmprbWtIenhKQTNpR1BXZHFjVG5hcUVuRW1aM1RJMjhYM1FhQnkzR0dzWEw5aS11?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "삼천리, '뉴 에이스' 서교림 활약에 7승…롯데, 유현조·김효주 앞세워 5승 수확",
-     "source": "이데일리",
-     "published_at": "2026-12-28T00:05:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcDYwYnZCN2M2bENsRHktazg5Vmx5TnUzRExYNVpmc0Z1N3FEVmpOVU9ZNEJ1dGwzdjFkSF9EQThfOE4wa1pCYVZ2bENYcVN3YjVhU3JiZ3IxWHE5bTM5ZHdNc1BNeXRTcjdncjdOTEZDUmFQbmUtSTJHc0R3WjFRVQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-01T07:30:00+09:00"
-  },
-  {
-   "rank": 7,
-   "keyword": "나스닥 100",
-   "prev_rank": 4,
-   "rank_change": "▼3",
-   "traffic": "500+",
-   "heat_score": 65,
-   "news_count": 22,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"나스닥, 4거래일 하락하며 한 해 마감… 빛바랜 산타 랠리\" — IT조선 등 22건이 함께 보도됐어요.",
-   "related_naver": [
-    "나스닥 100 선물",
-    "미국 나스닥 100",
-    "코덱스 나스닥 100",
-    "나스닥 100 뜻",
-    "나스닥 100 지수",
-    "나스닥 100 지수 주가",
-    "나스닥 100 ETF",
-    "나스닥 100년"
-   ],
-   "related_topics": [
-    {
-     "label": "ETF",
-     "from": "news"
-    },
-    {
-     "label": "나스닥100",
-     "from": "news"
-    },
-    {
-     "label": "타임폴리오",
-     "from": "news"
-    },
-    {
-     "label": "연속",
-     "from": "news"
-    },
-    {
-     "label": "나스닥 100 선물",
-     "from": "suggest"
-    },
-    {
-     "label": "나스닥 100 지수",
-     "from": "suggest"
-    },
-    {
-     "label": "나스닥 100 선물 실시간 차트",
-     "from": "suggest"
-    },
-    {
-     "label": "나스닥 100 etf",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "나스닥, 4거래일 하락하며 한 해 마감… 빛바랜 산타 랠리",
-     "source": "IT조선",
-     "published_at": "2027-01-01T08:57:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mX2F1OG14NmRKOWxPbFBUZUR1YkZKdERuMXhjVi1PWnY1M2Ryd2tjd1JLbjhKN3lDdmlfb29uX1UzTWxyRWNQdFR5dFpraE53dTl2TGVnak5vOG4zbkw1Y1lZbjUtQmVoYWFDeW5QNXTSAXRBVV95cUxQVndPQTNBd3pEakFGWWRKNjlYdVZveWFtNmw1UXU1S3paczhrbkpCbFQ1akJkT21VR1ZZUGRBMDlBQWRER1Z6NmMwNFMzSThkSVdpenpmU29taDJDUWMtRU9kVE1pTFNvTzZGYkdDT2RhUmNUdA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "타임폴리오 미국 지수 액티브 ETF, 4년 연속 지수 초과 수익",
-     "source": "ER 이코노믹리뷰",
-     "published_at": "2027-01-01T06:03:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YVUVmeUdRYnBMMGFiTzNEWnMtZVQ2YlZsV3ctMDFKTmZyTHZqM1RJX3NBT25uc1FfY1ozaGdSUXEtX1NGdjl3SG8yZXk1NUdWazhQQzRzWVNrUU9fR25UaW9oVGJKamFueV83Rw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "나스닥 100, 27,140 부근에서 약 1.5% 하락",
-     "source": "Traders Union",
-     "published_at": "2027-01-01T03:47:57+09:00",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT0MwZlJUN3ZpU1pua2kxeF9XN01kLU43aE0yZkNhbkstc3YyTDlYVy16SWk4Si1XWkFyUGVTSHh0VU43VWVhWXo2TEpTZUk1RXR6LU42a0tYcGVZem9zQVViYWhGTHFPQnFwSHhoeXhIS0hTT3hYTVRRMXI1bkpoVXdCbHJaQlMzWmtxSS1HSQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "나스닥 100 전망: 매도세가 주도하는 가운데 약세 모멘텀 지속",
-     "source": "Traders Union",
-     "published_at": "2027-01-01T01:41:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYUlPTjZfcWJWeU1BaVpoak95S29TTHF5RWlvSFcxWXM5MzE0VUxxWFN2UnJFbTZEWGs3UFlKeG9rQUdFNWdjVmllZzJYNEZjZ1lWSEdHUzFZWnpUVzNOcFRqaVRMR2NFV3NDOGxBVkhYSGVFbEh0QlZDdWc4YVp2RURpRlhGNENzVFV2OW9B?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "타임폴리오 미국 지수 액티브 ETF, 4년 연속 비교지수 수익률 상회",
-     "source": "한스경제",
-     "published_at": "2026-12-31T16:13:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsMWJZaUVYUTJHRTVFZlM3OWJXdXpQbGZ6QXNfS2xxN2NlbjR1UHJwcXN3SUE3Y2xqejE4X2JwTmItRl95REFxdVNBSk9BVHk1UXktRXZaeUkzdm1xTHEzS3JXU1FJdDdBZ3pr0gFvQVVfeXFMTnNuWXF1VHA0YlY2YVFOQkNXZDlWX3FRUVBZd2VvQU05U2JYVlJnRURFTUhPZF9GLWV0YWstd2JuQWk3aDhUdFBNNDdDb19VV0JZZmJnbnVDVFd2SmN1Qk52VUlORUFLTzgtTC13bWRB?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-01T07:30:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "노현정",
-   "prev_rank": 5,
-   "rank_change": "▼3",
-   "traffic": "1000+",
-   "heat_score": 73,
-   "news_count": 68,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"노현정, 방송 떠난 뒤 일상 유튜브로 공개\" — 재경일보 등 68건이 함께 보도됐어요.",
-   "related_naver": [
-    "노현정 아나운서",
-    "노현정 정대선",
-    "노현정 유튜브",
-    "노현정 김민수",
-    "노현정 나무위키",
-    "노현정 사주",
-    "배우 노현정",
-    "노현정 자녀"
-   ],
-   "related_topics": [
-    {
-     "label": "며느리",
-     "from": "news"
-    },
-    {
-     "label": "20년",
-     "from": "news"
-    },
-    {
-     "label": "현대",
-     "from": "news"
-    },
-    {
-     "label": "복귀",
-     "from": "news"
-    },
-    {
-     "label": "노현정 남편",
-     "from": "suggest"
-    },
-    {
-     "label": "노현정 남편 부도",
-     "from": "suggest"
-    },
-    {
-     "label": "노현정 유튜브",
-     "from": "suggest"
-    },
-    {
-     "label": "노현정 아나운서",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "노현정, 방송 떠난 뒤 일상 유튜브로 공개",
-     "source": "재경일보",
-     "published_at": "2027-01-01T08:33:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9CMEVSdFdINW04Q2Nxd2hVbktTd29DUU5DY1d1TURZMnVIZTNKLWoybTBHQmp5NzBPRXB3NjFhRW1BaUkyanpRN3d5WQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“노현정이 돌아온다고?” 현대家 며느리의 깜짝 선언…남편 정대선의 사업 변신도 화제",
-     "source": "하이뉴스",
-     "published_at": "2026-12-30T21:07:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LaW1xSktZQ2pJZXNzbkVRSEQySnVxdkd1YTVJcVVidFpUVUVVWEhTYXdYX3cwemtCUnBEeEFjSU1jNmtGY3I2ay1oM1pMek1ySnhFXzhtR3dzMXhXUGpDeGRDQVVpUzB3UFFFdExhc29vN3VYN0gw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘현대家 며느리’ 노현정, 은퇴 20년 만에 전격 복귀… 유튜버 된다",
-     "source": "조선일보",
-     "published_at": "2026-12-30T17:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd0ZuNDNqbmw4QWo0NXZVQnRTeWtrcmNqNTZiejF0VUxBMk1hTGVBb1FONDVoQThULXBmdkpFTVZiZExpU1E4TEFqci1waVl1WlpFUk52SlhUX0ZseGVKTFROZnRJclBCY0huWm40dHg0VkYyZ191blVnOVZWVWpNQW1lYmZEd3RIY3Q5a2R2MA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "노현정, 2027년 1월 첫째 주 개인 유튜브 공개",
-     "source": "재경일보",
-     "published_at": "2026-12-30T16:20:07+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE53MmxLeVpKUkNIS1A3bDcxakhqMGV3RnlzZ2tXNTFSUmJ0ZzZveXd1c3hMNjFDb28ySjVJRTNRNUN0aVJFRHJLRENFYw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "농담으로만 말하던 재벌가 유튜브, 노현정 어떤 콘텐츠 선보일까 [MD이슈]",
-     "source": "마이데일리",
-     "published_at": "2026-12-30T14:50:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aZkZMT0hqdWRvN1l2bUFKdmJINHNnazhiZnp4R3NVMHJjR1FMS204d3ZhQWp2cEQyTDhkRHQ2bkdGamE4ZVJkaExaS0NCeU1DVF9SaDBFdDgxV242Wkp6OQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-01T07:20:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "이경실",
-   "prev_rank": 6,
-   "rank_change": "▼3",
-   "traffic": "500+",
-   "heat_score": 54,
-   "news_count": 10,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"이경실 코 수술 전 22세 사진 공개…”콧방울이 다르다”\" — 재경일보 등 10건이 함께 보도됐어요.",
-   "related_naver": [
-    "이경실 나무위키",
-    "이경실 리즈",
-    "이경실 보승",
-    "이경실 재산",
-    "이경실 예복",
-    "배우 이경실",
-    "핑계고 이경실",
-    "이경실 계란"
-   ],
-   "related_topics": [
-    {
-     "label": "대학",
-     "from": "news"
-    },
-    {
-     "label": "공개",
-     "from": "news"
-    },
-    {
-     "label": "자녀",
-     "from": "news"
-    },
-    {
-     "label": "중2",
-     "from": "news"
-    },
-    {
-     "label": "이경실 나이",
-     "from": "suggest"
-    },
-    {
-     "label": "이경실 아들",
-     "from": "suggest"
-    },
-    {
-     "label": "이경실 남편",
-     "from": "suggest"
-    },
-    {
-     "label": "이경실 두번째 남편",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "이경실 코 수술 전 22세 사진 공개…”콧방울이 다르다”",
-     "source": "재경일보",
-     "published_at": "2027-01-01T08:49:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yZzhXV1ZHSThTbkljSmNKN0thdlJXUGxaLUVVcHNOOUdqZ3BZdHUwUzZ6Y1dCdjVHTjBTSllFWTB4ZUFpTUppbFZ5RQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이경실, 코 성형했다…수술 전 20대 사진 쿨하게 공개 \"콧방울 달라\" (마이스킨)",
-     "source": "엑스포츠뉴스",
-     "published_at": "2027-01-01T07:05:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42V3MzR3JBaEctRHJSRmNNZ3M0OFFxNmthRFBJczdEdTluRWlfWm05Xzk1dHQtbERhTV9OZ3dSeDgyaHgybVVsdTM3dXZJZ3AyWFdySg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이경실, '코 성형' 전 사진 보니..확 달라진 분위기 \"콧방울 달라\"",
-     "source": "스포츠조선",
-     "published_at": "2026-12-31T20:44:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZUdVQ1RzbzhMblROUDN3dV81bk12S3FlQUtBamxaMUV2YklsRDlLVW5jTjR0dmJGS3lMdlNZa0RCeU5MeUZYVnJmWWE1aDIwemlsWW81OTZWMUJNUnRSRXAtMzRfdXpZQkdNM3Mta0hQcGd5dkFmb2RCdHY1MlQ2MmRrbGU?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이경실, 22세 코 성형 전 사진 공개… 이번엔 “광대를 좀 깎을까요?” 폭탄 발언",
-     "source": "bnt뉴스",
-     "published_at": "2026-12-31T16:56:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42dzQ1X0VWNmZVQWlURURIaUNCcG81ZjJqeUJfUXNYX1hXOV9WdW1lTGZkb2tHR2RQUHUxUXVDMjk3N3dDUEUxU3UwaUQzN0t0WUxUSFAtTDZKbGVWMzg3Vk9NNXY?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "1위 후보 이경실 vs 김성수! 연말 결산! 최악의 소화 성적표?!",
-     "source": "채널A",
-     "published_at": "2026-12-31T01:25:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uYll1U3VEaUVwZTNPWVNobkFVOTFqeHN1eHEtZWkyTHNHWGRDbmhsakZfRHlxTU51MjB3VEliWFVlQTdFVXRjV01lTDJGaURsVHhXR3J5eC01VDZ4Y3dz?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-01T07:00:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "골프",
-   "prev_rank": 7,
-   "rank_change": "▼3",
-   "traffic": "2000+",
-   "heat_score": 73,
-   "news_count": 93,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"'양처럼 세계 초원을 누빈다'…'양띠 골프스타'\" — 아시아경제 등 93건이 함께 보도됐어요.",
-   "related_naver": [
-    "골프웨어",
-    "골프 gti",
-    "골프채",
-    "골프존",
-    "파크골프",
-    "골프나인",
-    "골프 용어",
-    "골프r"
-   ],
-   "related_topics": [
-    {
-     "label": "파크골프",
-     "from": "news"
-    },
-    {
-     "label": "기탁",
-     "from": "news"
-    },
-    {
-     "label": "한미사이언스",
-     "from": "news"
-    },
-    {
-     "label": "성금",
-     "from": "news"
-    },
-    {
-     "label": "골프장",
-     "from": "suggest"
-    },
-    {
-     "label": "골프존",
-     "from": "suggest"
-    },
-    {
-     "label": "골프존마켓",
-     "from": "suggest"
-    },
-    {
-     "label": "골프존카운티",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "'양처럼 세계 초원을 누빈다'…'양띠 골프스타'",
-     "source": "아시아경제",
-     "published_at": "2027-01-01T08:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrcE9WME1hOURnNERZVUJwVTA5X1VZY2laZEo4azRaU1hCbnJ1V090SkJVSVVEenJSOTZWdlJlUGpXdTJqZk9jZ1N5ZUlEdzFQZ01WcTBYVm5kMGd6U2daMg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "27의 해, 27점을 기다리는 27명 [성호준의 골프인사이드]",
-     "source": "중앙일보",
-     "published_at": "2027-01-01T07:44:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96T0Jzb3RzM3Q1WlY1NGV5Q24wTzNaSEloV2ZRMjFOS0Vid0hPd19FQnc4c0R6U1JSb1dKOVdza2RCNWFxb0R3VXNTSVpRUGcwdWY5Zkt3?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "현금만 받던 골프장 캐디피…신용카드·간편결제도 가능해진다",
-     "source": "머니투데이",
-     "published_at": "2027-01-01T06:18:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12NDB0UnU5cGJWZjF6ZzN0S0g2czNmcVdCTDNSdGFyOEVRWVgwc251S0E5ZEtLbE4yay02Q0Uwa3Y4aEF3ZkNOc3VaXzBxYWNLYlRCdFlLalZoTUZ4NVdIYmU2anA4WWQwZ3fSAW9BVV95cUxOcFRUU1NRU3h2bEpySG4zWTkxZTI5eTBsdUNqUjJMWHZIeUsza0JSTGpZSjBXWjBFMktoNmwtLV85LTZBdWhCSDRPdVVTM1hTdDh4UGFvY2xwbFJEemtELUg2THhCUy1QMVZjbWxVZzg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“이번 아니면 정말 끝이겠더라고요”…미국으로 떠나는 이다연",
-     "source": "중앙일보",
-     "published_at": "2027-01-01T06:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZNUJJT2tmV3lRTjM0Y1BlWDNLMWVQb0VfU3FXSG55Y1BHUEJWUUNfeHZiZ3RmeFdlaWg1akZ5Q2F3RGdkak5XaUpDY0s0M3lOVVlQa1FB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[WHY뉴스] 사우디 국부펀드가 만든' LIV 골프 투어' 4년 만에 파산 스토리",
-     "source": "저스트 이코노믹스",
-     "published_at": "2027-01-01T04:47:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BZkFISEsyeTJUdlhtb0swMXcyZUZNWXhLa3kyU1BfVlNKdXhEMFNVUDJCLWV4U1RuS0lhWlh4ck5YTEVuRzRXeWdScWx1bDNZZHVMRUtkS1hJbUVEdngw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-01T06:50:00+09:00"
   }
  ],
  "daily": [
@@ -1133,5 +1137,5 @@
   "news_count": 53,
   "at": "2026-12-31T23:55:39+09:00"
  },
- "daily_runs": 40
+ "daily_runs": 41
 }
