@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-01",
- "updated_at": "2027-01-01T14:10:19+09:00",
- "updated_at_unix": 1798780219,
+ "updated_at": "2027-01-01T14:25:18+09:00",
+ "updated_at_unix": 1798781118,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,39 +14,524 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 9,
+   "ok": 8,
    "total": 10
   },
   "google_suggest": {
-   "ok": 10,
+   "ok": 9,
    "total": 10
   },
   "google_news_rss": {
-   "ok": 9,
-   "total": 482,
+   "ok": 8,
+   "total": 408,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 1,
-   "total": 12,
+   "ok": 2,
+   "total": 24,
    "http": 200
   },
   "news_provider_last": "google_news",
   "news_provider": "Bing News · Google News",
-  "fetched_at": "2027-01-01T14:10:19+09:00"
+  "fetched_at": "2027-01-01T14:25:18+09:00"
  },
  "realtime": [
   {
    "rank": 1,
+   "keyword": "만성",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 84,
+   "news_count": 82,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"검체검사 수익 줄어드는 동네 내과…‘10분 진료’로 손실 메울 수 있을까\" — MEDI:GATE NEWS 등 82건이 함께 보도됐어요.",
+   "related_naver": [
+    "만성염증",
+    "만성위염",
+    "만성 뜻",
+    "만성피로",
+    "만성 표재성 위염",
+    "만성중",
+    "만성중학교",
+    "만성횟집"
+   ],
+   "related_topics": [
+    {
+     "label": "만성질환",
+     "from": "news"
+    },
+    {
+     "label": "진료비",
+     "from": "news"
+    },
+    {
+     "label": "사망",
+     "from": "news"
+    },
+    {
+     "label": "97조",
+     "from": "news"
+    },
+    {
+     "label": "만성피로",
+     "from": "suggest"
+    },
+    {
+     "label": "만성절",
+     "from": "suggest"
+    },
+    {
+     "label": "만성폐쇄성폐질환",
+     "from": "suggest"
+    },
+    {
+     "label": "만성 염증에 좋은 음식 딱 하나만 뽑는 다면",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "검체검사 수익 줄어드는 동네 내과…‘10분 진료’로 손실 메울 수 있을까",
+     "source": "MEDI:GATE NEWS",
+     "published_at": "2027-01-01T08:54:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBoYlFncVV0MERwVWFuZkdHejBVb3p2dFdRVWNPcjBybWVnc0pzVjNSZDF4cE9tUnBqeWJpeUItNFplQ3hESWpyZjh2elp3YTdWakw5UWEzQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[건강 칼럼] 겨울철 기침·가래·숨참, 만성 호흡기질환 악화 신호일 수 있어",
+     "source": "이데일리",
+     "published_at": "2027-01-01T06:27:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWDRjY0dpa0JCNzBUZ2plUERPYWM0YjIxWnJHWVFrWXlOZC02VlJtVkhWamVHNllVNU94OUF4Zm0xRVpGdzNnLVhFOXFfeFJabnRBcVFEVm5HM0FZTC1pSHlqLUlUNXRtMkdZbGx3NlBSN3lZZFkxUEh0QTZMYklFbA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "기미부터 만성노화까지... 새해 더마 화장품 경쟁 ‘후끈’ [최기자의 화장품 털기]",
+     "source": "시장경제신문",
+     "published_at": "2026-12-31T23:47:49+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByVXY1c2FLZGRmcF9pX3VPVE14bDUxZVNpM1VNRHJndlJjOXNJX24tV3N3dTVmMjlLc3J2Y3BTd05nd2J2ejlsdHR3YktneTRXRE84Mm1NdGlHOHlMRnBrS2g0TV9WdDZNX1F2VlFpMHA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "천식 앓는 중년, '치매 위험' 높을까...조절 안 될수록 ‘인지저하’ 많아",
+     "source": "디멘시아뉴스",
+     "published_at": "2026-12-31T18:42:37+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WeFlObk1NMl9pRHJ5ZXVKSXRVRmw5NlFuWVM0cDg2WHdUSjhrNEZja2o1UllNVFNMcFRFeFE5NmFQdjlfeGdwWHI0ZnlIQ21vLUo2YjJoME9pM2gtdjk0enhIMEhpeXRtYXBWa0pPbmlyUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "만성질환 91.5%인데 검진율 60%…부산 장애인 “아파도 병원 가기 힘들다”",
+     "source": "서울경제",
+     "published_at": "2026-12-31T14:00:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VRF9OTW9NdmVFWkJkY2kwUWpOaUVDNEg0bDQzaEtlWWxKcjNtVHpvYUVETk9yNlU4MUxKNGpMS1ZLSVZiMExORFdTRlE3aXdQZlHSAVNBVV95cUxObTh2NWNlckZ3bVZoRS1TOFZ6RnQyUEwtQ1JTclU1b0hQYXBvVjFWM0RVR1JmWDJBNHBQbmlKZEREdU4zMDVNdEM4X3lmZ3RQeWgxVQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-01T13:20:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "김영훈",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 77,
+   "news_count": 48,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"[신년사] 김영훈 \"노동자의 생명과 권리를 지키고, 누구나 존엄하게 일하는 사…\" — BBS불교방송 등 48건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "노동장관",
+     "from": "news"
+    },
+    {
+     "label": "장관",
+     "from": "news"
+    },
+    {
+     "label": "정년",
+     "from": "news"
+    },
+    {
+     "label": "미룰",
+     "from": "news"
+    },
+    {
+     "label": "김영훈 iq",
+     "from": "suggest"
+    },
+    {
+     "label": "김영훈 아이큐",
+     "from": "suggest"
+    },
+    {
+     "label": "김영훈 장관",
+     "from": "suggest"
+    },
+    {
+     "label": "김영훈 교수",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "[신년사] 김영훈 \"노동자의 생명과 권리를 지키고, 누구나 존엄하게 일하는 사회 만들 것\"",
+     "source": "BBS불교방송",
+     "published_at": "2027-01-01T11:12:47+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9leVNGU0NUSl9OcUlqZ1g4WHdpcjduVXM5aTBSc29NbU5lVXctVVdycFhScFdhUDZwU1U5S3NhLWNiNVFaLWVVY2tHdjgza2RrVWhPdklzTFFiRERLb2RaeV92Mi1ZMzU3OHhJ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김영훈 “정년연장, 더 이상 미룰 수 없는 과제”",
+     "source": "한겨레",
+     "published_at": "2027-01-01T10:18:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lMTJhaGx0d2tYUXhiZWltNmFlc2lWaXBrUGg5SlR5d2VVcW11NWpCNnhUWTZGVWlMQTM4dUdtRFo2ZGZXdmQzYjhoNkstSlFIUUNNQUYwNjNxN2kyNUR1MXJxaEc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김영훈 노동장관 \"정년 연장 더 미룰 수 없는 과제, 상생 고용 방안 마련\"",
+     "source": "한국일보",
+     "published_at": "2027-01-01T09:48:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rQzdaX0lta203em1kVGx1RE81cnV2ZjI0UlVKM0dJR2pBcXVVTzV4MlNoWVNscFFOQ2VTNGFuTGlqdWtuVUs0R214bEpfWGp5TWRWc29pN2Jyc2xlc2ZlWXV0Zzlwd0szSzZNLXNVY1M2RjDSAXNBVV95cUxNa0M3Wl9JbWttN3ptZFRsdURPNXJ1dmYyNFJVSjNHSUdqQXF1VU81eDJTaFlTbHBRTkNlUzRhbkxpanVrblVLNEdteGxKX1hqeU1kVnNvaTdicnNsZXNmZVl1dGc5cHdLM0s2TS1zVWNTNkYw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "김영훈 노동부 장관 '산재 감축 기조 이어가겠다'",
+     "source": "세이프타임즈",
+     "published_at": "2027-01-01T09:04:25+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HbC1zWFMxN1BEVDlBbl9RZ29uRmJVZWZMRzA2TFhNMkZMRnNYQ01WZUNiTWxSRkdYR3JTZUExdVlPWnFVVHdqTTlCRjhhRExrWllodXFaaF9pZDB2Y1QzWXNCaU1mSWxZcndpRXFJc9IBc0FVX3lxTE1melREUlE4UzhqT3R0dlhIakt6S3dOcGIyMm5ZMHhqdnRWeElWSnJfUWtVSXhKeUpRU2NUQW1EQWlwYXFDOVl5VnlidlhaZFd3MkdhR3BENHZkbXJEZ08yMkZ5QVlfX2YzTTh4ekdaZXBORm8?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "(신년사)김영훈 노동장관 “AI 전환기에도 일의 중심은 사람”",
+     "source": "전기신문",
+     "published_at": "2027-01-01T08:36:41+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMZElTeUZnd3FoU3U4SzB5b3hISUVZTHBFTVNEWkVsbk9HWkhrVDlIVEYyZWc3bDFoVDI1MW9Da1ZDSFFkczBTQ2NqazJyTUtaaEVKQWdJQ24wNUtfUnM0RmdXWHlLU0dLSHgzNtIBcEFVX3lxTE0tVkZsMWFnZGVranZTV3dvb2J2OHJlc2l6UzNESFlYa2p5MnBYY0hTZXBrZ3Nxa1JqVnNlOGF3R09pYWlLTzNPTkttV1dLVkZHbFhodkVIcllrSzRFMWZybDdtdC1rVDc3eXYwS2ZhRGs?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-01T13:10:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "최근 코스피 지수 급락 원인과 2027년 증시 전망에 대해 자세히 알려줘",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 53,
+   "news_count": 1,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"금값, 2026년에도 오를까? 2027 ~ 2030년 금 시세 전망 총정리\" — Mitrade 보도로 순위에 올랐어요.",
+   "related_naver": [],
+   "related_topics": [],
+   "articles": [
+    {
+     "title": "금값, 2026년에도 오를까? 2027 ~ 2030년 금 시세 전망 총정리",
+     "source": "Mitrade",
+     "published_at": "2026-12-29T17:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVHc4S0RjaUJUZkd3X3EzdnFiODFjanN1emVNUnhaUDRmTVdjNlVBM1UxQWFxOU9rTlN3SEhOR1ZRaEtRYlJYQ21Tc1REbEJMOTNEcWlJOG5zenRDdDg5MEx6Ynl2a1pmaElRNG14MGJGRjMwR19Pbk5VMGxiTHlvdHcwN1ZvMVhLakNj?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-01T13:10:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "해변",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 63,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"[현장컷] 강릉 경포해변 정미년 해맞이객 가득 “새해 소망은...”\" — 강원도민일보 등 12건이 함께 보도됐어요.",
+   "related_naver": [
+    "해운대 해변열차",
+    "부산 해변열차",
+    "안목해변",
+    "경포해변",
+    "강문해변",
+    "해변열차",
+    "안목해변 카페",
+    "모모치해변"
+   ],
+   "related_topics": [
+    {
+     "label": "새해",
+     "from": "news"
+    },
+    {
+     "label": "정미년",
+     "from": "news"
+    },
+    {
+     "label": "일출",
+     "from": "news"
+    },
+    {
+     "label": "경포해변",
+     "from": "news"
+    },
+    {
+     "label": "해변의 카프카",
+     "from": "suggest"
+    },
+    {
+     "label": "해변 영어로",
+     "from": "suggest"
+    },
+    {
+     "label": "해변열차",
+     "from": "suggest"
+    },
+    {
+     "label": "해변의 여인",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "[현장컷] 강릉 경포해변 정미년 해맞이객 가득 “새해 소망은...”",
+     "source": "강원도민일보",
+     "published_at": "2027-01-01T06:25:00+09:00",
+     "url": "https://www.kado.net/news/articleView.html?idxno=2095021",
+     "provider": "bing_news"
+    },
+    {
+     "title": "삼척해변 새해 첫 일출",
+     "source": "연합뉴스",
+     "published_at": "2027-01-01T06:25:00+09:00",
+     "url": "https://www.yna.co.kr/view/PYH20270101060400062",
+     "provider": "bing_news"
+    },
+    {
+     "title": "[2027 해돋이] 정미년 새해 맞이하는 고성군 거진11리 해변",
+     "source": "천지일보",
+     "published_at": "2027-01-01T06:25:00+09:00",
+     "url": "https://www.newscj.com/news/articleView.html?idxno=3462752",
+     "provider": "bing_news"
+    },
+    {
+     "title": "[2027 해돋이] 정미년 새해 맞는 양양 낙산해변",
+     "source": "천지일보",
+     "published_at": "2027-01-01T06:25:00+09:00",
+     "url": "https://www.newscj.com/news/articleView.html?idxno=3462748",
+     "provider": "bing_news"
+    },
+    {
+     "title": "속초해변 정미년 해맞이 행사 2만5000여명 운집 “새해 안녕과 평화 기원”",
+     "source": "강원도민일보",
+     "published_at": "2027-01-01T01:00:00+09:00",
+     "url": "https://www.kado.net/news/articleView.html?idxno=2095020",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2027-01-01T13:10:00+09:00"
+  },
+  {
+   "rank": 5,
+   "keyword": "대한민국 해병대",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 60,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"해병1사단 작전통제 육군에서 해병대로 전환... 준4군체제 첫발\" — 한국일보 등 12건이 함께 보도됐어요.",
+   "related_naver": [
+    "대한민국 해병대 마크",
+    "대한민국 해병대 한자",
+    "대한민국 해병대 2사단",
+    "대한민국 해병대 군복",
+    "대한민국 해병대 패치",
+    "대한민국 해병대 나무위키",
+    "대한민국 해병대 병력",
+    "대한민국 해병대 로고"
+   ],
+   "related_topics": [
+    {
+     "label": "작전통제권",
+     "from": "news"
+    },
+    {
+     "label": "해병1사단",
+     "from": "news"
+    },
+    {
+     "label": "준4군체제",
+     "from": "news"
+    },
+    {
+     "label": "53년만에",
+     "from": "news"
+    },
+    {
+     "label": "대한민국 해병대 기수",
+     "from": "suggest"
+    },
+    {
+     "label": "대한민국 해병대 병력 수",
+     "from": "suggest"
+    },
+    {
+     "label": "대한민국 해병대 홈페이지",
+     "from": "suggest"
+    },
+    {
+     "label": "대한민국 해병대 1사단",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "해병1사단 작전통제 육군에서 해병대로 전환... 준4군체제 첫발",
+     "source": "한국일보",
+     "published_at": "2026-12-31T15:50:00+09:00",
+     "url": "https://www.hankookilbo.com/news/article/A2026123112370001077",
+     "provider": "bing_news"
+    },
+    {
+     "title": "2027년 감정평가사 시험, 1차 4월 3일·2차 7월 3일…최소합격인원 180명",
+     "source": "피앤피뉴스",
+     "published_at": "2026-12-31T14:28:00+09:00",
+     "url": "https://www.gosiweek.com/article/1065587073865844",
+     "provider": "bing_news"
+    },
+    {
+     "title": "해병1사단 작전통제권, 53년만에 육군서 해병대로 전환…\"준4군체제 첫걸음\"",
+     "source": "뉴시스",
+     "published_at": "2026-12-31T13:55:00+09:00",
+     "url": "https://www.newsis.com/view/NISX20261231_0003931165",
+     "provider": "bing_news"
+    },
+    {
+     "title": "서울대 공과대학 이태준, 100명 중 1인으로 ‘2026 대한민국 인재상’ 수상",
+     "source": "스페셜타임스",
+     "published_at": "2026-12-31T13:40:00+09:00",
+     "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=504244",
+     "provider": "bing_news"
+    },
+    {
+     "title": "해병대 장성 인사…신병들과 함께 비 맞은 김수용 장군, 포항 해병대 1사단장에",
+     "source": "경북매일",
+     "published_at": "2026-12-31T12:39:00+09:00",
+     "url": "https://www.kbmaeil.com/article/20261231500138",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2027-01-01T13:10:00+09:00"
+  },
+  {
+   "rank": 6,
+   "keyword": "고창군",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 67,
+   "news_count": 100,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"[기자수첩] 띠지와 'ㅋㅋㅁ', 고창군 공문서의 민낯\" — 로컬투데이 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "고창군청",
+    "고창군 날씨",
+    "고창군 기본소득",
+    "고창군 인구",
+    "고창군수",
+    "고창군 인사",
+    "고창군지도",
+    "고창군 인구수"
+   ],
+   "related_topics": [
+    {
+     "label": "개최",
+     "from": "news"
+    },
+    {
+     "label": "서해안철도",
+     "from": "news"
+    },
+    {
+     "label": "2026년",
+     "from": "news"
+    },
+    {
+     "label": "인구",
+     "from": "news"
+    },
+    {
+     "label": "고창군 날씨",
+     "from": "suggest"
+    },
+    {
+     "label": "고창군청",
+     "from": "suggest"
+    },
+    {
+     "label": "고창군청 홈페이지",
+     "from": "suggest"
+    },
+    {
+     "label": "고창군수",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "[기자수첩] 띠지와 'ㅋㅋㅁ', 고창군 공문서의 민낯",
+     "source": "로컬투데이",
+     "published_at": "2027-01-01T12:34:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoU1ZiZ0cwbUQwTGJPMkx1dlFBOTBIR0M0NkdkUXJNdmdOcVRZNUJDV0NycU1yMUswZWZockhIUHZnZWxtUXNwcGJxaTFDM21vZktOSmxNMm8xWm1QMDIzakNMR0d0aDQ0RHEzOHJpamQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "심덕섭 고창군수 “예산 1조 시대…고창 대도약 원년 연다”",
+     "source": "뉴스프리존",
+     "published_at": "2027-01-01T10:16:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DazYwejE0UHdCMUhuMXd3UWQ2dnI3WWc4Nm52LXEzSGQxN0NLV1Vhc0UtajlheDktS2I0UFdzdmt4NDhsaGtCbzVRNm9sdmdjeWtoS3p1TmthTmF4dnY5QldLNlU1MERyNkp5d2k4b0tEd3PSAXdBVV95cUxNYWVXTWowZGpqOTdwcDdYVnlaNlBsU1FISENZWUdWV3BST1BUMFhtWWMtazVkcThzNS15cWI2WS1hdkFPaGZXYy1mbUUzdndvU2dka2xWYVJ2VTRKeGVHdmdZT3RHSkl6LVl1Uk9NVTZ5eDlQUW1mbw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[신년사]심덕섭 고창군수 \"함께여는 미래, 도약하는 고창을 열어가겠습니다\"",
+     "source": "전북투데이",
+     "published_at": "2027-01-01T10:09:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ORWRMXzRuLTBHRXgxdWh3alBaYkVSUGpYbkNWZlEycGkwUjVrcG1GZ2ZSWjVKQ25mQTJVczJkRGpQeUlZVG5jU25sTTQ4SnZuNGJ2MmZzRUVhRmE4eEZWeUZqVVpGZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[신년사]박성만 고창군의회 의장 \"한빛원전처럼 군민의 안전이 걸린 문제에 물러섬이 없을 것\"",
+     "source": "전북투데이",
+     "published_at": "2027-01-01T10:03:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoMzhzTi1IVWJDb2tSMmZxY3Vydk5ycEtkMURLRG92aWVudDNQR0JKcEZ4ZzlhMmxsUmxkem1sdFcwamVoQ3A1Y1pFN3lwLTZsRnI2UHN3dGxCMG40OHNiNzhuQ1pTUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "고창군, 청년·농촌유학 가족 공공임대주택 조성",
+     "source": "뉴시스",
+     "published_at": "2027-01-01T09:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14NTNOUDZZUk1wMnA2MDRZSEpBb0d2WHpNdjE0MzVGckZ3YVA3ZUhWSUl6REFpT3A5ekwxTktKNWNMLVBIMFFESWNGVVZGTTZrcUNlTEswQkZJVndhQ1BiNNIBeEFVX3lxTE5PdWEzaTVjYWlFVVpIdzBFd2RjeldGMHNVOWJJNVVNQ0hmbE9tSWpJcTNDaVZWcUM1Ym4yU3UtdlpGc1VUaXlsVHVnZG9GbzhLd04ybndSamVvVmJKb1gtU2pyLUhENXFJUWxGLXN0Nzc2WGF6SlIxbg?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-01T13:10:00+09:00"
+  },
+  {
+   "rank": 7,
    "keyword": "kia 타이거즈",
    "prev_rank": 1,
-   "rank_change": "-",
+   "rank_change": "▼6",
    "traffic": "5000+",
-   "heat_score": 94,
-   "news_count": 40,
-   "news_new_1h": 3,
+   "heat_score": 76,
+   "news_count": 41,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"KIA 타이거즈, 프로야구상 3개월 연속 1위…삼성라이온즈와 162표 차 [연…\" — CBC뉴스 등 40건이 함께 보도됐어요.",
+   "summary": "\"KIA 타이거즈, 2027시즌 우승 도전…선발 경쟁 본격화\" — 재경일보 등 41건이 함께 보도됐어요.",
    "related_naver": [
     "KIA 타이거즈",
     "KIA 타이거즈 선수단",
@@ -59,6 +544,10 @@
    ],
    "related_topics": [
     {
+     "label": "우승",
+     "from": "news"
+    },
+    {
      "label": "유격수",
      "from": "news"
     },
@@ -67,11 +556,7 @@
      "from": "news"
     },
     {
-     "label": "FA",
-     "from": "news"
-    },
-    {
-     "label": "은퇴",
+     "label": "도전",
      "from": "news"
     },
     {
@@ -92,6 +577,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "KIA 타이거즈, 2027시즌 우승 도전…선발 경쟁 본격화",
+     "source": "재경일보",
+     "published_at": "2027-01-01T14:03:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA4V0tZVGdMLXd3NzdWUVdtRWNjcW9pNzNDTmt1dFJqZ1NoZFVXX2VSTTVvZExjYmdrek80emhxWmlXaDJ2dUJlUGhoMA?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "KIA 타이거즈, 프로야구상 3개월 연속 1위…삼성라이온즈와 162표 차 [연말 결선]",
      "source": "CBC뉴스",
@@ -119,28 +611,21 @@
      "published_at": "2027-01-01T13:02:23+09:00",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sT1RkdUtNSVBid0lQME1tT0Fnc2ZjOWZBWkV0MGhNU1hPSmlYN3ljM2o1RFN3N2NPNnMtNGE4YktZb0J5cGhVdFZ6TUdZdktNdTJEaGNlSm5mUFXSAWBBVV95cUxQYW5ic0ZCVkRFSTgzMWJLVUJlem1OSFQ4WlhscjJnRjVLTWNfVkJKbWVFNlh3dmh0eWxaaWRPaEJSTGJ0NFVvSE5WR25tRW1HZ1EwUlBpMWNuNklkZ0d0a0M?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "'전격 은퇴' KIA 우승 멤버의 진심 \"할 거 다 한 것 같아\"…타 구단 제의에도 왜 17년 현역 생활 끝냈나 [인터뷰]",
-     "source": "www.xportsnews.com",
-     "published_at": "2027-01-01T12:40:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rWTNjSDVmaDd1ZzFEUlpVa1BQV3ljdW1VZVdwRm10eEJrOUZEUVZJYzJkMk90anA3Wm1tWVRkd29jMHRJdGZkSHU4eGE5eVdlTVBYSg?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-01T12:50:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 8,
    "keyword": "박정환",
    "prev_rank": 2,
-   "rank_change": "-",
+   "rank_change": "▼6",
    "traffic": "100+",
-   "heat_score": 61,
-   "news_count": 6,
-   "news_new_1h": 0,
+   "heat_score": 44,
+   "news_count": 7,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"‘박정환이 끝냈다’ 사이버오로, 선두로 새해맞이\" — 사이버오로 등 6건이 함께 보도됐어요.",
+   "summary": "\"박정환 9단 '세계 기선전 2연패 욕심'…리친청과 첫판\" — 재경일보 등 7건이 함께 보도됐어요.",
    "related_naver": [
     "박정환 바둑",
     "박정환내과",
@@ -149,6 +634,14 @@
    "related_topics": [
     {
      "label": "신진서",
+     "from": "news"
+    },
+    {
+     "label": "2연패",
+     "from": "news"
+    },
+    {
+     "label": "세계",
      "from": "news"
     },
     {
@@ -170,13 +663,16 @@
     {
      "label": "박정환 결혼",
      "from": "suggest"
-    },
-    {
-     "label": "박정환 농구",
-     "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "박정환 9단 '세계 기선전 2연패 욕심'…리친청과 첫판",
+     "source": "재경일보",
+     "published_at": "2027-01-01T14:21:49+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SYVhQV3ppNEVkNTFOVXRzSWZHeW5RZU1KSzZkcDBvU2QxZFlQUDBWakpQa2xWYlF1OUFzR2taSFdIbmVJVk9Jd2VwNA?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "‘박정환이 끝냈다’ 사이버오로, 선두로 새해맞이",
      "source": "사이버오로",
@@ -204,24 +700,17 @@
      "published_at": "2026-12-29T06:15:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EQlpFVFppTF92SmFCWUNkazNzejRfSVlfQllLVndqUDFUZGtOTUpqNzQ1eTBjNWhta2JzMHVqc1c3R3Bvb2NFYm9CcENQQl80SVB3bnJnMUZFVm9pYnc?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "[제49기 SG배 한국일보 명인전] 싹쓸이 쾌거",
-     "source": "한국일보",
-     "published_at": "2026-12-29T04:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TYy1vWUFrSWd1Zk5aUmktZW0tajhtYkJ0SWZvTG9aeGJjWkNCVjYySHgyZVpxMk96UHRVaDVad05JLUlpVmtwZUY4NkcxRGdMQTJ1Q2xJY3dwaXlBaTdhOFJZVmpBWW0zWGxmelVn0gFzQVVfeXFMTjlsSEVLZlhka3FhV0tmZk83eEZwdHNvTy1QVHZKVW9iM0tHeUJJaWJRVXFzRmpGUzBwemQ5N3d4WlpHSUZvYnVSQVdmc3oySkcxeldKc1FmOG9rTGRNb2YtNi10ZVFhRWtpbUIzS2tLa2hObw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-01T12:40:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 9,
    "keyword": "상장지수 펀드",
    "prev_rank": 3,
-   "rank_change": "-",
+   "rank_change": "▼6",
    "traffic": "100+",
-   "heat_score": 74,
+   "heat_score": 56,
    "news_count": 76,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -298,16 +787,16 @@
    "pub_at": "2027-01-01T12:40:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 10,
    "keyword": "로보택시",
    "prev_rank": 4,
-   "rank_change": "-",
+   "rank_change": "▼6",
    "traffic": "500+",
-   "heat_score": 76,
-   "news_count": 54,
-   "news_new_1h": 2,
+   "heat_score": 58,
+   "news_count": 53,
+   "news_new_1h": 4,
    "news_provider": "Google News",
-   "summary": "\"CES 2027 라스베이거스, 운전석 없는 택시가 요금을 받기 시작했다 - K…\" — K-EnterTech Hub 등 54건이 함께 보도됐어요.",
+   "summary": "\"포니.ai, 중국 로보택시 가입자 200만 명 돌파…9개월 만에 두 배\" — AI 매터스 등 53건이 함께 보도됐어요.",
    "related_naver": [
     "테슬라 로보택시",
     "로보택시 트래커",
@@ -324,11 +813,11 @@
      "from": "news"
     },
     {
-     "label": "CES",
+     "label": "중국",
      "from": "news"
     },
     {
-     "label": "중국",
+     "label": "CES",
      "from": "news"
     },
     {
@@ -354,6 +843,20 @@
    ],
    "articles": [
     {
+     "title": "포니.ai, 중국 로보택시 가입자 200만 명 돌파…9개월 만에 두 배",
+     "source": "AI 매터스",
+     "published_at": "2027-01-01T14:14:57+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mZUVSb0lXTEhpVko5S0xBZmduZ29xSUgxY0kzLWdKb2xGMWVGUTQ4ekdhZDlsUnRQN0RtNkcxZlA3a3pLbm94N0VzQ2VyS0RvT3JXTg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "트럼프, 중국차 15년 금지법 서명…로보택시는 조건부 예외",
+     "source": "AI 매터스",
+     "published_at": "2027-01-01T14:14:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0QkdhU0xsSmM4ay1sR2RBTzBLbjc3TVFDX1QzQTFrNEIycTVoRUNyc1pYUTJ1YkpvRWhzVkVtUGF1OWlIb1JQMG9zS1V6cFFnSVJfeg?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "CES 2027 라스베이거스, 운전석 없는 택시가 요금을 받기 시작했다 - K-EnterTech Hub",
      "source": "K-EnterTech Hub",
      "published_at": "2027-01-01T13:52:46+09:00",
@@ -373,563 +876,9 @@
      "published_at": "2027-01-01T11:51:34+09:00",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0waGg3OUpWMFloeGFxRDROWlNhallCODJla0hLaVdlZ0R4UVBFMG16N3BjM18yMVJpN1d1UGJleFREZm85RDFySnVHYzE1cUNiclVzTmVFdkdZOVJKOGEtN1pva1dvdGtk?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "택시 시장 뒤흔들었던 우버...로보택시 공세에 주가 29% 급락",
-     "source": "한국경제",
-     "published_at": "2027-01-01T11:19:32+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWMmVmVGpFQ291UXNlR1V3a0d3YklqMGpLTXJITzE3aDNUTUVKZ1UxRFlQdnhReVMtaVhUVVpxTTNxX20tQ29VNGtqX0dkWXFPZ2pGejE0WUYwUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[미리보는 CES 2027] 기아 '로봇'·벤츠 '로보택시'·BMW '전기 M3'…미래차 패권 경쟁",
-     "source": "더구루",
-     "published_at": "2027-01-01T07:45:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9zZ3c2R2pRTzZ6UGR6Vm45X1oyYURhT012UWpPUm4xZGtTcGlUNzdpMGtHTFdDYmlXbWl0VXNCc2s2NEdxTUNhZVgzNE1wYXp5b3ZNOHA0SHFXNFNNREtWeHZrTQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-01T12:30:00+09:00"
-  },
-  {
-   "rank": 5,
-   "keyword": "약사",
-   "prev_rank": 5,
-   "rank_change": "-",
-   "traffic": "200+",
-   "heat_score": 71,
-   "news_count": 78,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"약혼남 살해 30대 약사, 범행 전 '경동맥 위치' 검색… 계획범죄 정황\" — 머니투데이 등 78건이 함께 보도됐어요.",
-   "related_naver": [
-    "제천 약사 살인",
-    "약사의 혼잣말",
-    "제천 약사 신상",
-    "약사몰",
-    "약사 연봉",
-    "약사 되는법",
-    "약사공론",
-    "제천 약사"
-   ],
-   "related_topics": [
-    {
-     "label": "약혼남",
-     "from": "news"
-    },
-    {
-     "label": "30대",
-     "from": "news"
-    },
-    {
-     "label": "살해",
-     "from": "news"
-    },
-    {
-     "label": "신년사",
-     "from": "news"
-    },
-    {
-     "label": "약사의 혼잣말",
-     "from": "suggest"
-    },
-    {
-     "label": "약사 부부 디시",
-     "from": "suggest"
-    },
-    {
-     "label": "약사 남편 시신",
-     "from": "suggest"
-    },
-    {
-     "label": "약사공론",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "약혼남 살해 30대 약사, 범행 전 '경동맥 위치' 검색… 계획범죄 정황",
-     "source": "머니투데이",
-     "published_at": "2027-01-01T13:55:07+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85SkVMeTBEbUdZazVuUWwxSlc3TURrV2hRWFdmOE1tekhvbTFfNzlLcHIzRG9FaHk4b0F3aWs4VklOM0IyNlpPcUZ2Z1JxM0hnUEpQU1RTSTRoZGh5NnJ0cnhtZE54R1E4b0FR0gFwQVVfeXFMTUFLMDVuN2N1YTRvcm5KV3ZsSmpBVGNJQ1JwTG9tWFFxaGdZc2JucmlHRFJ0NEFVaEFYSWthX241V0x4WWRERkVGeExiMmJKUmFLX2w2OC1aMEU3WTZMWVk5V0JvWm1kLTVOazJGQTlSRA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "월가가 찍은 삼천당제약…3거래일 만에 주가 40% 급등",
-     "source": "데일리팜",
-     "published_at": "2027-01-01T13:20:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0taTBSVHl4WjRKRnNoNlBUV1lCN1VqYlg1Y2ZGVkNVc3Jtcko1LVl0VFF2NVRNRjhtRlFydm5OcVQwM2xkT2xraFViQUVaekRMblFiYlp3?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "성북구약사회 정기총회 (1/16)",
-     "source": "약사공론",
-     "published_at": "2027-01-01T11:43:55+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YcGR2Y3Y2MlA2cm1vNzh1RDZoU25YNlpEUUlxQTE4OUF1WXdCV2pBa3NQVlhQVGs5aFBkcWRWakgyMGtWZTZaakl1a3E3ejhPbENQMkFfb0dudEI2eHk5U0NmUjRhc2E0RVhUdQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'남친 살해' 제천 약사, 신상 공개 결정→범행 이틀 전 예비 시부모와 나눈 통화 최초 공개 ('궁금한 이야기 Y')",
-     "source": "OSEN",
-     "published_at": "2027-01-01T10:47:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUZU9xNDJiQmlsTUl4LVAxaEhZWUFzQWVpSHJkRnNxeXpRaHhfdXFnU05LS0c0cEp6dEUtSk5XdkhZT0Y0b21Vb3A4QWhONWdMRnVrbg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "\"100평 넘으면 안 돼\"…지자체 창고형 약국 지역화폐 차단",
-     "source": "데일리팜",
-     "published_at": "2027-01-01T10:35:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzcGRPaXNudW1wSE5IM2FERS1HbU1QZV80UXA5RVZaaHNYQjVWQzg0YkxjTW9aRE9NX2J4V1pGdVBseFRkaWNxTEtuemFkYzVlQUJGOS1R?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-01T12:30:00+09:00"
-  },
-  {
-   "rank": 6,
-   "keyword": "드레이먼드 그린",
-   "prev_rank": 6,
-   "rank_change": "-",
-   "traffic": "200+",
-   "heat_score": 67,
-   "news_count": 68,
-   "news_new_1h": 3,
-   "news_provider": "Google News",
-   "summary": "\"골든스테이트, 그린 내주고 데이비스 영입\" — 재경일보 등 68건이 함께 보도됐어요.",
-   "related_naver": [
-    "드레이먼드 그린 가격"
-   ],
-   "related_topics": [
-    {
-     "label": "데이비스",
-     "from": "news"
-    },
-    {
-     "label": "골든스테이트",
-     "from": "news"
-    },
-    {
-     "label": "트레이드",
-     "from": "news"
-    },
-    {
-     "label": "영입",
-     "from": "news"
-    },
-    {
-     "label": "드레이먼드 그린 통계",
-     "from": "suggest"
-    },
-    {
-     "label": "드레이먼드 그린 연봉",
-     "from": "suggest"
-    },
-    {
-     "label": "드레이먼드 그린 부상",
-     "from": "suggest"
-    },
-    {
-     "label": "드레이먼드 그린 농구화",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "골든스테이트, 그린 내주고 데이비스 영입",
-     "source": "재경일보",
-     "published_at": "2027-01-01T13:49:43+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9YRE1NQnl0Tm1ZWGR2SXZteFJpQWp6OVdXYXNzdU1MRDZsbUNqN1BnNXhTQUNIRzVKQllVc05hZkZrYmNpdk54cHhFRQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "드레이먼드 그린 워싱턴행…골든스테이트와 15년 동행 마침표",
-     "source": "재경일보",
-     "published_at": "2027-01-01T13:47:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB6YjZuMzAyMHBMUVVRV1ZQOXVjNXV4NHN6X1lQay15Tk5iMW5WME9kRmZKLUlXYnlaSjhTejJuZncxNWpjZ3V5Y2VDWQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "골든스테이트, 앤서니 데이비스 영입…새해 첫 경기 복귀 유력",
-     "source": "재경일보",
-     "published_at": "2027-01-01T13:25:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE53SkFjdF9ERE94SFhJckFEUHRsSW1mNGdRVDJQMktiQzlzek5JNk9aT1lzT1RVNXp2UkxvSkhXaTV3RTBDNm9YeXpQRQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "우승 반지 4개를 함께한 그린까지 내줬다! 골든스테이트 초대형 승부수…커리의 새 파트너는 AD",
-     "source": "점프볼",
-     "published_at": "2027-01-01T11:43:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCT2wyWTc2RTUySkxMb0M2U250d1UzS3dZMGIwbE1fS0RXcTUza0NBYkF6bWE2enlCWWRfbnp2d0JObUdIMm9XXzZvai0tanpCQnJPYVpJbnRDQm1XZ0ZoZmF6S28zVjUwaDFtNzJRaXZGV0RlQzln?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[오피셜] '커탐그' 역대급 트리오 중 커리만 남았다... '14년 동행' 그린 충격 트레이드→이틀 만에 영구결번 발표",
-     "source": "루키",
-     "published_at": "2027-01-01T11:36:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqeTRpQzVoSldudlhvMDZOaWt4MmwySGZMbk9kVk1KVG12TUMtR3ZILWNlZGpsU2dtOWpxQlpCRFZEUUJVbVU4cG5mYWVyN0xaTHBhWHJ4NllqNkVqVlhoczkteDloS2c5RUE?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-01T12:30:00+09:00"
-  },
-  {
-   "rank": 7,
-   "keyword": "ким чен ын",
-   "prev_rank": 7,
-   "rank_change": "-",
-   "traffic": "100+",
-   "heat_score": 50,
-   "news_count": 12,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"Ким Чен Ын призвал Кубу ответить на удары С…\" — operativmm 등 12건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "ким чен ын дочь",
-     "from": "suggest"
-    },
-    {
-     "label": "ким чен ын должность",
-     "from": "suggest"
-    },
-    {
-     "label": "ким чен ын жена",
-     "from": "suggest"
-    },
-    {
-     "label": "ким чен ын когда стал президентом",
-     "from": "suggest"
-    },
-    {
-     "label": "ким чен ын молодой",
-     "from": "suggest"
-    },
-    {
-     "label": "ким чен ын фото",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "Ким Чен Ын призвал Кубу ответить на удары США",
-     "source": "operativmm",
-     "published_at": "2027-01-01T06:10:00+09:00",
-     "url": "https://operativmm.az/ru/post/kim-chen-yn-prizval-kubu-otvetit-na-udary-ssha/95229",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Ким Чен Ын сообщил об успешных испытаниях ЗРК для перехвата баллистических ракет",
-     "source": "Профиль",
-     "published_at": "2027-01-01T06:10:00+09:00",
-     "url": "https://profile.ru/news/abroad/kim-chen-yn-soobshhil-ob-uspeshnyh-ispytaniyah-zrk-dlya-perehvata-ballisticheskih-raket-a999-1941503/",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Ким Чен Ын пожелал Кубе защитить суверенитет от внешней агрессии",
-     "source": "Life.ru",
-     "published_at": "2027-01-01T06:10:00+09:00",
-     "url": "https://life.ru/p/kim-chen-yn-pozhelal-kube-zaschitit-suverenitet-ot-vneshney-agressii",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Ким Чен Ын: КНДР добилась поразительных результатов в 2026 году",
-     "source": "Новости Mail.ru",
-     "published_at": "2027-01-01T06:10:00+09:00",
-     "url": "https://news.mail.ru/politics/73682062/",
-     "provider": "bing_news"
-    },
-    {
-     "title": "Ким Чен Ын объявил о перехвате баллистических ракет северокорейским ЗРК",
-     "source": "newsroom24",
-     "published_at": "2027-01-01T05:48:00+09:00",
-     "url": "https://newsroom24.ru/moskva/news/politics/2026/news_403886/",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2027-01-01T12:30:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "자영업",
-   "prev_rank": 8,
-   "rank_change": "-",
-   "traffic": "2000+",
-   "heat_score": 70,
-   "news_count": 50,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"이소영 중기부 장관…자영업 근본 대책 마련 추진\" — 재경일보 등 50건이 함께 보도됐어요.",
-   "related_naver": [
-    "자영업자",
-    "자영업 폐업률",
-    "자영업 뜻",
-    "자영업자 지원금",
-    "자영업자 자살",
-    "자영업 경기",
-    "자영업자 폐업",
-    "자영업자 실업급여"
-   ],
-   "related_topics": [
-    {
-     "label": "이소영",
-     "from": "news"
-    },
-    {
-     "label": "장관",
-     "from": "news"
-    },
-    {
-     "label": "위기",
-     "from": "news"
-    },
-    {
-     "label": "100일",
-     "from": "news"
-    },
-    {
-     "label": "자영업자",
-     "from": "suggest"
-    },
-    {
-     "label": "자영업 디시",
-     "from": "suggest"
-    },
-    {
-     "label": "자영업자 육아 수당",
-     "from": "suggest"
-    },
-    {
-     "label": "자영업자 고용보험",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "이소영 중기부 장관…자영업 근본 대책 마련 추진",
-     "source": "재경일보",
-     "published_at": "2027-01-01T13:40:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QeUFDaElXSTJmVEZNNXVqYlZoMUhGYWt4SHVQVkdFWHhKejkxaWN4M2Nnbnk0UXAxV3BVY1E4WWZDa2x2WVc1TV9ZMA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "먹자골목도 무너졌다…식당 떠난 자리 채우는 '무인·뽑기방' [벼랑 끝 자영업①]",
-     "source": "한국경제",
-     "published_at": "2027-01-01T13:00:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kaUtPSEdkbENjWV9vRXZ1QnpfUzdKQTRpNUVGcDBsOGtpWXJvRnYteHlzT1FIaU03akdUSDUycmZjMVV2TGNtY2tQMmlXaG9WcUlBN1hKOFNqUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[한인경제 변화] 자영업에서 직장으로…달라지는 한인경제",
-     "source": "미주중앙일보",
-     "published_at": "2027-01-01T11:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vZ2hTM3pXaEFOSnh5N1dxR0VaNHljTUJvaXU2SFR6QnFPcWdYM3RpSXVPeG1PMkJFM2tKOWJGbnVDX1JDbTlJR19ncjh1ZHc3WGNCVUN4UWZtLWtzS0tuV0hB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "재취업 문턱에 60세 이상 자영업자 61% 급증",
-     "source": "동행일보",
-     "published_at": "2027-01-01T09:36:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vTmJQcU9KbEZBSHQ3WHNYOHZIMmVubjFld2ZSaUtOeGU5ek1SUEpYU0dGUFdGQU9vRC1PUVpvNkwxeXFqa2s4VWNycVJjeWxhcmtUM0RwM2Y4dnNJVGJHMW4wWElMN216?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[단독]일흔까진 벌어야 하는데…일자리 못 구해 ‘사장님’ 된 중장년[어쩔 수 없이, 자영업]",
-     "source": "경향신문",
-     "published_at": "2027-01-01T07:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43U1QxX0NPcXZQZ2hpc0FvRXFnMFRIYldRMUpwVVBtY3NQaXNieXltbDJ1WERxbXBSbldHVDI4OXhQX3Q0eDFiRVplWmN6TEpjVlBNaVVNaFZXd9IBX0FVX3lxTE5IN0FKVlNjamg1OHhIcHlkWnNMLUQ4NmNLX3JqUTQxQ21kbHEzRDhLUTNCRHVCYWtCc19FbHFVNm4wMFctS3pvMk93bFUzV0VZUm4zenR6M0dtcVpwTUgw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-01T12:20:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "무역",
-   "prev_rank": 9,
-   "rank_change": "-",
-   "traffic": "200+",
-   "heat_score": 61,
-   "news_count": 100,
-   "news_new_1h": 7,
-   "news_provider": "Google News",
-   "summary": "\"인공지능이 견인한 대한민국 수출 1조달러 시대…2027년 1조4000억달러 도전\" — 인공지능신문 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "무역 뜻",
-    "한국무역협회",
-    "무역 자격증",
-    "영원무역",
-    "무역학과",
-    "무역풍",
-    "진승무역",
-    "무역영어"
-   ],
-   "related_topics": [
-    {
-     "label": "수출",
-     "from": "news"
-    },
-    {
-     "label": "최대",
-     "from": "news"
-    },
-    {
-     "label": "관세",
-     "from": "news"
-    },
-    {
-     "label": "트럼프",
-     "from": "news"
-    },
-    {
-     "label": "무역협회",
-     "from": "suggest"
-    },
-    {
-     "label": "무역수지",
-     "from": "suggest"
-    },
-    {
-     "label": "무역영어",
-     "from": "suggest"
-    },
-    {
-     "label": "무역보험공사",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "인공지능이 견인한 대한민국 수출 1조달러 시대…2027년 1조4000억달러 도전",
-     "source": "인공지능신문",
-     "published_at": "2027-01-01T14:04:12+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xWVBXTlJKdGwwTWZXU2Yyb1N2bGZSZ3FDUkpkN3d1VnJmMVp4NThNR1lTR09oN3l2TC05SThaMHhvVk82ZjYwUGFNYW1hNEVNMDlsWHdXbE4xQW9ScFRBel9jbDFIZ1E?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "한국 수출 1조1931억弗 사상 최대...반도체가 끌어올린 ‘1조弗 경제’",
-     "source": "뉴시안",
-     "published_at": "2027-01-01T14:01:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hNlY1czVEdEZmX2ZVOXhsanRLY1hsajBPZTdzbU8zUUE0aVF1TnVyZ0J0QkFQT3EzNXdMNHozNGwyUFNNUFk3U1p1SG9udndXdndRQW5kaFVKUWg1bFlQQlVjTTJUX2hORmctUA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "기술무역 436억 달러…도입이 14% 늘었다",
-     "source": "와우테일",
-     "published_at": "2027-01-01T13:53:59+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5RR2ZfdE1KZHllM2hCZW1BNTNtdG1PUGNjelhKTVI5Wk1hdFUyNmJ4OENCSDRyZEc5VWV2V3J1emw0ZVA2MEZBUTM4RWtCbXM?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "7000억달러 돌파 1년 만에 1조달러 넘어선 韓 수출",
-     "source": "프라임경제",
-     "published_at": "2027-01-01T13:37:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zNl9VQ1F4ajBweHdXWGlpLXY1RDBVOU1tb21oTDZJdVYzNUlHS1pXbExZYlVUb3R2WTladmRsN25YUE1ILUl0aXNUY0VOSER6S1ZOSkxDZXN3US1raEpuMQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "수출 1조1천931억달러·무역흑자 4천48억달러 역대 최대…세계 4위 유력",
-     "source": "공감신문",
-     "published_at": "2027-01-01T13:32:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtaThwd1RaWmktY1JIT1dpTWthMEtVaDJrb1NkOXBaMC1lVmRJbUZSSTZTRmVsQ1VJTk9DMHI4dXA4c3FITlItUkpRZVQ4TjhjZXZQQ3BUWW9GUGphVFVESXp1RlZqRlJQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-01T12:10:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "노소영",
-   "prev_rank": 10,
-   "rank_change": "-",
-   "traffic": "2000+",
-   "heat_score": 54,
-   "news_count": 10,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"‘9440억’ 쥔 노소영 선택은...SK(주) 주주·미술관·자녀 증여 거론\" — 인사이트코리아 등 10건이 함께 보도됐어요.",
-   "related_naver": [
-    "노소영 기부",
-    "최태원 노소영",
-    "노소영 위자료",
-    "노소영 자녀",
-    "노소영 리즈",
-    "노소영 변호사",
-    "노소영 사회환원",
-    "노소영 노태우"
-   ],
-   "related_topics": [
-    {
-     "label": "비자금",
-     "from": "news"
-    },
-    {
-     "label": "최태원",
-     "from": "news"
-    },
-    {
-     "label": "9440억",
-     "from": "news"
-    },
-    {
-     "label": "노소영 재산",
-     "from": "suggest"
-    },
-    {
-     "label": "노소영 젊은시절",
-     "from": "suggest"
-    },
-    {
-     "label": "노소영 자녀",
-     "from": "suggest"
-    },
-    {
-     "label": "노소영 폰 케이스",
-     "from": "suggest"
-    },
-    {
-     "label": "노소영 위자료",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "‘9440억’ 쥔 노소영 선택은...SK(주) 주주·미술관·자녀 증여 거론",
-     "source": "인사이트코리아",
-     "published_at": "2026-12-31T13:17:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XbzBoMzA3cWY4bWRXUHExVUE5ZHFneGZPMXZTWDM4OWVZUkNBVXI3cnJOSGlRX3IzelpoTVV6MGpPRzFjTE5JNEYtdXpCdTE5TU1Hb1FSeTVlUTZfdDFaOGlGYnY4U2RYRlpqQjBuZEkxTlHSAXdBVV95cUxPbU5pVTAtOC1ZVE5fVzlkN3pIMlVfUklEVEYzLXRuNVc0blBkTG5abmF1X0c5X3BRVGhMdkptbDIwMmYzY3d1Q085bHZtdWJxaW9DY0JaOHp3Zk1uN3B1aHR0ZXl1eEVaM0oxZ3ZVVE9IUUJ3eE9VOA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[2026 경제 결산 ①] 최태원과 노소영, 9년의 전쟁…세기의 이혼이 남긴 것",
-     "source": "https://www.climatepol.com/",
-     "published_at": "2026-12-31T08:10:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94VEluQ2RzanoxX3lNcWxyMi16eDlOTWcyd3I5cVNPZlR2RmtJMHlub0dGTVBJTTZ5OVdrZm96UWRrQ24yUWM1YTlTalk1SC1Fc0d3cGRGa0hPRFRGYTR5M1BOclI5aWdfRmhacQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "노재헌·노소영 남매 겨누는 공소·중수청…'비자금 의혹' 진실 어디로",
-     "source": "더팩트",
-     "published_at": "2026-12-30T07:00:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iMy1fTzMxMWVpRDhuRkwwQ0UtdFFXMHBkVVpCbEJ1S3pyT1dXUG5rQS1iNWJpV0ZvXzJjeWF4NHlTTWdfSDQxZWRrbjAzbEdSMVRZcEln0gFQQVVfeXFMUE9OVzBHSUtIc3ZSMWhpWHNKdDRmUHBJa192N0hSN3I4OUZINE1kRzJXei1QbDh1X2pTeFVPR3B2YkZFb2JMWjV2NEh3VTlhZGY?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "최태원, 9440억원으로 끝난게 아니다…양도소득세 2000억 어쩌나",
-     "source": "ESG경제",
-     "published_at": "2026-12-29T11:22:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xMm1PNEo3WXRKckpvVmc1Q3duOG9vdGNyS2IzZkI4V1VkOWw4N0Z4UzZXY0xka29Gc2xCZWVCUFBkSXdmWVZTRU4zYXlTeDQyXzQtSXNubmhKSElIOHpfWXc2S2FjLUxfLWQzMg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "노소영 허리 통증 못 믿겠다?…설문 응답자 76% '강제 구인·직접 조사' 지지",
-     "source": "더팩트",
-     "published_at": "2026-12-29T07:00:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85QjF4T3BZUUVmV2lRVm5TUS1UMVpWeFZiN0dnVDFJMVQxNlUwZG80a3M5TmJkS0hjQ1ZQc3lRaXlPU240TnU3MUh3ZVNQcVJRNGpiRkxFTUVJd9IBVEFVX3lxTE4tLUpFelhBMEVKSTM4SFdlSnZvYnhzZVE1eFZONXp6ejR5Z1R5NW13OVZJVF9SOFJ6ZEIzZ0JGbFF6cFNydXhJanJhOGJrWnpOZkJobw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-01T12:10:00+09:00"
   }
  ],
  "daily": [
@@ -938,32 +887,32 @@
    "keyword": "새해 첫날",
    "heat_score": 100,
    "peak_heat": 97,
-   "appearances": 22,
+   "appearances": 21,
    "best_rank": 2,
-   "total_heat": 2024.0,
+   "total_heat": 1928.0,
    "news_count": 100,
    "traffic": "20000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-01T02:55:19+09:00",
+   "first_seen": "2027-01-01T03:10:42+09:00",
    "last_seen": "2027-01-01T07:55:18+09:00",
    "in_realtime": false
   },
   {
    "rank": 2,
    "keyword": "new year's day",
-   "heat_score": 84,
+   "heat_score": 85,
    "peak_heat": 79,
-   "appearances": 23,
+   "appearances": 22,
    "best_rank": 1,
-   "total_heat": 1708.0,
+   "total_heat": 1631.0,
    "news_count": 44,
    "traffic": "2000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-01T02:55:19+09:00",
+   "first_seen": "2027-01-01T03:10:42+09:00",
    "last_seen": "2027-01-01T08:10:19+09:00",
    "in_realtime": false
   },
@@ -972,15 +921,15 @@
    "keyword": "주가",
    "heat_score": 80,
    "peak_heat": 79,
-   "appearances": 21,
+   "appearances": 20,
    "best_rank": 3,
-   "total_heat": 1614.0,
+   "total_heat": 1535.0,
    "news_count": 100,
    "traffic": "2000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-01T02:55:19+09:00",
+   "first_seen": "2027-01-01T03:10:42+09:00",
    "last_seen": "2027-01-01T07:44:26+09:00",
    "in_realtime": false
   },
@@ -989,15 +938,15 @@
    "keyword": "이상미",
    "heat_score": 64,
    "peak_heat": 64,
-   "appearances": 21,
+   "appearances": 20,
    "best_rank": 5,
-   "total_heat": 1297.0,
+   "total_heat": 1233.0,
    "news_count": 38,
    "traffic": "1000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-01T02:55:19+09:00",
+   "first_seen": "2027-01-01T03:10:42+09:00",
    "last_seen": "2027-01-01T07:44:26+09:00",
    "in_realtime": false
   },
@@ -1006,15 +955,15 @@
    "keyword": "멜론",
    "heat_score": 64,
    "peak_heat": 64,
-   "appearances": 21,
+   "appearances": 20,
    "best_rank": 4,
-   "total_heat": 1290.0,
+   "total_heat": 1226.0,
    "news_count": 50,
    "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-01T02:55:19+09:00",
+   "first_seen": "2027-01-01T03:10:42+09:00",
    "last_seen": "2027-01-01T07:44:26+09:00",
    "in_realtime": false
   },
@@ -1023,39 +972,39 @@
    "keyword": "이찬원",
    "heat_score": 55,
    "peak_heat": 61,
-   "appearances": 19,
+   "appearances": 18,
    "best_rank": 6,
-   "total_heat": 1121.0,
+   "total_heat": 1060.0,
    "news_count": 65,
    "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-01T02:55:19+09:00",
+   "first_seen": "2027-01-01T03:10:42+09:00",
    "last_seen": "2027-01-01T07:44:26+09:00",
    "in_realtime": false
   },
   {
    "rank": 7,
    "keyword": "디스패치",
-   "heat_score": 55,
+   "heat_score": 54,
    "peak_heat": 63,
-   "appearances": 18,
+   "appearances": 17,
    "best_rank": 7,
-   "total_heat": 1111.0,
+   "total_heat": 1048.0,
    "news_count": 66,
    "traffic": "1000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-01T02:55:19+09:00",
+   "first_seen": "2027-01-01T03:10:42+09:00",
    "last_seen": "2027-01-01T07:10:19+09:00",
    "in_realtime": false
   },
   {
    "rank": 8,
    "keyword": "넥슨",
-   "heat_score": 42,
+   "heat_score": 45,
    "peak_heat": 67,
    "appearances": 14,
    "best_rank": 1,
@@ -1072,17 +1021,17 @@
   {
    "rank": 9,
    "keyword": "황정음",
-   "heat_score": 38,
+   "heat_score": 37,
    "peak_heat": 48,
-   "appearances": 16,
+   "appearances": 15,
    "best_rank": 10,
-   "total_heat": 768.0,
+   "total_heat": 720.0,
    "news_count": 21,
    "traffic": "2000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-01T02:55:19+09:00",
+   "first_seen": "2027-01-01T03:10:42+09:00",
    "last_seen": "2027-01-01T06:55:19+09:00",
    "in_realtime": false
   },
@@ -1091,15 +1040,15 @@
    "keyword": "이도현",
    "heat_score": 37,
    "peak_heat": 43,
-   "appearances": 18,
+   "appearances": 17,
    "best_rank": 9,
-   "total_heat": 754.0,
+   "total_heat": 712.0,
    "news_count": 25,
    "traffic": "100+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-01T02:55:19+09:00",
+   "first_seen": "2027-01-01T03:10:42+09:00",
    "last_seen": "2027-01-01T07:10:19+09:00",
    "in_realtime": false
   }
