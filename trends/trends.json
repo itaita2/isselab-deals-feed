@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-01",
- "updated_at": "2027-01-01T17:10:19+09:00",
- "updated_at_unix": 1798791019,
+ "updated_at": "2027-01-01T17:25:18+09:00",
+ "updated_at_unix": 1798791918,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 10,
+   "ok": 9,
    "total": 10
   },
   "google_suggest": {
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 584,
+   "total": 592,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,20 +33,293 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2027-01-01T17:10:19+09:00"
+  "fetched_at": "2027-01-01T17:25:18+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "엘니뇨",
-   "prev_rank": 1,
-   "rank_change": "-",
-   "traffic": "1000+",
-   "heat_score": 85,
-   "news_count": 49,
+   "keyword": "김밥",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 88,
+   "news_count": 46,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"[사회/기상] 베트남 2027년 상반기 가뭄·염분유입, 하반기 태풍·홍수 동시…\" — 굿모닝베트남미디어 등 49건이 함께 보도됐어요.",
+   "summary": "\"김밥 가걱상승률 1위\" — 뉴시스 등 46건이 함께 보도됐어요.",
+   "related_naver": [
+    "김밥천국",
+    "김밥 만들기",
+    "김밥집",
+    "고봉민김밥",
+    "김밥나라",
+    "오공김밥",
+    "싸다김밥",
+    "꼬마김밥"
+   ],
+   "related_topics": [
+    {
+     "label": "외식",
+     "from": "news"
+    },
+    {
+     "label": "1만원",
+     "from": "news"
+    },
+    {
+     "label": "서울서",
+     "from": "news"
+    },
+    {
+     "label": "한가인",
+     "from": "news"
+    },
+    {
+     "label": "김밥레코즈",
+     "from": "suggest"
+    },
+    {
+     "label": "김밥천국",
+     "from": "suggest"
+    },
+    {
+     "label": "김밥축제",
+     "from": "suggest"
+    },
+    {
+     "label": "김밥 재료",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "김밥 가걱상승률 1위",
+     "source": "뉴시스",
+     "published_at": "2027-01-01T15:10:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBLbEVOUGhNcXlUMWpUTmthUzIyNnNwZ18wUzBFSEptdkI1U3VBOG5jaGNCTDI3RGh0ZjJNM2M0OGhpOUFhUTdsZ0lUX001eXNWWXpMRzQ5YjhOVWNnZDFPOHBVdGJKVnhfcWdFcG9DaHRfQTdVeTMtZtIBeEFVX3lxTFBLbEVOUGhNcXlUMWpUTmthUzIyNnNwZ18wUzBFSEptdkI1U3VBOG5jaGNCTDI3RGh0ZjJNM2M0OGhpOUFhUTdsZ0lUX001eXNWWXpMRzQ5YjhOVWNnZDFPOHBVdGJKVnhfcWdFcG9DaHRfQTdVeTMtZg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "가격 상승률 1위 메뉴는 '김밥'",
+     "source": "뉴스1",
+     "published_at": "2027-01-01T14:54:57+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlMzFXSFA5MjV2YUMtaXpLNl84VzJselE1QU4xejJxRFYxbzhUWjZKV1hnM3lVMXBLdTM2eWk5VElVdlVhOS1RLVZVdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘라면 덕후’ 한가인 “삼각김밥 전자레인지 돌려 먹는 거였냐” 45년만 깨달음(자유부인)",
+     "source": "뉴스엔",
+     "published_at": "2027-01-01T14:20:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qY2MzamJmS3pSQ1l4ckZWdU5CMEtHWnBrVW0yQTdubkpHbmljTFBNZ0ZzZ0trS0llWjZRcFlORUpVODRjQm1WYmlXQVhDTHJuaTJaRXJJYnI2a0ZGUUZGeDctbUNhZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "1만원으로 먹는 외식 메뉴 3개뿐…김밥 5.4% 올라 상승률 1위",
+     "source": "공감신문",
+     "published_at": "2027-01-01T13:48:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YM2tkLUliNWlaRVNLNmtDM0w3cXVtdHlRdzd5RmkwNWxyMFlhY2V6NnFYbVBJcHJ1ZFNqUTQtMkpiSTh2dWc5WWQ2ZTVsNUs4b1BodTQ0M2tBMTZSU3l5RkZnS3ZtdmFL?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "외식물가 고공행진…김밥 가격 상승률 1위·칼국수 1만원 돌파",
+     "source": "핀포인트뉴스",
+     "published_at": "2027-01-01T13:21:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOOFBpNllaTEU2SWtoSF9seGdHUmU4THpHRGdXNTI0WllTYUtXSlhQSk5aOXRGYUpEbkFBVVhIN1JMVFd6RmVVclo5bG5GSkp2ejFkMzd6RFdHMDZ3MTZqY0U3Y0pHN2htOTNWM1dHNEhaS2M?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-01T16:20:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "대동모빌리티",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 78,
+   "news_count": 62,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"대동 회생신청! 67개사 323억 미수금 막나\" — CTN 등 62건이 함께 보도됐어요.",
+   "related_naver": [
+    "대동모빌리티 매각",
+    "대동모빌리티 주가",
+    "대동모빌리티 부도",
+    "대동모빌리티 회생",
+    "대동모빌리티 안성",
+    "대동 모빌리티 인원",
+    "대동모빌리티 대구",
+    "대동모빌리티 기업정보"
+   ],
+   "related_topics": [
+    {
+     "label": "부도",
+     "from": "news"
+    },
+    {
+     "label": "대구시",
+     "from": "news"
+    },
+    {
+     "label": "지원",
+     "from": "news"
+    },
+    {
+     "label": "협력업체",
+     "from": "news"
+    },
+    {
+     "label": "대동모빌리티 gs100",
+     "from": "suggest"
+    },
+    {
+     "label": "대동모빌리티 gs100 가격",
+     "from": "suggest"
+    },
+    {
+     "label": "대동모빌리티 채용",
+     "from": "suggest"
+    },
+    {
+     "label": "대동모빌리티 디시",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "대동 회생신청! 67개사 323억 미수금 막나",
+     "source": "CTN",
+     "published_at": "2027-01-01T15:39:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9WSXREMUs2VzlxdV9KM3hEZzkxcU4zOXpYMV9yVDFwZDFTRktMYWd5ZzU4MUhRYU9iR2liQ2Z6Z3RWQXJOaU81X0JWc0FHdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "대구시, 대동 협력업체 유동성 지원",
+     "source": "SK브로드밴드 회사소개",
+     "published_at": "2026-12-31T17:38:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YcmZyeDVRTnY3UnJlZHlRUjVBZ3ZnU2V3TU4wdHpfVXpzWC1OWE1jMXpnczdkM2dKUEFteXl1d0Q5emhjbVJmTjhPUnYyX2Q4akd3MVRUWDhzNVFzWXpzZFpqRUM5Q0VkejIyVDJqSmU?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "대동모빌리티 하루 44억 원 부도...누적 85건",
+     "source": "Tbc.co.kr",
+     "published_at": "2026-12-31T11:35:55+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV0hCTE1nalNKWlJmNXhHYkI2RUoxU1lfUGZBVXp2ZTlhRXZqNk9aTHNadVpGd2lzQ0tjajlSV0VqWWplRjRTUV9wVzNGcWNRcXMtbGEyd1h4MG43ZXMzb09tVy1YY1llU1kwZG9vZ3h5N1dSb3ZYT0duZHhsYVp6QQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "대동 회생신청 파장, 67개사 323억 원 미수금 막나",
+     "source": "CTN",
+     "published_at": "2026-12-31T07:56:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ZVXd5dllkTFJwdTJ2dUNQSlNmNVF0RlFIS2FOZ0gzaUhUVTliZWZ5T3RLUy10emNmanhHR0RYeENjY05FNWpqQ1hFcm1uQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "대구시, 대동 협력업체 유동성 지원 나서…500억 특별보증 추진",
+     "source": "헤럴드경제",
+     "published_at": "2026-12-31T07:53:30+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94NVhHQ0FwTmdZRHBBZVVoQ1F4OHBjZklMY25tYVhCb1B3dDZUdDVZdFNiUjZ1RVVFbHNaV3VqbjcycDFrM1B5Qk03Q2RWUEdxcFlVY0FB?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-01T16:20:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "울산 현대모비스 대 서울 sk",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "500+",
+   "heat_score": 87,
+   "news_count": 97,
+   "news_new_1h": 8,
+   "news_provider": "Google News",
+   "summary": "\"[사진] 조한진, 3점슛 풍년\" — OSEN 등 97건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "베즐리",
+     "from": "news"
+    },
+    {
+     "label": "3점슛",
+     "from": "news"
+    },
+    {
+     "label": "스펠맨",
+     "from": "news"
+    },
+    {
+     "label": "감독",
+     "from": "news"
+    },
+    {
+     "label": "울산 현대모비스 대 서울 sk 순위",
+     "from": "suggest"
+    },
+    {
+     "label": "울산 현대모비스 대 서울 sk 경기 티켓",
+     "from": "suggest"
+    },
+    {
+     "label": "울산 현대모비스 대 서울 sk 경기",
+     "from": "suggest"
+    },
+    {
+     "label": "울산 현대모비스 대 서울 sk 방송 채널",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "[사진] 조한진, 3점슛 풍년",
+     "source": "OSEN",
+     "published_at": "2027-01-01T17:17:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ITWZwSVdVOWdHVmhDZG9DWV83cVNpYWQxQzRHOXF4UFZZUlVSeU01N2s4MmxRbDhZZExmeWMzVmFsVXpMenV6X0FpYmlHWDE5RTRB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[사진] 김승우, 찬스가 났어",
+     "source": "OSEN",
+     "published_at": "2027-01-01T17:17:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9IQnpRLUxYNmkzckZqcHBQeWFFc2JVTkN1NlRUQ2FqSzZ0SnZtZGxudlBGWnlxdzRJQ3YwaTdxWHdMb2RzWXI2a2tGNGluS2hiT0c0?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[사진] 박무빈, 3점슛 날린다",
+     "source": "조선일보",
+     "published_at": "2027-01-01T16:53:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOHEyemtSLWh1eVNyaFp0Z044d0hVSktBMndjN3NSY0tJZ0VuMW1JaVo3bjBCcnc1amJ4eFZsQVN2S0VFbURyQ1lpRnpLZE1jYjBrLTZsNHljeVZYc1ZDV1hfZXVSUTlmNkFvdTNINWp2NHlNYWZFRnpqSVVPbXJRREtJakJ3R0t2?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[사진] 김승우, 과감한 3점슛",
+     "source": "OSEN",
+     "published_at": "2027-01-01T16:53:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ocnVrMjF2dzE5NTIxb2w3dGRfeFdBdG8zNGJIaENKcG5rM0pBUnI4NGNhSzNsM2w4Y1dNaVZvbUVyMFVjSWstZjdOdTdRbU1scnZucw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[사진] 프림, 골밑 장악",
+     "source": "OSEN",
+     "published_at": "2027-01-01T16:53:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1TzdOQnBOY2tweUtWc19mQ05iRDNKR0llaXk2aXpHZ1JqekRINmc5VGdlT2hwMlNlMFFXVTByeE9qM3JnNE1oZWY1TUhQRUV6a1RrVQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-01T16:10:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "엘니뇨",
+   "prev_rank": 1,
+   "rank_change": "▼3",
+   "traffic": "1000+",
+   "heat_score": 83,
+   "news_count": 48,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"[사회/기상] 베트남 2027년 상반기 가뭄·염분유입, 하반기 태풍·홍수 동시…\" — 굿모닝베트남미디어 등 48건이 함께 보도됐어요.",
    "related_naver": [
     "엘니뇨 현상",
     "엘니뇨 라니냐",
@@ -63,11 +336,11 @@
      "from": "news"
     },
     {
-     "label": "에콰도르",
+     "label": "비상",
      "from": "news"
     },
     {
-     "label": "비상",
+     "label": "에콰도르",
      "from": "news"
     },
     {
@@ -100,13 +373,6 @@
      "provider": "google_news"
     },
     {
-     "title": "폭우에 멈춘 축제, 한파로 취소된 해맞이…‘이상기후’ 새해 지구촌",
-     "source": "한겨레",
-     "published_at": "2027-01-01T14:18:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zX09sWlNkUWU5eXhLcWxZMmJoNTlCTXFHQ0hwNV9ZckVzQjR6b2dObFdhTzNJRFpTNl9aVWl0U1RqZ0huWjJab01YSVNzRGpGdWZCSHlxTnlpLUR0ZGZhNVB1TFhuaF9zcTU5VXBJWGJYdw?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "'슈퍼 엘니뇨' 떠나고 '라니냐' 온다?...올해 날씨도 심상찮다 [Y녹취록]",
      "source": "YTN",
      "published_at": "2027-01-01T11:12:00+09:00",
@@ -126,21 +392,28 @@
      "published_at": "2026-12-31T23:17:04+09:00",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCeUE3NjQ1blAwdXJyS1BBZnVBUGlSZko0aEp6dThCWGt2SzEwSE1yMWR5bTFnMEF0X3JZMklNNWdXRWdnMVV0WXh3ZXJsTUVKdkpYUXZPclhkcWc?oc=5",
      "provider": "google_news"
+    },
+    {
+     "title": "[칼럼] 역대급 엘니뇨 경고... 기후 재난의 첫 번째 희생양은 약자다",
+     "source": "한국재난뉴스",
+     "published_at": "2026-12-31T17:56:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oREQwRVZrYWlyNWpnNDI2RFBPYndrWXVvN3J4eXNwa1JJb0FZb293aDdlYlgtQWgyVnJMa0l1Wnk2M2hsVXhJVW5oOHpWSTdRbE5nckZoWFBiMFVOTVpXcWpOYWVPbUU0UHc?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-01T15:50:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 5,
    "keyword": "사고",
    "prev_rank": 2,
-   "rank_change": "-",
+   "rank_change": "▼3",
    "traffic": "2000+",
-   "heat_score": 90,
+   "heat_score": 88,
    "news_count": 100,
-   "news_new_1h": 9,
+   "news_new_1h": 7,
    "news_provider": "Google News",
-   "summary": "\"춘양면 차량 교통사고…인명피해 없어\" — 경북뉴스 등 100건이 함께 보도됐어요.",
+   "summary": "\"강추위 속 경기 고양서 온수관 파열…곳곳 교통사고도\" — 연합뉴스TV 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "교통사고",
     "사과",
@@ -187,6 +460,20 @@
    ],
    "articles": [
     {
+     "title": "강추위 속 경기 고양서 온수관 파열…곳곳 교통사고도",
+     "source": "연합뉴스TV",
+     "published_at": "2027-01-01T17:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94OEtGUEl0RjYxYUI4aGM2aHl0SkNnZ2J3dklXLU56Q3JsSmxfaXVDM2c1NnJwcVJRMGMwdEg1b3BJN3N4dDByb3duYk5ZdFJLbExsdEktVFFWM1lRTnR3SkcxRHk0aWs?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "새해 첫날 영동고속도로서 5중 추돌 등 사고 잇따라…6명 부상",
+     "source": "머니투데이",
+     "published_at": "2027-01-01T17:06:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oQlJmS2pCUndLRGZiYVhNSmVrdnJNaC1mZjM1TVBjZXA3NGttOFd2ZWtpcFpNZjZ4N3o5VDRZS0VZaGwyejJIWEh2OEpmX0xSd3hXaFVwc2txb25CZmlES00teWN2VzVXVmhJ0gFwQVVfeXFMTnV4RkEtQzlJSzdLeV9ObVR1VWkwQ2NBVWMzZVVKdmctTnRZZURnalVhMWVDTTktVzZ6TmtSRjIzWll0MzRvcWV2eDFTX0dqS1VWb3RVSEUtUXcyNTBtQzQ2NW9waTRMVlNOUGJLVDBmWQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "춘양면 차량 교통사고…인명피해 없어",
      "source": "경북뉴스",
      "published_at": "2027-01-01T16:48:00+09:00",
@@ -206,31 +493,17 @@
      "published_at": "2027-01-01T16:44:20+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yR1NvRjN6UVk2aExib281b2wtTGp6YUlLR3d0ajFmcDRyUDRvZlpMZEFQQXRVWmZucXJRbE0zZHprZkx1WTgycVc3U3pOeGJXUnZOaGc0ajlUNGxtTVlzV0pib21oeWM?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "새해 첫날 영동고속도로서 차량사고 잇따라…9명 경상",
-     "source": "연합뉴스",
-     "published_at": "2027-01-01T16:37:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WREJLMUVSSzltZmR3UFQ5dTRtR1RieXk0SUpGbjNmOVZNT1lrX09kZGpnanZEbG1YZ2k0d2Z1UW9KblpkNGJ4Z1RhWmZ2LUpoTG1oZGEwOW9SOTDSAWBBVV95cUxNZEVQY0FNRDVNaW5VRnd4dW5NUFViWjQ3aFFiSTBqcXF3Nk16QTBmNXN4T0N2TVBBMlo0bTVBVTNpVGhiNFA1TWFzb0o5Z2NudmdGWlo4RGVuc0RqVzhOMVY?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "평창 영동고속도로서 잇단 교통사고…6명 부상",
-     "source": "뉴시스",
-     "published_at": "2027-01-01T16:26:40+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VR2ZJeFlQZURPNkVZTXhWZ3A2MTcwVEc3Umhhakc4VDBka3M1Szd1V3hINEU0WDdKNE9NRl9FU0JaT2NfYmZRd29lUklmQ3NoWk9KOWdJcGlwdjB6LW5fbA?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-01T15:40:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 6,
    "keyword": "이승엽",
    "prev_rank": 3,
-   "rank_change": "-",
-   "traffic": "500+",
-   "heat_score": 78,
+   "rank_change": "▼3",
+   "traffic": "1000+",
+   "heat_score": 79,
    "news_count": 66,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -319,16 +592,16 @@
    "pub_at": "2027-01-01T15:40:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 7,
    "keyword": "청년문화패스",
    "prev_rank": 4,
-   "rank_change": "-",
+   "rank_change": "▼3",
    "traffic": "500+",
-   "heat_score": 69,
-   "news_count": 25,
+   "heat_score": 67,
+   "news_count": 29,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"청년문화패스 20→34세로 확대\" — 이데일리 등 25건이 함께 보도됐어요.",
+   "summary": "\"청년문화패스 20→34세로 확대\" — 이데일리 등 29건이 함께 보도됐어요.",
    "related_naver": [
     "2027 청년문화패스",
     "2027 청년문화패스 신청",
@@ -349,11 +622,11 @@
      "from": "news"
     },
     {
-     "label": "달라지는",
+     "label": "전주시",
      "from": "news"
     },
     {
-     "label": "15만원",
+     "label": "새해",
      "from": "news"
     },
     {
@@ -413,14 +686,14 @@
    "pub_at": "2027-01-01T15:40:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 8,
    "keyword": "유시은",
    "prev_rank": 5,
-   "rank_change": "-",
+   "rank_change": "▼3",
    "traffic": "200+",
-   "heat_score": 68,
+   "heat_score": 64,
    "news_count": 64,
-   "news_new_1h": 8,
+   "news_new_1h": 6,
    "news_provider": "Google News",
    "summary": "\"'솔로지옥'에선 딴 사람 골랐는데…이관희, ♥유시은과 결혼 앞두고 \"후회 많이…\" — 마이데일리 등 64건이 함께 보도됐어요.",
    "related_naver": [
@@ -507,12 +780,12 @@
    "pub_at": "2027-01-01T15:20:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 9,
    "keyword": "에스컬레이터",
    "prev_rank": 6,
-   "rank_change": "-",
+   "rank_change": "▼3",
    "traffic": "1000+",
-   "heat_score": 64,
+   "heat_score": 61,
    "news_count": 18,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -601,12 +874,12 @@
    "pub_at": "2027-01-01T15:10:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 10,
    "keyword": "다시보기",
    "prev_rank": 7,
-   "rank_change": "-",
+   "rank_change": "▼3",
    "traffic": "200+",
-   "heat_score": 62,
+   "heat_score": 58,
    "news_count": 62,
    "news_new_1h": 1,
    "news_provider": "Google News",
@@ -693,283 +966,6 @@
     }
    ],
    "pub_at": "2027-01-01T14:50:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "구리",
-   "prev_rank": 8,
-   "rank_change": "-",
-   "traffic": "100+",
-   "heat_score": 59,
-   "news_count": 96,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"구리도시공사 역무원, 신속한 심폐소생술로 승객 생명 구해\" — 브레이크뉴스 등 96건이 함께 보도됐어요.",
-   "related_naver": [
-    "구리 날씨",
-    "구리시세",
-    "구리 cgv",
-    "구리 맛집",
-    "구리 가볼만한곳",
-    "구리 롯데백화점",
-    "구리시청",
-    "구리시"
-   ],
-   "related_topics": [
-    {
-     "label": "관세",
-     "from": "news"
-    },
-    {
-     "label": "트럼프",
-     "from": "news"
-    },
-    {
-     "label": "급등",
-     "from": "news"
-    },
-    {
-     "label": "구리시장",
-     "from": "news"
-    },
-    {
-     "label": "구리 가격",
-     "from": "suggest"
-    },
-    {
-     "label": "구리 관세",
-     "from": "suggest"
-    },
-    {
-     "label": "구리 선물",
-     "from": "suggest"
-    },
-    {
-     "label": "구리한동",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "구리도시공사 역무원, 신속한 심폐소생술로 승객 생명 구해",
-     "source": "브레이크뉴스",
-     "published_at": "2027-01-01T16:47:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1rU19VWkF0NE1lVWJCdFU1TTFKZVJDQlMxa01yb1JBV3Z0SnZUcjZwTzQweGJDVW9GTk1mZFI5UVhnUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "신동화 구리시장 \"2027년은 ‘새로운 40년’ 첫해…‘담대한 도전, 빛나는 구리’로\"",
-     "source": "경기신문",
-     "published_at": "2027-01-01T16:35:14+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lR1NRbVJsaURsUmtxeW9zcWxFWHB4ZFhRQWlNYjV4ZkNJc0xRZzA4aFVTU3EzU2gzN1B1SFJtM0NQY2pVZDR4ME5zdGFvMjdsVTJLN2VzRlFWT0QzVmY2VF9B?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "트럼프, 정련 구리에 관세 15%…1일 발효, 2028년엔 30%",
-     "source": "https://www.newscenterkorea.com/",
-     "published_at": "2027-01-01T15:55:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqRXhCR1NpU05HTGlrYm16cWZudUdWNkRpd2w1SGh1S1pOYWNSYjE3R2pTMVpzenBaZkVSWjI2NV9sNGQ0dDFFeWJqbGlLTkFNM3NvY1BRQnFJdXREaFdOaWxjc1dmbXNrR3diQlNUU2t5QQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "신동화 구리시장 “2027년, 구리의 새로운 40년 여는 원년 만들겠다”",
-     "source": "기호일보",
-     "published_at": "2027-01-01T15:36:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Zb1ZaV2ZWSW5mSHQ1d0F5YW9LQUtNQjlSVWRJZE51aGNmdGMxQkNybkkyR1A0aGczTkZUbC1TNG1WZTJTZ1Y4RE02dkE5M3BTMlNUOUt2UkVzX0hTRWExQjdIRDBLRm1zSEdPdTZ5NA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[오후판] 프리포트 맥모란 주가 13.67% 급등…구리 관세 발효",
-     "source": "코인리더스",
-     "published_at": "2027-01-01T14:47:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8zR3lfWGJJS3NYc2pheFg1dHlLc0l3NHU5NGNrWERsV3VLNTM4TlNqZXpCR3VGV0ttQjVUa1JqcGdmQU8yekV0Mjh3?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-01T14:40:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "김연경",
-   "prev_rank": 9,
-   "rank_change": "-",
-   "traffic": "10000+",
-   "heat_score": 75,
-   "news_count": 91,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"중국도 김연경 분노 주목! \"연봉 도대체 어디까지 낮추나\"…보수 상한액 41.…\" — www.xportsnews.com 등 91건이 함께 보도됐어요.",
-   "related_naver": [
-    "신인감독 김연경2",
-    "김연경 나무위키",
-    "신인감독 김연경",
-    "김연경 대상",
-    "김연경 연봉",
-    "김연경 포지션",
-    "신인감독 김연경 ott",
-    "김연경 mbti"
-   ],
-   "related_topics": [
-    {
-     "label": "MBC",
-     "from": "news"
-    },
-    {
-     "label": "대상",
-     "from": "news"
-    },
-    {
-     "label": "연예대상",
-     "from": "news"
-    },
-    {
-     "label": "신인감독",
-     "from": "news"
-    },
-    {
-     "label": "김연경 키",
-     "from": "suggest"
-    },
-    {
-     "label": "김연경 대상",
-     "from": "suggest"
-    },
-    {
-     "label": "김연경 남편",
-     "from": "suggest"
-    },
-    {
-     "label": "김연경 시즌 2",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "중국도 김연경 분노 주목! \"연봉 도대체 어디까지 낮추나\"…보수 상한액 41.8% 급감, 中 역시 우려 \"인재 유출로 리그 경쟁력 떨어질 수도\"",
-     "source": "www.xportsnews.com",
-     "published_at": "2027-01-01T16:23:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5WWFBldGVmeDhiZ25VRTREVjQ4bDNRNnhNNzVkZmEtNF83U1U1bjloSkNmcU9hYm5IdlFnYVNpSG5QanZxcVp2TkJRRDBoNkloQTYyUw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "김연경이 작전판 던지고 사과…화낸 진짜 기준은",
-     "source": "재경일보",
-     "published_at": "2027-01-01T16:16:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wdUM3ano0Y2ZETVBTaDBYS3NCU2tfWlo3MF9RRXZCQmhQLXlXakRJc2QwLWVFcmVRQWc2aFRuMVY3a3N6NFByQkM3SQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "김연경, 신인상 1년 만에 MBC 연예대상 대상",
-     "source": "재경일보",
-     "published_at": "2027-01-01T16:03:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MbEVxeW9sNVRCSXkzWHluR2RUTmxOWnVhZ2NGT28xSUxXeC16bjFTMTJvbGxVcnZGN0dPYUNZRGVLaVZ3eXc0cTgzUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "신인감독 김연경2 종영…김연경 “더 진정성 있게 준비”",
-     "source": "재경일보",
-     "published_at": "2027-01-01T15:08:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Yc3ZfVmJDRzlnZ3ZSVmFzdHY0Smk1Rl9WREl1X01wUmZ1MHFMNTVHZWJXX3JSR2gtSXNXNWtTelhjbFdQMnJ3cjV1VQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘대상’ 김연경, 고개 숙였다 “미친 X처럼 나온 나, 작전판 던져 죄송”(식빵언니)",
-     "source": "뉴스엔",
-     "published_at": "2027-01-01T11:34:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxenF4TE16QUxYcnkxV1VLeXNRQTNfZEhTWWFZOXpvVnRFSEIzWjl2Nk5fNjlHR1h4b241cXd5LTdoOFd4X1J2em5lQVF6SDlnSDE0eDYtRmR6dmtVQmtpU1VfbVZlQQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-01T14:20:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "옌스 카스트로프",
-   "prev_rank": 10,
-   "rank_change": "-",
-   "traffic": "2000+",
-   "heat_score": 53,
-   "news_count": 13,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"옌스 카스트로프, 시속 104㎞ 중거리포로 구단 '올해의 골' 선정\" — bnt뉴스 등 13건이 함께 보도됐어요.",
-   "related_naver": [
-    "옌스 카스트로프 최고속도",
-    "옌스카스트로프 국가",
-    "옌스카스트로프 리그 1위"
-   ],
-   "related_topics": [
-    {
-     "label": "올해의",
-     "from": "news"
-    },
-    {
-     "label": "묀헨글라트바흐",
-     "from": "news"
-    },
-    {
-     "label": "시속",
-     "from": "news"
-    },
-    {
-     "label": "수상",
-     "from": "news"
-    },
-    {
-     "label": "옌스 카스트로프 통계",
-     "from": "suggest"
-    },
-    {
-     "label": "옌스 카스트로프 부상",
-     "from": "suggest"
-    },
-    {
-     "label": "옌스 카스트로프 군대",
-     "from": "suggest"
-    },
-    {
-     "label": "옌스 카스트로프 국대",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "옌스 카스트로프, 시속 104㎞ 중거리포로 구단 '올해의 골' 선정",
-     "source": "bnt뉴스",
-     "published_at": "2027-01-01T16:47:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zX3U1TEg0RHExU2pSdkpndnpGTEtCVkRjaDFFZEpGUXB2TlNmQ0Z3b05OVjZYQmRkNkItU3RFWExhbmUta01PY1kwUU8wQVVrTGtXY0NGNkFhWlMzZGYzaE8tUEg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[오피셜]깜짝 '공식발표' 떴다! 국가대표 미드필더 옌스 카스트로프 104㎞ 초강력 슈팅…묀헨글라트바흐 2026년 '올해의 골' 영광",
-     "source": "조선일보",
-     "published_at": "2027-01-01T16:35:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWjJCOGZFbnV4VE9oVF9tNk9MWTNtLU91T0h1R2FzRG9kUFkxRUZPdzVVOUpBc3pueHlxUkNEV0d4VXN6UTgtTGRPVk9nUEh6NVhsQmZNNHZlb1R6eE95XzN6TGVCLWhZR0FlZ1hPOWlwdUdjVTJkcjFRSkhWNFBxR2dBcV8wcVBEdjdr?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'시속 104㎞ 20m 중거리포' 카스트로프, 묀헨글라트바흐 2026 올해의 골...팬 투표 38%로 1위",
-     "source": "www.maniareport.com",
-     "published_at": "2027-01-01T15:59:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE95d003emhXRzZqU3phUUVDVEZCVjJwT25EZEZjME5BenpBVjdhVlNxOTFZS3NFaUJrMnpJLUxKWmt4NUs4M09kN3FiN0pvWEtQMXhHN0dYUWxmX3A2OElxcnA2ajQ5WmVJckxydWM2MVVmMkpGV0tfRVZYMA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[오피셜] 韓 축구 희소식...홍명보가 외면했던 옌스, 묀헨글라트바흐 2026년 올해의 골 주인공! \"시속 104km 환상골\"",
-     "source": "인터풋볼",
-     "published_at": "2027-01-01T15:35:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kYXpTZ2ljLW5zb2lyLUZwOHpMUl91VER5WVZtQUstSktNLUlpX3ZiMjB5aU8tTTRHTzdka0hMeVpFRHVkd1NwMVVFNi0yMENYUlFNc1N2QlQzMWpNOTVHRXFvOEhFQmRuQXBmQm80b3AwNkxs?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "옌스 카스트로프, 묀헨글라트바흐 올해의 골 수상",
-     "source": "재경일보",
-     "published_at": "2027-01-01T15:18:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1odmRVVmhIMFBGUzdDek1yX28tSXR6cDlVZ3BMZUtPckZYaVZmNTFsQXJyb0hSSHRrZ2lMT2JPQnplNHBJbm9xaEFJZw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-01T14:10:00+09:00"
   }
  ],
  "daily": [
@@ -978,98 +974,73 @@
    "keyword": "새해 첫날",
    "heat_score": 100,
    "peak_heat": 93,
-   "appearances": 10,
+   "appearances": 9,
    "best_rank": 3,
-   "total_heat": 877.0,
+   "total_heat": 784.0,
    "news_count": 100,
    "traffic": "20000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-01T05:55:20+09:00",
+   "first_seen": "2027-01-01T06:10:23+09:00",
    "last_seen": "2027-01-01T07:55:18+09:00",
    "in_realtime": false
   },
   {
    "rank": 2,
-   "keyword": "new year's day",
-   "heat_score": 91,
-   "peak_heat": 79,
-   "appearances": 11,
-   "best_rank": 2,
-   "total_heat": 795.0,
-   "news_count": 44,
-   "traffic": "2000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-01T05:55:20+09:00",
-   "last_seen": "2027-01-01T08:10:19+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 3,
-   "keyword": "넥슨",
-   "heat_score": 83,
-   "peak_heat": 67,
-   "appearances": 12,
-   "best_rank": 1,
-   "total_heat": 728.0,
-   "news_count": 28,
-   "traffic": "100+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-01T05:55:20+09:00",
-   "last_seen": "2027-01-01T08:25:20+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 4,
    "keyword": "김연경",
-   "heat_score": 82,
+   "heat_score": 92,
    "peak_heat": 99,
    "appearances": 8,
    "best_rank": 1,
    "total_heat": 721.0,
    "news_count": 91,
    "traffic": "10000+",
-   "summary": "\"중국도 김연경 분노 주목! \"연봉 도대체 어디까지 낮추나\"…보수 상한액 41.…\" — www.xportsnews.com 등 91건이 함께 보도됐어요.",
-   "related_naver": [
-    "신인감독 김연경2",
-    "김연경 나무위키",
-    "신인감독 김연경"
-   ],
-   "related_topics": [
-    "MBC",
-    "대상",
-    "연예대상"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2027-01-01T15:25:34+09:00",
    "last_seen": "2027-01-01T17:10:19+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
-   "rank": 5,
-   "keyword": "주가",
-   "heat_score": 77,
+   "rank": 3,
+   "keyword": "new year's day",
+   "heat_score": 92,
    "peak_heat": 79,
-   "appearances": 9,
-   "best_rank": 4,
-   "total_heat": 672.0,
-   "news_count": 100,
+   "appearances": 10,
+   "best_rank": 2,
+   "total_heat": 721.0,
+   "news_count": 44,
    "traffic": "2000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-01T05:55:20+09:00",
-   "last_seen": "2027-01-01T07:44:26+09:00",
+   "first_seen": "2027-01-01T06:10:23+09:00",
+   "last_seen": "2027-01-01T08:10:19+09:00",
    "in_realtime": false
   },
   {
-   "rank": 6,
+   "rank": 4,
+   "keyword": "넥슨",
+   "heat_score": 84,
+   "peak_heat": 67,
+   "appearances": 11,
+   "best_rank": 1,
+   "total_heat": 662.0,
+   "news_count": 28,
+   "traffic": "100+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2027-01-01T06:10:23+09:00",
+   "last_seen": "2027-01-01T08:25:20+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 5,
    "keyword": "총학생회",
-   "heat_score": 75,
+   "heat_score": 83,
    "peak_heat": 93,
    "appearances": 8,
    "best_rank": 1,
@@ -1084,9 +1055,9 @@
    "in_realtime": false
   },
   {
-   "rank": 7,
+   "rank": 6,
    "keyword": "군인",
-   "heat_score": 73,
+   "heat_score": 81,
    "peak_heat": 92,
    "appearances": 8,
    "best_rank": 1,
@@ -1101,9 +1072,9 @@
    "in_realtime": false
   },
   {
-   "rank": 8,
+   "rank": 7,
    "keyword": "용인반도체클러스터",
-   "heat_score": 71,
+   "heat_score": 79,
    "peak_heat": 87,
    "appearances": 8,
    "best_rank": 1,
@@ -1118,9 +1089,9 @@
    "in_realtime": false
   },
   {
-   "rank": 9,
+   "rank": 8,
    "keyword": "김상환",
-   "heat_score": 70,
+   "heat_score": 78,
    "peak_heat": 99,
    "appearances": 7,
    "best_rank": 1,
@@ -1135,9 +1106,26 @@
    "in_realtime": false
   },
   {
+   "rank": 9,
+   "keyword": "주가",
+   "heat_score": 76,
+   "peak_heat": 79,
+   "appearances": 8,
+   "best_rank": 4,
+   "total_heat": 596.0,
+   "news_count": 100,
+   "traffic": "2000+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2027-01-01T06:10:23+09:00",
+   "last_seen": "2027-01-01T07:44:26+09:00",
+   "in_realtime": false
+  },
+  {
    "rank": 10,
    "keyword": "대구신문",
-   "heat_score": 68,
+   "heat_score": 76,
    "peak_heat": 97,
    "appearances": 7,
    "best_rank": 2,
