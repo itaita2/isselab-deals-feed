@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-01",
- "updated_at": "2027-01-01T11:40:19+09:00",
- "updated_at_unix": 1798771219,
+ "updated_at": "2027-01-01T11:55:19+09:00",
+ "updated_at_unix": 1798772119,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 593,
+   "total": 598,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,16 +33,16 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2027-01-01T11:40:19+09:00"
+  "fetched_at": "2027-01-01T11:55:19+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "김상환",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "2000+",
-   "heat_score": 99,
+   "heat_score": 95,
    "news_count": 91,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -126,14 +126,14 @@
   {
    "rank": 2,
    "keyword": "여자 월드컵",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 74,
-   "news_count": 18,
-   "news_new_1h": 0,
+   "heat_score": 71,
+   "news_count": 19,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"2027년 가장 기대되는 세계 스포츠 이벤트 10선\" — Vietnam.vn 등 18건이 함께 보도됐어요.",
+   "summary": "\"여자 월드컵 6월 브라질서 개막…한국 대표팀 16강 도전\" — 재경일보 등 19건이 함께 보도됐어요.",
    "related_naver": [
     "2027 여자 월드컵",
     "여자 월드컵 조추첨",
@@ -154,19 +154,19 @@
      "from": "news"
     },
     {
+     "label": "16강",
+     "from": "news"
+    },
+    {
      "label": "베트남",
      "from": "news"
     },
     {
-     "label": "축구",
-     "from": "news"
-    },
-    {
-     "label": "여자 월드컵 순위",
+     "label": "여자 월드컵 경기",
      "from": "suggest"
     },
     {
-     "label": "여자 월드컵 경기",
+     "label": "여자 월드컵 순위",
      "from": "suggest"
     },
     {
@@ -179,6 +179,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "여자 월드컵 6월 브라질서 개막…한국 대표팀 16강 도전",
+     "source": "재경일보",
+     "published_at": "2027-01-01T11:30:49+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zQjcxdVlYczVMX1NORFBEalk1QkhHV0JvbW9fLUJManB3OGNzSDdJblBWVmltbnRDeVZFcEJYUldTSEo2MUVrMVA3bw?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "2027년 가장 기대되는 세계 스포츠 이벤트 10선",
      "source": "Vietnam.vn",
@@ -206,13 +213,6 @@
      "published_at": "2027-01-01T09:00:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hcHhfQmRzblIteGxZMHNpaHV3ZmFKVk5lQnZrUXY0bmlsM1h3MXlJUjVHcS1laUNTZ3RJUlZldVR3TzBVY0xnMEpxZDBmY05ieUdDeno0TUZXT25lV0FKSUR4c0JfM2MzYW9GdDZkYULSAXRBVV95cUxPeEg4RFpCdm1GcWFZNVF3UmMzd0w5RmZDTDM0WktRbHhJQU9ETTRRQUhKSXlWeEJZMzNtcDN6N2M0V2d5dGRIckJmZ0w3dTc5M2w3dlk5b3VzVWpRdjRPbGNjd3RPODduNjZ1VkZ0QVp4Q2tobw?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "2027년도 월드컵 나간다…한번도 밟지 못한 올림픽, 12년간 닿지 못한 월드컵 16강 → 韓 여자축구의 위대한 도전",
-     "source": "SPOTV NEWS",
-     "published_at": "2027-01-01T09:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HTjBtbkh1VXFZa3ZZaWstRjZsVkUyQUdDYWdmTHRfV2pvbm1FZmczdHFGYnllT09taHlmT2Jmc2pzZlRkVVBsM1h5TDQ2anZVckJqYlVlNW9KRUtMY05yZjRtX3U5bUdKTTMzVDVjZm8?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-01T10:20:00+09:00"
@@ -220,9 +220,9 @@
   {
    "rank": 3,
    "keyword": "대구신문",
-   "prev_rank": 2,
-   "rank_change": "▼1",
-   "traffic": "2000+",
+   "prev_rank": 3,
+   "rank_change": "-",
+   "traffic": "5000+",
    "heat_score": 94,
    "news_count": 100,
    "news_new_1h": 1,
@@ -256,7 +256,7 @@
      "from": "news"
     },
     {
-     "label": "대구신문 디카시 공모전",
+     "label": "대구신문 디카시",
      "from": "suggest"
     },
     {
@@ -264,11 +264,11 @@
      "from": "suggest"
     },
     {
-     "label": "대구신문 디카시",
+     "label": "대구신문 디카시 공모전",
      "from": "suggest"
     },
     {
-     "label": "대구신문 pdf",
+     "label": "대구신문 사장",
      "from": "suggest"
     }
    ],
@@ -314,14 +314,14 @@
   {
    "rank": 4,
    "keyword": "용인반도체클러스터",
-   "prev_rank": 3,
-   "rank_change": "▼1",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 82,
-   "news_count": 81,
+   "heat_score": 79,
+   "news_count": 82,
    "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"용인반도체클러스터 공업용수 공급 시작…하루 26만5000톤\" — 재경일보 등 81건이 함께 보도됐어요.",
+   "summary": "\"용인반도체클러스터 공업용수 1단계 가동..하루 최대 26만5000t 공급\" — 일간경기 등 82건이 함께 보도됐어요.",
    "related_naver": [
     "용인 반도체 클러스터",
     "용인 반도체 클러스터 아파트",
@@ -354,11 +354,11 @@
      "from": "suggest"
     },
     {
-     "label": "용인반도체클러스터 일반산업단지",
+     "label": "용인반도체클러스터 라온프라이빗 파크원",
      "from": "suggest"
     },
     {
-     "label": "용인반도체클러스터 라온프라이빗 파크원",
+     "label": "용인반도체클러스터 일반산업단지",
      "from": "suggest"
     },
     {
@@ -367,6 +367,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "용인반도체클러스터 공업용수 1단계 가동..하루 최대 26만5000t 공급",
+     "source": "일간경기",
+     "published_at": "2027-01-01T11:43:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1V0IwUFhtWEtRbVNTbVVyRE5QNDQ5b1NxMzJMUUFSVGwyUENjbk1MNjJheTJIWE1aWTliZDYtZ2x4dFZBRm1KZVk1VzRlYVg1aDlzaGc2QXFVckI2el9NX0Z6a3o3VGZa?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "용인반도체클러스터 공업용수 공급 시작…하루 26만5000톤",
      "source": "재경일보",
@@ -394,13 +401,6 @@
      "published_at": "2027-01-01T10:16:13+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kVkFRSFhyY0l0WU9SeWxjRWpwVm9ETHk3Q09iZzJ3WWs2bG9fT2hUZEhKaGlBUWdkcG1ENExHZnNIWUNrWkRiZzF6STZQamY5LVFaalV1ZUE?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "용인반도체클러스터 공업용수 공급 개시…하루 최대 26만 5000t",
-     "source": "중앙이코노미뉴스",
-     "published_at": "2027-01-01T09:40:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHeEcyTEkzcTZrMGdBb1ZIYmJFZmdpQkRET2dqcVA0bWN6dmpoWXdUVjM5elFabFRybmEta1BLa3FRZHV5OGQ2R2JTTThvZnF5V0lCX3VNbFpfTDNGd0g2LVFtbTBnMWhEeEIxVWdwdWxGUQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-01T10:00:00+09:00"
@@ -408,14 +408,14 @@
   {
    "rank": 5,
    "keyword": "신춘문예",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "100+",
-   "heat_score": 72,
-   "news_count": 95,
+   "heat_score": 69,
+   "news_count": 96,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"[2027 부산일보 신춘문예-단편소설] 여음(餘音) /조하은\" — 부산일보 등 95건이 함께 보도됐어요.",
+   "summary": "\"[2027 부산일보 신춘문예-단편소설] 여음(餘音) /조하은\" — 부산일보 등 96건이 함께 보도됐어요.",
    "related_naver": [
     "2027 신춘문예",
     "신춘문예 연락",
@@ -428,11 +428,11 @@
    ],
    "related_topics": [
     {
-     "label": "당선작",
+     "label": "부문",
      "from": "news"
     },
     {
-     "label": "부문",
+     "label": "당선작",
      "from": "news"
     },
     {
@@ -452,11 +452,11 @@
      "from": "suggest"
     },
     {
-     "label": "신춘문예 일정",
+     "label": "신춘문예 2026 일정",
      "from": "suggest"
     },
     {
-     "label": "신춘문예 2026 일정",
+     "label": "신춘문예 일정",
      "from": "suggest"
     }
    ],
@@ -502,10 +502,10 @@
   {
    "rank": 6,
    "keyword": "뉴올리언스 대 la 레이커스",
-   "prev_rank": 5,
-   "rank_change": "▼1",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "1000+",
-   "heat_score": 56,
+   "heat_score": 52,
    "news_count": 1,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -547,14 +547,14 @@
   {
    "rank": 7,
    "keyword": "어벤져 스 둠스 데이",
-   "prev_rank": 6,
-   "rank_change": "▼1",
-   "traffic": "100+",
+   "prev_rank": 7,
+   "rank_change": "-",
+   "traffic": "200+",
    "heat_score": 66,
    "news_count": 89,
-   "news_new_1h": 6,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"‘어벤져스: 둠스데이’ 새해 첫날 500만 돌파…개봉 17일째 [공식]\" — 일간스포츠 등 89건이 함께 보도됐어요.",
+   "summary": "\"‘어벤져스: 둠스데이’ 개봉 17일 만에 500만명 돌파… 2026년 개봉작…\" — 세계일보 등 89건이 함께 보도됐어요.",
    "related_naver": [
     "어벤져스 둠스데이",
     "어벤져스 둠스데이 쿠키",
@@ -587,11 +587,11 @@
      "from": "suggest"
     },
     {
-     "label": "어벤져 스 둠스 데이 캠 버전",
+     "label": "어벤져 스 둠스 데이 한국 개봉일",
      "from": "suggest"
     },
     {
-     "label": "어벤져 스 둠스 데이 한국 개봉일",
+     "label": "어벤져 스 둠스 데이 캠 버전",
      "from": "suggest"
     },
     {
@@ -600,6 +600,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "‘어벤져스: 둠스데이’ 개봉 17일 만에 500만명 돌파… 2026년 개봉작 5번째",
+     "source": "세계일보",
+     "published_at": "2027-01-01T11:27:23+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HanJqc2FKWnpMbE5aR2VLVGxMeHd3TlM1YUxmLWtZLVROU2xfS1I4RlRXMmlSNlo4SFZJRWw3Rm50OVZ1Y1F3VkNtQzdPdjVBWGFWaFI0UjfSAVdBVV95cUxQTW1wR3ZVeFFFcTNKcU96NGwtTTEzMGJLdFM2Ti1rRDg4MGdXQ1VGMVItSTN1WXU5Rk1HQlFBUUl1LVRRbndMRDV2UWpwcnRXcnh2UVdrYTQ?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "‘어벤져스: 둠스데이’ 새해 첫날 500만 돌파…개봉 17일째 [공식]",
      "source": "일간스포츠",
@@ -622,13 +629,6 @@
      "provider": "google_news"
     },
     {
-     "title": "‘어벤져스: 둠스데이’ 500만 관객 돌파…새해에도 흥행 질주",
-     "source": "iMBC 연예",
-     "published_at": "2027-01-01T10:45:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKWXJnQXd1Ums2bTM4Q0RLSGtzWWgyZWNHNjhJTUFfWWhORzh3eHlUWXZUdE9TU2Zvdkw1bW9yMXJJVENYaGdFa1ZTd0VUb2kyZmlIdmh5MS1YcHRWT3hHWQ?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "[공식] \"새해에도 흥행은 계속된다\"…'어벤져스: 둠스데이', 개봉 17일째 500만 돌파",
      "source": "조선일보",
      "published_at": "2027-01-01T10:43:00+09:00",
@@ -641,14 +641,14 @@
   {
    "rank": 8,
    "keyword": "인천국제공항",
-   "prev_rank": 7,
-   "rank_change": "▼1",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 64,
-   "news_count": 60,
-   "news_new_1h": 1,
+   "heat_score": 61,
+   "news_count": 61,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"대한항공, 인천공항서 2027년 첫 고객맞이 행사 개최\" — 서울타임즈뉴스 등 60건이 함께 보도됐어요.",
+   "summary": "\"'통합 대한항공' 새해 첫 하늘길 열었다…고객 환영 행사 개최\" — 한국일보 등 61건이 함께 보도됐어요.",
    "related_naver": [
     "인천국제공항 1터미널",
     "인천국제공항 2터미널",
@@ -677,11 +677,11 @@
      "from": "news"
     },
     {
-     "label": "인천국제공항공사 채용",
+     "label": "인천국제공항공사",
      "from": "suggest"
     },
     {
-     "label": "인천국제공항공사",
+     "label": "인천국제공항공사 채용",
      "from": "suggest"
     },
     {
@@ -694,6 +694,20 @@
     }
    ],
    "articles": [
+    {
+     "title": "'통합 대한항공' 새해 첫 하늘길 열었다…고객 환영 행사 개최",
+     "source": "한국일보",
+     "published_at": "2027-01-01T11:40:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45XzZuTHpVUDMtS0FaWTBBYV9ySk56VTNWQVNWVHRlbVBZaVBBR2lVZmlweVpMTUpOLTc5NFVQd201bHZldHR2aFI5NjhSOXZLWXY1RG1OQ3RmMlRKQXpMbmQ5M3RPRUgyZzhxRWJR0gFzQVVfeXFMUDFTTHFad3BkcG1HNXJsc05pS0k1dDcxN0FEUUU0S0MtcF8tSzRNRmRzZUdhR05DVmNLcm9YT0w1OTlpVlRua0VPdU92WnRoWDZBYVppVXlEb3FkcDh5cTBMVW1GbEstNFlpakVBT1hMbjVrZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“아직도 공항 터미널서 담배 피우다니…” 인천공항, 흡연 때문에 골치",
+     "source": "세계일보",
+     "published_at": "2027-01-01T11:38:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00RUxFVzdnZHZjS2FaM0dHZFBnVkNuemxMNzdFaWN1a08yV281ZUNWdXJ1eUtJTEh2OC1xNE5Pb0RnLVdqTzVuWmU0RTVTNEFWRVRlVTAtX3jSAVdBVV95cUxQaHhDdlhIdFYyNXNzZHRKM2MybnV5M0pyYVRLVWxyMHJVb3BYaUxNVEwydExrdm1aNXQ1Ti1qTTUxS1pvUDBkWnh6VzRYQUJYMnZpZTNoNE0?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "대한항공, 인천공항서 2027년 첫 고객맞이 행사 개최",
      "source": "서울타임즈뉴스",
@@ -714,20 +728,6 @@
      "published_at": "2027-01-01T10:13:17+09:00",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fY2xrUjU2R3hadnlGVzJoNlRuZDJXZzVBRUhURklZM2NkSVhheF80US11V1YxV0RSNkE4THdRd21RTzRla3NYYXdVNkNIdEFOQUJiQmxEdXAzTXhfQ20zLXVwb200djlGRG84TTBvYlk?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "인천발 KTX, ‘인천역’ 지난다···인천시, 인천공항 연장선 분기점 변경",
-     "source": "인천투데이",
-     "published_at": "2027-01-01T10:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HdHpLS2RXbWpOalE3cjdSenlKS0w4U2o4YUtBZzY0aXhRcGd6aFFUdlpLdWxTb0FiYmdoOVVpSFIyODlza0cxTnQwbkJQeGlQNGE3U1Q5Y2xzTmk0SGkxSGRRVmRTWGZrUl83ZG91RmU?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "금연구역인데 버젓이…인천공항 전자담배 흡연 목격담 잇따라",
-     "source": "아시아경제",
-     "published_at": "2027-01-01T09:46:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qRUdsLXFkUUdqSjdDRVprblVfWVdNS1VtTnpjaTAwd3hCSmRSYVVRNm4tZTVVYk9pZjRsVEVMQXBhRTFZOUNveDdXR2hnYXNEWjJMcjFBYmJ3NHJGWDcxaQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-01T09:30:00+09:00"
@@ -735,14 +735,14 @@
   {
    "rank": 9,
    "keyword": "김준수",
-   "prev_rank": 8,
-   "rank_change": "▼1",
+   "prev_rank": 9,
+   "rank_change": "-",
    "traffic": "2000+",
-   "heat_score": 72,
-   "news_count": 53,
+   "heat_score": 68,
+   "news_count": 54,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"‘불후의 명곡 - 2027 신년 기획 : 아티스트 김영임 편’...가장 한국적…\" — RNX뉴스 등 53건이 함께 보도됐어요.",
+   "summary": "\"‘결혼 연기’ 하니, 前연인 김준수와 다시 만났다…결별 10년만 [KBS 연기…\" — 일간스포츠 등 54건이 함께 보도됐어요.",
    "related_naver": [
     "김준수 국악인",
     "김준수 갤러리",
@@ -771,10 +771,6 @@
      "from": "news"
     },
     {
-     "label": "김준수 판소리",
-     "from": "suggest"
-    },
-    {
      "label": "김준수 나이",
      "from": "suggest"
     },
@@ -783,16 +779,20 @@
      "from": "suggest"
     },
     {
-     "label": "김준수 사랑은 눈꽃처럼 가사",
+     "label": "김준수 하니",
+     "from": "suggest"
+    },
+    {
+     "label": "김준수 풍년가",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "‘불후의 명곡 - 2027 신년 기획 : 아티스트 김영임 편’...가장 한국적인 선율로 물들인다! 신승태X구수경, 김준수, 양지은, 최수호, 김태연 출격!",
-     "source": "RNX뉴스",
-     "published_at": "2027-01-01T11:26:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05c3VzZl93V2plNzJxcUw5bk1iLTAxOGJscHlXLU5YVjJjNTk5UWJsYXZBdUFGUEFSNGJ1TVdYd2V2UXJManR2RnZEX2hoT2RuSEVHbWF5ZVgtV3NzS09Sc0x3?oc=5",
+     "title": "‘결혼 연기’ 하니, 前연인 김준수와 다시 만났다…결별 10년만 [KBS 연기대상]",
+     "source": "일간스포츠",
+     "published_at": "2027-01-01T11:36:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zOXVBbGpzblFaemp3bzNDUGVyVXdKSmJ2UWtMU2FnVjhNNmVkNEVEV25IZzhJQkJvRjJ2N0VFeHYwTmlZOXRYTW9XRFhYUDNvdS1ZUXhvS2I1Mkk?oc=5",
      "provider": "google_news"
     },
     {
@@ -829,12 +829,12 @@
   {
    "rank": 10,
    "keyword": "올림픽선수기자촌아파트",
-   "prev_rank": 9,
-   "rank_change": "▼1",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "100+",
-   "heat_score": 39,
+   "heat_score": 36,
    "news_count": 5,
-   "news_new_1h": 1,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"올림픽선수촌 상가 분리 가능…단독 재건축 속도\" — 재경일보 등 5건이 함께 보도됐어요.",
    "related_naver": [
