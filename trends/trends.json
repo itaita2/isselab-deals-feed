@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-01",
- "updated_at": "2027-01-01T19:40:18+09:00",
- "updated_at_unix": 1798800018,
+ "updated_at": "2027-01-01T19:55:37+09:00",
+ "updated_at_unix": 1798800937,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 602,
+   "total": 606,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,7 +33,7 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2027-01-01T19:40:18+09:00"
+  "fetched_at": "2027-01-01T19:55:37+09:00"
  },
  "realtime": [
   {
@@ -227,7 +227,7 @@
    "traffic": "1000+",
    "heat_score": 90,
    "news_count": 99,
-   "news_new_1h": 1,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"서울대, 한 달 만에 또 개인정보 유출…메일 업체 해킹\" — 이투데이 등 99건이 함께 보도됐어요.",
    "related_naver": [
@@ -320,10 +320,10 @@
    "rank_change": "-",
    "traffic": "500+",
    "heat_score": 80,
-   "news_count": 59,
+   "news_count": 57,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"광주광역시남구새마을회, 정미년 새해맞이 떡국 나눔 행사 개최\" — 한국소통저널 등 59건이 함께 보도됐어요.",
+   "summary": "\"광주광역시남구새마을회, 정미년 새해맞이 떡국 나눔 행사 개최\" — 한국소통저널 등 57건이 함께 보도됐어요.",
    "related_naver": [
     "광주광역시 날씨",
     "광주광역시 인구",
@@ -356,11 +356,11 @@
      "from": "suggest"
     },
     {
-     "label": "광주광역시 인구",
+     "label": "광주광역시청",
      "from": "suggest"
     },
     {
-     "label": "광주광역시청",
+     "label": "광주광역시 인구",
      "from": "suggest"
     },
     {
@@ -504,9 +504,9 @@
    "traffic": "1000+",
    "heat_score": 80,
    "news_count": 85,
-   "news_new_1h": 0,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"'문무' 이현욱, 부상 입은 父 김강우에 울컥…백성들 원망에 멱살까지\" — 뉴스1 등 85건이 함께 보도됐어요.",
+   "summary": "\"아버지의 사랑, 빚으로 증명하다 5만달러 카드빚\" — 재경일보 등 85건이 함께 보도됐어요.",
    "related_naver": [
     "아버지 생신선물",
     "박서진아버지별세",
@@ -547,11 +547,18 @@
      "from": "suggest"
     },
     {
-     "label": "아버지를 아버지라 부르지 못하고",
+     "label": "아버지의 집밥",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "아버지의 사랑, 빚으로 증명하다 5만달러 카드빚",
+     "source": "재경일보",
+     "published_at": "2027-01-01T19:07:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE04cXZpaGVub2hsbmlXVFAzZ1BDQjg0RW9ZLS1kVTdLSUFEbVN6eXN0ODZBTW5iOWg3ckZoeDk4NnVmNEg5MThoMDhtWQ?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "'문무' 이현욱, 부상 입은 父 김강우에 울컥…백성들 원망에 멱살까지",
      "source": "뉴스1",
@@ -578,13 +585,6 @@
      "source": "OhmyNews",
      "published_at": "2027-01-01T17:37:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqNEtYbFV1TS11WWMxc2VKZVUweWswbnNRR2VVVzFHTzRLaE9lQllKSHF1NFZzUUlzTEw5bDU4eER3SFQ0MVVvLW9sd0Z5WFRKV2g4emhtcEkwRmhhRTdjOEJhNGowRUU4VUc5QkhiRk40ZzNrUHQ40gF0QVVfeXFMTWZjNkRsZEtBRFN0ZzdVSFNsMURtNTJobTA5el9Kb3Zoc0JJbGhzYXAzc2RFcmpuVThzUGFQQWRsbXZhZkFaaUR3OUhKZEk0Q3FyZXo2WXZqWG9oamV2YURoRjcwUkJic0lNbDFqNG1TQmlQR1o?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "조혜련, 남편과 달콤한 재혼 생활 공개…아버지 향한 후회도",
-     "source": "국제뉴스",
-     "published_at": "2027-01-01T17:19:15+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9taHhYX1h6WGVsSk12N0lqS2JaLTNoVVR6aTNzRDg5UGhlUVpnSHRqR0tydEhVbk9KUXRaN190RWtyVlppVWJJZ2RkRDBGXzZrei02anQzQ1FNRy1DMEdnaFIzSE5Db3Btemd6bDRB?oc=5",
      "provider": "google_news"
     }
    ],
@@ -665,11 +665,11 @@
    "prev_rank": 8,
    "rank_change": "-",
    "traffic": "2000+",
-   "heat_score": 75,
-   "news_count": 52,
+   "heat_score": 76,
+   "news_count": 59,
    "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"서울서 1만 원으로 먹을 수 있는 외식 메뉴 단 ‘3개’뿐…가장 가파르게 오른…\" — 더나은미래 등 52건이 함께 보도됐어요.",
+   "summary": "\"서울서 1만 원으로 먹을 수 있는 외식 메뉴 단 ‘3개’뿐…가장 가파르게 오른…\" — 더나은미래 등 59건이 함께 보도됐어요.",
    "related_naver": [
     "김밥천국",
     "김밥 만들기",
@@ -686,7 +686,7 @@
      "from": "news"
     },
     {
-     "label": "서울서",
+     "label": "3개뿐",
      "from": "news"
     },
     {
@@ -730,24 +730,24 @@
      "provider": "google_news"
     },
     {
-     "title": "\"1만 원 한 장으론 먹을 게 없네\"…서울 대표 외식 메뉴 8개 중 3개만 '1만 원 이하'",
-     "source": "KBC광주방송",
-     "published_at": "2027-01-01T17:50:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQR0Ewb1pTaHZlamZNNFRXQVp5LVM1ZnRIelVBcDVFcFNJNDlVNkFFRGttZGxQTGZzRzJjd1AyU3pNcHRicjBJQTRSTzIwQmRyV3NHV2xiQ2ozeHRKdzN3RERiTmRidnh1TF9hcHE5eVJlbllFR2hxemRBaw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "김밥값 1년 새 5.4% 상승…서울 평균 3,923원",
-     "source": "재경일보",
-     "published_at": "2027-01-01T17:49:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvVEdlR09mOGZBZ0llMG0ycEdNWFNEVnFpb3IwSVFQNDQwS2hPQmhKNk9OWWxfZm9zS1llVjZ3NnZiaUw1SUZOVU15Yw?oc=5",
+     "title": "\"김밥 한 줄 3,923원…가격표 멈춘 채 4,000원 문턱\"",
+     "source": "국제뉴스",
+     "published_at": "2027-01-01T18:15:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JN00tWmlqdDJONUltYjVrVXFoX0RiZmUyRElMSzNlZHNzU3ZaTjhYVEY5VWVPamhpcW1JZTVwenAxZ2RGcWpHOXVQTndScFZkRDBoNVg5bHV1SjRoM2JySjM0VTlrZktUdGliMEVR?oc=5",
      "provider": "google_news"
     },
     {
      "title": "가장 가파르게 오른 외식은 '김밥'...만원 이하 메뉴는 3개뿐",
      "source": "YTN",
-     "published_at": "2027-01-01T17:10:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90a1VQcnhiaFZpRmk4Z0Rvb2R1VndtRnkwakFxUzJneWpKRnNHWUoxVThtWjJSMV82TU1XQTJoaWE0WG4zcFRndTdPZFppN0QyZ1AxSjJxVmxlSFR5OWc?oc=5",
+     "published_at": "2027-01-01T18:07:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LUjNpbXFDNmhHa2ZRWDR0M2NiN1BNY2dtbWo4Y2VyYVpDZlR2dmR2bnVGTkloMUxWUmdTaDBYOWpFQzZtTDYxOUdWb1BuQ3hLQ0hTeGxjOTRXY3JFM3c?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"1만 원 한 장으론 먹을 게 없네\"…서울 대표 외식 메뉴 8개 중 3개만 '1만 원 이하'",
+     "source": "KBC광주방송",
+     "published_at": "2027-01-01T17:50:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQR0Ewb1pTaHZlamZNNFRXQVp5LVM1ZnRIelVBcDVFcFNJNDlVNkFFRGttZGxQTGZzRzJjd1AyU3pNcHRicjBJQTRSTzIwQmRyV3NHV2xiQ2ozeHRKdzN3RERiTmRidnh1TF9hcHE5eVJlbllFR2hxemRBaw?oc=5",
      "provider": "google_news"
     }
    ],
@@ -760,10 +760,10 @@
    "rank_change": "-",
    "traffic": "200+",
    "heat_score": 61,
-   "news_count": 62,
+   "news_count": 61,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"대동 회생신청! 67개사 323억 미수금 막나\" — CTN 등 62건이 함께 보도됐어요.",
+   "summary": "\"대동 회생신청! 67개사 323억 미수금 막나\" — CTN 등 61건이 함께 보도됐어요.",
    "related_naver": [
     "대동모빌리티 매각",
     "대동모빌리티 주가",
@@ -796,15 +796,15 @@
      "from": "suggest"
     },
     {
-     "label": "대동모빌리티 gs100 가격",
-     "from": "suggest"
-    },
-    {
      "label": "대동모빌리티 채용",
      "from": "suggest"
     },
     {
      "label": "대동모빌리티 디시",
+     "from": "suggest"
+    },
+    {
+     "label": "대동모빌리티 매각",
      "from": "suggest"
     }
    ],
@@ -855,7 +855,7 @@
    "traffic": "1000+",
    "heat_score": 69,
    "news_count": 97,
-   "news_new_1h": 2,
+   "news_new_1h": 1,
    "news_provider": "Google News",
    "summary": "\"현대모비스, 새해 첫 경기서 SK에 25점 차 완승\" — 재경일보 등 97건이 함께 보도됐어요.",
    "related_naver": [],
@@ -939,12 +939,12 @@
    "keyword": "김밥",
    "heat_score": 100,
    "peak_heat": 88,
-   "appearances": 10,
+   "appearances": 11,
    "best_rank": 1,
-   "total_heat": 798.0,
-   "news_count": 52,
+   "total_heat": 874.0,
+   "news_count": 59,
    "traffic": "2000+",
-   "summary": "\"서울서 1만 원으로 먹을 수 있는 외식 메뉴 단 ‘3개’뿐…가장 가파르게 오른…\" — 더나은미래 등 52건이 함께 보도됐어요.",
+   "summary": "\"서울서 1만 원으로 먹을 수 있는 외식 메뉴 단 ‘3개’뿐…가장 가파르게 오른…\" — 더나은미래 등 59건이 함께 보도됐어요.",
    "related_naver": [
     "김밥천국",
     "김밥 만들기",
@@ -952,17 +952,42 @@
    ],
    "related_topics": [
     "외식",
-    "서울서",
+    "3개뿐",
     "1만원"
    ],
    "first_seen": "2027-01-01T17:25:18+09:00",
-   "last_seen": "2027-01-01T19:40:18+09:00",
+   "last_seen": "2027-01-01T19:55:37+09:00",
    "in_realtime": true
   },
   {
    "rank": 2,
+   "keyword": "대동모빌리티",
+   "heat_score": 84,
+   "peak_heat": 78,
+   "appearances": 11,
+   "best_rank": 2,
+   "total_heat": 735.0,
+   "news_count": 61,
+   "traffic": "200+",
+   "summary": "\"대동 회생신청! 67개사 323억 미수금 막나\" — CTN 등 61건이 함께 보도됐어요.",
+   "related_naver": [
+    "대동모빌리티 매각",
+    "대동모빌리티 주가",
+    "대동모빌리티 부도"
+   ],
+   "related_topics": [
+    "대구시",
+    "부도",
+    "지원"
+   ],
+   "first_seen": "2027-01-01T17:25:18+09:00",
+   "last_seen": "2027-01-01T19:55:37+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 3,
    "keyword": "김연경",
-   "heat_score": 90,
+   "heat_score": 82,
    "peak_heat": 99,
    "appearances": 8,
    "best_rank": 1,
@@ -977,34 +1002,55 @@
    "in_realtime": false
   },
   {
-   "rank": 3,
-   "keyword": "대동모빌리티",
-   "heat_score": 84,
-   "peak_heat": 78,
-   "appearances": 10,
-   "best_rank": 2,
-   "total_heat": 674.0,
-   "news_count": 62,
-   "traffic": "200+",
-   "summary": "\"대동 회생신청! 67개사 323억 미수금 막나\" — CTN 등 62건이 함께 보도됐어요.",
-   "related_naver": [
-    "대동모빌리티 매각",
-    "대동모빌리티 주가",
-    "대동모빌리티 부도"
-   ],
+   "rank": 4,
+   "keyword": "울산 현대모비스 대 서울 sk",
+   "heat_score": 80,
+   "peak_heat": 87,
+   "appearances": 9,
+   "best_rank": 3,
+   "total_heat": 696.0,
+   "news_count": 97,
+   "traffic": "1000+",
+   "summary": "\"현대모비스, 새해 첫 경기서 SK에 25점 차 완승\" — 재경일보 등 97건이 함께 보도됐어요.",
+   "related_naver": [],
    "related_topics": [
-    "대구시",
-    "부도",
-    "지원"
+    "베즐리",
+    "3점슛",
+    "버저비터"
    ],
    "first_seen": "2027-01-01T17:25:18+09:00",
-   "last_seen": "2027-01-01T19:40:18+09:00",
+   "last_seen": "2027-01-01T19:55:37+09:00",
    "in_realtime": true
   },
   {
-   "rank": 4,
+   "rank": 5,
+   "keyword": "광주광역시",
+   "heat_score": 75,
+   "peak_heat": 86,
+   "appearances": 8,
+   "best_rank": 1,
+   "total_heat": 656.0,
+   "news_count": 57,
+   "traffic": "500+",
+   "summary": "\"광주광역시남구새마을회, 정미년 새해맞이 떡국 나눔 행사 개최\" — 한국소통저널 등 57건이 함께 보도됐어요.",
+   "related_naver": [
+    "광주광역시 날씨",
+    "광주광역시 인구",
+    "광주광역시청"
+   ],
+   "related_topics": [
+    "삼성물산",
+    "재개발",
+    "신가동"
+   ],
+   "first_seen": "2027-01-01T18:10:21+09:00",
+   "last_seen": "2027-01-01T19:55:37+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 6,
    "keyword": "총학생회",
-   "heat_score": 82,
+   "heat_score": 75,
    "peak_heat": 93,
    "appearances": 8,
    "best_rank": 1,
@@ -1019,9 +1065,9 @@
    "in_realtime": false
   },
   {
-   "rank": 5,
+   "rank": 7,
    "keyword": "군인",
-   "heat_score": 80,
+   "heat_score": 73,
    "peak_heat": 92,
    "appearances": 8,
    "best_rank": 1,
@@ -1036,30 +1082,34 @@
    "in_realtime": false
   },
   {
-   "rank": 6,
-   "keyword": "울산 현대모비스 대 서울 sk",
-   "heat_score": 79,
-   "peak_heat": 87,
-   "appearances": 8,
-   "best_rank": 3,
-   "total_heat": 627.0,
-   "news_count": 97,
+   "rank": 8,
+   "keyword": "이투데이",
+   "heat_score": 72,
+   "peak_heat": 93,
+   "appearances": 7,
+   "best_rank": 1,
+   "total_heat": 630.0,
+   "news_count": 99,
    "traffic": "1000+",
-   "summary": "\"현대모비스, 새해 첫 경기서 SK에 25점 차 완승\" — 재경일보 등 97건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    "베즐리",
-    "3점슛",
-    "버저비터"
+   "summary": "\"서울대, 한 달 만에 또 개인정보 유출…메일 업체 해킹\" — 이투데이 등 99건이 함께 보도됐어요.",
+   "related_naver": [
+    "이투데이빌딩",
+    "이투데이 인사",
+    "이투데이 뉴스"
    ],
-   "first_seen": "2027-01-01T17:25:18+09:00",
-   "last_seen": "2027-01-01T19:40:18+09:00",
+   "related_topics": [
+    "신년사",
+    "새해",
+    "인사"
+   ],
+   "first_seen": "2027-01-01T18:25:23+09:00",
+   "last_seen": "2027-01-01T19:55:37+09:00",
    "in_realtime": true
   },
   {
-   "rank": 7,
+   "rank": 9,
    "keyword": "엘니뇨",
-   "heat_score": 78,
+   "heat_score": 72,
    "peak_heat": 85,
    "appearances": 8,
    "best_rank": 1,
@@ -1074,9 +1124,9 @@
    "in_realtime": false
   },
   {
-   "rank": 8,
+   "rank": 10,
    "keyword": "용인반도체클러스터",
-   "heat_score": 78,
+   "heat_score": 71,
    "peak_heat": 87,
    "appearances": 8,
    "best_rank": 1,
@@ -1087,40 +1137,6 @@
    "related_naver": [],
    "related_topics": [],
    "first_seen": "2027-01-01T11:10:25+09:00",
-   "last_seen": "2027-01-01T12:40:19+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 9,
-   "keyword": "김상환",
-   "heat_score": 77,
-   "peak_heat": 99,
-   "appearances": 7,
-   "best_rank": 1,
-   "total_heat": 611.0,
-   "news_count": 91,
-   "traffic": "2000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-01T11:40:19+09:00",
-   "last_seen": "2027-01-01T12:55:22+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 10,
-   "keyword": "대구신문",
-   "heat_score": 75,
-   "peak_heat": 97,
-   "appearances": 7,
-   "best_rank": 2,
-   "total_heat": 595.0,
-   "news_count": 100,
-   "traffic": "5000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-01T11:25:38+09:00",
    "last_seen": "2027-01-01T12:40:19+09:00",
    "in_realtime": false
   }
