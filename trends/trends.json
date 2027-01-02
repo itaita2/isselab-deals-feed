@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-02",
- "updated_at": "2027-01-02T22:25:20+09:00",
- "updated_at_unix": 1798896320,
+ "updated_at": "2027-01-02T22:40:18+09:00",
+ "updated_at_unix": 1798897218,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,52 +22,43 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 9,
-   "total": 567,
+   "ok": 8,
+   "total": 368,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 1,
-   "total": 1,
+   "ok": 2,
+   "total": 10,
    "http": 200
   },
   "news_provider_last": "google_news",
   "news_provider": "Bing News · Google News",
-  "fetched_at": "2027-01-02T22:25:20+09:00"
+  "fetched_at": "2027-01-02T22:40:18+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "브라이튼",
+   "keyword": "맨유 브라이튼",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "200+",
-   "heat_score": 82,
-   "news_count": 89,
-   "news_new_1h": 3,
+   "traffic": "500+",
+   "heat_score": 84,
+   "news_count": 61,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"브라이튼 vs 맨유 경기 생중계 1-0 (전반전): 골!!! 맨유가 실점했습니다\" — Vietnam.vn 등 89건이 함께 보도됐어요.",
+   "summary": "\"브라이튼 vs 맨유 경기 생중계 1-0 (전반전): 골!!! 맨유가 실점했습니다\" — Vietnam.vn 등 61건이 함께 보도됐어요.",
    "related_naver": [
-    "브라이튼 캐리어",
-    "브라이튼 여의도",
-    "브라이튼 n40",
-    "브라이튼 축구",
-    "브라이튼 도서관",
-    "브라이튼 한남",
-    "토트넘 브라이튼",
-    "브라이트너"
+    "맨유 브라이튼 상대전적",
+    "맨유 브라이튼 경기",
+    "맨유 브라이튼 분석"
    ],
    "related_topics": [
     {
-     "label": "오현규",
+     "label": "프리미어리그",
      "from": "news"
     },
     {
-     "label": "토트넘",
-     "from": "news"
-    },
-    {
-     "label": "맨유",
+     "label": "맨체스터",
      "from": "news"
     },
     {
@@ -75,19 +66,23 @@
      "from": "news"
     },
     {
-     "label": "브라이튼 맨유",
+     "label": "유나이티드",
+     "from": "news"
+    },
+    {
+     "label": "맨유 브라이튼 배당",
      "from": "suggest"
     },
     {
-     "label": "브라이튼 캐리어",
+     "label": "맨유 브라이튼 중계",
      "from": "suggest"
     },
     {
-     "label": "브라이튼 감독",
+     "label": "맨유 브라이튼 라인업",
      "from": "suggest"
     },
     {
-     "label": "브라이튼 맨유 분석",
+     "label": "맨유 브라이튼 무료 중계",
      "from": "suggest"
     }
    ],
@@ -114,49 +109,324 @@
      "provider": "google_news"
     },
     {
-     "title": "브라이튼, 18세 반슬리 풀백 영입 임박… 임대 복귀 계획",
-     "source": "懂球帝",
-     "published_at": "2027-01-02T21:11:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1KRDNVcmRtLUxvQ3dmd3JrRGUwX2JSYUVmeTZ1YjlvbVc5U0hRaUI5SDRJU3hLai0xT2x4NEFYT05Rc1BieWtvVGFzZmJ0Y0I2TWZReFh1QQ?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "맨유, 원정 첫 12경기 무승…1973-74시즌 이후 최악",
      "source": "懂球帝",
      "published_at": "2027-01-02T21:05:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05b19hdXdtdVN4dGR0aHJUSER4ckhXOHNhZFhJMF9UTGdaeG1aTXFwZkw4bENqaU1yMjFhWnYxS0syR0FnWC1oY1B6TmZPdWlkZkIxMlE1UQ?oc=5",
      "provider": "google_news"
+    },
+    {
+     "title": "축구 경기 생중계: 브라이튼 vs 맨체스터 유나이티드: 프리미어 리그 19라운드",
+     "source": "Vietnam.vn",
+     "published_at": "2027-01-02T21:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSDRRcVYyUlVQM0E2eXRQMnc3N3BUVUQwWVNvNnFlX2RMcnBhYnFUWFNEX2FlSlpSNWJqNWlqNTlMQXJFcTBSMWdXcnlhUXF2b2Zxc1JkdlNKaV9rZklpVlRFa0daUnJ2XzZDY09Ta19ZNF9UVTFTSTY0Sm5CYTN0cWEyMWVmN1hR?oc=5",
+     "provider": "google_news"
     }
    ],
-   "pub_at": "2027-01-02T21:20:00+09:00"
+   "pub_at": "2027-01-02T21:30:00+09:00"
   },
   {
    "rank": 2,
-   "keyword": "라요 대 아틀레티코",
+   "keyword": "박하선",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "10000+",
-   "heat_score": 93,
-   "news_count": 52,
-   "news_new_1h": 3,
+   "traffic": "100+",
+   "heat_score": 66,
+   "news_count": 18,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"시메오네, 라요전 이강인 선발 제외…교체 명단 포함\" — 재경일보 등 52건이 함께 보도됐어요.",
+   "summary": "\"'5년 만에 하차' 박하선 자리 꿰차더니…'나혼산'까지 접수한 이엘, 일상 공…\" — 텐아시아 등 18건이 함께 보도됐어요.",
+   "related_naver": [
+    "박하선 류수영",
+    "박하선 아이크림",
+    "박하선 나무위키",
+    "박하선 명품",
+    "박하선 자녀",
+    "박하선의 씨네타운",
+    "박하선 하이킥",
+    "류수영 박하선"
+   ],
+   "related_topics": [
+    {
+     "label": "나혼산",
+     "from": "news"
+    },
+    {
+     "label": "스태프에",
+     "from": "news"
+    },
+    {
+     "label": "자리",
+     "from": "news"
+    },
+    {
+     "label": "꿰차더니",
+     "from": "news"
+    },
+    {
+     "label": "박하선 남편",
+     "from": "suggest"
+    },
+    {
+     "label": "박하선 전남편",
+     "from": "suggest"
+    },
+    {
+     "label": "박하선 류수영",
+     "from": "suggest"
+    },
+    {
+     "label": "박하선 나이",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "'5년 만에 하차' 박하선 자리 꿰차더니…'나혼산'까지 접수한 이엘, 일상 공개 ('나혼산')[종합]",
+     "source": "텐아시아",
+     "published_at": "2027-01-02T08:59:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HcF9KOHpVWEM2TnBMYXpiSVRvcWxlYXoyNjJoODJBUF9OM0NGUFd5elNNRFduZkh4TWJrVEk2TFRGM3hzSTFHQWdEVGFEZG90bW9vR2U0OUJUVnc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이엘, 박하선 후임 DJ 두 달…사원증에 월급까지 받고 신났다",
+     "source": "스포츠서울",
+     "published_at": "2027-01-02T06:05:37+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsWjl2Qmt0QUdwQjBTYmZQVDg3VUxkZ1BhbkFjcUo2aVptQlVyWmY2NU9yVEhRbWhpWGNpd3QwUlBTa2I2TDhYbXVGM1RqZlA1LVN2SHAySTk?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "박하선 자리 꿰찬 이엘에 ‘숙직실 수면 사투’ 전현무 뼈있는 조언 “절대 지각 안돼”(나혼산)",
+     "source": "뉴스엔",
+     "published_at": "2027-01-02T05:50:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iUEF0RndpdFNOcDBoZFpzcEN3Q3BDYXdNSWctRnc0TF85VHN5X0FqdGJHOUpSMnktYjFkXzRZdlM3NlBpcjliSmFULVRGZ1RfUGR6OEQ4RGdKdnVTcEtSTkxELW1rUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "박하선 자리 꿰찬 이엘, 하차 새출발 김신영 앞 안정감 자랑 “출입증 생기고 월급 받아”(나혼산)",
+     "source": "뉴스엔",
+     "published_at": "2027-01-02T00:04:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uZTlnbFNNZXlkVU04UEJfbEE1MjB6eFpVcjFWa0pmbFRuM29ZVEFZV21peGx6ZGVOQW41NF9HblNlQlUzVWJEMkZIRXh3dk55SWNVaGdJLUJ0OEQwTG91MjZubk54QQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "박하선, '사치女'라 욕한 사람들 보란 듯이...새해부터 스태프들에 '샤넬 선물' 플렉스→얼마짜리인지 봤더니 [MHN:피드]",
+     "source": "MHN스포츠",
+     "published_at": "2027-01-01T21:09:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16ZjA3dGFJekxtUnhWNHdERS1aUFo4UUFZVVlCZ2drZ2VkNVRsbDVHWlBBajBuQVJKVGhpR1VyaEVDOGVKMS02WlNyMlkycHpyNVZjaUZINnVvMVFpcjUtMUxYQQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-02T21:30:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "이낙연",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 59,
+   "news_count": 9,
+   "news_new_1h": 2,
+   "news_provider": "Google News",
+   "summary": "\"이낙연 전 국무총리, 4일 ‘다시 묻습니다’ 첫 방송\" — 재경일보 등 9건이 함께 보도됐어요.",
+   "related_naver": [
+    "이낙연 나무위키"
+   ],
+   "related_topics": [
+    {
+     "label": "국회",
+     "from": "news"
+    },
+    {
+     "label": "행진",
+     "from": "news"
+    },
+    {
+     "label": "국무총리",
+     "from": "news"
+    },
+    {
+     "label": "민주당",
+     "from": "news"
+    },
+    {
+     "label": "이낙연 근황",
+     "from": "suggest"
+    },
+    {
+     "label": "이낙연 나이",
+     "from": "suggest"
+    },
+    {
+     "label": "이낙연 이재명",
+     "from": "suggest"
+    },
+    {
+     "label": "이낙연의 사유",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "이낙연 전 국무총리, 4일 ‘다시 묻습니다’ 첫 방송",
+     "source": "재경일보",
+     "published_at": "2027-01-02T22:17:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJWjZyUjVhT0FkazYtWU5DR1VrdzBoN0l4MW9MeG5OalNLSXgtMWt5a0MxMVEyRzAzSXRvOVV4VW92RHJIMTEwZTN3UQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이낙연 전 국무총리 방송 진행…“호남 민심이 바뀌고 있다”",
+     "source": "재경일보",
+     "published_at": "2027-01-02T21:50:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mVDFZNmNGM0Z1OGY5N2gxZ2JTakZaaDBMcjdkdjJHUUNBdUZfcERzYXZ2NEZEb0RodERZbWs3X2VINFJRWVk1a1Qxaw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "제3지대서 유튜브 키운 이낙연, 시사 대담 진행자로…4일 저녁 법률방송 첫 방영",
+     "source": "www.dt.co.kr",
+     "published_at": "2027-01-02T17:27:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9EYndIalN1ckpqR3pBckNYNG1lb19PcFR1N2RLRVdLTTNOSEV2Sy1FMU9BY1hVVE44M3k3OEl2Zlh5bi16X3l3bXZORzR2dw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이낙연 \"한준호 임명·박상용 면직은 李 공소취소 빌드업\"",
+     "source": "조선일보",
+     "published_at": "2027-01-02T09:08:23+09:00",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWVBkZDJ0blBTMUdYRDZkXzR3OFBuenczSDRRdWlEa2ZXYWhvYW9WZFl0TWZmWjNRd2FSbUtPWFF2Tks5aXF0RTlJVVpJUlZ3Yl9yaWpmOTdwcTZ1SFhtN1ZGc2lnRG1WOUM2NE9GeVZhYTd2TWlmTzBDRXdpTTRWOUEyUFgwQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[단독] \"전두환 만세, 이낙연 밥벌이였다\"...도 넘은 대선 비방",
+     "source": "JTBC",
+     "published_at": "2027-01-01T08:19:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRTjlHQzQtVTZndjdNX29zcXkxN1NLMGxzdXZGT29qdVVjZ0RrRGRkcDVESS1xV0RWa0VwMWlCbzZFOE1SdGgzTnl4RlNXR2tONThqVA?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-02T21:30:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "쿠팡 플레이",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 68,
+   "news_count": 62,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"스트레이 키즈, 오늘(2일) 오후 5시 고척돔 2회차…쿠팡플레이 독점 생중계\" — 이뉴스코리아 등 62건이 함께 보도됐어요.",
+   "related_naver": [
+    "쿠팡 플레이어",
+    "쿠팡 플레이 중복접속",
+    "쿠팡 플레이 와우 가입비",
+    "쿠팡 플레이 인턴",
+    "쿠팡 플레이 영화받는 법",
+    "쿠팡 플레이 인증하는법",
+    "쿠팡 플레이 다인원",
+    "쿠팡 플레이 구독인원"
+   ],
+   "related_topics": [
+    {
+     "label": "쿠팡플레이",
+     "from": "news"
+    },
+    {
+     "label": "공개",
+     "from": "news"
+    },
+    {
+     "label": "음악",
+     "from": "news"
+    },
+    {
+     "label": "사용료",
+     "from": "news"
+    },
+    {
+     "label": "쿠팡 플레이 pc",
+     "from": "suggest"
+    },
+    {
+     "label": "쿠팡 플레이 영화 추천",
+     "from": "suggest"
+    },
+    {
+     "label": "쿠팡 플레이 폭설",
+     "from": "suggest"
+    },
+    {
+     "label": "쿠팡 플레이 듄 2",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "스트레이 키즈, 오늘(2일) 오후 5시 고척돔 2회차…쿠팡플레이 독점 생중계",
+     "source": "이뉴스코리아",
+     "published_at": "2027-01-02T17:04:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ENl9tcDUzWnZfM2hOX1VHcnd3U2dpTjVjZGp4bEVrUDRIS190aFZHbzhLUXJKWXdNRXE1c0R4YkdBZXNZSkRDQndHaTUtazA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘양띠’ 배두나, 새해부터 강렬 존재감 ‘가족계획2’",
+     "source": "매일경제",
+     "published_at": "2027-01-02T16:57:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZZnlZa01DMEdXVmR5di1aRXhqaV9PQThLcEl3SWRlTFhLSEViemVOOHl4QWZiTkR0cWxKUkZoWHdOOW80R0huNlZPTm5MN2JUVVI3MGVjbGo?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'해리 포터' 4680만 돌파… 원작 넘치지만 스네이프는 갸우뚱",
+     "source": "씨네플레이",
+     "published_at": "2027-01-02T15:59:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BQm8zYmhXcFlmSmpTVFRLbmpqbE1yTkxtOHM2cGFZakVxUk1Bd3ZRRDFEMzk0Wk5UMC15SndPQWxmc1dRaVZPMUlKcExhdGUwRGhxRXJSOXBMZEk?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘가족계획’ 시즌2 5화, 강성(백윤식) 민국 소굴에 뛰어들었다…영수네 결연한 반격",
+     "source": "위키트리",
+     "published_at": "2027-01-02T15:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13a1JnTDQtZEV2NG02Y0VoRDJuZ0J3UHdrU0tzeVlSU1E1cHh5dlpXb2xPdk1EX1BqeTV5OGlKMlNnaEZ3ZEFTT0UyS1gwUVhxWEhyWlp3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘가족계획’ 시즌2 5화 리뷰스틸 공개…배두나 압도적 존재감",
+     "source": "한스경제",
+     "published_at": "2027-01-02T13:20:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pZ0NDR0x2Sl9oNDBVOXRUYkNkZkhvMXBxaTFNWEs3aW1kTzNTOEV4MWpkdUZkS1JhTWhMUkp2WTh2YW1saS1YbElHZG9XUkJSeUJXME1BVXFyc2M1ODJHTzlvc2xGODZEX19j0gFvQVVfeXFMTjcxcVFRLWYyendVMUQzR3RYS3R0SkUweXpLcGpHa0VaZ3Y0dmlmZlV3WmJzU3VvUEQ0VUJHRThncWJid3ZOZ0N6UjV4TGtKZmxCeFo4SU53YUlpdURKLTlVSnhTZkVsWHpaQm5kdzdB?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-02T21:30:00+09:00"
+  },
+  {
+   "rank": 5,
+   "keyword": "라요 대 아틀레티코",
+   "prev_rank": 2,
+   "rank_change": "▼3",
+   "traffic": "10000+",
+   "heat_score": 73,
+   "news_count": 9,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"스페인 언론도 속았다! 선발 점쳤던 이강인, 올해 첫 경기 '벤치 대기'...…\" — 머니투데이 등 9건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
-     "label": "Football",
+     "label": "이강인",
      "from": "news"
     },
     {
-     "label": "All",
+     "label": "바에나",
      "from": "news"
     },
     {
-     "label": "중계",
+     "label": "새해",
      "from": "news"
     },
     {
-     "label": "실시간",
+     "label": "공식발표",
      "from": "news"
     },
     {
@@ -178,52 +448,52 @@
    ],
    "articles": [
     {
-     "title": "시메오네, 라요전 이강인 선발 제외…교체 명단 포함",
-     "source": "재경일보",
-     "published_at": "2027-01-02T22:03:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5CSGdFc1JtdEh2QkVYSFptT2FKdmZYeGh6LVlVTG9QX3NLS2ZmdXE0VFFFYURCQ2pYd3VfbmtOaWcxZ01JczlsWUZ4VQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Espérance de Tunis 대 Bizertin 중계 – Tunisian Ligue Professionnelle 1 실시간 무료 생중계 | All Football",
-     "source": "懂球帝",
-     "published_at": "2027-01-02T22:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qT0lSdFFtTUdGWExmQkZiejJxcGZNXzQ2Qldxdzdwa3NLdUZ1RUEweTZYSUkwSzlPdHMtMFJ1c3gxNW44Q1VUQjdQWDNrRVpI?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "알다프라 대 아지만 클럽 중계 – UAE 프로리그 실시간 무료 생중계 | All Football",
-     "source": "懂球帝",
-     "published_at": "2027-01-02T21:59:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wOFpBcmh0SnlwT2poUkxDLTE1SHJvV0ZCQTZ3STFVQXBRQUJuV2JiWWtKdDUtTzJhZjBtUHJsbllnT0hJTUhuckZEWGFLLW9x?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "스페인 언론도 속았다! 선발 점쳤던 이강인, 올해 첫 경기 '벤치 대기'…\"후반 출격 노린다\"",
-     "source": "네이트",
-     "published_at": "2027-01-02T21:10:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSc2hocG1mSEVIMUxxMHAyOWw3bmhwZXhJb1V2dGhUYmd3Ty1fWlVVZjU4dXI3V2FTMWRrN2VXaUNwaUk4RTlfVmctWlZsRmY2REpDNTFB?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "스페인 언론도 속았다! 선발 점쳤던 이강인, 올해 첫 경기 '벤치 대기'... \"후반 출격 노린다\"",
      "source": "머니투데이",
-     "published_at": "2027-01-02T21:09:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Ud3pWdThydk5JZ3VIcThCRXJCM21KMGVBS1NZcjNXVXdVMFBSeWlJU1B5bEFBaEU3cFhsOUtPSEp3dUpUNFVhSHc1T0hjQk42SHFvWXNuMXRNa19zdEs5UThzbGZYXzJ3cHfSAW9BVV95cUxPcFQwTDB1T1oxQXMza1pZUnZoYms0QmpTQm1YS0xWbmsyZVoyd2RQRUxSSzRuX2VUZVBwcWMtSTgyZG9tMk81TzV2bzBtMkJoMEFsSlgwM0NrelFIaHBpWkdUaEhuajBfX0UtUjF2Vjg?oc=5",
-     "provider": "google_news"
+     "published_at": "2027-01-02T08:10:00+09:00",
+     "url": "https://www.mt.co.kr/sports/2027/01/02/2027010219380547711",
+     "provider": "bing_news"
+    },
+    {
+     "title": "‘2027년엔 더 많은 골과 도움을!’ 이강인, 새해에는 우선 교체로, 아틀레티코vs라요 선발 명단 공개",
+     "source": "풋볼리스트",
+     "published_at": "2027-01-02T07:50:00+09:00",
+     "url": "http://www.footballist.co.kr/news/articleView.html?idxno=218416",
+     "provider": "bing_news"
+    },
+    {
+     "title": "이강인부터 손흥민까지…정미년 주목할 스타는[2027 한국축구②]",
+     "source": "뉴시스",
+     "published_at": "2027-01-02T07:00:00+09:00",
+     "url": "https://www.newsis.com/view/NISX20261231_0003931221",
+     "provider": "bing_news"
+    },
+    {
+     "title": "[오피셜]아틀레티코 마드리드 '공식발표', 이강인 새해 첫 경기부터 날벼락...라요전도 '독박축구'인가, 바에나 소집 명단 제외→ ...",
+     "source": "스포츠조선",
+     "published_at": "2027-01-02T04:45:00+09:00",
+     "url": "https://www.sportschosun.com/football/2027-01-02/202701020100007010000382",
+     "provider": "bing_news"
+    },
+    {
+     "title": "'韓 최고 재능' 이강인 새해 주전 박탈 대위기! \"알바레스와 데이비드 호흡\"…시메오네, 이번에도 경기 당일 뒤집을까",
+     "source": "스포츠조선",
+     "published_at": "2027-01-01T01:00:00+09:00",
+     "url": "https://www.sportschosun.com/football/2027-01-01/202701010100003420000103",
+     "provider": "bing_news"
     }
    ],
    "pub_at": "2027-01-02T21:10:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 6,
    "keyword": "로또1257",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "▼3",
    "traffic": "1000+",
-   "heat_score": 81,
+   "heat_score": 72,
    "news_count": 60,
-   "news_new_1h": 13,
+   "news_new_1h": 9,
    "news_provider": "Google News",
    "summary": "\"로또1257 1등 10명…자동 9명·수동 1명\" — 재경일보 등 60건이 함께 보도됐어요.",
    "related_naver": [
@@ -298,12 +568,12 @@
    "pub_at": "2027-01-02T21:10:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 7,
    "keyword": "brighton đấu với man utd",
-   "prev_rank": 1,
+   "prev_rank": 4,
    "rank_change": "▼3",
    "traffic": "500+",
-   "heat_score": 57,
+   "heat_score": 48,
    "news_count": 3,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -369,14 +639,14 @@
    "pub_at": "2027-01-02T20:50:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 8,
    "keyword": "brighton vs man utd",
-   "prev_rank": 2,
+   "prev_rank": 5,
    "rank_change": "▼3",
    "traffic": "2000+",
-   "heat_score": 78,
+   "heat_score": 69,
    "news_count": 59,
-   "news_new_1h": 2,
+   "news_new_1h": 1,
    "news_provider": "Google News",
    "summary": "\"브라이튼 vs 맨유 경기 생중계 1-0 (전반전): 골!!! 맨유가 실점했습니다\" — Vietnam.vn 등 59건이 함께 보도됐어요.",
    "related_naver": [],
@@ -454,12 +724,12 @@
    "pub_at": "2027-01-02T20:40:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 9,
    "keyword": "ไบรตัน พบ แมนยู",
-   "prev_rank": 3,
+   "prev_rank": 6,
    "rank_change": "▼3",
    "traffic": "1000+",
-   "heat_score": 50,
+   "heat_score": 41,
    "news_count": 1,
    "news_new_1h": 0,
    "news_provider": "Bing News",
@@ -491,16 +761,16 @@
    "pub_at": "2027-01-02T20:40:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 10,
    "keyword": "더 시즌즈",
-   "prev_rank": 4,
+   "prev_rank": 7,
    "rank_change": "▼3",
    "traffic": "200+",
-   "heat_score": 65,
-   "news_count": 97,
+   "heat_score": 56,
+   "news_count": 96,
    "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"임영웅, '더 시즌즈'서 10곡 라이브…성시경과 첫 듀엣\" — 재경일보 등 97건이 함께 보도됐어요.",
+   "summary": "\"임영웅, '더 시즌즈'서 10곡 라이브…성시경과 첫 듀엣\" — 재경일보 등 96건이 함께 보도됐어요.",
    "related_naver": [
     "더 시즌즈 방청",
     "더 시즌즈-성시경의 고막남친",
@@ -583,288 +853,6 @@
     }
    ],
    "pub_at": "2027-01-02T20:30:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "서울빛초롱축제",
-   "prev_rank": 6,
-   "rank_change": "▼2",
-   "traffic": "200+",
-   "heat_score": 52,
-   "news_count": 21,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"광화문 미디어파사드는 3일까지…청계천 등불은 31일까지\" — 뉴스인스페이스 등 21건이 함께 보도됐어요.",
-   "related_naver": [
-    "서울 빛초롱축제 시간",
-    "서울빛초롱축제 주차",
-    "서울빛초롱축제 점등시간",
-    "서울빛초롱축제 포켓몬",
-    "서울 빛초롱축제 위치",
-    "서울빛초롱축제 2026",
-    "청계천 서울빛초롱축제",
-    "2026 서울빛초롱축제"
-   ],
-   "related_topics": [
-    {
-     "label": "광화문",
-     "from": "news"
-    },
-    {
-     "label": "청계천",
-     "from": "news"
-    },
-    {
-     "label": "서울윈터페스티벌",
-     "from": "news"
-    },
-    {
-     "label": "서울의",
-     "from": "news"
-    },
-    {
-     "label": "서울빛초롱축제 2026",
-     "from": "suggest"
-    },
-    {
-     "label": "서울빛초롱축제 기간",
-     "from": "suggest"
-    },
-    {
-     "label": "서울빛초롱축제 포켓몬",
-     "from": "suggest"
-    },
-    {
-     "label": "서울빛초롱축제 위치",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "광화문 미디어파사드는 3일까지…청계천 등불은 31일까지",
-     "source": "뉴스인스페이스",
-     "published_at": "2027-01-02T16:53:28+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWQ0EtSjJiZkhpYVFlUmRvdjdYZGdOdzl2ZG9VbkRTQkFfcTR4T3Q2SVpESS1QWmppcWVzVTA4ekJLMXl5bk91cUxfeGI3QmFleUFGYlE4UTRWS1JhT0gybkJkb2RkaE5pWFFZ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[주말여행가이드] 빛으로 물든 겨울 서울…광화문 마켓·청계천·서울광장 1박2일",
-     "source": "강릉뉴스",
-     "published_at": "2027-01-02T11:48:17+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqYURvQ1UxOFNibTlGLXREejF6dHczcW1EZWNXY2JFeXFLM3BkMlFoVktBRURqVlBYNnZjaUxrOU1CeEI4S0pkZkw4NmItaDJ5QU00MnMyRTRFa0Y3N3JYLTZXbzVKLVFBQ1BQMFNWOA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "\"역에서 1분 거리에 이런 야경이?\"... 340만 명 찾는 무료 겨울빛 축제",
-     "source": "아던트뉴스",
-     "published_at": "2027-01-02T10:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Dc1ZYNHNzLVRMMU5fUTBUd2FCRXNUUnk4VE14X25tZzFNaUhzMjJBZFFLdVpJMUlBdU9QWlVLVHlYb29OdGktdmFlVXpKNVN1cDdRQ19oVUdDdkRXWEpmdlcyRUVHYnU3X1JTNEtwWdIBc0FVX3lxTE5ta2FiMFZSdzdqSUFiRWtFOEZyZFhxQzM1cF9QU3l6UENjTWozQ2g2Z1BjbkVvTjdWWlRsZ2oxNnlwRWV5RGV1cHQ5VUxzdWtqY2hpalF2ZzlIWEg0MktNV0NhT1ZYNk5nWTVCVGJhSGUtQlU?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "새해 겨울방학 어디 갈까…서울 곳곳 겨울축제·무료 체험 풍성",
-     "source": "서울경제",
-     "published_at": "2027-01-01T18:03:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2OG9pMDlyWmhsY1Q4VmtfRTc3WnJHNU02bHNCYzdDTmR3Y0JYQWFiUTFLQmZSaW1ScUlwZDNudURZekhlOXN1WXlFX2hNYTVoQUHSAVNBVV95cUxQYU1OZ0dXUW1TYTZfajN0cU82WWNKSmdjRTNTa3UydDJQbnEzQnYyT3MtTU1vS3FGbVRJdkZvbnZSLUdpbXUzcmZSQjRkb0cwcC13Yw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[포토] 영하 한파 녹인 광화문·청계천 불빛… 연말연시 시민 발길 이어져",
-     "source": "이코노미톡뉴스",
-     "published_at": "2027-01-01T17:38:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SVVlfWnRINXNvSlZ2dWpxWUI1TGZzdXdRMDJUR2NLYlJ6UHRVUkRaa2pvTk9hOC1iTzE4enFrdC1RSnY2c0RzOHV5T2w5d3ZCdmN3RXR6RGVWWDRuQnduUGI4ZlVId1hIbVZoMnRR?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-02T20:10:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "백화점",
-   "prev_rank": 7,
-   "rank_change": "▼2",
-   "traffic": "200+",
-   "heat_score": 59,
-   "news_count": 98,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"“람보르기니 한 대? 2만원이면 되지”…백화점으로 들어온 미니 슈퍼카\" — 매일경제 등 98건이 함께 보도됐어요.",
-   "related_naver": [
-    "롯데백화점",
-    "신세계백화점",
-    "현대백화점",
-    "대구 신세계백화점",
-    "판교 현대백화점",
-    "롯데백화점 본점",
-    "대전 신세계백화점",
-    "울산 현대백화점"
-   ],
-   "related_topics": [
-    {
-     "label": "새해",
-     "from": "news"
-    },
-    {
-     "label": "롯데백화점",
-     "from": "news"
-    },
-    {
-     "label": "3사",
-     "from": "news"
-    },
-    {
-     "label": "최대",
-     "from": "news"
-    },
-    {
-     "label": "백화점 영어로",
-     "from": "suggest"
-    },
-    {
-     "label": "백화점 매출 순위",
-     "from": "suggest"
-    },
-    {
-     "label": "백화점 세일",
-     "from": "suggest"
-    },
-    {
-     "label": "백화점 일본어",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "“람보르기니 한 대? 2만원이면 되지”…백화점으로 들어온 미니 슈퍼카",
-     "source": "매일경제",
-     "published_at": "2027-01-02T20:13:34+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VcUFIX2ZsUmx2c3lYcmM3ZHRvRTNjbG9kbldqWDk1ZGo4Ry1tcGpYNDNaYmhaU1FDOVVYbWtQd0MyODZYVjZYMGR2bjM5T1BJcGt4ZlFR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "호황에도 주춤, 불황에도 선전···희비 엇갈린 유통가",
-     "source": "이뉴스투데이",
-     "published_at": "2027-01-02T16:38:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xdUo5R3BXajZ5Q3g3Znl2RHhTRHVicUpPT05SOHQ5bTRLRnFSUWJXUzV5c1hVWGxDNS02WEN4R2dnRV9HV3dPVnRWTDE2bWpRNlFJd2ZCZ2cyc01vRDYzRFM3alpjRlFXYUZYQjd2c2zSAXRBVV95cUxQUHl0SVg2QlE2S0pudEdpa2pQS1I5VlY0UU5vZHQtSWFhVGxMYnQ3NEVpM1o5M2VSVmhwOTAzUGhDT1UyXzVmUjk4eDNMZTF0NkhINm81ODJzei1uUmtIWjlpMnZXekRsY2hza1U2c2k5VE81Vg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "백화점 매출 6% 감소에도 현대백화점 주목…면세점·지누스가 살렸다",
-     "source": "핀포인트뉴스",
-     "published_at": "2027-01-02T16:18:34+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EOWF5TVQ4eGdiOW1mSVNidXZ0OVVpTTR1cU1yNDdRRTRPOFYxYmtVNU5henh6OVlDNVQ0YzVGUldPQ0hDb1Bac29ybjdqaDdrdGsxM0pZTUlHYmwxMzhINFhHWEo4MHFYdGNheHJDQ3JKZDg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "백화점 매출은 줄었는데 이익은 방어…신세계 주가 반전 가능할까",
-     "source": "핀포인트뉴스",
-     "published_at": "2027-01-02T16:14:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYNlRtQ2M4cm54ZjFpbFlxTGxiVGJqaUUzNWFsNEhzdW5CaDZoRkUyV1Q2aXJfY29WZGpRclhqZ3RmU2lvSm9rRmNrcDBhdTN4TlNScE54Z0dQV2xfcWMtRkk2dk0wQnRLRVlKMkx2aHp1Mlk?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "롯데쇼핑 영업이익 35% 급감 전망…증권사는 왜 매수 유지했나",
-     "source": "핀포인트뉴스",
-     "published_at": "2027-01-02T16:08:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rLXlQNkx0eVN6WDIzaHhuWGV5ems5UFloN19CWnlJajJRd1ozcHRZTzY1RFVJN01lLVBSazRRenZXbW5LSTVvSUhIN3g4b3ZOWlpSUmllNjVWYlBzOXh3OXFvOGNhTVU5WnhZQm5OQm12c2c?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-02T19:50:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "가처분",
-   "prev_rank": 8,
-   "rank_change": "▼2",
-   "traffic": "500+",
-   "heat_score": 59,
-   "news_count": 88,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"국회 탄핵소추위원단 “조희대 대법원장 직무복귀 가처분 추진 중단해야”\" — 경기매일 등 88건이 함께 보도됐어요.",
-   "related_naver": [
-    "가처분 뜻",
-    "가처분소득",
-    "한동훈 가처분",
-    "가처분 신청 뜻",
-    "가처분 신청",
-    "가처분소득 뜻",
-    "렌 가처분",
-    "고려아연 가처분"
-   ],
-   "related_topics": [
-    {
-     "label": "조희대",
-     "from": "news"
-    },
-    {
-     "label": "신청",
-     "from": "news"
-    },
-    {
-     "label": "정지",
-     "from": "news"
-    },
-    {
-     "label": "탄핵소추단",
-     "from": "news"
-    },
-    {
-     "label": "가처분소득",
-     "from": "suggest"
-    },
-    {
-     "label": "가처분 뜻",
-     "from": "suggest"
-    },
-    {
-     "label": "가처분소득 뜻",
-     "from": "suggest"
-    },
-    {
-     "label": "가처분신청 뜻",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "국회 탄핵소추위원단 “조희대 대법원장 직무복귀 가처분 추진 중단해야”",
-     "source": "경기매일",
-     "published_at": "2027-01-02T21:00:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BVjVpSGVDbm8wNHd1M1ozbV9NNmY3V0VHMVZmNW1TSndKMUp4Z3UyZTRCczN2Smg1RWs5V1pwUzBtWEVueTRoeEhzVWxGQVFFTG9KMmtHdUlOcWs2QUxKeE9pVWJLVWM?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "조희대 탄핵소추단, 가처분 신청 가능성에 “파면 가능성 더 커질 것”",
-     "source": "헤럴드경제",
-     "published_at": "2027-01-02T20:30:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsNlBCRm5hZkdEem04bXc4YloyTFhITHlVRmN6VEtmQVhwTzJwQmNiSl9TVHNHWDAtR1d4dEVUbDlXOVJqZzdRTG1qNlZ1a21MSE4tOUtR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "조희대 가처분 검토 놓고 공방…\"노골적 시간끌기\" vs \"방어권\"",
-     "source": "JTBC",
-     "published_at": "2027-01-02T19:40:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84WVdFQ2lkaDJhMmVTajlTN3ZINjZFakN2a2h1cjZycDFxeHdoRzhveS1YT3Vjb3pmWURvVHBvOGtmSjNTQzdhak92OE1JQ0Jsd2x5Sg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "민주 \"조희대 가처분, 시간끌기\"…국힘 \"노골적 압박\"",
-     "source": "연합뉴스TV",
-     "published_at": "2027-01-02T19:22:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KaXVybkExT2JLSEFhXzE5aVU4am5tZU5jWFNpRGNWR2VSRGV5U01SUnRrYXhGSmtINW5DN2JFcnRjOGVCdXZiT2g2Rm93bTJwdGJrZi1QSWNvTEhuSG1ULTA2dDlkMVk?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "조희대 '직무정지 가처분' 저울질...헌재, 가능 여부 '신중'",
-     "source": "YTN",
-     "published_at": "2027-01-02T19:09:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HZVhjZVRUMmhMS2l0ZlRiQ3NsMXhib0RpWUNfbXQ5bWNaNFczTjJVWE9mTDU4Q3V4Sk01aFQ4eXNxYzNMcE5mV240N1p6Si1vcEszMGtFOFhJcHNCVmc?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-02T19:20:00+09:00"
   }
  ],
  "daily": [
