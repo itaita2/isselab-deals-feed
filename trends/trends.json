@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-02",
- "updated_at": "2027-01-02T09:36:30+09:00",
- "updated_at_unix": 1798850190,
+ "updated_at": "2027-01-02T09:40:19+09:00",
+ "updated_at_unix": 1798850419,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 687,
+   "total": 688,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,14 +33,14 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2027-01-02T09:36:30+09:00"
+  "fetched_at": "2027-01-02T09:40:19+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "드레스",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 96,
    "news_count": 92,
@@ -132,8 +132,8 @@
   {
    "rank": 2,
    "keyword": "우주소녀",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 88,
    "news_count": 42,
@@ -226,14 +226,14 @@
   {
    "rank": 3,
    "keyword": "전기 자동차",
-   "prev_rank": 1,
-   "rank_change": "▼2",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 92,
-   "news_count": 64,
-   "news_new_1h": 4,
+   "news_count": 65,
+   "news_new_1h": 5,
    "news_provider": "Google News",
-   "summary": "\"테슬라, 새해 첫날 전기차 가격 인상…최대 170만 원 올라\" — BBS불교방송 등 64건이 함께 보도됐어요.",
+   "summary": "\"새해 첫날 오른 테슬라 가격, 소비자 신뢰는 얼마인가?\" — 시사매거진 등 65건이 함께 보도됐어요.",
    "related_naver": [
     "전기 자동차 보험료 차이",
     "전기 자동차 배터리 종류",
@@ -280,6 +280,13 @@
    ],
    "articles": [
     {
+     "title": "새해 첫날 오른 테슬라 가격, 소비자 신뢰는 얼마인가?",
+     "source": "시사매거진",
+     "published_at": "2027-01-02T09:36:15+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wdGxJT3EzNXRiTWFXcnVJc2RSeXhfT0V2dE44RjRnRThrNTVwTEV0RWJob2ZqYVR5d3hmVG5iQnE4U0xxUFVxRG5fcmxqSk9OVS02b3FWOFYyV0RIeDVVZjln?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "테슬라, 새해 첫날 전기차 가격 인상…최대 170만 원 올라",
      "source": "BBS불교방송",
      "published_at": "2027-01-02T09:06:40+09:00",
@@ -306,13 +313,6 @@
      "published_at": "2027-01-02T08:44:21+09:00",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11STFOdEJPbWxjRklTTDdDNGYxV0NrV3lYakNTbHVOSi1EWDRKXzg5S3drNGQ0ck9fSFFLbEU1dG5CUTM3TDZ3cE5ZeWlna29EdzVUcXNQNzJBN3dGaVBxZGJoNmRPVlJQcXfSAW5BVV95cUxNc3d2X1U0REszNGhlQ1ZIUWl0cE5DdXlQSS1rbHFJY0paM0FrcHFPQm9RdVQyZzVfV2ZMNVc1Q1FzbEQzdjB0ZEo1TDY4d0lPT2tlZVhGanNwUjNjcjJ3SXVSemY2amszTndLV3hXZw?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "테슬라, 독일서 최대 규모 전력 거래 계약 확보…유럽 에너지 시장 공략 본격화",
-     "source": "제민일보",
-     "published_at": "2027-01-02T08:24:07+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPWUNlTzBaUktXSjQ2Y1dFY3pKb3BTMVhUSkhhdXNnUXVLZVo0bXplX1hVWjJXOTdpVG1DTGdpZUowcXI1TS1QY2hZSHV5cTR5Qi1KSDRJNUxaYXF3SlYzUTdaOGZFaFk?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T08:20:00+09:00"
@@ -320,8 +320,8 @@
   {
    "rank": 4,
    "keyword": "사기",
-   "prev_rank": 2,
-   "rank_change": "▼2",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 87,
    "news_count": 89,
@@ -414,14 +414,14 @@
   {
    "rank": 5,
    "keyword": "광주시",
-   "prev_rank": 3,
-   "rank_change": "▼2",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 79,
-   "news_count": 92,
+   "news_count": 91,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"전남광주시, 광주미래차모빌리티진흥원 제8대 원장에 정광복씨 선임\" — 브레이크뉴스 등 92건이 함께 보도됐어요.",
+   "summary": "\"전남광주시, 광주미래차모빌리티진흥원 제8대 원장에 정광복씨 선임\" — 브레이크뉴스 등 91건이 함께 보도됐어요.",
    "related_naver": [
     "광주 신세계백화점",
     "광주시청",
@@ -508,12 +508,12 @@
   {
    "rank": 6,
    "keyword": "야구선수",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 66,
    "news_count": 41,
-   "news_new_1h": 1,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"1박2일 심우준, 예능감 폭발\" — bnt뉴스 등 41건이 함께 보도됐어요.",
    "related_naver": [
@@ -536,11 +536,11 @@
      "from": "news"
     },
     {
-     "label": "1박",
+     "label": "1박2일",
      "from": "news"
     },
     {
-     "label": "2일",
+     "label": "1박",
      "from": "news"
     },
     {
@@ -602,8 +602,8 @@
   {
    "rank": 7,
    "keyword": "삼성 라이온즈",
-   "prev_rank": 4,
-   "rank_change": "▼3",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 74,
    "news_count": 52,
@@ -622,7 +622,11 @@
    ],
    "related_topics": [
     {
-     "label": "우승",
+     "label": "삼성라이온즈",
+     "from": "news"
+    },
+    {
+     "label": "FA",
      "from": "news"
     },
     {
@@ -630,11 +634,7 @@
      "from": "news"
     },
     {
-     "label": "삼성라이온즈",
-     "from": "news"
-    },
-    {
-     "label": "FA",
+     "label": "구자욱",
      "from": "news"
     },
     {
@@ -696,14 +696,14 @@
   {
    "rank": 8,
    "keyword": "그냥사람친구",
-   "prev_rank": 5,
-   "rank_change": "▼3",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 63,
-   "news_count": 64,
-   "news_new_1h": 8,
+   "news_count": 65,
+   "news_new_1h": 9,
    "news_provider": "Google News",
-   "summary": "\"이서진, 운전 잘한다더니 렌트카 긁었다! 한지민 구박 '폭발'\" — 뉴스버즈 등 64건이 함께 보도됐어요.",
+   "summary": "\"이서진, 운전 잘한다더니 렌트카 긁었다! 한지민 구박 '폭발'\" — 뉴스버즈 등 65건이 함께 보도됐어요.",
    "related_naver": [
     "그냥사람친구 재방송",
     "그냥사람친구 결방",
@@ -771,17 +771,17 @@
      "provider": "google_news"
     },
     {
+     "title": "박정수 벨기에 여행서 밝힌 소원 “우리 엄마처럼 사는 것”",
+     "source": "재경일보",
+     "published_at": "2027-01-02T09:06:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5HQ0xtLUktUVhtV3RCTTgtWGdscGlDZUJCbE91aTZBLUlZUFNHZ3I2NGozNGx4aE01TW82cGNJN0huX3FVVTQ0SHd0WQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "김용건·박정수, 벨기에 사진 콘테스트 1등…초콜릿 획득 (‘그사친’)",
      "source": "MHN스포츠",
      "published_at": "2027-01-02T08:55:54+09:00",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SbWFaZVlKREs4TWdCb1I4UWVzYlZZUDdyTU12UmJjb3pyWWtPd25kbjZVaDRaYlVkeWJ1TC1aamoycVYwQmQ2ZmNQTldwejBqU2VRazktc0RsQTBLXzc4eDNwMA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "그냥사람친구, 벨기에 초콜릿 3종 대결",
-     "source": "bnt뉴스",
-     "published_at": "2027-01-02T08:53:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DS0J5NWRfZHU5NXlzbS1DS2Y0OEFWQ09jaElGTnRIa1R6ZjdmYzVmc0oxa0ZBSC1FOW5VVEhzcVVLNXNLOGZWd1E0MGR4SDdxd0toNVI4emZUNGg3T2VPcWx3Tk4?oc=5",
      "provider": "google_news"
     }
    ],
@@ -790,8 +790,8 @@
   {
    "rank": 9,
    "keyword": "두나무",
-   "prev_rank": 6,
-   "rank_change": "▼3",
+   "prev_rank": 9,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 63,
    "news_count": 91,
@@ -884,8 +884,8 @@
   {
    "rank": 10,
    "keyword": "안세영",
-   "prev_rank": 7,
-   "rank_change": "▼3",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 70,
    "news_count": 60,
@@ -920,10 +920,6 @@
      "from": "news"
     },
     {
-     "label": "안세영 남친",
-     "from": "suggest"
-    },
-    {
      "label": "안세영 재산",
      "from": "suggest"
     },
@@ -933,6 +929,10 @@
     },
     {
      "label": "안세영 경기 일정",
+     "from": "suggest"
+    },
+    {
+     "label": "안세영 나이",
      "from": "suggest"
     }
    ],
@@ -1154,5 +1154,5 @@
   "news_count": 10,
   "at": "2027-01-01T23:55:19+09:00"
  },
- "daily_runs": 40
+ "daily_runs": 41
 }
