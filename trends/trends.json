@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-02",
- "updated_at": "2027-01-02T15:25:18+09:00",
- "updated_at_unix": 1798871118,
+ "updated_at": "2027-01-02T15:40:20+09:00",
+ "updated_at_unix": 1798872020,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 430,
+   "total": 385,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,16 +33,16 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2027-01-02T15:25:18+09:00"
+  "fetched_at": "2027-01-02T15:40:20+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "입양",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "100+",
-   "heat_score": 76,
+   "prev_rank": 1,
+   "rank_change": "-",
+   "traffic": "200+",
+   "heat_score": 79,
    "news_count": 50,
    "news_new_1h": 2,
    "news_provider": "Google News",
@@ -132,13 +132,107 @@
   },
   {
    "rank": 2,
-   "keyword": "윤이나",
+   "keyword": "천마산",
    "prev_rank": null,
    "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 69,
+   "news_count": 30,
+   "news_new_1h": 2,
+   "news_provider": "Google News",
+   "summary": "\"천마산서 고교생 50ｍ 추락사…해돋이 뒤 하산 중 사고\" — 재경일보 등 30건이 함께 보도됐어요.",
+   "related_naver": [
+    "천마산 전망대",
+    "천마산 등산코스",
+    "천마산 날씨",
+    "천마산역",
+    "천마산강장어",
+    "천마산 일출",
+    "천마산 사고",
+    "인천 천마산"
+   ],
+   "related_topics": [
+    {
+     "label": "천마산서",
+     "from": "news"
+    },
+    {
+     "label": "해맞이",
+     "from": "news"
+    },
+    {
+     "label": "숨져",
+     "from": "news"
+    },
+    {
+     "label": "새해",
+     "from": "news"
+    },
+    {
+     "label": "천마산 사망",
+     "from": "suggest"
+    },
+    {
+     "label": "천마산 추락사",
+     "from": "suggest"
+    },
+    {
+     "label": "천마산 추락",
+     "from": "suggest"
+    },
+    {
+     "label": "천마산 추락 사고",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "천마산서 고교생 50ｍ 추락사…해돋이 뒤 하산 중 사고",
+     "source": "재경일보",
+     "published_at": "2027-01-02T15:20:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1yMEVxMVpLT0FpU1RVaVhOb01XSG9iYnFiYjNBRS01LWR5ZS03ZWVydldQd25Wajk3ejJSRXJDT0pFbEllY2VxN1BCRQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "새해 첫날 해맞이 산행 나선 고등학생, 천마산서 추락해 숨져",
+     "source": "아시아경제",
+     "published_at": "2027-01-02T15:18:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SMy04UU9YVkxGTjJXSWp6bHhuaFlEZExCY2dULVRTV19JQ01tc0g0RlRiVTJPNnR5ZTA5dHplRFRNelkwN1pKZXlBV0tSR3FQS1FvNGlHbmJJNEVkVy1ESQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "해맞이 후 남양주 천마산서 하산하던 10대 추락해 숨져",
+     "source": "국민일보",
+     "published_at": "2027-01-02T14:24:09+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLNHRndmFHY3RWU2xNbGF6LVhpR0tGbnJyajl6eTQ4MGZNSVJodXNHc2VlNWJ6M2RhQnFUVEZlWDAwSEFjYXNXOUppVWJXb0VhMEgzRzFraTY?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "새해 일출 보러 갔다가…천마산서 하산하던 고교생 추락사",
+     "source": "시애틀N",
+     "published_at": "2027-01-02T13:56:34+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1mYWF6MUl2a1ZuSlZNUG0wNXRtMVFaekFJZXZDNWQzNTFLMDM0MDRCNkFDQkdNY1pqLUhORF8yMjAwSEZlSjNjNGxFRWY?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "친구들과 새해 첫날 해맞이 보러 산 오른 고교생, 하산길에 추락해 숨져",
+     "source": "한국일보",
+     "published_at": "2027-01-02T12:48:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vYmlvV0VXenhXeVJBY25LbTUzS2hHZjdnZjhIc3RQRnJNUEJ5X0I5aWVkM01wUkdrWmFBTWsxQWxURzh1VFFRZVJzVWtOMF9pLW5tdXY5VUJlQ2JjNVRqRUdoOEFDQ1d0bmNaNlRn0gFzQVVfeXFMUHotTmRGaXlNWTZXVl85RVo5eFFGUHR4VWJFY1ZrZTMyV1FsOGhqejJydlUwa2xaaEhmeFlFcUU3V2ctU0ZKYU84LWQ0X3FfQlVSWGl2QWY5dmhockJOY19telBXVy1iWVNRYzNRYnlVSFRpcw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-02T14:20:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "윤이나",
+   "prev_rank": 2,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 74,
+   "heat_score": 71,
    "news_count": 37,
-   "news_new_1h": 1,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"\"경기 기쁨이 아픈 아이들 희망으로\"…윤이나·팬카페 '매칭 그랜트' 기부, 누…\" — https://www.asportstv.kr/ 등 37건이 함께 보도됐어요.",
    "related_naver": [
@@ -225,12 +319,12 @@
    "pub_at": "2027-01-02T14:10:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "대구 한국가스공사 대 수원 kt",
-   "prev_rank": 1,
-   "rank_change": "▼2",
+   "prev_rank": 3,
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 63,
+   "heat_score": 60,
    "news_count": 3,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -292,24 +386,20 @@
    "pub_at": "2027-01-02T13:50:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "고양 소노 대 부산 kcc",
-   "prev_rank": 2,
-   "rank_change": "▼2",
+   "prev_rank": 4,
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 69,
-   "news_count": 15,
+   "heat_score": 66,
+   "news_count": 14,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"고양 소노 대 부산 KCC, 손창환 감독 “재도는 괜찮다”\" — 재경일보 등 15건이 함께 보도됐어요.",
+   "summary": "\"고양 소노 대 부산 KCC, 손창환 감독 “재도는 괜찮다”\" — 재경일보 등 14건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
      "label": "이동근",
-     "from": "news"
-    },
-    {
-     "label": "허훈",
      "from": "news"
     },
     {
@@ -318,6 +408,10 @@
     },
     {
      "label": "3점포",
+     "from": "news"
+    },
+    {
+     "label": "허훈",
      "from": "news"
     },
     {
@@ -353,13 +447,6 @@
      "provider": "google_news"
     },
     {
-     "title": "[웜업터뷰] 깊어지는 KCC의 고민 “허훈 시간 더 걸릴 것”",
-     "source": "점프볼",
-     "published_at": "2027-01-02T13:47:37+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Db0FwVDA4ZXZmcF9hZWVnUnYwMWxJbWlueVhBa211SUhrQjE2NGMyX3ZMSmo4NUJ0b3gyOFFIREVUVE5OZmtpaWFPck9Rc29SS3NRaXlHY3FBSmNnSzExTks0V1BHQ1luZHp1dDV6bnk2bS1j?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "지옥의 일정 치르는 소노, 손창환 감독의 걱정 \"에너지 떨어져가는 게 보인다\"",
      "source": "루키",
      "published_at": "2027-01-02T13:47:09+09:00",
@@ -372,17 +459,24 @@
      "published_at": "2027-01-02T13:43:58+09:00",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96UGZBQkZKTHFYQjJ4Rmg4enJ2VUJMZVBTbVkzNmVGT0F5ZWc0a0xMbENVak1vNVZXR3dGMW1MM1dfU2hwVzBvSC1Gc0x5OHNUT0o3LWJ3TF9vVHA1Vll2YXl5X195QnFsSlI3Q21OS0JBZUd1MHc?oc=5",
      "provider": "google_news"
+    },
+    {
+     "title": "허훈 없이 소노 만나는 KCC, 이상민 감독 \"공격보다 수비에 신경 쓰려고 한다\" [고양 현장]",
+     "source": "스타뉴스",
+     "published_at": "2027-01-02T13:39:26+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Qb0E5aTBYc2tiWFAxWUJ6NzFCaTVyb3B6aWFacDR2eTdReHFHekE2aXl2NkxLN3pXUlRkbVVUSWZPaG5SX2xPOTNWenRlRFlDVEFERVN5OG5CT21xYWN6NmY3dVdpVFJwNFEweTA4cW1GSll6ZFE?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T13:40:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "송지호 바다하늘길",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 5,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 54,
+   "heat_score": 51,
    "news_count": 10,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -471,16 +565,16 @@
    "pub_at": "2027-01-02T13:10:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "김해시",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 6,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 65,
-   "news_count": 94,
+   "heat_score": 62,
+   "news_count": 96,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"김해 대범농장 노하현 대표, 이웃돕기 성금 500만원 기탁\" — 축산신문 등 94건이 함께 보도됐어요.",
+   "summary": "\"김해 대범농장 노하현 대표, 이웃돕기 성금 500만원 기탁\" — 축산신문 등 96건이 함께 보도됐어요.",
    "related_naver": [
     "김해시청",
     "김해 신세계백화점",
@@ -565,16 +659,16 @@
    "pub_at": "2027-01-02T13:10:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "한화솔루션",
-   "prev_rank": 3,
-   "rank_change": "▼4",
+   "prev_rank": 7,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 59,
-   "news_count": 39,
+   "heat_score": 56,
+   "news_count": 37,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"\"중국이 생산 줄인다더니\"…일주일 새 35% 폭등한 이 종목\" — 마켓인 등 39건이 함께 보도됐어요.",
+   "summary": "\"\"중국이 생산 줄인다더니\"…일주일 새 35% 폭등한 이 종목\" — 마켓인 등 37건이 함께 보도됐어요.",
    "related_naver": [
     "한화솔루션 주가",
     "한화솔루션 채용",
@@ -635,13 +729,6 @@
      "provider": "google_news"
     },
     {
-     "title": "[마감분석] 한화솔루션 보합세 기록 전일 대비 2만7200원 마감",
-     "source": "재경일보",
-     "published_at": "2027-01-01T16:02:24+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4wYUtrZ2N4UzBRSVpsWkhhV0NyNHFnMHFkeTJWRjFSSzROX0t5VDFKMEVLU1B4dXVqdFpPRGZ0aVlZOVE5Z0dLOENBVQ?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "[노트북 너머] 여수산단의 멈춘 시계... 한화솔루션 여수 공장 또 '자가 측정' 위반",
      "source": "이투데이",
      "published_at": "2026-12-31T15:26:00+09:00",
@@ -654,21 +741,28 @@
      "published_at": "2026-12-31T14:56:30+09:00",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1yTk8yRkNmcENHRGZ2VXdoQUpMQTlUU1V4Z3BpYVFVVWlDUWlBT0k5TEIxZDhRQmVXaXNFeTJhNEtTUVdpbkI5NWZzRnRBWEFfaFdMSmdKQzFNWGJaZ3dELVF5RHdid0hTV0QzTlFR0gFyQVVfeXFMTzE1akF3Z0REZThFOGF5Znp5cXBPY2hkckY0elBqNmRDRl9KLXA2YnlUNW5BdFVLYWZjanpVUURQbTJwdG1qWUo5Y011N3NlNjZ6bmdUd1BQUWFpa0R0X21pTzhKNS1jdURoSkhVMGgyZ3l3?oc=5",
      "provider": "google_news"
+    },
+    {
+     "title": "조기상환 피했지만…신용등급 갈린 한화솔루션, 4600억 차환 문턱",
+     "source": "인베스트조선",
+     "published_at": "2026-12-31T12:50:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMHJiYWppaG9wU0RNQjBMSTE1SlFnUVBheU5hWHJCOTNYYk4xMmJtUVRtYnpQYXFvR1BtdTR1YnpoMnFVMlVtZWkyWmZ5VGdWektaX1Zic3o4aV9ici1mNm5ZUm11a3hGQkxEMDdKVUFId1JQOXZkQXRxTTJ5R3BsNE5XWQ?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T12:10:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "청년",
-   "prev_rank": 4,
-   "rank_change": "▼4",
+   "prev_rank": 8,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 62,
-   "news_count": 97,
-   "news_new_1h": 3,
+   "heat_score": 59,
+   "news_count": 99,
+   "news_new_1h": 4,
    "news_provider": "Google News",
-   "summary": "\"국민의힘, 김어준 ‘꼰대식 훈계질’ 비판…청년 목소리 멸시 지적\" — 파이낸스투데이 등 97건이 함께 보도됐어요.",
+   "summary": "\"비정규직 증가…‘노인 일자리’ 늘고 ‘청년 정규직’ 줄고\" — 스트레이트뉴스 등 99건이 함께 보도됐어요.",
    "related_naver": [
     "청년문화패스",
     "청년미래적금",
@@ -715,6 +809,27 @@
    ],
    "articles": [
     {
+     "title": "비정규직 증가…‘노인 일자리’ 늘고 ‘청년 정규직’ 줄고",
+     "source": "스트레이트뉴스",
+     "published_at": "2027-01-02T15:26:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xemMwZEJmM1JENlFvRVBvaXhKTU5VS3o4azlJMXhES2ZSNTFadGczX2tkSW9YTG1CUjk4UlBfUjFZb0J6QVg1U0dFZGFydDBKYUVReWNHU2JnRUFUYVY4OS13Y1FYc0dxSld0a0ExMlNaMUXSAXdBVV95cUxPMkQ5UWIxeUVHVFQ2V0Fvc095dXd6c0pkcXhqcTZmcFFsOE9EMEtDUEQ0X0c5VVo1emxLRldpOXVjdmRYcDJlM1FjTmpKQnE5am5nYzdHbFp2TFByYmJrNHZIU19xTGcxcDJabzBMaG9WbDYzR1FEOA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "한국사회적기업진흥원, ’26년 사회적가치형 청년 일경험 지원사업 첫해 성과 공유",
+     "source": "사회적경제뉴스",
+     "published_at": "2027-01-02T15:25:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1wUG1fZnQ5TDExTElxODV5SVpsVjZLSlhwSTk3ZWtBckFtUENITVM2enNQM253azN0TUg4VTExQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[심양섭의 정론직격] 세계의 청년들을 맞이할 대한민국, 북녘에도 자유와 평화의 메시지를",
+     "source": "펜앤마이크",
+     "published_at": "2027-01-02T15:14:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PLW1jbTBfQTVDalk4SnUyaUhiZGQ1dEE5MTJ5RkR1aVB6UTR1bnY4Um1TeGpTdzMtUUZfenZFRHItWVJjaEYwVmxFck9nVkJ4QUREdnpqc3o1cU4tV2hndzVJcHNOV0VYY0dj0gFvQVVfeXFMUEp5SUwtemhvQVVCMVd5YVJ1bDA3MGJITHQ0ZWtLRWlVRjZaUWJFUjhzbWw5cDNQcVlQNEo3ejlrbFFETFBjVHQ2WnVtRkRCQTVwQ0ZCaDF2ckRYQWRZOTk2al9GWC16Zl9yai1CeV93?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "국민의힘, 김어준 ‘꼰대식 훈계질’ 비판…청년 목소리 멸시 지적",
      "source": "파이낸스투데이",
      "published_at": "2027-01-02T14:56:00+09:00",
@@ -727,42 +842,21 @@
      "published_at": "2027-01-02T14:34:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54b1FjNlI1bF8tVE5qM2dMTmZfQzAyTFlaUE5OT3hTdTZ1RWRfTTR1X3U1S2tEUHB5M1p6a0xxdWdoTUs5Uy1QalF1RnJIMXV1SURrR0RrM0F1SjVlc3JZYWZTaTJUTDA?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "[김장민의 직설] 청년 우경화, 민주진영은 어떻게 대응해야 하나",
-     "source": "미디어피아",
-     "published_at": "2027-01-02T14:26:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fbFhaQW5OcEVTeDhqdFk3MmY2UTBYVlNoeTZIeTY1UXVWYnREMU84WXhfT3lpcUlma2lvQjhUWVhpUjhGN2Q1ZW9NUHNXMk1CMjYwY2M3cTNTdU9vTTMzQVp5Sk1zTlJwNDdIamxB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "청년 첫 주택 취득세 300만원까지 감면…오피스텔도 포함",
-     "source": "서울경제TV",
-     "published_at": "2027-01-02T14:12:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95MXhsWEdxanRvajIxdkU2NTVqYXVaZlpCZmxRcEQ5R3RJRHJNbTBTOF9RWWkyV0V4M0hsY1dXVllDNlpibzRacC1Mcl9RU05WWk1CLUhCUGhCRkJJLW1GOWF6V3U?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "구미 청년성장프로젝트, 취업 90명·창업 7명 성과",
-     "source": "동행일보",
-     "published_at": "2027-01-02T14:08:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwWjJPeDlVeGdYNmRmNlV2a2hQbmo3dGVlT2c1cFRhd09mYnBSNGdVU0J1c3NJTER4NTdvRUY5dnZjZjVtQ2lTcmczUTd1cHZBWHhnRkJkQ0Y0bkt6MFhRaGZtZnN6YTJa?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T12:10:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "최정훈",
-   "prev_rank": 5,
-   "rank_change": "▼4",
+   "prev_rank": 9,
+   "rank_change": "▼1",
    "traffic": "10000+",
-   "heat_score": 60,
-   "news_count": 8,
-   "news_new_1h": 0,
+   "heat_score": 58,
+   "news_count": 9,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"최정훈 연인 한지민, 이서진과 벨기에 겐트 여행\" — 재경일보 등 8건이 함께 보도됐어요.",
+   "summary": "\"최정훈 “기적 같은 일이었고 너무 감사했다”…아시아 투어 마쳐\" — 재경일보 등 9건이 함께 보도됐어요.",
    "related_naver": [
     "최정훈 한지민",
     "한지민 최정훈",
@@ -809,6 +903,13 @@
    ],
    "articles": [
     {
+     "title": "최정훈 “기적 같은 일이었고 너무 감사했다”…아시아 투어 마쳐",
+     "source": "재경일보",
+     "published_at": "2027-01-02T15:32:47+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzZW5mWlNOWjlWdTY2MFdVeXZWcTZmT01ubEpwSDJWWG10YklDRy1MTXZaZmRRNFRTd2h6NVlTalJ1MU0ySlZZMWIyUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "최정훈 연인 한지민, 이서진과 벨기에 겐트 여행",
      "source": "재경일보",
      "published_at": "2027-01-02T13:03:22+09:00",
@@ -835,107 +936,6 @@
      "published_at": "2027-01-02T01:15:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPd2NJSHRpdGRPOUVoRFNhcGhDUXlpaTBCZDNJYVUyUml6Y1FacXlDQkR2blhnLXF4QlZVU2JDeW9BbFl6ekQ2SnJ6bHFtdWZyNEZqTQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "한지민, ♥최정훈과 열애중..보트 위 신랑·신부에 감탄 “와아 로맨틱해” (‘그사친’)[순간포착]",
-     "source": "OSEN",
-     "published_at": "2027-01-01T22:22:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xeWdydlBrakgtZGRzWGlGMEp4MHowbGZCc3ZCa2tvcjFZeHlQZG5vdnJoWUl5bzFLOFdiRXZGT3Z4Mll1NF9ZN1FyY1N2OEdyNWlzeQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-02T11:50:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "정전",
-   "prev_rank": 6,
-   "rank_change": "▼4",
-   "traffic": "100+",
-   "heat_score": 52,
-   "news_count": 77,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"전북 순창 19cm 눈…상수도 동파·정전 등 발생\" — 연합뉴스TV 등 77건이 함께 보도됐어요.",
-   "related_naver": [
-    "정전 뜻",
-    "정전기",
-    "포항 정전",
-    "정전기 방지",
-    "대구 정전",
-    "만촌동 정전",
-    "북삼 정전",
-    "정전기 제거"
-   ],
-   "related_topics": [
-    {
-     "label": "새해",
-     "from": "news"
-    },
-    {
-     "label": "대구",
-     "from": "news"
-    },
-    {
-     "label": "가구",
-     "from": "news"
-    },
-    {
-     "label": "불편",
-     "from": "news"
-    },
-    {
-     "label": "정전기",
-     "from": "suggest"
-    },
-    {
-     "label": "정전기 방지",
-     "from": "suggest"
-    },
-    {
-     "label": "정전기 없애는법",
-     "from": "suggest"
-    },
-    {
-     "label": "정전협정",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "전북 순창 19cm 눈…상수도 동파·정전 등 발생",
-     "source": "연합뉴스TV",
-     "published_at": "2027-01-02T15:15:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3emU4aTJ0YzBMRXJTbGRZSzhqcWlKM01xZV9DZzZXVlRDWlNtWnY0SUZzdURVMlkwSnp4S2hheEFTSFEzV2VyS3B3QmVwYUFHR1RGbjdtdkpNWTBtakdBXzA4ZWh6YkU?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "영하 4도에 인천 논현동 정전…승강기 갇힌 7명 구조",
-     "source": "데일리안",
-     "published_at": "2027-01-02T14:32:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPVHJYN0hqYmRrdG11d1MxXzZuR3NDYXRVOFA3aTQ0S21hRm1vZTJxQkd4b2FXbS1YeWFEY2tVM0ZVdmJDMnlaWVZURmlaMndTR1JNWFphTmVyT2NQZ1VROWluMHdJbjUzTF9FdkxObWNfZWFCSGZka2h5R2pjWk9VN1BXWXlSR3hmVDZRcl9pYS1OVHRpZVBoSTBCWUpuZTFwenFHS0FfLVg3MmtOVFRPRkJYbkxlVngyY0ZhNkJBRzBRUXBFVDh5d0xyTW96c2FWTHpVY2dIYzJ6RU9xbTgtajhHanRYR3FybEs5MUVXV0hGQVAyaUUtWU95dXZiTjIxbFh5NTlvc0NqUTk2eEE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[사건 24시]논현동 일대서 정전…5000여 세대 불편·승강기 갇힘 잇따라",
-     "source": "경기신문",
-     "published_at": "2027-01-02T14:00:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41TzgzVXNsSTRfSTR4amVXaXMyWmhOSXprZE9hYkxwek1YU1BjYWZ3dW1hS1hubmZUX04tUk9vUjBkbGNCVzRiWjNWREhNeXRjdXBBTVpVdXpnWFJqRU91ZlN3?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "인천 남동구 논현동 일대 정전…약 5천세대 불편·승강기 갇힘 구조",
-     "source": "경기일보",
-     "published_at": "2027-01-02T13:34:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YTUNkOFJJZ0JBMWh1YXVSeVg4VmtZSHJ6bDJfd1lRTFlBMl9KS2tpaXUySWxmZlpySFk4Nlp0TEowTTZ1YVdLOGpaUTRFUnk0U05seHJzb2lyYjA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "영하 4도 한파 속 인천 논현동 일대 정전…490여 호 불편",
-     "source": "뉴스1",
-     "published_at": "2027-01-02T13:32:07+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoRlc2U3dTRFFacEtBNXBLcXBTc3RiWGhHRndydnRBNFFzWGp0VWZkdVBkNEJXVk1sZ3ZfenJHR0tfUmVrWW9qOG5KR1FKZFZHNTZYLQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T11:50:00+09:00"
@@ -947,39 +947,22 @@
    "keyword": "엄지성",
    "heat_score": 100,
    "peak_heat": 100,
-   "appearances": 16,
+   "appearances": 15,
    "best_rank": 1,
-   "total_heat": 1349.0,
+   "total_heat": 1256.0,
    "news_count": 11,
    "traffic": "2000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-02T03:59:32+09:00",
+   "first_seen": "2027-01-02T04:10:20+09:00",
    "last_seen": "2027-01-02T07:40:31+09:00",
    "in_realtime": false
   },
   {
    "rank": 2,
-   "keyword": "종합병원",
-   "heat_score": 84,
-   "peak_heat": 84,
-   "appearances": 15,
-   "best_rank": 3,
-   "total_heat": 1135.0,
-   "news_count": 81,
-   "traffic": "500+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-02T03:59:32+09:00",
-   "last_seen": "2027-01-02T07:25:20+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 3,
    "keyword": "서울역",
-   "heat_score": 83,
+   "heat_score": 89,
    "peak_heat": 100,
    "appearances": 12,
    "best_rank": 1,
@@ -994,60 +977,43 @@
    "in_realtime": false
   },
   {
+   "rank": 3,
+   "keyword": "종합병원",
+   "heat_score": 84,
+   "peak_heat": 84,
+   "appearances": 14,
+   "best_rank": 3,
+   "total_heat": 1051.0,
+   "news_count": 81,
+   "traffic": "500+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2027-01-02T04:10:20+09:00",
+   "last_seen": "2027-01-02T07:25:20+09:00",
+   "in_realtime": false
+  },
+  {
    "rank": 4,
    "keyword": "롯데하이마트",
-   "heat_score": 81,
+   "heat_score": 80,
    "peak_heat": 85,
-   "appearances": 15,
+   "appearances": 14,
    "best_rank": 4,
-   "total_heat": 1094.0,
+   "total_heat": 1009.0,
    "news_count": 69,
    "traffic": "500+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-02T03:59:32+09:00",
+   "first_seen": "2027-01-02T04:10:20+09:00",
    "last_seen": "2027-01-02T07:25:20+09:00",
    "in_realtime": false
   },
   {
    "rank": 5,
-   "keyword": "알나스르 대 알힐랄",
-   "heat_score": 72,
-   "peak_heat": 83,
-   "appearances": 14,
-   "best_rank": 5,
-   "total_heat": 978.0,
-   "news_count": 43,
-   "traffic": "1000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-02T03:59:32+09:00",
-   "last_seen": "2027-01-02T07:10:20+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 6,
-   "keyword": "al-nassr vs al-hilal",
-   "heat_score": 72,
-   "peak_heat": 85,
-   "appearances": 14,
-   "best_rank": 1,
-   "total_heat": 971.0,
-   "news_count": 21,
-   "traffic": "500+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-02T03:59:32+09:00",
-   "last_seen": "2027-01-02T07:10:20+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 7,
    "keyword": "자산",
-   "heat_score": 70,
+   "heat_score": 75,
    "peak_heat": 97,
    "appearances": 12,
    "best_rank": 2,
@@ -1062,9 +1028,9 @@
    "in_realtime": false
   },
   {
-   "rank": 8,
+   "rank": 6,
    "keyword": "불",
-   "heat_score": 69,
+   "heat_score": 74,
    "peak_heat": 90,
    "appearances": 12,
    "best_rank": 1,
@@ -1079,26 +1045,68 @@
    "in_realtime": false
   },
   {
-   "rank": 9,
-   "keyword": "배준호",
-   "heat_score": 64,
-   "peak_heat": 76,
+   "rank": 7,
+   "keyword": "알나스르 대 알힐랄",
+   "heat_score": 71,
+   "peak_heat": 83,
    "appearances": 13,
-   "best_rank": 6,
-   "total_heat": 860.0,
-   "news_count": 12,
+   "best_rank": 5,
+   "total_heat": 896.0,
+   "news_count": 43,
+   "traffic": "1000+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2027-01-02T04:10:20+09:00",
+   "last_seen": "2027-01-02T07:10:20+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 8,
+   "keyword": "최정훈",
+   "heat_score": 71,
+   "peak_heat": 79,
+   "appearances": 12,
+   "best_rank": 1,
+   "total_heat": 888.0,
+   "news_count": 9,
+   "traffic": "10000+",
+   "summary": "\"최정훈 “기적 같은 일이었고 너무 감사했다”…아시아 투어 마쳐\" — 재경일보 등 9건이 함께 보도됐어요.",
+   "related_naver": [
+    "최정훈 한지민",
+    "한지민 최정훈",
+    "최정훈 나무위키"
+   ],
+   "related_topics": [
+    "한지민",
+    "로맨틱해",
+    "감탄"
+   ],
+   "first_seen": "2027-01-02T12:55:19+09:00",
+   "last_seen": "2027-01-02T15:40:20+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 9,
+   "keyword": "al-nassr vs al-hilal",
+   "heat_score": 71,
+   "peak_heat": 85,
+   "appearances": 13,
+   "best_rank": 1,
+   "total_heat": 886.0,
+   "news_count": 21,
    "traffic": "500+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-02T03:59:32+09:00",
-   "last_seen": "2027-01-02T06:55:18+09:00",
+   "first_seen": "2027-01-02T04:10:20+09:00",
+   "last_seen": "2027-01-02T07:10:20+09:00",
    "in_realtime": false
   },
   {
    "rank": 10,
    "keyword": "리즈 유나이티드 대 에버턴",
-   "heat_score": 63,
+   "heat_score": 68,
    "peak_heat": 83,
    "appearances": 11,
    "best_rank": 1,
