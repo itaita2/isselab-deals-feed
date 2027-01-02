@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-02",
- "updated_at": "2027-01-02T16:55:20+09:00",
- "updated_at_unix": 1798876520,
+ "updated_at": "2027-01-02T17:10:19+09:00",
+ "updated_at_unix": 1798877419,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 8,
+   "ok": 9,
    "total": 10
   },
   "google_suggest": {
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 467,
+   "total": 551,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,20 +33,206 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2027-01-02T16:55:20+09:00"
+  "fetched_at": "2027-01-02T17:10:19+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "구미경찰서",
+   "keyword": "주식",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "200+",
-   "heat_score": 76,
-   "news_count": 15,
+   "traffic": "5000+",
+   "heat_score": 100,
+   "news_count": 95,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"구미경찰서, 출근길 숙취운전 불시 점검…음주운전 근절 앞장\" — www.hidomin.com 등 15건이 함께 보도됐어요.",
+   "summary": "\"마이크로소프트, 24년째 멈춘 액면분할…AI 시대 열 번째 결정 나올까\" — 제민일보 등 95건이 함께 보도됐어요.",
+   "related_naver": [
+    "주식시세",
+    "주식사는법",
+    "주식분석",
+    "국내주식",
+    "주식시장",
+    "철도주식"
+   ],
+   "related_topics": [
+    {
+     "label": "51배",
+     "from": "news"
+    },
+    {
+     "label": "청년층",
+     "from": "news"
+    },
+    {
+     "label": "채권",
+     "from": "news"
+    },
+    {
+     "label": "펀드",
+     "from": "news"
+    },
+    {
+     "label": "주식시장",
+     "from": "suggest"
+    },
+    {
+     "label": "주식갤러리",
+     "from": "suggest"
+    },
+    {
+     "label": "주식시세",
+     "from": "suggest"
+    },
+    {
+     "label": "주식갤",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "마이크로소프트, 24년째 멈춘 액면분할…AI 시대 열 번째 결정 나올까",
+     "source": "제민일보",
+     "published_at": "2027-01-02T16:04:09+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9waERKamlSSWwwX2JEYlo0VnlQaVZsOEM2X2t4MU9FUXpYb2RCcTZHWXhNVHNJaVliejdZQ09lc0hQVkM5M2NscWpqVGZVVy04bVlhSWF3NFpzT1FEUFc5cTl3NnJzbGM?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "27년 1월 2주차 핵심 투자전략 ! / 지난주 2승 1패 (+24.64%)",
+     "source": "네이버 프리미엄콘텐츠",
+     "published_at": "2027-01-02T14:56:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQmg1dS1tR2w2TzZxNnZocC1KUlUzRnJTT2ZEdEkzZ2F6MFRsVzBza0o2Um9BNTZvTXVXYmxvMjdnMnE3bHUwUDE1bTJSZjcxZllKV2wyV2xfLVlPdTIwQVBEQ1h4UHBNQ1h4YlRLRjZCSlRPRy01dXhNTTB6bFhZQ21GNEhFbDU4UHBzRmpybXZxSnpiTHJN?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "코인베이스 주식 무기한 계약 제동…1월 5일 시한",
+     "source": "코인리더스",
+     "published_at": "2027-01-02T13:48:25+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1uTzFmc2pjM0tYYXhZOVpENVc2Wktfa1ZjdjZicEtHTGpFQTFkX3dZRHlic0RPZkUyNWUwQ0R0WkdMdkFJa2xBYzFn?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "홍진경, 주식 -97% 고백 후 근황…\"전 재산 날린거 아냐\"",
+     "source": "머니투데이",
+     "published_at": "2027-01-02T13:05:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9FS3ZXakFiUC1XWHd2RWtlN2Q4emZmR0RyU2lOSndmU0x3S2J5OVVTM2UwSEdHWnpBX1JBUVh1WUh5MjFGMmpCRnNuNVlXVWduNktzWU8yVlhBVTRzTnJ2S2JsUEVnazgwUlRxei1kTlFTT1XSAXhBVV95cUxPUmlXU0cyQ1RYUjF4WU4zYW1SS3hGY1Y5akhCazdCb3ZkT0NKa005Y3ZuWFRHTnRzZTFxcmpyOS1fOUpKLWVzVGZRVDF2WTJOZlVQRG8wMlh6dnlDOS1XUk5HRExhcVdXMEVLSDdQbVNSZEY0SEJsWlg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "국내 투자자, 美 주식보다 채권 더 샀다…3개월 만에 역전",
+     "source": "서울경제TV",
+     "published_at": "2027-01-02T12:42:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGUkRtb0dJUEVNNllrVFBJa0FWenMweHpRWGthcVNrOUJtNGE0dmhaUGx0bWE5QmJQdHdDZTFEeW42WXlFRF9MZExVdWtUaGl3bFFjdXJDTmIyR1BpTG9USnh3OFA?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-02T16:00:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "대구신문",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "2000+",
+   "heat_score": 93,
+   "news_count": 100,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"“새해 첫 해 보며 소원 빌어요”…대구 동촌유원지 해맞이 인파\" — 대구신문 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "대구 신문사",
+    "대구신문 신춘문예",
+    "대구 신문 파는 곳",
+    "대구 신문 구독",
+    "대구신문 뉴스",
+    "대구신문 채용",
+    "대구신문사 채용",
+    "대구 신문 보급소"
+   ],
+   "related_topics": [
+    {
+     "label": "기탁",
+     "from": "news"
+    },
+    {
+     "label": "장학금",
+     "from": "news"
+    },
+    {
+     "label": "수상",
+     "from": "news"
+    },
+    {
+     "label": "규탄",
+     "from": "news"
+    },
+    {
+     "label": "대구신문 오늘의 운세",
+     "from": "suggest"
+    },
+    {
+     "label": "대구신문 디카시 공모전",
+     "from": "suggest"
+    },
+    {
+     "label": "대구신문 신춘문예",
+     "from": "suggest"
+    },
+    {
+     "label": "대구신문 디카시",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "“새해 첫 해 보며 소원 빌어요”…대구 동촌유원지 해맞이 인파",
+     "source": "대구신문",
+     "published_at": "2027-01-01T10:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZM0tFUE5ReWgyLXo4dFlxVjdmdFN5TkN0dms5SGhhUUphZ3VPdnNlUWJmUXNhcGxSQjJyN0lxUVUyVkJ4YTU3Yk9DRzBPWlZlWGVXMlBDUjdGd1JUWDBtMEY3d21yU01LUWFz?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "경주시 공무원 등 한국인 2명, 캄보디아 구금 18일 만에 석방",
+     "source": "대구신문",
+     "published_at": "2026-12-31T20:50:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LcWhyLXhTOVVpVHlBR0JEQ3o5aHdiSGNuMVhUeVlKNTFVam9fZUd3VU1iUm9nQmFMbldWMklPdTFqa2hjRkhyUDh6VG9IbG04aU9hZk12bnFKWnFkUjhCdzBmZzRxb0NXVXRV?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "대구·경북 대학가 '조희대 규탄' 들불…11개 대학 총회 가결, 새해에도 확산",
+     "source": "대구신문",
+     "published_at": "2026-12-31T20:37:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BUm1NRlFaZ3lVTExMMUxTUmNMNk8xN0daRHpVNkI0bXhRWHJ1WV9jNk9oVWs0YnRIdGxWdHlsSHJVQld4cXRUTnBzcTEyNnNuZmJobjdvakhKYkpuQUdUX2xWLUNiMzRDQ0E0?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "전국 대학 총학생회, 오는 8일 2차 총궐기 예고…정치권에 답변 촉구",
+     "source": "대구신문",
+     "published_at": "2026-12-31T16:43:11+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNZ1hNTzBERkNvV3czX3gwQ1NkWnpfZEJMdjIxcDlOZkswazdmZVdvVkl3VkVYSkxsc05ZV25ud1d6aDRIV1ZES3BodGpYWDJxSHFFOFZfVzJha3BuX2lGQU4taHotTnA2Vkc0?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "대구 서구 행정구역 백 년의 기록 발간",
+     "source": "대구신문",
+     "published_at": "2026-12-31T15:13:41+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yTVVKMnREOUJiVlpQX2lZSkRfbk9USkRVaXFxQUVpdUdPOENrVGM2S0lwMkRqWmNrWWNLVGlTcGdVNkNoWUloeDN5aERfdkVXcklqOXRiUUNOSjBBYWt3WUkxYzB2SndrUXow?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-02T16:00:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "구미경찰서",
+   "prev_rank": 1,
+   "rank_change": "▼2",
+   "traffic": "200+",
+   "heat_score": 67,
+   "news_count": 16,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"구미경찰서, 출근길 숙취운전 불시 점검…음주운전 근절 앞장\" — www.hidomin.com 등 16건이 함께 보도됐어요.",
    "related_naver": [
     "구미경찰서 민원실",
     "구미 경찰서 면허증 갱신",
@@ -114,33 +300,33 @@
      "provider": "google_news"
     },
     {
+     "title": "경북문화신문",
+     "source": "경북문화신문",
+     "published_at": "2027-01-02T08:05:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yX3Y2bnE0TDI4N1d1anpBNVB0UkhhUW1INmdNNzQ0WnhadkNPYmRFc2pqeFFqSWo5OVd3SUlLX0dacENaZzg0emk5VWdudzZhQVFvSWhkdzFrdzJFZUNPdW9WekRyY2xKa1pqbGU5RlJmMUhpNU9XTzBB?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "구미 인동 8년간 방치된 상가 건물 철거 중 부패 시신 발견",
      "source": "경북일보",
      "published_at": "2026-12-31T23:27:41+09:00",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IZUg0Rk40TXZDc3Ywb2Y0VUZ2dXpkYmlXb1N5M1FvWHhSZ3BOT1NNdWpFNWF5d2RPa01LdGZ6NmFtN0hqbTdBRFpxQnF1VUNpb0pPRGdqcG9nWks2QWdRcVpidkJIY0YtUV9KbkpNOA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "구미경찰서, 전 직원 대상 ‘출근길 숙취운전’ 불시 단속 실시",
-     "source": "구미일보",
-     "published_at": "2026-12-31T20:34:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPRXltdmluQ3dscTZJU3dRZV9ySXFVY1ZfWjhfVzRBbERKaFA5OU9Qc0xMRHpKcHc3MDdVVS1GaW11QzlSUFlsTFJmNjdtVExub1hHaVozWWRnaEUyM3c?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T15:50:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 4,
    "keyword": "포항시",
-   "prev_rank": 1,
-   "rank_change": "▼1",
-   "traffic": "500+",
-   "heat_score": 90,
+   "prev_rank": 2,
+   "rank_change": "▼2",
+   "traffic": "1000+",
+   "heat_score": 83,
    "news_count": 100,
-   "news_new_1h": 3,
+   "news_new_1h": 4,
    "news_provider": "Google News",
-   "summary": "\"포항시, 추억과 소통으로 한 해 갈무리… ‘2026년 종무식’ 개최\" — 이로운넷 등 100건이 함께 보도됐어요.",
+   "summary": "\"포항시, 희망찬 새해 일출 떠올라...강풍·한파 속 ‘호미곶 해맞이’ 무사고…\" — 이로운넷 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "포항시청",
     "포항시설관리공단",
@@ -157,11 +343,11 @@
      "from": "news"
     },
     {
-     "label": "2027년",
+     "label": "마무리",
      "from": "news"
     },
     {
-     "label": "마무리",
+     "label": "2027년",
      "from": "news"
     },
     {
@@ -186,6 +372,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "포항시, 희망찬 새해 일출 떠올라...강풍·한파 속 ‘호미곶 해맞이’ 무사고 마무리",
+     "source": "이로운넷",
+     "published_at": "2027-01-02T16:56:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91Q3FZNHVjWk5jNWtyM1d6VWNod2VKcTJWTkRyeVF2azRvbzRITVlYZ3J4NHhfT0NJX3I0c19BakpEMmVDSlZVMkpWLUctQTVNd3dJN19STGczQjJsSW1odXV5bFB6dms?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "포항시, 추억과 소통으로 한 해 갈무리… ‘2026년 종무식’ 개최",
      "source": "이로운넷",
@@ -213,24 +406,17 @@
      "published_at": "2027-01-02T13:26:45+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HN0hzVkwwemtxWkh0cDB3TkQtRUZsWVYwX243V2VQczZ3b01LYV81SU04a3JleU45TXcxWHczM3BQSGtKTFVEelpKWDZnZ0UyWHotV0QzMFcyc21kaGc5TlVtMl8?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "포항시, 호미곶 해맞이객 1만 8천여 명 안전 확보…선제 대응 빛나",
-     "source": "글로벌이코노믹",
-     "published_at": "2027-01-02T11:46:09+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX1pJelUtUU43VlphMGl6SGR3UjJRSnR5MUhDTEFkZEU0WjBrWW9iVHRZZ3FQUUVHaE80aXVrRHBGZnBGdUJ4UHhhX1ZKTi1TUjl5elQxX09KTFVTNzBlZ3RxS18wOVRvanUxUzFkWW5jOFR6Xzh2cy1zUkQ0UEVjcEEyVQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T15:10:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 5,
    "keyword": "충남 아산 fc",
-   "prev_rank": 4,
-   "rank_change": "▲1",
+   "prev_rank": 3,
+   "rank_change": "▼2",
    "traffic": "100+",
-   "heat_score": 70,
+   "heat_score": 61,
    "news_count": 26,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -319,12 +505,12 @@
    "pub_at": "2027-01-02T14:20:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 6,
    "keyword": "입양",
-   "prev_rank": 2,
+   "prev_rank": 4,
    "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 75,
+   "heat_score": 66,
    "news_count": 53,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -413,16 +599,16 @@
    "pub_at": "2027-01-02T14:20:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 7,
    "keyword": "천마산",
-   "prev_rank": 3,
+   "prev_rank": 5,
    "rank_change": "▼2",
    "traffic": "100+",
-   "heat_score": 65,
-   "news_count": 32,
+   "heat_score": 57,
+   "news_count": 33,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"'새해 소망 안고 오른 천마산'…하산길 참변, 10대 청소년의 안타까운 '죽음'\" — 한국NGO신문 등 32건이 함께 보도됐어요.",
+   "summary": "\"'새해 소망 안고 오른 천마산'…하산길 참변, 10대 청소년의 안타까운 '죽음'\" — 한국NGO신문 등 33건이 함께 보도됐어요.",
    "related_naver": [
     "천마산 전망대",
     "천마산 등산코스",
@@ -507,14 +693,14 @@
    "pub_at": "2027-01-02T14:20:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 8,
    "keyword": "나 혼자 산다",
-   "prev_rank": 5,
-   "rank_change": "▼1",
+   "prev_rank": 6,
+   "rank_change": "▼2",
    "traffic": "2000+",
-   "heat_score": 84,
+   "heat_score": 74,
    "news_count": 85,
-   "news_new_1h": 1,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"이엘, '나혼자산다' 인왕산 새집 공개…고양이 세 마리와 사는 감각적인 공간\" — CBC뉴스 등 85건이 함께 보도됐어요.",
    "related_naver": [
@@ -601,12 +787,12 @@
    "pub_at": "2027-01-02T14:10:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 9,
    "keyword": "윤이나",
-   "prev_rank": 6,
-   "rank_change": "▼1",
+   "prev_rank": 7,
+   "rank_change": "▼2",
    "traffic": "500+",
-   "heat_score": 69,
+   "heat_score": 59,
    "news_count": 38,
    "news_new_1h": 1,
    "news_provider": "Google News",
@@ -695,16 +881,16 @@
    "pub_at": "2027-01-02T14:10:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 10,
    "keyword": "대구 한국가스공사 대 수원 kt",
-   "prev_rank": 7,
-   "rank_change": "▼1",
+   "prev_rank": 8,
+   "rank_change": "▼2",
    "traffic": "1000+",
-   "heat_score": 57,
+   "heat_score": 47,
    "news_count": 5,
-   "news_new_1h": 1,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"[사진] 문경은 감독, 역전에 엄지척\" — OSEN 등 5건이 함께 보도됐어요.",
+   "summary": "\"[사진] 박준영, 리드를 지키는 골밑슛\" — OSEN 등 5건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -738,17 +924,17 @@
    ],
    "articles": [
     {
+     "title": "[사진] 박준영, 리드를 지키는 골밑슛",
+     "source": "OSEN",
+     "published_at": "2027-01-02T16:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02NDk3SkpFN2MzRkZpUHhUMmFXcVhtSVhKams5MXpqOW5GWWpESmJ4bm9EMU1MMjU5QXJsc1pXNkhseG1VQmUzcEVnaUR3UGljZlROWA?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "[사진] 문경은 감독, 역전에 엄지척",
      "source": "OSEN",
      "published_at": "2027-01-02T15:58:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lSWhjaWRreUF5YXRQTnBMQmlRTTZJU2FOdUdHc1k0OUw2b09PX0M0MTVzcXFMZFdwM2loWWtqRGZuZS1kcmhJQ2xxZW5kTnBYTGVaMQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[사진] 이주영, 신인의 패기 넘치는 3점슛 성공",
-     "source": "OSEN",
-     "published_at": "2027-01-02T14:35:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13cWZWODFMdV9FVExabzZVZ1lCZ3dubFBCUWlNQ2RoNVdhOF9EQzFxQzNYeGtVUWxaQlMwNVppTEcwZ0RKdEVyNE1veFNWSmczeERzbg?oc=5",
      "provider": "google_news"
     },
     {
@@ -774,185 +960,6 @@
     }
    ],
    "pub_at": "2027-01-02T13:50:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "고양 소노 대 부산 kcc",
-   "prev_rank": 8,
-   "rank_change": "▼1",
-   "traffic": "1000+",
-   "heat_score": 62,
-   "news_count": 19,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"프로농구 소노, KCC 꺾고 공동 4위…가스공사는 4연승\" — 뉴시스 등 19건이 함께 보도됐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "이동근",
-     "from": "news"
-    },
-    {
-     "label": "허훈",
-     "from": "news"
-    },
-    {
-     "label": "KCC전",
-     "from": "news"
-    },
-    {
-     "label": "3연승",
-     "from": "news"
-    },
-    {
-     "label": "고양 소노 대 부산 kcc 순위",
-     "from": "suggest"
-    },
-    {
-     "label": "고양 소노 대 부산 kcc 통계",
-     "from": "suggest"
-    },
-    {
-     "label": "고양 소노 대 부산 kcc 방송 채널",
-     "from": "suggest"
-    },
-    {
-     "label": "고양 소노 대 부산 kcc 경기",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "프로농구 소노, KCC 꺾고 공동 4위…가스공사는 4연승",
-     "source": "뉴시스",
-     "published_at": "2027-01-02T16:27:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vd3NCN1NCbUlucWlKWlA5TEh4c3FaLXJsM3lhU3FmTUxxbG1ROTFKcmlHSTgwUVNsZDBEakNfX2pCb3VmRmRhTFlGcUY2b1lfNXNhTDNoZGthRURONmU2R9IBeEFVX3lxTE1lM1lLTzhaLThULTkwNkNrMG9LMV9ZcDI0TEMxNFk1WHJKcXVTQ2M0R2tqV3ExT0Jwd1ZTQi1HalJFanBxaVAzdXk0bHJGMUljanZqbG92OU9jYTZld3lpajdNRHBPQmFYRFBONENvMnM5Y2FScmluQg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[AI그래픽] 2일 KBL 고양 소노-KCC전 기록, 소노 3점슛 성공률 44.4%",
-     "source": "뉴스핌",
-     "published_at": "2027-01-02T16:03:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uQnlhOUREbURoaUdvTDJUem9JOFVaOTVxanQ4Zm45aUdLa3FOSXotME1odVNPTUZLX2x2UjdPeUFRZ2J6NnRFdGFpQ3RuN2Jrb0VOM0NxUzNqX2st?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[BK 리뷰] ‘조석호 공수 맹활약’ 소노, ‘새해 첫 만원 관중’ 앞에서 KCC 잡았다!",
-     "source": "바스켓코리아",
-     "published_at": "2027-01-02T15:50:02+09:00",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55NkYtVWE3bGtSal84bVluTUQyMGFQVm5hSW41djRFYjZod3I4NTY5T0J5eko3NEk2TElrTWJ1dzA3ZGhYeUJ6dXZXcDNuR1YxV3h2YjFWTlhjSkNVa3NhYURwcWd3TEp2eGo5TzZlRXBPUDhyaEpn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'홈 2G 연속 매진' 화력 폭발한 소노, 공동 4위 도약! KCC 2연패 [고양 현장리뷰]",
-     "source": "머니투데이",
-     "published_at": "2027-01-02T15:48:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMLTlaYURSNkx6bUxWMzNkMTU0NGtMX0x0cjRFQ3JzYmFPVXIxRC1ob0ZFSE8zaVNDaC1FZ3lWbWxXZkdDYW5ZRWkyRHBOaHNhVTRkSC1xVFZZanNrMFpXU196VlVvd2NTVXfSAW9BVV95cUxOakI5MFlPSUNyazk4UEEzdDVLUnh6SlR6a2M3M3NSSU5GWGpLT3g1ajkxeGE0bGl3dDBRaXdEaXdMaExjam9Nc3J6MzNLMEtmT3c2aDlTVy1NM2tIZ2FTY2tiQzktVW1xU2htSUk1TG8?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "고양 소노 대 부산 KCC, 손창환 감독 “재도는 괜찮다”",
-     "source": "재경일보",
-     "published_at": "2027-01-02T14:48:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9GVFROUzNOa3FPblJSbkxzUXhJMGZyWUg4SWZBNVp2Yk8teUR2enBTang0Z2hwX2I0UE16X0dpV3B6cnVJY19GTVB2WQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-02T13:40:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "김해시",
-   "prev_rank": 9,
-   "rank_change": "▼1",
-   "traffic": "100+",
-   "heat_score": 57,
-   "news_count": 94,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"김해 대범농장 노하현 대표, 이웃돕기 성금 500만원 기탁\" — 축산신문 등 94건이 함께 보도됐어요.",
-   "related_naver": [
-    "김해시청",
-    "김해 신세계백화점",
-    "김해시 인구",
-    "김해신신낚시",
-    "김해시장",
-    "김해 신세계",
-    "부산 김해식당",
-    "김해식당"
-   ],
-   "related_topics": [
-    {
-     "label": "새해",
-     "from": "news"
-    },
-    {
-     "label": "김해시의회",
-     "from": "news"
-    },
-    {
-     "label": "청소년",
-     "from": "news"
-    },
-    {
-     "label": "지원",
-     "from": "news"
-    },
-    {
-     "label": "김해시 날씨",
-     "from": "suggest"
-    },
-    {
-     "label": "김해시청",
-     "from": "suggest"
-    },
-    {
-     "label": "김해시장",
-     "from": "suggest"
-    },
-    {
-     "label": "김해시 인구",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "김해 대범농장 노하현 대표, 이웃돕기 성금 500만원 기탁",
-     "source": "축산신문",
-     "published_at": "2027-01-02T12:13:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56QnhldXBRaDFUX2NMZjFRckw1ZU1YX19Hb0pJMkJZbG53dDRmNEExVlhVSEpyem9rT21pWDcyN0hNRDVEM2VhN0YtM2FRTnlGM1hkVl9PaDRyR0hVdkNOeTVWNFE0SWhC?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "김해시, 청소년 버스요금 인하·상품권 할인 확대 등 민생 지원 강화",
-     "source": "경남뉴스",
-     "published_at": "2027-01-02T10:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rR0t2S1ZJOXhMcWZlajlKRzVZVkRoaUV3dmpyOFBQdU9pamVvYXhzLUtVWlRHcWEwRjQwTlpsYzRTcmQzRHBJNHgtWVNOLWotODhZcTdWYTJmcEowRDVxUk5Ca1JKNjN1?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "정영두 김해시장, 환경미화원과 새해 시작…생활쓰레기 수거",
-     "source": "뉴시스",
-     "published_at": "2027-01-02T09:13:13+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FNGZyZ3oxa3drbmEzM0wxUmRtRlUwMGRMd0xDc3o4MDk5ektHb2o3YWpITms0a2FDQmdrWFl6V3Q1Ui1EM0JHRzE1NGZ5YmJGQ1AtMlpoQ18zdjdia1VTY9IBeEFVX3lxTE03NXp0TE8zZldqR3V3LVhfVDFHb05FcmJEeHVTSE56VTIxQXJjanZFd21QaW9SSlJ4LUdreE1UcHlnLVE4OXdaVnFndThmTVR5MUQ3TzlDTWZEWGMtV095a2xXN1p2aVM3WVJ1U0ZMTVA1Q19tVzVxcQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "정영두 김해시장, 새해 첫날 생활쓰레기 수거… 환경미화원 근로여건 점검",
-     "source": "더쎈뉴스",
-     "published_at": "2027-01-02T08:16:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XcFl1ZWg3X0Z3LVhmeE5ybFZ0clc1ci1qRHdHTzRReUpyNEEyLVhVYVM4d2Y2Zk1GLXNXY0Z3Z2Rnc3JOTEU0Y2hya0pvendJQjVaS1RwbTdDSVAwcHdNLWlkT2oySm1x?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "김해시, 시민과 함께 2027년 정미년 새해맞이",
-     "source": "웹이코노미",
-     "published_at": "2027-01-02T00:03:43+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XZFJ6bUdfZlR0M1RROWtjSUI1SnJvWW4ybjduVUtGTU5HaWJCR25ma2paMU1DaHpGeGVoVEhLUWxTLUM0bGhUOEh2UmgtNk0wWl9TWWUyUlR6ckdoR1JSZ2FHYjhBWC00N1gxUVZncUxmZw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-02T13:10:00+09:00"
   }
  ],
  "daily": [
@@ -1043,40 +1050,6 @@
   },
   {
    "rank": 6,
-   "keyword": "서울역",
-   "heat_score": 81,
-   "peak_heat": 97,
-   "appearances": 9,
-   "best_rank": 2,
-   "total_heat": 817.0,
-   "news_count": 12,
-   "traffic": "10000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-02T05:40:20+09:00",
-   "last_seen": "2027-01-02T07:40:31+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 7,
-   "keyword": "리즈 유나이티드 대 에버턴",
-   "heat_score": 77,
-   "peak_heat": 83,
-   "appearances": 10,
-   "best_rank": 1,
-   "total_heat": 773.0,
-   "news_count": 34,
-   "traffic": "2000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-02T05:40:20+09:00",
-   "last_seen": "2027-01-02T08:10:18+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 8,
    "keyword": "국채",
    "heat_score": 76,
    "peak_heat": 84,
@@ -1093,7 +1066,7 @@
    "in_realtime": false
   },
   {
-   "rank": 9,
+   "rank": 7,
    "keyword": "정전",
    "heat_score": 75,
    "peak_heat": 77,
@@ -1110,20 +1083,62 @@
    "in_realtime": false
   },
   {
-   "rank": 10,
-   "keyword": "엄지성",
-   "heat_score": 70,
-   "peak_heat": 84,
-   "appearances": 9,
-   "best_rank": 3,
-   "total_heat": 705.0,
-   "news_count": 11,
-   "traffic": "2000+",
+   "rank": 8,
+   "keyword": "서울역",
+   "heat_score": 72,
+   "peak_heat": 97,
+   "appearances": 8,
+   "best_rank": 2,
+   "total_heat": 720.0,
+   "news_count": 12,
+   "traffic": "10000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-02T05:40:20+09:00",
+   "first_seen": "2027-01-02T05:55:19+09:00",
    "last_seen": "2027-01-02T07:40:31+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 9,
+   "keyword": "입양",
+   "heat_score": 70,
+   "peak_heat": 84,
+   "appearances": 9,
+   "best_rank": 1,
+   "total_heat": 699.0,
+   "news_count": 53,
+   "traffic": "200+",
+   "summary": "\"보호소 입양견 만남 공간은 통행 많은 곳 피해야\" — 비건뉴스 등 53건이 함께 보도됐어요.",
+   "related_naver": [
+    "입양 가치 계산기",
+    "입양조건",
+    "강아지입양"
+   ],
+   "related_topics": [
+    "유기견",
+    "키녹",
+    "언더독"
+   ],
+   "first_seen": "2027-01-02T15:25:18+09:00",
+   "last_seen": "2027-01-02T17:10:19+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 10,
+   "keyword": "moab",
+   "heat_score": 69,
+   "peak_heat": 72,
+   "appearances": 10,
+   "best_rank": 4,
+   "total_heat": 692.0,
+   "news_count": 30,
+   "traffic": "1000+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2027-01-02T12:55:19+09:00",
+   "last_seen": "2027-01-02T15:10:42+09:00",
    "in_realtime": false
   }
  ],
