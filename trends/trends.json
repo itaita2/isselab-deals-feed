@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-02",
- "updated_at": "2027-01-02T20:55:18+09:00",
- "updated_at_unix": 1798890918,
+ "updated_at": "2027-01-02T21:10:20+09:00",
+ "updated_at_unix": 1798891820,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 9,
-   "total": 573,
+   "total": 568,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,14 +33,14 @@
   },
   "news_provider_last": "bing_news",
   "news_provider": "Bing News · Google News",
-  "fetched_at": "2027-01-02T20:55:18+09:00"
+  "fetched_at": "2027-01-02T21:10:20+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "백화점",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 84,
    "news_count": 98,
@@ -83,11 +83,11 @@
      "from": "suggest"
     },
     {
-     "label": "백화점 일본어",
+     "label": "백화점 세일",
      "from": "suggest"
     },
     {
-     "label": "백화점 영업시간",
+     "label": "백화점 상품권",
      "from": "suggest"
     }
    ],
@@ -133,8 +133,8 @@
   {
    "rank": 2,
    "keyword": "가처분",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 84,
    "news_count": 87,
@@ -169,11 +169,11 @@
      "from": "news"
     },
     {
-     "label": "가처분소득",
+     "label": "가처분 뜻",
      "from": "suggest"
     },
     {
-     "label": "가처분 뜻",
+     "label": "가처분소득",
      "from": "suggest"
     },
     {
@@ -227,14 +227,14 @@
   {
    "rank": 3,
    "keyword": "별이 빛나는 밤",
-   "prev_rank": 2,
-   "rank_change": "▼1",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 70,
-   "news_count": 7,
-   "news_new_1h": 1,
+   "heat_score": 71,
+   "news_count": 8,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"앤서니 챈 “가자지구 아이들이 죽어가고 있다”\" — 재경일보 등 7건이 함께 보도됐어요.",
+   "summary": "\"새해 첫날 붉게 얼룩진 ‘별이 빛나는 밤’…페인트 뿌린 20대 체포\" — 중앙일보 등 8건이 함께 보도됐어요.",
    "related_naver": [
     "김이나의 별이 빛나는 밤에",
     "별이 빛나는 밤에",
@@ -255,11 +255,11 @@
      "from": "news"
     },
     {
-     "label": "있다",
+     "label": "새해",
      "from": "news"
     },
     {
-     "label": "테러",
+     "label": "첫날",
      "from": "news"
     },
     {
@@ -267,11 +267,11 @@
      "from": "suggest"
     },
     {
-     "label": "별이 빛나는 밤 작품 설명",
+     "label": "별이 빛나는 밤 테러",
      "from": "suggest"
     },
     {
-     "label": "별이 빛나는 밤에 고흐",
+     "label": "별이 빛나는 밤 작품 설명",
      "from": "suggest"
     },
     {
@@ -280,6 +280,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "새해 첫날 붉게 얼룩진 ‘별이 빛나는 밤’…페인트 뿌린 20대 체포",
+     "source": "중앙일보",
+     "published_at": "2027-01-02T20:56:42+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wdndDRm94TW5MQVJnNGszNk13eXVaemgtMXVsYU1oQmwtRjNKUEJhbHpKLWlnajhybUtUdkZBZUsxUG5KNjk2VkQ1TTNJR1VnalY4T29B?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "앤서니 챈 “가자지구 아이들이 죽어가고 있다”",
      "source": "재경일보",
@@ -307,13 +314,6 @@
      "published_at": "2027-01-02T16:55:24+09:00",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb1o0RVdodkozTEpEbWNkQ2padld6ajVTNnNmMFNGVTZKLTBzU0dVbDJHZ2RNRGRqcFBTS2lpTWZ3cURhdWlCOWZsQkd6NUlsMy1RY2RnTkNkemg3TVA5NGRrVGRIZ1UxRTduSDVGSHk0XzVjSDBidTF5SFFEOFpIWVVpcmgtQXJZbmRUV0oxUDdxc0w2TEI3NGNhTW9vMm1Ca3JtNlJWelbSAWZBVV95cUxQZXlEcDVGcVQ5cENIRjZSNWd6TGtBbXFveGpUb0F2dkVFM2tXcHBrSlBDc0d5d0VsUDlOa1QxVFFfczlnaVAyMVFqSUVJdGV4TkpFTUZhOFdJWkxsS3hmYnljZldJd1E?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "고흐 ‘별이 빛나는 밤’에 페인트 투척… 전시 잠정 중단",
-     "source": "천지일보",
-     "published_at": "2027-01-02T13:37:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPUjdQaXVhdEhHbHNOejZnU0l3VmZqY1c1c1kzTk5BeW4zXzRyTy1GcnlISEtsQldleHpwRGRyY3Nmd2ZmWGFGcGMtMmRiNmUybUFrdHYzR2Z4SHZOeWhCOHpHMmptXzBpYWc?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T19:00:00+09:00"
@@ -321,8 +321,8 @@
   {
    "rank": 4,
    "keyword": "보험",
-   "prev_rank": 3,
-   "rank_change": "▼1",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 83,
    "news_count": 88,
@@ -414,14 +414,14 @@
   {
    "rank": 5,
    "keyword": "부산광역시",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 74,
-   "news_count": 75,
+   "news_count": 73,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"부산에도 잠시 눈…한때 범어사 순환도로 통제\" — 국제신문 등 75건이 함께 보도됐어요.",
+   "summary": "\"부산에도 잠시 눈…한때 범어사 순환도로 통제\" — 국제신문 등 73건이 함께 보도됐어요.",
    "related_naver": [
     "부산광역시 교육청",
     "부산광역시청",
@@ -450,7 +450,7 @@
      "from": "news"
     },
     {
-     "label": "부산광역시 날씨",
+     "label": "부산광역시 소방재난본부",
      "from": "suggest"
     },
     {
@@ -458,7 +458,7 @@
      "from": "suggest"
     },
     {
-     "label": "부산광역시 인구",
+     "label": "부산광역시 날씨",
      "from": "suggest"
     },
     {
@@ -508,14 +508,14 @@
   {
    "rank": 6,
    "keyword": "한동훈",
-   "prev_rank": 5,
-   "rank_change": "▼1",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 81,
-   "news_count": 89,
+   "news_count": 86,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"“장동혁의 194㎞ 행진, 한동훈을 죽이러 가는 길이었다”\" — 주간경향 등 89건이 함께 보도됐어요.",
+   "summary": "\"진종오 “李대통령에게 장동혁만큼 고마운 국힘 대표 있겠나”\" — 문화일보 등 86건이 함께 보도됐어요.",
    "related_naver": [
     "한동훈 가처분",
     "한동훈 복당",
@@ -556,18 +556,11 @@
      "from": "suggest"
     },
     {
-     "label": "한동훈 지지율",
+     "label": "한동훈 키",
      "from": "suggest"
     }
    ],
    "articles": [
-    {
-     "title": "“장동혁의 194㎞ 행진, 한동훈을 죽이러 가는 길이었다”",
-     "source": "주간경향",
-     "published_at": "2027-01-02T17:47:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MMi11ODY1X0lIZEV1dDNhVDJaMjBfVGlKaFFiNjgwTXFBejNmZVVsV1lwaTVkSUhaOHRhWHk2QTc4ZDJsOWJxcFpsZ1p1LWhRTUpaWTE0TXFNOGs5enc?oc=5",
-     "provider": "google_news"
-    },
     {
      "title": "진종오 “李대통령에게 장동혁만큼 고마운 국힘 대표 있겠나”",
      "source": "문화일보",
@@ -595,6 +588,13 @@
      "published_at": "2027-01-02T08:42:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yNnVRbGhWZ05PSTlqcUJrZkNiUUJoSDNfSkRwajBhOF93dTZhbE96TXFvcnVXSHRBc2JuNkJkWTViM01sT1hmWHM2VkMwTXhmYWgtT05SOEZHOF9qQ29fUFUxa3ZQdnZzVzBJ?oc=5",
      "provider": "google_news"
+    },
+    {
+     "title": "장동혁·한동훈 '새해 내전' 본격화…1월 가처분·4월 강릉·8월 전대 분수령",
+     "source": "뉴스1",
+     "published_at": "2027-01-02T08:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMaVJBTmhzQ0JxUUwtUWlZYS1UVFVuQTNUYUsweDhzS0RnTElzN1lNVHB6TlpNdjc0emdZa0JFRWRKb2p6bWNrbUx6dmtDNGtLNmxLV2RZMThWZw?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T18:30:00+09:00"
@@ -602,8 +602,8 @@
   {
    "rank": 7,
    "keyword": "정대선",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 51,
    "news_count": 8,
@@ -637,11 +637,11 @@
      "from": "news"
     },
     {
-     "label": "정대선 근황",
+     "label": "정대선 재산",
      "from": "suggest"
     },
     {
-     "label": "정대선 재산",
+     "label": "정대선 근황",
      "from": "suggest"
     },
     {
@@ -695,8 +695,8 @@
   {
    "rank": 8,
    "keyword": "채종협",
-   "prev_rank": 6,
-   "rank_change": "▼2",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 58,
    "news_count": 45,
@@ -736,11 +736,11 @@
      "from": "suggest"
     },
     {
-     "label": "채종협 키",
+     "label": "채종협 일본 드라마",
      "from": "suggest"
     },
     {
-     "label": "채종협 방송",
+     "label": "채종협 키",
      "from": "suggest"
     }
    ],
@@ -775,9 +775,9 @@
     },
     {
      "title": "서범준 즐기고, '횹사마' 채종협 넋 나가고.. 사우나 풀코스 극과 극 반응",
-     "source": "Chosunbiz",
-     "published_at": "2027-01-02T01:42:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRkNVV1lJZFcwelpiV21iNERWWlg2bmtGRW05VUZSbDZPZ1EwSDgwaVNnVWVDZjk2cmxTU1FHUEtLWjFrUXpnWmg0bVJkS0xqamtjTWlvd1RPQUhvZ2k1VVBVWHVjOGVwb3NKWEtBdmdudmcxRW9kS3FKYlo0TmJ6NjB0OXJqNTZtMTNDWTNOODVQR1XSAacBQVVfeXFMTWdEMVdJaTZXd1Y5TGNhTWVJQlJRM21tMkZjVUVScVZoU2hYZVdLUTJHUDQwNXREZHFSNjlIdHoyS2xyZzBBM0I3cEVRRF9oN08zN1p5VHdIRkF2bmlYMW12YVgtbkxkcDF4bDZ4WGJTYUhWR2otR21qUjc3ZGVnZGhOamwta3pDS3RsbGdGYTJid1BOenR2eENSZF9FZmNrLTBNRmhkSG8?oc=5",
+     "source": "OSEN",
+     "published_at": "2027-01-02T01:41:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52T1lXTGZmdEdmMUhfMlJHOE5BRGJFbWFXQkJqYmxpNkw5U0FoRHZmN25SQmRNdF9FbXVycWItRGpvaTRnaWt4LTZfRHRGZ1RGMEl3Mg?oc=5",
      "provider": "google_news"
     }
    ],
@@ -786,14 +786,14 @@
   {
    "rank": 9,
    "keyword": "무역수지",
-   "prev_rank": 7,
-   "rank_change": "▼2",
+   "prev_rank": 9,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 71,
-   "news_count": 76,
-   "news_new_1h": 1,
+   "news_count": 75,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"일본무역회, 2027년도 무역수지 2조엔 흑자 전망\" — 재경일보 등 76건이 함께 보도됐어요.",
+   "summary": "\"韓수출 1조 달러 시대…日은 무역적자 5조 엔\" — 글로벌이코노믹 등 75건이 함께 보도됐어요.",
    "related_naver": [
     "한국 무역수지",
     "12월 무역수지",
@@ -818,7 +818,7 @@
      "from": "news"
     },
     {
-     "label": "세계",
+     "label": "역대",
      "from": "news"
     },
     {
@@ -834,11 +834,18 @@
      "from": "suggest"
     },
     {
-     "label": "무역수지 흑자 순위",
+     "label": "무역수지 경상수지 차이",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "韓수출 1조 달러 시대…日은 무역적자 5조 엔",
+     "source": "글로벌이코노믹",
+     "published_at": "2027-01-02T21:07:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObXZTWWV0T0NuanlXVmtLZXM0c0M3ZW9SNmY5LUJEbHhuRGZ6ZjdaLWxaUWRFREY3WTZOR29paFpjWEI1VnMzN1pNN3VUNzV5eDM5SmJCRkR0bEtqajRFQ1FDbDFDcl95WGxucldLak95TjhLZHg4Ymp6Q0tiRE9VeGRyaDA?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "일본무역회, 2027년도 무역수지 2조엔 흑자 전망",
      "source": "재경일보",
@@ -866,13 +873,6 @@
      "published_at": "2027-01-02T13:19:23+09:00",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aQ3ExUkFFSlI1dlhQN0NNSHppc2FLZzVqenFLeE5wOFVMUFEtaGVtLXQ1TmpMLXJ1c3JuZXJvUzB3dDhnamt2X2N0Ti1SVlRsc1BPMlpKc3FZLVAwc092R2NyMWoxTk44Wjl3bWllNnBUSU1WckRQc0hOdw?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "지난해 수출 사상 첫 1조 달러 돌파…반도체 5천억 달러 웃돌아",
-     "source": "cpbc News",
-     "published_at": "2027-01-02T13:09:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEa3k3eV92MjlFOFo4Nl9UdkFmaDJQcDU4eXNBbnpNT0ZrWnlrNHMzS3hiZUJwT2VQY29QTVo4MXVNMXFERzRLTWtLWHRYVE1p?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T17:50:00+09:00"
@@ -880,8 +880,8 @@
   {
    "rank": 10,
    "keyword": "ตรวจหวย",
-   "prev_rank": 8,
-   "rank_change": "▼2",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "2000+",
    "heat_score": 60,
    "news_count": 12,
