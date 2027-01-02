@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-02",
- "updated_at": "2027-01-02T16:25:18+09:00",
- "updated_at_unix": 1798874718,
+ "updated_at": "2027-01-02T16:40:18+09:00",
+ "updated_at_unix": 1798875618,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 459,
+   "total": 463,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,20 +33,20 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2027-01-02T16:25:18+09:00"
+  "fetched_at": "2027-01-02T16:40:18+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "포항시",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 93,
    "news_count": 100,
-   "news_new_1h": 0,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"포항시, '제29회 호미곶한민족해맞이축전' 취소 뒤 현장 안전관리\" — 매일일보 등 100건이 함께 보도됐어요.",
+   "summary": "\"포항시, 직원들과 추억 나누며 2026년 시정 마무리\" — 디트NEWS24 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "포항시청",
     "포항시설관리공단",
@@ -59,11 +59,11 @@
    ],
    "related_topics": [
     {
-     "label": "2027년",
+     "label": "호미곶",
      "from": "news"
     },
     {
-     "label": "호미곶",
+     "label": "2027년",
      "from": "news"
     },
     {
@@ -83,15 +83,29 @@
      "from": "suggest"
     },
     {
-     "label": "포항시립도서관",
+     "label": "포항시장",
      "from": "suggest"
     },
     {
-     "label": "포항시설관리공단",
+     "label": "포항시 인구",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "포항시, 직원들과 추억 나누며 2026년 시정 마무리",
+     "source": "디트NEWS24",
+     "published_at": "2027-01-02T16:22:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oYzFVOHZGRTd1elZzdEJKRGRWb2dydDZHSE1FOTllelJVVnN5VDdXZGRSSjhLUW9BdjFJTlhxTDBNc25KZ1ZtQ2lVSTRSQWx5N3hWU3B5YzZwMnBHOGlkSkRXbDdqMkZUdFdr?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "포항시, 강풍·한파 속 호미곶 해맞이 안전관리 총력···1만8천여 명 방문",
+     "source": "디트NEWS24",
+     "published_at": "2027-01-02T16:21:54+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80MFRVcVhqVklQUU9OMFZGWXFtMWNFTTNvazUtYUNTU042YTAtSnRJQkk2YW9lUE5PSjhpT1BtUENQUXhDUjRtUHlNTmp1MHNubjVVems0Wks1TG13QXMtV3pmVktHRm9aQ1hB?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "포항시, '제29회 호미곶한민족해맞이축전' 취소 뒤 현장 안전관리",
      "source": "매일일보",
@@ -112,20 +126,6 @@
      "published_at": "2027-01-02T10:33:44+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4ZFRnNld4bjFpZFVSS1ZHRXdieTZIWjk1Ums3cHNCOU9YRUhwUDl2eG81Q0JhV1NBRFZKQXBsWWx0UHVlS01GMDZGLXkzbGpYQm5yakJfWDJGNWc2Z2syeW9ISmk?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "김연자·박서진·장한별…'전국노래자랑' 포항시편, 3일 낮 12시 10분 방송",
-     "source": "한국공공정책신문",
-     "published_at": "2027-01-02T09:21:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE10a0ZxN0VMRzN3NVZ6YXp5eFZ1WkFwMFVzX0R2dFZpQ0E0R2szNXIwdlhQSGhIQ3l3S3gwSFMyRjBuTWVH?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'전국노래자랑' 경북 포항시 편, 김연자·박서진 새해 첫 무대",
-     "source": "톱스타뉴스",
-     "published_at": "2027-01-02T08:07:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsQktKSUdNMnJmcF93b2d6QVlxaGJWc2ZSVEJTZFhzVGdXWVZEZF9KbDI0U3BycjljYmdhZ0dWZDhWZXFXMGU5TVVwYjB0SXNmRU9TLUZlMlJFLXpZdjJ2SDkzUzlUaEpJTzVLUWt4WHA4QQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T15:10:00+09:00"
@@ -133,14 +133,14 @@
   {
    "rank": 2,
    "keyword": "입양",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 80,
-   "news_count": 49,
+   "heat_score": 81,
+   "news_count": 53,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"보호소 입양견 만남 공간은 통행 많은 곳 피해야\" — 비건뉴스 등 49건이 함께 보도됐어요.",
+   "summary": "\"보호소 입양견 만남 공간은 통행 많은 곳 피해야\" — 비건뉴스 등 53건이 함께 보도됐어요.",
    "related_naver": [
     "입양 가치 계산기",
     "입양조건",
@@ -161,11 +161,11 @@
      "from": "news"
     },
     {
-     "label": "한국",
+     "label": "언더독",
      "from": "news"
     },
     {
-     "label": "70년",
+     "label": "한국",
      "from": "news"
     },
     {
@@ -181,7 +181,7 @@
      "from": "suggest"
     },
     {
-     "label": "입양하세요 펫 거래 사이트",
+     "label": "입양하세요 가치표 계산기",
      "from": "suggest"
     }
    ],
@@ -227,14 +227,14 @@
   {
    "rank": 3,
    "keyword": "천마산",
-   "prev_rank": 2,
-   "rank_change": "▼1",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 71,
-   "news_count": 32,
+   "news_count": 31,
    "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"'새해 소망 안고 오른 천마산'…하산길 참변, 10대 청소년의 안타까운 '죽음'\" — 한국NGO신문 등 32건이 함께 보도됐어요.",
+   "summary": "\"'새해 소망 안고 오른 천마산'…하산길 참변, 10대 청소년의 안타까운 '죽음'\" — 한국NGO신문 등 31건이 함께 보도됐어요.",
    "related_naver": [
     "천마산 전망대",
     "천마산 등산코스",
@@ -271,11 +271,11 @@
      "from": "suggest"
     },
     {
-     "label": "천마산 추락",
+     "label": "천마산 추락 사고",
      "from": "suggest"
     },
     {
-     "label": "천마산 추락 사고",
+     "label": "천마산 추락",
      "from": "suggest"
     }
    ],
@@ -321,12 +321,12 @@
   {
    "rank": 4,
    "keyword": "충남 아산 fc",
-   "prev_rank": 3,
-   "rank_change": "▼1",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 67,
    "news_count": 27,
-   "news_new_1h": 2,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"[오피셜] 충남아산에 ‘천군만마가 돌아왔다...이은범 군 전역-김정현 임대 복귀\" — 인터풋볼 등 27건이 함께 보도됐어요.",
    "related_naver": [
@@ -415,14 +415,14 @@
   {
    "rank": 5,
    "keyword": "나 혼자 산다",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "2000+",
    "heat_score": 87,
    "news_count": 86,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"680회\" — MBC 등 86건이 함께 보도됐어요.",
+   "summary": "\"이엘, '나혼자산다' 인왕산 새집 공개…고양이 세 마리와 사는 감각적인 공간\" — CBC뉴스 등 86건이 함께 보도됐어요.",
    "related_naver": [
     "나 혼자 산다 편성표",
     "나 혼자 산다 예고",
@@ -469,6 +469,13 @@
    ],
    "articles": [
     {
+     "title": "이엘, '나혼자산다' 인왕산 새집 공개…고양이 세 마리와 사는 감각적인 공간",
+     "source": "CBC뉴스",
+     "published_at": "2027-01-02T16:09:42+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GNWo2a1hOeEJoUHBxSlo1Q3hxQ1dvZDJqRURwZHlVUmlwS0ZNcHhENkt4aEJ2bWJRUUphd0swZE9vMS1HZjZ4TWJhM0U1TDZrV1RQREF2UFJQUGhVX2dKd2ZKanNHZlgz?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "680회",
      "source": "MBC",
      "published_at": "2027-01-02T15:30:01+09:00",
@@ -495,13 +502,6 @@
      "published_at": "2027-01-02T13:44:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9tU0V2eXZKTm5EWnVmZEZGTmhVN25jUWc4M0Nud0RfX3lBUUhJaTJPbFVkYUVHWjNTYjBEbTc2U3d0QQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "이엘, 검정고시 졸업 언급 “남들 가지 않는 길도 괜찮더라”…최고 8.2% (나혼산)",
-     "source": "iMBC 연예",
-     "published_at": "2027-01-02T11:46:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WNW9EZjBTc1pkSVBvSEZiYzZObFBYVFJRTmY4bDU4UW94OEExRml5cWczTEZsR2tNZDBBb2RMMVE2R2Y1eWdzS1BhM0o4akpadWNFbS1taGNYdWV4MVh2RA?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T14:10:00+09:00"
@@ -509,8 +509,8 @@
   {
    "rank": 6,
    "keyword": "윤이나",
-   "prev_rank": 5,
-   "rank_change": "▼1",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 71,
    "news_count": 37,
@@ -603,14 +603,14 @@
   {
    "rank": 7,
    "keyword": "대구 한국가스공사 대 수원 kt",
-   "prev_rank": 6,
-   "rank_change": "▼1",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "1000+",
-   "heat_score": 59,
-   "news_count": 4,
+   "heat_score": 60,
+   "news_count": 5,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"[사진] 문경은 감독, 역전에 엄지척\" — OSEN 등 4건이 함께 보도됐어요.",
+   "summary": "\"[사진] 문경은 감독, 역전에 엄지척\" — OSEN 등 5건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -651,6 +651,13 @@
      "provider": "google_news"
     },
     {
+     "title": "[사진] 이주영, 신인의 패기 넘치는 3점슛 성공",
+     "source": "OSEN",
+     "published_at": "2027-01-02T14:35:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13cWZWODFMdV9FVExabzZVZ1lCZ3dubFBCUWlNQ2RoNVdhOF9EQzFxQzNYeGtVUWxaQlMwNVppTEcwZ0RKdEVyNE1veFNWSmczeERzbg?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "[BK 프리뷰] 나란히 3연승, 한국가스공사 vs KT",
      "source": "바스켓코리아",
      "published_at": "2027-01-02T09:26:31+09:00",
@@ -677,14 +684,14 @@
   {
    "rank": 8,
    "keyword": "고양 소노 대 부산 kcc",
-   "prev_rank": 7,
-   "rank_change": "▼1",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "1000+",
-   "heat_score": 64,
-   "news_count": 18,
-   "news_new_1h": 3,
+   "heat_score": 65,
+   "news_count": 19,
+   "news_new_1h": 4,
    "news_provider": "Google News",
-   "summary": "\"[AI그래픽] 2일 KBL 고양 소노-KCC전 기록, 소노 3점슛 성공률 44…\" — 뉴스핌 등 18건이 함께 보도됐어요.",
+   "summary": "\"프로농구 소노, KCC 꺾고 공동 4위…가스공사는 4연승\" — 뉴시스 등 19건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
@@ -708,19 +715,26 @@
      "from": "suggest"
     },
     {
+     "label": "고양 소노 대 부산 kcc 통계",
+     "from": "suggest"
+    },
+    {
      "label": "고양 소노 대 부산 kcc 방송 채널",
      "from": "suggest"
     },
     {
      "label": "고양 소노 대 부산 kcc 경기",
      "from": "suggest"
-    },
-    {
-     "label": "고양 소노 대 부산 kcc 경기 티켓",
-     "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "프로농구 소노, KCC 꺾고 공동 4위…가스공사는 4연승",
+     "source": "뉴시스",
+     "published_at": "2027-01-02T16:27:35+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vd3NCN1NCbUlucWlKWlA5TEh4c3FaLXJsM3lhU3FmTUxxbG1ROTFKcmlHSTgwUVNsZDBEakNfX2pCb3VmRmRhTFlGcUY2b1lfNXNhTDNoZGthRURONmU2R9IBeEFVX3lxTE1lM1lLTzhaLThULTkwNkNrMG9LMV9ZcDI0TEMxNFk1WHJKcXVTQ2M0R2tqV3ExT0Jwd1ZTQi1HalJFanBxaVAzdXk0bHJGMUljanZqbG92OU9jYTZld3lpajdNRHBPQmFYRFBONENvMnM5Y2FScmluQg?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "[AI그래픽] 2일 KBL 고양 소노-KCC전 기록, 소노 3점슛 성공률 44.4%",
      "source": "뉴스핌",
@@ -748,13 +762,6 @@
      "published_at": "2027-01-02T14:48:35+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9GVFROUzNOa3FPblJSbkxzUXhJMGZyWUg4SWZBNVp2Yk8teUR2enBTang0Z2hwX2I0UE16X0dpV3B6cnVJY19GTVB2WQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "‘이재도 복귀’ 소노 vs ‘허훈 3주 부상’ KCC…사령탑은 입 모아 “부상 선수 더 안 나왔으면” [SS고양in]",
-     "source": "스포츠서울",
-     "published_at": "2027-01-02T13:57:19+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXdkRRdElURGpCeHdsSU5BaFlseUNqMTF2Z1kxdE5nVzRHMDZ3czhlbXkxR1c0eW1ETEw0ajFzbW5mcWdzQ20tRTkzQzlsMldMNjVycy1ncWo?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T13:40:00+09:00"
@@ -762,14 +769,14 @@
   {
    "rank": 9,
    "keyword": "김해시",
-   "prev_rank": 8,
-   "rank_change": "▼1",
+   "prev_rank": 9,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 60,
-   "news_count": 96,
+   "news_count": 95,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"김해 대범농장 노하현 대표, 이웃돕기 성금 500만원 기탁\" — 축산신문 등 96건이 함께 보도됐어요.",
+   "summary": "\"김해 대범농장 노하현 대표, 이웃돕기 성금 500만원 기탁\" — 축산신문 등 95건이 함께 보도됐어요.",
    "related_naver": [
     "김해시청",
     "김해 신세계백화점",
@@ -806,11 +813,11 @@
      "from": "suggest"
     },
     {
-     "label": "김해시청홈페이지",
+     "label": "김해시장",
      "from": "suggest"
     },
     {
-     "label": "김해시장",
+     "label": "김해시 인구",
      "from": "suggest"
     }
    ],
@@ -856,8 +863,8 @@
   {
    "rank": 10,
    "keyword": "송지호 바다하늘길",
-   "prev_rank": 9,
-   "rank_change": "▼1",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 43,
    "news_count": 10,
@@ -900,11 +907,11 @@
      "from": "suggest"
     },
     {
-     "label": "송지호 바다하늘길 길이",
+     "label": "송지호 바다하늘길 개장일",
      "from": "suggest"
     },
     {
-     "label": "송지호 바다하늘길 운영시간",
+     "label": "송지호 바다하늘길 길이",
      "from": "suggest"
     }
    ],
@@ -951,25 +958,8 @@
  "daily": [
   {
    "rank": 1,
-   "keyword": "서울역",
-   "heat_score": 100,
-   "peak_heat": 100,
-   "appearances": 11,
-   "best_rank": 1,
-   "total_heat": 1014.0,
-   "news_count": 12,
-   "traffic": "10000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-02T05:10:18+09:00",
-   "last_seen": "2027-01-02T07:40:31+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 2,
    "keyword": "최정훈",
-   "heat_score": 99,
+   "heat_score": 100,
    "peak_heat": 79,
    "appearances": 14,
    "best_rank": 1,
@@ -984,9 +974,9 @@
    "in_realtime": false
   },
   {
-   "rank": 3,
+   "rank": 2,
    "keyword": "자산",
-   "heat_score": 93,
+   "heat_score": 94,
    "peak_heat": 97,
    "appearances": 12,
    "best_rank": 2,
@@ -1001,7 +991,7 @@
    "in_realtime": false
   },
   {
-   "rank": 4,
+   "rank": 3,
    "keyword": "불",
    "heat_score": 92,
    "peak_heat": 90,
@@ -1018,9 +1008,26 @@
    "in_realtime": false
   },
   {
+   "rank": 4,
+   "keyword": "서울역",
+   "heat_score": 91,
+   "peak_heat": 97,
+   "appearances": 10,
+   "best_rank": 2,
+   "total_heat": 914.0,
+   "news_count": 12,
+   "traffic": "10000+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2027-01-02T05:25:20+09:00",
+   "last_seen": "2027-01-02T07:40:31+09:00",
+   "in_realtime": false
+  },
+  {
    "rank": 5,
    "keyword": "청년",
-   "heat_score": 87,
+   "heat_score": 88,
    "peak_heat": 85,
    "appearances": 12,
    "best_rank": 1,
@@ -1036,25 +1043,8 @@
   },
   {
    "rank": 6,
-   "keyword": "엄지성",
-   "heat_score": 86,
-   "peak_heat": 87,
-   "appearances": 11,
-   "best_rank": 2,
-   "total_heat": 876.0,
-   "news_count": 11,
-   "traffic": "2000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-02T05:10:18+09:00",
-   "last_seen": "2027-01-02T07:40:31+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 7,
    "keyword": "한화솔루션",
-   "heat_score": 86,
+   "heat_score": 87,
    "peak_heat": 77,
    "appearances": 13,
    "best_rank": 1,
@@ -1069,9 +1059,9 @@
    "in_realtime": false
   },
   {
-   "rank": 8,
+   "rank": 7,
    "keyword": "리즈 유나이티드 대 에버턴",
-   "heat_score": 84,
+   "heat_score": 85,
    "peak_heat": 83,
    "appearances": 11,
    "best_rank": 1,
@@ -1086,9 +1076,26 @@
    "in_realtime": false
   },
   {
+   "rank": 8,
+   "keyword": "엄지성",
+   "heat_score": 79,
+   "peak_heat": 84,
+   "appearances": 10,
+   "best_rank": 3,
+   "total_heat": 789.0,
+   "news_count": 11,
+   "traffic": "2000+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2027-01-02T05:25:20+09:00",
+   "last_seen": "2027-01-02T07:40:31+09:00",
+   "in_realtime": false
+  },
+  {
    "rank": 9,
    "keyword": "국채",
-   "heat_score": 75,
+   "heat_score": 76,
    "peak_heat": 84,
    "appearances": 11,
    "best_rank": 1,
@@ -1105,7 +1112,7 @@
   {
    "rank": 10,
    "keyword": "정전",
-   "heat_score": 74,
+   "heat_score": 75,
    "peak_heat": 77,
    "appearances": 11,
    "best_rank": 2,
