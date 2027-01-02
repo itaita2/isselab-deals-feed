@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-02",
- "updated_at": "2027-01-02T09:10:18+09:00",
- "updated_at_unix": 1798848618,
+ "updated_at": "2027-01-02T09:25:19+09:00",
+ "updated_at_unix": 1798849519,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 684,
+   "total": 746,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,20 +33,302 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2027-01-02T09:10:18+09:00"
+  "fetched_at": "2027-01-02T09:25:19+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "삼성 라이온즈",
+   "keyword": "전기 자동차",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "1000+",
+   "heat_score": 87,
+   "news_count": 64,
+   "news_new_1h": 4,
+   "news_provider": "Google News",
+   "summary": "\"테슬라, 새해 첫날 전기차 가격 인상…최대 170만 원 올라\" — BBS불교방송 등 64건이 함께 보도됐어요.",
+   "related_naver": [
+    "전기 자동차 보험료 차이",
+    "전기 자동차 배터리 종류",
+    "전기 자동차단 해제 방법",
+    "전기 자동차 환경 영향",
+    "전기 자동차 비용",
+    "전기 자동차 개별소비세",
+    "전기 자동차 영어 표현",
+    "전기 자동차 구조"
+   ],
+   "related_topics": [
+    {
+     "label": "전기차",
+     "from": "news"
+    },
+    {
+     "label": "전기자동차",
+     "from": "news"
+    },
+    {
+     "label": "테슬라",
+     "from": "news"
+    },
+    {
+     "label": "시장",
+     "from": "news"
+    },
+    {
+     "label": "전기 자동차 가격",
+     "from": "suggest"
+    },
+    {
+     "label": "전기 자동차 장단점",
+     "from": "suggest"
+    },
+    {
+     "label": "전기 자동차 원리",
+     "from": "suggest"
+    },
+    {
+     "label": "전기 자동차 브랜드",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "테슬라, 새해 첫날 전기차 가격 인상…최대 170만 원 올라",
+     "source": "BBS불교방송",
+     "published_at": "2027-01-02T09:06:40+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CQ2JCLWZGQUV2ZzVlQ1BkZWM1OXNvcl93Wm42RGJCTk9kRGNRUTNMUS05ak5Oc1ZBOHBaUVRkNjJXdW03REhqek9lcDJSR1FHMXBodnlvOERhczNNLXFsU1dGTFJCQzk5VmM0?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "전기차 충전, 집 멀티탭에 꽂았다간 불난다…30분 만에 연기",
+     "source": "뉴시스",
+     "published_at": "2027-01-02T09:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tT0RmcmE4RHBEcHFXNU5TN3pDY3BIaTdPMGJQSTdSWlozUDV2OENVWW4wNTRIb1YzRHk1TUdPRmVva19vemgwaXljS3RxQXF6VUp4dWdad0dnX21YdGVwMA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "테슬라 최대 170만원 기습 인상…4999만원짜리는 그대로 둔 이유",
+     "source": "더스쿠프",
+     "published_at": "2027-01-02T08:45:14+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iMU55aW51QzNhcDA4U283enRPYW41YlhnUE0zYkFSd1JsUzF3YnpVdUhBZkhJUjdXdlp5aDVSLWVnRnltWHJqWFRkNmMwaEhMeHV0MEN0TUFuLXdvNU9JQ09UMzdCejFrRnZfWkpR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "평일엔 전기차, 주말엔 하이브리드…PHEV가 주목받는 이유",
+     "source": "지피코리아",
+     "published_at": "2027-01-02T08:44:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11STFOdEJPbWxjRklTTDdDNGYxV0NrV3lYakNTbHVOSi1EWDRKXzg5S3drNGQ0ck9fSFFLbEU1dG5CUTM3TDZ3cE5ZeWlna29EdzVUcXNQNzJBN3dGaVBxZGJoNmRPVlJQcXfSAW5BVV95cUxNc3d2X1U0REszNGhlQ1ZIUWl0cE5DdXlQSS1rbHFJY0paM0FrcHFPQm9RdVQyZzVfV2ZMNVc1Q1FzbEQzdjB0ZEo1TDY4d0lPT2tlZVhGanNwUjNjcjJ3SXVSemY2amszTndLV3hXZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "테슬라, 독일서 최대 규모 전력 거래 계약 확보…유럽 에너지 시장 공략 본격화",
+     "source": "제민일보",
+     "published_at": "2027-01-02T08:24:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPWUNlTzBaUktXSjQ2Y1dFY3pKb3BTMVhUSkhhdXNnUXVLZVo0bXplX1hVWjJXOTdpVG1DTGdpZUowcXI1TS1QY2hZSHV5cTR5Qi1KSDRJNUxaYXF3SlYzUTdaOGZFaFk?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-02T08:20:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "사기",
    "prev_rank": null,
    "rank_change": "NEW",
    "traffic": "200+",
-   "heat_score": 81,
-   "news_count": 52,
-   "news_new_1h": 1,
+   "heat_score": 79,
+   "news_count": 88,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"폭풍 감동! '군인 밥값 몰래 계산' 이승엽 미담 공개, 일본까지 퍼졌다…\"국…\" — 마이데일리 등 52건이 함께 보도됐어요.",
+   "summary": "\"‘가짜 증권사 사원증’ 내밀며 1억5천 사기피해금 걷은 70대 구속\" — 문화일보 등 88건이 함께 보도됐어요.",
+   "related_naver": [
+    "사기계좌조회",
+    "사기번호 조회",
+    "사기꾼들",
+    "사기죄",
+    "사기 뜻",
+    "계좌 사기 조회",
+    "사기죄고소",
+    "도쿄 사기꾼들"
+   ],
+   "related_topics": [
+    {
+     "label": "전세사기",
+     "from": "news"
+    },
+    {
+     "label": "구해줘",
+     "from": "news"
+    },
+    {
+     "label": "피해",
+     "from": "news"
+    },
+    {
+     "label": "의혹",
+     "from": "news"
+    },
+    {
+     "label": "사기꾼",
+     "from": "suggest"
+    },
+    {
+     "label": "사기꾼들",
+     "from": "suggest"
+    },
+    {
+     "label": "사기조회",
+     "from": "suggest"
+    },
+    {
+     "label": "사기꾼 영어로",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "‘가짜 증권사 사원증’ 내밀며 1억5천 사기피해금 걷은 70대 구속",
+     "source": "문화일보",
+     "published_at": "2027-01-02T07:28:42+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA2OW83d2lwVkZTbklzNWJIem5GSDlaYklqTVhkZGxEYUtRMlJjNWEtclpwNUhiUEw4WW5jbkV5Q3dLWnF5bGRXT2t1bm52YTk2?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "역대급 업무량에 조직 사기 최악…새 검찰총장 앞에 놓인 과제",
+     "source": "미주중앙일보",
+     "published_at": "2027-01-02T07:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZM3V0Qk9meEwzQnZTYVpHTjJIVmR0dDRDVmJYUkZoOXFmNTVHRjREN2xqS0x4bzBiVGZFc3YzejlyUHFrM2ZBS0doTEhsREZjeTdoZjdhM0VWQ1BzcGlsVGFn?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "역대급 업무량에 조직 사기 최악…새 검찰총장 앞에 놓인 과제",
+     "source": "중앙일보",
+     "published_at": "2027-01-02T07:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxd285OWpVTXJkYWczcFh0SHV0Wm1LT0ZEMUhvUXFENXpSNVU0VWQtbVItSjl3MjUxcWlHaXZkTVBCSFgxY3hwWnhtdVl3SkpfWkhKdmh3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "미국인·캐나다인 상대 사기 행각 북한인 캄보디아 구금",
+     "source": "뉴시스",
+     "published_at": "2027-01-02T06:06:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nd0JXY0lNZXpoYjNuUDdXekNjWXFhN05oazRiWFB2UndEZ3JGR0h2WjBUOG9GY0M4ZG5iOE80R1FJWnc4WnRadXVGMlJka3o2eEZNdjZhdG9ld1B2R2hrY9IBeEFVX3lxTE1rOXpSY0t3N3NiVnFROElCNmxpV2VEbzNtTllQdHZ6Y2pqbXZ0ZWJ1UzI5OXpTMU9RRWxfN0RscWhvbE1ZZFVuUW54cURWQzZpU19BWGNyS0ZUd0pNZnNnaXpQaGtESnBydjJtTF9ZU0JpWVZQY0wzeg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“중앙은행이 금융사기 피해 보상?”...인도의 파격적 ‘구제 실험’",
+     "source": "중앙일보",
+     "published_at": "2027-01-02T06:00:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBORnJnc3RTU1pqOXlwUHJ4WjNVbTRoYmNEMDFfNmYwYlotZ1ZUX1lfaV80Slk2bmoyWlpxUGFQcWlkc0JISlE1SW91c0psV0RwYXNuQ0N3?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-02T08:20:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "광주시",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 74,
+   "news_count": 92,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"전남광주시, 광주미래차모빌리티진흥원 제8대 원장에 정광복씨 선임\" — 브레이크뉴스 등 92건이 함께 보도됐어요.",
+   "related_naver": [
+    "광주 신세계백화점",
+    "광주시청",
+    "광주시장",
+    "광주신세계",
+    "광주식당",
+    "광주시내버스",
+    "광주시 워터파크",
+    "광주 신세계 팝업"
+   ],
+   "related_topics": [
+    {
+     "label": "전남광주시",
+     "from": "news"
+    },
+    {
+     "label": "경기",
+     "from": "news"
+    },
+    {
+     "label": "현안",
+     "from": "news"
+    },
+    {
+     "label": "2027년",
+     "from": "news"
+    },
+    {
+     "label": "광주시 날씨",
+     "from": "suggest"
+    },
+    {
+     "label": "광주시청",
+     "from": "suggest"
+    },
+    {
+     "label": "광주시장",
+     "from": "suggest"
+    },
+    {
+     "label": "광주신세계",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "전남광주시, 광주미래차모빌리티진흥원 제8대 원장에 정광복씨 선임",
+     "source": "브레이크뉴스",
+     "published_at": "2027-01-02T04:52:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1RcEFmSjJrUVhhOGhSTXZvNC1sX2ZNN2RoWFZ3dUd4QnpUVk5lVXFtbDVpWXVvNkxvcnFwTGMtWk5CUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "전남광주시, 모범 부동산 중개사무소 20개소 지정…“2028년 말까지 운영”",
+     "source": "브레이크뉴스",
+     "published_at": "2027-01-02T04:50:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1JUVdrMmVrV2ZTLUQyNXZhaHdxVFNTeEJ2SG91RU9xQmZUbUpreUZWV2YzRGZhektScXJLaWtxVjA4Zw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "전남광주시, 농식품유통 정부포상 5점 석권…융복합·식품산업 선도 입증",
+     "source": "브레이크뉴스",
+     "published_at": "2027-01-02T03:52:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9lYnF4WFZ0ekR4dkFwZ0N6RWM3Sk4zN1VHeTZpWWZHUFY1QUNQNXo0N3U2ZUVwdkFjdkt6NS1Gb2NTdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "전남광주시, ‘여순사건 공감 소통협의체’ 출범…민관학 현안 논의",
+     "source": "브레이크뉴스",
+     "published_at": "2027-01-02T03:49:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE92d0QtenJwVHNzUVY1akxSWnhsVmo4LWhMOGRidDNKTXp5bE1YY1BwR0tTRzhLaUF6ZzBxbTFZWEZoQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "진보당 전남광주시당, 5·18민주묘지서 새해 출발…2028년 총선 준비 본격화",
+     "source": "시사의창",
+     "published_at": "2027-01-02T01:20:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rTWNWUkdweC1GZXRlQ3RJVURqTmxtS2VTTUg2aVJCVXRRZklUTnUwMXBoZElya2hRLUpsSTU1WW83OGlrR0FmQkV5bnpGNWNlNWpzUw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-02T08:20:00+09:00"
+  },
+  {
+   "rank": 4,
+   "keyword": "삼성 라이온즈",
+   "prev_rank": 1,
+   "rank_change": "▼3",
+   "traffic": "500+",
+   "heat_score": 74,
+   "news_count": 52,
+   "news_new_1h": 2,
+   "news_provider": "Google News",
+   "summary": "\"구자욱 공백, 설마 이 선수가 채우나?…호주서 '타율 0.375' 펄펄, 김현…\" — SPOTV NEWS 등 52건이 함께 보도됐어요.",
    "related_naver": [
     "삼성 라이온즈 선수단",
     "삼성 라이온즈 선수",
@@ -93,6 +375,13 @@
    ],
    "articles": [
     {
+     "title": "구자욱 공백, 설마 이 선수가 채우나?…호주서 '타율 0.375' 펄펄, 김현준 벌써 뜨겁다",
+     "source": "SPOTV NEWS",
+     "published_at": "2027-01-02T09:08:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02cnpFODI1TW1Oem5vNGRDMmN1YTZ0NEZLQWJqaXNXcHhvUm9YM2N1ZnNKMVU5Z0VqNXJXNTQ0elhKYnNOMGEwUnlUQndrZWZLUExjRG5iOWR3Zkx4QTRSSnJCdVRRb1ZqTnd5TUw4TkQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "폭풍 감동! '군인 밥값 몰래 계산' 이승엽 미담 공개, 일본까지 퍼졌다…\"국민타자로 사랑받은 韓야구 레전드, 소탈하고 배려심 깊다\"",
      "source": "마이데일리",
      "published_at": "2027-01-02T08:41:00+09:00",
@@ -119,28 +408,21 @@
      "published_at": "2027-01-02T06:32:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OUmFoY084MzZVYjBtclA1UWZKSWpvaTJoRS0wcnMwME11YjVBWmJJQXNHVVlDaVZqc2FoRjRyb3dUN0xjYjJ3QVF0aWxBR29uWlVBanN2TmlnM1I2VXJwY0x6NWNQUQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "9R 지명→KS 타율 5할→12년 만의 우승까지…삼성 가을 영웅의 새해 인사 “꿈은 이루어진다”",
-     "source": "머니투데이",
-     "published_at": "2027-01-02T06:10:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mbFdPRW1YQkE5VTNiWldtZ3Jrd1NNSVFvWXNDZDJMdk1GWWd5andwWUUwbHMtNkZfYXJHREppaThvMmwyN0h6bC1OOVFFN2ZNQjRNazJIWURLaUJsczNuREM5Nkp0WXc3T3fSAW9BVV95cUxNTjdOYnZDaGFMNjhzSklXc0ZpNDVOaVdfTmFSLUs0UXZUYkg5dHZiZDFpRjNtNjVlY2hRVjNXNkhEQVNYVXhfLXA1WE1aUUZuVEdXYXRodGxzbktpYWNTNE1YME5CNjJMUUZyb2VyaE0?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T08:00:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 5,
    "keyword": "그냥사람친구",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "▼3",
    "traffic": "100+",
-   "heat_score": 75,
-   "news_count": 53,
-   "news_new_1h": 4,
+   "heat_score": 65,
+   "news_count": 64,
+   "news_new_1h": 8,
    "news_provider": "Google News",
-   "summary": "\"김용건·박정수, 벨기에 사진 콘테스트 1등…초콜릿 획득 (‘그사친’)\" — MHN스포츠 등 53건이 함께 보도됐어요.",
+   "summary": "\"이서진, 운전 잘한다더니 렌트카 긁었다! 한지민 구박 '폭발'\" — 뉴스버즈 등 64건이 함께 보도됐어요.",
    "related_naver": [
     "그냥사람친구 재방송",
     "그냥사람친구 결방",
@@ -153,11 +435,11 @@
    ],
    "related_topics": [
     {
-     "label": "한지민",
+     "label": "이서진",
      "from": "news"
     },
     {
-     "label": "이서진",
+     "label": "한지민",
      "from": "news"
     },
     {
@@ -187,6 +469,27 @@
    ],
    "articles": [
     {
+     "title": "이서진, 운전 잘한다더니 렌트카 긁었다! 한지민 구박 '폭발'",
+     "source": "뉴스버즈",
+     "published_at": "2027-01-02T09:12:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WOGl0Ny1XZGE3dUVJLW5XOUNGcWNCYlBMZVV4REZpaXhpUllwWF9LNlJjdnZPZG5OTXBORVhacXRlMkwyQXh3bWYzeFgwSUpxa1VqMFRfQVFOSUpBUVN3eTRlWGtXUEp6QXN6NQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이서진 벨기에 주차장 접촉사고…한지민에 무릎 꿇어",
+     "source": "재경일보",
+     "published_at": "2027-01-02T09:11:04+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9EeWtqaXpsR3Q1V0M5UlpxSzE4SjFQRmNtRlZZcnNGME4zanRzSW1GNUVfX0h3VHVQYU1Ddm83djNWZ2FMY2JuNThmWQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "사고 낸 이서진, 한지민 앞 무릎 꿇고 ‘사죄’..뒷목까지 잡혔다 “경고음 무시” (‘그사친’)",
+     "source": "OSEN",
+     "published_at": "2027-01-02T09:07:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81MFZkeHZhcnFOX1pjUG96eW9rM1ItakdJTWNLSGs2UWhKYVNqUWh0SWhwb3lWUFE2Tm5vTXpWdUcwaXVQdUcyeVZHZTNoTXZ1akxaXw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "김용건·박정수, 벨기에 사진 콘테스트 1등…초콜릿 획득 (‘그사친’)",
      "source": "MHN스포츠",
      "published_at": "2027-01-02T08:55:54+09:00",
@@ -199,42 +502,21 @@
      "published_at": "2027-01-02T08:53:02+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DS0J5NWRfZHU5NXlzbS1DS2Y0OEFWQ09jaElGTnRIa1R6ZjdmYzVmc0oxa0ZBSC1FOW5VVEhzcVVLNXNLOGZWd1E0MGR4SDdxd0toNVI4emZUNGg3T2VPcWx3Tk4?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "'그냥사람친구' 벨기에 따로 여행, 시청률 동시간대 1위",
-     "source": "톱스타뉴스",
-     "published_at": "2027-01-02T08:50:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4OU5KWElIaEliM3pFWUxjLUh2ZGhVZGM0WlBLNDhETXYzVkpGdFl2U1lTZkY0Yk1VdXhiSHVjZFJGclBUQW4zWUhVb1V3ZzdxNDUtUWluZjRQQzhjaldRNkdpZlJBMWR6OEVwYnZoV1BiQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "그냥사람친구, 벨기에 마지막 밤",
-     "source": "bnt뉴스",
-     "published_at": "2027-01-02T08:49:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ydGlkVGNmdno3T3RvczBVYnpYT2c2cXR2bnJxa0did2s2cF9MdjBILS1MZFBLUWxpakVJSV9Sc0VRQXFvTElvQTJxSTE3NHotazNIVTZac280Rm5pTWptRU94MTA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "박정수 “장원영보다 예뻐”, 정연 극찬..밤티 ‘반대말’도 바꿨다 (‘그사친’)",
-     "source": "Chosunbiz",
-     "published_at": "2027-01-02T07:57:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSXhJX1BjMmhscUJtRGdCb0k3LUNMcFFHakNwMi1tTmlEeEVoZkY5NnZVVDFjLTZDQnhCZjNUek12TEMzVl9JOUlKd0U1TXNBejZnTGstTmJzdE5DNzlHV0hmcUtwTXJQTktTWVBPWXF2WGtsckVELVBadUNSY0Q5eXR1R29zVU4yQ2YyM1NpZXhBdjTSAacBQVVfeXFMUFg4bUZpWFhJTldDZmk0dkFyam90WGlfMHlCaUE2ZWNFaU1mYzRlcmFlNHVTWlJHUVAycjhGakk3b1lGeF9XTVlRdkprUmpCbnRsc0puYTN3N2RDMnUzb1A4akVWWHlnSDBUY1lmc0NiVWFlejNnd2NWVmRUSVJtVEQ0LVQ3cnctYlhudTBycmg0bFRpLThrMnNselBkNGpkbW5OUndKbVU?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T08:00:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 6,
    "keyword": "두나무",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "▼3",
    "traffic": "100+",
-   "heat_score": 75,
+   "heat_score": 64,
    "news_count": 91,
-   "news_new_1h": 1,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"주당 44만원에 팔고 샀는데…두나무 결합 불허에 엇갈린 희비\" — 뉴스1 등 91건이 함께 보도됐어요.",
+   "summary": "\"[NAVER 두나무 빅딜 무산] 15조 원 디지털금융 빅딜에 제동…공정위는 왜…\" — https://www.climatepol.com/ 등 91건이 함께 보도됐어요.",
    "related_naver": [
     "두나무 주가",
     "네이버 두나무 합병",
@@ -281,6 +563,13 @@
    ],
    "articles": [
     {
+     "title": "[NAVER 두나무 빅딜 무산] 15조 원 디지털금융 빅딜에 제동…공정위는 왜 네이버·두나무 결합을 막았나",
+     "source": "https://www.climatepol.com/",
+     "published_at": "2027-01-02T09:10:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HVmN0NDk1SmdnREF5SDMyVGx6Qkc0STNwTmI1QVNkNEVfZXQxeGtBdDhVYnRlVDFQcTEzcjFfbU1YSjZFYldiM2J1bGp6WU5qZWNpU045MTYtbGhCOWk5N2xBaGZFUFE2VThucw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "주당 44만원에 팔고 샀는데…두나무 결합 불허에 엇갈린 희비",
      "source": "뉴스1",
      "published_at": "2027-01-02T09:00:00+09:00",
@@ -307,28 +596,21 @@
      "published_at": "2027-01-01T12:04:25+09:00",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52bEYwb1pXOUdTXzFfUHV5RkFFN3JsRmNOODNHOFl2SXhNQTZWVERna0RvaGwxWXlSZjFia0FBWUk5ZlI0QnpVVmFlSFZETVNTRnUwVzk0SnJzc1ZMWGZPMDN0ZHl2bS1qMVNj0gFwQVVfeXFMTzJQTlJfRTJtakdCMUU4T2xxRlBQY2VFT2FEWXJFTHRSTG5laW54VDFnMkVydmpxZlZxVFlyeFZ4VDFyMHlHdDA0dExqcFdTdzcwbnlsdDdFNG5icl9Mei1DSlNfLUVRNGFqcGIzRVZaUA?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "네이버·두나무 결합 무산 후폭풍…금융사 지분 가치 1.6조 줄어",
-     "source": "뉴스웍스",
-     "published_at": "2027-01-01T10:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wUURQa3N4VzI2QWxkUkZWbVpUcTRTMXVxS0NQQ3RoOGREaGU2eVgtX0ZIQXd6cFVCRVhpZlI5VmdKWHRONm1FWXNjVFpoQ1FMU0V1aWRLR0FLcFVGNWV5SjU3SzdmNkVrcjNFNEd2a9IBc0FVX3lxTE1qNmhrb1dFdS1hdDJ1YWpsZUhIakNFcmRjX3ZzQWcwV2E4Rm5qelhzYnRwSUl3WmlfMy05LTQtcFFXZEttMzdnRERCdmQ3cW5scFNiMk1PLVBHelVIM3VjX2tpZVZOVi10THhBRm96WkZrY3M?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T08:00:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 7,
    "keyword": "안세영",
-   "prev_rank": 1,
+   "prev_rank": 4,
    "rank_change": "▼3",
    "traffic": "1000+",
-   "heat_score": 80,
-   "news_count": 59,
-   "news_new_1h": 0,
+   "heat_score": 69,
+   "news_count": 60,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"안세영, 팬클럽의 따뜻한 새해 응원 속 2027시즌 첫 출격 예고\" — 전남일보|진일보 등 59건이 함께 보도됐어요.",
+   "summary": "\"미야자키 토모카 15점제 대회 우승…안세영 넘겠다 포부\" — 재경일보 등 60건이 함께 보도됐어요.",
    "related_naver": [
     "배드민턴 안세영",
     "안세영 패배",
@@ -375,6 +657,13 @@
    ],
    "articles": [
     {
+     "title": "미야자키 토모카 15점제 대회 우승…안세영 넘겠다 포부",
+     "source": "재경일보",
+     "published_at": "2027-01-02T09:11:09+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9FbVRLbjVyNW85Ump1dkMxdmRnT09qdW5YQVU0NVJVMkJHZE1rZ3FpQ1hWaEs4cjhmVEVGbW4wX21xd0FxR1FXbktMQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "안세영, 팬클럽의 따뜻한 새해 응원 속 2027시즌 첫 출격 예고",
      "source": "전남일보|진일보",
      "published_at": "2027-01-02T07:54:00+09:00",
@@ -401,28 +690,21 @@
      "published_at": "2027-01-02T05:03:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EdEZxMG1TZnpQS3NJcEdMYzZOOVNrWGczMThPS3k0T0stenlYZW92TF9KUFNiMkl0WVFpNjNpWDJZeXdTRTRWSnEtQUdaTzc4VDFWZjVCZ0RmRDlET1JMSDdFb0NMT1dGMEVpb3dPVVVsZjQwLVE?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "‘빠르고 강렬하게’ 거세지는 스포츠의 쇼츠화 [유병철의 스포츠 렉시오]",
-     "source": "더팩트",
-     "published_at": "2027-01-02T00:00:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxRXkxaWd2dU5YM2xpbDJsVkZra2trUTBLb1hTVmFwTlA0S1NORHhWRDM0Zm9pdmVIOWo2ZnFlTlhoYnRSUlIwSHlyZnNfT1pKZkhoQkNuMkjSAVNBVV95cUxORDZaWXZCd2ZIbFlkNlBjT1V1cU8tYTFrZHIza3lmUW5sTVpNZFhHWlJfT2k1XzVKTmVWekRLbFJOaXRlZFVrLVJFQ0txalA2YmZpOA?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T07:50:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 8,
    "keyword": "이란",
-   "prev_rank": 2,
+   "prev_rank": 5,
    "rank_change": "▼3",
-   "traffic": "200+",
-   "heat_score": 73,
+   "traffic": "1000+",
+   "heat_score": 69,
    "news_count": 100,
-   "news_new_1h": 52,
+   "news_new_1h": 43,
    "news_provider": "Google News",
-   "summary": "\"[속보] 트럼프 \"현대전 사상 유례 찾기 힘든 규모\"…이란 다시 때렸다\" — 매일신문 등 100건이 함께 보도됐어요.",
+   "summary": "\"백악관 \"트럼프, 이란의 美 공직자 암살 작전 정보 기밀 해제\"\" — 뉴스핌 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "미국 이란 전쟁",
     "미국 이란 종전",
@@ -439,11 +721,11 @@
      "from": "news"
     },
     {
-     "label": "공습",
+     "label": "이스라엘",
      "from": "news"
     },
     {
-     "label": "이스라엘",
+     "label": "공습",
      "from": "news"
     },
     {
@@ -469,54 +751,148 @@
    ],
    "articles": [
     {
-     "title": "[속보] 트럼프 \"현대전 사상 유례 찾기 힘든 규모\"…이란 다시 때렸다",
-     "source": "매일신문",
-     "published_at": "2027-01-02T09:04:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsQWl1blVoWVIxV0dvNWQ3U094YzBLR2tQQkVicVpvZmtlNXBDRW9tek53Tk5KQWxZMWxYZG1adGJIME92d0ZCZUxib0ZSNmMyTTVZeHBNX3dBODRKZzZLaGtR?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "미·이스라엘, 이란 대규모 공습 재개..곳곳 폭발음",
-     "source": "SBS 뉴스",
-     "published_at": "2027-01-02T09:04:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aaEZObDNYTVF1VVpybzBQcWFGbVB0bS1RdFNrQU0wLWJONjJvdTN1UHM4VEZBZ2xRcGZmODZ6UDZnNjlIbDd5b3h0bXJhOXplbm9UejBTODdkcXprU2xSRTNvV0ZEbVdQSFHSAWZBVV95cUxNajNPdWRLSVRaT1ZSWG0td3JfZktmdl9ybkZLOHEwSzY3NnpudW16ejFRSjc5WW8zcm5ZQWFnRGdOOXZjSV91NjdRLTMxX2FNLW9MbmpBRV9HemRkdHhGdTZyQW1Sd2c?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "트럼프 “사상 유례 찾기 힘든 규모로 이란 타격” 보복시 초토화 경고",
-     "source": "국제신문",
-     "published_at": "2027-01-02T09:04:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVFBNNzdJaXpicjZ2b1ZYRC1JR1gwc2ZUWFFDemhaYjJwdF8tRzFRRkZXMDVlTHN2emVnQmlJZ2pwbEpUTGVJS01fVFFlVFg3SHNEcndJRXI3TU5tSXpldVY2aVJVR2hMNUUzYTdhTHZxRUgtblZIOVZrOFFod2VUb3R0N29RRGpjU2c2MTF3?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "악시오스 \"이스라엘, 이란 최고지도자 암살 시도\"",
+     "title": "백악관 \"트럼프, 이란의 美 공직자 암살 작전 정보 기밀 해제\"",
      "source": "뉴스핌",
-     "published_at": "2027-01-02T09:04:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14d292RHVLQl9aLURPaXYtRHRxZjNESXk1U0dlY1hCRDloUVZENnVDeDFfdlUtZEJGN1lEZkZONHV6N3FoYUFWaDE5djhUS0VDdVRwZWJzZTJDOGI4?oc=5",
+     "published_at": "2027-01-02T09:18:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83bVVnWmYtUHdLUDJfUllkT3B2OWFPSDFRWEFISGYxNTNDVFNRT0l5MEN5ZWc0bERZOG9TdXhkbnVfdVVCSnZQVWYzRU9MREF4T0hIQ0tKTDYzZC1T?oc=5",
      "provider": "google_news"
     },
     {
-     "title": "이란, 美·이스라엘 공습에 반격…미사일 공격 감행",
-     "source": "파이낸셜뉴스",
-     "published_at": "2027-01-02T09:03:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Xd2hSaDBhVmVVZ2hBa1ZLZmhsQmVfNTlLUk5qbXN2YTZrbTZfU2YwUnFZcHJ0azdUNFg5ZHZaaWpqV0hjaW14dHdXVnJDaEI2b2ZsOU1femFZZw?oc=5",
+     "title": "이란 드론에 흔들린 'AI 야심'…걸프 데이터센터 여전히 마비",
+     "source": "매일경제 마켓",
+     "published_at": "2027-01-02T09:16:18+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VUmRyMXB6c0IyVDZPamVOQ3JPWTV1UWRNTXJwTVdKcTNaWGl4M1EzQ29RaXRMbUZTTGJsYVh1c1pRcGpXcDNIY3ZEX1p3aFkzZlE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이스라엘 “이란 핵 프로그램 저지 목표”",
+     "source": "Chosunbiz",
+     "published_at": "2027-01-02T09:15:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTGFoWVZ4MEprR0NNSXhhaVdlYXpqaG9hWFpjdnEzNXZ5c3RZQ0phVXNSTDNqd1dOLWN3bFF4dHp3bTlidXRyS0RZeC00bEJMUFl6MzZKMkx5ZlVmS0NaNmdQOTJxM2c5dXh5MHBBM2xsWGE5UHRwRVpUaDNpbUxDVUNDRHRKMG9PX1ltOVlnQVcwRFZyUmZnUU9KS2w0QdIBsgFBVV95cUxNZVBCUXZCcUpsYlJrTFJyQXR5MFBfT2NDXzhIcDF2YXNaNWRmVmVGT0hoeHJtUHp1Mm04SHgzaEtYRFVldlhMRDZpbmVRd3dPam04d0Jyb2NVVV9XOFR4RVBYaTA2ZVNHNjhOVEFjQWw4MlFHLWZuZTZsa25xOVNIQTBVeHhERHhYWkFWbTBkdWlBdl82a3M3TFd4cy0wU0xFYmVOVlVnRkc0TERidVloOC1B?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이란 탄도미사일 보복 개시 \"이스라엘과 중동 미군 기지 표적\"",
+     "source": "조선일보",
+     "published_at": "2027-01-02T09:15:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc2JrNVd3VVRrb3pWbWI5clZnQmRoLTNPOFZTOVczOUptbkZHYXlIVEpZV3kxZmlKWTMxOHNZek5SRmtpSWZ3cnB1SDNqWXJxZXR1c2pYTXIxY3JlQnUyQjY1WHJpU1VGM1pwZnlkalRzUzFLWDBodUpPMlQ5czRQU0NiWEtXVkM1ZmZoSlM1ZkFKb2d5QkdEckZBTS11UQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "트럼프 “현대전서 유례 찾기 힘든 규모로 이란 타격”",
+     "source": "Chosunbiz",
+     "published_at": "2027-01-02T09:12:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONGxLajN6Rk9EN3ltQXlKSTlzVFpVMWJ4bHAwV2Y5eWZ3ZTdHWnM3Nnp3Q2pLWDJYdEtPOVJDY042UU5qanhvUGFENlhIWFZqbF9Oa0Z1dHg0bHJacVFzWjduN3J2ZGpURVZqQVdVdlI0dVJwbmY2NlB5ZHBSZVpxVVB4OFh2S3E5a0VQWU13YlZKMnIwY0xHVGU1c0lJUdIBsgFBVV95cUxNNjVJMW1oX3FPNDF3ckEtY3d6aXJYdUc2TlpQR3JGckxidmM4Y0tUQnpwWHVrSi1IYjZVRFp6MnpSSHltVGNrQUNzSGVRa0g3d1daNHd5aHNzTXZwVWRWeWRDRXprOUU1OVpDNHU5QzFEeGFFbGc3QUhFbkFWTG5jRERnaVpzM0hvbldPMkVZYTFzS25MVXYxTU1oNGVlYjh1YklPSDZmd003ajdMeGlkWThR?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T07:50:00+09:00"
   },
   {
-   "rank": 6,
-   "keyword": "sk하이닉스",
-   "prev_rank": 3,
-   "rank_change": "▼3",
-   "traffic": "5000+",
-   "heat_score": 85,
-   "news_count": 100,
-   "news_new_1h": 9,
+   "rank": 9,
+   "keyword": "군대",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 49,
+   "news_count": 35,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"[신년사]곽노정 SK하이닉스 사장 \"AI 변화 속도보다 더 빠르게 변화해야\"\" — 아시아경제 등 100건이 함께 보도됐어요.",
+   "summary": "\"군대 가더니 다이어트 확실하네…‘체중 논란’ 김범석, 홀쭉해진 반전 몸매, 4…\" — 머니투데이 등 35건이 함께 보도됐어요.",
+   "related_naver": [
+    "군대 복무기간",
+    "군대 계급",
+    "군대 월급",
+    "군대 신청",
+    "군대 px",
+    "군대 준비물",
+    "군대 기간",
+    "던 군대"
+   ],
+   "related_topics": [
+    {
+     "label": "아들",
+     "from": "news"
+    },
+    {
+     "label": "신병",
+     "from": "news"
+    },
+    {
+     "label": "무비",
+     "from": "news"
+    },
+    {
+     "label": "군인",
+     "from": "news"
+    },
+    {
+     "label": "군대 계급",
+     "from": "suggest"
+    },
+    {
+     "label": "군대 기간",
+     "from": "suggest"
+    },
+    {
+     "label": "군대 월급",
+     "from": "suggest"
+    },
+    {
+     "label": "군대 신청",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "군대 가더니 다이어트 확실하네…‘체중 논란’ 김범석, 홀쭉해진 반전 몸매, 4월 제대하면 박동원 떠난 LG 안방 다크호스 될까 “타격 재능은 천재급”",
+     "source": "머니투데이",
+     "published_at": "2027-01-02T06:42:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CblNpMnBHbHgxN1hRRWpnZVp6Y2F0WnVRb3h1OFZ5cmd1eUxaYXNlVkt5Tll1Q3RhUE5FUU9POVo4TDE1T2JvM0Y0RDlDWFo3RmFHYUQ2c1ZEaVBuRXJZdTJWSkNYaVBtbmfSAW9BVV95cUxNZXBtWElDYmdKVmZjV3piXzVORzBkbXQzZERVMzJPNFF2SDRFX3dlamdCOTI4T1ZZeFVBY2dYb1JNUEFmVkhHYzBzbjJONkFGVUlzUFZBTUVPSjVwbDRuODhRSXdpSWlNSnFGMU1DS0k?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "군대 내 모범적인 의료 윤리와 아름다운 인간관계.",
+     "source": "Vietnam.vn",
+     "published_at": "2027-01-02T04:17:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NcDBzeDdabjBzX3NVRlgwNWhlSjBLQkV2Y0VuQjZlWUotUmtWVmdvNF9CTVBfcU9aQzRpdUZJcmtFR21wd1FSUXgyaXpmQ0MtMmlFaGNjMGFTZVo3NTViTkJVYVJWcWJGOXdKaHpmdE9DQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "시진핑 “일류 군대로” 마크롱 “더 강한 유럽”…정상들 안보 외쳤다",
+     "source": "중앙일보",
+     "published_at": "2027-01-02T01:32:37+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DR21Pcm1NckNFRy0zelQyRFpmeERmc0o2QnNDZHJ6MnI0UXhBb29GU0twVTNxMzRrWmxCckJmeVZzcFE3VTFjZWRmMjI3X0NuZ1U5bGJB?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "1년의 잘못된 군대 진급이 30년을 망(亡)친다",
+     "source": "한국NGO신문",
+     "published_at": "2027-01-02T00:00:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TQWVDWHhieTVsUHJOYzVkY0FfQnIwWDd6eERGa3U3UnFPcmVSR0NFS19lTVNyMlhxbW9Ia2NJWGlpOWpaXy1VQnNDdG5jX3RWZFRPWFd5dkJlTzhyaEZuZk9weldrdUc1?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "수도 관객들은 군사 장비를 감상하고 군대 활동을 열정적으로 체험합니다",
+     "source": "Laodong.vn",
+     "published_at": "2027-01-01T23:18:25+09:00",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdURxcjNCTUxFSTM5bmlYbTZYdS1jV251aVhIMzdRWXUtYjY5WkxlVU5HT3RJa2ttXzB5a3NwNVRicGpONU53TGxlYkM1SWZzamtrOGZSSDVZbGRzeV9ncTlCa0M1N2xBVVVEZzhPZWdkcDVsWXdSU3VGb2UtWUhxRm1CVUktbFF2MDRNa2FyUzNTVE9GR1c5cGpMSFNUd2RfSVJSeEdTd0pBVVBlTTYtMmg5aUdsd0JiLUNPQTFKWUJQRm1qWFpzZksxdlUyTEVO?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-02T07:50:00+09:00"
+  },
+  {
+   "rank": 10,
+   "keyword": "sk하이닉스",
+   "prev_rank": 6,
+   "rank_change": "▼4",
+   "traffic": "10000+",
+   "heat_score": 73,
+   "news_count": 100,
+   "news_new_1h": 10,
+   "news_provider": "Google News",
+   "summary": "\"SK하이닉스, 그룹 본사에 전략·영업 기능 모은다\" — 시사매거진 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "SK하이닉스 주가",
     "sk하이닉스 배당금",
@@ -537,11 +913,11 @@
      "from": "news"
     },
     {
-     "label": "반도체",
+     "label": "노광장비",
      "from": "news"
     },
     {
-     "label": "DUV",
+     "label": "반도체",
      "from": "news"
     },
     {
@@ -557,11 +933,25 @@
      "from": "suggest"
     },
     {
-     "label": "sk하이닉스 주가 한국",
+     "label": "sk하이닉스 가격",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "SK하이닉스, 그룹 본사에 전략·영업 기능 모은다",
+     "source": "시사매거진",
+     "published_at": "2027-01-02T09:20:09+09:00",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9BRkpoNTJWaUdwVlRlU1E1UkJZQ3ZsQW9rcy0tdjVoOWpxc1VVTUxSMUZDNnFVOTRtcElMSWp4UEtYRW1ETi1NRW1uUU5pMk01NkFGNGZma3dKdnBiLVNBdzg5Unp6Ukt1MkI1UkdTV1pjbXlYWnVEeU82RQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "곽노정 SK하닉 사장 “AI보다 빠르게 변화해야…긴장의 끈 조일 때”",
+     "source": "이데일리",
+     "published_at": "2027-01-02T09:17:16+09:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQazdnQnNXXzdqSnhfaHRMWU9zd2tCRUZNZGw4Vy1xTU5ETFFtNlR1ZlNocmw5aDFDeWpvcUd1MC1oQXdUZWRhd1ZMNkVqZHVuYms5NFVadjB2cnMwZV9iYkprRXhlQU1ManpwN1BndTdkQ0ZBa1E2VjBkNHpWX1JCNg?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "[신년사]곽노정 SK하이닉스 사장 \"AI 변화 속도보다 더 빠르게 변화해야\"",
      "source": "아시아경제",
@@ -582,393 +972,9 @@
      "published_at": "2027-01-02T09:00:41+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UckV2aXVJRG4wcUpYdlJoT0I2OHExYXZUUWt2Tjh5ZXU5WWJkOGdfYnAycldRVGVka3FpTzhhaWRQdDdES2trYTF2dGNsQTc3OGxKR1Z1eHI1UTlRRjBtcnVPVVA?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "SK하이닉스, 종로 서린빌딩으로 주요 부서 집결…강남 신사옥도 건립",
-     "source": "글로벌이코노믹",
-     "published_at": "2027-01-02T08:50:09+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNEptS00tcVczNUNLMjlPcUczZE1Bem5yeUtCeF9KU2wtRmc0U2RURTNOeVo1Z0dxXzkyaWxmSVYwaWR4ZVZCNDE0UnFwLU8tTjNaaGZqMEpsdVgxcC1UVFlQV0dwN3ZlWUpEOHZHNVhNb2k5bkQ2aHF5aHVNZ3pYbk5aRmM?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[신년사] SK하이닉스 곽노정 \"AI 시대 메모리 주도권, 변화 속도에 달렸다\"",
-     "source": "뉴스핌",
-     "published_at": "2027-01-02T08:47:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xRS1PUEJxdXlHR2txNzRWc1pUUUR2QzUzR21tLW1CRG9tZDhnRkNtQTE5NzNSOWVFZHVBd2t1cXN2bVB4ZDVWNE1PR0luTXpzaHJkS0l4US13c0lz?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T07:40:00+09:00"
-  },
-  {
-   "rank": 7,
-   "keyword": "kf-21 보라매",
-   "prev_rank": 4,
-   "rank_change": "▼3",
-   "traffic": "500+",
-   "heat_score": 69,
-   "news_count": 66,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"中, 항모에 6세대 전투기 탑재 검토…韓, KF-21에 ‘조기경보기의 눈’ 연…\" — 글로벌이코노믹 등 66건이 함께 보도됐어요.",
-   "related_naver": [
-    "kf-21 보라매 전투기",
-    "kf-21 보라매 보라매역"
-   ],
-   "related_topics": [
-    {
-     "label": "KF",
-     "from": "news"
-    },
-    {
-     "label": "인도",
-     "from": "news"
-    },
-    {
-     "label": "KAI",
-     "from": "news"
-    },
-    {
-     "label": "양산",
-     "from": "news"
-    },
-    {
-     "label": "kf-21 보라매 생산 중단",
-     "from": "suggest"
-    },
-    {
-     "label": "kf-21 보라매 가격",
-     "from": "suggest"
-    },
-    {
-     "label": "kf-21 보라매 국산화율",
-     "from": "suggest"
-    },
-    {
-     "label": "kf-21 보라매 성능",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "中, 항모에 6세대 전투기 탑재 검토…韓, KF-21에 ‘조기경보기의 눈’ 연결 추진",
-     "source": "글로벌이코노믹",
-     "published_at": "2027-01-02T04:05:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZFNMdXZMZ3JEY3hrZ1NWbXNINU1VYmFuTW03YzA3UWw0dGhlT3hfOU5zX0pnVzQ0MS1RN0hldnRUamRDRGZMSS16dWJlbGlqdjVjNUktSGRNalgyTHJoLVp5Z3NTd2RaZUluMUZUUDhOSW1NYkJDV0xmTDVISHY4NnBSSmpDQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "강신철 국방장관, 새해 첫날 KF-21 타고 군 대비태세 점검",
-     "source": "ACN아시아콘텐츠뉴스",
-     "published_at": "2027-01-01T20:45:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtdksyaUN5MjZRWHZ4U0RjUnNTRFg4cGdhS1NHcVhNX2Y2U2ZPWTF5RGsxZHJ6Q2ltWFFIQW5ZMjNCVEsyQ3JmRk1xRWltZDRaWUFTbXIzNWZVbV9JT1FqSDF5UkVjeVZ4?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "KAI ‘KF-21 8대 인도’ 완수",
-     "source": "경남신문",
-     "published_at": "2027-01-01T14:51:11+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CX3I2Sm13ZlRLSGx5Z0xXUUoyRjB5VlZPY1hqc0JSbmVrbW9NTzdqQzlnRU1FcjRmWFlIWEUwTXRldldRZ2VZYmswNUp5a3VNRFpWN1dBSEE4bFJBb25fZVdIZjRGM0E3MTl3?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "KF-21 양산 8호기, 공군 인도..\"올해 공급 목표 달성\"",
-     "source": "투데이서경",
-     "published_at": "2027-01-01T13:19:16+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BM0hCM0FhY3JBd29YVGs0aU9abFZVc2hOdlZ6ZkZxSkZjenpvSE54V3hvQlBaX1JKVlFMa3lQdi1RUXhHZThudVotbHBwZjVqMk1rWXBqeENEVTVOY09rT2JyX1NENjRKbFE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "KAI, KF-21 8대 인도 약속 지켰다…개발비도 1.2조 절감",
-     "source": "지디넷코리아",
-     "published_at": "2027-01-01T13:05:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VeGNWbUdKdFFucWdGSUJ6OXM3R2g5LXBOZlhONExHOEI5RmwwYWRYaE9FVVJLdkFxWU5rbGQ5OENmUEhsSXR2cVVfSW1Mdm5vZWNOYTBB?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-02T07:40:00+09:00"
-  },
-  {
-   "rank": 8,
-   "keyword": "광장시장",
-   "prev_rank": 5,
-   "rank_change": "▼3",
-   "traffic": "200+",
-   "heat_score": 52,
-   "news_count": 16,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"또 광장시장...이번엔 ‘쓰레기 얼음’ 재사용?\" — JTBC 등 16건이 함께 보도됐어요.",
-   "related_naver": [
-    "광장시장 맛집",
-    "광장시장 먹거리",
-    "광장시장 시간",
-    "광장시장 굴아저씨",
-    "광장시장 빈대떡",
-    "광장시장 떡볶이",
-    "광장시장 꽈배기",
-    "광장시장 주차장"
-   ],
-   "related_topics": [
-    {
-     "label": "발로",
-     "from": "news"
-    },
-    {
-     "label": "꾹꾹",
-     "from": "news"
-    },
-    {
-     "label": "화장실",
-     "from": "news"
-    },
-    {
-     "label": "식재료",
-     "from": "news"
-    },
-    {
-     "label": "광장시장 맛집",
-     "from": "suggest"
-    },
-    {
-     "label": "광장시장 바가지",
-     "from": "suggest"
-    },
-    {
-     "label": "광장시장 논란",
-     "from": "suggest"
-    },
-    {
-     "label": "광장시장 육회",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "또 광장시장...이번엔 ‘쓰레기 얼음’ 재사용?",
-     "source": "JTBC",
-     "published_at": "2027-01-02T07:45:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa0VSNV9BTlBSeWE0ODlodGdhaTR2MHc0SFhWeUlKa3J5N0hVa0MyRUVqaGIwREVTS1YwSnF1YkR6Q29SSXZWUFBwZTlTVTVBTjFsOFpxWFRiTjNXZjE5UEhwVkMxRmlOU3pjMG9BTnVXYXFjV3g5VjRid3ZSZkpXaGlQY09UVWM4aUE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "화장실 앞 바닥에 식재료 발로 '꾹꾹'…광장시장 또 논란",
-     "source": "머니투데이",
-     "published_at": "2027-01-02T00:37:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LYXJnaGRvajNhSXNjY3o3MzZHUm1LUWJlUnk1WmpKX1lNUm9SN1RGb3Z4Y3puNWpLcFB5TGZObzJlTWJlNU1kbnA4RS1vd2N3X0NHcGxXcktrV2tDNm9BcGNkYkRuZDE5My1v0gFwQVVfeXFMTmNBNFpvenNCZktHQWJDOG5LX2ZMQzdaSzR5Ty1EMGd2dmZFd0ZCQklGUm04SWhlNkozYUJpZl9ZUWpUb0FSUUx6cHZpMjFGVGYxeWpXWE8xY2RsTnhCMmNqcFlIOVVzdkV2LXhpQXBnZg?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "광장시장 하수구서 발로 식재료 세척 논란",
-     "source": "OBC 뉴스",
-     "published_at": "2027-01-01T19:25:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQQ3Z5NEw5bUU4UGZ6V3k5RkgxcktHWlJzX3FkMm91U0J2S0VWc2V6TXpTQTlISzE1RV9CNklaOVRJZmRDd1JhTVFZeVozNy0wZ3BFWWhGSWdGV1N6TDFOZXlTWXdjcnNGX2c?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "대걸레 빨고 오물 버리는 곳인데... 광장시장 화장실 앞에서 포착된 충격 장면",
-     "source": "위키트리",
-     "published_at": "2027-01-01T16:57:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBERXRWQ25DOGlmOTk1cU95SndSd3VqOUhBaTdTSGpBX0pIQ1JLdzNicmc2UHpmeHFRVGNjMEpFNEZDbU9HM3Bpbm1oTzRrdTR3cEFyN013?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "광장시장 배수구 앞 식재료 추정 자루 밟은 장면 논란",
-     "source": "재경일보",
-     "published_at": "2027-01-01T13:26:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE94N3J3a192TnJNZnBsUEZkNGY0bHhPMjYtSTI1LU94Z3kxaHpLeTMxR0U2N3BKYV91dG1XdEdxczNDT1F4ZTNhMXZHRQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-02T07:30:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "해병대",
-   "prev_rank": 6,
-   "rank_change": "▼3",
-   "traffic": "1000+",
-   "heat_score": 68,
-   "news_count": 100,
-   "news_new_1h": 1,
-   "news_provider": "Google News",
-   "summary": "\"해병대 1사단 작전권 사령부 전환…군 후반기 인사\" — 재경일보 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "해병대 지원",
-    "해병대 복무기간",
-    "해병대 기수",
-    "해병대 교육훈련단",
-    "해병대 사령관",
-    "해병대 1사단",
-    "해병대캠프",
-    "해병대 옷"
-   ],
-   "related_topics": [
-    {
-     "label": "K2",
-     "from": "news"
-    },
-    {
-     "label": "전차",
-     "from": "news"
-    },
-    {
-     "label": "현대로템",
-     "from": "news"
-    },
-    {
-     "label": "1사단",
-     "from": "news"
-    },
-    {
-     "label": "해병대 사령관",
-     "from": "suggest"
-    },
-    {
-     "label": "해병대 1 사단",
-     "from": "suggest"
-    },
-    {
-     "label": "해병대 1 사단장",
-     "from": "suggest"
-    },
-    {
-     "label": "해병대 사령부",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "해병대 1사단 작전권 사령부 전환…군 후반기 인사",
-     "source": "재경일보",
-     "published_at": "2027-01-02T08:49:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvR0Rra2xlbHVadUQzb0NPRDNRN3pKNUZQSXpGNzdlNjdkNTVEOVhPa1ZubmxURTJSWERaRWt3MmxjVEU3cmRORVlxVQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“필승! 상병 정동원입니다”…해병대서 전한 2027 새해 인사",
-     "source": "CBC뉴스",
-     "published_at": "2027-01-02T00:15:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xbmNwb0Zocmxza1R2X2xxMWIzenlCOTZaSG9QX3RSLTlzV1dfX0tzNE05SWdRUU83R2dXTkFtQmtLVjk5WVZmOXpWeTRGVDFBcDVqMzJ2OWNuWHp6TmtkQkFxcmhjTE5G?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "정동원 근황, 해병대 전역 D-233",
-     "source": "톱스타뉴스",
-     "published_at": "2027-01-01T19:00:47+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsMVVJRDRZVjl6QWNURWNQNU04RWh1RzVnX0hmVzBYRXNZUFM0ZmpiTVpVRlBtYTljUGhZWVd5d0VITGFpbEFzQ3p1bEsxWGZEVzB1blZPZHotNjBiV0F2VURwcmc1SmVIUVprSDBQX3g5UQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "해병대사령관, 1사단 작전통제 전환 하루 만에 최전방 2사단行",
-     "source": "뉴스핌",
-     "published_at": "2027-01-01T18:20:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80YkZnbWdYZmR5TXRxQ0ZSR1hlNU1hS25zXzFiR3JFZjRwaWd4MnI2RVVjSWFQVGZvcXI1em9OMlhOSW1IeDMtTjBZblh2VHl2TDlkZ3FiRG5VN053?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'해병대 입대' 정동원 맞아? 176cm 늠름한 캡틴 코리아..전역까지 단 7개월",
-     "source": "조선일보",
-     "published_at": "2027-01-01T16:52:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMldHRU9yZE5DaEdpbjlmMXoybWpNU3FlM3RpVVVtSHgwX1g4WmQ0TFBqaGtPZ3c3ZTk5SENSYnU4VU82YV90R2pNTURoelY5alVMUXZlTnpBeTdLeUREd29fQUFSMXhVbWR5UlQxRWkyMG9vMDhrb3R4a1hEZEc1SHNSMFVWNFh6VUVrU3E3Zw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-02T07:20:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "김세진",
-   "prev_rank": 7,
-   "rank_change": "▼3",
-   "traffic": "200+",
-   "heat_score": 53,
-   "news_count": 47,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"[사진]미소짓는 김세진 감독\" — 머니투데이 등 47건이 함께 보도됐어요.",
-   "related_naver": [
-    "김세진 감독",
-    "김세진 나무위키",
-    "김세진소아과",
-    "김세진 배구",
-    "김세진 육사",
-    "배구 김세진",
-    "언더독 김세진",
-    "김세진 프로"
-   ],
-   "related_topics": [
-    {
-     "label": "감독",
-     "from": "news"
-    },
-    {
-     "label": "SOOP",
-     "from": "news"
-    },
-    {
-     "label": "새해",
-     "from": "news"
-    },
-    {
-     "label": "인사",
-     "from": "news"
-    },
-    {
-     "label": "김세진 감독",
-     "from": "suggest"
-    },
-    {
-     "label": "김세진 배구",
-     "from": "suggest"
-    },
-    {
-     "label": "김세진 부인",
-     "from": "suggest"
-    },
-    {
-     "label": "김세진 이혼",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "[사진]미소짓는 김세진 감독",
-     "source": "머니투데이",
-     "published_at": "2027-01-02T07:42:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jTnNwN2lGSjBPd2taNXJwZ21WOFVlcS1RaHhmZTh0WFYtUlI4NDRXSFA1XzBvOHNCM1VSLVVTWW54TXJCMHgzb2JnWnU1cVRBTFp3YkZnSUVFdGI0VkJPQ0xFX3ExX0hZYkHSAW9BVV95cUxPd0hyU056Z1oyRVpzekVOUW5lNU5uNGdHTS1qZUZUbDh5YnNUb2lHMXo0aFV3S3Q1cXFRRjM2QjMwTVVkeUVRYlpnYm03RWs5ekpSSktsYWt6VUt3NE9qRExfamVnUXd3d3U2cmtzRHc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "르세라핌 카즈하, 양띠 예능 모임서 “드디어 내 시대”",
-     "source": "톱스타뉴스",
-     "published_at": "2027-01-02T07:39:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oVWhPZHc4RkZIZmdBVUE2djZEUktRa1dKdk5OenR4VUlaOVVDd2dnN25QeEZwMUJURWcyR0c1VkdFOTVLRS1lRWlWcnlEb21SSFZYS1NjckdxNlgyR0QxNFNzc2tpZTZIOFJYblowSHNaZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "정순원, ‘너의 그라운드’ 미라클즈 운영팀장 활약",
-     "source": "톱스타뉴스",
-     "published_at": "2027-01-02T07:33:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxUlJUSG9pLWN3akZORGZhWWNCQVA5ckZmR21LdzdDTVpYUmU0UjZHa0ZqdGgwb2pGN2Q0S3FHSmRCTlBPS2I0XzBYMDhOb2RmNC01SmQxRWt3RldDTXFxckYxc215R3M4QVRuSVM2SkU5UQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "방탄소년단 지민, “인생 절반은 팬들과”…새해 큰절 인사",
-     "source": "톱스타뉴스",
-     "published_at": "2027-01-02T07:28:07+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yNWZ5cXU3NnRmUFR3aWd1V0lha2xpTWZlTDhYckp5TVc5YU1vU2VON21mclhzZFNZSHJlSElhS2kwOW9xVFkzOUFWQm9PMExJTWg0R2dpUzh3YVJuaE91bDdFbkgxUXVxM3QtTXkzdEQwQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "채종협, 트로피 들고 전한 2027년 새해 인사",
-     "source": "톱스타뉴스",
-     "published_at": "2027-01-02T07:08:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1IWXBILW1hUnJjZURxM2U1UldKZmc3MmZwZ2FieHlEVFRCbnJJeV9zY0xJNmRKb1ZLaE1kUjR5bDg1dDhJVVZqSzJiLUtPbE9mVktiek5FaDZVQUNvd1hLYW5OdmI3blMwNFpRMV8yUkRSZw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-02T07:20:00+09:00"
   }
  ],
  "daily": [
@@ -1149,5 +1155,5 @@
   "news_count": 10,
   "at": "2027-01-01T23:55:19+09:00"
  },
- "daily_runs": 38
+ "daily_runs": 39
 }
