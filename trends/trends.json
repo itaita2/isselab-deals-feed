@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-02",
- "updated_at": "2027-01-02T23:25:19+09:00",
- "updated_at_unix": 1798899919,
+ "updated_at": "2027-01-02T23:40:18+09:00",
+ "updated_at_unix": 1798900818,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 408,
+   "total": 459,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,20 +33,114 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2027-01-02T23:25:19+09:00"
+  "fetched_at": "2027-01-02T23:40:18+09:00"
  },
  "realtime": [
   {
    "rank": 1,
+   "keyword": "경제",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "20000+",
+   "heat_score": 100,
+   "news_count": 100,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"영월군, 민생경제 활성화·적극행정 성과 '두 축' 강화\" — 강원신문 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "경제뉴스",
+    "매일경제",
+    "경제 책 추천",
+    "한국경제",
+    "한국경제신문",
+    "서울경제",
+    "매일경제신문",
+    "한국경제tv"
+   ],
+   "related_topics": [
+    {
+     "label": "이란",
+     "from": "news"
+    },
+    {
+     "label": "정부",
+     "from": "news"
+    },
+    {
+     "label": "새해",
+     "from": "news"
+    },
+    {
+     "label": "2027년",
+     "from": "news"
+    },
+    {
+     "label": "경제성장",
+     "from": "suggest"
+    },
+    {
+     "label": "경제뉴스",
+     "from": "suggest"
+    },
+    {
+     "label": "경제학",
+     "from": "suggest"
+    },
+    {
+     "label": "경제학과",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "영월군, 민생경제 활성화·적극행정 성과 '두 축' 강화",
+     "source": "강원신문",
+     "published_at": "2027-01-02T22:21:20+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55NFB1bHkyd1VXak9jVFZTRHR5UGtIZDhEaWJYeUZMMG5WQllISmppSFVmblZJdEhJNC1IZzZyZkY2TGF4ZVd6LUVjMGcwYzRfdTdpYy1oM1lnSko4X0RsMkdmS2tVMWNG?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“경제 성과가 분란에 묻혀”?… 6조 날린 개미들 지갑은 외면한 문재인",
+     "source": "펜앤마이크",
+     "published_at": "2027-01-02T22:17:27+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ocWU0WnRrbUtwX0I5c3l3RkJBczVyWUdjOEhQZElETlpGUWdTRVdQNXc4YktHb0c0NnhaczFtWTBXdGEwdGFkLTc3ZjI5VEJEcDBxZnhIT3h3SUVtcHJTTW5KVVhnNnJhdjg40gFvQVVfeXFMTlBUNmdENC1DMmMwVnlubHNrOWh1VFVxa0IxWFBXeEtrVF9ZVXhXclJLemlUZTlyRmJtT2JWV3NGa1Q1ZlJLZ2VDX2Zsb2s2d0F0emhVT3lDU2hjdlFaOEtFOFVHcFRDV0ZhMnUxTWtj?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "농협축산경제, 축산환경개선 농가 선정",
+     "source": "한국영농신문",
+     "published_at": "2027-01-02T21:52:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92dFJJeHkxbEtsTF9pcWZ3M1p4eS04Tnl6Nlh4b2NpMTlteHR1cUVtS1NlazJucTRFT1VTcC05OXMzbTA4ME5DcVhDMWxHMUFUVDN1bFI0djVjNlc4WC0zdHFKNFpMNmd1RnAwM29R?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이란 “美·동맹국 경제 마비시킬 것”…공격 확대 경고",
+     "source": "중앙일보",
+     "published_at": "2027-01-02T21:50:37+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jZGJSdGtBaHJwbDBXOUc4bUo0QlNQSHhwYTVyZm41R0x6cXFPRk94c3ZOTEx4bndad1hhaG5ESjh4ZXp0eWlwSkxZb0o0WUc5eTdXa01B?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이란 “美·동맹국 경제 마비시킬 것”…공격 확대 경고",
+     "source": "미주중앙일보",
+     "published_at": "2027-01-02T21:50:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOMkZyaU1YUnRwcnlXcE1ycWswLU94NWE4cWlZWkxmWGVZWDhOTFJkX3VKalFrbUR5cmU2bXh4VkRuQ1lRWG5FRnI3UE5GcjJDV3F3RHVTR3BjQ1Q0eHFpUGp3?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-02T22:30:00+09:00"
+  },
+  {
+   "rank": 2,
    "keyword": "박해진",
    "prev_rank": 1,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 81,
+   "heat_score": 76,
    "news_count": 71,
-   "news_new_1h": 7,
+   "news_new_1h": 8,
    "news_provider": "Google News",
-   "summary": "\"“갑자기 말이 짧네?” 박해진×장나라, 서로 반말하며 먹는 편안한 식사 자리↗\" — programs.sbs.co.kr 등 71건이 함께 보도됐어요.",
+   "summary": "\"굿파트너2 : [15회 예고] “우리 같이 일 하나 합시다”장나라, 박해진에게…\" — programs.sbs.co.kr 등 71건이 함께 보도됐어요.",
    "related_naver": [
     "박해진 이슈",
     "박해진 나무위키",
@@ -93,6 +187,13 @@
    ],
    "articles": [
     {
+     "title": "굿파트너2 : [15회 예고] “우리 같이 일 하나 합시다”장나라, 박해진에게 먼저 내민 손길",
+     "source": "programs.sbs.co.kr",
+     "published_at": "2027-01-02T23:36:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zS2xqY3ozUVNnWG1BMkdzMjFBZkJsbDBtZEpxNjN4clVyTGxxNXFUV2g3VjJNX3ZKS3Z1WHEzdjFyaFhjUkcweUFSanpZdjJXZFJ5TGtHeHd2WkNJektMRElZdVZLamthR2xZX1J6ZWR2T1VJblFR?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "“갑자기 말이 짧네?” 박해진×장나라, 서로 반말하며 먹는 편안한 식사 자리↗",
      "source": "programs.sbs.co.kr",
      "published_at": "2027-01-02T23:17:59+09:00",
@@ -119,28 +220,21 @@
      "published_at": "2027-01-02T23:01:22+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ROWxURDVQbWVXN3FsSWhsd3lhOGhtdlpSUllNSncyRldsQWdEMFVDeHhtc3puQ0NaeGF0eENTQzBwd0pENHNtNkhtOV9KaXdRZzdveUlkS2JJaVRSMUpqZ3lVM0tGQQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "'굿파트너2' 장나라, 박해진 향해 웃었다...\"그동안 오해했어요\"",
-     "source": "www.xportsnews.com",
-     "published_at": "2027-01-02T22:45:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XY2FNT0JUS2VIR2pOZFkxaTFVSWN6UXBBSU9uRUlRMVR5NUt4X0pXcGJzdW1IWl9qOHo3QVZnSG9aU3lMeUM1QVdZVEFOdlBCS0NWVg?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T22:10:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "허성범",
    "prev_rank": 2,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 70,
-   "news_count": 22,
+   "heat_score": 66,
+   "news_count": 23,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"‘공개 열애’ 허성범, 이미주 러브라인 시도에 선 그었다 “미안” (‘아형’)…\" — MHN스포츠 등 22건이 함께 보도됐어요.",
+   "summary": "\"“2분 목소리만 있으면 똑같이”…‘아는 형님’서 김영철 AI 영상에 교실 뒤집…\" — 제민일보 등 23건이 함께 보도됐어요.",
    "related_naver": [
     "허성범 나무위키",
     "카이스트 허성범",
@@ -159,11 +253,11 @@
      "from": "news"
     },
     {
-     "label": "아형",
+     "label": "아는",
      "from": "news"
     },
     {
-     "label": "연구",
+     "label": "형님",
      "from": "news"
     },
     {
@@ -179,11 +273,18 @@
      "from": "suggest"
     },
     {
-     "label": "허성범 이태원",
+     "label": "허성범 ai",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "“2분 목소리만 있으면 똑같이”…‘아는 형님’서 김영철 AI 영상에 교실 뒤집혔다",
+     "source": "제민일보",
+     "published_at": "2027-01-02T22:39:43+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LV1BvTjJUSWJPQlp6X1NqTGt1QUtXcEJxcHRaMVhZWmU0Q282QmViX29zanNVQk1yS3NSNmVPd0JfNW5jZEhUdl9FV1VxaFh2VU5EZE11eVI1aFBqQjVvRjFvdVRMOGM?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "‘공개 열애’ 허성범, 이미주 러브라인 시도에 선 그었다 “미안” (‘아형’) [종합]",
      "source": "MHN스포츠",
@@ -211,30 +312,27 @@
      "published_at": "2027-01-02T21:49:10+09:00",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMy1Kb0VkNENOX1NEQ0I2ZEtlMWlpT0VGclBDODhNbzB5WmNLNXJrVFF2aDd6eUFMbXJNeURTSzAwamNKUTZocjZ2NXRJMzVfRzFQSzB1cGRCa1NHRDc1Q2xNUHJFZThEZmh3MXBPeWpySU0xcDRvckV3MFFtZUNQWmN2Uzc?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "허성범 악플 AI 연구 “악플이 달리면 소중한 데이터”",
-     "source": "재경일보",
-     "published_at": "2027-01-02T21:33:31+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0ydENUZTRLMDk2MVpnWW1rb25seXBQWmxwUjdvbEhJbjFmdmFNNlhnS21oSVZxeWNrOWYwMm1hM0Y4dkRONVlDbTJNTQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T22:00:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "rayo vs atlético",
    "prev_rank": 3,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 69,
-   "news_count": 26,
-   "news_new_1h": 0,
+   "heat_score": 64,
+   "news_count": 28,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"전 인데펜디엔테 공격수 부테르, 집 도난 피해 후 도움 호소\" — 懂球帝 등 26건이 함께 보도됐어요.",
+   "summary": "\"Lee Kang-in, 2027년 첫 경기서 벤치…아틀레티코, 라요 바예카노전…\" — 懂球帝 등 28건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
+    {
+     "label": "아틀레티코",
+     "from": "news"
+    },
     {
      "label": "Atl",
      "from": "news"
@@ -245,10 +343,6 @@
     },
     {
      "label": "Madrid",
-     "from": "news"
-    },
-    {
-     "label": "아틀레티코",
      "from": "news"
     },
     {
@@ -269,6 +363,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "Lee Kang-in, 2027년 첫 경기서 벤치…아틀레티코, 라요 바예카노전 선발 제외",
+     "source": "懂球帝",
+     "published_at": "2027-01-02T23:07:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tYkNnSENCNmM2dVBkSkcxSTUtR2pFYUxHeGdoQ3NMckZHLXp0dzJlUW1XUXpub253VnNQVlZEMGtIeENkbVJUZGlUOGRpejQ?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "전 인데펜디엔테 공격수 부테르, 집 도난 피해 후 도움 호소",
      "source": "懂球帝",
@@ -296,24 +397,17 @@
      "published_at": "2027-01-02T20:38:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5HcHdHaG9YWkZQdjgzd2xlUmMzU0ljY3FhMS1pWXdXMU5GRXYxSHUzc282LVc4SVRMX1FneXdrRGZKQ3IxREpnN1NZVDI1NVRvbFk2aUFsbw?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "Lee Kang-in 예상 선발, Atletico Madrid vs Rayo Vallecano 2027년 첫 골 도전",
-     "source": "懂球帝",
-     "published_at": "2027-01-02T20:36:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xLVlUMUV4WVRHQlBWemJOQi1zSHdFZ2ZoRHJqV1ZqNkZnLWcxVi1aUU1RbWtHbGV3ZXBYZFZXc3FEeVE1bmJhVzVWcHBQRms?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T21:50:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "lotto",
    "prev_rank": 4,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 63,
+   "heat_score": 58,
    "news_count": 27,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -346,11 +440,7 @@
      "from": "news"
     },
     {
-     "label": "lotto 6/45 당첨번호",
-     "from": "suggest"
-    },
-    {
-     "label": "lotto results korea",
+     "label": "lotto 당첨번호",
      "from": "suggest"
     },
     {
@@ -358,7 +448,11 @@
      "from": "suggest"
     },
     {
-     "label": "lotto 당첨번호",
+     "label": "lotto results korea",
+     "from": "suggest"
+    },
+    {
+     "label": "lotto result",
      "from": "suggest"
     }
    ],
@@ -402,16 +496,16 @@
    "pub_at": "2027-01-02T21:40:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "맨유 브라이튼",
    "prev_rank": 5,
-   "rank_change": "-",
-   "traffic": "1000+",
-   "heat_score": 75,
-   "news_count": 65,
-   "news_new_1h": 3,
+   "rank_change": "▼1",
+   "traffic": "2000+",
+   "heat_score": 73,
+   "news_count": 69,
+   "news_new_1h": 5,
    "news_provider": "Google News",
-   "summary": "\"맨유, 브라이튼전 앞두고 줄줄이 부상 공식발표\" — 시사매거진 등 65건이 함께 보도됐어요.",
+   "summary": "\"'아쉽다' 포체티노볼 3연승 실패! 맨체스터 유나이티드, 두 차례 동점에도 3…\" — MHN스포츠 등 69건이 함께 보도됐어요.",
    "related_naver": [
     "맨유 브라이튼 상대전적",
     "맨유 브라이튼 경기",
@@ -427,11 +521,11 @@
      "from": "news"
     },
     {
-     "label": "경기",
+     "label": "유나이티드",
      "from": "news"
     },
     {
-     "label": "유나이티드",
+     "label": "경기",
      "from": "news"
     },
     {
@@ -453,6 +547,27 @@
    ],
    "articles": [
     {
+     "title": "'아쉽다' 포체티노볼 3연승 실패! 맨체스터 유나이티드, 두 차례 동점에도 3위 브라이튼 원정서 2-4 패배→리그 16위 추락",
+     "source": "MHN스포츠",
+     "published_at": "2027-01-02T23:32:22+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE90LXpMSlVxS3hBeEx2bFJFQmppeGpHZUdkbDlmWnFyQ29EcGx2OTRmWnhIOHp0WWhCQkcxYWRuRk5JeUk3X0IxYThhT0lLRFdFMzlidG1qT0pEdm9oeVd2NmFvdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[pl.review] 맨유 부활은 없었다...'돌풍' 브라이튼에 새해부터 와르르, 2-4 완패→강등권 탈출 안심 못 한다",
+     "source": "포포투",
+     "published_at": "2027-01-02T23:26:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nc0o1SHNxRFB5M0pJVUdSc21CUjJuRGdNb2NZNVFQWFU1bzhwd0llb2F3VGV2MmFab1Z3aXl0OG8wRWQwd2IxcEZ5U3ZHdXl6dm9sNC0tZGdiN0w3X1RUa3JxbkxLTW51Um1qck5iMDBqdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'세상에' 맨체스터 유나이티드 수비진 붕괴! 브라이튼에 무려 4실점, 2-4 충격패...3연승 도전 실패→15위 유지",
+     "source": "마이데일리",
+     "published_at": "2027-01-02T23:25:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZenVfU09wU3M2WDRlUE9yeUlSb0ZkX2VQWUYtRnRDV3haa0N2bWtsanlwbTM0bkliTXBtZV9TU3NzT1NBeFZqbm40a3VnejNVMDJlVURxR3lIRDJTRWdCTV9NXzIzUQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "맨유, 브라이튼전 앞두고 줄줄이 부상 공식발표",
      "source": "시사매거진",
      "published_at": "2027-01-02T23:22:06+09:00",
@@ -465,38 +580,17 @@
      "published_at": "2027-01-02T23:04:19+09:00",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVnh1cmt1b2JaTHVHdXRFTU5wcWpDckQ3dW1QYmNfRUFSV2FVa2xpMUMtRjktUTdpUktXa2tVLU5GeGctMkpDUFVOQ0tCT2JtbWx3THBuZzlRR1l2dWxLYXJ4ZWRQREIwZ29US05SQnAzd1dSXzhPZkRWS3BjUXpETkdkTjVGTTdTWHpWZ0FKeGlrZzBFcm84Y2pqeWF2QQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "더 카위퍼, 브라이튼서 13번째 공격 포인트… 그로스에 이어 팀 내 2위",
-     "source": "懂球帝",
-     "published_at": "2027-01-02T22:31:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9CU2EyclQ0X1pjR3d4Tnl4SkdwdlBZS1d3SWVUZ3lKS3FXMDIxc3pnaEREYVNRQV9pMUM3STV6NkJ5a0txZkN4OEhNSHduTTZFWHR0TWMxZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "브라이튼 vs 맨유 경기 생중계 1-0 (전반전): 맨유 고전",
-     "source": "Vietnam.vn",
-     "published_at": "2027-01-02T22:09:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JTlhzRmNSdWNiY2N1UG43TlFJUzJfZ0c3UUwwamxZWk9XR0RQRkZ1c2tVeENOT2ZaSXJUcTYzc0prNFIxOTZwWEVPY2Z2OGpFcEV4bkFRYWtMS3pkNGxQS3Rrc2RRM1llLU5fQUl4bWlQcEtYY3c?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "프리미어리그: 브라이튼 선제골 10경기 전승, 맨유 선제 실점 12경기 중 9패",
-     "source": "懂球帝",
-     "published_at": "2027-01-02T21:56:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9qUE4xRnFjUGJZbjBQV3hiX3djaTRTWDRjQjdKal9IeDY5bVIyb2pjV0taN2J6SU96cG9VUmMzbnNCUEkwSXJGZFNsa0NVSUFDek5zQ1pSWQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T21:30:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "박하선",
    "prev_rank": 6,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 57,
+   "heat_score": 53,
    "news_count": 18,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -533,11 +627,11 @@
      "from": "suggest"
     },
     {
-     "label": "박하선 류수영",
+     "label": "박하선 전남편",
      "from": "suggest"
     },
     {
-     "label": "박하선 전남편",
+     "label": "박하선 류수영",
      "from": "suggest"
     },
     {
@@ -585,12 +679,12 @@
    "pub_at": "2027-01-02T21:30:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "이낙연",
    "prev_rank": 7,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 47,
+   "heat_score": 43,
    "news_count": 9,
    "news_new_1h": 1,
    "news_provider": "Google News",
@@ -616,19 +710,19 @@
      "from": "news"
     },
     {
-     "label": "이낙연 근황",
-     "from": "suggest"
-    },
-    {
      "label": "이낙연 나이",
      "from": "suggest"
     },
     {
-     "label": "이낙연 이재명",
+     "label": "이낙연 근황",
      "from": "suggest"
     },
     {
-     "label": "이낙연 김문수",
+     "label": "이낙연 국무 총리",
+     "from": "suggest"
+    },
+    {
+     "label": "이낙연 이재명",
      "from": "suggest"
     }
    ],
@@ -672,16 +766,16 @@
    "pub_at": "2027-01-02T21:30:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "쿠팡 플레이",
    "prev_rank": 8,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 57,
-   "news_count": 62,
+   "heat_score": 51,
+   "news_count": 61,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"쿠팡플레이 가족계획2 배두나…5화 스틸 공개\" — 재경일보 등 62건이 함께 보도됐어요.",
+   "summary": "\"쿠팡플레이 가족계획2 배두나…5화 스틸 공개\" — 재경일보 등 61건이 함께 보도됐어요.",
    "related_naver": [
     "쿠팡 플레이어",
     "쿠팡 플레이 중복접속",
@@ -698,11 +792,11 @@
      "from": "news"
     },
     {
-     "label": "공개",
+     "label": "음악",
      "from": "news"
     },
     {
-     "label": "음악",
+     "label": "공개",
      "from": "news"
     },
     {
@@ -766,20 +860,24 @@
    "pub_at": "2027-01-02T21:30:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "라요 대 아틀레티코",
    "prev_rank": 9,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "20000+",
-   "heat_score": 74,
-   "news_count": 54,
-   "news_new_1h": 3,
+   "heat_score": 69,
+   "news_count": 53,
+   "news_new_1h": 4,
    "news_provider": "Google News",
-   "summary": "\"'이강인 없는' 아틀레티코, 알바레스 선제골→전반 막판 뼈아픈 동점골 실점..…\" — 스타뉴스 등 54건이 함께 보도됐어요.",
+   "summary": "\"'NO.7' 이강인 드디어 출격! 라요 바예카노전 후반 15분 교체 투입...…\" — 마이데일리 등 53건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
      "label": "이강인",
+     "from": "news"
+    },
+    {
+     "label": "선발",
      "from": "news"
     },
     {
@@ -791,11 +889,7 @@
      "from": "news"
     },
     {
-     "label": "선발",
-     "from": "news"
-    },
-    {
-     "label": "라요 대 아틀레티코 2027 년 1 월 2 일 laliga 사전 경기 분석 및 분석",
+     "label": "라요 대 아틀레티코(2027년 1월 2일) laliga 사전 경기 분석 및 분석",
      "from": "suggest"
     },
     {
@@ -813,6 +907,20 @@
    ],
    "articles": [
     {
+     "title": "'NO.7' 이강인 드디어 출격! 라요 바예카노전 후반 15분 교체 투입...'알바레스 선제골→가르시아 동점골' 아틀레티코 1-1 진행 중",
+     "source": "마이데일리",
+     "published_at": "2027-01-02T23:22:35+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ORE9keUt2Z29VdjBvUjJVTVd6a28zbDNianZCOVlvUlZJLUtVR2dLeU1veFpBNmNNU3AtcVpWUDBlUVpXUlRwbW1Na1owVW1XQ0lMQ0VPLVBmaVk4anhkMzR6cTFrZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "Lee Kang-in, 2027년 첫 경기서 벤치…아틀레티코, 라요 바예카노전 선발 제외",
+     "source": "懂球帝",
+     "published_at": "2027-01-02T23:07:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tYkNnSENCNmM2dVBkSkcxSTUtR2pFYUxHeGdoQ3NMckZHLXp0dzJlUW1XUXpub253VnNQVlZEMGtIeENkbVJUZGlUOGRpejQ?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "'이강인 없는' 아틀레티코, 알바레스 선제골→전반 막판 뼈아픈 동점골 실점... 바예카노와 1-1 팽팽(전반 종료)",
      "source": "스타뉴스",
      "published_at": "2027-01-02T23:02:32+09:00",
@@ -827,106 +935,10 @@
      "provider": "google_news"
     },
     {
-     "title": "아틀레티코 단장 알레마니 \"1월 이적시장은 조정을 위한 것\"",
-     "source": "懂球帝",
-     "published_at": "2027-01-02T22:39:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE44a2FWNUhsbTNORWZuc05QcERlNDlpWElGTjB0S3czMkVzaElkYXphNmRPNklvVkJuV2MxWldMa2ppUk5BMldLTlB1NEVkM1ZxYXcxLXNoUQ?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "시메오네, 라요전 이강인 선발 제외…교체 명단 포함",
      "source": "재경일보",
      "published_at": "2027-01-02T22:03:39+09:00",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5CSGdFc1JtdEh2QkVYSFptT2FKdmZYeGh6LVlVTG9QX3NLS2ZmdXE0VFFFYURCQ2pYd3VfbmtOaWcxZ01JczlsWUZ4VQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "Espérance de Tunis 대 Bizertin 중계 – Tunisian Ligue Professionnelle 1 실시간 무료 생중계 | All Football",
-     "source": "懂球帝",
-     "published_at": "2027-01-02T22:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qT0lSdFFtTUdGWExmQkZiejJxcGZNXzQ2Qldxdzdwa3NLdUZ1RUEweTZYSUkwSzlPdHMtMFJ1c3gxNW44Q1VUQjdQWDNrRVpI?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-02T21:10:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "로또1257",
-   "prev_rank": 10,
-   "rank_change": "-",
-   "traffic": "1000+",
-   "heat_score": 59,
-   "news_count": 54,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"로또1257 1등 10명…자동 9명·수동 1명\" — 재경일보 등 54건이 함께 보도됐어요.",
-   "related_naver": [
-    "로또1257회예상번호",
-    "로또1257회",
-    "로또 1257당첨번호",
-    "로또1257회자동",
-    "로또1257회당첨번호",
-    "로또1257자동",
-    "로또1257예상번호",
-    "로또1257회추천번호"
-   ],
-   "related_topics": [
-    {
-     "label": "1257회",
-     "from": "news"
-    },
-    {
-     "label": "1등",
-     "from": "news"
-    },
-    {
-     "label": "10명",
-     "from": "news"
-    },
-    {
-     "label": "당첨번호",
-     "from": "news"
-    },
-    {
-     "label": "로또1257회당첨번호",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "로또1257 1등 10명…자동 9명·수동 1명",
-     "source": "재경일보",
-     "published_at": "2027-01-02T22:19:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sNG43MTBZaXZyRkFjRnVIaDJhZ0RPOFg0aGprampUT1dva1BnV0p4eGg1WU5EWmRSMUxobTBtWW9CXzJ4TFlNeXJHaw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "로또 제1257회 3, 6, 15, 25, 35, 42 +21",
-     "source": "https://www.2news.co.kr/",
-     "published_at": "2027-01-02T22:11:12+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oQUh1aV9KZ2hKS2JEdkVkQjBPZVYwN1pQMWcxbl9BNElWRGdtaXlrTWpSU2hWQlFoSEUxeVJaN0N0dmxzbUc4VExZdjlfTTRiMlNudk1NR09xQkxrbTN3R1lOa0l0ZGtH?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "1257회 로또 1등 10명…당첨금 각 31억7115만원",
-     "source": "재경일보",
-     "published_at": "2027-01-02T22:08:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LLUdpUG5UOG1LZzd1ejBUVE1BbVoxd3dBRG01S2UxRXdZc045VHRHaDcwbTVySjllS2JFTVk0QzA1Q0l1VmREU0hITQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "1257회",
-     "source": "MBC",
-     "published_at": "2027-01-02T22:05:15+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVWlJRlZ6N1ljVnJxX1JrRlAtNXhHeHhGS0h4a2luSUp1ZllwV291Z3pFYTVHQXlKM1pRUjY4NF82cnNQTTRueXNuZ3pzUHBwZWVzWnJtWnVVNDFJMXF4eFNzR29rc2RwRFAwRU0yOFlwc1dhTExPSjJSb1dmU1g3OFF5RTVJWkxNU2RZNkpyd051anoxOERGY3pNUFNlVWl5LXln?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "‘새해 첫 로또’ 1257회 로또 1등 10명…당첨금 각 31.7억원",
-     "source": "Chosunbiz",
-     "published_at": "2027-01-02T22:02:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWVpQNGVGcDRybUVZZVhtWEFnNlBLcTZXaVhHZWxIMGxmTlVKTG4yaThUbS1VODQ2Wkk4eTBhMXZVZ0NjaDNpWERVUWh2S2Y3a0ExYUluSmhaQzFJelZaNlBtWnFmVVhXdlFFU0Y4ZFZ6QWhtWENmMktuYUY4RUM4VEthcnpNbGtQUXfSAZ4BQVVfeXFMUF9CZ3ZJZ0ZCcktRNTB4U0dYTXk5VGVrMzd0Wnl2X2x6Tl8xcXVEZGlQdFQ3U053ZFhxZ2JUQVc4YnB5eVFrR2pHaU5LWktMRFBmNWZoS3NPZDdHX2Q5RTh1amE2aW9yZEZUbnZMaTQteVVNWkYtblFWanB4VW5DaFIwc3ZWUk0zSWhob0JKY1UxbTVVMlVGdzR5c29vYWc?oc=5",
      "provider": "google_news"
     }
    ],
