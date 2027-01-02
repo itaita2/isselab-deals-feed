@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-02",
- "updated_at": "2027-01-02T19:10:19+09:00",
- "updated_at_unix": 1798884619,
+ "updated_at": "2027-01-02T19:25:19+09:00",
+ "updated_at_unix": 1798885519,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 9,
-   "total": 566,
+   "total": 559,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,14 +33,14 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Bing News · Google News",
-  "fetched_at": "2027-01-02T19:10:19+09:00"
+  "fetched_at": "2027-01-02T19:25:19+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "채종협",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 75,
    "news_count": 46,
@@ -130,8 +130,8 @@
   {
    "rank": 2,
    "keyword": "무역수지",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 78,
    "news_count": 75,
@@ -224,8 +224,8 @@
   {
    "rank": 3,
    "keyword": "ตรวจหวย",
-   "prev_rank": 2,
-   "rank_change": "▼1",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 71,
    "news_count": 12,
@@ -300,15 +300,109 @@
   },
   {
    "rank": 4,
-   "keyword": "영종도",
-   "prev_rank": 3,
-   "rank_change": "▼1",
-   "traffic": "500+",
-   "heat_score": 66,
-   "news_count": 15,
+   "keyword": "정동원",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "5000+",
+   "heat_score": 76,
+   "news_count": 16,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"영종도 복합리조트 새벽 불…외벽 30㎡ 그을려\" — OBC 뉴스 등 15건이 함께 보도됐어요.",
+   "summary": "\"정동원, 해병대 상병 근황…군복 셀카\" — 톱스타뉴스 등 16건이 함께 보도됐어요.",
+   "related_naver": [
+    "정동원 제대",
+    "정동원 군대",
+    "정동원 나무위키",
+    "정동원 해병대",
+    "정동원 노래",
+    "정동원 팬카페",
+    "정동원갤러리",
+    "정동원갤"
+   ],
+   "related_topics": [
+    {
+     "label": "해병대",
+     "from": "news"
+    },
+    {
+     "label": "상병",
+     "from": "news"
+    },
+    {
+     "label": "새해",
+     "from": "news"
+    },
+    {
+     "label": "인사",
+     "from": "news"
+    },
+    {
+     "label": "정동원 해병대",
+     "from": "suggest"
+    },
+    {
+     "label": "정동원 나이",
+     "from": "suggest"
+    },
+    {
+     "label": "정동원 군대",
+     "from": "suggest"
+    },
+    {
+     "label": "정동원 전역일",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "정동원, 해병대 상병 근황…군복 셀카",
+     "source": "톱스타뉴스",
+     "published_at": "2027-01-02T17:06:51+09:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE91ZjVwRXctMjV6bWNRZEpYcDJ1SjVGQ3lyWmpwVzFyVFdMMjdPSEY0X0JMOHVkYnBWSWdwa2gyUllVVExPVkFlWW5fYmZxOFVuOHVyREhOYm8yQWVJZzMzSDdtcy1nVE1VelhYQ2plUjFEZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "정동원, 군복 셀카 공개…해병대 상병 근황 전했다",
+     "source": "스페셜타임스",
+     "published_at": "2027-01-02T17:03:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0RlNmSkk0MHlrN3dKREVncUstZ09zSjBBNHZxVTcxd2tYbjljcEZ6emFudEFIWGd6VDJBN3ZYU3JOY0h0T3JUSlJMdGxlQ2hOdTRtZEx0S0drV09GWS1feHJyMEI0TW1FcEM2clBTanZGV2c?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘해병대 상병’ 정동원, 군복 셀카 공개…한층 늠름해진 모습",
+     "source": "매일경제",
+     "published_at": "2027-01-02T16:52:25+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9pSXRUeXdRcE5sTmJSdWhvWU1MRXZmU05ENUw1R0c0Z1k3blY2MEJZMDN3T3g2V3NqZjA5czBFMlN5OVI4MFE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "정동원 군복 셀카 공개, 영화와 신곡으로 채운 공백",
+     "source": "재경일보",
+     "published_at": "2027-01-02T16:38:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Bd08yNHFhNktHZ2hHS0tnRXcyRmdCaktTMG5va2d3SkVFRnF6TmswWFVyOTdaUjNxUGR3VFhETXIyUTQ4cXRjS0t1NA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "\"필승, 상병 정동원입니다\"…해병대 복무 중 새해 인사 전한 정동원",
+     "source": "유스연합",
+     "published_at": "2027-01-02T16:04:21+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51ampMbTlXVURvTGpRM3JDNFRPdFdzV3pxM0FzMmRmXzJwYkxNWDB5V0puRl9EQUtqdWJGQkpzT0tRZVRTZG9mMGFTdUl5Z1JGNnZV?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-02T17:30:00+09:00"
+  },
+  {
+   "rank": 5,
+   "keyword": "영종도",
+   "prev_rank": 4,
+   "rank_change": "▼1",
+   "traffic": "500+",
+   "heat_score": 63,
+   "news_count": 16,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"영종도 복합리조트 전시시설서 화재…인명 피해 없어\" — 재경일보 등 16건이 함께 보도됐어요.",
    "related_naver": [
     "영종도 맛집",
     "영종도 인스파이어",
@@ -333,7 +427,7 @@
      "from": "news"
     },
     {
-     "label": "복합리조트서",
+     "label": "복합리조트",
      "from": "news"
     },
     {
@@ -354,6 +448,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "영종도 복합리조트 전시시설서 화재…인명 피해 없어",
+     "source": "재경일보",
+     "published_at": "2027-01-02T19:03:33+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1sOWM2VmNWcm9maFQwbHhHZEd0RFA4WFpnUHQxT2o5WWY5bFBON2xDdlJnc201MGZvSUZNRlZTMG84aERRYjBIYnpBcw?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "영종도 복합리조트 새벽 불…외벽 30㎡ 그을려",
      "source": "OBC 뉴스",
@@ -381,26 +482,113 @@
      "published_at": "2027-01-02T09:17:53+09:00",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MN25CTGdRRkF6LXlCV20wQWxXaEFNSFc2UmxWUFN5NnEwd3BNRUs1M2dwckQwTk5wZmhWSVBiTHo5RlNaLV9KWE13aWMwQ29CenNhQ3FfdFlHMzFpRmVfcUp3RlAwRWJhY2Y1RA?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "한밤 영종도 복합리조트서 화재…\"전기적 요인 추정\"",
-     "source": "연합뉴스",
-     "published_at": "2027-01-02T07:43:48+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByYkFWdGVLWjhtQzFqdDF6R0JnNW84aFNJUlJmbjRCbTNhdkMtMlhyU01VZ0FJczB6OERtQVJVRThPNEJoNktUWGlDYzhjQnEtRkk1eVJSdzRUZknSAWBBVV95cUxPRmNYWXI5bjVPR2RfSGpXVHFFX241amV6SUdMSnpvcFBHVjRISFR3bmUyeUJ2dFg1TXRudXBPT2o0UExucUhPanJGdUpaaWFGTEl0d0Y2OE1BM0c3ZmptOWs?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T17:30:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
+   "keyword": "폭탄",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "5000+",
+   "heat_score": 81,
+   "news_count": 92,
+   "news_new_1h": 3,
+   "news_provider": "Google News",
+   "summary": "\"[美 이란 재공격]美, 10년 만에 '모든 폭탄의 어머니' 투하…이란전서 첫…\" — 뉴시스 등 92건이 함께 보도됐어요.",
+   "related_naver": [
+    "폭탄계란찜",
+    "폭탄 영화",
+    "핵폭탄",
+    "원자폭탄",
+    "폭탄주",
+    "폭탄창고",
+    "수소폭탄",
+    "폭탄머리"
+   ],
+   "related_topics": [
+    {
+     "label": "투하",
+     "from": "news"
+    },
+    {
+     "label": "폭탄의",
+     "from": "news"
+    },
+    {
+     "label": "어머니",
+     "from": "news"
+    },
+    {
+     "label": "모든",
+     "from": "news"
+    },
+    {
+     "label": "폭탄의 어머니",
+     "from": "suggest"
+    },
+    {
+     "label": "폭탄먼지벌레",
+     "from": "suggest"
+    },
+    {
+     "label": "폭탄 의 어머니 위력",
+     "from": "suggest"
+    },
+    {
+     "label": "폭탄마",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "[美 이란 재공격]美, 10년 만에 '모든 폭탄의 어머니' 투하…이란전서 첫 사용",
+     "source": "뉴시스",
+     "published_at": "2027-01-02T19:18:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82akw3UUtobS1YektNRU5VdjZIb2U2d01qNFYyWUlHWFpEemJYWnJydGpQU29wYU1CY3FscVFaalFZUlQ5U3FseEpmWXpfLVZzcEkxcXp2MEg2X1BVUkdzdNIBeEFVX3lxTFBEN0FqSHhaNlE4MGF4OWUxd0RheFRHU1ZvY1Z5TDhCU2IwcWk1eW1DZmFDNFRMU3NFaTNlSVUxSV9RWXpEODc1N0dJMlVhOXlocHNNMUV3VzNSVHZhdzNfUm5IWUVkQmFBd2VHdWNyU09GemFNMTVGcQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "美 중부사령부 \"'장대한 분노' 재개\"…10년 만에 '폭탄의 어머니' 투하",
+     "source": "뉴스1",
+     "published_at": "2027-01-02T18:45:25+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9oem5DTFhDZ0s4RWpLU09TenBDRDJsbzlfbmZIX3pBNGpNc3VLUFJ2UGtzM1o4WGNhLXM3bzFfVHp2WFByT1BEX1hVUE13a3NBRWVEYVVQZFgwejM0bUVYWm1R?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "9.8t ‘모든 폭탄의 어머니’ 투하…‘죽음의 백조’ B-1B도 투입",
+     "source": "채널A",
+     "published_at": "2027-01-02T18:33:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VSnZXVENremk5eHV6T1ZKOVg1a01KLU45dDBGbnZ6b0hkZ1QyRjJQcWpqcnNVOXBsYVF1LXAwT3FGcHhWYnNBWDJZa21PS21YRHNPdkxPM1dsRU8tQUHSAWNBVV95cUxPUkNsRG9XLUQwc3dkVS1mZW13Z0ZILXJrcFdzaGF1S1U3M3gtakRHNWRnNFNrellJd3ZlOFZ1eF8wUGxGUi1qUlRYejR3UDMwbkYzVk1TN1Y2V1RYc2NnYnppckU?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "美, 이란에 '모든 폭탄의 어머니' 투하…10년 만에 실전 투입",
+     "source": "머니투데이",
+     "published_at": "2027-01-02T17:39:50+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aRkNyWHBnajhPNmhXOHYyOWdkTk1TN09UdDREdG1VSjdmTkM3RS1CR0VLY0h4RUZHcWt4eWVPcG1PcUt0MC1UT3o4QURYTTNYcUN0UjR5ZENkMXV1QURCTU5fNHBHLVlf0gFuQVVfeXFMUF9ya2VDc19kNV9ZbUdLZnJzV05QQkh1cVFTOG9SbjJIcWZwbmY4bzlha2d1SEd6cUhlUm1MbkYxSTl2WXBQZ2xiREZtdmd5RTVZajNPVHRaa0FUYnhSSjJUTDRmUTJ4UVJLTU91MWc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "美, 이란에 '모든 폭탄의 어머니' 투하...초대형 비핵폭탄",
+     "source": "싱글리스트",
+     "published_at": "2027-01-02T17:29:42+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKb3FacGQ0YUt2OHJCd1JEVzJOUnJLcTJsYS1qSWhCZDRmZGtVVF9na09Zd1lOVnJmSVdmZHFEWFpVTHgySTlKeHVXenlvMlRjaUV5Z2trWkFDSFlRRzREQnpCRl8yZw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-02T17:10:00+09:00"
+  },
+  {
+   "rank": 7,
    "keyword": "ces",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "prev_rank": 5,
+   "rank_change": "▼2",
    "traffic": "1000+",
-   "heat_score": 78,
+   "heat_score": 72,
    "news_count": 94,
-   "news_new_1h": 2,
+   "news_new_1h": 1,
    "news_provider": "Google News",
    "summary": "\"[CES 2027] 클레로보틱스, 3D 비전 기반 피지컬AI 기술 공개…북미…\" — 녹색경제신문 등 94건이 함께 보도됐어요.",
    "related_naver": [
@@ -423,11 +611,11 @@
      "from": "news"
     },
     {
-     "label": "LG전자",
+     "label": "CES서",
      "from": "news"
     },
     {
-     "label": "CES서",
+     "label": "LG전자",
      "from": "news"
     },
     {
@@ -463,6 +651,13 @@
      "provider": "google_news"
     },
     {
+     "title": "CES 기간 한인 창업가·투자자 한자리에… 8일 LA·9일 실리콘밸리서 잇단 네트워킹 - K-EnterTech Hub",
+     "source": "K-EnterTech Hub",
+     "published_at": "2027-01-02T16:14:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lNXZJVUI2QUZ6SFh2S3dzQU5TbEZzRkdGNGdsTm90eEtlWFV2bW9KTDJBc2NRYWN3Y3JuSVhUaVlhaXBKaXZKcThLTmE3RjNvTkQ4ckNJRE5NOHZWajdN?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "CES 2027 6일 개막…삼성·LG, 휴머노이드로 피지컬 AI 맞대결",
      "source": "공감신문",
      "published_at": "2027-01-02T15:58:13+09:00",
@@ -475,28 +670,21 @@
      "published_at": "2027-01-02T15:49:21+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lNVhfWWFwSG9TQmlLU0lpS0RYSEZqMmRGdTFwMFVuOVo0aGhnV2Y3NUhsblZoWTZBT0JSOU9RRkVYemx2WGJXR1ZlTWl4M3NKOGFiOXhVOGF4YnVwTXFWRjkzY3NsMGM?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "다음주 韓·美·中 휴머노이드 격돌…정의선·젠슨황·리사수 총집결 [CES 2027]",
-     "source": "서울경제",
-     "published_at": "2027-01-02T14:00:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xTHhlNDBrTzNmY2lsc3ZsQW91ajdobXB1MF9MZjRMbHNReTFxNURxRUhxdm1CYnhtLVdvRUJZbENGT21ObEtZQjVQVVlrLXFZZnfSAVNBVV95cUxQcm03OFFNQ1NNR1Y1QnJXNHMxVG5CYUxNMXJ2clZNcGwwc3lZSU9jQVNUUWM2c2VKY2dsazlHOTl4ZTVvRUJLSzNEQk1RQXA3WEFHbw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T16:50:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 8,
    "keyword": "10월 1일",
-   "prev_rank": 5,
-   "rank_change": "▼1",
+   "prev_rank": 6,
+   "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 59,
-   "news_count": 25,
+   "heat_score": 53,
+   "news_count": 24,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"“얇은 케이크 열 장”…메릴랜드 스미스아일랜드 케이크\" — 비건뉴스 등 25건이 함께 보도됐어요.",
+   "summary": "\"“얇은 케이크 열 장”…메릴랜드 스미스아일랜드 케이크\" — 비건뉴스 등 24건이 함께 보도됐어요.",
    "related_naver": [
     "음력 10월 1일",
     "10월 1일 별자리",
@@ -581,16 +769,16 @@
    "pub_at": "2027-01-02T16:20:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 9,
    "keyword": "주식",
-   "prev_rank": 6,
-   "rank_change": "▼1",
+   "prev_rank": 7,
+   "rank_change": "▼2",
    "traffic": "10000+",
-   "heat_score": 82,
-   "news_count": 95,
+   "heat_score": 76,
+   "news_count": 96,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"\"코스피 아직 바닥 아냐…가을 무렵 주식 비중 50% 이상으로\"\" — 뉴시스 등 95건이 함께 보도됐어요.",
+   "summary": "\"\"코스피 아직 바닥 아냐…가을 무렵 주식 비중 50% 이상으로\"\" — 뉴시스 등 96건이 함께 보도됐어요.",
    "related_naver": [
     "주식시세",
     "주식사는법",
@@ -601,15 +789,15 @@
    ],
    "related_topics": [
     {
+     "label": "AI",
+     "from": "news"
+    },
+    {
      "label": "채권",
      "from": "news"
     },
     {
      "label": "51배",
-     "from": "news"
-    },
-    {
-     "label": "AI",
      "from": "news"
     },
     {
@@ -643,9 +831,23 @@
     },
     {
      "title": "“버핏이 살아있다면, 지금 AI 주식에 ‘신중하라’ 했을 것”",
+     "source": "Chosunbiz",
+     "published_at": "2027-01-02T18:18:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTWo3MHN1cGlZSXlBWldhVTh6a2NyVTQwb3kySERTRWRiYWpKS3o1bmxQTWhuMVRpdGFKbDFuWWR6RlY4ekd6YW9CeVBwd2RGeHBXb3VyOE03VnFEaW85M0ZmbUVLNGgzcmw2Q3BRcWVBZGgzRVR6eGZUNTNHak9CejY1bU01WEVE0gGcAUFVX3lxTFBVcGc2Qk1OYnM3SUI0d1l2c1VUNXRHa3BraDl2MGc4ajVsUWRBVGo3MV92V0dKWkg0UG5hMm1sYjVFYUk2TmpYUkwxQVBYcWpabDh5TnU3dmdSRURiWWZyZnUxdkhBZ2lTeHlYQmxhQ2V6WWlkN0dQWENZRXdVbkNrSWEwT1NfLW5TUDctNWlLRXIwQlZLd0ZXanlpVg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“버핏이 살아있다면, 지금 AI 주식에 ‘신중하라’ 했을 것”",
      "source": "조선일보",
      "published_at": "2027-01-02T18:00:06+09:00",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2tDdFhIRUVMNDYtdlFVWTdsV1BPUVgwRE9BbHFSTTBDNUdheHFZa053SG14OTdYbVZVQUxFTGdKMWo4azRscmNKSG5ZMVJpTHcxTE51dThodHI0TkVHWlJaem9NMTBFUmZlWms2ZE9KbFU0cUE2SWxOTURYVnhqRzhnMlg5NVJxOEFZ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "포항 시노펙스 최대주주, 담보대출 70억 상환…본점 이전 주목",
+     "source": "경북매일",
+     "published_at": "2027-01-02T17:40:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qMjI2aEF5ZU1LNDFCNEJpMGFLUkxQZEd1clg3TnBBcC1nSGh0a0wwd09CajEtM2dQdmFYdjRlVVZmMVF1MnZHa3lqdGlvUGE5WkVEUEFobHFWdw?oc=5",
      "provider": "google_news"
     },
     {
@@ -654,31 +856,17 @@
      "published_at": "2027-01-02T16:04:09+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9waERKamlSSWwwX2JEYlo0VnlQaVZsOEM2X2t4MU9FUXpYb2RCcTZHWXhNVHNJaVliejdZQ09lc0hQVkM5M2NscWpqVGZVVy04bVlhSWF3NFpzT1FEUFc5cTl3NnJzbGM?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "\"이란발 고유가 장기화하면 기업 이익까지 훼손\" - 하나증권",
-     "source": "뉴스핌",
-     "published_at": "2027-01-02T13:49:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tV0V1Zk1XOVZ2WUVGRk5LTUtiTk9VTmxoMmZwdFJWemJFRmtWQ3ZwQmZPTndseDlCczNfQ0ttSWNLU0s5aWFzQk1xZFdqWFVwd2lpTUVTMERDOTNk?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "코인베이스 주식 무기한 계약 제동…1월 5일 시한",
-     "source": "코인리더스",
-     "published_at": "2027-01-02T13:48:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1uTzFmc2pjM0tYYXhZOVpENVc2Wktfa1ZjdjZicEtHTGpFQTFkX3dZRHlic0RPZkUyNWUwQ0R0WkdMdkFJa2xBYzFn?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T16:00:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 10,
    "keyword": "대구신문",
-   "prev_rank": 7,
-   "rank_change": "▼1",
+   "prev_rank": 8,
+   "rank_change": "▼2",
    "traffic": "2000+",
-   "heat_score": 72,
+   "heat_score": 66,
    "news_count": 100,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -715,15 +903,15 @@
      "from": "suggest"
     },
     {
+     "label": "대구신문 디카시 공모전",
+     "from": "suggest"
+    },
+    {
      "label": "대구신문 디카시",
      "from": "suggest"
     },
     {
-     "label": "대구신문 신춘문예",
-     "from": "suggest"
-    },
-    {
-     "label": "대구신문 디카시 공모전",
+     "label": "대구신문 pdf",
      "from": "suggest"
     }
    ],
@@ -765,194 +953,6 @@
     }
    ],
    "pub_at": "2027-01-02T16:00:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "구미경찰서",
-   "prev_rank": 8,
-   "rank_change": "▼1",
-   "traffic": "200+",
-   "heat_score": 47,
-   "news_count": 16,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"구미경찰서, 출근길 숙취운전 불시 점검…음주운전 근절 앞장\" — www.hidomin.com 등 16건이 함께 보도됐어요.",
-   "related_naver": [
-    "구미경찰서 민원실",
-    "구미 경찰서 면허증 갱신",
-    "구미경찰서장",
-    "경북구미경찰서",
-    "구미경찰서 어린이집",
-    "구미경찰서 교통과",
-    "구미 경찰서 면허증 수령",
-    "구미 경찰서 전화번호"
-   ],
-   "related_topics": [
-    {
-     "label": "숙취운전",
-     "from": "news"
-    },
-    {
-     "label": "선도그룹",
-     "from": "news"
-    },
-    {
-     "label": "출근길",
-     "from": "news"
-    },
-    {
-     "label": "최우수",
-     "from": "news"
-    },
-    {
-     "label": "구미경찰서 민원실",
-     "from": "suggest"
-    },
-    {
-     "label": "구미경찰서 민원실 전화번호",
-     "from": "suggest"
-    },
-    {
-     "label": "구미경찰서 전화 번호",
-     "from": "suggest"
-    },
-    {
-     "label": "구미경찰서장",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "구미경찰서, 출근길 숙취운전 불시 점검…음주운전 근절 앞장",
-     "source": "www.hidomin.com",
-     "published_at": "2027-01-02T12:52:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42S3hQZjZndktUOElOR1FuaTNzRlFIRVQteFVybVZnNVZHS1lLYXpteTRfSlNhX3VWVlIzOGNScVRxQ1dEZTB0LXU2bjVCSk9XZ2g1REdKQTRIV0JIRnljN2tuSGJtVnZzR2c?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "구미경찰서 형곡지구대, ‘2026 베스트 지역경찰관서’ 최우수 선정",
-     "source": "www.hidomin.com",
-     "published_at": "2027-01-02T11:37:27+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUclV1Ul9zWWJ1S1UteHlNSWpzeEtNdjBxUzBGcnoxemU2WWNhQUpjMElSN1d2dF84a1BTS1dTZnpiZmtFUmhfZ0xiMUxNSFJmZzlmemVVSFdOb0ROazF1M2FyMGpKblFKRWc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "구미경찰서, 출근길 경찰관 숙취운전 불시 점검…적발 0명",
-     "source": "경북일보",
-     "published_at": "2027-01-02T11:28:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01S1R6N2luaUJMOUZDMlBMOEQyTmt5WXVtaUlESHR6eE5qcGsxRHNpTlhoVllCWVE3UzVaSVBHTTBqVUhQa1drdzBRdnRQWG5BZ2RtdFV0bV81NFBobFliNExPeks3NjBtWGRvZTRhWQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "경북문화신문",
-     "source": "경북문화신문",
-     "published_at": "2027-01-02T08:05:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yX3Y2bnE0TDI4N1d1anpBNVB0UkhhUW1INmdNNzQ0WnhadkNPYmRFc2pqeFFqSWo5OVd3SUlLX0dacENaZzg0emk5VWdudzZhQVFvSWhkdzFrdzJFZUNPdW9WekRyY2xKa1pqbGU5RlJmMUhpNU9XTzBB?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "구미 인동 8년간 방치된 상가 건물 철거 중 부패 시신 발견",
-     "source": "경북일보",
-     "published_at": "2026-12-31T23:27:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IZUg0Rk40TXZDc3Ywb2Y0VUZ2dXpkYmlXb1N5M1FvWHhSZ3BOT1NNdWpFNWF5d2RPa01LdGZ6NmFtN0hqbTdBRFpxQnF1VUNpb0pPRGdqcG9nWks2QWdRcVpidkJIY0YtUV9KbkpNOA?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-02T15:50:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "포항시",
-   "prev_rank": 9,
-   "rank_change": "▼1",
-   "traffic": "1000+",
-   "heat_score": 63,
-   "news_count": 100,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"[주말 인터뷰]김병오 포항시수영연맹 회장 “아들 키우듯 포항지역 선수 품다”\" — 영남일보 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "포항시청",
-    "포항시설관리공단",
-    "포항시 인구",
-    "포항시립도서관",
-    "포항 시장",
-    "포항시 인사",
-    "포항 시민제과",
-    "포항식당"
-   ],
-   "related_topics": [
-    {
-     "label": "호미곶",
-     "from": "news"
-    },
-    {
-     "label": "마무리",
-     "from": "news"
-    },
-    {
-     "label": "2027년",
-     "from": "news"
-    },
-    {
-     "label": "해맞이",
-     "from": "news"
-    },
-    {
-     "label": "포항시 날씨",
-     "from": "suggest"
-    },
-    {
-     "label": "포항시청",
-     "from": "suggest"
-    },
-    {
-     "label": "포항시립도서관",
-     "from": "suggest"
-    },
-    {
-     "label": "포항시설관리공단",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "[주말 인터뷰]김병오 포항시수영연맹 회장 “아들 키우듯 포항지역 선수 품다”",
-     "source": "영남일보",
-     "published_at": "2027-01-02T17:15:07+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BTUVqQjlpbW12dFFDazVER1diQVdCQnBQYmxSMk9QSHdia0tjZDFyaTlpRWcxQVBBNzRNalNYcXpqcldOT05ZQ01pRHZoQjRxMGdjT042SDdLMV9nWXNPQUFRckw4b0tscU9r?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[주말 인터뷰]김병오 포항시수영연맹 회장 “아들 키우듯 포항지역 선수 품다”",
-     "source": "영남일보",
-     "published_at": "2027-01-02T17:15:07+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xWmQ1VHZ0OW91YjdFTmhmMHY5RkNiUUdwdnFKb011cmxYeW14anlvY3EyS1dxQnc1Y3RydmhEVWw2SXZPRDF6U2tjaHJwVWdLTm5pRTc2dEJ1TjhBaFZudWZKeko3NVE0dGc?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "포항시, 희망찬 새해 일출 떠올라...강풍·한파 속 ‘호미곶 해맞이’ 무사고 마무리",
-     "source": "이로운넷",
-     "published_at": "2027-01-02T16:56:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91Q3FZNHVjWk5jNWtyM1d6VWNod2VKcTJWTkRyeVF2azRvbzRITVlYZ3J4NHhfT0NJX3I0c19BakpEMmVDSlZVMkpWLUctQTVNd3dJN19STGczQjJsSW1odXV5bFB6dms?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "포항시, 추억과 소통으로 한 해 갈무리… ‘2026년 종무식’ 개최",
-     "source": "이로운넷",
-     "published_at": "2027-01-02T16:52:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83Q0s1N1VhQkVOdzR2UHVUMHdhMmx4alZCR00ybEFHTmNZMU5VUlg1NmJaTXplT0NjVk9MM2RDc051TDRUcnFkWEpRUWZNalZMUVA2STNPcjJCSWFmOG5Ca1dOX3hNN1E?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "포항시, 직원들과 추억 나누며 2026년 시정 마무리",
-     "source": "디트NEWS24",
-     "published_at": "2027-01-02T16:22:20+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oYzFVOHZGRTd1elZzdEJKRGRWb2dydDZHSE1FOTllelJVVnN5VDdXZGRSSjhLUW9BdjFJTlhxTDBNc25KZ1ZtQ2lVSTRSQWx5N3hWU3B5YzZwMnBHOGlkSkRXbDdqMkZUdFdr?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-02T15:10:00+09:00"
   }
  ],
  "daily": [
@@ -1000,20 +1000,12 @@
    "total_heat": 949.0,
    "news_count": 100,
    "traffic": "1000+",
-   "summary": "\"[주말 인터뷰]김병오 포항시수영연맹 회장 “아들 키우듯 포항지역 선수 품다”\" — 영남일보 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "포항시청",
-    "포항시설관리공단",
-    "포항시 인구"
-   ],
-   "related_topics": [
-    "호미곶",
-    "마무리",
-    "2027년"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2027-01-02T16:25:18+09:00",
    "last_seen": "2027-01-02T19:10:19+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
    "rank": 4,
@@ -1068,6 +1060,31 @@
   },
   {
    "rank": 7,
+   "keyword": "주식",
+   "heat_score": 87,
+   "peak_heat": 100,
+   "appearances": 10,
+   "best_rank": 1,
+   "total_heat": 909.0,
+   "news_count": 96,
+   "traffic": "10000+",
+   "summary": "\"\"코스피 아직 바닥 아냐…가을 무렵 주식 비중 50% 이상으로\"\" — 뉴시스 등 96건이 함께 보도됐어요.",
+   "related_naver": [
+    "주식시세",
+    "주식사는법",
+    "주식분석"
+   ],
+   "related_topics": [
+    "AI",
+    "채권",
+    "51배"
+   ],
+   "first_seen": "2027-01-02T17:10:19+09:00",
+   "last_seen": "2027-01-02T19:25:19+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 8,
    "keyword": "청년",
    "heat_score": 84,
    "peak_heat": 85,
@@ -1084,7 +1101,7 @@
    "in_realtime": false
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "한화솔루션",
    "heat_score": 83,
    "peak_heat": 77,
@@ -1101,46 +1118,29 @@
    "in_realtime": false
   },
   {
-   "rank": 9,
-   "keyword": "주식",
-   "heat_score": 79,
-   "peak_heat": 100,
-   "appearances": 9,
-   "best_rank": 1,
-   "total_heat": 833.0,
-   "news_count": 95,
-   "traffic": "10000+",
-   "summary": "\"\"코스피 아직 바닥 아냐…가을 무렵 주식 비중 50% 이상으로\"\" — 뉴시스 등 95건이 함께 보도됐어요.",
+   "rank": 10,
+   "keyword": "대구신문",
+   "heat_score": 76,
+   "peak_heat": 93,
+   "appearances": 10,
+   "best_rank": 2,
+   "total_heat": 795.0,
+   "news_count": 100,
+   "traffic": "2000+",
+   "summary": "\"“새해 첫 해 보며 소원 빌어요”…대구 동촌유원지 해맞이 인파\" — 대구신문 등 100건이 함께 보도됐어요.",
    "related_naver": [
-    "주식시세",
-    "주식사는법",
-    "주식분석"
+    "대구 신문사",
+    "대구신문 신춘문예",
+    "대구 신문 파는 곳"
    ],
    "related_topics": [
-    "채권",
-    "51배",
-    "AI"
+    "기탁",
+    "장학금",
+    "수상"
    ],
    "first_seen": "2027-01-02T17:10:19+09:00",
-   "last_seen": "2027-01-02T19:10:19+09:00",
+   "last_seen": "2027-01-02T19:25:19+09:00",
    "in_realtime": true
-  },
-  {
-   "rank": 10,
-   "keyword": "나 혼자 산다",
-   "heat_score": 74,
-   "peak_heat": 90,
-   "appearances": 10,
-   "best_rank": 4,
-   "total_heat": 781.0,
-   "news_count": 86,
-   "traffic": "5000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-02T16:10:19+09:00",
-   "last_seen": "2027-01-02T18:25:18+09:00",
-   "in_realtime": false
   }
  ],
  "yesterday": {
