@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-02",
- "updated_at": "2027-01-02T18:40:42+09:00",
- "updated_at_unix": 1798882842,
+ "updated_at": "2027-01-02T18:55:21+09:00",
+ "updated_at_unix": 1798883721,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -14,7 +14,7 @@
    "url": "https://trends.google.com/trending/rss?geo=KR"
   },
   "naver_autocomplete": {
-   "ok": 10,
+   "ok": 9,
    "total": 10
   },
   "google_suggest": {
@@ -22,27 +22,202 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 10,
-   "total": 564,
+   "ok": 9,
+   "total": 557,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 0,
-   "total": 0,
-   "http": null
+   "ok": 1,
+   "total": 12,
+   "http": 200
   },
   "news_provider_last": "google_news",
-  "news_provider": "Google News",
-  "fetched_at": "2027-01-02T18:40:42+09:00"
+  "news_provider": "Bing News · Google News",
+  "fetched_at": "2027-01-02T18:55:21+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "영종도",
+   "keyword": "무역수지",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "200+",
-   "heat_score": 71,
+   "traffic": "100+",
+   "heat_score": 78,
+   "news_count": 75,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"수출 1조달러 시대 열었다…증가분 4분의 3이 반도체\" — 매일신문 등 75건이 함께 보도됐어요.",
+   "related_naver": [
+    "한국 무역수지",
+    "12월 무역수지",
+    "일본 무역수지",
+    "대중국 무역수지",
+    "무역수지 뜻",
+    "무역수지 흑자 순위",
+    "무역수지 순위",
+    "무역 수지 흑자 뜻"
+   ],
+   "related_topics": [
+    {
+     "label": "수출",
+     "from": "news"
+    },
+    {
+     "label": "달러",
+     "from": "news"
+    },
+    {
+     "label": "세계",
+     "from": "news"
+    },
+    {
+     "label": "최대",
+     "from": "news"
+    },
+    {
+     "label": "무역수지 뜻",
+     "from": "suggest"
+    },
+    {
+     "label": "무역수지 흑자",
+     "from": "suggest"
+    },
+    {
+     "label": "무역수지 경상수지",
+     "from": "suggest"
+    },
+    {
+     "label": "무역수지 경상수지 차이",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "수출 1조달러 시대 열었다…증가분 4분의 3이 반도체",
+     "source": "매일신문",
+     "published_at": "2027-01-02T17:41:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05aldJbVNhY2hrQVM1ZFotZURSTmc1VU5wRHRDWWFPcHhCSTBBdS16ZTRCSmUtcjNhYnpSb04zWmlianc3ZnozY1ZFVGdBWlpWa2ItTzYzWTZMb2l1LUNvR1N3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "작년 한국 수출 1조1천931억 달러…사상 첫 ′1조 클럽′ 가입, 세계 4위 ′쐐기′",
+     "source": "데일리매거진",
+     "published_at": "2027-01-02T13:19:23+09:00",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aQ3ExUkFFSlI1dlhQN0NNSHppc2FLZzVqenFLeE5wOFVMUFEtaGVtLXQ1TmpMLXJ1c3JuZXJvUzB3dDhnamt2X2N0Ti1SVlRsc1BPMlpKc3FZLVAwc092R2NyMWoxTk44Wjl3bWllNnBUSU1WckRQc0hOdw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "지난해 수출 사상 첫 1조 달러 돌파…반도체 5천억 달러 웃돌아",
+     "source": "cpbc News",
+     "published_at": "2027-01-02T13:09:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEa3k3eV92MjlFOFo4Nl9UdkFmaDJQcDU4eXNBbnpNT0ZrWnlrNHMzS3hiZUJwT2VQY29QTVo4MXVNMXFERzRLTWtLWHRYVE1p?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "알래스카 LNG 청구서 온다?…한국 대미흑자 3배 급증 ‘1444억 달러’",
+     "source": "헤럴드경제",
+     "published_at": "2027-01-02T13:02:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PSkJmeWN4S2hlZE92aENkV0diOVREWWNkeXlQb2JIY1hic21zM0x5cFY5VUxhLVlFSlhzWXJPal9BM1B5aEE4WjRIaWRJajVSWHp3MFZR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "물건 팔아 돈 벌던 일본이 달라졌다…310조 흑자 전망 나온 이유",
+     "source": "한국경제",
+     "published_at": "2027-01-02T12:59:25+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkcGJpLU9nN0lMTDU0MHlqMjBxTWRGOE5zNnl2UDJnem0yeURRMUtnOFJoSmU3ZktiZF91YUhOQWRKOUVjQnlJSWpQaElEV1YxT0VMZVNjVVdQdw?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-02T17:50:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "ตรวจหวย",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "1000+",
+   "heat_score": 74,
+   "news_count": 12,
+   "news_new_1h": 0,
+   "news_provider": "Bing News",
+   "summary": "\"ตรวจหวยออมสิน สลากกินแบ่งรัฐบาล หวยงวดนี้ 2…\" — ฐานเศรษฐกิจ 등 12건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "N3",
+     "from": "news"
+    },
+    {
+     "label": "ตรวจหวย 번역",
+     "from": "suggest"
+    },
+    {
+     "label": "ตรวจหวย ย้อน หลัง",
+     "from": "suggest"
+    },
+    {
+     "label": "ตรวจหวย 16 พฤศจิกายน",
+     "from": "suggest"
+    },
+    {
+     "label": "ตรวจหวย1พฤศจิกายน2569",
+     "from": "suggest"
+    },
+    {
+     "label": "ตรวจหวย1ตุลาคม2569",
+     "from": "suggest"
+    },
+    {
+     "label": "ตรวจหวย1/12/69ตรวจ",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "ตรวจหวยออมสิน สลากกินแบ่งรัฐบาล หวยงวดนี้ 2 มกราคม 70 เช็กรางวัล ...",
+     "source": "ฐานเศรษฐกิจ",
+     "published_at": "2027-01-02T10:53:00+09:00",
+     "url": "https://www.thansettakij.com/thai-lottery/677065",
+     "provider": "bing_news"
+    },
+    {
+     "title": "ตรวจหวย 2/1/70 ผลสลากกินแบ่งรัฐบาล ตรวจลอตเตอรี่ 2 ม.ค. 70",
+     "source": "Sanook.com",
+     "published_at": "2027-01-02T09:48:00+09:00",
+     "url": "https://www.sanook.com/news/10002566/",
+     "provider": "bing_news"
+    },
+    {
+     "title": "ตรวจหวยวันนี้ ผลสลากกินแบ่งรัฐบาล งวด 2 ม.ค. 2570",
+     "source": "ประชาชาติธุรกิจ on MSN",
+     "published_at": "2027-01-02T09:24:41+09:00",
+     "url": "https://www.msn.com/th-th/news/other/%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%AB%E0%B8%A7%E0%B8%A2%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%99%E0%B8%B5%E0%B9%89-%E0%B8%9C%E0%B8%A5%E0%B8%AA%E0%B8%A5%E0%B8%B2%E0%B8%81%E0%B8%81%E0%B8%B4%E0%B8%99%E0%B9%81%E0%B8%9A%E0%B9%88%E0%B8%87%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%9A%E0%B8%B2%E0%B8%A5-%E0%B8%87%E0%B8%A7%E0%B8%94-2-%E0%B8%A1-%E0%B8%84-2570/ar-AA2kNqag",
+     "provider": "bing_news"
+    },
+    {
+     "title": "ตรวจหวย งวด 17 ธันวาคม 2569",
+     "source": "สยามนิวส์",
+     "published_at": "2027-01-02T09:00:00+09:00",
+     "url": "https://www.siamnews.com/lottery/check/17122026",
+     "provider": "bing_news"
+    },
+    {
+     "title": "อัปเดต ใบตรวจหวย 2 มกราคม 2570 ผลสลากกินแบ่งรัฐบาล 2 ม.ค. 70",
+     "source": "Sanook.com",
+     "published_at": "2027-01-02T08:50:00+09:00",
+     "url": "https://www.sanook.com/news/9916578/",
+     "provider": "bing_news"
+    }
+   ],
+   "pub_at": "2027-01-02T17:40:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "영종도",
+   "prev_rank": 1,
+   "rank_change": "▼2",
+   "traffic": "500+",
+   "heat_score": 69,
    "news_count": 15,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -131,16 +306,16 @@
    "pub_at": "2027-01-02T17:30:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 4,
    "keyword": "ces",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "▼2",
    "traffic": "1000+",
-   "heat_score": 87,
+   "heat_score": 81,
    "news_count": 96,
-   "news_new_1h": 1,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"[분석] 중국은 로봇, 미국은 로보택시, 독일은 전기차…CES 2027로 본…\" — 더페어 등 96건이 함께 보도됐어요.",
+   "summary": "\"[CES 2027] 클레로보틱스, 3D 비전 기반 피지컬AI 기술 공개…북미…\" — 녹색경제신문 등 96건이 함께 보도됐어요.",
    "related_naver": [
     "ces 2027 일정",
     "ces 2027",
@@ -187,6 +362,13 @@
    ],
    "articles": [
     {
+     "title": "[CES 2027] 클레로보틱스, 3D 비전 기반 피지컬AI 기술 공개…북미 시장 공략",
+     "source": "녹색경제신문",
+     "published_at": "2027-01-02T18:42:40+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zbmxyTkNXZUJ2Yzg5ZU5aN2owWEJRc2R4QzRYaWZ2emhaYkNqaVN1ZkxhS2FfR3RZWGY4eW9yZC1DS1plMjlCU2tWd3kwanVBZkEyenNvNHBpczFHQ2NhT2hLdzBnem5V?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "[분석] 중국은 로봇, 미국은 로보택시, 독일은 전기차…CES 2027로 본 세계 기술 지도",
      "source": "더페어",
      "published_at": "2027-01-02T18:15:48+09:00",
@@ -213,24 +395,17 @@
      "published_at": "2027-01-02T14:00:05+09:00",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xTHhlNDBrTzNmY2lsc3ZsQW91ajdobXB1MF9MZjRMbHNReTFxNURxRUhxdm1CYnhtLVdvRUJZbENGT21ObEtZQjVQVVlrLXFZZnfSAVNBVV95cUxQcm03OFFNQ1NNR1Y1QnJXNHMxVG5CYUxNMXJ2clZNcGwwc3lZSU9jQVNUUWM2c2VKY2dsazlHOTl4ZTVvRUJLSzNEQk1RQXA3WEFHbw?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "[CES 2027] 삼성전자·SK하이닉스·LG전자, AI 메모리·AI홈·로봇 총력전 By FinancialPost",
-     "source": "Investing.com 한국어",
-     "published_at": "2027-01-02T13:38:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hT2hhQ1QzM3VNd0phSmRtbGxwUElFVE5PQ0VhZ1VLcG51bWhZV01WSmhVZU5Gb2VaNGlWMkhoQ1lwTHlEa2NJS0RCR05zc25qV25lOTlaN2djOEVzUEllS3JGcnFmeFB2S01KOEV6Y3Y?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T16:50:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 5,
    "keyword": "10월 1일",
-   "prev_rank": 2,
-   "rank_change": "▼1",
+   "prev_rank": 3,
+   "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 68,
+   "heat_score": 62,
    "news_count": 25,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -319,16 +494,16 @@
    "pub_at": "2027-01-02T16:20:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 6,
    "keyword": "주식",
-   "prev_rank": 3,
-   "rank_change": "▼1",
+   "prev_rank": 4,
+   "rank_change": "▼2",
    "traffic": "10000+",
-   "heat_score": 91,
+   "heat_score": 85,
    "news_count": 96,
-   "news_new_1h": 2,
+   "news_new_1h": 3,
    "news_provider": "Google News",
-   "summary": "\"“버핏이 살아있다면, 지금 AI 주식에 ‘신중하라’ 했을 것”\" — 조선일보 등 96건이 함께 보도됐어요.",
+   "summary": "\"\"코스피 아직 바닥 아냐…가을 무렵 주식 비중 50% 이상으로\"\" — 뉴시스 등 96건이 함께 보도됐어요.",
    "related_naver": [
     "주식시세",
     "주식사는법",
@@ -343,11 +518,11 @@
      "from": "news"
     },
     {
-     "label": "51배",
+     "label": "채권",
      "from": "news"
     },
     {
-     "label": "펀드",
+     "label": "51배",
      "from": "news"
     },
     {
@@ -373,17 +548,24 @@
    ],
    "articles": [
     {
-     "title": "“버핏이 살아있다면, 지금 AI 주식에 ‘신중하라’ 했을 것”",
-     "source": "조선일보",
-     "published_at": "2027-01-02T17:56:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2tDdFhIRUVMNDYtdlFVWTdsV1BPUVgwRE9BbHFSTTBDNUdheHFZa053SG14OTdYbVZVQUxFTGdKMWo4azRscmNKSG5ZMVJpTHcxTE51dThodHI0TkVHWlJaem9NMTBFUmZlWms2ZE9KbFU0cUE2SWxOTURYVnhqRzhnMlg5NVJxOEFZ?oc=5",
+     "title": "\"코스피 아직 바닥 아냐…가을 무렵 주식 비중 50% 이상으로\"",
+     "source": "뉴시스",
+     "published_at": "2027-01-02T18:37:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9EM0hTcXROVGMzSExKYXhSaTNCbEI1VWVFWlJGQjVRNktqTURseFpSNXZGTllRYXFVdUxlSEo2TDJ5d1pYNEVqNTFfOUhZRl9vVFcwUElpRXZESVgzMWt2Z9IBeEFVX3lxTE94cnhsWHdEa3JXYXlCQWJXU1ItV0w1UU9vSGVsT3drVElDZWdjOXQteHlfRVBYQ01lLURHOU1LT2pEOTR2Vk5IZXhIM1BpR1JhOEUzUjZfRFM5NDdyUDlYdDlrbWdiSnhCeWtrT1FTLXk3Q2dld3AxNQ?oc=5",
      "provider": "google_news"
     },
     {
      "title": "“버핏이 살아있다면, 지금 AI 주식에 ‘신중하라’ 했을 것”",
      "source": "Chosunbiz",
-     "published_at": "2027-01-02T17:56:00+09:00",
+     "published_at": "2027-01-02T18:18:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTWo3MHN1cGlZSXlBWldhVTh6a2NyVTQwb3kySERTRWRiYWpKS3o1bmxQTWhuMVRpdGFKbDFuWWR6RlY4ekd6YW9CeVBwd2RGeHBXb3VyOE03VnFEaW85M0ZmbUVLNGgzcmw2Q3BRcWVBZGgzRVR6eGZUNTNHak9CejY1bU01WEVE0gGcAUFVX3lxTFBVcGc2Qk1OYnM3SUI0d1l2c1VUNXRHa3BraDl2MGc4ajVsUWRBVGo3MV92V0dKWkg0UG5hMm1sYjVFYUk2TmpYUkwxQVBYcWpabDh5TnU3dmdSRURiWWZyZnUxdkhBZ2lTeHlYQmxhQ2V6WWlkN0dQWENZRXdVbkNrSWEwT1NfLW5TUDctNWlLRXIwQlZLd0ZXanlpVg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "“버핏이 살아있다면, 지금 AI 주식에 ‘신중하라’ 했을 것”",
+     "source": "조선일보",
+     "published_at": "2027-01-02T18:00:06+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2tDdFhIRUVMNDYtdlFVWTdsV1BPUVgwRE9BbHFSTTBDNUdheHFZa053SG14OTdYbVZVQUxFTGdKMWo4azRscmNKSG5ZMVJpTHcxTE51dThodHI0TkVHWlJaem9NMTBFUmZlWms2ZE9KbFU0cUE2SWxOTURYVnhqRzhnMlg5NVJxOEFZ?oc=5",
      "provider": "google_news"
     },
     {
@@ -399,24 +581,17 @@
      "published_at": "2027-01-02T16:04:09+09:00",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9waERKamlSSWwwX2JEYlo0VnlQaVZsOEM2X2t4MU9FUXpYb2RCcTZHWXhNVHNJaVliejdZQ09lc0hQVkM5M2NscWpqVGZVVy04bVlhSWF3NFpzT1FEUFc5cTl3NnJzbGM?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "\"이란발 고유가 장기화하면 기업 이익까지 훼손\" - 하나증권",
-     "source": "뉴스핌",
-     "published_at": "2027-01-02T13:49:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tV0V1Zk1XOVZ2WUVGRk5LTUtiTk9VTmxoMmZwdFJWemJFRmtWQ3ZwQmZPTndseDlCczNfQ0ttSWNLU0s5aWFzQk1xZFdqWFVwd2lpTUVTMERDOTNk?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T16:00:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 7,
    "keyword": "대구신문",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "prev_rank": 5,
+   "rank_change": "▼2",
    "traffic": "2000+",
-   "heat_score": 81,
+   "heat_score": 75,
    "news_count": 100,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -505,12 +680,12 @@
    "pub_at": "2027-01-02T16:00:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 8,
    "keyword": "구미경찰서",
-   "prev_rank": 5,
-   "rank_change": "▼1",
+   "prev_rank": 6,
+   "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 56,
+   "heat_score": 50,
    "news_count": 16,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -599,12 +774,12 @@
    "pub_at": "2027-01-02T15:50:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 9,
    "keyword": "포항시",
-   "prev_rank": 6,
-   "rank_change": "▼1",
+   "prev_rank": 7,
+   "rank_change": "▼2",
    "traffic": "1000+",
-   "heat_score": 72,
+   "heat_score": 66,
    "news_count": 100,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -625,15 +800,15 @@
      "from": "news"
     },
     {
-     "label": "마무리",
-     "from": "news"
-    },
-    {
      "label": "2027년",
      "from": "news"
     },
     {
-     "label": "해맞이",
+     "label": "마무리",
+     "from": "news"
+    },
+    {
+     "label": "민생경제",
      "from": "news"
     },
     {
@@ -693,16 +868,16 @@
    "pub_at": "2027-01-02T15:10:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 10,
    "keyword": "천마산",
    "prev_rank": 8,
-   "rank_change": "-",
+   "rank_change": "▼2",
    "traffic": "200+",
-   "heat_score": 56,
-   "news_count": 36,
+   "heat_score": 49,
+   "news_count": 34,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"남양주 천마산서 고등학생 50m 추락해 숨져…해맞이 산행 하산 중 사고\" — www.gukjenews.com 등 36건이 함께 보도됐어요.",
+   "summary": "\"남양주 천마산서 고등학생 50m 추락해 숨져…해맞이 산행 하산 중 사고\" — 국제뉴스 등 34건이 함께 보도됐어요.",
    "related_naver": [
     "천마산 전망대",
     "천마산 등산코스",
@@ -750,7 +925,7 @@
    "articles": [
     {
      "title": "남양주 천마산서 고등학생 50m 추락해 숨져…해맞이 산행 하산 중 사고",
-     "source": "www.gukjenews.com",
+     "source": "국제뉴스",
      "published_at": "2027-01-02T18:36:17+09:00",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RUmd3SUJQZE5TNFFEWTVWYnBhUnJlMGdqSkdsbDA3MWVYSU9xVXZsYVpDcEw5bzA1bElrTlRlaVNoNEVoMnAxS3ZUdzJFNnRaaEgteXVCOXRTOWpPc3R2OXp3WWxlODVNSlE4NXJR?oc=5",
      "provider": "google_news"
@@ -785,194 +960,6 @@
     }
    ],
    "pub_at": "2027-01-02T14:20:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "충남 아산 fc",
-   "prev_rank": 7,
-   "rank_change": "▼2",
-   "traffic": "200+",
-   "heat_score": 51,
-   "news_count": 27,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"[오피셜] 충남아산에 ‘천군만마가 돌아왔다...이은범 군 전역-김정현 임대 복귀\" — 인터풋볼 등 27건이 함께 보도됐어요.",
-   "related_naver": [
-    "충남아산fc",
-    "충남아산fc 감독",
-    "충남아산fc 나무위키",
-    "충남아산fc 유니폼",
-    "충남아산fc u18",
-    "충남아산fc u15",
-    "충남아산fc 이적",
-    "충남아산fc 대표"
-   ],
-   "related_topics": [
-    {
-     "label": "충남아산",
-     "from": "news"
-    },
-    {
-     "label": "충남아산FC",
-     "from": "news"
-    },
-    {
-     "label": "구성",
-     "from": "news"
-    },
-    {
-     "label": "완료",
-     "from": "news"
-    },
-    {
-     "label": "충남 아산 fc 순위",
-     "from": "suggest"
-    },
-    {
-     "label": "충남 아산 fc 경기",
-     "from": "suggest"
-    },
-    {
-     "label": "충남 아산 fc 대 부산 아이파크 순위",
-     "from": "suggest"
-    },
-    {
-     "label": "충남 아산 fc 대 김포 fc",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "[오피셜] 충남아산에 ‘천군만마가 돌아왔다...이은범 군 전역-김정현 임대 복귀",
-     "source": "인터풋볼",
-     "published_at": "2027-01-02T15:38:03+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NcU9fc2hieTBJaFFfN3cyVm9DeHk1dTFScWItQW9TMmFyclEyZVRZRjNubE1FNGZ6cGZsVFdYMXl0bTBYazNZY0JKcDhHZVlYSkxtOGo1SVl1VndqZy1QMDNiTGNYSXRhMm54QTUwNkgwNEsy?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[단독] 변성환 감독과 다시 함께...김지호, 수원 떠나 충남아산 이적! 안양 박정훈도 합류",
-     "source": "인터풋볼",
-     "published_at": "2027-01-02T15:34:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMSklrOE9NUnJzRjRucGQxNTV2SDJ0R0lyLUVSSm44Zm03WnFyLWlNT0lUcW1wSnpFUllmRVVPaU05R21teDlQSVUzOXdFQU95S2ZqOGVQaUo2SEI4RTY4d2VUUE04bGd3a0JzZ0o3Szdzb25m?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“아산 시민들이 자부심 느낄 만한 팀 만들 것” 변성환 신임 감독 비롯한 충남아산 구성원, 시민과 함께 2027년 희망찬 새해맞이",
-     "source": "베스트일레븐",
-     "published_at": "2027-01-02T10:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hcjBtUGtNZTZFNndRampQNlFPcHF0X3dnaThmbjdDTElmM1hPc3FxazZsd29NOWRYczlMbkNyd0Y4NGxPd01aV2M4b0E5QnF1Ynp5TllTbm9xS0dVVTktU25zTzhhY0hLbUNwcTJn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[오피셜] 변성환 감독 체제 출범 준비 마쳤다… 충남아산 FC, 2027시즌 코칭·지원 스태프 구성 완료",
-     "source": "베스트일레븐",
-     "published_at": "2027-01-02T09:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GRlRWN1RobVVfMm5aWm1RUnRZVVUxY1BHM1FsbzlPSm41YW5kblJxeE9uYnNSUktlRzZ3cGlVWjBkOEhxbkhoTTM3R0paM1V6QndVd1RKeFBnaVFCRkZFLUZCbGFGMi1MckpvZFdn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "프로축구 충남아산, 스포츠 전문 브랜드 험멜코리아와 공식 후원 협약 체결",
-     "source": "Goal.com",
-     "published_at": "2027-01-01T23:10:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAhBVV95cUxNWHR5bDY1ZXZoaEdicmQxR0hZeERZZG1TRDB4UzRHYVlzVU9NMTZZTHVXaDQwd0R0TVR4djdrV2FTV3dIV2dwaTBPUmpXSkw3VEVZLXhBSlpqZE1UWEZvX1VnajYyV3FYZ1JEMGlrVHc5cVBOVG54ZUFFUlhSbHd3XzlrVTJVZWZrR3hnNTdoc3luMldLZlhqR09kdUFEZkI5RklXMlVRZXhXR2ZvU0xSV2E1U0xQMl9oRUNUbTZoeWVtaFo0WDk2cTdsUzhsR3FZTnlRdGJYSldDaVhOWFV1MHlTSnppLXZrN3E1bHNxMU9aeGZOWWRncEp2SGEweHl5eDZXZTZkUi1fb2Y3aExPN052aWpONmJ5Skt0TFJSSnR1MFlVbUdXVDZicjJrVU9IZm9OM3ZOZVNTUXN1RlVORngzYmZIakZfV1Jsd2c4VEFQUHZNVWVtVEhMTzVvRjBCbEtfUUlSMy1oQ055dTRKYkhNa1J3cURUNU9UaTRkMVlsMGtpekl1T2QwYUh2ZnNyem00NEdHRXNkX29LVjBCa0NNcnZ0aFhDX3Zhb3FqWWlZMFRIZnBhMXhybWpnU0ZPbGx2bXViTU9FWXJSVi1jX2t1VVV6cnZRSnlMeDBwOTN0RlNib2RfYmo1dlhvZWRnMV8tbmsxSGNPSmVuTWtBR2ZlRE92V3Z4UV8td3RoRmVKR2NWY3RENksxZGVWMHEya3hpODZZRXJNOHJTRnRYeHpnOGxKQ1VSWi1ZUFMxSXBBMHNISGU4ZDc0dXpEWlZNTE5oYW02UTBNbDVpaFkyWVY1ZnRyOHNBbk5iY3pld0FkYmJpeklOWXNRcVdDc3dhS2MzejRKV2dmZ2pIX1VGLUxrRXNlNWFjSzYtM25zR3dWakVrRkl2am93OXVnd0tLUy1Jc29NZFdnZWloaElLcGZRT3ptb2ZjWDI5ZnZySXlZRzRBMXgzT19fUng3ZFhqMldvVElXNGpkZ2JtNTRfMmgwXzEyaHlXZW94Vml1UDR0N0pNRGlaTkE5SktBTjBfRFVma2Q0XzEwZnR4dDBkNXRjMlNoTlRuTktIS1hwMHRKaUt1d1BXZ0tPRnZ6UGhOdnFpU1pUelNlMzZzaUVOUnBPU3Q5MlVmYUZGLWxlTDZxY1U0bFcyTmN6UlBPbUF3My1FYzBSRG1kTnJ6aUltTk5JQkFiWEJ4ZmxUNWxaUGxKOWthVHF3SmF2VUEzeUpPU2dEcTc2LXU4MHUyaUVBTy1lSlZfdkpzSkVQa00yWmNYUTJud2J6Tk5qcngwVlkyQ3BjUmJWU2FhTjlMNFAwTDcyWE1tM19wbFZlbUZJNGZpYVlndUk1NlVEV29kSTc1?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-02T14:20:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "입양",
-   "prev_rank": 9,
-   "rank_change": "▼1",
-   "traffic": "200+",
-   "heat_score": 52,
-   "news_count": 53,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"보호소 입양견 만남 공간은 통행 많은 곳 피해야\" — 비건뉴스 등 53건이 함께 보도됐어요.",
-   "related_naver": [
-    "입양 가치 계산기",
-    "입양조건",
-    "강아지입양",
-    "입양 뜻",
-    "입양하세요",
-    "고양이 입양",
-    "유기견 입양",
-    "다온입양센터"
-   ],
-   "related_topics": [
-    {
-     "label": "유기견",
-     "from": "news"
-    },
-    {
-     "label": "키녹",
-     "from": "news"
-    },
-    {
-     "label": "한국",
-     "from": "news"
-    },
-    {
-     "label": "70년",
-     "from": "news"
-    },
-    {
-     "label": "입양하세요",
-     "from": "suggest"
-    },
-    {
-     "label": "입양 가치표",
-     "from": "suggest"
-    },
-    {
-     "label": "입양하세요 가치표",
-     "from": "suggest"
-    },
-    {
-     "label": "입양하세요 펫 거래 사이트",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "보호소 입양견 만남 공간은 통행 많은 곳 피해야",
-     "source": "비건뉴스",
-     "published_at": "2027-01-02T15:50:45+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93YWI2NllrRERDY2VHV0l2RHc1TFR4TGhKZ0VQSFI4ZVBTUC1nNk1kSC1Da2tJc0h4dXQ3amlBTjVRc0JVSGN6NTZya3dlaXhjSmVNN3dMaW00b0JfTVJvZVdBc3c4QQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "도경완♥장윤정, 입양한 새가족 근황 공개 \"생후 6개월..책임감 갖고 키워야\"",
-     "source": "Chosunbiz",
-     "published_at": "2027-01-02T14:49:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaWo1T0VzTEEycWtNVjZON0EwLXhDLXBDckg3RElwZXZjNTZuVXdINWN3cEdLUXZmMldnbS13c1hOM09LZWlsYTlXQzk0d0ZocmpYVzhJaW1Cc1hWVEpHU1liODduSHBWbDRDX3NJN0hSZDIzLXdpM3Ztc2hhWmdCZjQyRXNrWHlsVXpib0J2eHhvbUHSAacBQVVfeXFMTS1tbjZ3NXN2Um90bzVzcnlEUzI0VWZaU0U5UTN1aVhrRTZYSEc5eE45d1F1a3d2RDJYWXUxUmVHVWVqWTVhdEVaeEJzcE5nNFZaWWRNSS1pdVJwVGdVZXY5MHNPd194Q1YwU0lPM3cwamtoNlMtMGlOdkJFOWtfUG12a1BsYUVORzVoaDJwaG9WYlQ2RDFtM2ZjdUIxUlY1elMwQllTZ0k?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[미래 직업 칼럼] 동물국제입양설계사",
-     "source": "강건문화뉴스",
-     "published_at": "2027-01-02T12:17:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5KZUMwSFo1RVJFVXlHdlhvb3BOck9XX2V3ei1udWkxbFprbkxob21rRWV2eXJSTGJwLUJrM1Zn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "일리노이, 동거인 반려동물 분쟁에 돌봄 이력 본다",
-     "source": "팸타임스 FAM Times",
-     "published_at": "2027-01-02T12:16:54+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FZ0VHVlhLV0tpTWk3b2JydUdReEgyUmZKVHlOM3JORjdMSVRGZi1iVmhsd25YblVEc3IwbWdvWkw0RWR1S2N5ZUptT2J0OVozRDh6MEtlMFRRRTllbG45a3lQNm5JQjd6T1A4amtn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "국내 입양 신청 방법과 자격, 법원 허가 절차",
-     "source": "로톡",
-     "published_at": "2027-01-02T07:57:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Xb0J6M3ZaMjBXbUlzOGh6dzVoNDIwRmxodVhGQmtSRVcybDg1Rk12NHQ3eHl0azV5MFlXX21ZTzRrNmJqeVFfU2pyMUk0TE0?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-02T14:20:00+09:00"
   }
  ],
  "daily": [
@@ -986,20 +973,12 @@
    "total_heat": 1049.0,
    "news_count": 53,
    "traffic": "200+",
-   "summary": "\"보호소 입양견 만남 공간은 통행 많은 곳 피해야\" — 비건뉴스 등 53건이 함께 보도됐어요.",
-   "related_naver": [
-    "입양 가치 계산기",
-    "입양조건",
-    "강아지입양"
-   ],
-   "related_topics": [
-    "유기견",
-    "키녹",
-    "한국"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2027-01-02T15:25:18+09:00",
    "last_seen": "2027-01-02T18:40:42+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
    "rank": 2,
@@ -1037,6 +1016,31 @@
   },
   {
    "rank": 4,
+   "keyword": "천마산",
+   "heat_score": 89,
+   "peak_heat": 74,
+   "appearances": 15,
+   "best_rank": 2,
+   "total_heat": 929.0,
+   "news_count": 34,
+   "traffic": "200+",
+   "summary": "\"남양주 천마산서 고등학생 50m 추락해 숨져…해맞이 산행 하산 중 사고\" — 국제뉴스 등 34건이 함께 보도됐어요.",
+   "related_naver": [
+    "천마산 전망대",
+    "천마산 등산코스",
+    "천마산 날씨"
+   ],
+   "related_topics": [
+    "천마산서",
+    "해맞이",
+    "숨져"
+   ],
+   "first_seen": "2027-01-02T15:40:20+09:00",
+   "last_seen": "2027-01-02T18:55:21+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 5,
    "keyword": "불",
    "heat_score": 88,
    "peak_heat": 90,
@@ -1053,7 +1057,32 @@
    "in_realtime": false
   },
   {
-   "rank": 5,
+   "rank": 6,
+   "keyword": "포항시",
+   "heat_score": 84,
+   "peak_heat": 93,
+   "appearances": 11,
+   "best_rank": 1,
+   "total_heat": 886.0,
+   "news_count": 100,
+   "traffic": "1000+",
+   "summary": "\"[주말 인터뷰]김병오 포항시수영연맹 회장 “아들 키우듯 포항지역 선수 품다”\" — 영남일보 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "포항시청",
+    "포항시설관리공단",
+    "포항시 인구"
+   ],
+   "related_topics": [
+    "호미곶",
+    "2027년",
+    "마무리"
+   ],
+   "first_seen": "2027-01-02T16:25:18+09:00",
+   "last_seen": "2027-01-02T18:55:21+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 7,
    "keyword": "청년",
    "heat_score": 84,
    "peak_heat": 85,
@@ -1070,32 +1099,7 @@
    "in_realtime": false
   },
   {
-   "rank": 6,
-   "keyword": "천마산",
-   "heat_score": 84,
-   "peak_heat": 74,
-   "appearances": 14,
-   "best_rank": 2,
-   "total_heat": 880.0,
-   "news_count": 36,
-   "traffic": "200+",
-   "summary": "\"남양주 천마산서 고등학생 50m 추락해 숨져…해맞이 산행 하산 중 사고\" — www.gukjenews.com 등 36건이 함께 보도됐어요.",
-   "related_naver": [
-    "천마산 전망대",
-    "천마산 등산코스",
-    "천마산 날씨"
-   ],
-   "related_topics": [
-    "천마산서",
-    "해맞이",
-    "숨져"
-   ],
-   "first_seen": "2027-01-02T15:40:20+09:00",
-   "last_seen": "2027-01-02T18:40:42+09:00",
-   "in_realtime": true
-  },
-  {
-   "rank": 7,
+   "rank": 8,
    "keyword": "한화솔루션",
    "heat_score": 83,
    "peak_heat": 77,
@@ -1110,31 +1114,6 @@
    "first_seen": "2027-01-02T13:25:19+09:00",
    "last_seen": "2027-01-02T16:10:19+09:00",
    "in_realtime": false
-  },
-  {
-   "rank": 8,
-   "keyword": "포항시",
-   "heat_score": 78,
-   "peak_heat": 93,
-   "appearances": 10,
-   "best_rank": 1,
-   "total_heat": 820.0,
-   "news_count": 100,
-   "traffic": "1000+",
-   "summary": "\"[주말 인터뷰]김병오 포항시수영연맹 회장 “아들 키우듯 포항지역 선수 품다”\" — 영남일보 등 100건이 함께 보도됐어요.",
-   "related_naver": [
-    "포항시청",
-    "포항시설관리공단",
-    "포항시 인구"
-   ],
-   "related_topics": [
-    "호미곶",
-    "마무리",
-    "2027년"
-   ],
-   "first_seen": "2027-01-02T16:25:18+09:00",
-   "last_seen": "2027-01-02T18:40:42+09:00",
-   "in_realtime": true
   },
   {
    "rank": 9,
