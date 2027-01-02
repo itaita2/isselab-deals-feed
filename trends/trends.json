@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-02",
- "updated_at": "2027-01-02T22:40:18+09:00",
- "updated_at_unix": 1798897218,
+ "updated_at": "2027-01-02T22:55:18+09:00",
+ "updated_at_unix": 1798898118,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -22,31 +22,210 @@
    "total": 10
   },
   "google_news_rss": {
-   "ok": 8,
-   "total": 368,
+   "ok": 10,
+   "total": 370,
    "http": 200
   },
   "bing_news_rss": {
-   "ok": 2,
-   "total": 10,
-   "http": 200
+   "ok": 0,
+   "total": 0,
+   "http": null
   },
   "news_provider_last": "google_news",
-  "news_provider": "Bing News · Google News",
-  "fetched_at": "2027-01-02T22:40:18+09:00"
+  "news_provider": "Google News",
+  "fetched_at": "2027-01-02T22:55:18+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "맨유 브라이튼",
+   "keyword": "rayo vs atlético",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "500+",
+   "traffic": "200+",
+   "heat_score": 77,
+   "news_count": 26,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"전 인데펜디엔테 공격수 부테르, 집 도난 피해 후 도움 호소\" — 懂球帝 등 26건이 함께 보도됐어요.",
+   "related_naver": [],
+   "related_topics": [
+    {
+     "label": "Atl",
+     "from": "news"
+    },
+    {
+     "label": "1월",
+     "from": "news"
+    },
+    {
+     "label": "Madrid",
+     "from": "news"
+    },
+    {
+     "label": "아틀레티코",
+     "from": "news"
+    },
+    {
+     "label": "rayo vs atlético prediction",
+     "from": "suggest"
+    },
+    {
+     "label": "rayo vs atlético madrid",
+     "from": "suggest"
+    },
+    {
+     "label": "rayo vs atlético entradas",
+     "from": "suggest"
+    },
+    {
+     "label": "rayo vs atlético madrid prediksi skor",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "전 인데펜디엔테 공격수 부테르, 집 도난 피해 후 도움 호소",
+     "source": "懂球帝",
+     "published_at": "2027-01-02T20:59:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xYXNCLXpkc1NxSld0a2xDN0xfV1FHNWVVaGR5eWQ0LUdjQjlZUFBuTFdYUWZMQVZtUXEzX1pQOE54U18taG1zTUVzZXM1ZW53Rm56cWtuWQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "브라이튼, 구단 최고 홈 수비력…리그 경기당 실점 0.4골",
+     "source": "懂球帝",
+     "published_at": "2027-01-02T20:42:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TdnVEeFp1NllhZU9BTDVzZnJyejlTRGRMSVRvTmY0bGtCTVJjZC1lc0NRSGg3ZEJFZWhrTWxyNTFhb0d4YTNsMVdHUWpUMldTRjVTNmhSSQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "인도네시아 대표팀 케빈 딕스, 글라드바흐 개인 훈련 복귀",
+     "source": "懂球帝",
+     "published_at": "2027-01-02T20:40:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9tMlJXeDdBQThORDBEc0lfYnJXOE9GQmVZb0FvSzVwOWl2bmhZZVpNbGZOV2ZVVVBQYWNqMFVfQXJCRFE4RlplaWlpejloNFFKNTl0ajhCRQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "브루노 페르난데스, 브라이튼전 16경기 6골 4도움",
+     "source": "懂球帝",
+     "published_at": "2027-01-02T20:38:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5HcHdHaG9YWkZQdjgzd2xlUmMzU0ljY3FhMS1pWXdXMU5GRXYxSHUzc282LVc4SVRMX1FneXdrRGZKQ3IxREpnN1NZVDI1NVRvbFk2aUFsbw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "Lee Kang-in 예상 선발, Atletico Madrid vs Rayo Vallecano 2027년 첫 골 도전",
+     "source": "懂球帝",
+     "published_at": "2027-01-02T20:36:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xLVlUMUV4WVRHQlBWemJOQi1zSHdFZ2ZoRHJqV1ZqNkZnLWcxVi1aUU1RbWtHbGV3ZXBYZFZXc3FEeVE1bmJhVzVWcHBQRms?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-02T21:50:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "lotto",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "100+",
+   "heat_score": 71,
+   "news_count": 27,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"로또1257 1등 10명…자동 9명·수동 1명\" — 재경일보 등 27건이 함께 보도됐어요.",
+   "related_naver": [
+    "lotto 당첨번호",
+    "lotto6/45",
+    "lotto.co.kr",
+    "lotto1256",
+    "로또 lotto",
+    "lot to learn",
+    "lottolyzer",
+    "lotto 신발"
+   ],
+   "related_topics": [
+    {
+     "label": "로또",
+     "from": "news"
+    },
+    {
+     "label": "1등",
+     "from": "news"
+    },
+    {
+     "label": "1257회",
+     "from": "news"
+    },
+    {
+     "label": "당첨번호",
+     "from": "news"
+    },
+    {
+     "label": "lotto 6/45 당첨번호",
+     "from": "suggest"
+    },
+    {
+     "label": "lotto results korea",
+     "from": "suggest"
+    },
+    {
+     "label": "lotto korea",
+     "from": "suggest"
+    },
+    {
+     "label": "lotto 당첨번호",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "로또1257 1등 10명…자동 9명·수동 1명",
+     "source": "재경일보",
+     "published_at": "2027-01-02T22:19:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sNG43MTBZaXZyRkFjRnVIaDJhZ0RPOFg0aGprampUT1dva1BnV0p4eGg1WU5EWmRSMUxobTBtWW9CXzJ4TFlNeXJHaw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "로또번호 1257회 1등 10게임…각 31억7114만원",
+     "source": "재경일보",
+     "published_at": "2027-01-02T21:48:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5QSnFTU0o2VE1xTDA2TUNMenpMbWF1LThUaTFSSS0tNmRCZ0xYMzdyQm92YVQyTml0b0hxQnhSVTBvejZtbG8tYkxBQQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "새해 첫 로또 1257회 ‘31억 잭팟’…1등 10게임, 실수령액 21억5767만원",
+     "source": "OBC 뉴스",
+     "published_at": "2027-01-02T21:28:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QaFM2Q1pPV3NjMXI5b3h5dWY5TmpFT2t4UWcxZVktLXZCT0l6V3VPUkRkSTJpVnpScUJRYW84UjJDQ21PTWlZSF9zeU14M2d2Tnp3RlNxLTZYTU5SQkllczRlX3Y4MkFRV2c?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "1257회 로또 추첨 임박…판매는 오후 8시 마감",
+     "source": "재경일보",
+     "published_at": "2027-01-02T21:19:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wWk02YmN0WGNQRzVMZTh6dTRNempMd2d4NzJOZ2kteFlLRVo1U2pwYVk5SXhMLUlSdUlQZDdQTzR2MmR3ei04b1FGWQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "‘31.7억 대박’ 로또 1등 10명 무더기로 나와…76명 당첨 2등은 6954만원씩",
+     "source": "매일경제",
+     "published_at": "2027-01-02T21:07:45+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4teWZERmJTbFhVengtOHhzbG11YUFyNVYyTzVKVDBUZXJ6NU03cy1hVkt2bzM1YVMyWVAyTVZsejROeHlQcE5UZUhoNmw3Zkx2Y1FRcA?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-02T21:40:00+09:00"
+  },
+  {
+   "rank": 3,
+   "keyword": "맨유 브라이튼",
+   "prev_rank": 1,
+   "rank_change": "▼2",
+   "traffic": "1000+",
    "heat_score": 84,
-   "news_count": 61,
+   "news_count": 62,
    "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"브라이튼 vs 맨유 경기 생중계 1-0 (전반전): 골!!! 맨유가 실점했습니다\" — Vietnam.vn 등 61건이 함께 보도됐어요.",
+   "summary": "\"더 카위퍼, 브라이튼서 13번째 공격 포인트… 그로스에 이어 팀 내 2위\" — 懂球帝 등 62건이 함께 보도됐어요.",
    "related_naver": [
     "맨유 브라이튼 상대전적",
     "맨유 브라이튼 경기",
@@ -88,10 +267,17 @@
    ],
    "articles": [
     {
-     "title": "브라이튼 vs 맨유 경기 생중계 1-0 (전반전): 골!!! 맨유가 실점했습니다",
+     "title": "더 카위퍼, 브라이튼서 13번째 공격 포인트… 그로스에 이어 팀 내 2위",
+     "source": "懂球帝",
+     "published_at": "2027-01-02T22:31:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9CU2EyclQ0X1pjR3d4Tnl4SkdwdlBZS1d3SWVUZ3lKS3FXMDIxc3pnaEREYVNRQV9pMUM3STV6NkJ5a0txZkN4OEhNSHduTTZFWHR0TWMxZw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "브라이튼 vs 맨유 경기 생중계 1-0 (전반전): 맨유 고전",
      "source": "Vietnam.vn",
-     "published_at": "2027-01-02T22:08:56+09:00",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQS0wWGs2aDVJMEFqdjBiemZRNHNnT2NvaTdxVTljR0dtWlMzRUREai0zemJVeWh0SGVIRWFQZnVsSkdBenV1eTZNVUpsOWdBOExadm5SSmJrcEFqTDJfZm1SLWFUeEg0cjBfZXNmT0FoZjJUMVI0S1Y2bjZ5NXZZMw?oc=5",
+     "published_at": "2027-01-02T22:09:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JTlhzRmNSdWNiY2N1UG43TlFJUzJfZ0c3UUwwamxZWk9XR0RQRkZ1c2tVeENOT2ZaSXJUcTYzc0prNFIxOTZwWEVPY2Z2OGpFcEV4bkFRYWtMS3pkNGxQS3Rrc2RRM1llLU5fQUl4bWlQcEtYY3c?oc=5",
      "provider": "google_news"
     },
     {
@@ -114,24 +300,17 @@
      "published_at": "2027-01-02T21:05:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05b19hdXdtdVN4dGR0aHJUSER4ckhXOHNhZFhJMF9UTGdaeG1aTXFwZkw4bENqaU1yMjFhWnYxS0syR0FnWC1oY1B6TmZPdWlkZkIxMlE1UQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "축구 경기 생중계: 브라이튼 vs 맨체스터 유나이티드: 프리미어 리그 19라운드",
-     "source": "Vietnam.vn",
-     "published_at": "2027-01-02T21:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSDRRcVYyUlVQM0E2eXRQMnc3N3BUVUQwWVNvNnFlX2RMcnBhYnFUWFNEX2FlSlpSNWJqNWlqNTlMQXJFcTBSMWdXcnlhUXF2b2Zxc1JkdlNKaV9rZklpVlRFa0daUnJ2XzZDY09Ta19ZNF9UVTFTSTY0Sm5CYTN0cWEyMWVmN1hR?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T21:30:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 4,
    "keyword": "박하선",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "100+",
-   "heat_score": 66,
+   "prev_rank": 2,
+   "rank_change": "▼2",
+   "traffic": "200+",
+   "heat_score": 65,
    "news_count": 18,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -168,11 +347,11 @@
      "from": "suggest"
     },
     {
-     "label": "박하선 전남편",
+     "label": "박하선 류수영",
      "from": "suggest"
     },
     {
-     "label": "박하선 류수영",
+     "label": "박하선 전남편",
      "from": "suggest"
     },
     {
@@ -220,14 +399,14 @@
    "pub_at": "2027-01-02T21:30:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 5,
    "keyword": "이낙연",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "▼2",
    "traffic": "100+",
-   "heat_score": 59,
+   "heat_score": 55,
    "news_count": 9,
-   "news_new_1h": 2,
+   "news_new_1h": 1,
    "news_provider": "Google News",
    "summary": "\"이낙연 전 국무총리, 4일 ‘다시 묻습니다’ 첫 방송\" — 재경일보 등 9건이 함께 보도됐어요.",
    "related_naver": [
@@ -263,7 +442,7 @@
      "from": "suggest"
     },
     {
-     "label": "이낙연의 사유",
+     "label": "이낙연 김문수",
      "from": "suggest"
     }
    ],
@@ -307,16 +486,16 @@
    "pub_at": "2027-01-02T21:30:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 6,
    "keyword": "쿠팡 플레이",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 4,
+   "rank_change": "▼2",
    "traffic": "100+",
-   "heat_score": 68,
-   "news_count": 62,
-   "news_new_1h": 0,
+   "heat_score": 65,
+   "news_count": 63,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"스트레이 키즈, 오늘(2일) 오후 5시 고척돔 2회차…쿠팡플레이 독점 생중계\" — 이뉴스코리아 등 62건이 함께 보도됐어요.",
+   "summary": "\"쿠팡플레이 가족계획2 배두나…5화 스틸 공개\" — 재경일보 등 63건이 함께 보도됐어요.",
    "related_naver": [
     "쿠팡 플레이어",
     "쿠팡 플레이 중복접속",
@@ -341,27 +520,34 @@
      "from": "news"
     },
     {
-     "label": "사용료",
+     "label": "5화",
      "from": "news"
     },
     {
-     "label": "쿠팡 플레이 pc",
+     "label": "쿠팡 플레이 스포츠 패스",
      "from": "suggest"
     },
     {
-     "label": "쿠팡 플레이 영화 추천",
+     "label": "쿠팡 플레이 스토어",
      "from": "suggest"
     },
     {
-     "label": "쿠팡 플레이 폭설",
+     "label": "쿠팡 플레이 가격",
      "from": "suggest"
     },
     {
-     "label": "쿠팡 플레이 듄 2",
+     "label": "쿠팡 플레이 무료",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "쿠팡플레이 가족계획2 배두나…5화 스틸 공개",
+     "source": "재경일보",
+     "published_at": "2027-01-02T22:50:29+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91NTV4REQzWVAyLXdiRm9GUVhSN0dDdkZkMHRlbVktOGJiUGp2T1lpVEVYMjBfMUJqSjNLNlN4cUQ3LW1Wai1CQUtfbw?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "스트레이 키즈, 오늘(2일) 오후 5시 고척돔 2회차…쿠팡플레이 독점 생중계",
      "source": "이뉴스코리아",
@@ -389,44 +575,37 @@
      "published_at": "2027-01-02T15:20:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13a1JnTDQtZEV2NG02Y0VoRDJuZ0J3UHdrU0tzeVlSU1E1cHh5dlpXb2xPdk1EX1BqeTV5OGlKMlNnaEZ3ZEFTT0UyS1gwUVhxWEhyWlp3?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "‘가족계획’ 시즌2 5화 리뷰스틸 공개…배두나 압도적 존재감",
-     "source": "한스경제",
-     "published_at": "2027-01-02T13:20:06+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pZ0NDR0x2Sl9oNDBVOXRUYkNkZkhvMXBxaTFNWEs3aW1kTzNTOEV4MWpkdUZkS1JhTWhMUkp2WTh2YW1saS1YbElHZG9XUkJSeUJXME1BVXFyc2M1ODJHTzlvc2xGODZEX19j0gFvQVVfeXFMTjcxcVFRLWYyendVMUQzR3RYS3R0SkUweXpLcGpHa0VaZ3Y0dmlmZlV3WmJzU3VvUEQ0VUJHRThncWJid3ZOZ0N6UjV4TGtKZmxCeFo4SU53YUlpdURKLTlVSnhTZkVsWHpaQm5kdzdB?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T21:30:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 7,
    "keyword": "라요 대 아틀레티코",
-   "prev_rank": 2,
-   "rank_change": "▼3",
+   "prev_rank": 5,
+   "rank_change": "▼2",
    "traffic": "10000+",
-   "heat_score": 73,
-   "news_count": 9,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"스페인 언론도 속았다! 선발 점쳤던 이강인, 올해 첫 경기 '벤치 대기'...…\" — 머니투데이 등 9건이 함께 보도됐어요.",
+   "heat_score": 81,
+   "news_count": 51,
+   "news_new_1h": 3,
+   "news_provider": "Google News",
+   "summary": "\"시메오네, 라요전 이강인 선발 제외…교체 명단 포함\" — 재경일보 등 51건이 함께 보도됐어요.",
    "related_naver": [],
    "related_topics": [
     {
-     "label": "이강인",
+     "label": "Football",
      "from": "news"
     },
     {
-     "label": "바에나",
+     "label": "All",
      "from": "news"
     },
     {
-     "label": "새해",
+     "label": "선발",
      "from": "news"
     },
     {
-     "label": "공식발표",
+     "label": "중계",
      "from": "news"
     },
     {
@@ -448,54 +627,54 @@
    ],
    "articles": [
     {
+     "title": "시메오네, 라요전 이강인 선발 제외…교체 명단 포함",
+     "source": "재경일보",
+     "published_at": "2027-01-02T22:03:39+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5CSGdFc1JtdEh2QkVYSFptT2FKdmZYeGh6LVlVTG9QX3NLS2ZmdXE0VFFFYURCQ2pYd3VfbmtOaWcxZ01JczlsWUZ4VQ?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "Espérance de Tunis 대 Bizertin 중계 – Tunisian Ligue Professionnelle 1 실시간 무료 생중계 | All Football",
+     "source": "懂球帝",
+     "published_at": "2027-01-02T22:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qT0lSdFFtTUdGWExmQkZiejJxcGZNXzQ2Qldxdzdwa3NLdUZ1RUEweTZYSUkwSzlPdHMtMFJ1c3gxNW44Q1VUQjdQWDNrRVpI?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "알다프라 대 아지만 클럽 중계 – UAE 프로리그 실시간 무료 생중계 | All Football",
+     "source": "懂球帝",
+     "published_at": "2027-01-02T21:59:25+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wOFpBcmh0SnlwT2poUkxDLTE1SHJvV0ZCQTZ3STFVQXBRQUJuV2JiWWtKdDUtTzJhZjBtUHJsbllnT0hJTUhuckZEWGFLLW9x?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "스페인 언론도 속았다! 선발 점쳤던 이강인, 올해 첫 경기 '벤치 대기'…\"후반 출격 노린다\"",
+     "source": "네이트",
+     "published_at": "2027-01-02T21:10:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSc2hocG1mSEVIMUxxMHAyOWw3bmhwZXhJb1V2dGhUYmd3Ty1fWlVVZjU4dXI3V2FTMWRrN2VXaUNwaUk4RTlfVmctWlZsRmY2REpDNTFB?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "스페인 언론도 속았다! 선발 점쳤던 이강인, 올해 첫 경기 '벤치 대기'... \"후반 출격 노린다\"",
      "source": "머니투데이",
-     "published_at": "2027-01-02T08:10:00+09:00",
-     "url": "https://www.mt.co.kr/sports/2027/01/02/2027010219380547711",
-     "provider": "bing_news"
-    },
-    {
-     "title": "‘2027년엔 더 많은 골과 도움을!’ 이강인, 새해에는 우선 교체로, 아틀레티코vs라요 선발 명단 공개",
-     "source": "풋볼리스트",
-     "published_at": "2027-01-02T07:50:00+09:00",
-     "url": "http://www.footballist.co.kr/news/articleView.html?idxno=218416",
-     "provider": "bing_news"
-    },
-    {
-     "title": "이강인부터 손흥민까지…정미년 주목할 스타는[2027 한국축구②]",
-     "source": "뉴시스",
-     "published_at": "2027-01-02T07:00:00+09:00",
-     "url": "https://www.newsis.com/view/NISX20261231_0003931221",
-     "provider": "bing_news"
-    },
-    {
-     "title": "[오피셜]아틀레티코 마드리드 '공식발표', 이강인 새해 첫 경기부터 날벼락...라요전도 '독박축구'인가, 바에나 소집 명단 제외→ ...",
-     "source": "스포츠조선",
-     "published_at": "2027-01-02T04:45:00+09:00",
-     "url": "https://www.sportschosun.com/football/2027-01-02/202701020100007010000382",
-     "provider": "bing_news"
-    },
-    {
-     "title": "'韓 최고 재능' 이강인 새해 주전 박탈 대위기! \"알바레스와 데이비드 호흡\"…시메오네, 이번에도 경기 당일 뒤집을까",
-     "source": "스포츠조선",
-     "published_at": "2027-01-01T01:00:00+09:00",
-     "url": "https://www.sportschosun.com/football/2027-01-01/202701010100003420000103",
-     "provider": "bing_news"
+     "published_at": "2027-01-02T21:09:56+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Ud3pWdThydk5JZ3VIcThCRXJCM21KMGVBS1NZcjNXVXdVMFBSeWlJU1B5bEFBaEU3cFhsOUtPSEp3dUpUNFVhSHc1T0hjQk42SHFvWXNuMXRNa19zdEs5UThzbGZYXzJ3cHfSAW9BVV95cUxPcFQwTDB1T1oxQXMza1pZUnZoYms0QmpTQm1YS0xWbmsyZVoyd2RQRUxSSzRuX2VUZVBwcWMtSTgyZG9tMk81TzV2bzBtMkJoMEFsSlgwM0NrelFIaHBpWkdUaEhuajBfX0UtUjF2Vjg?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T21:10:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 8,
    "keyword": "로또1257",
-   "prev_rank": 3,
-   "rank_change": "▼3",
+   "prev_rank": 6,
+   "rank_change": "▼2",
    "traffic": "1000+",
-   "heat_score": 72,
-   "news_count": 60,
-   "news_new_1h": 9,
+   "heat_score": 68,
+   "news_count": 52,
+   "news_new_1h": 7,
    "news_provider": "Google News",
-   "summary": "\"로또1257 1등 10명…자동 9명·수동 1명\" — 재경일보 등 60건이 함께 보도됐어요.",
+   "summary": "\"로또1257 1등 10명…자동 9명·수동 1명\" — 재경일보 등 52건이 함께 보도됐어요.",
    "related_naver": [
     "로또1257회예상번호",
     "로또1257회",
@@ -568,12 +747,12 @@
    "pub_at": "2027-01-02T21:10:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 9,
    "keyword": "brighton đấu với man utd",
-   "prev_rank": 4,
-   "rank_change": "▼3",
+   "prev_rank": 7,
+   "rank_change": "▼2",
    "traffic": "500+",
-   "heat_score": 48,
+   "heat_score": 43,
    "news_count": 3,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -639,12 +818,12 @@
    "pub_at": "2027-01-02T20:50:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 10,
    "keyword": "brighton vs man utd",
-   "prev_rank": 5,
-   "rank_change": "▼3",
+   "prev_rank": 8,
+   "rank_change": "▼2",
    "traffic": "2000+",
-   "heat_score": 69,
+   "heat_score": 66,
    "news_count": 59,
    "news_new_1h": 1,
    "news_provider": "Google News",
@@ -664,7 +843,7 @@
      "from": "news"
     },
     {
-     "label": "맨체스터",
+     "label": "Pochettino",
      "from": "news"
     },
     {
@@ -722,137 +901,6 @@
     }
    ],
    "pub_at": "2027-01-02T20:40:00+09:00"
-  },
-  {
-   "rank": 9,
-   "keyword": "ไบรตัน พบ แมนยู",
-   "prev_rank": 6,
-   "rank_change": "▼3",
-   "traffic": "1000+",
-   "heat_score": 41,
-   "news_count": 1,
-   "news_new_1h": 0,
-   "news_provider": "Bing News",
-   "summary": "\"\"ดูบอลสด\" ไบรท์ตัน vs แมนยู ไบรท์ตัน vs แมน…\" — ทีนิวส์ 보도로 순위에 올랐어요.",
-   "related_naver": [],
-   "related_topics": [
-    {
-     "label": "ไบรท์ ตัน พบ แมนยู",
-     "from": "suggest"
-    },
-    {
-     "label": "ไบรตัน พบ แมนยู รายชื่อผู้เล่น",
-     "from": "suggest"
-    },
-    {
-     "label": "ไบรท์ ตัน พบ แมนยู ไทม์ไลน์",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "\"ดูบอลสด\" ไบรท์ตัน vs แมนยู ไบรท์ตัน vs แมนยูถ่ายทอดสด ไบรท์ตันพบ ...",
-     "source": "ทีนิวส์",
-     "published_at": "2027-01-02T12:44:00+09:00",
-     "url": "https://www.tnews.co.th/sport/european-football/666775",
-     "provider": "bing_news"
-    }
-   ],
-   "pub_at": "2027-01-02T20:40:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "더 시즌즈",
-   "prev_rank": 7,
-   "rank_change": "▼3",
-   "traffic": "200+",
-   "heat_score": 56,
-   "news_count": 96,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"임영웅, '더 시즌즈'서 10곡 라이브…성시경과 첫 듀엣\" — 재경일보 등 96건이 함께 보도됐어요.",
-   "related_naver": [
-    "더 시즌즈 방청",
-    "더 시즌즈-성시경의 고막남친",
-    "더 시즌즈 ott",
-    "더 시즌즈 2",
-    "더 시즌즈 3",
-    "임영웅 더 시즌즈",
-    "더 시즌즈 현봉식",
-    "더 시즌즈 시즌"
-   ],
-   "related_topics": [
-    {
-     "label": "임영웅",
-     "from": "news"
-    },
-    {
-     "label": "고막남친",
-     "from": "news"
-    },
-    {
-     "label": "최고",
-     "from": "news"
-    },
-    {
-     "label": "시청률",
-     "from": "news"
-    },
-    {
-     "label": "더 시즌즈 임영웅",
-     "from": "suggest"
-    },
-    {
-     "label": "더 시즌즈 - 성시경의 고막남친",
-     "from": "suggest"
-    },
-    {
-     "label": "더 시즌즈 시청률",
-     "from": "suggest"
-    },
-    {
-     "label": "더 시즌즈 방청 신청",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "임영웅, '더 시즌즈'서 10곡 라이브…성시경과 첫 듀엣",
-     "source": "재경일보",
-     "published_at": "2027-01-02T21:58:33+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wbkh6UDdYTkZqa3QyYmdoRkJPLUZZQnU3TXlPb3d2SENVRFlCdEtwbURWSmRzOWNzelVrbW9tODY2Vk5JTjQ4S3lXTQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "임영웅 '더 시즌즈' 첫 출연…전국투어 계획 공개",
-     "source": "재경일보",
-     "published_at": "2027-01-02T21:41:52+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxb2czT0RscDVHZkNjdnFHN1ZiRktsUTVtNlZRZ2UySnNqWDcwRHc5MTZvR1dMaDRjR3ZHMnFWcFdwWEVVbGY0WmhVTQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "임영웅에 속은 성시경…'더 시즌즈' 최고 시청률",
-     "source": "OBC 뉴스",
-     "published_at": "2027-01-02T17:26:01+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwdWdXMlM2dFZYem1ZU2ZUY0hYbGJyOU1PcFhUbGJmb012SFVSZGstSks0QWh6RFJaMGtyMTd1a2trdDR1VkM4V3pwSE1PWUp5X1pBdmluUWd5QW5jLUdZemhheThhLTRDaVE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "임영웅, 쭈그려 앉아 부른 라이브 클라스...'더 시즌즈' 자체 최고 시청률 2.6% 견인",
-     "source": "케이트렌디뉴스",
-     "published_at": "2027-01-02T16:56:12+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CMjFteW9aSFhEM0RzTW9GdEtWTUhNb0JIOXpOSzhBMWUwUEc4LUlBRmNjb2dpTnVWTk9VQ1RER2VaTlBsQjk4T1NjOGtBOTVGdDhUaS12Wml2Q3lxa01ZNjl0c3B5RWl6eGtaT2tsekU?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "임영웅, 성시경과 '슬픈 인연' 듀엣...신년 특집서 깜짝 발표까지",
-     "source": "https://www.ppss.kr/",
-     "published_at": "2027-01-02T16:50:41+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Rc1FtdjhXclBqQktMSDNrak4td25vekc3bmpEZjVZTlNGZTdPbHZYcS1wTVJXSERqVWQ2YXo3ZFc5QnZFZXkxOVhDRlJBZGx2bjFaSHZwYWRTczRza0VyUTBSbWw?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-02T20:30:00+09:00"
   }
  ],
  "daily": [
