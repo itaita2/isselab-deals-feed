@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-02",
- "updated_at": "2027-01-02T20:25:19+09:00",
- "updated_at_unix": 1798889119,
+ "updated_at": "2027-01-02T20:40:19+09:00",
+ "updated_at_unix": 1798890019,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 9,
-   "total": 488,
+   "total": 500,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,20 +33,20 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Bing News · Google News",
-  "fetched_at": "2027-01-02T20:25:19+09:00"
+  "fetched_at": "2027-01-02T20:40:19+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "가처분",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "100+",
-   "heat_score": 82,
+   "prev_rank": 1,
+   "rank_change": "-",
+   "traffic": "200+",
+   "heat_score": 85,
    "news_count": 87,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"조희대 가처분 검토 놓고 공방…\"노골적 시간끌기\" vs \"방어권\"\" — JTBC 등 87건이 함께 보도됐어요.",
+   "summary": "\"조희대 탄핵소추단, 가처분 신청 가능성에 “파면 가능성 더 커질 것”\" — 헤럴드경제 등 87건이 함께 보도됐어요.",
    "related_naver": [
     "가처분 뜻",
     "가처분소득",
@@ -59,15 +59,15 @@
    ],
    "related_topics": [
     {
-     "label": "정지",
-     "from": "news"
-    },
-    {
      "label": "조희대",
      "from": "news"
     },
     {
      "label": "신청",
+     "from": "news"
+    },
+    {
+     "label": "정지",
      "from": "news"
     },
     {
@@ -93,10 +93,24 @@
    ],
    "articles": [
     {
+     "title": "조희대 탄핵소추단, 가처분 신청 가능성에 “파면 가능성 더 커질 것”",
+     "source": "헤럴드경제",
+     "published_at": "2027-01-02T20:30:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsNlBCRm5hZkdEem04bXc4YloyTFhITHlVRmN6VEtmQVhwTzJwQmNiSl9TVHNHWDAtR1d4dEVUbDlXOVJqZzdRTG1qNlZ1a21MSE4tOUtR?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "조희대 가처분 검토 놓고 공방…\"노골적 시간끌기\" vs \"방어권\"",
      "source": "JTBC",
      "published_at": "2027-01-02T19:40:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84WVdFQ2lkaDJhMmVTajlTN3ZINjZFakN2a2h1cjZycDFxeHdoRzhveS1YT3Vjb3pmWURvVHBvOGtmSjNTQzdhak92OE1JQ0Jsd2x5Sg?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "조희대 '직무정지 가처분' 저울질...헌재, 가능 여부 '신중'",
+     "source": "YTN",
+     "published_at": "2027-01-02T19:09:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yZVVMcVE5YnRMdWtYQTlHZlpZdWZuMnk0dmViYVJITGZ4VVhFYndUNEFCYWtpOWFmcU14YTVaTzE3ejJ1RWtONUp4blBEVWN6NWtsb1VLXzl5d0lnT1lsUmJhRmtyNXY2YmdaT0laRQ?oc=5",
      "provider": "google_news"
     },
     {
@@ -112,20 +126,6 @@
      "published_at": "2027-01-02T18:29:01+09:00",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51U0k3R0tycnEzX193SU5ydEJDYkJyNGxyUXJQcWxfUjFKcGhZeVlsZUx1dmpyMzhCMnFodVZDT3ZvT2FpWUNRcU5xSHNpd2UxZ2ZGWWZKNFZMZw?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "曺탄핵소추단 \"증거·증언 막으려는 '입틀막 가처분' 포기하라\"",
-     "source": "더팩트",
-     "published_at": "2027-01-02T18:28:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FRjI1Z0l0QXRxTDdLaUpnVEgzdlNUY2FzWTA5alN5cWRhbnJYSkMwRXl3YS16Y2hiQk8zSVFaU0dzSVJkTU5oQXdRNlZkdEpSWEVnOWtndWfSAVNBVV95cUxNaHNnQ0Fkc29ma0VHODUtdHdGcFFPYmR4V3lRN2FyOXplZmd3OUtwTVFCU3BDVnE2UllCMmx5SldBdy05anRCN0lKa1JPLTNfUHpjaw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "탄핵소추단, 曺측 직무정지 가처분 검토에 \"시간 끌기…파면 당길 것\"",
-     "source": "머니투데이",
-     "published_at": "2027-01-02T18:10:08+09:00",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KZ1FmN1lBSlVfOU5QeEhSTGlkNzA4LUNKUWlHNUpfMUMybV84Mjl4RGVXb08zOE5MME44NEpCNWZ0ZmM0dnlPU3d5elpUZzFBakhsQmlPRWYtYUt3VWhTSzlpTzZDX1dzZXZN0gFwQVVfeXFMUGQzNVJicWdlWERXUi1yNHhBeVppbEFCX2JraG9CRUx4RktmRTkyY0JJYWNqbWdpaTI4d2g5bEY3cHIwXzY3Sk9fclp4RkxQLXFwcjVQUVo5TWdMbExpeTIzWVc2aFZEc2w0elhsVERxMQ?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T19:20:00+09:00"
@@ -133,14 +133,14 @@
   {
    "rank": 2,
    "keyword": "별이 빛나는 밤",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 69,
-   "news_count": 6,
-   "news_new_1h": 0,
+   "heat_score": 70,
+   "news_count": 7,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"\"애들이 죽고 있다\"…반 고흐 '별이 빛나는 밤' 페인트 테러 당해\" — 아시아경제 등 6건이 함께 보도됐어요.",
+   "summary": "\"앤서니 챈 “가자지구 아이들이 죽어가고 있다”\" — 재경일보 등 7건이 함께 보도됐어요.",
    "related_naver": [
     "김이나의 별이 빛나는 밤에",
     "별이 빛나는 밤에",
@@ -161,11 +161,11 @@
      "from": "news"
     },
     {
-     "label": "테러",
+     "label": "있다",
      "from": "news"
     },
     {
-     "label": "전시",
+     "label": "테러",
      "from": "news"
     },
     {
@@ -177,15 +177,22 @@
      "from": "suggest"
     },
     {
-     "label": "별이 빛나는 밤 해석",
+     "label": "별이 빛나는 밤에 고흐",
      "from": "suggest"
     },
     {
-     "label": "별이 빛나는 밤 특징",
+     "label": "별이 빛나는 밤 해석",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "앤서니 챈 “가자지구 아이들이 죽어가고 있다”",
+     "source": "재경일보",
+     "published_at": "2027-01-02T20:19:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9FeGNrT0JfcThPWjluZGtZNEl1OTd2bHhFT2p2dXdKbjVxX0F3RG41ZTJtODRqdXlzc3B1YWZCR3ZqampyU0w2c3pVcw?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "\"애들이 죽고 있다\"…반 고흐 '별이 빛나는 밤' 페인트 테러 당해",
      "source": "아시아경제",
@@ -213,13 +220,6 @@
      "published_at": "2027-01-02T13:37:06+09:00",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPUjdQaXVhdEhHbHNOejZnU0l3VmZqY1c1c1kzTk5BeW4zXzRyTy1GcnlISEtsQldleHpwRGRyY3Nmd2ZmWGFGcGMtMmRiNmUybUFrdHYzR2Z4SHZOeWhCOHpHMmptXzBpYWc?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "[사이언스카페] ‘별이 빛나는 밤’의 천문학, 밀레가 한 수 위",
-     "source": "Chosunbiz",
-     "published_at": "2026-12-30T11:44:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWFY0clgwS0wtR1I2bFc2RFAzYWxhb3p5X3ZKdDNsVVRDX2xKZlZ6Z1BoU1YwaGJLLUV3SWNrWDRfdDVScmlVODkxY2ZoYjFiOUZ6N1lOYmFSRTVoTkRMYlYtZldlcTAtRGVnOFlFUGVaekNqX2xuRTZJWm01OE5sakV1Q2d1elpkbU1INdIBoAFBVV95cUxQU0w5eUtHU3htMFFlUW9UYkFNaXMtV0FxNzBvVjlTc0dleFpZaGVZZy1jcE5yRW5HWndkbGxGbVktRmYwdWVoNlZyU1hZcXZyWDNSWWt4VWNaemZ3TWZ6WHZ0b1RXeEVjT3RpRHZjSnBsYjhmQ0ZqTmJUaXFmQW1iOHhidnJaRzVWNklZUEs0NXdvYkduMW5JdmhHUC1nWmdi?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T19:00:00+09:00"
@@ -227,8 +227,8 @@
   {
    "rank": 3,
    "keyword": "보험",
-   "prev_rank": 2,
-   "rank_change": "▼1",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 83,
    "news_count": 88,
@@ -320,8 +320,8 @@
   {
    "rank": 4,
    "keyword": "부산광역시",
-   "prev_rank": 3,
-   "rank_change": "▼1",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 75,
    "news_count": 75,
@@ -348,11 +348,11 @@
      "from": "news"
     },
     {
-     "label": "북항",
+     "label": "인천",
      "from": "news"
     },
     {
-     "label": "인천",
+     "label": "북항",
      "from": "news"
     },
     {
@@ -368,7 +368,7 @@
      "from": "suggest"
     },
     {
-     "label": "부산광역시청",
+     "label": "부산광역시 인구",
      "from": "suggest"
     }
    ],
@@ -414,14 +414,14 @@
   {
    "rank": 5,
    "keyword": "한동훈",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 80,
-   "news_count": 79,
+   "news_count": 89,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"장동혁 “당 지지율 오르니 나가라고”…강경 메시지, 당내 갈등 심화\" — 경기신문 등 79건이 함께 보도됐어요.",
+   "summary": "\"“장동혁의 194㎞ 행진, 한동훈을 죽이러 가는 길이었다”\" — 주간경향 등 89건이 함께 보도됐어요.",
    "related_naver": [
     "한동훈 가처분",
     "한동훈 복당",
@@ -462,16 +462,16 @@
      "from": "suggest"
     },
     {
-     "label": "한동훈 키",
+     "label": "한동훈 복당",
      "from": "suggest"
     }
    ],
    "articles": [
     {
-     "title": "장동혁 “당 지지율 오르니 나가라고”…강경 메시지, 당내 갈등 심화",
-     "source": "경기신문",
-     "published_at": "2027-01-02T15:22:14+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XdHpmZ0M2UzV3b1Z1Q0JaWmtYNlM2Z1VVWEFSY01meU9uSF9Fc3ZwZ2lOWlhfck9mdWkwdUNLazZvUlB2OE5NRFc1c2NzNExaU2dlUUVkU0ttUzdpc285RERB?oc=5",
+     "title": "“장동혁의 194㎞ 행진, 한동훈을 죽이러 가는 길이었다”",
+     "source": "주간경향",
+     "published_at": "2027-01-02T17:47:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MMi11ODY1X0lIZEV1dDNhVDJaMjBfVGlKaFFiNjgwTXFBejNmZVVsV1lwaTVkSUhaOHRhWHk2QTc4ZDJsOWJxcFpsZ1p1LWhRTUpaWTE0TXFNOGs5enc?oc=5",
      "provider": "google_news"
     },
     {
@@ -496,10 +496,10 @@
      "provider": "google_news"
     },
     {
-     "title": "[이종근의 좌충우돌]보수 재편은 4원칙·4단계·4방향…출발점은 한동훈",
-     "source": "매일산업뉴스",
-     "published_at": "2027-01-02T06:00:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CNFBZOVNrQWxWcnhMYUJVdHVUUFdfUTdQM1NwYXQ1aG55MHRrTkZQbFZvN1BYeDJHVVphMlFfNGxvQUlrdW1oSlFPalZWVGRoU3kwZ24yLTNFRG5Dd05DWmdZRQ?oc=5",
+     "title": "장동혁·한동훈 '새해 내전' 본격화…1월 가처분·4월 강릉·8월 전대 분수령",
+     "source": "뉴스1",
+     "published_at": "2027-01-02T08:00:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMaVJBTmhzQ0JxUUwtUWlZYS1UVFVuQTNUYUsweDhzS0RnTElzN1lNVHB6TlpNdjc0emdZa0JFRWRKb2p6bWNrbUx6dmtDNGtLNmxLV2RZMThWZw?oc=5",
      "provider": "google_news"
     }
    ],
@@ -508,14 +508,14 @@
   {
    "rank": 6,
    "keyword": "채종협",
-   "prev_rank": 5,
-   "rank_change": "▼1",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 62,
-   "news_count": 46,
+   "news_count": 45,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"채종협 서범준 사우나, 얼음방 오가다 기진맥진...오래 버티는 비법 전수\" — 재경일보 등 46건이 함께 보도됐어요.",
+   "summary": "\"채종협 서범준 사우나, 얼음방 오가다 기진맥진...오래 버티는 비법 전수\" — 재경일보 등 45건이 함께 보도됐어요.",
    "related_naver": [
     "채종협 나무위키",
     "채종협 원지안",
@@ -549,11 +549,11 @@
      "from": "suggest"
     },
     {
-     "label": "채종협 일본 드라마",
+     "label": "채종협 키",
      "from": "suggest"
     },
     {
-     "label": "채종협 키",
+     "label": "채종협 방송",
      "from": "suggest"
     }
    ],
@@ -599,14 +599,14 @@
   {
    "rank": 7,
    "keyword": "무역수지",
-   "prev_rank": 6,
-   "rank_change": "▼1",
-   "traffic": "500+",
-   "heat_score": 70,
-   "news_count": 74,
-   "news_new_1h": 0,
+   "prev_rank": 7,
+   "rank_change": "-",
+   "traffic": "1000+",
+   "heat_score": 73,
+   "news_count": 75,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"수출 1조달러 시대 열었다…증가분 4분의 3이 반도체\" — 매일신문 등 74건이 함께 보도됐어요.",
+   "summary": "\"일본무역회, 2027년도 무역수지 2조엔 흑자 전망\" — 재경일보 등 75건이 함께 보도됐어요.",
    "related_naver": [
     "한국 무역수지",
     "12월 무역수지",
@@ -647,11 +647,18 @@
      "from": "suggest"
     },
     {
-     "label": "무역수지 경상수지 차이",
+     "label": "무역수지 흑자 순위",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "일본무역회, 2027년도 무역수지 2조엔 흑자 전망",
+     "source": "재경일보",
+     "published_at": "2027-01-02T20:20:09+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5nN2RhaU5vUTJKRkxwR2ZlQVQwUy03WkVCd3VWb3B2THBpcUVMSWQ0UjdBSDRmWUNWMzFiMjNubHUydVFhdWdQR184TQ?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "수출 1조달러 시대 열었다…증가분 4분의 3이 반도체",
      "source": "매일신문",
@@ -679,13 +686,6 @@
      "published_at": "2027-01-02T13:02:29+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PSkJmeWN4S2hlZE92aENkV0diOVREWWNkeXlQb2JIY1hic21zM0x5cFY5VUxhLVlFSlhzWXJPal9BM1B5aEE4WjRIaWRJajVSWHp3MFZR?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "물건 팔아 돈 벌던 일본이 달라졌다…310조 흑자 전망 나온 이유",
-     "source": "한국경제",
-     "published_at": "2027-01-02T12:59:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkcGJpLU9nN0lMTDU0MHlqMjBxTWRGOE5zNnl2UDJnem0yeURRMUtnOFJoSmU3ZktiZF91YUhOQWRKOUVjQnlJSWpQaElEV1YxT0VMZVNjVVdQdw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T17:50:00+09:00"
@@ -693,8 +693,8 @@
   {
    "rank": 8,
    "keyword": "ตรวจหวย",
-   "prev_rank": 7,
-   "rank_change": "▼1",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "2000+",
    "heat_score": 62,
    "news_count": 12,
@@ -770,8 +770,8 @@
   {
    "rank": 9,
    "keyword": "정동원",
-   "prev_rank": 8,
-   "rank_change": "▼1",
+   "prev_rank": 9,
+   "rank_change": "-",
    "traffic": "5000+",
    "heat_score": 66,
    "news_count": 18,
@@ -810,15 +810,15 @@
      "from": "suggest"
     },
     {
+     "label": "정동원 전역일",
+     "from": "suggest"
+    },
+    {
      "label": "정동원 나이",
      "from": "suggest"
     },
     {
      "label": "정동원 군대",
-     "from": "suggest"
-    },
-    {
-     "label": "정동원 전역일",
      "from": "suggest"
     }
    ],
@@ -864,14 +864,14 @@
   {
    "rank": 10,
    "keyword": "영종도",
-   "prev_rank": 9,
-   "rank_change": "▼1",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 54,
-   "news_count": 15,
-   "news_new_1h": 0,
+   "news_count": 16,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"영종도 복합리조트 전시시설서 화재…인명 피해 없어\" — 재경일보 등 15건이 함께 보도됐어요.",
+   "summary": "\"영종도 정전 재발 막는다…한전, 131억 9천만 원 규모 전력망 보강 확정\" — 영종뉴스 등 16건이 함께 보도됐어요.",
    "related_naver": [
     "영종도 맛집",
     "영종도 인스파이어",
@@ -884,15 +884,15 @@
    ],
    "related_topics": [
     {
-     "label": "인천",
-     "from": "news"
-    },
-    {
      "label": "영종구",
      "from": "news"
     },
     {
      "label": "화재",
+     "from": "news"
+    },
+    {
+     "label": "인천",
      "from": "news"
     },
     {
@@ -908,15 +908,22 @@
      "from": "suggest"
     },
     {
-     "label": "영종도 가볼만한곳",
+     "label": "영종도 화재",
      "from": "suggest"
     },
     {
-     "label": "영종도 인스파이어",
+     "label": "영종도 카페",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "영종도 정전 재발 막는다…한전, 131억 9천만 원 규모 전력망 보강 확정",
+     "source": "영종뉴스",
+     "published_at": "2027-01-02T20:24:53+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hS1I2UnM0V0NuT1VtTDlyRXdwNE1Jal9GMG9NTUVHUW5SVDJCR21JQ3hvbDNGOExFdWpFWXJuNnpJMWpSd0E3VkUxRTJycjJIWW5FZzZaM0RYeG9WRk1OakJyaDBuTUdKQUZhaw?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "영종도 복합리조트 전시시설서 화재…인명 피해 없어",
      "source": "재경일보",
@@ -943,13 +950,6 @@
      "source": "경기일보",
      "published_at": "2027-01-02T09:20:07+09:00",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55cnlwcnM1SVlrMWlOLUlRZ0pTZ19MeDU2ckhyMUxhbHhieFZ3REhDMU5nekZlRUpUQU5wLUdielp6bkNDam5fQ3VCeTIyUllFNEF1MGdIZ2t6Rms?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "영종구 출범부터 통합 대한항공까지…영종뉴스 선정 2026년 10대 뉴스",
-     "source": "영종뉴스",
-     "published_at": "2027-01-02T09:17:53+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MN25CTGdRRkF6LXlCV20wQWxXaEFNSFc2UmxWUFN5NnEwd3BNRUs1M2dwckQwTk5wZmhWSVBiTHo5RlNaLV9KWE13aWMwQ29CenNhQ3FfdFlHMzFpRmVfcUp3RlAwRWJhY2Y1RA?oc=5",
      "provider": "google_news"
     }
    ],
