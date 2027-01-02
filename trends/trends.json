@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-02",
- "updated_at": "2027-01-02T18:25:18+09:00",
- "updated_at_unix": 1798881918,
+ "updated_at": "2027-01-02T18:40:42+09:00",
+ "updated_at_unix": 1798882842,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 635,
+   "total": 564,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,20 +33,114 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2027-01-02T18:25:18+09:00"
+  "fetched_at": "2027-01-02T18:40:42+09:00"
  },
  "realtime": [
   {
    "rank": 1,
+   "keyword": "영종도",
+   "prev_rank": null,
+   "rank_change": "NEW",
+   "traffic": "200+",
+   "heat_score": 71,
+   "news_count": 15,
+   "news_new_1h": 0,
+   "news_provider": "Google News",
+   "summary": "\"영종도 복합리조트 새벽 불…외벽 30㎡ 그을려\" — OBC 뉴스 등 15건이 함께 보도됐어요.",
+   "related_naver": [
+    "영종도 맛집",
+    "영종도 인스파이어",
+    "영종도 갈만한곳",
+    "영종도 날씨",
+    "영종도 카페",
+    "영종도 찜질방",
+    "영종도 호텔",
+    "영종도 펜션"
+   ],
+   "related_topics": [
+    {
+     "label": "인천",
+     "from": "news"
+    },
+    {
+     "label": "영종구",
+     "from": "news"
+    },
+    {
+     "label": "화재",
+     "from": "news"
+    },
+    {
+     "label": "복합리조트서",
+     "from": "news"
+    },
+    {
+     "label": "영종도 날씨",
+     "from": "suggest"
+    },
+    {
+     "label": "영종도 맛집",
+     "from": "suggest"
+    },
+    {
+     "label": "영종도 가볼만한곳",
+     "from": "suggest"
+    },
+    {
+     "label": "영종도 인스파이어",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "영종도 복합리조트 새벽 불…외벽 30㎡ 그을려",
+     "source": "OBC 뉴스",
+     "published_at": "2027-01-02T16:11:24+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OUnJxVi1qQXpySkZaZUhJSDJJUVF3QkIwb0JVM21teW1LRnpaM2dhbjk3cXp0czNiLTBuMmw5RkhrUTNtb3FiRlhaWG9kcjFCTkUxUjM2c01QTzVzS2thZFVIY0w5QnFMeVE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "인천 영종도 복합리조트서 화재…인명피해 없어",
+     "source": "뉴시스",
+     "published_at": "2027-01-02T12:35:08+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01LU81WkdxY3hwa3BOSTR0eEJmeVV6ZlYtbm1ESHJRZHllaE5iZWhKc3MtYTF4ZWU5RmwzbnFXUVRfT0VCUGVNSkl4WEc5QkZ0Sk5tcER0U1V2cnZ5X0I0OdIBeEFVX3lxTE9HLTlJODU1MU9OdmxpMlRxZy0tdjFtTDBIY2xTS19RQncxcGlWSzVmeE9WRlY5OTNUb3JwMzRVRGZ3S0EtU3RoVUZldWNIQ0JqR05NaTg2RFZRVkY1S3ZGNVExMGluUWFKSVZUU3BiclQ4c3ZfSXFqYw?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "인천 영종 복합리조트 전시시설 화재…외벽 그을리고 분전함 불타",
+     "source": "경기일보",
+     "published_at": "2027-01-02T09:20:07+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55cnlwcnM1SVlrMWlOLUlRZ0pTZ19MeDU2ckhyMUxhbHhieFZ3REhDMU5nekZlRUpUQU5wLUdielp6bkNDam5fQ3VCeTIyUllFNEF1MGdIZ2t6Rms?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "영종구 출범부터 통합 대한항공까지…영종뉴스 선정 2026년 10대 뉴스",
+     "source": "영종뉴스",
+     "published_at": "2027-01-02T09:17:53+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MN25CTGdRRkF6LXlCV20wQWxXaEFNSFc2UmxWUFN5NnEwd3BNRUs1M2dwckQwTk5wZmhWSVBiTHo5RlNaLV9KWE13aWMwQ29CenNhQ3FfdFlHMzFpRmVfcUp3RlAwRWJhY2Y1RA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "한밤 영종도 복합리조트서 화재…\"전기적 요인 추정\"",
+     "source": "연합뉴스",
+     "published_at": "2027-01-02T07:43:48+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByYkFWdGVLWjhtQzFqdDF6R0JnNW84aFNJUlJmbjRCbTNhdkMtMlhyU01VZ0FJczB6OERtQVJVRThPNEJoNktUWGlDYzhjQnEtRkk1eVJSdzRUZknSAWBBVV95cUxPRmNYWXI5bjVPR2RfSGpXVHFFX241amV6SUdMSnpvcFBHVjRISFR3bmUyeUJ2dFg1TXRudXBPT2o0UExucUhPanJGdUpaaWFGTEl0d0Y2OE1BM0c3ZmptOWs?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-02T17:30:00+09:00"
+  },
+  {
+   "rank": 2,
    "keyword": "ces",
    "prev_rank": 1,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 90,
-   "news_count": 98,
+   "heat_score": 87,
+   "news_count": 96,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"[분석] 중국은 로봇, 미국은 로보택시, 독일은 전기차…CES 2027로 본…\" — 더페어 등 98건이 함께 보도됐어요.",
+   "summary": "\"[분석] 중국은 로봇, 미국은 로보택시, 독일은 전기차…CES 2027로 본…\" — 더페어 등 96건이 함께 보도됐어요.",
    "related_naver": [
     "ces 2027 일정",
     "ces 2027",
@@ -131,14 +225,14 @@
    "pub_at": "2027-01-02T16:50:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "10월 1일",
    "prev_rank": 2,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 71,
+   "heat_score": 68,
    "news_count": 25,
-   "news_new_1h": 1,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"“얇은 케이크 열 장”…메릴랜드 스미스아일랜드 케이크\" — 비건뉴스 등 25건이 함께 보도됐어요.",
    "related_naver": [
@@ -225,12 +319,12 @@
    "pub_at": "2027-01-02T16:20:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "주식",
    "prev_rank": 3,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "10000+",
-   "heat_score": 94,
+   "heat_score": 91,
    "news_count": 96,
    "news_new_1h": 2,
    "news_provider": "Google News",
@@ -245,19 +339,19 @@
    ],
    "related_topics": [
     {
-     "label": "51배",
-     "from": "news"
-    },
-    {
      "label": "AI",
      "from": "news"
     },
     {
-     "label": "채권",
+     "label": "51배",
      "from": "news"
     },
     {
      "label": "펀드",
+     "from": "news"
+    },
+    {
+     "label": "청년층",
      "from": "news"
     },
     {
@@ -286,6 +380,13 @@
      "provider": "google_news"
     },
     {
+     "title": "“버핏이 살아있다면, 지금 AI 주식에 ‘신중하라’ 했을 것”",
+     "source": "Chosunbiz",
+     "published_at": "2027-01-02T17:56:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTWo3MHN1cGlZSXlBWldhVTh6a2NyVTQwb3kySERTRWRiYWpKS3o1bmxQTWhuMVRpdGFKbDFuWWR6RlY4ekd6YW9CeVBwd2RGeHBXb3VyOE03VnFEaW85M0ZmbUVLNGgzcmw2Q3BRcWVBZGgzRVR6eGZUNTNHak9CejY1bU01WEVE0gGcAUFVX3lxTFBVcGc2Qk1OYnM3SUI0d1l2c1VUNXRHa3BraDl2MGc4ajVsUWRBVGo3MV92V0dKWkg0UG5hMm1sYjVFYUk2TmpYUkwxQVBYcWpabDh5TnU3dmdSRURiWWZyZnUxdkhBZ2lTeHlYQmxhQ2V6WWlkN0dQWENZRXdVbkNrSWEwT1NfLW5TUDctNWlLRXIwQlZLd0ZXanlpVg?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "포항 시노펙스 최대주주, 담보대출 70억 상환…본점 이전 주목",
      "source": "경북매일",
      "published_at": "2027-01-02T17:40:00+09:00",
@@ -305,24 +406,17 @@
      "published_at": "2027-01-02T13:49:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tV0V1Zk1XOVZ2WUVGRk5LTUtiTk9VTmxoMmZwdFJWemJFRmtWQ3ZwQmZPTndseDlCczNfQ0ttSWNLU0s5aWFzQk1xZFdqWFVwd2lpTUVTMERDOTNk?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "코인베이스 주식 무기한 계약 제동…1월 5일 시한",
-     "source": "코인리더스",
-     "published_at": "2027-01-02T13:48:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1uTzFmc2pjM0tYYXhZOVpENVc2Wktfa1ZjdjZicEtHTGpFQTFkX3dZRHlic0RPZkUyNWUwQ0R0WkdMdkFJa2xBYzFn?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T16:00:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "대구신문",
    "prev_rank": 4,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "2000+",
-   "heat_score": 84,
+   "heat_score": 81,
    "news_count": 100,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -359,15 +453,15 @@
      "from": "suggest"
     },
     {
-     "label": "대구신문 디카시 공모전",
-     "from": "suggest"
-    },
-    {
      "label": "대구신문 디카시",
      "from": "suggest"
     },
     {
-     "label": "대구신문 pdf",
+     "label": "대구신문 신춘문예",
+     "from": "suggest"
+    },
+    {
+     "label": "대구신문 디카시 공모전",
      "from": "suggest"
     }
    ],
@@ -411,16 +505,16 @@
    "pub_at": "2027-01-02T16:00:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "구미경찰서",
    "prev_rank": 5,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 59,
-   "news_count": 15,
+   "heat_score": 56,
+   "news_count": 16,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"구미경찰서, 출근길 숙취운전 불시 점검…음주운전 근절 앞장\" — www.hidomin.com 등 15건이 함께 보도됐어요.",
+   "summary": "\"구미경찰서, 출근길 숙취운전 불시 점검…음주운전 근절 앞장\" — www.hidomin.com 등 16건이 함께 보도됐어요.",
    "related_naver": [
     "구미경찰서 민원실",
     "구미 경찰서 면허증 갱신",
@@ -488,29 +582,29 @@
      "provider": "google_news"
     },
     {
+     "title": "경북문화신문",
+     "source": "경북문화신문",
+     "published_at": "2027-01-02T08:05:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yX3Y2bnE0TDI4N1d1anpBNVB0UkhhUW1INmdNNzQ0WnhadkNPYmRFc2pqeFFqSWo5OVd3SUlLX0dacENaZzg0emk5VWdudzZhQVFvSWhkdzFrdzJFZUNPdW9WekRyY2xKa1pqbGU5RlJmMUhpNU9XTzBB?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "구미 인동 8년간 방치된 상가 건물 철거 중 부패 시신 발견",
      "source": "경북일보",
      "published_at": "2026-12-31T23:27:41+09:00",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IZUg0Rk40TXZDc3Ywb2Y0VUZ2dXpkYmlXb1N5M1FvWHhSZ3BOT1NNdWpFNWF5d2RPa01LdGZ6NmFtN0hqbTdBRFpxQnF1VUNpb0pPRGdqcG9nWks2QWdRcVpidkJIY0YtUV9KbkpNOA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "구미경찰서, 전 직원 대상 ‘출근길 숙취운전’ 불시 단속 실시",
-     "source": "구미일보",
-     "published_at": "2026-12-31T20:34:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPRXltdmluQ3dscTZJU3dRZV9ySXFVY1ZfWjhfVzRBbERKaFA5OU9Qc0xMRHpKcHc3MDdVVS1GaW11QzlSUFlsTFJmNjdtVExub1hHaVozWWRnaEUyM3c?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T15:50:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "포항시",
    "prev_rank": 6,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 75,
+   "heat_score": 72,
    "news_count": 100,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -599,12 +693,106 @@
    "pub_at": "2027-01-02T15:10:00+09:00"
   },
   {
-   "rank": 7,
-   "keyword": "충남 아산 fc",
-   "prev_rank": 7,
+   "rank": 8,
+   "keyword": "천마산",
+   "prev_rank": 8,
    "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 57,
+   "heat_score": 56,
+   "news_count": 36,
+   "news_new_1h": 1,
+   "news_provider": "Google News",
+   "summary": "\"남양주 천마산서 고등학생 50m 추락해 숨져…해맞이 산행 하산 중 사고\" — www.gukjenews.com 등 36건이 함께 보도됐어요.",
+   "related_naver": [
+    "천마산 전망대",
+    "천마산 등산코스",
+    "천마산 날씨",
+    "천마산역",
+    "천마산강장어",
+    "천마산 일출",
+    "천마산 사고",
+    "인천 천마산"
+   ],
+   "related_topics": [
+    {
+     "label": "천마산서",
+     "from": "news"
+    },
+    {
+     "label": "해맞이",
+     "from": "news"
+    },
+    {
+     "label": "숨져",
+     "from": "news"
+    },
+    {
+     "label": "새해",
+     "from": "news"
+    },
+    {
+     "label": "천마산 사망",
+     "from": "suggest"
+    },
+    {
+     "label": "천마산 추락사",
+     "from": "suggest"
+    },
+    {
+     "label": "천마산 추락",
+     "from": "suggest"
+    },
+    {
+     "label": "천마산 추락 사고",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "남양주 천마산서 고등학생 50m 추락해 숨져…해맞이 산행 하산 중 사고",
+     "source": "www.gukjenews.com",
+     "published_at": "2027-01-02T18:36:17+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RUmd3SUJQZE5TNFFEWTVWYnBhUnJlMGdqSkdsbDA3MWVYSU9xVXZsYVpDcEw5bzA1bElrTlRlaVNoNEVoMnAxS3ZUdzJFNnRaaEgteXVCOXRTOWpPc3R2OXp3WWxlODVNSlE4NXJR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "남양주 천마산서 해맞이 후 하산하던 10대 추락사",
+     "source": "OBS경인TV",
+     "published_at": "2027-01-02T17:00:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaWWVvWGxHeHptTEN3NV92NGRxTEs5cUtOLTQyVWEzLTBzWjdxeEh6MFFORmZpMHNrUzJGTTRucmI3ZlNDSzN5WDBSZHpVaElOUktwSFRTNnhuMzFva0pLcHY3ZnJMLUxxcEdNZTh3?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "'새해 소망 안고 오른 천마산'…하산길 참변, 10대 청소년의 안타까운 '죽음'",
+     "source": "한국NGO신문",
+     "published_at": "2027-01-02T16:14:23+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9naWgtVU1SN3pBY3VwM01Kd1JnMTR1blFkVklxUnY1Qlk1QmhKVWJiV1JpR0o5MVBGYThnR29RRTJvdnhXSHVmWUh6N3JSaGNHZkM1c2QyQldpS0lpYVpvS3czRGtsS01n?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[속보]남양주 천마산서 해맞이 산행하던 10대 추락해 숨져",
+     "source": "아이뉴스24",
+     "published_at": "2027-01-02T15:43:58+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5tNHlSOXBnaHhUaGxhaFZjYmI4eURTYTloZjdYSEQ5OWtWZWIzbnhkR09wQ0Ftd2FDdVQ4OXBOckZwRDRuMnJnUGRENlI?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "천마산서 고교생 50ｍ 추락사…해돋이 뒤 하산 중 사고",
+     "source": "재경일보",
+     "published_at": "2027-01-02T15:20:44+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1yMEVxMVpLT0FpU1RVaVhOb01XSG9iYnFiYjNBRS01LWR5ZS03ZWVydldQd25Wajk3ejJSRXJDT0pFbEllY2VxN1BCRQ?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-02T14:20:00+09:00"
+  },
+  {
+   "rank": 9,
+   "keyword": "충남 아산 fc",
+   "prev_rank": 7,
+   "rank_change": "▼2",
+   "traffic": "200+",
+   "heat_score": 51,
    "news_count": 27,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -693,106 +881,12 @@
    "pub_at": "2027-01-02T14:20:00+09:00"
   },
   {
-   "rank": 8,
-   "keyword": "천마산",
-   "prev_rank": 8,
-   "rank_change": "-",
-   "traffic": "200+",
-   "heat_score": 55,
-   "news_count": 35,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"남양주 천마산서 해맞이 후 하산하던 10대 추락사\" — OBS경인TV 등 35건이 함께 보도됐어요.",
-   "related_naver": [
-    "천마산 전망대",
-    "천마산 등산코스",
-    "천마산 날씨",
-    "천마산역",
-    "천마산강장어",
-    "천마산 일출",
-    "천마산 사고",
-    "인천 천마산"
-   ],
-   "related_topics": [
-    {
-     "label": "천마산서",
-     "from": "news"
-    },
-    {
-     "label": "해맞이",
-     "from": "news"
-    },
-    {
-     "label": "숨져",
-     "from": "news"
-    },
-    {
-     "label": "새해",
-     "from": "news"
-    },
-    {
-     "label": "천마산 사망",
-     "from": "suggest"
-    },
-    {
-     "label": "천마산 추락사",
-     "from": "suggest"
-    },
-    {
-     "label": "천마산 추락",
-     "from": "suggest"
-    },
-    {
-     "label": "천마산 추락 사고",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "남양주 천마산서 해맞이 후 하산하던 10대 추락사",
-     "source": "OBS경인TV",
-     "published_at": "2027-01-02T17:00:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaWWVvWGxHeHptTEN3NV92NGRxTEs5cUtOLTQyVWEzLTBzWjdxeEh6MFFORmZpMHNrUzJGTTRucmI3ZlNDSzN5WDBSZHpVaElOUktwSFRTNnhuMzFva0pLcHY3ZnJMLUxxcEdNZTh3?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'새해 소망 안고 오른 천마산'…하산길 참변, 10대 청소년의 안타까운 '죽음'",
-     "source": "한국NGO신문",
-     "published_at": "2027-01-02T16:14:23+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9naWgtVU1SN3pBY3VwM01Kd1JnMTR1blFkVklxUnY1Qlk1QmhKVWJiV1JpR0o5MVBGYThnR29RRTJvdnhXSHVmWUh6N3JSaGNHZkM1c2QyQldpS0lpYVpvS3czRGtsS01n?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "[속보]남양주 천마산서 해맞이 산행하던 10대 추락해 숨져",
-     "source": "아이뉴스24",
-     "published_at": "2027-01-02T15:43:58+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5tNHlSOXBnaHhUaGxhaFZjYmI4eURTYTloZjdYSEQ5OWtWZWIzbnhkR09wQ0Ftd2FDdVQ4OXBOckZwRDRuMnJnUGRENlI?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "천마산서 고교생 50ｍ 추락사…해돋이 뒤 하산 중 사고",
-     "source": "재경일보",
-     "published_at": "2027-01-02T15:20:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1yMEVxMVpLT0FpU1RVaVhOb01XSG9iYnFiYjNBRS01LWR5ZS03ZWVydldQd25Wajk3ejJSRXJDT0pFbEllY2VxN1BCRQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "새해 첫날 해맞이 산행 나선 고등학생, 천마산서 추락해 숨져",
-     "source": "아시아경제",
-     "published_at": "2027-01-02T15:18:50+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SMy04UU9YVkxGTjJXSWp6bHhuaFlEZExCY2dULVRTV19JQ01tc0g0RlRiVTJPNnR5ZTA5dHplRFRNelkwN1pKZXlBV0tSR3FQS1FvNGlHbmJJNEVkVy1ESQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-02T14:20:00+09:00"
-  },
-  {
-   "rank": 9,
+   "rank": 10,
    "keyword": "입양",
    "prev_rank": 9,
-   "rank_change": "-",
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 55,
+   "heat_score": 52,
    "news_count": 53,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -879,128 +973,17 @@
     }
    ],
    "pub_at": "2027-01-02T14:20:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "나 혼자 산다",
-   "prev_rank": 10,
-   "rank_change": "-",
-   "traffic": "5000+",
-   "heat_score": 69,
-   "news_count": 86,
-   "news_new_1h": 2,
-   "news_provider": "Google News",
-   "summary": "\"김정우, '천천히 강렬하게' 이어 '나혼산' 출격\" — 톱스타뉴스 등 86건이 함께 보도됐어요.",
-   "related_naver": [
-    "나 혼자 산다 편성표",
-    "나 혼자 산다 예고",
-    "나 혼자 산다 회차정보",
-    "나 혼자 산다 재방송",
-    "나 혼자 산다 김민",
-    "나 혼자 산다 677회",
-    "나 혼자 산다 678회",
-    "나 혼자 산다 편성정보"
-   ],
-   "related_topics": [
-    {
-     "label": "이엘",
-     "from": "news"
-    },
-    {
-     "label": "나혼산",
-     "from": "news"
-    },
-    {
-     "label": "공개",
-     "from": "news"
-    },
-    {
-     "label": "인왕산",
-     "from": "news"
-    },
-    {
-     "label": "나 혼자 산다 이엘",
-     "from": "suggest"
-    },
-    {
-     "label": "나 혼자 산다 e680",
-     "from": "suggest"
-    },
-    {
-     "label": "나 혼자 산다 다시보기",
-     "from": "suggest"
-    },
-    {
-     "label": "나 혼자 산다 출연진",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "김정우, '천천히 강렬하게' 이어 '나혼산' 출격",
-     "source": "톱스타뉴스",
-     "published_at": "2027-01-02T18:05:04+09:00",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5peTFxWDB4X2QybldOZnFTemxfcWJPRlBlZWV0bzJXSU1aWE45NnlqRUwxZW4zMk01d1N5Zk9kbC05blBLdTYyd2NOdlBTVV9NdTlVZkpBeTE2TlBScUJZM2NKTmRfWDRzU21QRDdmekpWZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이엘·서범준, ‘나 혼자 산다’서 싱글 일상 공개…금요일 예능 1위",
-     "source": "스페셜타임스",
-     "published_at": "2027-01-02T17:43:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3TVhhOHZVZEZFZWpKTWRzMlZuX251M1I3a214d0FHVTNad3VOekFkTkxHRUx3amlIOXFXc1IyWnNQSWFtNzVmZ0xQWW0tVUl4MmkwT0U4dmNWZUJzNzRNUGpPeVhPLW5fYlpaWTFwZG42ZWM?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이엘, SBS 출입증에 월급까지 자랑…“소속감에 안정감 생겨” (나혼산)",
-     "source": "스포츠경향",
-     "published_at": "2027-01-02T17:07:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LMUZhWEJXVHdNOFFicGE1ME9lQ0U5Q0RncHA2NlpHNmo0SXRqajR1YlRkeEFscndKSkxERnhMSWJRMjdNMDBlelNlcGR4REFvdWp2S2R5S1pSa08yY1HSAWNBVV95cUxPRGh5bkpXUm1CUUJTLV8xYjk0YVFpZjZFWHdYSFNramQzalZyaWt1V1RuMWtyNjY3MVZwX1Jia1daRUs0WDEyVzBsSURKZ1Vnb05hMU9ReEZhLWVjcFpXcXZiREE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“사과 좀 그만하고 싶다”던 전현무…새해 ‘나혼산’은 의자부터 달라졌다",
-     "source": "매일경제",
-     "published_at": "2027-01-02T17:05:18+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE90STd1M2ZkNVBBbjI0RmpmX1hPQkpneXFaOHpNLWJUbnlsRm8xX0Jnb2lvVnh2dUJISFVjaFFQOU1VcUVoQnNTOE1jYmRndFJFUWNUSXVnOA?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이엘, '나혼자산다' 인왕산 새집 공개…고양이 세 마리와 사는 감각적인 공간",
-     "source": "CBC뉴스",
-     "published_at": "2027-01-02T16:09:42+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GNWo2a1hOeEJoUHBxSlo1Q3hxQ1dvZDJqRURwZHlVUmlwS0ZNcHhENkt4aEJ2bWJRUUphd0swZE9vMS1HZjZ4TWJhM0U1TDZrV1RQREF2UFJQUGhVX2dKd2ZKanNHZlgz?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-02T14:10:00+09:00"
   }
  ],
  "daily": [
   {
    "rank": 1,
-   "keyword": "최정훈",
-   "heat_score": 100,
-   "peak_heat": 79,
-   "appearances": 14,
-   "best_rank": 1,
-   "total_heat": 1004.0,
-   "news_count": 9,
-   "traffic": "10000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-02T12:55:19+09:00",
-   "last_seen": "2027-01-02T16:03:10+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 2,
    "keyword": "입양",
-   "heat_score": 99,
+   "heat_score": 100,
    "peak_heat": 84,
-   "appearances": 14,
+   "appearances": 15,
    "best_rank": 1,
-   "total_heat": 997.0,
+   "total_heat": 1049.0,
    "news_count": 53,
    "traffic": "200+",
    "summary": "\"보호소 입양견 만남 공간은 통행 많은 곳 피해야\" — 비건뉴스 등 53건이 함께 보도됐어요.",
@@ -1015,13 +998,30 @@
     "한국"
    ],
    "first_seen": "2027-01-02T15:25:18+09:00",
-   "last_seen": "2027-01-02T18:25:18+09:00",
+   "last_seen": "2027-01-02T18:40:42+09:00",
    "in_realtime": true
+  },
+  {
+   "rank": 2,
+   "keyword": "최정훈",
+   "heat_score": 96,
+   "peak_heat": 79,
+   "appearances": 14,
+   "best_rank": 1,
+   "total_heat": 1004.0,
+   "news_count": 9,
+   "traffic": "10000+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2027-01-02T12:55:19+09:00",
+   "last_seen": "2027-01-02T16:03:10+09:00",
+   "in_realtime": false
   },
   {
    "rank": 3,
    "keyword": "자산",
-   "heat_score": 94,
+   "heat_score": 90,
    "peak_heat": 97,
    "appearances": 12,
    "best_rank": 2,
@@ -1038,7 +1038,7 @@
   {
    "rank": 4,
    "keyword": "불",
-   "heat_score": 92,
+   "heat_score": 88,
    "peak_heat": 90,
    "appearances": 12,
    "best_rank": 1,
@@ -1055,7 +1055,7 @@
   {
    "rank": 5,
    "keyword": "청년",
-   "heat_score": 88,
+   "heat_score": 84,
    "peak_heat": 85,
    "appearances": 12,
    "best_rank": 1,
@@ -1071,8 +1071,33 @@
   },
   {
    "rank": 6,
+   "keyword": "천마산",
+   "heat_score": 84,
+   "peak_heat": 74,
+   "appearances": 14,
+   "best_rank": 2,
+   "total_heat": 880.0,
+   "news_count": 36,
+   "traffic": "200+",
+   "summary": "\"남양주 천마산서 고등학생 50m 추락해 숨져…해맞이 산행 하산 중 사고\" — www.gukjenews.com 등 36건이 함께 보도됐어요.",
+   "related_naver": [
+    "천마산 전망대",
+    "천마산 등산코스",
+    "천마산 날씨"
+   ],
+   "related_topics": [
+    "천마산서",
+    "해맞이",
+    "숨져"
+   ],
+   "first_seen": "2027-01-02T15:40:20+09:00",
+   "last_seen": "2027-01-02T18:40:42+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 7,
    "keyword": "한화솔루션",
-   "heat_score": 87,
+   "heat_score": 83,
    "peak_heat": 77,
    "appearances": 13,
    "best_rank": 1,
@@ -1087,59 +1112,51 @@
    "in_realtime": false
   },
   {
-   "rank": 7,
-   "keyword": "천마산",
-   "heat_score": 82,
-   "peak_heat": 74,
-   "appearances": 13,
-   "best_rank": 2,
-   "total_heat": 824.0,
-   "news_count": 35,
-   "traffic": "200+",
-   "summary": "\"남양주 천마산서 해맞이 후 하산하던 10대 추락사\" — OBS경인TV 등 35건이 함께 보도됐어요.",
+   "rank": 8,
+   "keyword": "포항시",
+   "heat_score": 78,
+   "peak_heat": 93,
+   "appearances": 10,
+   "best_rank": 1,
+   "total_heat": 820.0,
+   "news_count": 100,
+   "traffic": "1000+",
+   "summary": "\"[주말 인터뷰]김병오 포항시수영연맹 회장 “아들 키우듯 포항지역 선수 품다”\" — 영남일보 등 100건이 함께 보도됐어요.",
    "related_naver": [
-    "천마산 전망대",
-    "천마산 등산코스",
-    "천마산 날씨"
+    "포항시청",
+    "포항시설관리공단",
+    "포항시 인구"
    ],
    "related_topics": [
-    "천마산서",
-    "해맞이",
-    "숨져"
+    "호미곶",
+    "마무리",
+    "2027년"
    ],
-   "first_seen": "2027-01-02T15:40:20+09:00",
-   "last_seen": "2027-01-02T18:25:18+09:00",
+   "first_seen": "2027-01-02T16:25:18+09:00",
+   "last_seen": "2027-01-02T18:40:42+09:00",
    "in_realtime": true
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "나 혼자 산다",
-   "heat_score": 78,
+   "heat_score": 74,
    "peak_heat": 90,
    "appearances": 10,
    "best_rank": 4,
    "total_heat": 781.0,
    "news_count": 86,
    "traffic": "5000+",
-   "summary": "\"김정우, '천천히 강렬하게' 이어 '나혼산' 출격\" — 톱스타뉴스 등 86건이 함께 보도됐어요.",
-   "related_naver": [
-    "나 혼자 산다 편성표",
-    "나 혼자 산다 예고",
-    "나 혼자 산다 회차정보"
-   ],
-   "related_topics": [
-    "이엘",
-    "나혼산",
-    "공개"
-   ],
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
    "first_seen": "2027-01-02T16:10:19+09:00",
    "last_seen": "2027-01-02T18:25:18+09:00",
-   "in_realtime": true
+   "in_realtime": false
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "국채",
-   "heat_score": 76,
+   "heat_score": 72,
    "peak_heat": 84,
    "appearances": 11,
    "best_rank": 1,
@@ -1151,23 +1168,6 @@
    "related_topics": [],
    "first_seen": "2027-01-02T12:40:18+09:00",
    "last_seen": "2027-01-02T15:10:42+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 10,
-   "keyword": "정전",
-   "heat_score": 75,
-   "peak_heat": 77,
-   "appearances": 11,
-   "best_rank": 2,
-   "total_heat": 754.0,
-   "news_count": 77,
-   "traffic": "100+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-02T12:55:19+09:00",
-   "last_seen": "2027-01-02T15:25:18+09:00",
    "in_realtime": false
   }
  ],
