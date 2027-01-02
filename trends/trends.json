@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-02",
- "updated_at": "2027-01-02T14:25:20+09:00",
- "updated_at_unix": 1798867520,
+ "updated_at": "2027-01-02T14:40:19+09:00",
+ "updated_at_unix": 1798868419,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 629,
+   "total": 631,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,7 +33,7 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2027-01-02T14:25:20+09:00"
+  "fetched_at": "2027-01-02T14:40:19+09:00"
  },
  "realtime": [
   {
@@ -137,10 +137,10 @@
    "rank_change": "-",
    "traffic": "200+",
    "heat_score": 80,
-   "news_count": 97,
-   "news_new_1h": 7,
+   "news_count": 99,
+   "news_new_1h": 5,
    "news_provider": "Google News",
-   "summary": "\"청년 첫 주택 취득세 300만원까지 감면…오피스텔도 포함\" — 서울경제TV 등 97건이 함께 보도됐어요.",
+   "summary": "\"비정규직 비중 상승…고령화·청년 정규직 감소\" — 연합뉴스TV 등 99건이 함께 보도됐어요.",
    "related_naver": [
     "청년문화패스",
     "청년미래적금",
@@ -165,7 +165,7 @@
      "from": "news"
     },
     {
-     "label": "달라지는",
+     "label": "비정규직",
      "from": "news"
     },
     {
@@ -187,6 +187,20 @@
    ],
    "articles": [
     {
+     "title": "비정규직 비중 상승…고령화·청년 정규직 감소",
+     "source": "연합뉴스TV",
+     "published_at": "2027-01-02T14:34:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54b1FjNlI1bF8tVE5qM2dMTmZfQzAyTFlaUE5OT3hTdTZ1RWRfTTR1X3U1S2tEUHB5M1p6a0xxdWdoTUs5Uy1QalF1RnJIMXV1SURrR0RrM0F1SjVlc3JZYWZTaTJUTDA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[김장민의 직설] 청년 우경화, 민주진영은 어떻게 대응해야 하나",
+     "source": "미디어피아",
+     "published_at": "2027-01-02T14:26:38+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fbFhaQW5OcEVTeDhqdFk3MmY2UTBYVlNoeTZIeTY1UXVWYnREMU84WXhfT3lpcUlma2lvQjhUWVhpUjhGN2Q1ZW9NUHNXMk1CMjYwY2M3cTNTdU9vTTMzQVp5Sk1zTlJwNDdIamxB?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "청년 첫 주택 취득세 300만원까지 감면…오피스텔도 포함",
      "source": "서울경제TV",
      "published_at": "2027-01-02T14:12:50+09:00",
@@ -201,24 +215,10 @@
      "provider": "google_news"
     },
     {
-     "title": "청년일자리도약장려금 1년 720만원, 1월 25일 확대…2027년 사업주 변경점",
-     "source": "뉴스N연합",
-     "published_at": "2027-01-02T13:31:39+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0yUjE5LWt6X2t2RGNJUllGWjhQNmNkSWVIQjMwV3dkMTlfLW5JeWRwRDlKc18xRFItZEJ4YzdBVEk4UUZKVThGT05R?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "가족 돌보느라 자신을 잊은 청년들…세종 지역사회가 손 내민다",
-     "source": "충청일보",
-     "published_at": "2027-01-02T13:28:05+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tanVvd2FJTnpUYVUwVjhTOE5ScF9hYWgxS25FOTRaOFROeTZ0dkZOWkZlT3NLVTBxb3pfYXVCeHJMOFVTUURlV29wOHRCYzZJOVh2aENmcUVydW90RG95TG1iZDBpVFdhMmtKX1NhNTM?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "성북구 청년문화국 신설에 329명 대규모 인사 > 뉴스",
-     "source": "더코리아",
-     "published_at": "2027-01-02T13:26:35+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE05ampvdUZpMEJlVE5PekVLTmpwckVTRmdzcUlRTHRNeE5wRHlPd1lLSXdwQmo3Tmd1bWo4R1ZqNWVSUWNkSzJ6eThNZw?oc=5",
+     "title": "세종청년미래센터, 세종특별자치시사회보장위원회와 가족돌봄청년 및 고립·은둔 청년 등 위기 청(소)년 지원을 위한 협력체계 구축",
+     "source": "모빅경제",
+     "published_at": "2027-01-02T13:52:32+09:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43T0xUWGszZi1qbHM4TGlmclhXa1diM2dMZzZhMFROMTAwWWI1TlNrUGhZMUppWWI4azBIcUFqZTVJWUthQjV6a0ZZS1VPUnBDWXFOUVFOanRITjhlN1dnNWZqb0g1ZUVGUnNUUDRDUlk?oc=5",
      "provider": "google_news"
     }
    ],
@@ -325,10 +325,10 @@
    "rank_change": "-",
    "traffic": "100+",
    "heat_score": 69,
-   "news_count": 75,
-   "news_new_1h": 3,
+   "news_count": 74,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"[사건 24시]논현동 일대서 정전…5000여 세대 불편·승강기 갇힘 잇따라\" — 경기신문 등 75건이 함께 보도됐어요.",
+   "summary": "\"영하 4도에 인천 논현동 정전…승강기 갇힌 7명 구조\" — 데일리안 등 74건이 함께 보도됐어요.",
    "related_naver": [
     "정전 뜻",
     "정전기",
@@ -375,6 +375,13 @@
    ],
    "articles": [
     {
+     "title": "영하 4도에 인천 논현동 정전…승강기 갇힌 7명 구조",
+     "source": "데일리안",
+     "published_at": "2027-01-02T14:32:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPVHJYN0hqYmRrdG11d1MxXzZuR3NDYXRVOFA3aTQ0S21hRm1vZTJxQkd4b2FXbS1YeWFEY2tVM0ZVdmJDMnlaWVZURmlaMndTR1JNWFphTmVyT2NQZ1VROWluMHdJbjUzTF9FdkxObWNfZWFCSGZka2h5R2pjWk9VN1BXWXlSR3hmVDZRcl9pYS1OVHRpZVBoSTBCWUpuZTFwenFHS0FfLVg3MmtOVFRPRkJYbkxlVngyY0ZhNkJBRzBRUXBFVDh5d0xyTW96c2FWTHpVY2dIYzJ6RU9xbTgtajhHanRYR3FybEs5MUVXV0hGQVAyaUUtWU95dXZiTjIxbFh5NTlvc0NqUTk2eEE?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "[사건 24시]논현동 일대서 정전…5000여 세대 불편·승강기 갇힘 잇따라",
      "source": "경기신문",
      "published_at": "2027-01-02T14:00:50+09:00",
@@ -401,13 +408,6 @@
      "published_at": "2027-01-02T13:23:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EbUEyaG5CcG0ydkYyZHk3NVZMUE5yelBRMk1hZU9QMEl0RUpBbTlWSEQzUGRFUE00UmhUVmFrWmlFcmwzV1VuZThrS1JjN0JSLVFwWFA3aHFkWmc?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "인천 논현동 일대 정전…5000여세대 공급 차질",
-     "source": "재경일보",
-     "published_at": "2027-01-02T12:52:26+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5oWS1ZYzdERmc2eGpoQkhRVzRKQUJNanViZE5DYWczUlZrcTU2bm9heUpQSnRUUEhtZUNQdTVPZjBUNWFodUs0ajVZOA?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T11:50:00+09:00"
@@ -419,10 +419,10 @@
    "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 70,
-   "news_count": 28,
-   "news_new_1h": 3,
+   "news_count": 29,
+   "news_new_1h": 4,
    "news_provider": "Google News",
-   "summary": "\"미국, 이란 대규모 공습 재개… 모즈타바 하메네이 생사 불투명, 호르무즈 해협…\" — 기독일보 등 28건이 함께 보도됐어요.",
+   "summary": "\"미군, 이란 혁명수비대 거점 섬에 '초대형 폭탄' MOAB 투하\" — 프리진경제 등 29건이 함께 보도됐어요.",
    "related_naver": [
     "moabird",
     "MOAB 폭탄",
@@ -469,6 +469,20 @@
    ],
    "articles": [
     {
+     "title": "미군, 이란 혁명수비대 거점 섬에 '초대형 폭탄' MOAB 투하",
+     "source": "프리진경제",
+     "published_at": "2027-01-02T14:27:36+09:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VeTV2TF8xaXB4bTgzZmJNYm1pXzlpd19pV0NRWDI0dE44eVBjQ2s0cWthOWxOaGtZSG1vZWRhMklHLTV2ekxCY1ctN18yTU5qY3FIZUFKUTNDaWhjOXdmX2JJUkpmeWs2OHdUdA?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "[포토] 미국·이스라엘, 이란 공습 장면 공개",
+     "source": "한겨레",
+     "published_at": "2027-01-02T14:24:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdXdBMlROMkprV1lQSlluNy1ieVhmRnlHamhWZFBUQWxHZm1mV2RuSWV1cmV6dzl1SmJsYk5ScU5nbHZ4ZjJfV01ySV9UMHFhelUzOGtIZF9YM0d4aTdMR0ZTeFdrdGoxekxDbzJvVndmazRpcW9FTmhZVi1yNXVWdjRR?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "미국, 이란 대규모 공습 재개… 모즈타바 하메네이 생사 불투명, 호르무즈 해협에 MOAB 투하",
      "source": "기독일보",
      "published_at": "2027-01-02T14:17:44+09:00",
@@ -487,20 +501,6 @@
      "source": "Laodong.vn",
      "published_at": "2027-01-02T13:32:52+09:00",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZjV6THZ0djMzUXF6a1JKdVdkbTZwZXdySTU2YzRqaGZlYlVWWjB5MF9mOTVGczFMU1QzQXV3SGtzbHJuNktUWkNJS2Q4TFdMYkRoMFhVaFp3bE5oNUJfTWlnX1ptbnk2Z3prTFZzWU1HTHNLZ3pQeHplX2ItXzJtbVU3U09PbkxCZTFQY2xMLV9vVllwVGRsV1dOWHFKXzZE?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "이란 최고위층 동시 겨냥... 美 ‘모든 폭탄의 어머니’ 투하",
-     "source": "조선일보",
-     "published_at": "2027-01-02T13:24:25+09:00",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWTZncnlPeDI1UlpkOC1kWXh4bVRoR1dOQ1NCRzJWSFpUbV9fOVc3d0R4aWlXbUNPbklkbzgzak1iUTI2OW90ZFBRaHpBV0J1WG5qX3Q1eUhScTNWV1VhcTFQd0RNcWNYMHBQZGxBeXBvU2kwSDRRY2Y1RHhRanVTdmRBQVM?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "미국 군은 최근 이란 공격에 '역대 최강의 폭탄'을 사용했습니다.",
-     "source": "Vietnam.vn",
-     "published_at": "2027-01-02T13:22:49+09:00",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ3hOeU5SQUZIdDdWVzIyenFBNzV4RUZqb3cxX0ZaX090UlpFcjVDSjhGa2pKQVp3UEVJZ0V2UGhDUTBPelBka2tYN0FUelYyZjhuUHlvcXlOVXFCSDBjekEwUGgzamdqR19nSVpVMV9ORmY4dURKUzg3MXpwWUtkTUN1V3AydmtLYlNVVFJ0Q1JYYjdGWWh0cUEzU0xCZFBNUlV0Xw?oc=5",
      "provider": "google_news"
     }
    ],
@@ -608,7 +608,7 @@
    "traffic": "2000+",
    "heat_score": 75,
    "news_count": 100,
-   "news_new_1h": 6,
+   "news_new_1h": 5,
    "news_provider": "Google News",
    "summary": "\"도박으로 1000만원 잃자 ‘홧김에’…PC방에 불 지르려 한 50대\" — 서울경제 등 100건이 함께 보도됐어요.",
    "related_naver": [
@@ -704,7 +704,7 @@
    "news_count": 91,
    "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"이란 공습에 가상자산 3억달러 청산…비트코인 어디까지 밀리나\" — 핀포인트뉴스 등 91건이 함께 보도됐어요.",
+   "summary": "\"코인 한파에 거래 판도 급변…비트코인·이더리움 희비\" — 경북매일 등 91건이 함께 보도됐어요.",
    "related_naver": [
     "자산형성포털",
     "자산 뜻",
@@ -751,6 +751,13 @@
    ],
    "articles": [
     {
+     "title": "코인 한파에 거래 판도 급변…비트코인·이더리움 희비",
+     "source": "경북매일",
+     "published_at": "2027-01-02T14:10:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBweHQyS2JnN29odF96LUlMTEdMRk1LdUhmNjBBdWVjbHkwU3hiS0EzZ1FrNnoteVZUNV9JLWVCcjNfXzVHSTI3UExOWWNsRXo3SFdIVzl0dUQ5dw?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "이란 공습에 가상자산 3억달러 청산…비트코인 어디까지 밀리나",
      "source": "핀포인트뉴스",
      "published_at": "2027-01-02T14:06:47+09:00",
@@ -777,13 +784,6 @@
      "published_at": "2027-01-02T12:30:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE52YjBFcEhzeE9wTE0wdWVmOFBXS3dnb2Y1REttY0ZrdkZhTkw2bElGUjYxT2RnbGFvN05LamItY2RTaFZsMUdSUTdVX21wQndKd1J3NzNvallzeUNZZGNUQTdmMXBpYi1TRC1oLWMxOE04dw?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "소득 격차는 줄고 자산 격차는 확대…자산 불평등의 75.7%는 부동산",
-     "source": "https://www.sisaworld.kr/",
-     "published_at": "2027-01-02T11:28:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rUmtkcTZrQUZ6M3V1RGRLaTdBU3BOZEgyN2tqY3gzNHg0dHpRYlFWc0tEenZBUlVJdjcyZW9USVZBNGlSZGdEVDJfZjFDVnJ0ZFVmXy1hVVIzeDJkWEExbTZIbWp5Nlp4Q0E?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T11:10:00+09:00"
@@ -798,7 +798,7 @@
    "news_count": 99,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"\"9분 만에 삭제한 글 하나로 내 인생 박탈\"...해임 통보받은 이수정, 결국…\" — 파이낸셜뉴스 등 99건이 함께 보도됐어요.",
+   "summary": "\"'李대통령 아들 병역면제 허위 글' 이수정 \"9분 만에 삭제한 글로 인생 박탈\"\" — 프레시안 등 99건이 함께 보도됐어요.",
    "related_naver": [
     "이수정 교수",
     "이수정 쇼호스트",
@@ -815,11 +815,11 @@
      "from": "news"
     },
     {
-     "label": "교수",
+     "label": "아들",
      "from": "news"
     },
     {
-     "label": "아들",
+     "label": "교수",
      "from": "news"
     },
     {
@@ -845,10 +845,10 @@
    ],
    "articles": [
     {
-     "title": "\"9분 만에 삭제한 글 하나로 내 인생 박탈\"...해임 통보받은 이수정, 결국 칼 빼들었다",
-     "source": "파이낸셜뉴스",
-     "published_at": "2027-01-02T04:30:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNUWlIaVlZYzU5eEJMVGZLZW9YdWU4UkRHbmVHRFNKZzQ2SHQ0TTllZ3YtQ1kyNmxvX3d3cldFclhCcG9BTVJFQzhpVGJocS1kS3JyY3k1QXgwQQ?oc=5",
+     "title": "'李대통령 아들 병역면제 허위 글' 이수정 \"9분 만에 삭제한 글로 인생 박탈\"",
+     "source": "프레시안",
+     "published_at": "2027-01-02T08:04:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGNkRkaXQxeE51aTFOcFA5VmNKelV4cVRXcHNBUllZYl9QeDFRZ2ZOXzc1U21PTjBaYUY3NVBjSXROQ2RQSEdVVDBuU1g4Z1Ata2ZTbDUxeVdYNkZEUW1ScFdKSE1TYlhWWWtB?oc=5",
      "provider": "google_news"
     },
     {
@@ -981,15 +981,15 @@
    "keyword": "엄지성",
    "heat_score": 100,
    "peak_heat": 100,
-   "appearances": 20,
+   "appearances": 19,
    "best_rank": 1,
-   "total_heat": 1727.0,
+   "total_heat": 1631.0,
    "news_count": 11,
    "traffic": "2000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-02T03:10:18+09:00",
+   "first_seen": "2027-01-02T03:25:37+09:00",
    "last_seen": "2027-01-02T07:40:31+09:00",
    "in_realtime": false
   },
@@ -998,15 +998,15 @@
    "keyword": "종합병원",
    "heat_score": 85,
    "peak_heat": 84,
-   "appearances": 19,
+   "appearances": 18,
    "best_rank": 3,
-   "total_heat": 1465.0,
+   "total_heat": 1387.0,
    "news_count": 81,
    "traffic": "500+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-02T03:10:18+09:00",
+   "first_seen": "2027-01-02T03:25:37+09:00",
    "last_seen": "2027-01-02T07:25:20+09:00",
    "in_realtime": false
   },
@@ -1015,73 +1015,56 @@
    "keyword": "롯데하이마트",
    "heat_score": 83,
    "peak_heat": 85,
-   "appearances": 19,
-   "best_rank": 3,
-   "total_heat": 1434.0,
+   "appearances": 18,
+   "best_rank": 4,
+   "total_heat": 1349.0,
    "news_count": 69,
    "traffic": "500+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-02T03:10:18+09:00",
+   "first_seen": "2027-01-02T03:25:37+09:00",
    "last_seen": "2027-01-02T07:25:20+09:00",
    "in_realtime": false
   },
   {
    "rank": 4,
-   "keyword": "al-nassr vs al-hilal",
-   "heat_score": 75,
-   "peak_heat": 85,
-   "appearances": 18,
-   "best_rank": 1,
-   "total_heat": 1302.0,
-   "news_count": 21,
-   "traffic": "500+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-02T03:10:18+09:00",
-   "last_seen": "2027-01-02T07:10:20+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 5,
    "keyword": "알나스르 대 알힐랄",
    "heat_score": 75,
    "peak_heat": 83,
-   "appearances": 18,
+   "appearances": 17,
    "best_rank": 5,
-   "total_heat": 1302.0,
+   "total_heat": 1224.0,
    "news_count": 43,
    "traffic": "1000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-02T03:10:18+09:00",
+   "first_seen": "2027-01-02T03:25:37+09:00",
+   "last_seen": "2027-01-02T07:10:20+09:00",
+   "in_realtime": false
+  },
+  {
+   "rank": 5,
+   "keyword": "al-nassr vs al-hilal",
+   "heat_score": 75,
+   "peak_heat": 85,
+   "appearances": 17,
+   "best_rank": 1,
+   "total_heat": 1223.0,
+   "news_count": 21,
+   "traffic": "500+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2027-01-02T03:25:37+09:00",
    "last_seen": "2027-01-02T07:10:20+09:00",
    "in_realtime": false
   },
   {
    "rank": 6,
-   "keyword": "배준호",
-   "heat_score": 67,
-   "peak_heat": 76,
-   "appearances": 17,
-   "best_rank": 6,
-   "total_heat": 1161.0,
-   "news_count": 12,
-   "traffic": "500+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-02T03:10:18+09:00",
-   "last_seen": "2027-01-02T06:55:18+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 7,
    "keyword": "서울역",
-   "heat_score": 65,
+   "heat_score": 68,
    "peak_heat": 100,
    "appearances": 12,
    "best_rank": 1,
@@ -1096,9 +1079,26 @@
    "in_realtime": false
   },
   {
+   "rank": 7,
+   "keyword": "배준호",
+   "heat_score": 67,
+   "peak_heat": 76,
+   "appearances": 16,
+   "best_rank": 6,
+   "total_heat": 1088.0,
+   "news_count": 12,
+   "traffic": "500+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2027-01-02T03:25:37+09:00",
+   "last_seen": "2027-01-02T06:55:18+09:00",
+   "in_realtime": false
+  },
+  {
    "rank": 8,
    "keyword": "리즈 유나이티드 대 에버턴",
-   "heat_score": 49,
+   "heat_score": 52,
    "peak_heat": 83,
    "appearances": 11,
    "best_rank": 1,
@@ -1114,32 +1114,15 @@
   },
   {
    "rank": 9,
-   "keyword": "브리스틀 시티 대 웨스트 햄",
-   "heat_score": 47,
-   "peak_heat": 66,
-   "appearances": 14,
-   "best_rank": 7,
-   "total_heat": 818.0,
-   "news_count": 17,
-   "traffic": "500+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-02T03:10:18+09:00",
-   "last_seen": "2027-01-02T06:10:21+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 10,
    "keyword": "자산",
-   "heat_score": 43,
+   "heat_score": 50,
    "peak_heat": 97,
-   "appearances": 9,
+   "appearances": 10,
    "best_rank": 2,
-   "total_heat": 734.0,
+   "total_heat": 809.0,
    "news_count": 91,
    "traffic": "5000+",
-   "summary": "\"이란 공습에 가상자산 3억달러 청산…비트코인 어디까지 밀리나\" — 핀포인트뉴스 등 91건이 함께 보도됐어요.",
+   "summary": "\"코인 한파에 거래 판도 급변…비트코인·이더리움 희비\" — 경북매일 등 91건이 함께 보도됐어요.",
    "related_naver": [
     "자산형성포털",
     "자산 뜻",
@@ -1151,7 +1134,32 @@
     "비트코인"
    ],
    "first_seen": "2027-01-02T12:25:18+09:00",
-   "last_seen": "2027-01-02T14:25:20+09:00",
+   "last_seen": "2027-01-02T14:40:19+09:00",
+   "in_realtime": true
+  },
+  {
+   "rank": 10,
+   "keyword": "불",
+   "heat_score": 48,
+   "peak_heat": 90,
+   "appearances": 10,
+   "best_rank": 1,
+   "total_heat": 790.0,
+   "news_count": 100,
+   "traffic": "2000+",
+   "summary": "\"도박으로 1000만원 잃자 ‘홧김에’…PC방에 불 지르려 한 50대\" — 서울경제 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "불후의명곡",
+    "불 환율",
+    "불가리"
+   ],
+   "related_topics": [
+    "없어",
+    "인명피해",
+    "대피"
+   ],
+   "first_seen": "2027-01-02T12:25:18+09:00",
+   "last_seen": "2027-01-02T14:40:19+09:00",
    "in_realtime": true
   }
  ],
