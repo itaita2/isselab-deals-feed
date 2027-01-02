@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-02",
- "updated_at": "2027-01-02T12:55:19+09:00",
- "updated_at_unix": 1798862119,
+ "updated_at": "2027-01-02T13:10:20+09:00",
+ "updated_at_unix": 1798863020,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 696,
+   "total": 700,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,14 +33,14 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2027-01-02T12:55:19+09:00"
+  "fetched_at": "2027-01-02T13:10:20+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "최정훈",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 1,
+   "rank_change": "-",
    "traffic": "2000+",
    "heat_score": 79,
    "news_count": 7,
@@ -133,8 +133,8 @@
   {
    "rank": 2,
    "keyword": "정전",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 77,
    "news_count": 72,
@@ -227,12 +227,12 @@
   {
    "rank": 3,
    "keyword": "아파트",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "5000+",
    "heat_score": 94,
    "news_count": 100,
-   "news_new_1h": 3,
+   "news_new_1h": 4,
    "news_provider": "Google News",
    "summary": "\"월세 4000만원 시대…서울 아파트 평균 월세도 170만원 넘었다\" — 핀포인트뉴스 등 100건이 함께 보도됐어요.",
    "related_naver": [
@@ -271,11 +271,11 @@
      "from": "suggest"
     },
     {
-     "label": "아파트 시뮬레이터",
+     "label": "아파트 시세",
      "from": "suggest"
     },
     {
-     "label": "아파트 노래",
+     "label": "아파트 시뮬레이터",
      "from": "suggest"
     }
    ],
@@ -295,6 +295,13 @@
      "provider": "google_news"
     },
     {
+     "title": "동대문구 아파트 94곳, 종이팩 분리배출 의무화",
+     "source": "동대문 이슈",
+     "published_at": "2027-01-02T12:20:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uVmJXMWtuMXhlb1NjWkhvVkU4X182Y25vTDZ4MVFnd0p1RC0yX3kxRE5lSnE1UlRKVXljeXlnUksxU2k4MHpnNzJQT1pHR2JyRXZKeGZhZURYYkQta3VxREpn?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "한파속 인천 논현동 일대 정전…800세대 아파트 등 큰 불편",
      "source": "뉴시스",
      "published_at": "2027-01-02T12:15:49+09:00",
@@ -302,17 +309,10 @@
      "provider": "google_news"
     },
     {
-     "title": "[하우징타임즈 TV]대치동 우성1·2차아파트 재건축, 정비구역 지정",
-     "source": "하우징타임즈",
-     "published_at": "2027-01-02T11:35:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wRDFIWEZvTHBfQ25jWjhZbTJQbEszSzlOTHExZE5SbUV2aTJLVHhDUWpwNkVEQWpoaldrbHBWVHBaTGZyNGd5T3JDbzlFelBKOHg3MFJIMmtyai1uU3p5cUNqczdFeXR1RXhGa2JXSnI?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "전국 아파트값 상승세 주춤 … 부천은 0.08% 상승",
-     "source": "부천포커스",
-     "published_at": "2027-01-02T11:14:43+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqR3duQWZqdExGZFlZQ0RRMl9tS045VWMwd2dibF9ldEdfYkNhN0hmbHpQNUFHSHgzdWZfenVmLWR0ZVFqZTRCMVBaU2RsVmxCam9PRlZVUEhNLVdTc1MwQ1IzdlNia1ZnYmc?oc=5",
+     "title": "월세만 1년에 무려 ‘4억8000만원’…서울 최고가 찍은 아파트 어디길래",
+     "source": "서울경제",
+     "published_at": "2027-01-02T11:39:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YUzI5ZDNTYW9TNXhjdGlzTUVZOFlXaTd4VlRlZUtNZTdvUUFSZHZkWHh2RkxJNEQ4TDJpS3FkeVB3R184RzZXVGF5ZUtzU0tFTmfSAVNBVV95cUxNRFVSQkIxMzNHYkJVRldlOUprODcwb1NVS0xYR1czMGVRY3QyTHNHTnRzQVRDQ3V1Uk9iY3JqU21VaTE1NjRUUWRDSC1hZ3BFVEhfRQ?oc=5",
      "provider": "google_news"
     }
    ],
@@ -321,14 +321,14 @@
   {
    "rank": 4,
    "keyword": "moab",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "500+",
-   "heat_score": 71,
-   "news_count": 24,
+   "heat_score": 72,
+   "news_count": 27,
    "news_new_1h": 8,
    "news_provider": "Google News",
-   "summary": "\"美, 이란 공습에 '모든 폭탄의 어머니' MOAB 투하…작전명 '진정한 동맹'\" — 위키리크스한국 등 24건이 함께 보도됐어요.",
+   "summary": "\"트럼프, 이란에 '모든 폭탄의 어머니' 9.8톤 초대형 폭탄 투하…“이란 최고…\" — 위키트리 등 27건이 함께 보도됐어요.",
    "related_naver": [
     "moabird",
     "MOAB 폭탄",
@@ -375,6 +375,13 @@
    ],
    "articles": [
     {
+     "title": "트럼프, 이란에 '모든 폭탄의 어머니' 9.8톤 초대형 폭탄 투하…“이란 최고지도자 회의 추정 장소 공습”",
+     "source": "위키트리",
+     "published_at": "2027-01-02T13:02:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYbUFCS0t0b0ptenRQb2NfUlBxV0pOMVFGRmFRMzgtMHVXY1FKMWZwQ1hSRVNQbnN5eXJOZ1NZQTJQX1pTQXgzMEEzQnhPWTZFWlp4bmxB?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "美, 이란 공습에 '모든 폭탄의 어머니' MOAB 투하…작전명 '진정한 동맹'",
      "source": "위키리크스한국",
      "published_at": "2027-01-02T12:37:45+09:00",
@@ -401,13 +408,6 @@
      "published_at": "2027-01-02T12:17:42+09:00",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PX1YzSEQwWll6bnBoN0FLRVR3d2VxZW5DT1NqRkV0dFc3VG96WG5DNW5JODZHVmtZaV81c3dCUHBZYnNoUlVhdmJKWVRQTkVLYXljUmk4eUtYZ1ZaRjNxZGQ3WXhXeGlfVDRrcFZR?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "트럼프, 이란에 ‘모든 폭탄의 어머니’ MOAB 쐈다…10년만에 첫 사용",
-     "source": "매일경제",
-     "published_at": "2027-01-02T12:16:31+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTWGJ0UERGejFJUzlBdHhFTGZpT1ZqRXZlbUd1NmVSYXhrNkI1dGNPOWRwVG1tbHJ2LTh2YlJoTUl3Mm1lS3hWYkx1VUJsMmJLTFE?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T11:40:00+09:00"
@@ -415,12 +415,12 @@
   {
    "rank": 5,
    "keyword": "국채",
-   "prev_rank": 1,
-   "rank_change": "▼4",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 72,
    "news_count": 90,
-   "news_new_1h": 1,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"中경제, '추락 신호' 경고…국채금리, 대출증가세 '하락'\" — SBS Biz 등 90건이 함께 보도됐어요.",
    "related_naver": [
@@ -509,8 +509,8 @@
   {
    "rank": 6,
    "keyword": "불",
-   "prev_rank": 2,
-   "rank_change": "▼4",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 77,
    "news_count": 100,
@@ -584,17 +584,17 @@
      "provider": "google_news"
     },
     {
+     "title": "'레임덕 직면' 초조한 트럼프의 선택...이란 보복 불 지피나 [자막뉴스]",
+     "source": "YTN",
+     "published_at": "2027-01-02T11:36:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Yc1JIbjE1bkdqdkN2Wmd4ZXdFeTFUUnBZU2xTQnp2MXVGbm5SQmtsVnVFRmwyWUpiVUo4UVlhNFBvM2QtU0lYbTRWTHNDMlVjem9laENfWWFRNDhYd2c?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "캐시 우드, 암호화폐 관련주 매수 확대···서클·코인베이스·불리쉬 담고 아마존·팔란티어 축소",
      "source": "Benzinga",
      "published_at": "2027-01-02T11:03:45+09:00",
      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNZjQwMmIzQi1pUWtaSmRtOXFTRE8wQWMta09FX19IOTRFRVVINVBlWEJNX2RQTVNkOVhTa21HX1Bab3F5WWp1RFJMaUNYVmE1TUN4Q0hDaDYxenlIZzFMSWtXaFpBdGFsWTJIUWZiVG43azhnMVc2NU9NNHp5RG8yWnF0SDBnR0VHQ2R3RVFYS052X1FyU19SdlZBZkZkS3VoM2RObGJaa29pSFFCR2N1cDdacWYxMC1tcGU4TFFvTnNxSTJBMHVYcUpFd3J6LWNuWGVaQkFmQ2N3VllKUjl4aUx6cGhHVlhFVXIxVnlHQzRaWEFKLXF2MVc4OUdqVTRqUlFmZ2hzVVBZZTFOR0E1VmZsNlF5WHpCcnZFb0R2czhHNFJrWEdHVnBndnVnaFdMdDlJZkUxbVNrQ1Rm?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "순천 제강공장서 화재…인명피해 없어",
-     "source": "연합뉴스",
-     "published_at": "2027-01-02T10:53:36+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82X0RicjJHOHNVeldBeWVjNkp1MzFCUU9TVGRCcnRnWTNVTjJyWGxfd2R0V0NfTzBtTlAxdTEyTDVUSGpsczlCdWplbEZrYUcxSmI1Q2VjZE50Y1nSAWBBVV95cUxQYlBFbHJ0LXgtLVBKeGxfTmNtN19qZl9jbWQwRTgzREpqemVNb1BPRjV1QURueF8yakRBVGhYUVdSY1BWV1pXclNyeXA3cGRNNElQYXE4WjZjcW9oeE5JSVE?oc=5",
      "provider": "google_news"
     }
    ],
@@ -603,14 +603,14 @@
   {
    "rank": 7,
    "keyword": "자산",
-   "prev_rank": 3,
-   "rank_change": "▼4",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "2000+",
    "heat_score": 77,
    "news_count": 93,
-   "news_new_1h": 1,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"[2026결산③] 연내 입법 무산된 디지털자산법\" — 디지털애셋 등 93건이 함께 보도됐어요.",
+   "summary": "\"[美 이란공격 재개] '탄광 속 카나리아' 비트코인 급락세\" — 연합뉴스 등 93건이 함께 보도됐어요.",
    "related_naver": [
     "자산형성포털",
     "자산 뜻",
@@ -635,7 +635,7 @@
      "from": "news"
     },
     {
-     "label": "황성엽",
+     "label": "비트코인",
      "from": "news"
     },
     {
@@ -656,6 +656,13 @@
     }
    ],
    "articles": [
+    {
+     "title": "[美 이란공격 재개] '탄광 속 카나리아' 비트코인 급락세",
+     "source": "연합뉴스",
+     "published_at": "2027-01-02T12:56:09+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRVTVQdHdSdHhXMThwRy0tZU9fUGF2eUZCQUhyNHZqeHU0cThmRWtWQWY0dHJRM0ZnMXk2aDBPTTJjS3Vzc19YLTZMWFg3OGdqTkp0N3d0N1Y3aW_SAWBBVV95cUxONDV0eFNwYWZLdnRzRWZtajRVdGNEaEkwLWlpaV8wdFhwZV80RGFkRmQtRV9pTW1mZ3l0R2hYUTN3MTd6cnlhRVdob0ZRbkNHVmdzSTRwa05kbGRaZko1cnY?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "[2026결산③] 연내 입법 무산된 디지털자산법",
      "source": "디지털애셋",
@@ -683,13 +690,6 @@
      "published_at": "2027-01-02T10:12:55+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WWFRQdkt5aDhlbmtBQVF1SldfU1Aybm9NOEZwbzlVajBPckc5NVJIVGhlUzR3MkNJaGRnajIzWWF5QWRFOTUyYkFoME1YcHg3QW5hTmxR?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "송년·신년 특별기획 ⑨ ❙ 2026, 기독교의 전환점: 독일 교회의 자산 ·재정 구조조정",
-     "source": "뉴스앤넷",
-     "published_at": "2027-01-02T09:36:57+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1VldJdEFza0drRGduMjlsN3RRbDhWSWZ4dHBEWVVNVUpESGlNTmFaT1ctdkpwSnZELTNTV3ZTcmNfb0djNjA3eEIxY0tWQ0tZRjJsODdGZUVtM211U2NOWGt5Njg3VW03b3c?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T11:10:00+09:00"
@@ -697,14 +697,14 @@
   {
    "rank": 8,
    "keyword": "이수정",
-   "prev_rank": 4,
-   "rank_change": "▼4",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 64,
-   "news_count": 99,
+   "news_count": 100,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"\"9분 만에 삭제한 글 하나로 내 인생 박탈\"...해임 통보받은 이수정, 결국…\" — 파이낸셜뉴스 등 99건이 함께 보도됐어요.",
+   "summary": "\"\"9분 만에 삭제한 글 하나로 내 인생 박탈\"...해임 통보받은 이수정, 결국…\" — 파이낸셜뉴스 등 100건이 함께 보도됐어요.",
    "related_naver": [
     "이수정 교수",
     "이수정 쇼호스트",
@@ -772,17 +772,17 @@
      "provider": "google_news"
     },
     {
-     "title": "'교수 해임' 이수정 \"9분 만에 삭제한 글로 27년 인생 박탈\"",
-     "source": "한국경제",
-     "published_at": "2027-01-01T14:32:22+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45YnV5SEpPM3U2QWlxbkh1TzZJNFRMZmNIUlFmU2lMVzl1bThLenhBZmZkOUI0OU9ITy1rRnplNmpiWThrU3pRUjBsSGJHd1M0Y0YyWHdDb0FYZw?oc=5",
-     "provider": "google_news"
-    },
-    {
      "title": "벌금형 ‘해임’ 이수정 “9분 만에 삭제된 게시물로 인생 박탈”",
      "source": "한겨레",
      "published_at": "2027-01-01T14:15:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XWUdsWFJGY1o3U0g5OGNNNkNUX2RHaEQwdzRmOFl6MXJXbkNUVy1ucnVPcGtSU1NySkQtZkVxQjEyX0p1Sk1yRm9kN3Q2djdBb0s2NWR4cEREbWZSRUduMnZwcmJLNW5NWU5kRVQ3X1hDVWRo?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "’교수 해임’ 이수정 “9분 만에 삭제한 글로 27년 인생 박탈“",
+     "source": "연합뉴스TV",
+     "published_at": "2027-01-01T13:33:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hUDJ6TFBvZkFhVFNBNXBjZWxJbVdROWJtQWxFcFdqUFp0My1QWVVnb20tMm1sVEFkTWZiUVFMTDFraGQxWDVFN3AxRTF3Ul8zZ0djaVpPcFRBS1MwQVRTNW9YdUhxQWs?oc=5",
      "provider": "google_news"
     }
    ],
@@ -791,8 +791,8 @@
   {
    "rank": 9,
    "keyword": "강성연",
-   "prev_rank": 5,
-   "rank_change": "▼4",
+   "prev_rank": 9,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 44,
    "news_count": 11,
@@ -883,8 +883,8 @@
   {
    "rank": 10,
    "keyword": "광명시",
-   "prev_rank": 6,
-   "rank_change": "▼4",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 58,
    "news_count": 100,
@@ -1029,23 +1029,6 @@
   },
   {
    "rank": 4,
-   "keyword": "배준호",
-   "heat_score": 80,
-   "peak_heat": 79,
-   "appearances": 23,
-   "best_rank": 1,
-   "total_heat": 1614.0,
-   "news_count": 12,
-   "traffic": "500+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-02T01:40:22+09:00",
-   "last_seen": "2027-01-02T06:55:18+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 5,
    "keyword": "알나스르 대 알힐랄",
    "heat_score": 80,
    "peak_heat": 83,
@@ -1062,7 +1045,7 @@
    "in_realtime": false
   },
   {
-   "rank": 6,
+   "rank": 5,
    "keyword": "al-nassr vs al-hilal",
    "heat_score": 76,
    "peak_heat": 85,
@@ -1079,19 +1062,36 @@
    "in_realtime": false
   },
   {
+   "rank": 6,
+   "keyword": "배준호",
+   "heat_score": 76,
+   "peak_heat": 79,
+   "appearances": 22,
+   "best_rank": 1,
+   "total_heat": 1535.0,
+   "news_count": 12,
+   "traffic": "500+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2027-01-02T01:55:26+09:00",
+   "last_seen": "2027-01-02T06:55:18+09:00",
+   "in_realtime": false
+  },
+  {
    "rank": 7,
    "keyword": "브리스틀 시티 대 웨스트 햄",
-   "heat_score": 60,
+   "heat_score": 56,
    "peak_heat": 66,
-   "appearances": 20,
+   "appearances": 19,
    "best_rank": 3,
-   "total_heat": 1198.0,
+   "total_heat": 1134.0,
    "news_count": 17,
    "traffic": "500+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-02T01:40:22+09:00",
+   "first_seen": "2027-01-02T01:55:26+09:00",
    "last_seen": "2027-01-02T06:10:21+09:00",
    "in_realtime": false
   },
@@ -1115,34 +1115,34 @@
   {
    "rank": 9,
    "keyword": "네옴 sc 대 알아흘리 사우디",
-   "heat_score": 53,
+   "heat_score": 49,
    "peak_heat": 64,
-   "appearances": 18,
+   "appearances": 17,
    "best_rank": 4,
-   "total_heat": 1057.0,
+   "total_heat": 994.0,
    "news_count": 33,
    "traffic": "200+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-02T01:40:22+09:00",
+   "first_seen": "2027-01-02T01:55:26+09:00",
    "last_seen": "2027-01-02T05:40:20+09:00",
    "in_realtime": false
   },
   {
    "rank": 10,
    "keyword": "스완지 시티 대 찰턴",
-   "heat_score": 47,
+   "heat_score": 44,
    "peak_heat": 64,
-   "appearances": 16,
+   "appearances": 15,
    "best_rank": 5,
-   "total_heat": 944.0,
+   "total_heat": 885.0,
    "news_count": 16,
    "traffic": "1000+",
    "summary": "",
    "related_naver": [],
    "related_topics": [],
-   "first_seen": "2027-01-02T01:40:22+09:00",
+   "first_seen": "2027-01-02T01:55:26+09:00",
    "last_seen": "2027-01-02T05:10:18+09:00",
    "in_realtime": false
   }
