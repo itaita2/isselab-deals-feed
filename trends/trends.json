@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-02",
- "updated_at": "2027-01-02T10:10:22+09:00",
- "updated_at_unix": 1798852222,
+ "updated_at": "2027-01-02T10:25:18+09:00",
+ "updated_at_unix": 1798853118,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 650,
+   "total": 698,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,20 +33,114 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2027-01-02T10:10:22+09:00"
+  "fetched_at": "2027-01-02T10:25:18+09:00"
  },
  "realtime": [
   {
    "rank": 1,
-   "keyword": "구해줘! 홈즈",
+   "keyword": "동아일보",
    "prev_rank": null,
    "rank_change": "NEW",
-   "traffic": "200+",
-   "heat_score": 85,
-   "news_count": 39,
+   "traffic": "2000+",
+   "heat_score": 100,
+   "news_count": 100,
+   "news_new_1h": 4,
+   "news_provider": "Google News",
+   "summary": "\"美 이란 공습 ‘장기전’ 태세…CNN “3~7일 지속될 듯”\" — 동아일보 등 100건이 함께 보도됐어요.",
+   "related_naver": [
+    "동아일보 신춘문예",
+    "동아일보 구독",
+    "동아일보 오늘의운세",
+    "동아일보뉴스",
+    "어린이 동아일보",
+    "동아일보 인사",
+    "동아일보사",
+    "동아일보운세"
+   ],
+   "related_topics": [
+    {
+     "label": "새해",
+     "from": "news"
+    },
+    {
+     "label": "첫날",
+     "from": "news"
+    },
+    {
+     "label": "트럼프",
+     "from": "news"
+    },
+    {
+     "label": "이란",
+     "from": "news"
+    },
+    {
+     "label": "동아일보 오늘의 운세",
+     "from": "suggest"
+    },
+    {
+     "label": "동아일보 신춘문예",
+     "from": "suggest"
+    },
+    {
+     "label": "동아일보 신춘문예 2027",
+     "from": "suggest"
+    },
+    {
+     "label": "동아일보 나무위키",
+     "from": "suggest"
+    }
+   ],
+   "articles": [
+    {
+     "title": "美 이란 공습 ‘장기전’ 태세…CNN “3~7일 지속될 듯”",
+     "source": "동아일보",
+     "published_at": "2027-01-02T10:06:28+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wdWVRZTBodjFjTjFzYl9DUW5kUlRMRUxpeGpBU3BETV94TXB4SzEwN0FJVzZ6UVpJNTh5Q2htV1lFZElMdWowQmphMW13dXJWcVg1dTFKX3FnVEhsbmozOHJpY3h4RnFlRmhZcVdyM1F4ZnfSAWZBVV95cUxPZkZzWUN5M2lGTFRWeGRWOTVERXNuS25BcnpOdkkwdzB3cUhON2drYmtnWlh4WGszc0VQX0RwcEQ4VlIycVI2UmUyTXZvX3QzMzczaktrOUh5RllEOUNqdmptWngxaGc?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "93차례 극단선택 허위신고, 경찰 폭행까지…30대 여성 징역형 집유",
+     "source": "동아일보",
+     "published_at": "2027-01-02T10:05:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qVl8xWEtnRWk1Vm44S3RwZmt5Mi1CdmstazlhTWR4U1VTc3hRZnY2WmlQZUp6LUh0RHpTWXJWbGY4WmpvRGU2VnQ1c2JzNmE5aFBZZ0o3SDhQcXNRTGxEWDY0RXRNVGNMbFVmbVdRbkVjTWZmeWfSAWZBVV95cUxOaTcyOF85RFhtWDMzdnVkQkZYLXJPcF9UVnJHREZNVmx2R1JVVlhsZjlWWlVpY3lvSTE3bUw0ajRKcDZZS2p4YllfV2pVQTVWSXREbWdHNzhGTjZ1QVowYUZVQXduaFE?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "산업부, 美·이스라엘 이란 공습 재개에 “비상시 가용 가능한 모든 수단 준비”",
+     "source": "동아일보",
+     "published_at": "2027-01-02T10:05:05+09:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kUFFOejNpUDJxYVJYRjUxSk1nUXRFUzd3VE95bm02Z0tBTW00Rkw3T09QRWZVRHJVRU9lOHR0dlpxcWU4NDlRY0tVMGdlMGJ0bmVJT2VZWFEyQUtrTUFwT1RTZUxYa3hoYWNaMllPTWdlM3BVUkHSAWZBVV95cUxQMTVGa2Vqc0lUQktlSF9TazlaLXFuX3NNUzJJYXJpUElTWmZ0ZjluWG9qeHpUVFgwUEUyV3Fvamxxb2VOdEh4VzBpRDlMbU1fd3JPNEV1Q1JpMG92aFBjYWRFY3Iwd3c?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "탄핵소추단, 조희대 가처분 신청 움직임에 “파면 가능성만 높일 것”",
+     "source": "동아일보",
+     "published_at": "2027-01-02T10:04:02+09:00",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wUkdyMG4yM0ZiaEFHZ0hiaXZSbHJFbHdCUUgzSTR2Sl83WnN0US1sMWpsT3pQRTJtVVBwZTI2UnFkdWhwWk9QSWk5SDNRZlpkS0IydFk4ZEhDY25NekxlZTdEVW5oR3JFUVpXODE3ZzdleDJHdjRn0gFmQVVfeXFMTWpnTWppMWdXYmVFZ3dHandxcUt6T19zZEhqRUJMcFYtYXFZNFRXeE9QSlFSb0VvRzJmRVJBQWZFYWhBSzhfbE9Qc2p5OXkwMVlQZkZmc3JVQ2V3Rnc2VlZweGdIX1lR?oc=5",
+     "provider": "google_news"
+    },
+    {
+     "title": "이란 “압도적이고 결정적인 대응 시작”…반격 나서",
+     "source": "동아일보",
+     "published_at": "2027-01-02T09:23:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9fQW5aVUVtX3VTekUxQUV0UWtwVE94cTdXMEVUbEpiVHI0cVVwMUpHaE5ydi1CMllQNlNGYVlhdVJzMzdEU2huMndLb0tIaWZ1Um5zN2RxQUxZRGw0TGdpclpiaXQ1YVo0d001UTdmMVVFZUnSAWZBVV95cUxQcEVXLTFFQ25tcTF5ZXJreFBLeWg5b2JrMWgyOU9fdWhTZUlGWl9NUGhHTmRTTmVQbHVDWm5VOTJ0Ny1TUUFhT04yOHNjREk2X2owV29HSnJHSTV4NE1kdVJ1eVNJOUE?oc=5",
+     "provider": "google_news"
+    }
+   ],
+   "pub_at": "2027-01-02T09:10:00+09:00"
+  },
+  {
+   "rank": 2,
+   "keyword": "구해줘! 홈즈",
+   "prev_rank": 1,
+   "rank_change": "▼1",
+   "traffic": "500+",
+   "heat_score": 84,
+   "news_count": 40,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"구해줘! 홈즈\" — MBC 등 39건이 함께 보도됐어요.",
+   "summary": "\"구해줘! 홈즈\" — MBC 등 40건이 함께 보도됐어요.",
    "related_naver": [
     "구해줘! 홈즈 대구",
     "구해줘! 홈즈 권씨",
@@ -67,12 +161,16 @@
      "from": "news"
     },
     {
+     "label": "김숙",
+     "from": "news"
+    },
+    {
      "label": "집주인",
      "from": "news"
     },
     {
-     "label": "김숙",
-     "from": "news"
+     "label": "구해줘 홈즈",
+     "from": "suggest"
     },
     {
      "label": "구해줘 홈즈 권씨",
@@ -84,10 +182,6 @@
     },
     {
      "label": "구해줘 홈즈 전세 사기",
-     "from": "suggest"
-    },
-    {
-     "label": "구해줘 홈즈 대구",
      "from": "suggest"
     }
    ],
@@ -131,12 +225,12 @@
    "pub_at": "2027-01-02T09:00:00+09:00"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "keyword": "농협은행",
-   "prev_rank": null,
-   "rank_change": "NEW",
+   "prev_rank": 2,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 88,
+   "heat_score": 82,
    "news_count": 98,
    "news_new_1h": 0,
    "news_provider": "Google News",
@@ -177,7 +271,7 @@
      "from": "suggest"
     },
     {
-     "label": "농협은행 고객센터",
+     "label": "농협은행 기업",
      "from": "suggest"
     },
     {
@@ -225,16 +319,16 @@
    "pub_at": "2027-01-02T09:00:00+09:00"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "keyword": "비발디 파크",
-   "prev_rank": 1,
-   "rank_change": "▼2",
+   "prev_rank": 3,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 75,
-   "news_count": 39,
+   "heat_score": 69,
+   "news_count": 40,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"겨울비에 멈췄던 스키장…새해 연휴 맞춰 운영 확대\" — 서울경제 등 39건이 함께 보도됐어요.",
+   "summary": "\"겨울비에 멈췄던 스키장…새해 연휴 맞춰 운영 확대\" — 서울경제 등 40건이 함께 보도됐어요.",
    "related_naver": [
     "비발디 파크장비렌탈",
     "홍천 비발디 파크 어린이",
@@ -267,15 +361,15 @@
      "from": "suggest"
     },
     {
-     "label": "비발디 파크 렌탈샵",
-     "from": "suggest"
-    },
-    {
      "label": "비발디 파크 스키장",
      "from": "suggest"
     },
     {
-     "label": "비발디 파크 숙소",
+     "label": "비발디 파크 렌탈샵",
+     "from": "suggest"
+    },
+    {
+     "label": "비발디 파크 셔틀",
      "from": "suggest"
     }
    ],
@@ -309,26 +403,26 @@
      "provider": "google_news"
     },
     {
-     "title": "비발디파크 겨울 브랜드 필름 공개…이수지 ‘동장군’ 변신",
-     "source": "재경일보",
-     "published_at": "2026-12-31T17:21:38+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE11SktkOFcwNS1MWFlYMjdCZ0hLYnpjN2poTlk1aXVOQzhmUzdDY1FuUHhWLUx5a3psa21HNXhBSGp2TkstOGtUSU9kcw?oc=5",
+     "title": "정미년 홍천 매봉산 능선으로 또오른 새해",
+     "source": "뉴시스",
+     "published_at": "2027-01-01T08:26:52+09:00",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4wbTF2eEZvSUdMNFl5VEx2YWlEaVdpSXNvUXJaXzAzdEd5TzVHbms1Ymt1Z0lSOW10T1llWXN1cWRaNDBySUZZQWJHTXRTNjVQMkpPelBXRTQtYzJ6ZEpsOHRkWUJoRFVCNFZNSVlKT3JuM0hJTHdIX9IBeEFVX3lxTE4wbTF2eEZvSUdMNFl5VEx2YWlEaVdpSXNvUXJaXzAzdEd5TzVHbms1Ymt1Z0lSOW10T1llWXN1cWRaNDBySUZZQWJHTXRTNjVQMkpPelBXRTQtYzJ6ZEpsOHRkWUJoRFVCNFZNSVlKT3JuM0hJTHdIXw?oc=5",
      "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T08:40:00+09:00"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "우주소녀",
-   "prev_rank": 2,
-   "rank_change": "▼2",
+   "prev_rank": 4,
+   "rank_change": "▼1",
    "traffic": "1000+",
-   "heat_score": 85,
-   "news_count": 39,
+   "heat_score": 79,
+   "news_count": 41,
    "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"우주소녀 '이루리' 멜론 27위 역주행…신년 차트 진입\" — 재경일보 등 39건이 함께 보도됐어요.",
+   "summary": "\"우주소녀 '이루리' 멜론 27위 역주행…신년 차트 진입\" — 재경일보 등 41건이 함께 보도됐어요.",
    "related_naver": [
     "우주소녀 설아",
     "우주소녀 다영",
@@ -341,7 +435,7 @@
    ],
    "related_topics": [
     {
-     "label": "설아",
+     "label": "새해",
      "from": "news"
     },
     {
@@ -349,7 +443,7 @@
      "from": "news"
     },
     {
-     "label": "새해",
+     "label": "설아",
      "from": "news"
     },
     {
@@ -413,16 +507,16 @@
    "pub_at": "2027-01-02T08:30:00+09:00"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "keyword": "드레스",
-   "prev_rank": 3,
-   "rank_change": "▼2",
-   "traffic": "500+",
-   "heat_score": 84,
-   "news_count": 96,
-   "news_new_1h": 3,
+   "prev_rank": 5,
+   "rank_change": "▼1",
+   "traffic": "1000+",
+   "heat_score": 81,
+   "news_count": 93,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"엄지원, 등 훤히 드러낸 드레스 자태…늘씬한 뒤태 [N샷]\" — 뉴스1 등 96건이 함께 보도됐어요.",
+   "summary": "\"엄지원, 등 훤히 드러낸 드레스 자태…늘씬한 뒤태 [N샷]\" — 뉴스1 등 93건이 함께 보도됐어요.",
    "related_naver": [
     "파티드레스",
     "공주드레스",
@@ -442,11 +536,11 @@
      "from": "news"
     },
     {
-     "label": "입고",
+     "label": "꽈당",
      "from": "news"
     },
     {
-     "label": "꽈당",
+     "label": "입고",
      "from": "news"
     },
     {
@@ -506,16 +600,16 @@
    "pub_at": "2027-01-02T08:30:00+09:00"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "keyword": "전기 자동차",
-   "prev_rank": 4,
-   "rank_change": "▼2",
-   "traffic": "1000+",
-   "heat_score": 82,
-   "news_count": 65,
-   "news_new_1h": 1,
+   "prev_rank": 6,
+   "rank_change": "▼1",
+   "traffic": "2000+",
+   "heat_score": 79,
+   "news_count": 66,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"새해 첫날 오른 테슬라 가격, 소비자 신뢰는 얼마인가?\" — 시사매거진 등 65건이 함께 보도됐어요.",
+   "summary": "\"中 전기차 시승하다 울어버린 獨 자동차 유튜버, 이유 들어보니\" — 조선일보 등 66건이 함께 보도됐어요.",
    "related_naver": [
     "전기 자동차 보험료 차이",
     "전기 자동차 배터리 종류",
@@ -548,19 +642,26 @@
      "from": "suggest"
     },
     {
-     "label": "전기 자동차 장단점",
-     "from": "suggest"
-    },
-    {
      "label": "전기 자동차 원리",
      "from": "suggest"
     },
     {
-     "label": "전기 자동차 브랜드",
+     "label": "전기 자동차 장단점",
+     "from": "suggest"
+    },
+    {
+     "label": "전기 자동차 소비 전력",
      "from": "suggest"
     }
    ],
    "articles": [
+    {
+     "title": "中 전기차 시승하다 울어버린 獨 자동차 유튜버, 이유 들어보니",
+     "source": "조선일보",
+     "published_at": "2027-01-02T10:02:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzR09Zc25CVHdUV1psbFhqMTgxN0NWNkREZW05WWJPb3ZZVVVoQ0FpRVVaZ2xnUk5zbTZnal9NWnBHMDA1b3ppVzl2MkRIcVRHZjUtU3lnYlJkTVYzR25OMFBXTGJDR0pCc1dPLXVkX0xtMWJwM3hGcjZPLU54ZDA?oc=5",
+     "provider": "google_news"
+    },
     {
      "title": "새해 첫날 오른 테슬라 가격, 소비자 신뢰는 얼마인가?",
      "source": "시사매거진",
@@ -588,28 +689,21 @@
      "published_at": "2027-01-02T08:45:14+09:00",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iMU55aW51QzNhcDA4U283enRPYW41YlhnUE0zYkFSd1JsUzF3YnpVdUhBZkhJUjdXdlp5aDVSLWVnRnltWHJqWFRkNmMwaEhMeHV0MEN0TUFuLXdvNU9JQ09UMzdCejFrRnZfWkpR?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "평일엔 전기차, 주말엔 하이브리드…PHEV가 주목받는 이유",
-     "source": "지피코리아",
-     "published_at": "2027-01-02T08:44:21+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11STFOdEJPbWxjRklTTDdDNGYxV0NrV3lYakNTbHVOSi1EWDRKXzg5S3drNGQ0ck9fSFFLbEU1dG5CUTM3TDZ3cE5ZeWlna29EdzVUcXNQNzJBN3dGaVBxZGJoNmRPVlJQcXfSAW5BVV95cUxNc3d2X1U0REszNGhlQ1ZIUWl0cE5DdXlQSS1rbHFJY0paM0FrcHFPQm9RdVQyZzVfV2ZMNVc1Q1FzbEQzdjB0ZEo1TDY4d0lPT2tlZVhGanNwUjNjcjJ3SXVSemY2amszTndLV3hXZw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T08:20:00+09:00"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "keyword": "사기",
-   "prev_rank": 5,
-   "rank_change": "▼2",
+   "prev_rank": 7,
+   "rank_change": "▼1",
    "traffic": "500+",
-   "heat_score": 77,
-   "news_count": 89,
-   "news_new_1h": 1,
+   "heat_score": 71,
+   "news_count": 88,
+   "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"캄보디아서 北 25세 남성 구금…12억 달러 비트코인 세탁 혐의\" — 문화일보 등 89건이 함께 보도됐어요.",
+   "summary": "\"캄보디아서 北 25세 남성 구금…12억 달러 비트코인 세탁 혐의\" — 문화일보 등 88건이 함께 보도됐어요.",
    "related_naver": [
     "사기계좌조회",
     "사기번호 조회",
@@ -694,16 +788,16 @@
    "pub_at": "2027-01-02T08:20:00+09:00"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "keyword": "광주시",
-   "prev_rank": 6,
-   "rank_change": "▼2",
+   "prev_rank": 8,
+   "rank_change": "▼1",
    "traffic": "200+",
-   "heat_score": 69,
+   "heat_score": 63,
    "news_count": 91,
-   "news_new_1h": 0,
+   "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"전남광주시, 광주미래차모빌리티진흥원 제8대 원장에 정광복씨 선임\" — 브레이크뉴스 등 91건이 함께 보도됐어요.",
+   "summary": "\"광주시, 특별조정교부금 152억원 확보…지역 현안 29건 추진\" — 동방일보 등 91건이 함께 보도됐어요.",
    "related_naver": [
     "광주 신세계백화점",
     "광주시청",
@@ -750,6 +844,13 @@
    ],
    "articles": [
     {
+     "title": "광주시, 특별조정교부금 152억원 확보…지역 현안 29건 추진",
+     "source": "동방일보",
+     "published_at": "2027-01-02T10:11:53+09:00",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wTFlaSGlsTjVENzFObzI2S1J4VS1MZ0hlSmIyNUtlNlVibTkxNk5OcThhcWEtZzJ5cTk2QTBETE5DUXQ0TDJYMUhzbnlPNTBkZ0xJVF9NMjA5c3puVm5MNDIyRHVsQW85VUVBbUZRUnNzTU0?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "전남광주시, 광주미래차모빌리티진흥원 제8대 원장에 정광복씨 선임",
      "source": "브레이크뉴스",
      "published_at": "2027-01-02T04:52:00+09:00",
@@ -776,28 +877,21 @@
      "published_at": "2027-01-02T03:49:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE92d0QtenJwVHNzUVY1akxSWnhsVmo4LWhMOGRidDNKTXp5bE1YY1BwR0tTRzhLaUF6ZzBxbTFZWEZoQQ?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "진보당 전남광주시당, 5·18민주묘지서 새해 출발…2028년 총선 준비 본격화",
-     "source": "시사의창",
-     "published_at": "2027-01-02T01:20:16+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rTWNWUkdweC1GZXRlQ3RJVURqTmxtS2VTTUg2aVJCVXRRZklUTnUwMXBoZElya2hRLUpsSTU1WW83OGlrR0FmQkV5bnpGNWNlNWpzUw?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T08:20:00+09:00"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "keyword": "야구선수",
-   "prev_rank": 7,
-   "rank_change": "▼2",
+   "prev_rank": 9,
+   "rank_change": "▼1",
    "traffic": "100+",
-   "heat_score": 57,
-   "news_count": 42,
-   "news_new_1h": 3,
+   "heat_score": 52,
+   "news_count": 41,
+   "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"대만판 하주석-김연정...인기 치어리더 린샹 '야구 선수' 연인 공연 응원으로…\" — mhnse.com 등 42건이 함께 보도됐어요.",
+   "summary": "\"대만판 하주석-김연정...인기 치어리더 린샹 '야구 선수' 연인 공연 응원으로…\" — MHN스포츠 등 41건이 함께 보도됐어요.",
    "related_naver": [
     "1박2일 야구선수",
     "잘생긴 야구선수",
@@ -818,43 +912,36 @@
      "from": "news"
     },
     {
+     "label": "1박2일",
+     "from": "news"
+    },
+    {
      "label": "1박",
      "from": "news"
-    },
-    {
-     "label": "2일",
-     "from": "news"
-    },
-    {
-     "label": "야구선수 맞추기",
-     "from": "suggest"
-    },
-    {
-     "label": "야구선수 이상형 월드컵",
-     "from": "suggest"
     },
     {
      "label": "야구선수 연봉",
      "from": "suggest"
     },
     {
-     "label": "야구선수 키우기 시뮬",
+     "label": "야구선수 이름 맞추기",
+     "from": "suggest"
+    },
+    {
+     "label": "야구선수 김도영",
+     "from": "suggest"
+    },
+    {
+     "label": "야구선수 이상형 월드컵",
      "from": "suggest"
     }
    ],
    "articles": [
     {
      "title": "대만판 하주석-김연정...인기 치어리더 린샹 '야구 선수' 연인 공연 응원으로 화제, 팬들 뜨거운 응원",
-     "source": "mhnse.com",
-     "published_at": "2027-01-02T09:58:47+09:00",
+     "source": "MHN스포츠",
+     "published_at": "2027-01-02T10:16:01+09:00",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6UTA4OXNVVlVEUkdEQjdPMHhoMHRzckYzTGFOR1p2MkpzMmVvZFhQaDViSHN0dWI4WkNYLTMwcjliV1g1VEtJeF9ZMGJnSkFlNmtKamlrOThZVE91aGRCZ3hzcw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'1박 2일' 야구선수 특집, 식사권 두고 배신 난무",
-     "source": "비즈엔터",
-     "published_at": "2027-01-02T09:53:46+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hcnVxM1dWM2NmR2l0djA5a3o0QmwtVjdSRXFydlZyV3hfRV9rcUtsZnZNMXppd2J6dlRBT1BRX2R5SW5iaklNRkVMb0NaTHJsdWg1VHBWSmFQcjhKWEY3dkd6Y3k2R1g1d1RKcmtBTTk?oc=5",
      "provider": "google_news"
     },
     {
@@ -877,103 +964,16 @@
      "published_at": "2027-01-02T08:01:00+09:00",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UNDE1YlM5ZzduTFlDZDRKaVJ5TFprNzJhYUM3MHRhZWttWXhhMC0wSUdKZVpmYUV4S29iOWUyc1hycFBMU0JLbjVEbGJ6UDZvNDhMUjJR?oc=5",
      "provider": "google_news"
+    },
+    {
+     "title": "프로야구 역대급 FA의 그늘…해 넘긴 B등급 6인의 초조한 새해",
+     "source": "연합뉴스",
+     "published_at": "2027-01-02T06:00:01+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15ZXlDcjNqa1JCVTJWWlVTQ0l6VlRMdUlOQ3JHNzYzb2lUS2FYVF9MdHcybW5ReTE2dzVQbElhMks5WnhTQnpoWUxfNWlNM3FTUW9mS2xCZWR1SWM?oc=5",
+     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T08:20:00+09:00"
-  },
-  {
-   "rank": 10,
-   "keyword": "삼성 라이온즈",
-   "prev_rank": 8,
-   "rank_change": "▼2",
-   "traffic": "500+",
-   "heat_score": 65,
-   "news_count": 52,
-   "news_new_1h": 0,
-   "news_provider": "Google News",
-   "summary": "\"구자욱 공백, 설마 이 선수가 채우나?…호주서 '타율 0.375' 펄펄, 김현…\" — SPOTV NEWS 등 52건이 함께 보도됐어요.",
-   "related_naver": [
-    "삼성 라이온즈 선수단",
-    "삼성 라이온즈 선수",
-    "삼성 라이온즈 유니폼",
-    "삼성 라이온즈 나무위키",
-    "삼성 라이온즈 로고",
-    "삼성 라이온즈 우승",
-    "삼성 라이온즈 팀스토어",
-    "삼성 라이온즈 모자"
-   ],
-   "related_topics": [
-    {
-     "label": "삼성라이온즈",
-     "from": "news"
-    },
-    {
-     "label": "대구",
-     "from": "news"
-    },
-    {
-     "label": "구자욱",
-     "from": "news"
-    },
-    {
-     "label": "김영웅",
-     "from": "news"
-    },
-    {
-     "label": "삼성 라이온즈 대 kia 타이거즈 경기",
-     "from": "suggest"
-    },
-    {
-     "label": "삼성 라이온즈 갤러리",
-     "from": "suggest"
-    },
-    {
-     "label": "삼성 라이온즈 선수 명단",
-     "from": "suggest"
-    },
-    {
-     "label": "삼성 라이온즈 순위",
-     "from": "suggest"
-    }
-   ],
-   "articles": [
-    {
-     "title": "구자욱 공백, 설마 이 선수가 채우나?…호주서 '타율 0.375' 펄펄, 김현준 벌써 뜨겁다",
-     "source": "SPOTV NEWS",
-     "published_at": "2027-01-02T09:08:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02cnpFODI1TW1Oem5vNGRDMmN1YTZ0NEZLQWJqaXNXcHhvUm9YM2N1ZnNKMVU5Z0VqNXJXNTQ0elhKYnNOMGEwUnlUQndrZWZLUExjRG5iOWR3Zkx4QTRSSnJCdVRRb1ZqTnd5TUw4TkQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "폭풍 감동! '군인 밥값 몰래 계산' 이승엽 미담 공개, 일본까지 퍼졌다…\"국민타자로 사랑받은 韓야구 레전드, 소탈하고 배려심 깊다\"",
-     "source": "마이데일리",
-     "published_at": "2027-01-02T08:41:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhY3RfSTZIak15TUlCbGxzOHVtMjRpSnhnMjlVTXgwY3B6WUpQQmo5d2lmdVB6SFVLU1ZjN0tSZFYwRG8wZXVOZWtjUWNiTmI1VWl4NXhuUnB5TURQUTNmajBfM01UZw?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "“솔직히 뭘 어떻게 해야 될지도 막막했는데…” 이의리 두 번의 日유학, KIA 158km 왼손 파이어볼러는 더 이상 혼란스럽지 않다",
-     "source": "마이데일리",
-     "published_at": "2027-01-02T08:10:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zVjlfZk5CVnZFQnZyaU01QnF2QWlnSlFnbnlDLUdLUzFzR01MMDBEeEFGOXVRUEprUzgtOW14R1VZWWpVa2RGZlpvbkZ6dWdRQURjUXhzampMRGRtRUZNUThwZURfQQ?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "삼성라이온즈, 이재용 회장과 제일기획의 첫우승[윤호의 야구章]①",
-     "source": "헤럴드경제",
-     "published_at": "2027-01-02T07:50:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuR3ZSR2hjVDVtR0lMaGRqckhiaXhEZFI2YjdzMk1NUXZBS0h3NHk0Qm1wanNFRUtqV3VjWTcyeHF4RkJQX1R1eXJKeXFvWV9fNkJveURn?oc=5",
-     "provider": "google_news"
-    },
-    {
-     "title": "'역대급이다' 사상 첫 FA '1000억' 시대...'308억' 구자욱·'195억' 원태인·'100억' 홍창기, 세 명이 무려 '59%'차지→압도적 규모",
-     "source": "마이데일리",
-     "published_at": "2027-01-02T06:32:00+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OUmFoY084MzZVYjBtclA1UWZKSWpvaTJoRS0wcnMwME11YjVBWmJJQXNHVVlDaVZqc2FoRjRyb3dUN0xjYjJ3QVF0aWxBR29uWlVBanN2TmlnM1I2VXJwY0x6NWNQUQ?oc=5",
-     "provider": "google_news"
-    }
-   ],
-   "pub_at": "2027-01-02T08:00:00+09:00"
   }
  ],
  "daily": [
@@ -1154,5 +1154,5 @@
   "news_count": 10,
   "at": "2027-01-01T23:55:19+09:00"
  },
- "daily_runs": 43
+ "daily_runs": 44
 }
