@@ -4,8 +4,8 @@
  "geo": "KR",
  "lang": "ko",
  "date": "2027-01-02",
- "updated_at": "2027-01-02T17:25:19+09:00",
- "updated_at_unix": 1798878319,
+ "updated_at": "2027-01-02T17:40:19+09:00",
+ "updated_at_unix": 1798879219,
  "source_status": {
   "google_trends_rss": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "google_news_rss": {
    "ok": 10,
-   "total": 564,
+   "total": 568,
    "http": 200
   },
   "bing_news_rss": {
@@ -33,20 +33,20 @@
   },
   "news_provider_last": "google_news",
   "news_provider": "Google News",
-  "fetched_at": "2027-01-02T17:25:19+09:00"
+  "fetched_at": "2027-01-02T17:40:19+09:00"
  },
  "realtime": [
   {
    "rank": 1,
    "keyword": "10월 1일",
-   "prev_rank": null,
-   "rank_change": "NEW",
-   "traffic": "100+",
-   "heat_score": 72,
-   "news_count": 22,
+   "prev_rank": 1,
+   "rank_change": "-",
+   "traffic": "200+",
+   "heat_score": 76,
+   "news_count": 23,
    "news_new_1h": 1,
    "news_provider": "Google News",
-   "summary": "\"아스널 대 입스위치 경기 예측, 1월 2일 오후 10시: 새해의 희망적인 시작.\" — Vietnam.vn 등 22건이 함께 보도됐어요.",
+   "summary": "\"아스널 대 입스위치 경기 예측, 1월 2일 오후 10시: 새해의 희망적인 시작.\" — Vietnam.vn 등 23건이 함께 보도됐어요.",
    "related_naver": [
     "음력 10월 1일",
     "10월 1일 별자리",
@@ -87,7 +87,7 @@
      "from": "suggest"
     },
     {
-     "label": "10월 1일 날씨",
+     "label": "10월 1일 공휴일",
      "from": "suggest"
     }
    ],
@@ -133,14 +133,14 @@
   {
    "rank": 2,
    "keyword": "주식",
-   "prev_rank": 1,
-   "rank_change": "▼1",
+   "prev_rank": 2,
+   "rank_change": "-",
    "traffic": "5000+",
    "heat_score": 97,
-   "news_count": 95,
+   "news_count": 94,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"마이크로소프트, 24년째 멈춘 액면분할…AI 시대 열 번째 결정 나올까\" — 제민일보 등 95건이 함께 보도됐어요.",
+   "summary": "\"마이크로소프트, 24년째 멈춘 액면분할…AI 시대 열 번째 결정 나올까\" — 제민일보 등 94건이 함께 보도됐어요.",
    "related_naver": [
     "주식시세",
     "주식사는법",
@@ -155,11 +155,11 @@
      "from": "news"
     },
     {
-     "label": "청년층",
+     "label": "채권",
      "from": "news"
     },
     {
-     "label": "채권",
+     "label": "청년층",
      "from": "news"
     },
     {
@@ -175,11 +175,11 @@
      "from": "suggest"
     },
     {
-     "label": "주식시세",
+     "label": "주식회사 블루필스튜디오",
      "from": "suggest"
     },
     {
-     "label": "주식갤",
+     "label": "주식시세",
      "from": "suggest"
     }
    ],
@@ -199,6 +199,13 @@
      "provider": "google_news"
     },
     {
+     "title": "\"이란발 고유가 장기화하면 기업 이익까지 훼손\" - 하나증권",
+     "source": "뉴스핌",
+     "published_at": "2027-01-02T13:49:00+09:00",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tV0V1Zk1XOVZ2WUVGRk5LTUtiTk9VTmxoMmZwdFJWemJFRmtWQ3ZwQmZPTndseDlCczNfQ0ttSWNLU0s5aWFzQk1xZFdqWFVwd2lpTUVTMERDOTNk?oc=5",
+     "provider": "google_news"
+    },
+    {
      "title": "코인베이스 주식 무기한 계약 제동…1월 5일 시한",
      "source": "코인리더스",
      "published_at": "2027-01-02T13:48:25+09:00",
@@ -211,13 +218,6 @@
      "published_at": "2027-01-02T13:05:04+09:00",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9FS3ZXakFiUC1XWHd2RWtlN2Q4emZmR0RyU2lOSndmU0x3S2J5OVVTM2UwSEdHWnpBX1JBUVh1WUh5MjFGMmpCRnNuNVlXVWduNktzWU8yVlhBVTRzTnJ2S2JsUEVnazgwUlRxei1kTlFTT1XSAXhBVV95cUxPUmlXU0cyQ1RYUjF4WU4zYW1SS3hGY1Y5akhCazdCb3ZkT0NKa005Y3ZuWFRHTnRzZTFxcmpyOS1fOUpKLWVzVGZRVDF2WTJOZlVQRG8wMlh6dnlDOS1XUk5HRExhcVdXMEVLSDdQbVNSZEY0SEJsWlg?oc=5",
      "provider": "google_news"
-    },
-    {
-     "title": "국내 투자자, 美 주식보다 채권 더 샀다…3개월 만에 역전",
-     "source": "서울경제TV",
-     "published_at": "2027-01-02T12:42:44+09:00",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGUkRtb0dJUEVNNllrVFBJa0FWenMweHpRWGthcVNrOUJtNGE0dmhaUGx0bWE5QmJQdHdDZTFEeW42WXlFRF9MZExVdWtUaGl3bFFjdXJDTmIyR1BpTG9USnh3OFA?oc=5",
-     "provider": "google_news"
     }
    ],
    "pub_at": "2027-01-02T16:00:00+09:00"
@@ -225,8 +225,8 @@
   {
    "rank": 3,
    "keyword": "대구신문",
-   "prev_rank": 2,
-   "rank_change": "▼1",
+   "prev_rank": 3,
+   "rank_change": "-",
    "traffic": "2000+",
    "heat_score": 90,
    "news_count": 100,
@@ -265,7 +265,7 @@
      "from": "suggest"
     },
     {
-     "label": "대구신문 디카시 공모전",
+     "label": "대구신문 디카시",
      "from": "suggest"
     },
     {
@@ -273,7 +273,7 @@
      "from": "suggest"
     },
     {
-     "label": "대구신문 디카시",
+     "label": "대구신문 디카시 공모전",
      "from": "suggest"
     }
    ],
@@ -319,8 +319,8 @@
   {
    "rank": 4,
    "keyword": "구미경찰서",
-   "prev_rank": 3,
-   "rank_change": "▼1",
+   "prev_rank": 4,
+   "rank_change": "-",
    "traffic": "200+",
    "heat_score": 64,
    "news_count": 16,
@@ -359,7 +359,7 @@
      "from": "suggest"
     },
     {
-     "label": "구미경찰서장",
+     "label": "구미경찰서 민원실 전화번호",
      "from": "suggest"
     },
     {
@@ -367,7 +367,7 @@
      "from": "suggest"
     },
     {
-     "label": "구미경찰서 민원실 전화번호",
+     "label": "구미경찰서장",
      "from": "suggest"
     }
    ],
@@ -413,8 +413,8 @@
   {
    "rank": 5,
    "keyword": "포항시",
-   "prev_rank": 4,
-   "rank_change": "▼1",
+   "prev_rank": 5,
+   "rank_change": "-",
    "traffic": "1000+",
    "heat_score": 80,
    "news_count": 100,
@@ -457,11 +457,11 @@
      "from": "suggest"
     },
     {
-     "label": "포항시장",
+     "label": "포항시립도서관",
      "from": "suggest"
     },
     {
-     "label": "포항시 인구",
+     "label": "포항시설관리공단",
      "from": "suggest"
     }
    ],
@@ -507,8 +507,8 @@
   {
    "rank": 6,
    "keyword": "충남 아산 fc",
-   "prev_rank": 5,
-   "rank_change": "▼1",
+   "prev_rank": 6,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 58,
    "news_count": 27,
@@ -555,7 +555,7 @@
      "from": "suggest"
     },
     {
-     "label": "충남 아산 fc 대 김포 fc 경기",
+     "label": "충남 아산 fc 대 김포 fc",
      "from": "suggest"
     }
    ],
@@ -601,14 +601,14 @@
   {
    "rank": 7,
    "keyword": "입양",
-   "prev_rank": 6,
-   "rank_change": "▼1",
+   "prev_rank": 7,
+   "rank_change": "-",
    "traffic": "200+",
-   "heat_score": 62,
-   "news_count": 48,
+   "heat_score": 63,
+   "news_count": 53,
    "news_new_1h": 0,
    "news_provider": "Google News",
-   "summary": "\"보호소 입양견 만남 공간은 통행 많은 곳 피해야\" — 비건뉴스 등 48건이 함께 보도됐어요.",
+   "summary": "\"보호소 입양견 만남 공간은 통행 많은 곳 피해야\" — 비건뉴스 등 53건이 함께 보도됐어요.",
    "related_naver": [
     "입양 가치 계산기",
     "입양조건",
@@ -629,11 +629,11 @@
      "from": "news"
     },
     {
-     "label": "한국",
+     "label": "언더독",
      "from": "news"
     },
     {
-     "label": "70년",
+     "label": "한국",
      "from": "news"
     },
     {
@@ -649,7 +649,7 @@
      "from": "suggest"
     },
     {
-     "label": "입양하세요 가치표 계산기",
+     "label": "입양하세요 펫 거래 사이트",
      "from": "suggest"
     }
    ],
@@ -695,8 +695,8 @@
   {
    "rank": 8,
    "keyword": "천마산",
-   "prev_rank": 7,
-   "rank_change": "▼1",
+   "prev_rank": 8,
+   "rank_change": "-",
    "traffic": "100+",
    "heat_score": 53,
    "news_count": 32,
@@ -739,7 +739,7 @@
      "from": "suggest"
     },
     {
-     "label": "천마산 추락 사고",
+     "label": "천마산 정상",
      "from": "suggest"
     },
     {
@@ -789,14 +789,14 @@
   {
    "rank": 9,
    "keyword": "나 혼자 산다",
-   "prev_rank": 8,
-   "rank_change": "▼1",
-   "traffic": "2000+",
-   "heat_score": 71,
-   "news_count": 86,
+   "prev_rank": 9,
+   "rank_change": "-",
+   "traffic": "5000+",
+   "heat_score": 75,
+   "news_count": 85,
    "news_new_1h": 2,
    "news_provider": "Google News",
-   "summary": "\"이엘, SBS 출입증에 월급까지 자랑…“소속감에 안정감 생겨” (나혼산)\" — 스포츠경향 등 86건이 함께 보도됐어요.",
+   "summary": "\"이엘, SBS 출입증에 월급까지 자랑…“소속감에 안정감 생겨” (나혼산)\" — 스포츠경향 등 85건이 함께 보도됐어요.",
    "related_naver": [
     "나 혼자 산다 편성표",
     "나 혼자 산다 예고",
@@ -883,12 +883,12 @@
   {
    "rank": 10,
    "keyword": "윤이나",
-   "prev_rank": 9,
-   "rank_change": "▼1",
+   "prev_rank": 10,
+   "rank_change": "-",
    "traffic": "500+",
    "heat_score": 56,
    "news_count": 38,
-   "news_new_1h": 1,
+   "news_new_1h": 0,
    "news_provider": "Google News",
    "summary": "\"윤이나 기부 “더 큰 나눔 실천하고 싶다”\" — 재경일보 등 38건이 함께 보도됐어요.",
    "related_naver": [
@@ -1064,14 +1064,14 @@
   {
    "rank": 6,
    "keyword": "입양",
-   "heat_score": 76,
+   "heat_score": 82,
    "peak_heat": 84,
-   "appearances": 10,
+   "appearances": 11,
    "best_rank": 1,
-   "total_heat": 761.0,
-   "news_count": 48,
+   "total_heat": 824.0,
+   "news_count": 53,
    "traffic": "200+",
-   "summary": "\"보호소 입양견 만남 공간은 통행 많은 곳 피해야\" — 비건뉴스 등 48건이 함께 보도됐어요.",
+   "summary": "\"보호소 입양견 만남 공간은 통행 많은 곳 피해야\" — 비건뉴스 등 53건이 함께 보도됐어요.",
    "related_naver": [
     "입양 가치 계산기",
     "입양조건",
@@ -1080,10 +1080,10 @@
    "related_topics": [
     "유기견",
     "키녹",
-    "한국"
+    "언더독"
    ],
    "first_seen": "2027-01-02T15:25:18+09:00",
-   "last_seen": "2027-01-02T17:25:19+09:00",
+   "last_seen": "2027-01-02T17:40:19+09:00",
    "in_realtime": true
   },
   {
@@ -1122,29 +1122,12 @@
   },
   {
    "rank": 9,
-   "keyword": "moab",
-   "heat_score": 69,
-   "peak_heat": 72,
-   "appearances": 10,
-   "best_rank": 4,
-   "total_heat": 692.0,
-   "news_count": 30,
-   "traffic": "1000+",
-   "summary": "",
-   "related_naver": [],
-   "related_topics": [],
-   "first_seen": "2027-01-02T12:55:19+09:00",
-   "last_seen": "2027-01-02T15:10:42+09:00",
-   "in_realtime": false
-  },
-  {
-   "rank": 10,
    "keyword": "윤이나",
-   "heat_score": 68,
+   "heat_score": 74,
    "peak_heat": 74,
-   "appearances": 10,
+   "appearances": 11,
    "best_rank": 2,
-   "total_heat": 683.0,
+   "total_heat": 739.0,
    "news_count": 38,
    "traffic": "500+",
    "summary": "\"윤이나 기부 “더 큰 나눔 실천하고 싶다”\" — 재경일보 등 38건이 함께 보도됐어요.",
@@ -1159,8 +1142,25 @@
     "팬카페"
    ],
    "first_seen": "2027-01-02T15:25:18+09:00",
-   "last_seen": "2027-01-02T17:25:19+09:00",
+   "last_seen": "2027-01-02T17:40:19+09:00",
    "in_realtime": true
+  },
+  {
+   "rank": 10,
+   "keyword": "moab",
+   "heat_score": 69,
+   "peak_heat": 72,
+   "appearances": 10,
+   "best_rank": 4,
+   "total_heat": 692.0,
+   "news_count": 30,
+   "traffic": "1000+",
+   "summary": "",
+   "related_naver": [],
+   "related_topics": [],
+   "first_seen": "2027-01-02T12:55:19+09:00",
+   "last_seen": "2027-01-02T15:10:42+09:00",
+   "in_realtime": false
   }
  ],
  "yesterday": {
